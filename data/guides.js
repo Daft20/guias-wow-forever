@@ -181,6 +181,7 @@ export const GUIDES = [
     faction: 'Horda',
     updated: '29 nov 2026',
     youtubeId: 'PZ137y4aLE8',
+    talentPreset: 'cazador-bm',
     summary: 'La clase más rápida y cómoda para subir en solitario: mascota con Furia sangrienta y Ordenar, Invocar halcón (+80 % daño) y crítico de mascota corregido.',
     hotfixes: [
       'Hotfix 25 nov: corregido el error por el que las mascotas tenían 0 % de crítico cuerpo a cuerpo; ajustados los Halcones invocados.',
@@ -244,6 +245,7 @@ export const GUIDES = [
     faction: 'Horda',
     updated: '25 nov 2026',
     youtubeId: '1yxXp1mFdrs',
+    talentPreset: 'paladin-ret',
     summary: 'Paladín Retribución en la Horda (exclusivo de Forever): Sentencia sin gastar sello, Sello de orden + Arrepentimiento, Exorcismo con crítico corregido.',
     hotfixes: [
       'Hotfix 25 nov: corregido el error que impedía que Exorcismo hiciera golpe crítico y fallos al refrescar Juicios.',
@@ -309,6 +311,7 @@ export const GUIDES = [
     faction: 'Alianza',
     updated: '15 nov 2026',
     youtubeId: 'uk3c1-CjHsk',
+    talentPreset: 'chaman-mejora',
     summary: 'Chamán en la Alianza (nuevo en Forever): sin twisting de tótems, Golpe de tormenta al 25 (8 s CD), Arma Viento Furioso al 30 y Nova de Fuego como hechizo.',
     hotfixes: [
       'Tótem Viento Furioso es un aura de grupo (sin twisting) y se activa con todas tus habilidades cuerpo a cuerpo de arma principal (13–14 nov).',
@@ -367,6 +370,7 @@ export const GUIDES = [
     faction: 'Horda',
     updated: '23 nov 2026',
     youtubeId: 'jiblV7RfWNU',
+    talentPreset: 'brujo-afliccion',
     summary: 'Drain-tank inmortal con 3 DoTs (Corrupción, Terror de agonía, Succionar vida) + Arruinar acelerando el daño periódico al doble.',
     hotfixes: [
       'Arruinar (10 nov) hace 30 % menos de daño directo pero acelera al doble Corrupción, Succionar vida y Terror de agonía durante 6 s.',
@@ -591,16 +595,16 @@ export const GUIDES = [
   },
   // Resto de guías (sin video todavía)
   { id: 'trol-mago-misiones', title: 'Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)', clase: 'Mago', raza: 'Trol', faction: 'Horda', updated: '21 nov 2026', youtubeId: null, talentClass: 'Mago', talentPreset: 'mago-misiones', summary: 'Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha.' },
-  { id: 'orco-chaman-mejora', title: 'Orco Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '17 nov 2026', youtubeId: null, summary: 'Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Viento Furioso.' },
-  { id: 'cielonato-chaman-mejora', title: 'Cielonato Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Cielonato', faction: 'Alianza', updated: '17 nov 2026', youtubeId: null, summary: 'Guía de Chamán Mejora para la nueva raza Cielonato en Forever.' },
-  { id: 'orco-chaman-elem', title: 'Orco Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, summary: 'Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos.' },
-  { id: 'orco-chaman-rest', title: 'Orco Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, summary: 'Sanación en mazmorras y subida en grupo para Chamán Horda.' },
-  { id: 'enano-chaman-elem', title: 'Enano Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, summary: 'Guía Elemental para Enano Chamán en la Alianza.' },
-  { id: 'enano-chaman-rest', title: 'Enano Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, summary: 'Sanador Alianza con tótems de maná y curación en cadena.' },
-  { id: 'humano-paladin-ret', title: 'Humano Paladín Retribución (1–60)', clase: 'Paladín', raza: 'Humano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, summary: 'Paladín Retribución clásico de la Alianza adaptado a Forever.' },
-  { id: 'enano-paladin', title: 'Enano Paladín (1–60)', clase: 'Paladín', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, summary: 'Subida de Enano Paladín en Forever con Forma de piedra.' },
-  { id: 'nomuerto-paladin', title: 'No-Muerto Paladín General (1–60)', clase: 'Paladín', raza: 'No-Muerto', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, summary: 'Versión general de No-Muerto Paladín en la Horda.' },
-  { id: 'humano-brujo', title: 'Humano Brujo Aflicción (1–60)', clase: 'Brujo', raza: 'Humano', faction: 'Alianza', updated: '16 nov 2026', youtubeId: null, summary: 'Brujo Aflicción para la Alianza con Arruinar y DoTs.' },
-  { id: 'elfo-cazador', title: 'Elfo de la Noche Cazador (1–60)', clase: 'Cazador', raza: 'Elfo de la Noche', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, summary: 'Cazador Dominio de Bestias en la Alianza con Fusión de las sombras.' },
-  { id: 'orco-picaro', title: 'Orco Pícaro (1–60)', clase: 'Pícaro', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, summary: 'Subida en Combate con espadas/hachas, Furia sangrienta y sigilo.' }
+  { id: 'orco-chaman-mejora', title: 'Orco Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '17 nov 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Viento Furioso.' },
+  { id: 'cielonato-chaman-mejora', title: 'Cielonato Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Cielonato', faction: 'Alianza', updated: '17 nov 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía de Chamán Mejora para la nueva raza Cielonato en Forever.' },
+  { id: 'orco-chaman-elem', title: 'Orco Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos.' },
+  { id: 'orco-chaman-rest', title: 'Orco Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanación en mazmorras y subida en grupo para Chamán Horda.' },
+  { id: 'enano-chaman-elem', title: 'Enano Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Guía Elemental para Enano Chamán en la Alianza.' },
+  { id: 'enano-chaman-rest', title: 'Enano Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanador Alianza con tótems de maná y curación en cadena.' },
+  { id: 'humano-paladin-ret', title: 'Humano Paladín Retribución (1–60)', clase: 'Paladín', raza: 'Humano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, talentPreset: 'paladin-ret', summary: 'Paladín Retribución clásico de la Alianza adaptado a Forever.' },
+  { id: 'enano-paladin', title: 'Enano Paladín (1–60)', clase: 'Paladín', raza: 'Enano', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Subida de Enano Paladín en Forever con Forma de piedra.' },
+  { id: 'nomuerto-paladin', title: 'No-Muerto Paladín General (1–60)', clase: 'Paladín', raza: 'No-Muerto', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Versión general de No-Muerto Paladín en la Horda.' },
+  { id: 'humano-brujo', title: 'Humano Brujo Aflicción (1–60)', clase: 'Brujo', raza: 'Humano', faction: 'Alianza', updated: '16 nov 2026', youtubeId: null, talentPreset: 'brujo-afliccion', summary: 'Brujo Aflicción para la Alianza con Arruinar y DoTs.' },
+  { id: 'elfo-cazador', title: 'Elfo de la Noche Cazador (1–60)', clase: 'Cazador', raza: 'Elfo de la Noche', faction: 'Alianza', updated: '15 nov 2026', youtubeId: null, talentPreset: 'cazador-bm', summary: 'Cazador Dominio de Bestias en la Alianza con Fusión de las sombras.' },
+  { id: 'orco-picaro', title: 'Orco Pícaro (1–60)', clase: 'Pícaro', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', youtubeId: null, talentPreset: 'picaro-combate', summary: 'Subida en Combate con espadas/hachas, Furia sangrienta y sigilo.' }
 ];

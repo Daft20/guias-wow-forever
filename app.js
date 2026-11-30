@@ -5,15 +5,41 @@ import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-
 import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
 import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
+import { EXTRA_PRESETS } from './data/talents-presets.js';
 import { renderTalentCalculator } from './talent-calc.js';
 import { enrichSpells } from './data/spell-icons.js';
 
 const PRESETS_BY_CLASS = {
-  Mago: { presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES }, defaultPreset: 'mago-aoe' },
-  Guerrero: { presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT }, defaultPreset: 'guerrero-prot' },
-  Sacerdote: { presets: { 'sacerdote-sombras': ORDEN_SACERDOTE }, defaultPreset: 'sacerdote-sombras' },
-  Druida: { presets: { 'druida-feral': ORDEN_DRUIDA }, defaultPreset: 'druida-feral' }
+  Mago: {
+    presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES },
+    labels: { 'mago-aoe': 'Escarcha AoE (10/0/41)', 'mago-misiones': 'Escarcha Misiones (9/0/42)' },
+    defaultPreset: 'mago-aoe'
+  },
+  Guerrero: {
+    presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT },
+    labels: { 'guerrero-prot': 'Protección Tanque (0/5/46)' },
+    defaultPreset: 'guerrero-prot'
+  },
+  Sacerdote: {
+    presets: { 'sacerdote-sombras': ORDEN_SACERDOTE },
+    labels: { 'sacerdote-sombras': 'Sombras (13/0/38)' },
+    defaultPreset: 'sacerdote-sombras'
+  },
+  Druida: {
+    presets: { 'druida-feral': ORDEN_DRUIDA },
+    labels: { 'druida-feral': 'Feral (0/38/13)' },
+    defaultPreset: 'druida-feral'
+  }
 };
+
+for (const [cls, builds] of Object.entries(EXTRA_PRESETS)) {
+  const keys = Object.keys(builds);
+  PRESETS_BY_CLASS[cls] = {
+    presets: Object.fromEntries(keys.map(k => [k, builds[k].order])),
+    labels: Object.fromEntries(keys.map(k => [k, builds[k].label])),
+    defaultPreset: keys[0]
+  };
+}
 
 let TREE_REGISTRY = {
   Mago: { tree: MAGE_TREES, ...PRESETS_BY_CLASS.Mago },
@@ -76,6 +102,7 @@ const el = {
   openCalcBtn: document.getElementById('openCalcBtn'),
   closeCalcBtn: document.getElementById('closeCalcBtn'),
   calcClassSwitch: document.getElementById('calcClassSwitch'),
+  calcPresetSwitch: document.getElementById('calcPresetSwitch'),
   standaloneCalcBody: document.getElementById('standaloneCalcBody'),
   backBtn: document.getElementById('backBtn'),
   detailHero: document.getElementById('detailHero'),
@@ -567,7 +594,7 @@ function openDungeonModal(d) {
   el.dungeonModal.classList.remove('hidden');
 }
 
-function openStandaloneCalc(selectedClass = 'Mago', initialCode = null) {
+function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selectedPreset = null) {
   state.calcClass = selectedClass;
   delete document.body.dataset.themeClass;
   document.body.dataset.themeClass = selectedClass;
@@ -586,11 +613,28 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null) {
     return `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${dot}${c}</button>`;
   }).join('');
   el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
-    btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls, null));
+    btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls, null, null));
   });
 
   const entry = TREE_REGISTRY[selectedClass] || TREE_REGISTRY.Mago;
-  const preset = entry.defaultPreset ? entry.presets[entry.defaultPreset] : null;
+  const presetKeys = Object.keys(entry.presets || {});
+  const activePresetKey = (selectedPreset && entry.presets[selectedPreset]) ? selectedPreset : entry.defaultPreset;
+
+  if (presetKeys.length > 1) {
+    el.calcPresetSwitch.classList.remove('hidden');
+    el.calcPresetSwitch.innerHTML = presetKeys.map(pk => {
+      const lbl = (entry.labels && entry.labels[pk]) || pk;
+      return `<button class="chip ${pk === activePresetKey ? 'active' : ''}" data-calc-preset="${pk}" type="button">Build: ${lbl}</button>`;
+    }).join('');
+    el.calcPresetSwitch.querySelectorAll('[data-calc-preset]').forEach(btn => {
+      btn.addEventListener('click', () => openStandaloneCalc(selectedClass, null, btn.dataset.calcPreset));
+    });
+  } else {
+    el.calcPresetSwitch.classList.add('hidden');
+    el.calcPresetSwitch.innerHTML = '';
+  }
+
+  const preset = activePresetKey ? entry.presets[activePresetKey] : null;
   renderTalentCalculator(el.standaloneCalcBody, entry.tree, preset, {
     className: selectedClass,
     initialCode,
