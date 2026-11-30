@@ -305,14 +305,16 @@
             "Regeneración",
             "Pasiva",
             "+20 % de regeneración de vida (también en combate según base de datos ⚠)."
-          ],
-          [
-            "Ventaja oculta de saltar al azar y ro mantiene el grupo",
-            "el Trol frente al mper tu Nova d o congelado has",
-            "l No-muerto en AoE: la racial Toque de la tumba del No-muerto puede de Escarcha antes de tiempo. El Trol no sufre ese problema y sta que tú decidas golpear. <span class=\"badge-src c\">Comunidad</span>"
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Ventaja oculta del Trol frente al No-muerto en AoE: la racial Toque de la tumba del No-muerto puede saltar al azar y romper tu Nova de Escarcha antes de tiempo. El Trol no sufre ese problema y mantiene el grupo congelado hasta que tú decidas golpear. Comunidad",
+        "rich": "Ventaja oculta del Trol frente al No-muerto en AoE: la racial Toque de la tumba del No-muerto puede saltar al azar y romper tu Nova de Escarcha antes de tiempo. El Trol no sufre ese problema y mantiene el grupo congelado hasta que tú decidas golpear. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },

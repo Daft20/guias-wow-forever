@@ -2230,14 +2230,16 @@
             "58– 60",
             "Bonecrusher",
             "Misión The Treasure of the Shen&#x27;dralar (se abre con The Madness Within) · Dire Maul Oeste Mobalytics"
-          ],
-          [
-            "Armas de objetos y manos en",
-            "la lista que son solo de Alianz misiones en inglés ⚠. Mejora n cuanto pises una capital de la",
-            "za (Ironforge Greathammer, Defender of Dalaran, Bonebiter) no están: aquí solo las que pueden coger los de la Horda. Nombres de puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve &quot;claramente peor&quot;. Aprende <img class=\"inline-ic\" src=\"assets/pdf-icons/70c52d89e992.jpeg\" alt=\"\" loading=\"lazy\"> Hachas y mazas de dos a Horda (Orgrimmar, Cima del Trueno o Entrañas): Mobalytics lo marca como &quot;aprende todas tus especializaciones de arma pronto&quot;."
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Armas de la lista que son solo de Alianza (Ironforge Greathammer, Defender of Dalaran, Bonebiter) no están aquí: solo las que pueden coger los de la Horda. Nombres de objetos y misiones en inglés ⚠. Mejora puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve \"claramente peor\". Aprende Hachas y mazas de dos manos en cuanto pises una capital de la Horda (Orgrimmar, Cima del Trueno o Entrañas): Mobalytics lo marca como \"aprende todas tus especializaciones de arma pronto\".",
+        "rich": "Armas de la lista que son solo de Alianza (Ironforge Greathammer, Defender of Dalaran, Bonebiter) no están aquí: solo las que pueden coger los de la Horda. Nombres de objetos y misiones en inglés ⚠. Mejora puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve \"claramente peor\". Aprende Hachas y mazas de dos manos en cuanto pises una capital de la Horda (Orgrimmar, Cima del Trueno o Entrañas): Mobalytics lo marca como \"aprende todas tus especializaciones de arma pronto\".",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },

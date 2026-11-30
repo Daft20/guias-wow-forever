@@ -130,8 +130,8 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .guide-video-card { padding: 8px; border-radius: 13px; }
 
 .guide-content-card th, .guide-content-card td { padding: 9px 10px; font-size: 13px; }
-.td-ic { width: 46px; }
-.cell-ic { width: 30px; height: 30px; }
+.td-ic { width: 72px; min-width: 68px; }
+.cell-ic { width: 28px; height: 28px; }
 .table-scroll { margin: 12px -4px 18px; }
 .macro-head { flex-wrap: wrap; }
 .macro-box { padding: 12px; }

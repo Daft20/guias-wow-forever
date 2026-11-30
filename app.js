@@ -6,7 +6,7 @@ import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
 import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
 import { EXTRA_PRESETS } from './data/talents-presets.js';
-import { renderTalentCalculator } from './talent-calc.js?v=20261130c';
+import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
 import { enrichSpells } from './data/spell-icons.js';
 
 const PRESETS_BY_CLASS = {
@@ -1010,7 +1010,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261130c`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261130d`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
