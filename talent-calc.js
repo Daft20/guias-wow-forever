@@ -1,11 +1,14 @@
-import { MAGE_TREES } from './data/talents-mago.js';
-
-export function renderTalentCalculator(container, presetOrder = null) {
+export function renderTalentCalculator(container, treeData, presetOrder = null) {
   const MAX_POINTS = 51;
-  const trees = MAGE_TREES.arboles;
-  // state[treeIdx][`${row}-${col}`] = rank
+  const trees = treeData.arboles;
   let state = trees.map(() => ({}));
   let targetLevel = 60;
+
+  function getReqs(tree) {
+    if (tree.reqs) return tree.reqs;
+    if (!tree.ar) return [];
+    return tree.ar.map(([r, c, len]) => ({ row: r + len, col: c, reqRow: r, reqCol: c }));
+  }
 
   function totalInTree(tIdx) {
     return Object.values(state[tIdx]).reduce((a, b) => a + b, 0);
@@ -33,11 +36,11 @@ export function renderTalentCalculator(container, presetOrder = null) {
     const cur = state[tIdx][`${row}-${col}`] || 0;
     if (cur >= max) return false;
     if (totalInTree(tIdx) < row * 5) return false;
-    const req = (trees[tIdx].reqs || []).find(r => r.row === row && r.col === col);
+    const req = getReqs(trees[tIdx]).find(r => r.row === row && r.col === col);
     if (req) {
       const reqTal = trees[tIdx].tal.find(t => t[0] === req.reqRow && t[1] === req.reqCol);
       const reqCur = state[tIdx][`${req.reqRow}-${req.reqCol}`] || 0;
-      if (reqCur < reqTal[2]) return false;
+      if (reqTal && reqCur < reqTal[2]) return false;
     }
     return true;
   }
@@ -48,11 +51,9 @@ export function renderTalentCalculator(container, presetOrder = null) {
     const cur = state[tIdx][key] || 0;
     if (cur <= 0) return false;
 
-    // Simulate removal and verify all higher rows and dependent talents remain valid
     state[tIdx][key] = cur - 1;
     let valid = true;
 
-    // Check row requirements
     const byRow = {};
     for (const [r, c] of trees[tIdx].tal) {
       const p = state[tIdx][`${r}-${c}`] || 0;
@@ -67,9 +68,8 @@ export function renderTalentCalculator(container, presetOrder = null) {
       running += byRow[r] || 0;
     }
 
-    // Check arrow dependents
     if (valid) {
-      for (const req of (trees[tIdx].reqs || [])) {
+      for (const req of getReqs(trees[tIdx])) {
         if (req.reqRow === row && req.reqCol === col) {
           const depPts = state[tIdx][`${req.row}-${req.col}`] || 0;
           if (depPts > 0) valid = false;
@@ -117,7 +117,8 @@ export function renderTalentCalculator(container, presetOrder = null) {
                   cells.push(`<div class="tal-empty"></div>`);
                   continue;
                 }
-                const [, , max, name, icon, desc] = tal;
+                const [, , max, name, icon] = tal;
+                const desc = tal[5] || `Rango máximo: ${max} puntos`;
                 const cur = state[tIdx][`${r}-${c}`] || 0;
                 const avail = canAdd(tIdx, tal);
                 const maxed = cur >= max;
@@ -144,7 +145,7 @@ export function renderTalentCalculator(container, presetOrder = null) {
             `;
           }).join('')}
         </div>
-        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su efecto en WoW Forever.</div>
+        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su detalle en WoW Forever.</div>
       </div>
     `;
 
@@ -156,8 +157,9 @@ export function renderTalentCalculator(container, presetOrder = null) {
 
       btn.addEventListener('mouseenter', () => {
         const cur = state[tIdx][`${r}-${c}`] || 0;
+        const desc = tal[5] || `Talento de ${trees[tIdx].nombre} (rango ${cur}/${tal[2]}).`;
         container.querySelector('#calcTooltip').innerHTML =
-          `<strong>${tal[3]}</strong> (${cur}/${tal[2]}): ${tal[5]}`;
+          `<strong>${tal[3]}</strong> (${cur}/${tal[2]}): ${desc}`;
       });
 
       btn.addEventListener('click', () => {
@@ -176,8 +178,7 @@ export function renderTalentCalculator(container, presetOrder = null) {
       });
     });
 
-    const resetBtn = container.querySelector('#calcResetBtn');
-    resetBtn.addEventListener('click', () => {
+    container.querySelector('#calcResetBtn').addEventListener('click', () => {
       state = trees.map(() => ({}));
       draw();
     });

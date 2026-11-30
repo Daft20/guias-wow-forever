@@ -1,7 +1,17 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
-import { ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
+import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
 import { renderTalentCalculator } from './talent-calc.js';
 import { enrichSpells } from './data/spell-icons.js';
+
+const TREE_REGISTRY = {
+  Mago: { tree: MAGE_TREES, presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES }, defaultPreset: 'mago-aoe' },
+  Guerrero: { tree: GUERRERO, presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT }, defaultPreset: 'guerrero-prot' },
+  Sacerdote: { tree: SACERDOTE, presets: { 'sacerdote-sombras': ORDEN_SACERDOTE }, defaultPreset: 'sacerdote-sombras' },
+  Druida: { tree: DRUIDA, presets: { 'druida-feral': ORDEN_DRUIDA }, defaultPreset: 'druida-feral' }
+};
 
 const state = {
   faction: 'all',
@@ -23,6 +33,7 @@ const el = {
   openAoeBtn: document.getElementById('openAoeBtn'),
   openCalcBtn: document.getElementById('openCalcBtn'),
   closeCalcBtn: document.getElementById('closeCalcBtn'),
+  calcClassSwitch: document.getElementById('calcClassSwitch'),
   standaloneCalcBody: document.getElementById('standaloneCalcBody'),
   backBtn: document.getElementById('backBtn'),
   detailHeader: document.getElementById('detailHeader'),
@@ -91,7 +102,7 @@ function bindEvents() {
     if (aoe) openGuide(aoe);
   });
 
-  el.openCalcBtn.addEventListener('click', openStandaloneCalc);
+  el.openCalcBtn.addEventListener('click', () => openStandaloneCalc('Mago'));
   el.closeCalcBtn.addEventListener('click', closeToHome);
 
   document.querySelectorAll('.mini-map').forEach(btn => {
@@ -152,12 +163,22 @@ function openLightbox(src) {
   el.lightbox.classList.remove('hidden');
 }
 
-function openStandaloneCalc() {
+function openStandaloneCalc(selectedClass = 'Mago') {
   location.hash = 'calculadora';
   el.catalogView.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
-  renderTalentCalculator(el.standaloneCalcBody, ORDER_MAGO_AOE);
+
+  const classes = Object.keys(TREE_REGISTRY);
+  el.calcClassSwitch.innerHTML = classes.map(c =>
+    `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${c}</button>`
+  ).join('');
+  el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
+    btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls));
+  });
+
+  const entry = TREE_REGISTRY[selectedClass] || TREE_REGISTRY.Mago;
+  renderTalentCalculator(el.standaloneCalcBody, entry.tree, entry.presets[entry.defaultPreset]);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -303,9 +324,10 @@ function renderTabBody(guide) {
     el.detailBody.innerHTML = hf + rm + extra;
   } else if (tab === 'talentos') {
     el.detailBody.innerHTML = `<div id="guideCalcSlot"></div><div id="guideTalTable"></div>`;
-    if (guide.talentPreset) {
-      const order = guide.talentPreset === 'aoe' ? ORDER_MAGO_AOE : ORDER_MAGO_MISIONES;
-      renderTalentCalculator(document.getElementById('guideCalcSlot'), order);
+    const entry = guide.talentClass ? TREE_REGISTRY[guide.talentClass] : null;
+    if (entry) {
+      const order = entry.presets[guide.talentPreset] || entry.presets[entry.defaultPreset];
+      renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order);
     }
     if (guide.talents?.length) {
       document.getElementById('guideTalTable').innerHTML = `
