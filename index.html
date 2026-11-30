@@ -16,7 +16,10 @@
       <header class="hero">
         <div class="hero-top">
           <span class="tag">DaftPlay · WoW Forever · Parche 1.60.1</span>
-          <a class="yt-link" href="https://www.youtube.com/@daftplaygg" target="_blank" rel="noopener">YouTube @daftplaygg</a>
+          <div style="display:flex;gap:14px;align-items:center;">
+            <button id="openCalcBtn" class="link-btn" type="button">Calculadora de Talentos (Mago)</button>
+            <a class="yt-link" href="https://www.youtube.com/@daftplaygg" target="_blank" rel="noopener">YouTube @daftplaygg</a>
+          </div>
         </div>
         <h1>Guías Maestras<br>del <em>1 al 60</em> en Forever.</h1>
         <p class="lead">
@@ -45,8 +48,7 @@
             rotación adaptada a la Ventisca de Forever y 6 mapas de la Horda marcados por nivel.
           </p>
           <div class="featured-actions">
-            <button id="openAoeBtn" class="cta" type="button">Abrir guía y talentos</button>
-            <a class="cta ghost" href="https://drive.google.com/file/d/1jjtm_W4-2IyW1NVsF0c3ZLTMpbNqJt4y/view" target="_blank" rel="noopener">Descargar PDF</a>
+            <button id="openAoeBtn" class="cta" type="button">Abrir guía interactiva y talentos</button>
           </div>
         </div>
         <div class="featured-maps">
@@ -76,19 +78,33 @@
         <div id="videoGrid" class="video-grid"></div>
       </section>
 
-      <!-- Índice completo de PDFs -->
+      <!-- Índice completo de guías -->
       <section id="archiveSection">
-        <h2 class="sec-title">Todas las guías en PDF</h2>
-        <p class="sub">Archivo completo en Google Drive con enlaces permanentes (se actualizan sobre el mismo link).</p>
+        <h2 class="sec-title">Todas las guías disponibles</h2>
+        <p class="sub">Haz clic en cualquier clase para leer la guía completa dentro de la página.</p>
         <ul id="archiveList" class="archive-list"></ul>
       </section>
     </div>
+
+    <!-- Vista Calculadora Libre -->
+    <section id="calcView" class="hidden">
+      <div class="detail-top">
+        <button id="closeCalcBtn" class="cta ghost" type="button">← Todas las guías</button>
+      </div>
+      <article class="sheet">
+        <header class="sheet-head">
+          <div class="kind" style="color:#3FC7EB">Herramienta interactiva · WoW Forever 1.60.1</div>
+          <h2 style="color:#3FC7EB">Calculadora de Talentos — Mago (Ventana N)</h2>
+          <p>Arma y prueba tu propia build punto a punto con el árbol real del servidor. Clic izquierdo suma, clic derecho quita.</p>
+        </header>
+        <div class="sheet-body" id="standaloneCalcBody"></div>
+      </article>
+    </section>
 
     <!-- Vista Detalle de Guía -->
     <section id="detailView" class="hidden">
       <div class="detail-top">
         <button id="backBtn" class="cta ghost" type="button">← Todas las guías</button>
-        <a id="detailPdfBtn" class="cta" href="#" target="_blank" rel="noopener">Abrir PDF en Drive</a>
       </div>
 
       <article class="sheet">

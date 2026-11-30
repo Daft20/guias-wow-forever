@@ -332,3 +332,60 @@ img { max-width: 100%; display: block; }
 @media (max-width: 820px) {
   .featured, .video-grid, .archive-list, .maps-grid { grid-template-columns: 1fr; }
 }
+
+/* Calculadora de Talentos (Ventana N) */
+.calc-wrap { display: grid; gap: 16px; margin-top: 8px; }
+.calc-toolbar {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+  padding: 12px 14px; background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px;
+}
+.calc-summary { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 14px; }
+.calc-pts strong { color: var(--gold); font-size: 16px; }
+.calc-split { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+.calc-hint { color: var(--muted); font-size: 12px; }
+.calc-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.calc-level { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+.calc-level strong { color: var(--gold); min-width: 22px; }
+.calc-level input { accent-color: var(--gold); cursor: pointer; }
+.calc-btn { padding: 6px 12px !important; font-size: 12px !important; }
+
+.calc-trees { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.tal-tree { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #0e0e11; }
+.tal-tree-head {
+  display: flex; align-items: center; gap: 8px; padding: 9px 12px;
+  background: var(--surface-2); border-bottom: 1px solid var(--line); font-family: var(--font-display); font-size: 15px;
+}
+.tal-tree-head img { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--gold); }
+.tal-tree-head strong { margin-left: auto; color: var(--gold); }
+
+.tal-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 8px;
+  padding: 14px 12px; background-size: cover; background-position: center; justify-items: center;
+}
+.tal-empty { width: 46px; height: 46px; }
+.tal-node {
+  position: relative; width: 46px; height: 46px; padding: 0; border-radius: 6px;
+  border: 2px solid #444; background: #000; cursor: pointer; overflow: visible;
+}
+.tal-node img { width: 100%; height: 100%; border-radius: 4px; object-fit: cover; transition: filter 0.12s; }
+.tal-node.locked img { filter: grayscale(100%) brightness(0.42); }
+.tal-node.avail { border-color: #3da854; }
+.tal-node.active { border-color: #4ade80; box-shadow: 0 0 8px rgba(74, 222, 128, 0.35); }
+.tal-node.maxed { border-color: var(--gold); box-shadow: 0 0 10px rgba(226, 178, 74, 0.45); }
+.tal-rank {
+  position: absolute; right: -5px; bottom: -5px; background: #0b0b0d; color: #ddd;
+  border: 1px solid #444; border-radius: 4px; padding: 1px 4px;
+  font: 700 10px/1 'JetBrains Mono', monospace;
+}
+.tal-node.active .tal-rank { color: #4ade80; border-color: #4ade80; }
+.tal-node.maxed .tal-rank { color: var(--gold); border-color: var(--gold); }
+
+.calc-info {
+  padding: 10px 14px; background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: 8px; font-size: 13px; color: var(--muted); min-height: 42px;
+}
+.calc-info strong { color: var(--gold); }
+
+@media (max-width: 900px) {
+  .calc-trees { grid-template-columns: 1fr; }
+}

@@ -20,6 +20,7 @@ export const GUIDES = [
     updated: '29 nov 2026',
     driveId: '1jjtm_W4-2IyW1NVsF0c3ZLTMpbNqJt4y',
     youtubeId: null,
+    talentPreset: 'aoe',
     summary: 'Guía especializada para subir lo más rápido posible mediante pulls en área desde nivel 1/3: por qué empezar en Escarcha (y no Arcano), rotación en Forever y 6 mapas marcados.',
     hotfixes: [
       'Nova de Escarcha se rompe con Ventisca y en Forever Ventisca ralentiza menos: espera al último segundo de Nova para lanzarla.',
@@ -78,6 +79,20 @@ export const GUIDES = [
       { title: 'Marjal Revolcafango (Nv. 35–40)', src: 'assets/mapas/dustwallow_marcado.jpg' },
       { title: 'Tanaris y Zul\'Farrak (Nv. 40–50)', src: 'assets/mapas/tanaris_marcado.jpg' },
       { title: 'Tierras de la Peste del Oeste (Nv. 50–60)', src: 'assets/mapas/wpl_marcado.jpg' }
+    ],
+    gear: [
+      'Prioridad AoE: Intelecto (más maná = pulls más grandes) → Aguante (aguantar al juntar) → Espíritu → Poder con hechizos.',
+      'Piezas verdes «del Águila» (Intelecto + Aguante) en subasta o botín.',
+      'Varita mágica menor (nivel 5) y Varita mágica mayor (nivel 13) para subir del 5 al 13 sin gastar maná.'
+    ],
+    gold: [
+      'Compra siempre: Nova de Escarcha, Ventisca, Cono de frío, Fogonazo, Deflagración Arcana, Armadura de hielo, Barrera de hielo, Intelecto Arcano y Agua.',
+      'Descarga de Escarcha: solo hasta el 14–20 (en AoE puro usas rango 1 para pullear).',
+      'No compres después del 14: Bola de Fuego, Misiles Arcanos ni Custodias de daño.'
+    ],
+    professions: [
+      'Sastrería + Encantamiento (equipo azul de lanzador + varitas con la tela que cae en AoE) o Desuello + Herboristería (oro rápido para montura al 40).',
+      'Primeros auxilios obligatorio: Nova o Polimorfia y te vendas gratis.'
     ],
     macros: [
       { name: 'Bloqueo de hielo (entrar/salir)', code: '#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo' },
@@ -198,9 +213,21 @@ export const GUIDES = [
     updated: '21 nov 2026',
     driveId: '1ZBvfqwJjY0E8-Ptjdz6l4xb7VY6DvHLH',
     youtubeId: 'Y0apcjlyS-M',
+    talentPreset: 'misiones',
     summary: 'Guía maestra para la Alianza con Lanza de hielo (+300 % contra congelados), granjeo en área, talentos validados y rutas 1–60.',
     hotfixes: [
       'Nova de Escarcha se rompe con Ventisca (13 nov); Dedos de Escarcha y Escalofrío del invierno optimizados.'
+    ],
+    roadmap: [
+      'Nv 1–9 (Dun Morogh): Bola de Fuego → Descarga de Escarcha (4) + varita al 5.',
+      'Nv 10–19: Nova de Escarcha (10), Mordiescarcha 3/3 y Nova mejorada 2/2.',
+      'Nv 20: Lanza de hielo (+300 % contra congelados), Traslación, Evocación y Ventisca.',
+      'Nv 25–40: Trizar (25), Bloqueo de hielo (28), Dedos de Escarcha (30) y Barrera de hielo (40).'
+    ],
+    rotation: [
+      'Abre con Descarga de Escarcha desde lejos.',
+      'Si Mordiescarcha congela o salta Dedos de Escarcha (30): Lanza de hielo al instante.',
+      'Si llega a ti: Nova de Escarcha → paso atrás → Lanza de hielo → Descarga de Escarcha.'
     ]
   },
   {
@@ -232,7 +259,7 @@ export const GUIDES = [
     ]
   },
   // Resto de guías del Drive (PDFs disponibles, sin video todavía)
-  { id: 'trol-mago-misiones', title: 'Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)', clase: 'Mago', raza: 'Trol', faction: 'Horda', updated: '21 nov 2026', driveId: '1TR-gkij3KTQf1mM50TR8TPlUJaPPknCq', youtubeId: null, summary: 'Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha.' },
+  { id: 'trol-mago-misiones', title: 'Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)', clase: 'Mago', raza: 'Trol', faction: 'Horda', updated: '21 nov 2026', driveId: '1TR-gkij3KTQf1mM50TR8TPlUJaPPknCq', youtubeId: null, talentPreset: 'misiones', summary: 'Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha.' },
   { id: 'orco-chaman-mejora', title: 'Orco Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '17 nov 2026', driveId: '1KJlqldhaxLsk118xf2oEJMgHW-wXqu-6', youtubeId: null, summary: 'Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Viento Furioso.' },
   { id: 'cielonato-chaman-mejora', title: 'Cielonato Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Cielonato', faction: 'Alianza', updated: '17 nov 2026', driveId: '1GyXlXNkskQSKcu5ezUr9cIENr1Tl8muX', youtubeId: null, summary: 'Guía de Chamán Mejora para la nueva raza Cielonato en Forever.' },
   { id: 'orco-chaman-elem', title: 'Orco Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '15 nov 2026', driveId: '1JmaeqK6kZOhztGRmkfnbcKqilgNs0OZR', youtubeId: null, summary: 'Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos.' },

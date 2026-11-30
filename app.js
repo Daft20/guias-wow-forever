@@ -1,4 +1,6 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
+import { ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
+import { renderTalentCalculator } from './talent-calc.js';
 
 const state = {
   faction: 'all',
@@ -9,6 +11,7 @@ const state = {
 
 const el = {
   catalogView: document.getElementById('catalogView'),
+  calcView: document.getElementById('calcView'),
   detailView: document.getElementById('detailView'),
   featuredSection: document.getElementById('featuredSection'),
   videoGrid: document.getElementById('videoGrid'),
@@ -17,8 +20,10 @@ const el = {
   factionFilters: document.getElementById('factionFilters'),
   searchInput: document.getElementById('searchInput'),
   openAoeBtn: document.getElementById('openAoeBtn'),
+  openCalcBtn: document.getElementById('openCalcBtn'),
+  closeCalcBtn: document.getElementById('closeCalcBtn'),
+  standaloneCalcBody: document.getElementById('standaloneCalcBody'),
   backBtn: document.getElementById('backBtn'),
-  detailPdfBtn: document.getElementById('detailPdfBtn'),
   detailHeader: document.getElementById('detailHeader'),
   detailVideoWrap: document.getElementById('detailVideoWrap'),
   detailIframe: document.getElementById('detailIframe'),
@@ -34,7 +39,9 @@ function init() {
   bindEvents();
   renderCatalog();
 
-  if (location.hash.startsWith('#guia=')) {
+  if (location.hash === '#calculadora') {
+    openStandaloneCalc();
+  } else if (location.hash.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === location.hash.replace('#guia=', ''));
     if (found) openGuide(found);
   }
@@ -75,11 +82,14 @@ function bindEvents() {
     if (aoe) openGuide(aoe);
   });
 
+  el.openCalcBtn.addEventListener('click', openStandaloneCalc);
+  el.closeCalcBtn.addEventListener('click', closeToHome);
+
   document.querySelectorAll('.mini-map').forEach(btn => {
     btn.addEventListener('click', () => openLightbox(btn.dataset.src));
   });
 
-  el.backBtn.addEventListener('click', closeGuide);
+  el.backBtn.addEventListener('click', closeToHome);
   el.closeModal.addEventListener('click', () => el.lightbox.classList.add('hidden'));
   el.lightbox.addEventListener('click', e => {
     if (e.target === el.lightbox) el.lightbox.classList.add('hidden');
@@ -89,6 +99,23 @@ function bindEvents() {
 function openLightbox(src) {
   el.modalImg.src = src;
   el.lightbox.classList.remove('hidden');
+}
+
+function openStandaloneCalc() {
+  location.hash = 'calculadora';
+  el.catalogView.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.remove('hidden');
+  renderTalentCalculator(el.standaloneCalcBody, ORDER_MAGO_AOE);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function closeToHome() {
+  el.detailIframe.src = '';
+  history.replaceState(null, '', location.pathname);
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.catalogView.classList.remove('hidden');
 }
 
 function matches(g) {
@@ -122,8 +149,7 @@ function renderCatalog() {
           <h3>${g.title}</h3>
           <p>${g.summary}</p>
           <div class="work-links">
-            <button class="link-btn" data-open="${g.id}" type="button">Leer guía completa</button>
-            <a class="link-a" href="https://drive.google.com/file/d/${g.driveId}/view" target="_blank" rel="noopener">PDF Drive</a>
+            <button class="link-btn" data-open="${g.id}" type="button">Leer guía completa →</button>
           </div>
         </div>
       </article>
@@ -151,11 +177,10 @@ function renderCatalog() {
       <li class="archive-item">
         <div>
           <b style="color:${color}">${g.title}</b>
-          <span>${g.faction} · Rev. ${g.updated}${g.youtubeId ? ' · Incluye video' : ''}</span>
+          <span>${g.faction} · Rev. ${g.updated}${g.youtubeId ? ' · Incluye video' : ''}${g.talentPreset ? ' · Calculadora' : ''}</span>
         </div>
         <div class="archive-actions">
-          <button class="link-btn" data-open="${g.id}" type="button">Ver</button>
-          <a class="link-a" href="https://drive.google.com/file/d/${g.driveId}/view" target="_blank" rel="noopener">PDF</a>
+          <button class="link-btn" data-open="${g.id}" type="button">Abrir guía</button>
         </div>
       </li>
     `;
@@ -173,10 +198,10 @@ function openGuide(guide) {
   state.activeTab = 'resumen';
   location.hash = `guia=${guide.id}`;
   el.catalogView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
 
   const color = CLASS_COLORS[guide.clase] || '#e2b24a';
-  el.detailPdfBtn.href = `https://drive.google.com/file/d/${guide.driveId}/view`;
   el.detailHeader.innerHTML = `
     <div class="kind" style="color:${color}">${guide.faction} · ${guide.raza} ${guide.clase} · Rev. ${guide.updated}</div>
     <h2 style="color:${color}">${guide.title}</h2>
@@ -196,17 +221,11 @@ function openGuide(guide) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function closeGuide() {
-  el.detailIframe.src = '';
-  history.replaceState(null, '', location.pathname);
-  el.detailView.classList.add('hidden');
-  el.catalogView.classList.remove('hidden');
-}
-
 function renderTabs(guide) {
   const tabs = [{ id: 'resumen', label: 'Resumen y Hotfixes' }];
-  if (guide.talents?.length) tabs.push({ id: 'talentos', label: 'Talentos (10–60)' });
+  if (guide.talentPreset || guide.talents?.length) tabs.push({ id: 'talentos', label: 'Talentos (Ventana N)' });
   if (guide.rotation?.length || guide.spots?.length || guide.maps?.length) tabs.push({ id: 'rotacion', label: 'Rotación, Spots y Mapas' });
+  if (guide.gear?.length || guide.gold?.length || guide.professions?.length) tabs.push({ id: 'equipo', label: 'Equipo, Oro y Profesiones' });
   if (guide.macros?.length) tabs.push({ id: 'macros', label: 'Macros' });
 
   el.detailTabs.innerHTML = tabs.map(t =>
@@ -228,17 +247,24 @@ function renderTabBody(guide) {
     const hf = guide.hotfixes?.length
       ? `<h3>Ajustes recientes de WoW Forever</h3><ul>${guide.hotfixes.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
     const rm = guide.roadmap?.length
-      ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${x}</li>`).join('')}</ul>`
-      : `<p>La guía completa (talentos, rotaciones, equipo, ahorro de oro y profesiones) está disponible en el <strong>PDF oficial de Drive</strong>.</p>`;
-    el.detailBody.innerHTML = hf + rm;
+      ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    const extra = (!hf && !rm) ? `<p>${guide.summary}</p>` : '';
+    el.detailBody.innerHTML = hf + rm + extra;
   } else if (tab === 'talentos') {
-    el.detailBody.innerHTML = `
-      <h3>Árbol de talentos nivel por nivel</h3>
-      <table>
-        <thead><tr><th style="width:14%">Niveles</th><th style="width:34%">Talento</th><th>Por qué se elige</th></tr></thead>
-        <tbody>${guide.talents.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody>
-      </table>
-    `;
+    el.detailBody.innerHTML = `<div id="guideCalcSlot"></div><div id="guideTalTable"></div>`;
+    if (guide.talentPreset) {
+      const order = guide.talentPreset === 'aoe' ? ORDER_MAGO_AOE : ORDER_MAGO_MISIONES;
+      renderTalentCalculator(document.getElementById('guideCalcSlot'), order);
+    }
+    if (guide.talents?.length) {
+      document.getElementById('guideTalTable').innerHTML = `
+        <h3 style="margin-top:26px">Orden recomendado nivel por nivel</h3>
+        <table>
+          <thead><tr><th style="width:14%">Niveles</th><th style="width:34%">Talento</th><th>Por qué se elige</th></tr></thead>
+          <tbody>${guide.talents.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody>
+        </table>
+      `;
+    }
   } else if (tab === 'rotacion') {
     const rot = guide.rotation?.length ? `<h3>Rotación paso a paso</h3><ul>${guide.rotation.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
     const spots = guide.spots?.length
@@ -247,6 +273,11 @@ function renderTabBody(guide) {
       ? `<h3>Mapas marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div>` : '';
     el.detailBody.innerHTML = rot + spots + maps;
     el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+  } else if (tab === 'equipo') {
+    const g = guide.gear?.length ? `<h3>Equipo y estadísticas</h3><ul>${guide.gear.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    const o = guide.gold?.length ? `<h3>Ahorro de oro en el instructor</h3><ul>${guide.gold.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    const p = guide.professions?.length ? `<h3>Profesiones recomendadas</h3><ul>${guide.professions.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    el.detailBody.innerHTML = g + o + p;
   } else if (tab === 'macros') {
     el.detailBody.innerHTML = `
       <h3>Macros recomendadas</h3>

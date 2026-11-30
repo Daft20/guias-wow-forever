@@ -1,0 +1,205 @@
+import { MAGE_TREES } from './data/talents-mago.js';
+
+export function renderTalentCalculator(container, presetOrder = null) {
+  const MAX_POINTS = 51;
+  const trees = MAGE_TREES.arboles;
+  // state[treeIdx][`${row}-${col}`] = rank
+  let state = trees.map(() => ({}));
+  let targetLevel = 60;
+
+  function totalInTree(tIdx) {
+    return Object.values(state[tIdx]).reduce((a, b) => a + b, 0);
+  }
+  function totalPoints() {
+    return state.reduce((acc, _, i) => acc + totalInTree(i), 0);
+  }
+
+  function applyOrderUpTo(order, level) {
+    state = trees.map(() => ({}));
+    if (!order) return;
+    let budget = Math.max(0, Math.min(MAX_POINTS, level - 9));
+    for (const [tIdx, row, col, pts] of order) {
+      if (budget <= 0) break;
+      const take = Math.min(pts, budget);
+      const key = `${row}-${col}`;
+      state[tIdx][key] = (state[tIdx][key] || 0) + take;
+      budget -= take;
+    }
+  }
+
+  function canAdd(tIdx, talent) {
+    if (totalPoints() >= MAX_POINTS) return false;
+    const [row, col, max] = talent;
+    const cur = state[tIdx][`${row}-${col}`] || 0;
+    if (cur >= max) return false;
+    if (totalInTree(tIdx) < row * 5) return false;
+    const req = (trees[tIdx].reqs || []).find(r => r.row === row && r.col === col);
+    if (req) {
+      const reqTal = trees[tIdx].tal.find(t => t[0] === req.reqRow && t[1] === req.reqCol);
+      const reqCur = state[tIdx][`${req.reqRow}-${req.reqCol}`] || 0;
+      if (reqCur < reqTal[2]) return false;
+    }
+    return true;
+  }
+
+  function canRemove(tIdx, talent) {
+    const [row, col] = talent;
+    const key = `${row}-${col}`;
+    const cur = state[tIdx][key] || 0;
+    if (cur <= 0) return false;
+
+    // Simulate removal and verify all higher rows and dependent talents remain valid
+    state[tIdx][key] = cur - 1;
+    let valid = true;
+
+    // Check row requirements
+    const byRow = {};
+    for (const [r, c] of trees[tIdx].tal) {
+      const p = state[tIdx][`${r}-${c}`] || 0;
+      if (p > 0) byRow[r] = (byRow[r] || 0) + p;
+    }
+    let running = 0;
+    for (let r = 0; r <= 6; r++) {
+      if ((byRow[r] || 0) > 0 && running < r * 5) {
+        valid = false;
+        break;
+      }
+      running += byRow[r] || 0;
+    }
+
+    // Check arrow dependents
+    if (valid) {
+      for (const req of (trees[tIdx].reqs || [])) {
+        if (req.reqRow === row && req.reqCol === col) {
+          const depPts = state[tIdx][`${req.row}-${req.col}`] || 0;
+          if (depPts > 0) valid = false;
+        }
+      }
+    }
+
+    state[tIdx][key] = cur;
+    return valid;
+  }
+
+  if (presetOrder) applyOrderUpTo(presetOrder, 60);
+
+  function draw() {
+    const pts = totalPoints();
+    const counts = trees.map((_, i) => totalInTree(i));
+
+    container.innerHTML = `
+      <div class="calc-wrap">
+        <div class="calc-toolbar">
+          <div class="calc-summary">
+            <span class="calc-pts">Puntos: <strong>${pts}</strong> / ${MAX_POINTS}</span>
+            <span class="calc-split">(${counts.join(' / ')})</span>
+            <span class="calc-hint">Clic izq: +1 · Clic der: −1</span>
+          </div>
+          <div class="calc-actions">
+            ${presetOrder ? `
+              <label class="calc-level">
+                Nivel: <strong id="calcLvlVal">${targetLevel}</strong>
+                <input id="calcLvlSlider" type="range" min="10" max="60" value="${targetLevel}" />
+              </label>
+              <button class="cta ghost calc-btn" id="calcPresetBtn" type="button">Cargar build de la guía</button>
+            ` : ''}
+            <button class="cta ghost calc-btn" id="calcResetBtn" type="button">Reiniciar</button>
+          </div>
+        </div>
+
+        <div class="calc-trees">
+          ${trees.map((tree, tIdx) => {
+            const cells = [];
+            for (let r = 0; r < 7; r++) {
+              for (let c = 0; c < 4; c++) {
+                const tal = tree.tal.find(t => t[0] === r && t[1] === c);
+                if (!tal) {
+                  cells.push(`<div class="tal-empty"></div>`);
+                  continue;
+                }
+                const [, , max, name, icon, desc] = tal;
+                const cur = state[tIdx][`${r}-${c}`] || 0;
+                const avail = canAdd(tIdx, tal);
+                const maxed = cur >= max;
+                const cls = maxed ? 'maxed' : cur > 0 ? 'active' : avail ? 'avail' : 'locked';
+                cells.push(`
+                  <button class="tal-node ${cls}" type="button" data-t="${tIdx}" data-r="${r}" data-c="${c}" title="${name} (${cur}/${max}) — ${desc}">
+                    <img src="assets/talentos/${icon}.png" alt="${name}" loading="lazy" />
+                    <span class="tal-rank">${cur}/${max}</span>
+                  </button>
+                `);
+              }
+            }
+            return `
+              <div class="tal-tree">
+                <div class="tal-tree-head">
+                  <img src="${tree.icono}" alt="${tree.nombre}" />
+                  <span>${tree.nombre}</span>
+                  <strong>${counts[tIdx]}</strong>
+                </div>
+                <div class="tal-grid" style="background-image: linear-gradient(rgba(11,11,14,0.72), rgba(11,11,14,0.82)), url('${tree.fondo}')">
+                  ${cells.join('')}
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su efecto en WoW Forever.</div>
+      </div>
+    `;
+
+    container.querySelectorAll('.tal-node').forEach(btn => {
+      const tIdx = Number(btn.dataset.t);
+      const r = Number(btn.dataset.r);
+      const c = Number(btn.dataset.c);
+      const tal = trees[tIdx].tal.find(t => t[0] === r && t[1] === c);
+
+      btn.addEventListener('mouseenter', () => {
+        const cur = state[tIdx][`${r}-${c}`] || 0;
+        container.querySelector('#calcTooltip').innerHTML =
+          `<strong>${tal[3]}</strong> (${cur}/${tal[2]}): ${tal[5]}`;
+      });
+
+      btn.addEventListener('click', () => {
+        if (canAdd(tIdx, tal)) {
+          state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) + 1;
+          draw();
+        }
+      });
+
+      btn.addEventListener('contextmenu', e => {
+        e.preventDefault();
+        if (canRemove(tIdx, tal)) {
+          state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) - 1;
+          draw();
+        }
+      });
+    });
+
+    const resetBtn = container.querySelector('#calcResetBtn');
+    resetBtn.addEventListener('click', () => {
+      state = trees.map(() => ({}));
+      draw();
+    });
+
+    const presetBtn = container.querySelector('#calcPresetBtn');
+    if (presetBtn) {
+      presetBtn.addEventListener('click', () => {
+        targetLevel = 60;
+        applyOrderUpTo(presetOrder, 60);
+        draw();
+      });
+    }
+
+    const slider = container.querySelector('#calcLvlSlider');
+    if (slider) {
+      slider.addEventListener('input', e => {
+        targetLevel = Number(e.target.value);
+        applyOrderUpTo(presetOrder, targetLevel);
+        draw();
+      });
+    }
+  }
+
+  draw();
+}
