@@ -486,6 +486,7 @@ img { max-width: 100%; display: block; }
 .support-options { display: grid; gap: 10px; margin-top: 12px; }
 
 .lightbox { position: fixed; inset: 0; z-index: 70; background: rgba(5, 7, 11, 0.84); backdrop-filter: blur(14px); display: grid; place-items: center; padding: 24px; }
+#lightbox { z-index: 88; }
 .lightbox img { max-width: 95vw; max-height: 88vh; border-radius: 12px; border: 1px solid var(--gold); }
 .lightbox .close { position: fixed; top: 18px; right: 20px; background: var(--gold); color: var(--gold-fg); border: 0; border-radius: 999px; padding: 10px 16px; font-weight: 700; cursor: pointer; }
 
@@ -546,6 +547,11 @@ img { max-width: 100%; display: block; }
 .d-step-body p { margin: 0; font-size: 13px; color: var(--fg-soft); line-height: 1.45; }
 .dungeon-meta-box { display: grid; gap: 8px; padding: 12px 14px; background: rgba(230, 184, 76, 0.08); border: 1px solid rgba(230, 184, 76, 0.3); border-radius: 10px; font-size: 13px; color: var(--fg-soft); }
 .dungeon-meta-box strong { color: var(--gold-bright); }
+.dungeon-video-wrap { display: grid; gap: 10px; justify-items: center; margin: 4px 0 18px; }
+.video-frame.short { width: 100%; max-width: 280px; aspect-ratio: 9 / 16; border-radius: 14px; overflow: hidden; border: 1px solid rgba(230, 184, 76, 0.35); background: #000; }
+.dungeon-maps-head { margin: 16px 0 10px; font-size: 13px; font-weight: 700; color: var(--gold-bright); text-transform: uppercase; letter-spacing: .05em; }
+.dungeon-maps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+.dungeon-maps-grid .map-card img { max-width: 100%; max-height: 220px; width: 100%; object-fit: cover; border: 0; border-radius: 8px; }
 
 .spell-chip.has-tt, [data-tt-name] { cursor: help; }
 .spell-chip.has-tt:hover { border-color: rgba(230, 184, 76, 0.65); }
@@ -587,7 +593,7 @@ img { max-width: 100%; display: block; }
   .calc-trees { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  .featured-card, .video-grid, .library-grid, .maps-grid { grid-template-columns: 1fr; }
+  .featured-card, .video-grid, .library-grid, .maps-grid, .dungeon-maps-grid { grid-template-columns: 1fr; }
   .hero-inner { padding: 28px 22px; }
   .guide-content-card { padding: 20px 18px; }
 }

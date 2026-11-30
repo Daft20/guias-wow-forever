@@ -452,7 +452,8 @@ function renderDungeons() {
           <div class="lib-badges">
             <span>Nv. ${d.level}</span>
             ${d.isNew ? '<span class="badge-new">Nueva Forever</span>' : ''}
-            ${d.youtubeId ? '<span>▶ Video</span>' : ''}
+            ${d.maps?.length ? `<span>Mapas (${d.maps.length})</span>` : ''}
+            ${d.youtubeId ? `<span>▶ ${d.isShort ? 'Short' : 'Video'}</span>` : ''}
           </div>
         </div>
         <h3 class="lib-title">${d.title}</h3>
@@ -494,6 +495,9 @@ function renderDungeons() {
 }
 
 function openDungeonModal(d) {
+  const ytHref = d.youtubeId
+    ? (d.isShort ? `https://www.youtube.com/shorts/${d.youtubeId}` : `https://www.youtube.com/watch?v=${d.youtubeId}`)
+    : null;
   el.dungeonModalCard.innerHTML = `
     <div class="report-head">
       <div>
@@ -508,15 +512,24 @@ function openDungeonModal(d) {
     </div>
     <p class="report-sub">${d.summary}</p>
     ${d.youtubeId ? `
-      <div class="video-frame" style="margin-bottom:16px">
-        <iframe src="https://www.youtube.com/embed/${d.youtubeId}" title="${d.title}" frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <div class="dungeon-video-wrap">
+        <div class="video-frame ${d.isShort ? 'short' : ''}">
+          <iframe src="https://www.youtube.com/embed/${d.youtubeId}" title="${d.title}" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <a class="link-btn" href="${ytHref}" target="_blank" rel="noopener">Abrir ${d.isShort ? 'YouTube Short' : 'video'} en YouTube ↗</a>
       </div>
     ` : ''}
     <div class="dungeon-meta-box">
       <div><strong>Zona y entrada:</strong> ${d.zone}</div>
       <div><strong>Llave / Prerrequisito:</strong> ${d.prereq}</div>
     </div>
+    ${d.maps?.length ? `
+      <div class="dungeon-maps-head">Mapas y ubicaciones de referencia (toca para ampliar)</div>
+      <div class="dungeon-maps-grid">
+        ${d.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}
+      </div>
+    ` : ''}
     <div class="dungeon-steps">
       ${d.steps.map((s, idx) => `
         <div class="d-step">
@@ -534,6 +547,9 @@ function openDungeonModal(d) {
     </div>
   `;
   el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', () => el.dungeonModal.classList.add('hidden'));
+  el.dungeonModalCard.querySelectorAll('.map-card').forEach(c => {
+    c.addEventListener('click', () => openLightbox(c.dataset.src));
+  });
   el.dungeonModal.classList.remove('hidden');
 }
 
