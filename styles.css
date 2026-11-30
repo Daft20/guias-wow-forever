@@ -414,3 +414,40 @@ img { max-width: 100%; display: block; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* Binance QR Box */
+.binance-box {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding: 14px; margin: 10px 0 16px;
+  background: rgba(10, 11, 14, 0.85); border: 1px solid rgba(240, 185, 11, 0.45); border-radius: 12px;
+}
+.binance-qr { width: 132px; height: 132px; border-radius: 8px; background: #fff; padding: 4px; flex-shrink: 0; }
+.binance-info { display: grid; gap: 6px; justify-items: start; }
+.binance-label { font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; }
+.binance-id { font-family: 'JetBrains Mono', monospace; font-size: 22px; color: #f0b90b; letter-spacing: 0.04em; }
+
+/* Temática dinámica por clase al entrar en una guía */
+body[data-theme-class="Mago"] { --theme-accent: #3FC7EB; --theme-glow: rgba(63, 199, 235, 0.14); }
+body[data-theme-class="Guerrero"] { --theme-accent: #D49B6A; --theme-glow: rgba(196, 30, 58, 0.15); }
+body[data-theme-class="Cazador"] { --theme-accent: #AAD372; --theme-glow: rgba(170, 211, 114, 0.13); }
+body[data-theme-class="Paladín"] { --theme-accent: #F48CBA; --theme-glow: rgba(244, 140, 186, 0.14); }
+body[data-theme-class="Brujo"] { --theme-accent: #9B8CFF; --theme-glow: rgba(135, 136, 238, 0.16); }
+body[data-theme-class="Chamán"] { --theme-accent: #2E95FF; --theme-glow: rgba(0, 112, 221, 0.16); }
+body[data-theme-class="Druida"] { --theme-accent: #FF8A2B; --theme-glow: rgba(255, 124, 10, 0.15); }
+body[data-theme-class="Sacerdote"] { --theme-accent: #C7A6FF; --theme-glow: rgba(181, 137, 255, 0.15); }
+body[data-theme-class="Pícaro"] { --theme-accent: #FFF468; --theme-glow: rgba(255, 244, 104, 0.13); }
+
+body[data-theme-class] .ambient {
+  background:
+    radial-gradient(65% 45% at 50% 0%, var(--theme-glow), transparent 70%),
+    radial-gradient(40% 35% at 85% 90%, var(--theme-glow), transparent 70%);
+}
+body[data-theme-class] .sheet { border-color: color-mix(in srgb, var(--theme-accent) 45%, transparent); }
+body[data-theme-class] .tab-btn.active { color: var(--theme-accent); border-bottom-color: var(--theme-accent); }
+body[data-theme-class] .sheet-body h3 { color: var(--theme-accent); }
+body[data-theme-class] .sheet-body th {
+  color: var(--theme-accent);
+  background: color-mix(in srgb, var(--theme-accent) 12%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--theme-accent) 45%, transparent);
+}
+body[data-theme-class] .toc-pill:hover { color: var(--theme-accent); border-color: var(--theme-accent); }

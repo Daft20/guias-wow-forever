@@ -57,7 +57,8 @@ const el = {
   bannerSupportBtn: document.getElementById('bannerSupportBtn'),
   footerSupportBtn: document.getElementById('footerSupportBtn'),
   supportModal: document.getElementById('supportModal'),
-  closeSupportBtn: document.getElementById('closeSupportBtn')
+  closeSupportBtn: document.getElementById('closeSupportBtn'),
+  copyBinanceBtn: document.getElementById('copyBinanceBtn')
 };
 
 function init() {
@@ -119,6 +120,11 @@ function bindEvents() {
   el.closeSupportBtn.addEventListener('click', () => el.supportModal.classList.add('hidden'));
   el.supportModal.addEventListener('click', e => {
     if (e.target === el.supportModal) el.supportModal.classList.add('hidden');
+  });
+  el.copyBinanceBtn.addEventListener('click', () => {
+    navigator.clipboard.writeText('25299180');
+    el.copyBinanceBtn.textContent = '¡ID copiado!';
+    setTimeout(() => (el.copyBinanceBtn.textContent = 'Copiar ID'), 1600);
   });
 
   document.querySelectorAll('.mini-map').forEach(btn => {
@@ -199,6 +205,7 @@ function openStandaloneCalc(selectedClass = 'Mago') {
 }
 
 function closeToHome() {
+  delete document.body.dataset.themeClass;
   el.detailIframe.src = '';
   history.replaceState(null, '', location.pathname);
   el.detailView.classList.add('hidden');
@@ -283,6 +290,7 @@ function renderCatalog() {
 }
 
 function openGuide(guide) {
+  document.body.dataset.themeClass = guide.clase;
   state.activeTab = 'completa';
   location.hash = `guia=${guide.id}`;
   el.catalogView.classList.add('hidden');
