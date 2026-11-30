@@ -1,38 +1,62 @@
 [
   {
-    "title": "Presentación y aviso",
+    "title": "Presentación",
     "blocks": [
       {
         "type": "line",
-        "text": "Sacerdote Sombras (1–60)"
+        "plain": "Sacerdote Sombras (1–60)",
+        "rich": "Sacerdote Sombras (1–60)",
+        "bold": false,
+        "sz": 15.75
       },
       {
         "type": "line",
-        "text": "Sacerdote de Sombras para subir del 1 al 60 en Forever: build con Transfusión de espíritu y Forma de las Sombras, la mejor raza (No-muerto) y lo"
+        "plain": "Sacerdote de Sombras para subir del 1 al 60 en Forever: build con Transfusión de espíritu y Forma de las Sombras, la mejor raza (No-muerto) y lo",
+        "rich": "Sacerdote de Sombras para subir del 1 al 60 en Forever: build con Transfusión de espíritu y Forma de las Sombras, la mejor raza ( No - muerto ) y lo",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "que cambió con los hotfixes hasta el 14 de noviembre de 2026."
+        "plain": "que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
+        "rich": "que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026."
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre."
+        "plain": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
+        "rich": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta"
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> base de datos del servidor o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);"
+        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
+        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español ( Wowhead );",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "al final hay una tabla con los nombres que puedes ver distintos."
+        "plain": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -42,155 +66,140 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "FormadelasSombrasyanoserompeallanzar Custodiademiedo .",
-            "Blizzard 9",
-            "PuedesponerCustodiademiedosin"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Forma de las Sombras ya no se rompe al lanzar <img class=\"inline-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\"> Custodia de miedo. <img class=\"inline-ic\" src=\"assets/pdf-icons/3f6c52512aee.jpeg\" alt=\"\" loading=\"lazy\"> Infusión de poder ya se mantiene en los aliados.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Puedes poner Custodia de miedo sin salir de la forma."
           ],
           [
-            "Infusióndepoderyasemantieneenlosaliados .",
-            "nov",
-            "salirdelaforma ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1ed6809b2fb0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"> Destello desconcertante (Gnomo) y el talento Sagrado <img class=\"inline-ic\" src=\"assets/pdf-icons/1ed6809b2fb0.jpeg\" alt=\"\" loading=\"lazy\"> Enfoque crepuscular ya funcionan en Forma de las Sombras.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "No afecta al No-muerto ni a esta build; útil si juegas Gnomo en la Alianza."
           ],
           [
-            "Destellodesconcertante(Gnomo)yeltalentoSagrado Enfoque",
-            "Blizzard 11",
-            "No afecta al No-muerto ni a esta"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c8336e2ff380.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El encantamiento Revelation ⚠ ya no se activa con las curas de <img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Unirse a vampírica. <img class=\"inline-ic\" src=\"assets/pdf-icons/c8336e2ff380.jpeg\" alt=\"\" loading=\"lazy\"> Nova Sagrada se desaprende bien al quitar el talento.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Nada que hacer."
           ],
           [
-            "crepuscularyafuncionanenFormadelasSombras .",
-            "nov",
-            "build;útilsijuegasGnomoenla"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sparklance Wand ⚠ ahora hace daño Arcano (antes Naturaleza).",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Varita más útil contra enemigos que resisten Naturaleza."
           ],
           [
-            "",
-            "",
-            "Alianza ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/52f8e97343c6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mazmorras: +50 % de experiencia por enemigo (9 nov). Casi todas las misiones de nivel 48 o más ahora también dan oro (10 nov). Las monturas de los vendedores raciales se ligan al recogerlas (10 nov).",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Entrega tus misiones al momento: ya no vale la pena guardarlas. Las mazmorras rinden más que en el lanzamiento."
           ],
           [
-            "ElencantamientoRevelation⚠yanoseactivaconlascurasde Unirsea",
-            "Blizzard",
-            "Nadaquehacer ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05e5cca09c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sastrería: las bolsas de lana, seda y tejido mágico piden 1 rollo más y tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de seda verde y negra: 12; Bolsa de tejido mágico rojo: 14).",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Las bolsas valen más: cómpralas o pídelas a un sastre."
           ],
           [
-            "vampírica NovaSagradasedesaprendebienalquitareltalento . .",
-            "10nov",
-            ""
-          ],
-          [
-            "SparklanceWand⚠ahorahacedañoArcano(antesNaturaleza) .",
-            "Blizzard",
-            "Varitamásútilcontraenemigosque"
-          ],
-          [
-            "",
-            "10nov",
-            "resistenNaturaleza ."
-          ],
-          [
-            "Mazmorras:+50%deexperienciaporenemigo(9nov) Casitodaslas .",
-            "Blizzard 9",
-            "Entregatusmisionesalmomento:ya"
-          ],
-          [
-            "misionesdenivel48omásahoratambiéndanoro(10nov) Lasmonturasde .",
-            "y10nov",
-            "novalelapenaguardarlas Las ."
-          ],
-          [
-            "losvendedoresracialesseliganalrecogerlas(10nov) .",
-            "",
-            "mazmorrasrindenmásqueenel"
-          ],
-          [
-            "",
-            "",
-            "lanzamiento ."
-          ],
-          [
-            "Sastrería:lasbolsasdelana sedaytejidomágicopiden1rollomásytienen ,",
-            "Blizzard 11",
-            "Lasbolsasvalenmás:cómpralaso"
-          ],
-          [
-            "máscasillas(Bolsadelanarojayverde:10;Mochiladesedaverdeynegra: 12;Bolsadetejidomágicorojo:14) .",
-            "nov",
-            "pídelasaunsastre ."
-          ],
-          [
-            "Granadasdehierro:elvendedorlaspagaa1plata25cobres(antes5",
-            "Blizzard",
-            "Nofabriquesesaspiezaspara"
-          ],
-          [
-            "platas) EncantarbotasybrazalesconEspírituinferiorahoradaEspíritude .",
-            "10nov",
-            "venderlasalvendedor Lasgranadas ."
-          ],
-          [
-            "verdad(antesdabaresistencia) Losvendedorespaganmenosporalgunas .",
-            "",
-            "seusan nosevenden , ."
-          ],
-          [
-            "armadurasligadasdePeletería SastreríayHerrería , .",
-            "",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/604ff0866439.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Granadas de hierro: el vendedor las paga a 1 plata 25 cobres (antes 5 platas). Encantar botas y brazales con Espíritu inferior ahora da Espíritu de verdad (antes daba resistencia). Los vendedores pagan menos por algunas armaduras ligadas de Peletería, Sastrería y Herrería.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "No fabriques esas piezas para venderlas al vendedor. Las granadas se usan, no se venden."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "Análisis: cómo se sube un Sacerdote ahora. Los hotfixes solo arreglaron fallos de Sombras, así que el análisis se basa en cómo funciona"
+        "plain": "Análisis: cómo se sube un Sacerdote ahora. Los hotfixes solo arreglaron fallos de Sombras, así que el análisis se basa en cómo funciona",
+        "rich": "Análisis: cómo se sube un Sacerdote ahora. Los hotfixes solo arreglaron fallos de Sombras, así que el análisis se basa en cómo funciona",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Forever desde su lanzamiento Comunidad :"
+        "plain": "Forever desde su lanzamiento Comunidad :",
+        "rich": "Forever desde su lanzamiento <span class=\"badge-src c\">Comunidad</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sombras es la especialización para subir: Dolor, Explosión mental y Despelleje mental matan rápido, y"
+        "plain": "Sombras es la especialización para subir: Dolor, Explosión mental y Despelleje mental matan rápido, y",
+        "rich": "Sombras es la especialización para subir: Dolor, Explosión mental y Despelleje mental matan rápido, y <img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Transfusión de espíritu te"
+        "plain": "Transfusión de espíritu te",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\"> Transfusión de espíritu te",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "recupera maná tras cada muerte."
+        "plain": "recupera maná tras cada muerte.",
+        "rich": "recupera maná tras cada muerte.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Forma de las Sombras está en la fila 7 (necesitas 30 puntos en Sombras). Conquest Capped la pone al 40; en esta build llega al 42 porque"
+        "plain": "Forma de las Sombras está en la fila 7 (necesitas 30 puntos en Sombras). Conquest Capped la pone al 40; en esta build llega al 42 porque",
+        "rich": "Forma de las Sombras está en la fila 7 ( necesitas 30 puntos en Sombras ). Conquest Capped la pone al 40; en esta build llega al 42 porque",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "metemos antes Especialización en varitas (ver variantes)."
+        "plain": "metemos antes Especialización en varitas (ver variantes).",
+        "rich": "metemos antes Especialización en varitas ( ver variantes ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Las varitas cambiaron: no suben con el poder con hechizos y piden 0,5 s quieto. Siguen siendo tu remate barato, pero ya no tu daño"
+        "plain": "Las varitas cambiaron: no suben con el poder con hechizos y piden 0,5 s quieto. Siguen siendo tu remate barato, pero ya no tu daño",
+        "rich": "Las varitas cambiaron: no suben con el poder con hechizos y piden 0,5 s quieto. Siguen siendo tu remate barato, pero ya no tu daño",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "principal."
+        "plain": "principal.",
+        "rich": "principal.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de las Sombras: muerte (32) es un remate fuerte, pero si no mata te devuelve daño ⚠ (ver catálogo)."
+        "plain": "Palabra de las Sombras: muerte (32) es un remate fuerte, pero si no mata te devuelve daño ⚠ (ver catálogo).",
+        "rich": "Palabra de las Sombras: muerte (32) es un remate fuerte, pero si no mata te devuelve daño ⚠ ( ver catálogo ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Penitencia es un talento de Disciplina al 30 y Palabra de poder mejorada: escudo está en la fila 3: opciones para un Sacerdote que quiera"
+        "plain": "Penitencia es un talento de Disciplina al 30 y Palabra de poder mejorada: escudo está en la fila 3: opciones para un Sacerdote que quiera",
+        "rich": "Penitencia es un talento de Disciplina al 30 y Palabra de poder mejorada: escudo está en la fila 3: opciones para un Sacerdote que quiera",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "curar en mazmorras."
+        "plain": "curar en mazmorras.",
+        "rich": "curar en mazmorras.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -200,72 +209,38 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Legado\"TheQuickandtheDead\"(nombreeninglés⚠)yareducebienel",
-            "Blizzard 13",
-            "SitienesesebeneficiodeLegado ,"
-          ],
-          [
-            "costodemanáde Espíritudivino .",
-            "nov",
-            "Espíritudivinotecuestamenosmaná ."
-          ],
-          [
-            "Mazmorras:losenemigosdeunamazmorranodanexperienciaanadiedel",
-            "Blizzard 13",
-            "Subemazmorrascongentedenivel"
-          ],
-          [
-            "gruposisontrivialesparaalgunodesusmiembros El14denoviembre .",
-            "y14nov",
-            "parecido Unamigomuyporencimadel ."
-          ],
-          [
-            "Blizzardlosuavizó:soloseanulacuandoeljugadordemásnivelestámásde",
-            "",
-            "grupoyanoteregalaniveles ."
-          ],
-          [
-            "12nivelesporencimadelenemigo .",
-            "",
-            ""
-          ],
-          [
-            "Aturdimientos:secorrigióquelosjugadoresnotuvieranrendimientos",
-            "Blizzard 13",
-            "Dosaturdimientosseguidossobreel"
-          ],
-          [
-            "decrecientescontralosaturdimientosdelascriaturas nialaturdirlasellos , .",
-            "nov",
-            "mismoobjetivoduranmenos;no"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/402e4a8281db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Legado &quot;The Quick and the Dead&quot; (nombre en inglés ⚠) ya reduce bien el costo de maná de <img class=\"inline-ic\" src=\"assets/pdf-icons/402e4a8281db.jpeg\" alt=\"\" loading=\"lazy\"> Espíritu divino.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Si tienes ese beneficio de Legado, Espíritu divino te cuesta menos maná."
           ],
           [
             "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
             "",
-            "cuentesconencadenarlos ."
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
           ],
           [
-            "Objetoscorregidos:elAnillodelCanalizador(Channeler'sRing)dapodercon",
-            "Blizzard 13",
-            "PuedescambiarlaBandabenditadeluz"
-          ],
-          [
-            "hechizosenvezdeespíritu ylaBandabenditadeluz(BlessedBandofLight) ,",
-            "nov",
-            "porunAnillodelCanalizadorconPix"
-          ],
-          [
-            "pierdesugolpe Nombresdeobjetoseninglés⚠ . .",
             "",
-            "Xizzix;elcambionosepuededeshacer ."
+            "Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -274,111 +249,192 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Curación inferior y"
+        "plain": "Curación inferior y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5960ca4c5289.jpeg\" alt=\"\" loading=\"lazy\"> Curación inferior y <img class=\"inline-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de poder: entereza desde el 1. Al 4,"
+        "plain": "Palabra de poder: entereza desde el 1. Al 4,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de poder: entereza desde el 1. Al 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 1–9 (Claros de Tirisfal):"
+        "plain": "Nivel 1–9 (Claros de Tirisfal):",
+        "rich": "Nivel 1–9 ( Claros de Tirisfal ): <img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Acometida,"
+        "plain": "Acometida,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Acometida, <img class=\"inline-ic\" src=\"assets/pdf-icons/5960ca4c5289.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de las"
+        "plain": "Palabra de las",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sombras: Dolor; al 6,"
+        "plain": "Sombras: Dolor; al 6,",
+        "rich": "Sombras: Dolor; al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de poder: escudo; al 8,"
+        "plain": "Palabra de poder: escudo; al 8,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de poder: escudo; al 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Renovar y"
+        "plain": "Renovar y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\"> Renovar y <img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desvanecer. Consigue una varita lo antes posible."
+        "plain": "Desvanecer. Consigue una varita lo antes posible.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\"> Desvanecer. Consigue una varita lo antes posible.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión mental y"
+        "plain": "Explosión mental y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Explosión mental y <img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Toque de debilidad al 10,"
+        "plain": "Toque de debilidad al 10,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Toque de debilidad al 10, <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Fuego interno al 12,"
+        "plain": "Fuego interno al 12,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Fuego interno al 12, <img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Alarido psíquico al 14. Talentos: Transfusión de"
+        "plain": "Alarido psíquico al 14. Talentos: Transfusión de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"> Alarido psíquico al 14. Talentos: Transfusión de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 10–19:"
+        "plain": "Nivel 10–19:",
+        "rich": "Nivel 10–19: <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "espíritu."
+        "plain": "espíritu.",
+        "rich": "espíritu.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Destello curativo y"
+        "plain": "Destello curativo y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\"> Destello curativo y <img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20:"
+        "plain": "Nivel 20:",
+        "rich": "Nivel 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Despelleje mental,"
+        "plain": "Despelleje mental,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\"> Despelleje mental, <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Peste devoradora,"
+        "plain": "Peste devoradora,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Peste devoradora, <img class=\"inline-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sacrificio oscuro."
+        "plain": "Sacrificio oscuro.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Sacrificio oscuro.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20–30: Tortura mental mejorada y Tejido de las Sombras."
+        "plain": "Nivel 20–30: Tortura mental mejorada y Tejido de las Sombras.",
+        "rich": "Nivel 20–30: Tortura mental mejorada y Tejido de las Sombras. <img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Unirse a vampírica al 30."
+        "plain": "Unirse a vampírica al 30.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Unirse a vampírica al 30.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de las Sombras: muerte al 32,"
+        "plain": "Palabra de las Sombras: muerte al 32,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las Sombras: muerte al 32, <img class=\"inline-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Silencio al 36."
+        "plain": "Silencio al 36.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\"> Silencio al 36. <img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Forma de las Sombras al 42."
+        "plain": "Forma de las Sombras al 42.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Forma de las Sombras al 42.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 30–42:"
+        "plain": "Nivel 30–42:",
+        "rich": "Nivel 30–42: <img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 43–60: Inspiración macabra, Muerte prematura y Contagio devorador. Misiones del 48 en adelante: ahora dan oro (10 nov)."
+        "plain": "Nivel 43–60: Inspiración macabra, Muerte prematura y Contagio devorador. Misiones del 48 en adelante: ahora dan oro (10 nov).",
+        "rich": "Nivel 43–60: Inspiración macabra, Muerte prematura y Contagio devorador. Misiones del 48 en adelante: ahora dan oro (10 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -387,59 +443,101 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Peste devoradora la tienen todos los Sacerdotes desde el 20; el talento"
+        "plain": "Peste devoradora la tienen todos los Sacerdotes desde el 20; el talento",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Peste devoradora la tienen todos los Sacerdotes desde el 20; el talento <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Contagio devorador la abarata y la contagia. Comunidad (base"
+        "plain": "Contagio devorador la abarata y la contagia. Comunidad (base",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Contagio devorador la abarata y la contagia. <span class=\"badge-src c\">Comunidad</span> ( base",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "de datos y simulador)"
+        "plain": "de datos y simulador)",
+        "rich": "de datos y simulador )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Hechizos raciales por raza: No-muerto, Toque de debilidad y Sacrificio oscuro; Trol, Maleficio de debilidad y Guardia de las Sombras; Elfo de la"
+        "plain": "Hechizos raciales por raza: No-muerto, Toque de debilidad y Sacrificio oscuro; Trol, Maleficio de debilidad y Guardia de las Sombras; Elfo de la",
+        "rich": "Hechizos raciales por raza: No - muerto, Toque de debilidad y Sacrificio oscuro; Trol, Maleficio de debilidad y Guardia de las Sombras; Elfo de la",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "noche, Fragmentos estelares y Gracia de Elune; Enano, Castigar y Rezo desesperado; Gnomo, Destello desconcertante. Comunidad (simulador)"
+        "plain": "noche, Fragmentos estelares y Gracia de Elune; Enano, Castigar y Rezo desesperado; Gnomo, Destello desconcertante. Comunidad (simulador)",
+        "rich": "noche, Fragmentos estelares y Gracia de Elune; Enano, Castigar y Rezo desesperado; Gnomo, Destello desconcertante. <span class=\"badge-src c\">Comunidad</span> ( simulador )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Penitencia, Égida divina, Esperanza renovada y Disciplinas gemelas (Disciplina);"
+        "plain": "Penitencia, Égida divina, Esperanza renovada y Disciplinas gemelas (Disciplina);",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\"> Penitencia, Égida divina, Esperanza renovada y Disciplinas gemelas ( Disciplina ); <img class=\"inline-ic\" src=\"assets/pdf-icons/5bed2f347ebb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talentos nuevos:"
+        "plain": "Talentos nuevos:",
+        "rich": "Talentos nuevos: <img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Inspiración macabra,"
+        "plain": "Inspiración macabra,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5bed2f347ebb.jpeg\" alt=\"\" loading=\"lazy\"> Inspiración macabra, <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Contagio"
+        "plain": "Contagio",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Contagio",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "devorador y"
+        "plain": "devorador y",
+        "rich": "devorador y <img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Muerte prematura (Sombras); Rezo de alivio y Letanía de la Luz (Sagrado)."
+        "plain": "Muerte prematura (Sombras); Rezo de alivio y Letanía de la Luz (Sagrado).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Muerte prematura ( Sombras ); Rezo de alivio y Letanía de la Luz ( Sagrado ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de poder mejorada: escudo bajó a la fila 3. Comunidad"
+        "plain": "Palabra de poder mejorada: escudo bajó a la fila 3. Comunidad",
+        "rich": "Palabra de poder mejorada: escudo bajó a la fila 3. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Varitas: no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. Comunidad"
+        "plain": "Varitas: no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. Comunidad",
+        "rich": "Varitas: no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad"
+        "plain": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad",
+        "rich": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -449,67 +547,44 @@
       {
         "type": "table",
         "headers": [
-          "Poderracial",
+          "Icono",
+          "Poder racial",
           "Tipo",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
-            "Toquedelatumba",
-            "Pasiva·15s",
-            "Tushechizosyataquestienenun30%deprobabilidaddedrenarvidadelobjetivo ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Toque de la tumba",
+            "Pasiva · 15 s",
+            "Tus hechizos y ataques tienen un 30 % de probabilidad de drenar vida del objetivo, hasta un 5 % de tu vida máxima (como mucho cada 15 s). <span class=\"badge-src c\">Comunidad</span> (base de datos)"
           ],
           [
-            "",
-            "",
-            "hastaun5%detuvidamáxima(comomuchocada15s) Comunidad (basede ."
-          ],
-          [
-            "",
-            "",
-            "datos)"
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
             "Canibalizar",
-            "Activa·2min·",
-            "7%deviday7%demanácada2sdurante10sjuntoauncadáverhumanoideo"
+            "Activa · 2 min · 10 s",
+            "7 % de vida y 7 % de maná cada 2 s durante 10 s junto a un cadáver humanoide o no-muerto (5 m); moverte lo cancela. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "",
-            "10s",
-            "no-muerto (5 m); moverte lo cancela Comunidad ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Voluntad de los Renegados",
+            "Activa · 2 min",
+            "Quita al instante embelesamiento, miedo y sueño. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "Voluntaddelos",
-            "Activa·2min",
-            "Quitaalinstanteembelesamiento miedoysueño Comunidad , ."
-          ],
-          [
-            "Renegados",
-            "",
-            ""
-          ],
-          [
-            "Respiración",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/96a693f89f2e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Respiración subacuática",
             "Pasiva",
-            "+300%detiempodealientobajoelagua ."
+            "+300 % de tiempo de aliento bajo el agua."
           ],
           [
-            "subacuática",
-            "",
-            ""
-          ],
-          [
-            "Toquededebilidady",
-            "Hechizosde",
-            "Solo los aprende el Sacerdote No-muerto (ver catálogo) Comunidad ."
-          ],
-          [
-            "Sacrificiooscuro",
-            "Sacerdote",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Toque de debilidad y Sacrificio oscuro",
+            "Hechizos de Sacerdote",
+            "Solo los aprende el Sacerdote No-muerto (ver catálogo). <span class=\"badge-src c\">Comunidad</span>"
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -519,61 +594,39 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Raza",
-          "Racialesútiles",
-          "Quéteaporta"
+          "Raciales útiles",
+          "Qué te aporta"
         ],
         "rows": [
           [
-            "No-muerto",
-            "Canibalizar Toquedelatumba Voluntadde , ,",
-            "LamejorrazadeSacerdoteenlaslistasdelacomunidad"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "No-muerto (recomendado)",
+            "Canibalizar, Toque de la tumba, Voluntad de los Renegados, Toque de debilidad y Sacrificio oscuro.",
+            "La mejor raza de Sacerdote en las listas de la comunidad (JcE y JcJ). Para subir: maná extra con Sacrificio oscuro y Canibalizar, y Voluntad contra miedos. <span class=\"badge-src c\">Comunidad</span> (RankedBoost)"
           ],
           [
-            "(recomendado)",
-            "losRenegados Toquededebilidady ,",
-            "(JcEyJcJ) Parasubir:manáextraconSacrificiooscuroy ."
-          ],
-          [
-            "",
-            "Sacrificiooscuro .",
-            "Canibalizar yVoluntadcontramiedos Comunidad , ."
-          ],
-          [
-            "",
-            "",
-            "(RankedBoost)"
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Trol",
-            "Iracundia(+10%develocidadde",
-            "LaguíadesubidadeConquestCappedprefiereTrolpara"
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\"> Iracundia (+10 % de velocidad de lanzamiento 15 s), <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Guardia de las Sombras y <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\"> Maleficio de debilidad.",
+            "La guía de subida de Conquest Capped prefiere Trol para subir y No-muerto para JcJ. Opción igual de buena."
           ],
           [
-            "",
-            "lanzamiento15s) Guardiadelas , Sombrasy Maleficiodedebilidad .",
-            "subir y No-muerto para JcJ Opción igual de buena . ."
-          ],
-          [
-            "Gnomo/Humano",
-            "Gnomo: Destellodesconcertante(desde",
-            "LasmejoresdelaAlianza Mismabuild . ."
-          ],
-          [
-            "(Alianza)",
-            "el11novfuncionaenFormadelasSombras) .",
-            ""
-          ],
-          [
-            "",
-            "Humano:Elespírituhumano .",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gnomo / Humano (Alianza)",
+            "Gnomo: <img class=\"inline-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"> Destello desconcertante (desde el 11 nov funciona en Forma de las Sombras). Humano: El espíritu humano.",
+            "Las mejores de la Alianza. Misma build."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Comunidad"
+        "plain": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Comunidad",
+        "rich": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -583,137 +636,86 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Hechizo",
-          "Nivelesderango",
-          "CómofuncionaenForever"
+          "Niveles de rango",
+          "Cómo funciona en Forever"
         ],
         "rows": [
           [
-            "PalabradelasSombras:",
-            "4 10 18 26 34 42 50 , , , , , , ,",
-            "Tuprimerhechizoencadaenemigo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Palabra de las Sombras: Dolor",
+            "4, 10, 18, 26, 34, 42, 50, 58",
+            "Tu primer hechizo en cada enemigo."
           ],
           [
-            "Dolor",
-            "58",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Palabra de poder: escudo",
+            "6, 12, 18, 24, 30, 36, 42, 48, 54, 60",
+            "Absorbe daño y evita que te interrumpan. Alma debilitada 15 s. 4 s de reutilización."
           ],
           [
-            "Palabradepoder:",
-            "6 12 18 24 30 36 42 , , , , , , ,",
-            "Absorbedañoyevitaqueteinterrumpan Almadebilitada15s 4sde . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Explosión mental",
+            "10, 16, 22, 28, 34, 40, 46, 52, 58",
+            "Golpe fuerte con 8 s de reutilización. Genera mucha amenaza."
           ],
           [
-            "escudo",
-            "48 54 60 , ,",
-            "reutilización ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Despelleje mental (talento)",
+            "20 (talento), 28, 36, 44, 52, 60",
+            "Canalización que ralentiza un 50 %."
           ],
           [
-            "Explosiónmental",
-            "10 16 22 28 34 40 46 , , , , , , ,",
-            "Golpefuertecon8sdereutilización Generamuchaamenaza . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Peste devoradora",
+            "20, 28, 36, 44, 52, 60",
+            "En Forever la tienen todos los Sacerdotes (no solo No-muertos): 24 s de daño que te cura."
           ],
           [
-            "",
-            "52 58 ,",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Palabra de las Sombras: muerte",
+            "32, 40, 48, 56",
+            "Remate instantáneo, 18 s de reutilización. Si no mata, recibes daño de rebote: la base de datos dice 30 % de tu vida máxima; Conquest Capped dice 10 % ⚠. Úsala solo para rematar."
           ],
           [
-            "Despellejemental",
-            "20(talento) 28 36 44 , , , ,",
-            "Canalizaciónqueralentizaun50% ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Penitencia (talento de Disciplina)",
+            "30 (talento), 40, 50, 60",
+            "Daño o curación en 2 s. No entra en esta build."
           ],
           [
-            "(talento)",
-            "52 60 ,",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Renovar (8…) y Destello curativo (20…)",
+            "Renovar: 8, 14, 20…, 60 · Destello: 20, 26…, 56",
+            "Curas entre peleas (fuera de Forma de las Sombras)."
           ],
           [
-            "Pestedevoradora",
-            "20 28 36 44 52 60 , , , , ,",
-            "En Forever la tienen todos los Sacerdotes (no solo No-muertos): 24 s de"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuego interno (12…) y Palabra de poder: entereza (1…)",
+            "Fuego interno: 12, 20, 30, 40, 50, 60 · Entereza: 1, 12, 24, 36, 48, 60",
+            "Siempre puestos."
           ],
           [
-            "",
-            "",
-            "dañoquetecura ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Alarido psíquico (14…) y Desvanecer (8…)",
+            "Alarido: 14, 28, 42, 56",
+            "Alarido hace huir a 2 enemigos cercanos 8 s."
           ],
           [
-            "PalabradelasSombras:",
-            "32 40 48 56 , , ,",
-            "Remateinstantáneo 18sdereutilización Sinomata recibesdañode , . ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Toque de debilidad y Sacrificio oscuro (solo No-muerto)",
+            "Toque: 10, 20, 30, 40, 50, 60 · Sacrificio: 20, 30, 40, 50, 60",
+            "Toque: el siguiente golpe que recibes daña y baja el Poder de Ataque del enemigo 2 min. Sacrificio oscuro: conviertes vida en maná en 15 s (10 min; rango 1: 440 de vida por 440 + tu Espíritu). <span class=\"badge-src c\">Comunidad</span> (base de datos)"
           ],
           [
-            "muerte",
-            "",
-            "rebote:labasededatosdice30%detuvidamáxima;ConquestCapped"
-          ],
-          [
-            "",
-            "",
-            "dice10%⚠ Úsalasolopararematar . ."
-          ],
-          [
-            "Penitencia(talentode Disciplina)",
-            "30(talento) 40 50 60 , , ,",
-            "Dañoocuraciónen2s Noentraenestabuild . ."
-          ],
-          [
-            "Renovar(8 )yDestello …",
-            "Renovar: 8 , 14 , 20 …, 60 ·",
-            "Curasentrepeleas(fueradeFormadelasSombras) ."
-          ],
-          [
-            "curativo(20 ) …",
-            "Destello:20 26 56 , …,",
-            ""
-          ],
-          [
-            "Fuegointerno(12 )y …",
-            "Fuegointerno:12 20 30 , , ,",
-            "Siemprepuestos ."
-          ],
-          [
-            "Palabradepoder:",
-            "40 , 50 , 60 · Entereza: 1 , 12 ,",
-            ""
-          ],
-          [
-            "entereza(1 ) …",
-            "24 36 48 60 , , ,",
-            ""
-          ],
-          [
-            "Alaridopsíquico(14 )y … Desvanecer(8 ) …",
-            "Alarido:14 28 42 56 , , ,",
-            "Alaridohacehuira2enemigoscercanos8s ."
-          ],
-          [
-            "Toquededebilidady",
-            "Toque:10 20 30 40 50 , , , , ,",
-            "Toque:elsiguientegolpequerecibesdañaybajaelPoderdeAtaquedel"
-          ],
-          [
-            "Sacrificiooscuro(solo",
-            "60 · Sacrificio: 20 , 30 , 40 ,",
-            "enemigo2min Sacrificiooscuro:conviertesvidaenmanáen15s(10 ."
-          ],
-          [
-            "No-muerto)",
-            "50 60 ,",
-            "min;rango1:440devidapor440+tuEspíritu) Comunidad (basede ."
-          ],
-          [
-            "",
-            "",
-            "datos)"
-          ],
-          [
-            "Varita(Disparar)",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Varita (Disparar)",
             "—",
-            "Nosubeconelpoderconhechizosypide05squietoantesdedisparar , . Comunidad"
+            "No sube con el poder con hechizos y pide 0,5 s quieto antes de disparar. <span class=\"badge-src c\">Comunidad</span>"
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -722,99 +724,167 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Nivel 1 a 19"
+        "plain": "Nivel 1 a 19",
+        "rich": "Nivel 1 a 19",
+        "bold": false,
+        "sz": 8.625
       },
       {
         "type": "line",
-        "text": "Palabra de las Sombras: Dolor desde lejos."
+        "plain": "Palabra de las Sombras: Dolor desde lejos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las Sombras: Dolor desde lejos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "1."
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión mental (desde el 10) mientras el enemigo camina."
+        "plain": "Explosión mental (desde el 10) mientras el enemigo camina.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Explosión mental ( desde el 10) mientras el enemigo camina.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2."
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de poder: escudo cuando llega a ti: no te interrumpen."
+        "plain": "Palabra de poder: escudo cuando llega a ti: no te interrumpen.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de poder: escudo cuando llega a ti: no te interrumpen.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3."
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4. Remata con la varita ("
+        "plain": "4. Remata con la varita (",
+        "rich": "4. Remata con la varita ( <img class=\"inline-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Disparar)."
+        "plain": "Disparar).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\"> Disparar ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20 en adelante"
+        "plain": "Nivel 20 en adelante",
+        "rich": "Nivel 20 en adelante",
+        "bold": false,
+        "sz": 8.625
       },
       {
         "type": "line",
-        "text": "1. Antes de tirar:"
+        "plain": "1. Antes de tirar:",
+        "rich": "1. Antes de tirar: <img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de poder: escudo si el enemigo es duro."
+        "plain": "Palabra de poder: escudo si el enemigo es duro.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de poder: escudo si el enemigo es duro.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Despelleje mental hasta que muera (ralentiza un 50 %)."
+        "plain": "Despelleje mental hasta que muera (ralentiza un 50 %).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\"> Despelleje mental hasta que muera ( ralentiza un 50 %).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2."
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Palabra de las Sombras: Dolor →"
+        "plain": "Palabra de las Sombras: Dolor →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las Sombras: Dolor → <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión mental →"
+        "plain": "Explosión mental →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Explosión mental → <img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Peste devoradora en enemigos con mucha vida (te cura)."
+        "plain": "Peste devoradora en enemigos con mucha vida (te cura).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Peste devoradora en enemigos con mucha vida ( te cura ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3."
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Remate: varita, o desde el 32",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Palabra de las Sombras: muerte solo si seguro mata.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las Sombras: muerte solo si seguro mata.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Desde el 42, en",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Forma de las Sombras: igual, gastando la mitad de maná. Sales de la forma solo para curarte.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Forma de las Sombras: igual, gastando la mitad de maná. Sales de la forma solo para curarte.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4. Remate: varita, o desde el 32"
+        "plain": "Transfusión de espíritu activa (tras cada muerte), tira al siguiente enemigo enseguida: regeneras maná mientras lanzas. Comunidad (Conquest Capped)",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\"> Transfusión de espíritu activa ( tras cada muerte ), tira al siguiente enemigo enseguida: regeneras maná mientras lanzas. <span class=\"badge-src c\">Comunidad</span> ( Conquest Capped )",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Palabra de las Sombras: muerte solo si seguro mata."
-      },
-      {
-        "type": "line",
-        "text": "5. Desde el 42, en"
-      },
-      {
-        "type": "line",
-        "text": "Forma de las Sombras: igual, gastando la mitad de maná. Sales de la forma solo para curarte."
-      },
-      {
-        "type": "line",
-        "text": "Transfusión de espíritu activa (tras cada muerte), tira al siguiente enemigo enseguida: regeneras maná mientras lanzas. Comunidad (Conquest Capped)"
-      },
-      {
-        "type": "line",
-        "text": "Con"
+        "plain": "Con",
+        "rich": "Con <img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -823,39 +893,66 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Dos enemigos: Dolor a los dos, escudo, Despelleje mental al primero y"
+        "plain": "Dos enemigos: Dolor a los dos, escudo, Despelleje mental al primero y",
+        "rich": "Dos enemigos: Dolor a los dos, escudo, Despelleje mental al primero y <img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Alarido psíquico si se pegan los dos. Con"
+        "plain": "Alarido psíquico si se pegan los dos. Con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"> Alarido psíquico si se pegan los dos. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Contagio devorador"
+        "plain": "Contagio devorador",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Contagio devorador",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "(50), si el primero muere con la Peste, salta a 2 enemigos cercanos."
+        "plain": "(50), si el primero muere con la Peste, salta a 2 enemigos cercanos.",
+        "rich": "(50), si el primero muere con la Peste, salta a 2 enemigos cercanos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Silencio para el lanzador o sanador."
+        "plain": "Silencio para el lanzador o sanador.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\"> Silencio para el lanzador o sanador. <img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Toque de debilidad siempre puesto: baja el Poder de Ataque de quien te pega."
+        "plain": "Toque de debilidad siempre puesto: baja el Poder de Ataque de quien te pega.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Toque de debilidad siempre puesto: baja el Poder de Ataque de quien te pega.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Si te quedas sin maná:"
+        "plain": "Si te quedas sin maná:",
+        "rich": "Si te quedas sin maná: <img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Canibalizar junto a un cadáver humanoide o"
+        "plain": "Canibalizar junto a un cadáver humanoide o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar junto a un cadáver humanoide o <img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sacrificio oscuro."
+        "plain": "Sacrificio oscuro.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Sacrificio oscuro.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -864,15 +961,24 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Tortura mental mejorada pide Despelleje mental y Forma de"
+        "plain": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Tortura mental mejorada pide Despelleje mental y Forma de",
+        "rich": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Tortura mental mejorada pide Despelleje mental y Forma de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "las Sombras pide Unirse a vampírica. Propuesta basada en Conquest Capped (Transfusión de espíritu y Especialización en varitas pronto, Sombras"
+        "plain": "las Sombras pide Unirse a vampírica. Propuesta basada en Conquest Capped (Transfusión de espíritu y Especialización en varitas pronto, Sombras",
+        "rich": "las Sombras pide Unirse a vampírica. <span class=\"badge-src n\">Propuesta</span> basada en Conquest Capped ( Transfusión de espíritu y Especialización en varitas pronto, Sombras",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "completo con Forma de las Sombras)."
+        "plain": "completo con Forma de las Sombras).",
+        "rich": "completo con Forma de las Sombras ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "table",
@@ -880,182 +986,195 @@
           "Niveles",
           "Icono",
           "Talento",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
             "10–14",
-            "",
-            "Transfusióndeespíritu5/5",
-            "Trasmataraunenemigonotrivial:+100%deEspíritu15syel50%deturegeneraciónde manásiguemientraslanzas Esloquetedejaencadenarpeleassinbeber . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Transfusión de espíritu 5/5",
+            "Tras matar a un enemigo no trivial: +100 % de Espíritu 15 s y el 50 % de tu regeneración de maná sigue mientras lanzas. Es lo que te deja encadenar peleas sin beber."
           ],
           [
             "15–16",
-            "",
-            "PalabradelasSombras: dolormejorada2/2",
-            "+6sdeduraciónde PalabradelasSombras:Dolor:másdañoporelmismomaná ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Palabra de las Sombras: dolor mejorada 2/2",
+            "+6 s de duración de <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de las Sombras: Dolor: más daño por el mismo maná."
           ],
           [
             "17–19",
-            "",
-            "EnfoquedelasSombras3/5",
-            "MásprobabilidaddeacertarconSombras Completalos10puntosparaDespellejemental . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c98a4870bcc6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las Sombras 3/5",
+            "Más probabilidad de acertar con Sombras. Completa los 10 puntos para Despelleje mental."
           ],
           [
             "20",
-            "",
-            "Despellejemental1/1",
-            "Canalizaciónde3squeralentizaun50%:tuhechizoderellenoytuformademantenerlejos"
-          ],
-          [
-            "",
-            "",
-            "",
-            "alenemigo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Despelleje mental 1/1",
+            "Canalización de 3 s que ralentiza un 50 %: tu hechizo de relleno y tu forma de mantener lejos al enemigo."
           ],
           [
             "21–22",
-            "",
-            "Especializaciónenvaritas",
-            "+25%dedañoconvaritas EnForeverlasvaritasnosubenconelpoderconhechizos:este ."
-          ],
-          [
-            "",
-            "",
-            "2/2(Disciplina)",
-            "talentoestuformademejorarlas ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/578cb73fffa3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Especialización en varitas 2/2 (Disciplina)",
+            "+25 % de daño con varitas. En Forever las varitas no suben con el poder con hechizos: este talento es tu forma de mejorarlas."
           ],
           [
             "23–24",
-            "",
-            "Torturamentalmejorada2/2",
-            "CadatickdeDespellejementalhaceun20%másqueelanterior RequiereDespellejemental . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9b9018a98174.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tortura mental mejorada 2/2",
+            "Cada tick de Despelleje mental hace un 20 % más que el anterior. Requiere Despelleje mental."
           ],
           [
             "25–26",
-            "",
-            "EnfoquedelasSombras5/5",
-            "GolpecompletoconSombras ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c98a4870bcc6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las Sombras 5/5",
+            "Golpe completo con Sombras."
           ],
           [
             "27–29",
-            "",
-            "TejidodelasSombras3/3",
-            "CadahechizodeSombrassuma+2%dedañodeSombrasalobjetivo(hasta5veces 15s) , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/25c58acca1f8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tejido de las Sombras 3/3",
+            "Cada hechizo de Sombras suma +2 % de daño de Sombras al objetivo (hasta 5 veces, 15 s)."
           ],
           [
             "30",
-            "",
-            "Unirseavampírica1/1",
-            "TudañodeSombrascuraalgrupoun20%durante30s ConTransfusióndeespíritu también . , activa Espíritu al morir el enemigo Requisito de Forma de las Sombras . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Unirse a vampírica 1/1",
+            "Tu daño de Sombras cura al grupo un 20 % durante 30 s. Con Transfusión de espíritu, también activa Espíritu al morir el enemigo. Requisito de Forma de las Sombras."
           ],
           [
             "31–35",
-            "",
-            "Explosiónmentalmejorada 5/5",
-            "Menosreutilizaciónde Explosiónmental:másráfagasporpelea ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Explosión mental mejorada 5/5",
+            "Menos reutilización de <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Explosión mental: más ráfagas por pelea."
           ],
           [
             "36",
-            "",
-            "Silencio1/1",
-            "Silencia5s:anulaalossanadoresylanzadores ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Silencio 1/1",
+            "Silencia 5 s: anula a los sanadores y lanzadores."
           ],
           [
             "37–41",
-            "",
-            "Oscuridad5/5",
-            "+10%dedañodeSombras ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f73882fb5456.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Oscuridad 5/5",
+            "+10 % de daño de Sombras."
           ],
           [
             "42",
-            "",
-            "FormadelasSombras1/1",
-            "+10 % de daño de Sombras −50 % de maná de todos tus hechizos de Sombras +100 % de , ,"
-          ],
-          [
-            "",
-            "",
-            "",
-            "daño crítico de Sombras y −15 % de daño físico recibido No puedes curar en esta forma . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Forma de las Sombras 1/1",
+            "+10 % de daño de Sombras, −50 % de maná de todos tus hechizos de Sombras, +100 % de daño crítico de Sombras y −15 % de daño físico recibido. No puedes curar en esta forma."
           ],
           [
             "43–47",
-            "",
-            "Inspiraciónmacabra5/5",
-            "ExplosiónmentalyDespellejementalcompletodan+15%deEspírituatiyalgrupo10s ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5bed2f347ebb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Inspiración macabra 5/5",
+            "Explosión mental y Despelleje mental completo dan +15 % de Espíritu a ti y al grupo 10 s."
           ],
           [
             "48–49",
-            "",
-            "Muerteprematura2/2",
-            "+30%decríticodePalabradelasSombras:muertecontraenemigoscon20%devidao menos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Muerte prematura 2/2",
+            "+30 % de crítico de Palabra de las Sombras: muerte contra enemigos con 20 % de vida o menos."
           ],
           [
             "50–51",
-            "",
-            "Contagiodevorador2/2",
-            "Pestedevoradoracuestaun50%menosysaltaa2enemigoscercanossielobjetivo muereconella ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Contagio devorador 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Peste devoradora cuesta un 50 % menos y salta a 2 enemigos cercanos si el objetivo muere con ella."
           ],
           [
             "52–53",
-            "",
-            "AlcancedelasSombras2/2",
-            "+20%dealcancedetushechizosdeSombras ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e11e6b4d80dc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Alcance de las Sombras 2/2",
+            "+20 % de alcance de tus hechizos de Sombras."
           ],
           [
             "54–58",
-            "",
-            "Disciplinasgemelas5/5 (Disciplina)",
-            "+5%dedañodetushechizosinstantáneos(Dolor Muerte Peste) , , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c713322ccb2a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Disciplinas gemelas 5/5 (Disciplina)",
+            "+5 % de daño de tus hechizos instantáneos (Dolor, Muerte, Peste)."
           ],
           [
             "59–60",
-            "",
-            "Fuerzamental2/5 (Disciplina)",
-            "MásIntelecto Terminalos51puntos:42Sombras/9Disciplina . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d77cfd9a217.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuerza mental 2/5 (Disciplina)",
+            "Más Intelecto. Termina los 51 puntos: 42 Sombras / 9 Disciplina."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el efecto real funciona."
+        "plain": "Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el efecto real funciona.",
+        "rich": "Algunos textos del cliente muestran &quot;0 %&quot; en talentos de varios rangos ( error de escalado del texto ); el efecto real funciona.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Variantes"
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Propuesta"
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Forma de las Sombras justo al 40: deja Especialización en varitas para el 41–42."
+        "plain": "Forma de las Sombras justo al 40: deja Especialización en varitas para el 41–42.",
+        "rich": "Forma de las Sombras justo al 40: deja Especialización en varitas para el 41–42.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Híbrido Disciplina/Sombras del 10 al 40 (Conquest Capped): Especialización en varitas, Transfusión de espíritu y Meditación; al 40 reinicias"
+        "plain": "Híbrido Disciplina/Sombras del 10 al 40 (Conquest Capped): Especialización en varitas, Transfusión de espíritu y Meditación; al 40 reinicias",
+        "rich": "Híbrido Disciplina / Sombras del 10 al 40 ( Conquest Capped ): Especialización en varitas, Transfusión de espíritu y Meditación; al 40 reinicias",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "a Sombras completo."
+        "plain": "a Sombras completo.",
+        "rich": "a Sombras completo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sanador de mazmorras: Disciplina con"
+        "plain": "Sanador de mazmorras: Disciplina con",
+        "rich": "Sanador de mazmorras: Disciplina con <img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Penitencia (30) y Palabra de poder mejorada: escudo."
+        "plain": "Penitencia (30) y Palabra de poder mejorada: escudo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\"> Penitencia (30) y Palabra de poder mejorada: escudo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; adelanta Despelleje mental y Forma de las Sombras."
+        "plain": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; adelanta Despelleje mental y Forma de las Sombras.",
+        "rich": "Talento de Legado &quot; Talented &quot; ⚠: 5 puntos extra pronto; adelanta Despelleje mental y Forma de las Sombras.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1064,27 +1183,45 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Prioridad: Poder con hechizos → Espíritu (cuando ya tengas 40–50 de poder con hechizos, el Espíritu vale igual o más) → Intelecto → Aguante."
+        "plain": "Prioridad: Poder con hechizos → Espíritu (cuando ya tengas 40–50 de poder con hechizos, el Espíritu vale igual o más) → Intelecto → Aguante.",
+        "rich": "Prioridad: Poder con hechizos → Espíritu ( cuando ya tengas 40–50 de poder con hechizos, el Espíritu vale igual o más ) → Intelecto → Aguante.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Varitas que recomienda la comunidad: Varita mágica menor ⚠ (5) y Varita mágica superior ⚠ (13) de Encantamiento; Gravestone Scepter ⚠ (18–"
+        "plain": "Varitas que recomienda la comunidad: Varita mágica menor ⚠ (5) y Varita mágica superior ⚠ (13) de Encantamiento; Gravestone Scepter ⚠ (18–",
+        "rich": "Varitas que recomienda la comunidad: Varita mágica menor ⚠ (5) y Varita mágica superior ⚠ (13) de Encantamiento; Gravestone Scepter ⚠ (18–",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "25, Cavernas de Brazanegra)."
+        "plain": "25, Cavernas de Brazanegra).",
+        "rich": "25, Cavernas de Brazanegra ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Los objetos verdes \"del Búho\" y \"del Hechicero\" ⚠ son los mejores para subir."
+        "plain": "Los objetos verdes \"del Búho\" y \"del Hechicero\" ⚠ son los mejores para subir.",
+        "rich": "Los objetos verdes &quot; del Búho &quot; y &quot; del Hechicero &quot; ⚠ son los mejores para subir.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desde el 10 nov, Encantar botas y brazales con Espíritu inferior da Espíritu de verdad."
+        "plain": "Desde el 10 nov, Encantar botas y brazales con Espíritu inferior da Espíritu de verdad.",
+        "rich": "Desde el 10 nov, Encantar botas y brazales con Espíritu inferior da Espíritu de verdad.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1094,27 +1231,28 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Hechizo",
-          "¿Comprarcadarango?"
+          "¿Comprar cada rango?"
         ],
         "rows": [
           [
-            "Dolor Explosiónmental Despellejemental Palabradepoder:escudo Peste , , , , devoradora PalabradelasSombras:muerte ,",
-            "Sí siempre , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dolor, Explosión mental, Despelleje mental, Palabra de poder: escudo, Peste devoradora, Palabra de las Sombras: muerte",
+            "Sí, siempre."
           ],
           [
-            "Fuegointerno Entereza Renovar Destellocurativo , , ,",
-            "Sí cuandopuedas , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuego interno, Entereza, Renovar, Destello curativo",
+            "Sí, cuando puedas."
           ],
           [
-            "Acometida FuegoSagrado Curar Curaciónsuperior Rezodecuración , , , ,",
-            "NosisolosubesenSombras Cómpralossi ."
-          ],
-          [
-            "",
-            "vasacurarmazmorras ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f171725e0282.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0a78a7752447.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Acometida, Fuego Sagrado, Curar, Curación superior, Rezo de curación",
+            "No si solo subes en Sombras. Cómpralos si vas a curar mazmorras."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -1123,39 +1261,66 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Encantamiento: equipo de tela con Espíritu y poder con hechizos, y tus propias varitas. Comunidad"
+        "plain": "Encantamiento: equipo de tela con Espíritu y poder con hechizos, y tus propias varitas. Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\"> Encantamiento: equipo de tela con Espíritu y poder con hechizos, y tus propias varitas. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sastrería +"
+        "plain": "Sastrería +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23ccf13a487c.jpeg\" alt=\"\" loading=\"lazy\"> Sastrería + <img class=\"inline-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bolsas de Sastrería tras el 11 nov Blizzard : más casillas pero 1 rollo más de tela."
+        "plain": "Bolsas de Sastrería tras el 11 nov Blizzard : más casillas pero 1 rollo más de tela.",
+        "rich": "Bolsas de Sastrería tras el 11 nov <span class=\"badge-src b\">Blizzard</span>: más casillas pero 1 rollo más de tela.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Primeros auxilios: vendas para no gastar maná."
+        "plain": "Primeros auxilios: vendas para no gastar maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c46a5a902d3.jpeg\" alt=\"\" loading=\"lazy\"> Primeros auxilios: vendas para no gastar maná.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de"
+        "plain": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "rich": "Talentos de Legado recomendados <span class=\"badge-src c\">Comunidad</span>: &quot; Thrill of Adventure &quot; ⚠ ( nombre en inglés ): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en"
+        "plain": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en",
+        "rich": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. &quot; Talented &quot; ⚠ da 5 puntos de talento extra pronto ( en",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)"
+        "plain": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "rich": "personajes secundarios ). Cada profesión de fabricación da puntos de Legado al subirla ( por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "⚠."
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       }
     ]
   },
@@ -1166,7 +1331,7 @@
         "type": "table",
         "headers": [
           "Niveles",
-          "Zonasdemisiones(Horda)"
+          "Zonas de misiones (Horda)"
         ],
         "rows": [
           [
@@ -1175,45 +1340,58 @@
           ],
           [
             "10–20",
-            "LosBaldíos BosquedeArgénteos ,"
+            "Los Baldíos, Bosque de Argénteos"
           ],
           [
             "20–30",
-            "SierraEspolón Vallefresno LaderasdeTrabalomas , ,"
+            "Sierra Espolón, Vallefresno, Laderas de Trabalomas"
           ],
           [
             "30–40",
-            "LasMilAgujas Desolace TierrasAltasdeArathi VegadeTuercespina , , ,"
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina"
           ],
           [
             "35–45",
-            "Riverglades(zonanuevadeForever)⚠"
+            "Riverglades (zona nueva de Forever) ⚠"
           ],
           [
             "40–50",
-            "Tanaris Feralas TierrasdelInterior TierrasInhóspitas , , ,"
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
           ],
           [
             "50–60",
-            "CráterdeUn'Goro Frondavil LasEstepasArdientes CunadelInvierno TierrasdelaPestedelOesteydelEste , , , ,"
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–"
+        "plain": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en"
+        "plain": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
+        "rich": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ ( nombres en",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de"
+        "plain": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "rich": "inglés de las mazmorras nuevas ). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos."
+        "plain": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "rich": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1222,27 +1400,45 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Sacrificio oscuro y"
+        "plain": "Sacrificio oscuro y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Sacrificio oscuro y <img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Canibalizar: dos fuentes de maná extra que ninguna otra raza tiene juntas."
+        "plain": "Canibalizar: dos fuentes de maná extra que ninguna otra raza tiene juntas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar: dos fuentes de maná extra que ninguna otra raza tiene juntas.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Voluntad de los Renegados contra miedos y"
+        "plain": "Voluntad de los Renegados contra miedos y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\"> Voluntad de los Renegados contra miedos y <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Toque de la tumba para recuperar vida."
+        "plain": "Toque de la tumba para recuperar vida.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\"> Toque de la tumba para recuperar vida.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Toque de debilidad: menos daño recibido de los enemigos cuerpo a cuerpo."
+        "plain": "Toque de debilidad: menos daño recibido de los enemigos cuerpo a cuerpo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Toque de debilidad: menos daño recibido de los enemigos cuerpo a cuerpo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Si prefieres Trol, la build y la rotación son las mismas."
+        "plain": "Si prefieres Trol, la build y la rotación son las mismas.",
+        "rich": "Si prefieres Trol, la build y la rotación son las mismas.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1251,23 +1447,38 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Palabra de poder: entereza a todo el grupo y"
+        "plain": "Palabra de poder: entereza a todo el grupo y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"> Palabra de poder: entereza a todo el grupo y <img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Unirse a vampírica en el jefe: tu daño cura al grupo."
+        "plain": "Unirse a vampírica en el jefe: tu daño cura al grupo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Unirse a vampírica en el jefe: tu daño cura al grupo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Espera a que el tanque tenga amenaza: Explosión mental genera mucha."
+        "plain": "Espera a que el tanque tenga amenaza: Explosión mental genera mucha.",
+        "rich": "Espera a que el tanque tenga amenaza: Explosión mental genera mucha.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Si el sanador cae, sal de la forma y cura con Renovar y Destello curativo."
+        "plain": "Si el sanador cae, sal de la forma y cura con Renovar y Destello curativo.",
+        "rich": "Si el sanador cae, sal de la forma y cura con Renovar y Destello curativo. <img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desvanecer si un enemigo va a por ti."
+        "plain": "Desvanecer si un enemigo va a por ti.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\"> Desvanecer si un enemigo va a por ti.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1276,59 +1487,101 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Escribe los nombres tal como aparecen en TU cliente."
+        "plain": "Escribe los nombres tal como aparecen en TU cliente.",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 1 — Escudo con el ratón encima (o a ti)"
+        "plain": "Macro 1 — Escudo con el ratón encima (o a ti)",
+        "rich": "Macro 1 — Escudo con el ratón encima ( o a ti )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Palabra de poder: escudo"
+        "plain": "#showtooltip Palabra de poder: escudo",
+        "rich": "#showtooltip Palabra de poder: escudo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+        "plain": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "rich": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 2 — Varita sin cancelarse"
+        "plain": "Macro 2 — Varita sin cancelarse",
+        "rich": "Macro 2 — Varita sin cancelarse",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Disparar"
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast !Disparar"
+        "plain": "/cast !Disparar",
+        "rich": "/cast!Disparar",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 3 — Dolor al enemigo bajo el ratón"
+        "plain": "Macro 3 — Dolor al enemigo bajo el ratón",
+        "rich": "Macro 3 — Dolor al enemigo bajo el ratón",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Palabra de las Sombras: Dolor"
+        "plain": "#showtooltip Palabra de las Sombras: Dolor",
+        "rich": "#showtooltip Palabra de las Sombras: Dolor",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+        "plain": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor",
+        "rich": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 4 — Silencio al foco"
+        "plain": "Macro 4 — Silencio al foco",
+        "rich": "Macro 4 — Silencio al foco",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Silencio"
+        "plain": "#showtooltip Silencio",
+        "rich": "#showtooltip Silencio",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@focus,harm,nodead][] Silencio"
+        "plain": "/cast [@focus,harm,nodead][] Silencio",
+        "rich": "/cast [@focus,harm,nodead][] Silencio",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Propuesta"
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       }
     ]
   },
@@ -1339,26 +1592,27 @@
         "type": "table",
         "headers": [
           "Addon",
-          "ParaquésirvealSacerdote"
+          "Para qué sirve al Sacerdote"
         ],
         "rows": [
           [
             "WeakAuras",
-            "Transfusióndeespírituactiva Almadebilitada DoloryPesteenelobjetivo , , ."
+            "Transfusión de espíritu activa, Alma debilitada, Dolor y Peste en el objetivo."
           ],
           [
             "OmniCC",
-            "CuentaatrásdeExplosiónmental Muerte AlaridopsíquicoySilencio , , ."
+            "Cuenta atrás de Explosión mental, Muerte, Alarido psíquico y Silencio."
           ],
           [
-            "PlaterNameplates",
-            "VesquéenemigostienentuDolor ."
+            "Plater Nameplates",
+            "Ves qué enemigos tienen tu Dolor."
           ],
           [
-            "LeatrixPlus·Questie·Auctionator·Baganator·Postal",
-            "Botínrápido;misiones;precios;inventario;correo ."
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Botín rápido; misiones; precios; inventario; correo."
           ]
-        ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -1368,45 +1622,40 @@
       {
         "type": "table",
         "headers": [
-          "Enestaguía",
-          "Puedesverlocomo",
-          "Eninglés"
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
         ],
         "rows": [
           [
-            "Despellejemental",
-            "Torturamental(eneltextodeTorturamental",
-            "MindFlay"
+            "Despelleje mental",
+            "Tortura mental (en el texto de Tortura mental mejorada)",
+            "Mind Flay"
           ],
           [
-            "",
-            "mejorada)",
-            ""
+            "Palabra de las Sombras: Dolor",
+            "Palabra de sombra: dolor",
+            "Shadow Word: Pain"
           ],
           [
-            "PalabradelasSombras:Dolor",
-            "Palabradesombra:dolor",
-            "ShadowWord:Pain"
+            "Palabra de poder: escudo",
+            "Palabra de poder: escudo",
+            "Power Word: Shield"
           ],
           [
-            "Palabradepoder:escudo",
-            "Palabradepoder:escudo",
-            "PowerWord:Shield"
+            "Unirse a vampírica",
+            "Abrazo vampírico",
+            "Vampiric Embrace"
           ],
           [
-            "Unirseavampírica",
-            "Abrazovampírico",
-            "VampiricEmbrace"
-          ],
-          [
-            "FormadelasSombras",
-            "Formadesombra",
+            "Forma de las Sombras",
+            "Forma de sombra",
             "Shadowform"
           ],
           [
-            "Transfusióndeespíritu",
-            "Aprovecharespíritu",
-            "SpiritTap"
+            "Transfusión de espíritu",
+            "Aprovechar espíritu",
+            "Spirit Tap"
           ],
           [
             "Acometida",
@@ -1414,38 +1663,43 @@
             "Smite"
           ],
           [
-            "Toquededebilidad·Sacrificiooscuro",
+            "Toque de debilidad · Sacrificio oscuro",
             "—",
-            "TouchofWeakness·DarkSacrifice"
+            "Touch of Weakness · Dark Sacrifice"
           ],
           [
-            "Destellodesconcertante·Enfoquecrepuscular",
+            "Destello desconcertante · Enfoque crepuscular",
             "—",
-            "ConfoundingFlash·TwilightFocus"
+            "Confounding Flash · Twilight Focus"
           ],
           [
-            "VoluntaddelosRenegados·Canibalizar·Toque",
+            "Voluntad de los Renegados · Canibalizar · Toque de la tumba",
             "—",
-            "WilloftheForsaken·Cannibalize·Touchof"
-          ],
-          [
-            "delatumba",
-            "",
-            "theGrave"
+            "Will of the Forsaken · Cannibalize · Touch of the Grave"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base"
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la"
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y niveles de cada rango ), árbol de talentos y datos del simulador wowsims / forever, y guías de la",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 15 nov 2026."
+        "plain": "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 15 nov 2026.",
+        "rich": "comunidad ( Conquest Capped, Maxroll, RankedBoost ). Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   }

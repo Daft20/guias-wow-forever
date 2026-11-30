@@ -1,38 +1,62 @@
 [
   {
-    "title": "Presentación y aviso",
+    "title": "Presentación",
     "blocks": [
       {
         "type": "line",
-        "text": "Orco Cazador Dominio de Bestias (1–60)"
+        "plain": "Orco Cazador Dominio de Bestias (1–60)",
+        "rich": "Orco Cazador Dominio de Bestias (1–60)",
+        "bold": true,
+        "sz": 19.994998931884766
       },
       {
         "type": "line",
-        "text": "Misión de Domar bestia en Durotar, novedades del servidor, ahorro de oro y talentos del 1 al 60. Actualizada"
+        "plain": "Misión de Domar bestia en Durotar, novedades del servidor, ahorro de oro y talentos del 1 al 60. Actualizada",
+        "rich": "Misión de Domar bestia en Durotar, novedades del servidor, ahorro de oro y talentos del 1 al 60. Actualizada",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "con los cambios de mascotas y halcón del 10 de noviembre."
+        "plain": "con los cambios de mascotas y halcón del 10 de noviembre.",
+        "rich": "con los cambios de mascotas y halcón del 10 de noviembre.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1. El servidor abrió el 4"
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1. El servidor abrió el 4",
+        "rich": "Guía hecha para WoW: Forever (el nuevo servidor de <span class=\"badge-src b\">Blizzard</span>), parche 1.60.1. El servidor abrió el 4",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "de noviembre de 2026 (build de lanzamiento 1.60.1.70790). Primera versión: 7 de noviembre."
+        "plain": "de noviembre de 2026 (build de lanzamiento 1.60.1.70790). Primera versión: 7 de noviembre.",
+        "rich": "de noviembre de 2026 (build de lanzamiento 1.60.1.70790). Primera versión: 7 de noviembre.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Actualizada el 29 de noviembre de 2026 con los hotfixes hasta el 25 de noviembre. ⚠ = dato por"
+        "plain": "Actualizada el 29 de noviembre de 2026 con los hotfixes hasta el 25 de noviembre. ⚠ = dato por",
+        "rich": "Actualizada el 29 de noviembre de 2026 con los hotfixes hasta el 25 de noviembre. ⚠ = dato por",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "confirmar en tu cliente del juego. Los nombres son los de la base de datos de WoW Forever en español"
+        "plain": "confirmar en tu cliente del juego. Los nombres son los de la base de datos de WoW Forever en español",
+        "rich": "confirmar en tu cliente del juego. Los nombres son los de la base de datos de WoW Forever en español",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "(Wowhead); tu cliente puede mostrar alguno distinto."
+        "plain": "(Wowhead); tu cliente puede mostrar alguno distinto.",
+        "rich": "(Wowhead); tu cliente puede mostrar alguno distinto.",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },
@@ -42,115 +66,168 @@
       {
         "type": "table",
         "headers": [
-          "Cambiooficial",
-          "Quéhacesahora"
+          "Cambio oficial",
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Críticodemascotasyhalcones(25nov):se corrigióunerrorporelquelasmascotasde Cazadortenían0%deprobabilidaddegolpe críticocuerpoacuerpo yseajustaronlos , Halconesinvocados Blizzard .",
-            "Tumascotavuelveapegarcríticoscuerpoacuerpocon normalidad(heredandotucrítico);granmejoradedañoal subir ."
+            "Crítico de mascotas y halcones (25 nov): se corrigió un error por el que las mascotas de Cazador tenían 0 % de probabilidad de golpe crítico cuerpo a cuerpo, y se ajustaron los Halcones invocados. <span class=\"badge-src b\">Blizzard</span>",
+            "Tu mascota vuelve a pegar críticos cuerpo a cuerpo con normalidad (heredando tu crítico); gran mejora de daño al subir."
           ],
           [
-            "Mazmorras(17 –19nov):límitemáximode5 entradasporhora Blizzard .",
-            "Organizatusgruposdemazmorrasinreiniciarmásde5 vecesporhora ."
+            "Mazmorras (17–19 nov): límite máximo de 5 entradas por hora. <span class=\"badge-src b\">Blizzard</span>",
+            "Organiza tus grupos de mazmorra sin reiniciar más de 5 veces por hora."
           ],
           [
-            "Vidadelasmascotas:teníanporerrorel150% desuvidanormal;ahoraquedanenel115% . BlizzardquierequeaguantencomoenClassic Era Blizzard .",
-            "Tumascotaaguantamenosquelaprimerasemana Ten . Aliviar mascota a mano en élites y grupos de 2 -3 enemigos ."
+            "Vida de las mascotas: tenían por error el 150 % de su vida normal; ahora quedan en el 115 %. <span class=\"badge-src b\">Blizzard</span> quiere que aguanten como en Classic Era. <span class=\"badge-src b\">Blizzard</span>",
+            "Tu mascota aguanta menos que la primera semana. Ten Aliviar mascota a mano en élites y grupos de 2-3 enemigos."
           ],
           [
-            "Invocarhalcón:elhalcónhace+80%dedaño cuerpoacuerpo Blizzard .",
-            "Elhalcónvuelveavalerlapena:mantén2halconesactivos enpeleaslargas(sección4) ."
+            "Invocar halcón: el halcón hace +80 % de daño cuerpo a cuerpo. <span class=\"badge-src b\">Blizzard</span>",
+            "El halcón vuelve a valer la pena: mantén 2 halcones activos en peleas largas (sección 4)."
           ],
           [
-            "Costodemaná:TiroArcanoeInvocarhalcón cuestanel11%delmanábaseentodoslos rangos EnTiroArcanocasinocambiaalnivel6ni . al60 ycuestaalgomenosenlosniveles , intermedios Blizzard .",
-            "Puedessubirlosdossinmiedoaquelosrangosaltoste dejensinmaná ."
+            "Costo de maná: Tiro Arcano e Invocar halcón cuestan el 11 % del maná base en todos los rangos. En Tiro Arcano casi no cambia al nivel 6 ni al 60, y cuesta algo menos en los niveles intermedios. <span class=\"badge-src b\">Blizzard</span>",
+            "Puedes subir los dos sin miedo a que los rangos altos te dejen sin maná."
           ],
           [
-            "Descarga(Volley)yanoactivaefectosysecorta sitemueves(11nov) Blizzard .",
-            "Nocambianada:Descargasigueenlalistade\"no compres\" ."
+            "Descarga (Volley) ya no activa efectos y se corta si te mueves (11 nov). <span class=\"badge-src b\">Blizzard</span>",
+            "No cambia nada: Descarga sigue en la lista de &quot;no compres&quot;."
           ],
           [
-            "Flechasybalasvelocesyanoseliganal recogerlas(10nov) Blizzard .",
-            "PuedescomprarlasovenderlasenlaCasadeSubastas ."
+            "Flechas y balas veloces ya no se ligan al recogerlas (10 nov). <span class=\"badge-src b\">Blizzard</span>",
+            "Puedes comprarlas o venderlas en la Casa de Subastas."
           ],
           [
-            "Oro:lasmisionesdenivel48enadelantedanoro (salvolasquedanobjetosvaliosos lasrepetibles , ylastriviales) Lasmonturasracialesdevendedor . seliganalrecogerlas Eldepósitomínimode1 . cobreenlaCasadeSubastasseretrasó:entrael 17denoviembre Blizzard .",
-            "Entregacadamisióndel48encuantolatermines ."
+            "Oro: las misiones de nivel 48 en adelante dan oro (salvo las que dan objetos valiosos, las repetibles y las triviales). Las monturas raciales de vendedor se ligan al recogerlas. El depósito mínimo de 1 cobre en la Casa de Subastas se retrasó: entra el 17 de noviembre. <span class=\"badge-src b\">Blizzard</span>",
+            "Entrega cada misión del 48 en cuanto la termines."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Mazmorras: +50 % de experiencia (9 nov). Desde"
+        "plain": "Mazmorras: +50 % de experiencia (9 nov). Desde",
+        "rich": "Mazmorras: +50 % de experiencia (9 nov). Desde",
+        "bold": true,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Sube las mazmorras con gente de tu nivel; que te \"paseen\""
+        "plain": "Sube las mazmorras con gente de tu nivel; que te \"paseen\"",
+        "rich": "Sube las mazmorras con gente de tu nivel; que te &quot;paseen&quot;",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "el 13–14 nov, el grupo entero gana 0 XP si alguien"
+        "plain": "el 13–14 nov, el grupo entero gana 0 XP si alguien",
+        "rich": "el 13–14 nov, el grupo entero gana 0 XP si alguien",
+        "bold": true,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "ya no da experiencia."
+        "plain": "ya no da experiencia.",
+        "rich": "ya no da experiencia.",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "está más de 12 niveles por encima de los"
+        "plain": "está más de 12 niveles por encima de los",
+        "rich": "está más de 12 niveles por encima de los",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "enemigos. Blizzard"
+        "plain": "enemigos. Blizzard",
+        "rich": "enemigos. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": true,
+        "sz": 9.795000076293945
+      }
+    ]
+  },
+  {
+    "title": "Guía rápida: tu mascota al nivel 10 en Durotar",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Del nivel 1 al 9 peleas sin mascota. Al llegar al nivel 10 ve con el instructor Thotar en Cerrotajo (51, 43) y",
+        "rich": "Del nivel 1 al 9 peleas sin mascota. Al llegar al nivel 10 ve con el instructor Thotar en Cerrotajo (51, 43) y",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Guía rápida: tu mascota al nivel 10 en Durotar"
+        "plain": "acepta Domar la bestia:",
+        "rich": "acepta Domar la bestia:",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Del nivel 1 al 9 peleas sin mascota. Al llegar al nivel 10 ve con el instructor Thotar en Cerrotajo (51, 43) y"
+        "plain": "1. Zancudo de llanura adulto: sal de Cerrotajo hacia el sur/suroeste (50, 52), usa la vara de misión sobre",
+        "rich": "1. Zancudo de llanura adulto: sal de Cerrotajo hacia el sur/suroeste (50, 52), usa la vara de misión sobre",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "acepta Domar la bestia:"
+        "plain": "un Zancudo y vuelve con Thotar.",
+        "rich": "un Zancudo y vuelve con Thotar.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "1. Zancudo de llanura adulto: sal de Cerrotajo hacia el sur/suroeste (50, 52), usa la vara de misión sobre"
+        "plain": "2. Rastrero de las olas: costa este de Durotar, cerca de Sen'jin (58, 62). Doma un cangrejo y vuelve con",
+        "rich": "2. Rastrero de las olas: costa este de Durotar, cerca de Sen&#x27;jin (58, 62). Doma un cangrejo y vuelve con",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "un Zancudo y vuelve con Thotar."
+        "plain": "Thotar.",
+        "rich": "Thotar.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "2. Rastrero de las olas: costa este de Durotar, cerca de Sen'jin (58, 62). Doma un cangrejo y vuelve con"
+        "plain": "3. Escórpido acorazado: al norte/noroeste de Cerrotajo (48, 38). Domalo y entrégaselo a Thotar.",
+        "rich": "3. Escórpido acorazado: al norte/noroeste de Cerrotajo (48, 38). Domalo y entrégaselo a Thotar.",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Thotar."
+        "plain": "4. Paso final (no lo olvides): Thotar te envía a Orgrimmar (Valle del Honor, 66, 18) con Ormak Grimshot.",
+        "rich": "4. Paso final (no lo olvides): Thotar te envía a Orgrimmar (Valle del Honor, 66, 18) con Ormak Grimshot.",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "3. Escórpido acorazado: al norte/noroeste de Cerrotajo (48, 38). Domalo y entrégaselo a Thotar."
+        "plain": "Ahí aprendes Alimentar mascota, Revivir mascota y Adiestramiento de bestias. Doma enseguida un",
+        "rich": "Ahí aprendes Alimentar mascota, Revivir mascota y Adiestramiento de bestias. Doma enseguida un",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "4. Paso final (no lo olvides): Thotar te envía a Orgrimmar (Valle del Honor, 66, 18) con Ormak Grimshot."
+        "plain": "Jabalí de Durotar (trae Carga y come cualquier comida) o un Ave rapaz.",
+        "rich": "Jabalí de Durotar (trae Carga y come cualquier comida) o un Ave rapaz.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Ahí aprendes Alimentar mascota, Revivir mascota y Adiestramiento de bestias. Doma enseguida un"
-      },
-      {
-        "type": "line",
-        "text": "Jabalí de Durotar (trae Carga y come cualquier comida) o un Ave rapaz."
-      },
-      {
-        "type": "line",
-        "text": "Coordenadas de la guía original; la extensión Questie del final te las marca en el mapa."
+        "plain": "Coordenadas de la guía original; la extensión Questie del final te las marca en el mapa.",
+        "rich": "Coordenadas de la guía original; la extensión Questie del final te las marca en el mapa.",
+        "bold": false,
+        "sz": 8.797499656677246
       }
     ]
   },
@@ -159,167 +236,290 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Resumen de lo confirmado por Blizzard y por las bases de datos del servidor. Lo que no pudo confirmarse"
+        "plain": "Resumen de lo confirmado por Blizzard y por las bases de datos del servidor. Lo que no pudo confirmarse",
+        "rich": "Resumen de lo confirmado por <span class=\"badge-src b\">Blizzard</span> y por las bases de datos del servidor. Lo que no pudo confirmarse",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "se marca con ⚠."
+        "plain": "se marca con ⚠.",
+        "rich": "se marca con ⚠.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "La mascota gana estadísticas según tu equipo (Blizzard). Según la wiki de la comunidad de"
+        "plain": "La mascota gana estadísticas según tu equipo (Blizzard). Según la wiki de la comunidad de",
+        "rich": "La mascota gana estadísticas según tu equipo (<span class=\"badge-src b\">Blizzard</span>). Según la wiki de la comunidad de",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "cazadores y ForeverChanges: salud 2 por cada punto de tu Aguante, 30 % de tu Armadura, 10 % de tu"
+        "plain": "cazadores y ForeverChanges: salud 2 por cada punto de tu Aguante, 30 % de tu Armadura, 10 % de tu",
+        "rich": "cazadores y ForeverChanges: salud 2 por cada punto de tu Aguante, 30 % de tu Armadura, 10 % de tu",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "mejor Poder de Ataque y 100 % de tu probabilidad de crítico (la más alta entre cuerpo a cuerpo y a"
+        "plain": "mejor Poder de Ataque y 100 % de tu probabilidad de crítico (la más alta entre cuerpo a cuerpo y a",
+        "rich": "mejor Poder de Ataque y 100 % de tu probabilidad de crítico (la más alta entre cuerpo a cuerpo y a",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "distancia). Blizzard confirmó el crítico y que la mascota se beneficia de Pericia; el resto de porcentajes"
+        "plain": "distancia). Blizzard confirmó el crítico y que la mascota se beneficia de Pericia; el resto de porcentajes",
+        "rich": "distancia). <span class=\"badge-src b\">Blizzard</span> confirmó el crítico y que la mascota se beneficia de Pericia; el resto de porcentajes",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "viene de fuentes de la comunidad. Tampoco puede recibir ya mejoras de estadísticas de otros jugadores."
+        "plain": "viene de fuentes de la comunidad. Tampoco puede recibir ya mejoras de estadísticas de otros jugadores.",
+        "rich": "viene de fuentes de la comunidad. Tampoco puede recibir ya mejoras de estadísticas de otros jugadores.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "10 nov: la vida de la mascota pasó del 150 % (un error) al 115 % de lo normal. Algunos jugadores dicen"
+        "plain": "10 nov: la vida de la mascota pasó del 150 % (un error) al 115 % de lo normal. Algunos jugadores dicen",
+        "rich": "10 nov: la vida de la mascota pasó del 150 % (un error) al 115 % de lo normal. Algunos jugadores dicen",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "en los foros que el ajuste se sintió como una bajada; Blizzard no lo ha comentado ⚠."
+        "plain": "en los foros que el ajuste se sintió como una bajada; Blizzard no lo ha comentado ⚠.",
+        "rich": "en los foros que el ajuste se sintió como una bajada; <span class=\"badge-src b\">Blizzard</span> no lo ha comentado ⚠.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Aspectos mortales (reemplaza a Aspecto del halcón mejorado): con Aspecto del halcón, cada auto-"
+        "plain": "Aspectos mortales (reemplaza a Aspecto del halcón mejorado): con Aspecto del halcón, cada auto-",
+        "rich": "Aspectos mortales (reemplaza a Aspecto del halcón mejorado): con Aspecto del halcón, cada auto-",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "disparo tiene probabilidad de darte +30 % de velocidad de ataque a distancia 12 s; con Aspecto de la"
+        "plain": "disparo tiene probabilidad de darte +30 % de velocidad de ataque a distancia 12 s; con Aspecto de la",
+        "rich": "disparo tiene probabilidad de darte +30 % de velocidad de ataque a distancia 12 s; con Aspecto de la",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "bestia, lo mismo para ataques cuerpo a cuerpo. Valor en el rango 1: 2 % de probabilidad (los rangos"
+        "plain": "bestia, lo mismo para ataques cuerpo a cuerpo. Valor en el rango 1: 2 % de probabilidad (los rangos",
+        "rich": "bestia, lo mismo para ataques cuerpo a cuerpo. Valor en el rango 1: 2 % de probabilidad (los rangos",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "superiores no están publicados ⚠)."
+        "plain": "superiores no están publicados ⚠).",
+        "rich": "superiores no están publicados ⚠ ).",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Invocar halcón (talento nuevo de Dominio de Bestias, 16 puntos): daño instantáneo y un halcón que"
+        "plain": "Invocar halcón (talento nuevo de Dominio de Bestias, 16 puntos): daño instantáneo y un halcón que",
+        "rich": "Invocar halcón (talento nuevo de Dominio de Bestias, 16 puntos): daño instantáneo y un halcón que",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "ataca a tu objetivo 18 s. Máximo 2 halcones a la vez. Comparte enfriamiento con Tiro Arcano. Daño"
+        "plain": "ataca a tu objetivo 18 s. Máximo 2 halcones a la vez. Comparte enfriamiento con Tiro Arcano. Daño",
+        "rich": "ataca a tu objetivo 18 s. Máximo 2 halcones a la vez. Comparte enfriamiento con Tiro Arcano. Daño",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "inicial por rango (fuente de la comunidad): 58 / 96 / 119. 10 nov: el halcón pega +80 % cuerpo a cuerpo"
+        "plain": "inicial por rango (fuente de la comunidad): 58 / 96 / 119. 10 nov: el halcón pega +80 % cuerpo a cuerpo",
+        "rich": "inicial por rango (fuente de la comunidad): 58 / 96 / 119. 10 nov: el halcón pega +80 % cuerpo a cuerpo",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "y cuesta el 11 % del maná base."
+        "plain": "y cuesta el 11 % del maná base.",
+        "rich": "y cuesta el 11 % del maná base.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Disciplina de las bestias: además de +regeneración de Enfoque para la mascota, permite que parte de"
+        "plain": "Disciplina de las bestias: además de +regeneración de Enfoque para la mascota, permite que parte de",
+        "rich": "Disciplina de las bestias: además de +regeneración de Enfoque para la mascota, permite que parte de",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "tu regeneración de maná por Espíritu siga activa mientras lanzas hechizos o gastas maná (con 2/2 llega"
+        "plain": "tu regeneración de maná por Espíritu siga activa mientras lanzas hechizos o gastas maná (con 2/2 llega",
+        "rich": "tu regeneración de maná por Espíritu siga activa mientras lanzas hechizos o gastas maná (con 2/2 llega",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "a 50 %)."
+        "plain": "a 50 %).",
+        "rich": "a 50 %).",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Disparos letales → Ataques letales (rama Puntería): +1 % de crítico por rango a TODOS tus ataques"
+        "plain": "Disparos letales → Ataques letales (rama Puntería): +1 % de crítico por rango a TODOS tus ataques",
+        "rich": "Disparos letales → Ataques letales (rama Puntería): +1 % de crítico por rango a TODOS tus ataques",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "(5 % con 5/5). Puntería cuidadosa (nuevo): tu Poder de Ataque aumenta un 20/40/60/80/100 % de tu"
+        "plain": "(5 % con 5/5). Puntería cuidadosa (nuevo): tu Poder de Ataque aumenta un 20/40/60/80/100 % de tu",
+        "rich": "(5 % con 5/5). Puntería cuidadosa (nuevo): tu Poder de Ataque aumenta un 20/40/60/80/100 % de tu",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Intelecto según el rango."
+        "plain": "Intelecto según el rango.",
+        "rich": "Intelecto según el rango.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Otros cambios del cazador (Blizzard): Disparo de puntería viene de base al nivel 20, Multidisparo"
+        "plain": "Otros cambios del cazador (Blizzard): Disparo de puntería viene de base al nivel 20, Multidisparo",
+        "rich": "Otros cambios del cazador (<span class=\"badge-src b\">Blizzard</span>): Disparo de puntería viene de base al nivel 20, Multidisparo",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "comparte enfriamiento con él y Tiro Arcano ya no, las trampas se pueden usar en combate, y hay zorros"
+        "plain": "comparte enfriamiento con él y Tiro Arcano ya no, las trampas se pueden usar en combate, y hay zorros",
+        "rich": "comparte enfriamiento con él y Tiro Arcano ya no, las trampas se pueden usar en combate, y hay zorros",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "como nueva familia de mascotas."
+        "plain": "como nueva familia de mascotas.",
+        "rich": "como nueva familia de mascotas.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Costos de entrenamiento: según ForeverChanges, entrenar todas las habilidades de clase del 1 al 60"
+        "plain": "Costos de entrenamiento: según ForeverChanges, entrenar todas las habilidades de clase del 1 al 60",
+        "rich": "Costos de entrenamiento: según ForeverChanges, entrenar todas las habilidades de clase del 1 al 60",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "cuesta unos 206-207 de oro, igual para todas las clases. Ahorrar rangos que no usas sigue siendo la"
+        "plain": "cuesta unos 206-207 de oro, igual para todas las clases. Ahorrar rangos que no usas sigue siendo la",
+        "rich": "cuesta unos 206-207 de oro, igual para todas las clases. Ahorrar rangos que no usas sigue siendo la",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "forma de llegar con más oro a tu montura."
+        "plain": "forma de llegar con más oro a tu montura.",
+        "rich": "forma de llegar con más oro a tu montura.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Hotfix del 3 de noviembre: Picadura de serpiente suma el 5 % de tu Poder de Ataque por tick (antes"
+        "plain": "Hotfix del 3 de noviembre: Picadura de serpiente suma el 5 % de tu Poder de Ataque por tick (antes",
+        "rich": "Hotfix del 3 de noviembre: Picadura de serpiente suma el 5 % de tu Poder de Ataque por tick (antes",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "3 %) y su daño por rangos va de 15 a 675 en 15 s. Tiro Arcano escala con el 15 % de tu Poder de"
+        "plain": "3 %) y su daño por rangos va de 15 a 675 en 15 s. Tiro Arcano escala con el 15 % de tu Poder de",
+        "rich": "3 %) y su daño por rangos va de 15 a 675 en 15 s. Tiro Arcano escala con el 15 % de tu Poder de",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Ataque y su daño base va de 25 a 280. Todas las trampas (fuego y escarcha) comparten un solo"
+        "plain": "Ataque y su daño base va de 25 a 280. Todas las trampas (fuego y escarcha) comparten un solo",
+        "rich": "Ataque y su daño base va de 25 a 280. Todas las trampas (fuego y escarcha) comparten un solo",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "enfriamiento de 30 s. Aspecto del halcón: +20/35/50/70/90/110 de Poder de Ataque a distancia según el"
+        "plain": "enfriamiento de 30 s. Aspecto del halcón: +20/35/50/70/90/110 de Poder de Ataque a distancia según el",
+        "rich": "enfriamiento de 30 s. Aspecto del halcón: +20/35/50/70/90/110 de Poder de Ataque a distancia según el",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "rango."
+        "plain": "rango.",
+        "rich": "rango.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Auto-disparo: necesita 0,5 s quieto antes de salir; no cambies de dirección justo antes de cada disparo."
+        "plain": "Auto-disparo: necesita 0,5 s quieto antes de salir; no cambies de dirección justo antes de cada disparo.",
+        "rich": "Auto-disparo: necesita 0,5 s quieto antes de salir; no cambies de dirección justo antes de cada disparo.",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Tiro Arcano o halcón (actualizado 15 nov): el 7 nov la recomendación era usar sobre todo Tiro"
+        "plain": "Tiro Arcano o halcón (actualizado 15 nov): el 7 nov la recomendación era usar sobre todo Tiro",
+        "rich": "Tiro Arcano o halcón (actualizado 15 nov): el 7 nov la recomendación era usar sobre todo Tiro",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Arcano, porque el halcón pegaba poco y tenía fallos de IA. Desde el 10 nov el halcón hace +80 % de"
+        "plain": "Arcano, porque el halcón pegaba poco y tenía fallos de IA. Desde el 10 nov el halcón hace +80 % de",
+        "rich": "Arcano, porque el halcón pegaba poco y tenía fallos de IA. Desde el 10 nov el halcón hace +80 % de",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "daño y los dos cuestan lo mismo de maná (11 % del base). Por eso ahora la propuesta es: en peleas"
+        "plain": "daño y los dos cuestan lo mismo de maná (11 % del base). Por eso ahora la propuesta es: en peleas",
+        "rich": "daño y los dos cuestan lo mismo de maná (11 % del base). Por eso ahora la propuesta es: en peleas",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "largas y élites, mantén 2 halcones; en monstruos que mueren rápido, Tiro Arcano. Propuesta No"
+        "plain": "largas y élites, mantén 2 halcones; en monstruos que mueren rápido, Tiro Arcano. Propuesta No",
+        "rich": "largas y élites, mantén 2 halcones; en monstruos que mueren rápido, Tiro Arcano. <span class=\"badge-src n\">Propuesta</span> No",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "hay todavía una comparación pública con números tras el cambio ⚠: prueba los dos con el medidor de"
+        "plain": "hay todavía una comparación pública con números tras el cambio ⚠: prueba los dos con el medidor de",
+        "rich": "hay todavía una comparación pública con números tras el cambio ⚠: prueba los dos con el medidor de",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "daño."
+        "plain": "daño.",
+        "rich": "daño.",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },
@@ -329,32 +529,38 @@
       {
         "type": "table",
         "headers": [
-          "Poderracial",
-          "Tipo/ enfriamiento",
-          "EfectoenWoW:Forever"
+          "Icono",
+          "Poder racial",
+          "Tipo / enfriamiento",
+          "Efecto en WoW: Forever"
         ],
         "rows": [
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/977cc50f27a1.png\" alt=\"\" loading=\"lazy\">",
             "Ordenar",
-            "Pasivapermanente",
-            "+5%dedañoatumascota(confirmado) SesumaaFuria . desatada(+20%con5/5)yFuegoenfocado ."
+            "Pasiva permanente",
+            "+5 % de daño a tu mascota (confirmado). Se suma a Furia desatada (+20 % con 5/5) y Fuego enfocado."
           ],
           [
-            "Furiasangrienta",
-            "Activa·15s· enfriamiento2min",
-            "+10%dePoderdeAtaqueyPoderconHechizos15s sin , reducirlacuraciónrecibida(confirmado) Queesepoder . extrapaseatumascotayalhalcón:⚠ ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1f0844023d30.png\" alt=\"\" loading=\"lazy\">",
+            "Furia sangrienta",
+            "Activa · 15 s · enfriamiento 2 min",
+            "+10 % de Poder de Ataque y Poder con Hechizos 15 s, sin reducir la curación recibida (confirmado). Que ese poder extra pase a tu mascota y al halcón: ⚠."
           ],
           [
-            "Trizarmaldición (ShatterCurseen inglés)",
-            "Activa·8s",
-            "QuitaMaldicionesyTerroresyreduce5%eldañomágico recibido8s(confirmado) Enfriamientoexacto⚠ . ."
+            "",
+            "Trizar maldición (Shatter Curse en inglés)",
+            "Activa · 8 s",
+            "Quita Maldiciones y Terrores y reduce 5 % el daño mágico recibido 8 s (confirmado). Enfriamiento exacto ⚠."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6b6dd7a43512.png\" alt=\"\" loading=\"lazy\">",
             "Firmeza",
-            "Pasivapermanente",
-            "Reduce20%laduracióndelosaturdimientos (confirmado) ."
+            "Pasiva permanente",
+            "Reduce 20 % la duración de los aturdimientos (confirmado)."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -364,63 +570,271 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Habilidad",
-          "Nivelesde rango",
-          "CómofuncionaenForever"
+          "Niveles de rango",
+          "Cómo funciona en Forever"
         ],
         "rows": [
           [
-            "Aspectodelhalcón Guepardo:nv 20 .",
-            "10 18 28 38 , , , , 48 58 ,",
-            "SubetuPoderdeAtaqueadistancia;conAspectos mortalesdaprocsdevelocidad Aspectodelguepardo . (nv 20):+30%velocidadalcorrer(+36%contalento) . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/06201287a2c5.png\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del halcón Guepardo: nv. 20",
+            "10, 18, 28, 38, 48, 58",
+            "Sube tu Poder de Ataque a distancia; con Aspectos mortales da procs de velocidad. Aspecto del guepardo (nv. 20): +30 % velocidad al correr (+36 % con talento)."
           ],
           [
-            "Picaduradeserpiente",
-            "4 10 18 26 , , , , 34 42 50 58 , , ,",
-            "Tu gasto fijo de maná por monstruo junto al auto-disparo . Suma5%detuPoderdeAtaqueportick(hotfix3nov) ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\">",
+            "Picadura de serpiente",
+            "4, 10, 18, 26, 34, 42, 50, 58",
+            "Tu gasto fijo de maná por monstruo junto al auto-disparo. Suma 5 % de tu Poder de Ataque por tick (hotfix 3 nov)."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
-        "type": "table",
-        "headers": [
-          "",
-          "TiroArcano",
-          "6 12 20y , , siguientes",
-          "Escalaconel15%detuPoderdeAtaque;dañobase25a 280(hotfix3nov) Cuestael11%delmanábaseentodos . losrangos(10nov) ComparteenfriamientoconInvocar . halcón ."
-        ],
-        "rows": [
-          [
-            "",
-            "Invocarhalcón(nuevo)",
-            "Talentode nivel~25⚠",
-            "ExclusivodeForever:halcónqueataca18sjuntoatu mascota(hasta2) Desdeel10nov:+80%dedañocuerpo . acuerpoy11%delmanábase ."
-          ],
-          [
-            "",
-            "Multidisparo",
-            "18 30 42 54 , , ,",
-            "Daño a 3 objetivos; ideal en campamentos de 2 -3 enemigosymazmorras ."
-          ],
-          [
-            "",
-            "Aliviarmascota",
-            "12 20 28 36 , , , , 44 52 60 , ,",
-            "Curaatumascotadurante5s Másimportantedesdeel10 . nov porquelamascotatienemenosvida , ."
-          ],
-          [
-            "",
-            "Intimidación(nv 39)y . Cóleradelasbestias (nv 40) .",
-            "Talentos",
-            "Intimidación:tumascotaaturde3scon+100%decrítico enesegolpe Cóleradelasbestias:furiadelamascota . durante18s(+50%dedaño) ."
-          ],
-          [
-            "",
-            "Fuegorápido(nv 26)y . Fingirmuerte(nv 30) .",
-            "Rangoúnico",
-            "Fuegorápido:gransubidadevelocidaddeataquea distanciapor15s Fingirmuerteborratuamenaza(30sde . enfriamiento) ."
-          ]
-        ]
+        "type": "line",
+        "plain": "Tiro Arcano",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"> Tiro Arcano",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "6, 12, 20 y",
+        "rich": "6, 12, 20 y",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Escala con el 15 % de tu Poder de Ataque; daño base 25 a",
+        "rich": "Escala con el 15 % de tu Poder de Ataque; daño base 25 a",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "siguientes",
+        "rich": "siguientes",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "280 (hotfix 3 nov). Cuesta el 11 % del maná base en todos",
+        "rich": "280 (hotfix 3 nov). Cuesta el 11 % del maná base en todos",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "los rangos (10 nov). Comparte enfriamiento con Invocar",
+        "rich": "los rangos (10 nov). Comparte enfriamiento con Invocar",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "halcón.",
+        "rich": "halcón.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Invocar halcón (nuevo)",
+        "rich": "Invocar halcón (nuevo)",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Talento de",
+        "rich": "Talento de",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Exclusivo de Forever: halcón que ataca 18 s junto a tu",
+        "rich": "Exclusivo de Forever: halcón que ataca 18 s junto a tu",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "nivel ~25 ⚠",
+        "rich": "nivel ~25 ⚠",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "mascota (hasta 2). Desde el 10 nov: +80 % de daño cuerpo",
+        "rich": "mascota (hasta 2). Desde el 10 nov: +80 % de daño cuerpo",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "a cuerpo y 11 % del maná base.",
+        "rich": "a cuerpo y 11 % del maná base.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Multidisparo",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"> Multidisparo",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "18, 30, 42, 54",
+        "rich": "18, 30, 42, 54",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Daño a 3 objetivos; ideal en campamentos de 2-3",
+        "rich": "Daño a 3 objetivos; ideal en campamentos de 2-3",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "enemigos y mazmorras.",
+        "rich": "enemigos y mazmorras.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Aliviar mascota",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Aliviar mascota",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "12, 20, 28, 36,",
+        "rich": "12, 20, 28, 36,",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Cura a tu mascota durante 5 s. Más importante desde el 10",
+        "rich": "Cura a tu mascota durante 5 s. Más importante desde el 10",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "44, 52, 60",
+        "rich": "44, 52, 60",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "nov, porque la mascota tiene menos vida.",
+        "rich": "nov, porque la mascota tiene menos vida.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Intimidación (nv. 39) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/08f8e4e3c4dc.png\" alt=\"\" loading=\"lazy\"> Intimidación (nv. 39) y",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Talentos",
+        "rich": "Talentos",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Intimidación: tu mascota aturde 3 s con +100 % de crítico",
+        "rich": "Intimidación: tu mascota aturde 3 s con +100 % de crítico",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Cólera de las bestias",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/08f8e4e3c4dc.png\" alt=\"\" loading=\"lazy\"> Cólera de las bestias",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "en ese golpe. Cólera de las bestias: furia de la mascota",
+        "rich": "en ese golpe. Cólera de las bestias: furia de la mascota",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "(nv. 40)",
+        "rich": "(nv. 40)",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "durante 18 s (+50 % de daño).",
+        "rich": "durante 18 s (+50 % de daño).",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Fuego rápido (nv. 26) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/645057ec1819.png\" alt=\"\" loading=\"lazy\"> Fuego rápido (nv. 26) y",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Rango único",
+        "rich": "Rango único",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Fuego rápido: gran subida de velocidad de ataque a",
+        "rich": "Fuego rápido: gran subida de velocidad de ataque a",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Fingir muerte (nv. 30)",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/645057ec1819.png\" alt=\"\" loading=\"lazy\"> Fingir muerte (nv. 30)",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "distancia por 15 s. Fingir muerte borra tu amenaza (30 s de",
+        "rich": "distancia por 15 s. Fingir muerte borra tu amenaza (30 s de",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "enfriamiento).",
+        "rich": "enfriamiento).",
+        "bold": false,
+        "sz": 9.795000076293945
       }
     ]
   },
@@ -429,47 +843,80 @@
     "blocks": [
       {
         "type": "line",
-        "text": "El error más común del cazador nuevo es gastar todo su maná en Tiro Arcano y Marca del cazador contra"
+        "plain": "El error más común del cazador nuevo es gastar todo su maná en Tiro Arcano y Marca del cazador contra",
+        "rich": "El error más común del cazador nuevo es gastar todo su maná en Tiro Arcano y Marca del cazador contra",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "cada monstruo. La clave en Forever es dejar que tu mascota y el auto-disparo trabajen:"
+        "plain": "cada monstruo. La clave en Forever es dejar que tu mascota y el auto-disparo trabajen:",
+        "rich": "cada monstruo. La clave en Forever es dejar que tu mascota y el auto-disparo trabajen:",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el auto-disparo. No uses Marca del"
+        "plain": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el auto-disparo. No uses Marca del",
+        "rich": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el auto-disparo. No uses Marca del",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "cazador en monstruos normales; resérvala para élites y jefes."
+        "plain": "cazador en monstruos normales; resérvala para élites y jefes.",
+        "rich": "cazador en monstruos normales; resérvala para élites y jefes.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "2. Picadura de serpiente tras el primer auto-disparo. Desde el nivel ~25: Invocar halcón en peleas largas"
+        "plain": "2. Picadura de serpiente tras el primer auto-disparo. Desde el nivel ~25: Invocar halcón en peleas largas",
+        "rich": "2. Picadura de serpiente tras el primer auto-disparo. Desde el nivel ~25: Invocar halcón en peleas largas",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "hasta tener 2 halcones; en monstruos que mueren rápido, Tiro Arcano (recuadro de la sección 1)."
+        "plain": "hasta tener 2 halcones; en monstruos que mueren rápido, Tiro Arcano (recuadro de la sección 1).",
+        "rich": "hasta tener 2 halcones; en monstruos que mueren rápido, Tiro Arcano (recuadro de la sección 1).",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "3. Deja trabajar al auto-disparo. Necesita 0,5 s de quietud antes de salir: muévete justo después de cada"
+        "plain": "3. Deja trabajar al auto-disparo. Necesita 0,5 s de quietud antes de salir: muévete justo después de cada",
+        "rich": "3. Deja trabajar al auto-disparo. Necesita 0,5 s de quietud antes de salir: muévete justo después de cada",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "disparo, no antes. Con Disciplina de las bestias recuperas maná mientras peleas y casi nunca tendrás"
+        "plain": "disparo, no antes. Con Disciplina de las bestias recuperas maná mientras peleas y casi nunca tendrás",
+        "rich": "disparo, no antes. Con Disciplina de las bestias recuperas maná mientras peleas y casi nunca tendrás",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "que beber."
+        "plain": "que beber.",
+        "rich": "que beber.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "4. Vigila la vida de tu mascota (desde el 10 nov aguanta menos): Aliviar mascota antes de que baje de la"
+        "plain": "4. Vigila la vida de tu mascota (desde el 10 nov aguanta menos): Aliviar mascota antes de que baje de la",
+        "rich": "4. Vigila la vida de tu mascota (desde el 10 nov aguanta menos): Aliviar mascota antes de que baje de la",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "mitad en élites o con 2-3 enemigos."
+        "plain": "mitad en élites o con 2-3 enemigos.",
+        "rich": "mitad en élites o con 2-3 enemigos.",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },
@@ -478,47 +925,259 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Datos tomados de la guía original (sistema de carcajes de Classic). ⚠ confirma bonos y precios en tu cliente."
+        "plain": "Datos tomados de la guía original (sistema de carcajes de Classic). ⚠ confirma bonos y precios en tu cliente.",
+        "rich": "Datos tomados de la guía original (sistema de carcajes de Classic). ⚠ confirma bonos y precios en tu cliente.",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "table",
         "headers": [
           "Nivel",
-          "Quéconseguir",
-          "Bono(guía original)",
+          "Qué conseguir",
+          "Bono (guía original)",
           "Dónde"
         ],
         "rows": [
           [
             "10",
-            "Mascota:Jabalíde Durotar(Carga)oAve rapaz",
-            "Cargainmoviliza 1s;eljabalí comecualquier comida",
-            "DomaralsalirdeCerrotajo Paraaprenderunrango . nuevodeMordeduraoZarpa:guardatumascotaenel establo domaunabestiaconelrangomásalto úsala2 , , peleashastaver\"Hasaprendido \" abandónalay … , enséñaseloatumascotaconAdiestramientodebestias ."
+            "Mascota: Jabalí de Durotar (Carga) o Ave rapaz",
+            "Carga inmoviliza 1 s; el jabalí come cualquier comida",
+            "Domar al salir de Cerrotajo. Para aprender un rango nuevo de Mordedura o Zarpa: guarda tu mascota en el establo, doma una bestia con el rango más alto, úsala 2 peleas hasta ver &quot;Has aprendido…&quot;, abandónala y enséñaselo a tu mascota con Adiestramiento de bestias."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
-        "type": "table",
-        "headers": [
-          "10y 25",
-          "Carcajmediano+ Flechaafilada(nv 10); . Flechanavaja(nv 25) .",
-          "~+10% velocidad⚠;35 . y75DPSde . munición⚠",
-          "Vendedoresdearcosysuministrosgeneralesen Cerrotajo OrgrimmaryElCruce , ."
-        ],
-        "rows": [
-          [
-            "30y 40",
-            "Carcajpesado(nv 30)y . Carcajdedesenfunde rápido(nv 40);Flecha . dentada(nv 40) .",
-            "~+12%y+13% velocidad⚠;~13 DPS⚠",
-            "LoscarcajeslosfabricanlosPeleteros(baratosenla CasadeSubastas);laflechalavendeunNPC Las . flechasybalasvelocesyanoseliganalrecogerlas(10 nov):búscalastambiénenlaCasadeSubastas ."
-          ],
-          [
-            "28 - 60",
-            "Mejoresarmasa distanciapormisiones",
-            "Altodañopor golpe",
-            "MisionesdeHemetNesingwaryenVegadeTuercespina (armas de nivel 33 -38) Otros arcos y ballestas de la guía . original ylasmazmorrasquemencionaba:⚠ , ."
-          ]
-        ]
+        "type": "line",
+        "plain": "10 y",
+        "rich": "10 y",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Carcaj mediano +",
+        "rich": "Carcaj mediano +",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "~+10 %",
+        "rich": "~+10 %",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Vendedores de arcos y suministros generales en",
+        "rich": "Vendedores de arcos y suministros generales en",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "velocidad ⚠; 3.5",
+        "rich": "velocidad ⚠; 3.5",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "25",
+        "rich": "25",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Flecha afilada (nv. 10);",
+        "rich": "Flecha afilada (nv. 10);",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Cerrotajo, Orgrimmar y El Cruce.",
+        "rich": "Cerrotajo, Orgrimmar y El Cruce.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Flecha navaja (nv. 25)",
+        "rich": "Flecha navaja (nv. 25)",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "y 7.5 DPS de",
+        "rich": "y 7.5 DPS de",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "munición ⚠",
+        "rich": "munición ⚠",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "30 y",
+        "rich": "30 y",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Carcaj pesado (nv. 30) y",
+        "rich": "Carcaj pesado (nv. 30) y",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "~+12 % y +13 %",
+        "rich": "~+12 % y +13 %",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Los carcajes los fabrican los Peleteros (baratos en la",
+        "rich": "Los carcajes los fabrican los Peleteros (baratos en la",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "velocidad ⚠; ~13",
+        "rich": "velocidad ⚠; ~13",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "40",
+        "rich": "40",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Carcaj de desenfunde",
+        "rich": "Carcaj de desenfunde",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Casa de Subastas); la flecha la vende un NPC. Las",
+        "rich": "Casa de Subastas); la flecha la vende un NPC. Las",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "DPS ⚠",
+        "rich": "DPS ⚠",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "rápido (nv. 40); Flecha",
+        "rich": "rápido (nv. 40); Flecha",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "flechas y balas veloces ya no se ligan al recogerlas (10",
+        "rich": "flechas y balas veloces ya no se ligan al recogerlas (10",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "dentada (nv. 40)",
+        "rich": "dentada (nv. 40)",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "nov): búscalas también en la Casa de Subastas.",
+        "rich": "nov): búscalas también en la Casa de Subastas.",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "28-",
+        "rich": "28-",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Mejores armas a",
+        "rich": "Mejores armas a",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Alto daño por",
+        "rich": "Alto daño por",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Misiones de Hemet Nesingwary en Vega de Tuercespina",
+        "rich": "Misiones de Hemet Nesingwary en Vega de Tuercespina",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "60",
+        "rich": "60",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "distancia por misiones",
+        "rich": "distancia por misiones",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "golpe",
+        "rich": "golpe",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "(armas de nivel 33-38). Otros arcos y ballestas de la guía",
+        "rich": "(armas de nivel 33-38). Otros arcos y ballestas de la guía",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "original, y las mazmorras que mencionaba: ⚠.",
+        "rich": "original, y las mazmorras que mencionaba: ⚠.",
+        "bold": false,
+        "sz": 9.795000076293945
       }
     ]
   },
@@ -527,69 +1186,156 @@
     "blocks": [
       {
         "type": "line",
-        "text": "El Cazador necesita ahorrar oro para la montura del nivel 40. Todo el oro que no gastes en rangos que no"
+        "plain": "El Cazador necesita ahorrar oro para la montura del nivel 40. Todo el oro que no gastes en rangos que no",
+        "rich": "El Cazador necesita ahorrar oro para la montura del nivel 40. Todo el oro que no gastes en rangos que no",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "necesitas lo puedes usar en tu montura, tus bolsas y tu equipo. Pasa por el instructor solo en los niveles"
+        "plain": "necesitas lo puedes usar en tu montura, tus bolsas y tu equipo. Pasa por el instructor solo en los niveles",
+        "rich": "necesitas lo puedes usar en tu montura, tus bolsas y tu equipo. Pasa por el instructor solo en los niveles",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "pares clave: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58 y 60. Nuevo (10"
+        "plain": "pares clave: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58 y 60. Nuevo (10",
+        "rich": "pares clave: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58 y 60. Nuevo (10",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "nov): desde el nivel 48 las misiones dan oro; entrégalas al terminarlas."
+        "plain": "nov): desde el nivel 48 las misiones dan oro; entrégalas al terminarlas.",
+        "rich": "nov): desde el nivel 48 las misiones dan oro; entrégalas al terminarlas.",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Habilidad",
-          "Hastaquérango",
-          "Porqué"
+          "Hasta qué rango",
+          "Por qué"
         ],
         "rows": [
           [
-            "Aspectodelhalcón Picaduradeserpiente , , Multidisparo Aliviarmascota ,",
-            "Todoslosrangos",
-            "Sontudañoytusustentodel nivel10al60 ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del halcón, Picadura de serpiente, Multidisparo, Aliviar mascota",
+            "Todos los rangos",
+            "Son tu daño y tu sustento del nivel 10 al 60."
           ],
           [
-            "TiroArcano",
-            "Todoslosrangos",
-            "Desdeel10novtodoslos rangoscuestanel11%del manábase asíquesubirloya , notecastigaelmaná Sigue . siendotugolpeparamonstruos quemuerenrápido ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+            "Tiro Arcano",
+            "Todos los rangos",
+            "Desde el 10 nov todos los rangos cuestan el 11 % del maná base, así que subirlo ya no te castiga el maná. Sigue siendo tu golpe para monstruos que mueren rápido."
           ],
           [
-            "Aspectodelguepardo(nv 20) Fuegorápido . , (26) Fingirmuerte(30) ,",
-            "Rangoúnico: cómpralasal desbloquearse",
-            "Movilidadpermanente , explosióndedañoyreiniciode combate ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/52f8c452bb53.png\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del guepardo (nv. 20), Fuego rápido (26), Fingir muerte (30)",
+            "Rango único: cómpralas al desbloquearse",
+            "Movilidad permanente, explosión de daño y reinicio de combate."
           ],
           [
-            "Marcadelcazador",
-            "Niveles6 22 40 58 , , ,",
-            "Ú salaenjefes élitesy , enemigosduros ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec8439fcb75e.png\" alt=\"\" loading=\"lazy\">",
+            "Marca del cazador",
+            "Niveles 6, 22, 40, 58",
+            "Úsala en jefes, élites y enemigos duros."
           ],
           [
-            "CortaralasyGolpederaptor",
-            "Cortaralas:solo rango1 ·Raptor: hastaelnv 16 .",
-            "Cortaralasrango1frenaigual porcasi0demaná Nogastes . enrangoscuerpoacuerpo altos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d528cff7f031.png\" alt=\"\" loading=\"lazy\">",
+            "Cortar alas y Golpe de raptor",
+            "Cortar alas: solo rango 1 · Raptor: hasta el nv. 16",
+            "Cortar alas rango 1 frena igual por casi 0 de maná. No gastes en rangos cuerpo a cuerpo altos."
           ],
           [
-            "TrampacongelanteyTrampadeescarcha",
-            "Congelante:rango1 (nv 20)yrango2 . (nv 40);Escarcha: . nv 28 .",
-            "Congelanaunsegundo monstruomientrastumascota mataalprimero ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8d3545fdb959.png\" alt=\"\" loading=\"lazy\">",
+            "Trampa congelante y Trampa de escarcha",
+            "Congelante: rango 1 (nv. 20) y rango 2 (nv. 40); Escarcha: nv. 28",
+            "Congelan a un segundo monstruo mientras tu mascota mata al primero."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
-        "type": "table",
-        "headers": [
-          "",
-          "Nocompres:Mordedurademangosta , Picaduradeescorpión Picaduradevíbora , , Disparodedistracción(rango2+) , Separación Trampadeinmolación Trampa , , explosiva Ojodelabestia Vistadehalcón , , , Aspectodelamanadaydelanaturaleza , Descarga(Volley)",
-          "Ningúnrango",
-          "Ahorrastodoeseoro Descarga . ademássecortasitemueves (11nov) ."
-        ],
-        "rows": []
+        "type": "line",
+        "plain": "No compres: Mordedura de mangosta,",
+        "rich": "No compres: Mordedura de mangosta,",
+        "bold": true,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Ningún rango",
+        "rich": "Ningún rango",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Ahorras todo ese oro. Descarga",
+        "rich": "Ahorras todo ese oro. Descarga",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Picadura de escorpión, Picadura de víbora,",
+        "rich": "Picadura de escorpión, Picadura de víbora,",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "además se corta si te mueves",
+        "rich": "además se corta si te mueves",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Disparo de distracción (rango 2+),",
+        "rich": "Disparo de distracción (rango 2+),",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "(11 nov).",
+        "rich": "(11 nov).",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Separación, Trampa de inmolación, Trampa",
+        "rich": "Separación, Trampa de inmolación, Trampa",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "explosiva, Ojo de la bestia, Vista de halcón,",
+        "rich": "explosiva, Ojo de la bestia, Vista de halcón,",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Aspecto de la manada y de la naturaleza,",
+        "rich": "Aspecto de la manada y de la naturaleza,",
+        "bold": false,
+        "sz": 9.795000076293945
+      },
+      {
+        "type": "line",
+        "plain": "Descarga (Volley)",
+        "rich": "Descarga (Volley)",
+        "bold": false,
+        "sz": 9.795000076293945
       }
     ]
   },
@@ -598,127 +1344,146 @@
     "blocks": [
       {
         "type": "line",
-        "text": "El 10 de noviembre no hubo cambios en los talentos del cazador; el árbol sigue igual."
+        "plain": "El 10 de noviembre no hubo cambios en los talentos del cazador; el árbol sigue igual.",
+        "rich": "El 10 de noviembre no hubo cambios en los talentos del cazador; el árbol sigue igual.",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "table",
         "headers": [
           "Niveles",
           "Talento",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
-            "10 14 –",
-            "Aspectosmortales5/5(Dominiode Bestias)",
-            "Procsde+30%develocidadconAspectodelhalcón(2 %deprobabilidadporrango) ."
+            "10–14",
+            "Aspectos mortales 5/5 (Dominio de Bestias)",
+            "Procs de +30 % de velocidad con Aspecto del halcón (2 % de probabilidad por rango)."
           ],
           [
-            "15 16 –",
-            "Fuegoenfocado2/2",
-            "Másdañoparatiytumascotamientraslamascotaestá activa(+1%porrango) ."
+            "15–16",
+            "Fuego enfocado 2/2",
+            "Más daño para ti y tu mascota mientras la mascota está activa (+1 % por rango)."
           ],
           [
-            "17 19 –",
-            "Adiestramientoderesistencia/Revivir mascotamejorado(3pts)",
-            "Mássaludyarmaduraparalamascota;abrelafila3 . Másútildesdeel10nov ."
+            "17–19",
+            "Adiestramiento de resistencia / Revivir mascota mejorado (3 pts)",
+            "Más salud y armadura para la mascota; abre la fila 3. Más útil desde el 10 nov."
           ],
           [
             "20",
-            "Prestezabestial1/1",
-            "Tumascotacorremásyllegaprimeroalenemigo ."
+            "Presteza bestial 1/1",
+            "Tu mascota corre más y llega primero al enemigo."
           ],
           [
-            "21 22 –",
-            "Encontrarcamino2/2",
-            "MásvelocidadconAspectodelguepardo(+36%en total) ."
+            "21–22",
+            "Encontrar camino 2/2",
+            "Más velocidad con Aspecto del guepardo (+36 % en total)."
           ],
           [
-            "23 24 –",
-            "Furiadesatada2/5",
-            "Primerospuntosdedañoparamascotayhalcones ."
+            "23–24",
+            "Furia desatada 2/5",
+            "Primeros puntos de daño para mascota y halcones."
           ],
           [
             "~25",
-            "Invocarhalcón1/1⚠",
-            "Versección1(halcón+80%desdeel10nov) ."
+            "Invocar halcón 1/1 ⚠",
+            "Ver sección 1 (halcón +80 % desde el 10 nov)."
           ],
           [
-            "26 28 –",
-            "CompletarFuriadesatada5/5",
-            "+20%dedañoparatumascotayloshalcones ."
+            "26–28",
+            "Completar Furia desatada 5/5",
+            "+20 % de daño para tu mascota y los halcones."
           ],
           [
             "29",
-            "Ferocidad1/5",
-            "Abrelafila5 ."
+            "Ferocidad 1/5",
+            "Abre la fila 5."
           ],
           [
-            "30 31 –",
-            "Disciplinadelasbestias2/2",
-            "MásEnfoqueparalamascota;partedeturegeneración demanásigueactivaallanzar ."
+            "30–31",
+            "Disciplina de las bestias 2/2",
+            "Más Enfoque para la mascota; parte de tu regeneración de maná sigue activa al lanzar."
           ],
           [
-            "32 35 –",
-            "CompletarFerocidad5/5",
-            "Másprobabilidaddecríticoparalamascota ."
+            "32–35",
+            "Completar Ferocidad 5/5",
+            "Más probabilidad de crítico para la mascota."
           ],
           [
-            "36 38 –",
-            "Frenesí3/5",
-            "Cadacríticodelamascotaledavelocidaddeataque8 s ."
+            "36–38",
+            "Frenesí 3/5",
+            "Cada crítico de la mascota le da velocidad de ataque 8 s."
           ],
           [
             "39",
-            "Intimidación1/1",
-            "Aturdimientode3sconcríticoasegurado ."
+            "Intimidación 1/1",
+            "Aturdimiento de 3 s con crítico asegurado."
           ],
           [
             "40",
-            "Cóleradelasbestias1/1",
-            "Furiadelamascota18s(+50%dedaño) ."
+            "Cólera de las bestias 1/1",
+            "Furia de la mascota 18 s (+50 % de daño)."
           ],
           [
-            "41 45 –",
-            "Ataquesletales5/5(Puntería)",
-            "+5%decríticoatodostusataques ."
+            "41–45",
+            "Ataques letales 5/5 (Puntería)",
+            "+5 % de crítico a todos tus ataques."
           ],
           [
-            "46 50 –",
-            "Punteríacuidadosa5/5",
-            "TuPoderdeAtaquesubeconelIntelecto(hasta100% con5/5) ."
+            "46–50",
+            "Puntería cuidadosa 5/5",
+            "Tu Poder de Ataque sube con el Intelecto (hasta 100 % con 5/5)."
           ],
           [
-            "51 52 –",
-            "Matanzarápida2/2",
-            "ReduceelenfriamientodeFuegorápidoypotenciatu siguientedisparotrasunamuerte ."
+            "51–52",
+            "Matanza rápida 2/2",
+            "Reduce el enfriamiento de Fuego rápido y potencia tu siguiente disparo tras una muerte."
           ],
           [
-            "53 55 –",
-            "Picadurasmejoradas3/3",
-            "+20%dedañodePicaduradeserpiente ."
+            "53–55",
+            "Picaduras mejoradas 3/3",
+            "+20 % de daño de Picadura de serpiente."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "56–60"
+        "plain": "56–60",
+        "rich": "56–60",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Golpes mortales 5/5"
+        "plain": "Golpes mortales 5/5",
+        "rich": "Golpes mortales 5/5",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Más daño crítico en ataques a distancia."
+        "plain": "Más daño crítico en ataques a distancia.",
+        "rich": "Más daño crítico en ataques a distancia.",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Los porcentajes por rango de Matanza rápida, Picaduras mejoradas y Golpes mortales no están publicados; verifica en tu árbol"
+        "plain": "Los porcentajes por rango de Matanza rápida, Picaduras mejoradas y Golpes mortales no están publicados; verifica en tu árbol",
+        "rich": "Los porcentajes por rango de Matanza rápida, Picaduras mejoradas y Golpes mortales no están publicados; verifica en tu árbol",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "line",
-        "text": "al invertir los puntos. ⚠"
+        "plain": "al invertir los puntos. ⚠",
+        "rich": "al invertir los puntos. ⚠",
+        "bold": false,
+        "sz": 8.797499656677246
       }
     ]
   },
@@ -727,51 +1492,87 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Desuello + Herboristería (o Minería) junto con Primeros Auxilios y Cocina rango 1 te evitan parar en"
+        "plain": "Desuello + Herboristería (o Minería) junto con Primeros Auxilios y Cocina rango 1 te evitan parar en",
+        "rich": "Desuello + Herboristería (o Minería) junto con Primeros Auxilios y Cocina rango 1 te evitan parar en",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "ciudades y te dan oro para tus rangos, tu montura y tu equipo. Con Aspecto del guepardo y tu mascota"
+        "plain": "ciudades y te dan oro para tus rangos, tu montura y tu equipo. Con Aspecto del guepardo y tu mascota",
+        "rich": "ciudades y te dan oro para tus rangos, tu montura y tu equipo. Con Aspecto del guepardo y tu mascota",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "desuellas muy rápido."
+        "plain": "desuellas muy rápido.",
+        "rich": "desuellas muy rápido.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Desuello + Herboristería/Minería: vende el cuero ligero y medio al vendedor NPC; guarda o envía a un"
+        "plain": "Desuello + Herboristería/Minería: vende el cuero ligero y medio al vendedor NPC; guarda o envía a un",
+        "rich": "Desuello + Herboristería/Minería: vende el cuero ligero y medio al vendedor NPC; guarda o envía a un",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "personaje secundario el cuero pesado y superior y las hierbas o minerales para venderlos en la Casa de"
+        "plain": "personaje secundario el cuero pesado y superior y las hierbas o minerales para venderlos en la Casa de",
+        "rich": "personaje secundario el cuero pesado y superior y las hierbas o minerales para venderlos en la Casa de",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Subastas. Desde el 17 nov el depósito mínimo baja a 1 cobre."
+        "plain": "Subastas. Desde el 17 nov el depósito mínimo baja a 1 cobre.",
+        "rich": "Subastas. Desde el 17 nov el depósito mínimo baja a 1 cobre.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Cocina + Primeros Auxilios: cocina la carne de las bestias que desuellas para alimentar gratis a tu"
+        "plain": "Cocina + Primeros Auxilios: cocina la carne de las bestias que desuellas para alimentar gratis a tu",
+        "rich": "Cocina + Primeros Auxilios: cocina la carne de las bestias que desuellas para alimentar gratis a tu",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "mascota, y usa vendas para curarte sin gastar maná."
+        "plain": "mascota, y usa vendas para curarte sin gastar maná.",
+        "rich": "mascota, y usa vendas para curarte sin gastar maná.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "⚠ Sin confirmar todavía (la guía original lo daba por hecho): que en Forever puedas aprender"
+        "plain": "⚠ Sin confirmar todavía (la guía original lo daba por hecho): que en Forever puedas aprender",
+        "rich": "⚠ Sin confirmar todavía (la guía original lo daba por hecho): que en Forever puedas aprender",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Experto al nivel 10 y Artesano al nivel 25, los Puntos de Legado al subir las profesiones a 150, 225 y"
+        "plain": "Experto al nivel 10 y Artesano al nivel 25, los Puntos de Legado al subir las profesiones a 150, 225 y",
+        "rich": "Experto al nivel 10 y Artesano al nivel 25, los Puntos de Legado al subir las profesiones a 150, 225 y",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "300, y materiales raros extra al desollar. Sobre la Fogata: el 10 nov Blizzard bajó el requisito del"
+        "plain": "300, y materiales raros extra al desollar. Sobre la Fogata: el 10 nov Blizzard bajó el requisito del",
+        "rich": "300, y materiales raros extra al desollar. Sobre la Fogata: el 10 nov <span class=\"badge-src b\">Blizzard</span> bajó el requisito del",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Journeyman Campfire Kit a Cocina 90 (antes 140); el nombre en español del objeto: ⚠."
+        "plain": "Journeyman Campfire Kit a Cocina 90 (antes 140); el nombre en español del objeto: ⚠.",
+        "rich": "Journeyman Campfire Kit a Cocina 90 (antes 140); el nombre en español del objeto: ⚠.",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },
@@ -780,31 +1581,52 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Ordenar (+5 % daño de tu mascota) y Furia sangrienta (+10 % Poder de Ataque) son bonos directos"
+        "plain": "Ordenar (+5 % daño de tu mascota) y Furia sangrienta (+10 % Poder de Ataque) son bonos directos",
+        "rich": "Ordenar (+5 % daño de tu mascota) y Furia sangrienta (+10 % Poder de Ataque) son bonos directos",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "para un estilo donde tu mascota hace gran parte del daño."
+        "plain": "para un estilo donde tu mascota hace gran parte del daño.",
+        "rich": "para un estilo donde tu mascota hace gran parte del daño.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Firmeza (−20 % de duración de aturdimientos) ayuda en PvP y en zonas con élites."
+        "plain": "Firmeza (−20 % de duración de aturdimientos) ayuda en PvP y en zonas con élites.",
+        "rich": "Firmeza (−20 % de duración de aturdimientos) ayuda en PvP y en zonas con élites.",
+        "bold": true,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "La Horda encadena Durotar → Los Baldíos → Sierra Espolón → Vallefresno → Las Mil Agujas sin cruzar"
+        "plain": "La Horda encadena Durotar → Los Baldíos → Sierra Espolón → Vallefresno → Las Mil Agujas sin cruzar",
+        "rich": "La Horda encadena Durotar → Los Baldíos → Sierra Espolón → Vallefresno → Las Mil Agujas sin cruzar",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "continentes, lo que acorta tu ruta y te ahorra oro y tiempo."
+        "plain": "continentes, lo que acorta tu ruta y te ahorra oro y tiempo.",
+        "rich": "continentes, lo que acorta tu ruta y te ahorra oro y tiempo.",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "Subir con Dominio de Bestias es una de las rutas más rápidas en solitario: tu mascota tankea y tú"
+        "plain": "Subir con Dominio de Bestias es una de las rutas más rápidas en solitario: tu mascota tankea y tú",
+        "rich": "Subir con Dominio de Bestias es una de las rutas más rápidas en solitario: tu mascota tankea y tú",
+        "bold": false,
+        "sz": 10.5
       },
       {
         "type": "line",
-        "text": "disparas casi sin gastar maná (con Aliviar mascota para las élites)."
+        "plain": "disparas casi sin gastar maná (con Aliviar mascota para las élites).",
+        "rich": "disparas casi sin gastar maná (con Aliviar mascota para las élites).",
+        "bold": false,
+        "sz": 10.5
       }
     ]
   },
@@ -813,87 +1635,150 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Escribe el nombre de cada habilidad tal y como aparece en TU cliente. En una misma macro solo se puede lanzar una habilidad"
+        "plain": "Escribe el nombre de cada habilidad tal y como aparece en TU cliente. En una misma macro solo se puede lanzar una habilidad",
+        "rich": "Escribe el nombre de cada habilidad tal y como aparece en TU cliente. En una misma macro solo se puede lanzar una habilidad",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "line",
-        "text": "que use el tiempo global."
+        "plain": "que use el tiempo global.",
+        "rich": "que use el tiempo global.",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "line",
-        "text": "Macro 1 — Apertura universal (mascota + auto-disparo)"
+        "plain": "Macro 1 — Apertura universal (mascota + auto-disparo)",
+        "rich": "Macro 1 — Apertura universal (mascota + auto-disparo)",
+        "bold": true,
+        "sz": 10.994999885559082
       },
       {
         "type": "line",
-        "text": "#showtooltip Disparo automático"
+        "plain": "#showtooltip Disparo automático",
+        "rich": "#showtooltip Disparo automático",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/petattack"
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast !Disparo automático"
+        "plain": "/cast !Disparo automático",
+        "rich": "/cast!Disparo automático",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "Macro 2 — Invocar halcón y ordenar ataque (desde el nivel ~25)"
+        "plain": "Macro 2 — Invocar halcón y ordenar ataque (desde el nivel ~25)",
+        "rich": "Macro 2 — Invocar halcón y ordenar ataque (desde el nivel ~25)",
+        "bold": true,
+        "sz": 10.994999885559082
       },
       {
         "type": "line",
-        "text": "#showtooltip Invocar halcón"
+        "plain": "#showtooltip Invocar halcón",
+        "rich": "#showtooltip Invocar halcón",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/petattack"
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast Invocar halcón"
+        "plain": "/cast Invocar halcón",
+        "rich": "/cast Invocar halcón",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "Macro 3 — Ráfaga de poder (Furia sangrienta + Cólera de las bestias + Fuego rápido)"
+        "plain": "Macro 3 — Ráfaga de poder (Furia sangrienta + Cólera de las bestias + Fuego rápido)",
+        "rich": "Macro 3 — Ráfaga de poder (Furia sangrienta + Cólera de las bestias + Fuego rápido)",
+        "bold": true,
+        "sz": 10.994999885559082
       },
       {
         "type": "line",
-        "text": "#showtooltip Cólera de las bestias"
+        "plain": "#showtooltip Cólera de las bestias",
+        "rich": "#showtooltip Cólera de las bestias",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast Furia sangrienta"
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast Cólera de las bestias"
+        "plain": "/cast Cólera de las bestias",
+        "rich": "/cast Cólera de las bestias",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast Fuego rápido"
+        "plain": "/cast Fuego rápido",
+        "rich": "/cast Fuego rápido",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "Macro 4 — Reinicio de combate (Fingir muerte)"
+        "plain": "Macro 4 — Reinicio de combate (Fingir muerte)",
+        "rich": "Macro 4 — Reinicio de combate (Fingir muerte)",
+        "bold": true,
+        "sz": 10.994999885559082
       },
       {
         "type": "line",
-        "text": "#showtooltip Fingir muerte"
+        "plain": "#showtooltip Fingir muerte",
+        "rich": "#showtooltip Fingir muerte",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/stopattack"
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/petfollow"
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "/cast Fingir muerte"
+        "plain": "/cast Fingir muerte",
+        "rich": "/cast Fingir muerte",
+        "bold": false,
+        "sz": 9.494999885559082
       },
       {
         "type": "line",
-        "text": "Lanza la Trampa congelante con su propio botón después de Fingir muerte."
+        "plain": "Lanza la Trampa congelante con su propio botón después de Fingir muerte.",
+        "rich": "Lanza la Trampa congelante con su propio botón después de Fingir muerte.",
+        "bold": false,
+        "sz": 8.797499656677246
       }
     ]
   },
@@ -902,52 +1787,56 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Lista de la guía original; confirma la compatibilidad con WoW: Forever al instalarlos."
+        "plain": "Lista de la guía original; confirma la compatibilidad con WoW: Forever al instalarlos.",
+        "rich": "Lista de la guía original; confirma la compatibilidad con WoW: Forever al instalarlos.",
+        "bold": false,
+        "sz": 8.797499656677246
       },
       {
         "type": "table",
         "headers": [
           "Addon",
-          "ParaquésirvealCazadorBestias"
+          "Para qué sirve al Cazador Bestias"
         ],
         "rows": [
           [
-            "WeaponSwingTimer(o WeakAurasAutoShot)",
-            "Muestra la barra del auto-disparo para moverte entre disparos sin cancelar ninguno ."
+            "WeaponSwingTimer (o WeakAuras AutoShot)",
+            "Muestra la barra del auto-disparo para moverte entre disparos sin cancelar ninguno."
           ],
           [
-            "PlaterNameplates",
-            "Vesielmonstruosigueentumascotaogirahaciati;controlaladuraciónde Picaduradeserpiente ."
+            "Plater Nameplates",
+            "Ve si el monstruo sigue en tu mascota o gira hacia ti; controla la duración de Picadura de serpiente."
           ],
           [
             "WeakAuras",
-            "Alertas:vidabajadelamascota(Aliviarmascota;másimportantedesdeel 10nov) CóleradelasbestiasactivayduracióndeInvocarhalcón , ."
+            "Alertas: vida baja de la mascota (Aliviar mascota; más importante desde el 10 nov), Cólera de las bestias activa y duración de Invocar halcón."
           ],
           [
             "OmniCC",
-            "SegundosrestantesdeFuegorápido Intimidación FingirmuerteyCólerade , , lasbestias ."
+            "Segundos restantes de Fuego rápido, Intimidación, Fingir muerte y Cólera de las bestias."
           ],
           [
-            "LeatrixPlus",
-            "Escribe/ltp:activaelbotínrápido aceptarmisionesautomáticamentey , venderlabasuragris ."
+            "Leatrix Plus",
+            "Escribe /ltp: activa el botín rápido, aceptar misiones automáticamente y vender la basura gris."
           ],
           [
             "Questie",
-            "UbicacionesparadomaralZancudo alCangrejoyalEscórpido ypuntosde , , lasmisionesdeNesingwary ."
+            "Ubicaciones para domar al Zancudo, al Cangrejo y al Escórpido, y puntos de las misiones de Nesingwary."
           ],
           [
             "GatherMate2",
-            "Concentracionesdebestiasparadesollarynodosdehierbas/minerales ."
+            "Concentraciones de bestias para desollar y nodos de hierbas/minerales."
           ],
           [
             "Auctionator",
-            "Preciosdecueropesado gruesoyrugosoparafinanciartumonturadelnivel , 40 ."
+            "Precios de cuero pesado, grueso y rugoso para financiar tu montura del nivel 40."
           ],
           [
             "Postal",
-            "Envíacarnes cuerosyproyectilesatuspersonajessecundariosyvacíael , buzónconunclic ."
+            "Envía carnes, cueros y proyectiles a tus personajes secundarios y vacía el buzón con un clic."
           ]
-        ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -957,46 +1846,65 @@
       {
         "type": "table",
         "headers": [
-          "Antesenlaguía",
-          "Ahora(clienteenespañol Wowhead) ,",
+          "Antes en la guía",
+          "Ahora (cliente en español, Wowhead)",
           "Inglés"
         ],
         "rows": [
           [
-            "Disparoarcano",
-            "TiroArcano",
-            "ArcaneShot"
+            "Disparo arcano",
+            "Tiro Arcano",
+            "Arcane Shot"
           ],
           [
-            "Rompermaldición",
-            "Trizarmaldición",
-            "ShatterCurse"
+            "Romper maldición",
+            "Trizar maldición",
+            "Shatter Curse"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Descarga ⚠ (nombre por confirmar)"
+        "plain": "Descarga ⚠ (nombre por confirmar)",
+        "rich": "Descarga ⚠ (nombre por confirmar)",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Salva"
+        "plain": "Salva",
+        "rich": "Salva",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Volley"
+        "plain": "Volley",
+        "rich": "Volley",
+        "bold": false,
+        "sz": 9.795000076293945
       },
       {
         "type": "line",
-        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Datos revisados con las notas oficiales de"
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Datos revisados con las notas oficiales de",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Datos revisados con las notas oficiales de",
+        "bold": false,
+        "sz": 8.497499465942383
       },
       {
         "type": "line",
-        "text": "Blizzard (10 nov 2026) y los hotfixes del 11, 13 y 14 nov (foros oficiales), Wowhead (WoW Forever, español), Maxroll, Method y"
+        "plain": "Blizzard (10 nov 2026) y los hotfixes del 11, 13 y 14 nov (foros oficiales), Wowhead (WoW Forever, español), Maxroll, Method y",
+        "rich": "<span class=\"badge-src b\">Blizzard</span> (10 nov 2026) y los hotfixes del 11, 13 y 14 nov (foros oficiales), Wowhead (WoW Forever, español), Maxroll, Method y",
+        "bold": false,
+        "sz": 8.497499465942383
       },
       {
         "type": "line",
-        "text": "ForeverChanges. Revisión: 15 nov 2026."
+        "plain": "ForeverChanges. Revisión: 15 nov 2026.",
+        "rich": "ForeverChanges. Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 8.497499465942383
       }
     ]
   }

@@ -1,38 +1,62 @@
 [
   {
-    "title": "Presentación y aviso",
+    "title": "Presentación",
     "blocks": [
       {
         "type": "line",
-        "text": "Protección (1–60)"
+        "plain": "Protección (1–60)",
+        "rich": "Protección (1–60)",
+        "bold": false,
+        "sz": 15.75
       },
       {
         "type": "line",
-        "text": "El Guerrero de escudo es la forma más segura y rápida de subir al Guerrero en Forever: build de Protección para misiones, la mejor raza (Orco) y lo"
+        "plain": "El Guerrero de escudo es la forma más segura y rápida de subir al Guerrero en Forever: build de Protección para misiones, la mejor raza (Orco) y lo",
+        "rich": "El Guerrero de escudo es la forma más segura y rápida de subir al Guerrero en Forever: build de Protección para misiones, la mejor raza ( Orco ) y lo",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "que cambió con los hotfixes hasta el 16 de noviembre de 2026."
+        "plain": "que cambió con los hotfixes hasta el 16 de noviembre de 2026.",
+        "rich": "que cambió con los hotfixes hasta el 16 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 16 de noviembre de 2026."
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 16 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 16 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía nueva: 13 de noviembre de 2026, actualizada el 17 de noviembre."
+        "plain": "Guía nueva: 13 de noviembre de 2026, actualizada el 17 de noviembre.",
+        "rich": "Guía nueva: 13 de noviembre de 2026, actualizada el 17 de noviembre.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta"
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> base de datos del servidor o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);"
+        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
+        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español ( Wowhead );",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "al final hay una tabla con los nombres que puedes ver distintos."
+        "plain": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -42,182 +66,167 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Armas: Golpesdebarridoyanopierdecargassinogolpeaaun",
-            "Blizzard",
-            "SoloafectaalavariantedeArmas:ya"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Armas: <img class=\"inline-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\"> Golpes de barrido ya no pierde cargas si no golpea a un segundo objetivo.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Solo afecta a la variante de Armas: ya puedes activarlo antes de juntar dos enemigos sin desperdiciarlo."
           ],
           [
-            "segundoobjetivo .",
-            "10nov",
-            "puedesactivarloantesdejuntardos"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno ya no muestra su duración en el enemigo en el Administrador de reutilizaciones; solo su tiempo de reutilización.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Para ver si el efecto sigue activo, mira el enemigo (o usa WeakAuras)."
           ],
           [
-            "",
-            "",
-            "enemigossindesperdiciarlo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El texto de <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Golpes temerarios ahora dice que activa <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Bebedor de entrañas (ya lo hacía).",
+            "<span class=\"badge-src b\">Blizzard 6 nov</span>",
+            "Nada: era solo el texto."
           ],
           [
-            "TruenoyanomuestrasuduraciónenelenemigoenelAdministrador",
-            "Blizzard 9",
-            "Paraversielefectosigueactivo mira ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El Administrador de reutilizaciones muestra bien la duración de los controles aunque haya rendimientos decrecientes o reducciones como la del Orco.",
+            "<span class=\"badge-src b\">Blizzard 6 nov</span>",
+            "Ya ves el tiempo real que te queda aturdido con <img class=\"inline-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\"> Firmeza."
           ],
           [
-            "dereutilizaciones;solosutiempodereutilización .",
-            "nov",
-            "elenemigo(ousaWeakAuras) ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ce4a98d003c2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "La Piedra de afilar basta ⚠ (Coarse Grinding Stone) ahora sube Herrería hasta 90 (antes 75). Bloody Claws of Attack ⚠ ahora sí dan +1 a la habilidad con armas de puño.",
+            "<span class=\"badge-src b\">Blizzard 10 y 11 nov</span>",
+            "Herrería sube más barata al principio."
           ],
           [
-            "Eltextode Golpestemerariosahoradicequeactiva Bebedorde",
-            "Blizzard 6",
-            "Nada:erasoloeltexto ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/99a8cbe0db97.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/974fde96a46e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mazmorras: +50 % de experiencia por enemigo (9 nov). Casi todas las misiones de nivel 48 o más ahora también dan oro (10 nov). Las monturas de los vendedores raciales se ligan al recogerlas (10 nov).",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Entrega tus misiones al momento: ya no vale la pena guardarlas. Las mazmorras rinden más que en el lanzamiento."
           ],
           [
-            "entrañas(yalohacía) .",
-            "nov",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f0f36ba3070c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sastrería: las bolsas de lana, seda y tejido mágico piden 1 rollo más y tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de seda verde y negra: 12; Bolsa de tejido mágico rojo: 14).",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Las bolsas valen más: cómpralas o pídelas a un sastre."
           ],
           [
-            "ElAdministradordereutilizacionesmuestrabienladuracióndelos",
-            "Blizzard 6",
-            "Yaveseltiemporealquetequeda"
-          ],
-          [
-            "controlesaunquehayarendimientosdecrecientesoreduccionescomola",
-            "nov",
-            "aturdidocon Firmeza ."
-          ],
-          [
-            "delOrco .",
-            "",
-            ""
-          ],
-          [
-            "LaPiedradeafilarbasta⚠(CoarseGrindingStone)ahorasubeHerrería",
-            "Blizzard",
-            "Herreríasubemásbarataalprincipio ."
-          ],
-          [
-            "hasta90(antes75) BloodyClawsofAttack⚠ahorasídan+1ala . habilidadconarmasdepuño .",
-            "10y11nov",
-            ""
-          ],
-          [
-            "Mazmorras:+50%deexperienciaporenemigo(9nov) Casitodaslas .",
-            "Blizzard 9",
-            "Entregatusmisionesalmomento:ya"
-          ],
-          [
-            "misionesdenivel48omásahoratambiéndanoro(10nov) Lasmonturas .",
-            "y10nov",
-            "novalelapenaguardarlas Las ."
-          ],
-          [
-            "delosvendedoresracialesseliganalrecogerlas(10nov) .",
-            "",
-            "mazmorrasrindenmásqueenel"
-          ],
-          [
-            "",
-            "",
-            "lanzamiento ."
-          ],
-          [
-            "Sastrería:lasbolsasdelana sedaytejidomágicopiden1rollomásy ,",
-            "Blizzard 11",
-            "Lasbolsasvalenmás:cómpralaso"
-          ],
-          [
-            "tienenmáscasillas(Bolsadelanarojayverde:10;Mochiladesedaverdey negra:12;Bolsadetejidomágicorojo:14) .",
-            "nov",
-            "pídelasaunsastre ."
-          ],
-          [
-            "Granadasdehierro:elvendedorlaspagaa1plata25cobres(antes5",
-            "Blizzard",
-            "Nofabriquesesaspiezaspara"
-          ],
-          [
-            "platas) EncantarbotasybrazalesconEspírituinferiorahoradaEspíritude .",
-            "10nov",
-            "venderlasalvendedor Lasgranadas ."
-          ],
-          [
-            "verdad(antesdabaresistencia) Losvendedorespaganmenosporalgunas .",
-            "",
-            "seusan nosevenden , ."
-          ],
-          [
-            "armadurasligadasdePeletería SastreríayHerrería , .",
-            "",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f8882829ae4a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2e29715fb47d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Granadas de hierro: el vendedor las paga a 1 plata 25 cobres (antes 5 platas). Encantar botas y brazales con Espíritu inferior ahora da Espíritu de verdad (antes daba resistencia). Los vendedores pagan menos por algunas armaduras ligadas de Peletería, Sastrería y Herrería.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "No fabriques esas piezas para venderlas al vendedor. Las granadas se usan, no se venden."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "Análisis: por qué Protección es lo mejor para subir. Los hotfixes casi no tocaron al Guerrero, así que el análisis se basa en cómo funciona"
+        "plain": "Análisis: por qué Protección es lo mejor para subir. Los hotfixes casi no tocaron al Guerrero, así que el análisis se basa en cómo funciona",
+        "rich": "Análisis: por qué Protección es lo mejor para subir. Los hotfixes casi no tocaron al Guerrero, así que el análisis se basa en cómo funciona",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Forever desde su lanzamiento Comunidad :"
+        "plain": "Forever desde su lanzamiento Comunidad :",
+        "rich": "Forever desde su lanzamiento <span class=\"badge-src c\">Comunidad</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "La ira ya no depende del daño que haces: cada golpe da una cantidad fija según la velocidad del arma. Un Guerrero con escudo ya no se"
+        "plain": "La ira ya no depende del daño que haces: cada golpe da una cantidad fija según la velocidad del arma. Un Guerrero con escudo ya no se",
+        "rich": "La ira ya no depende del daño que haces: cada golpe da una cantidad fija según la velocidad del arma. Un Guerrero con escudo ya no se",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "queda sin ira."
+        "plain": "queda sin ira.",
+        "rich": "queda sin ira.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "El escudo da ira:"
+        "plain": "El escudo da ira:",
+        "rich": "El escudo da ira: <img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Especialización en escudos (ira al bloquear) y"
+        "plain": "Especialización en escudos (ira al bloquear) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\"> Especialización en escudos ( ira al bloquear ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Maestro de defensa (ira al esquivar o parar). Cuanto más te pegan,"
+        "plain": "Maestro de defensa (ira al esquivar o parar). Cuanto más te pegan,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Maestro de defensa ( ira al esquivar o parar ). Cuanto más te pegan,",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "más ira tienes."
+        "plain": "más ira tienes.",
+        "rich": "más ira tienes.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Revancha pega fuerte y"
+        "plain": "Revancha pega fuerte y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revancha pega fuerte y <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Revancha mejorada la sube un 60 %."
+        "plain": "Revancha mejorada la sube un 60 %.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revancha mejorada la sube un 60 %. <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno funciona en Actitud defensiva y escala con el Poder de"
+        "plain": "Trueno funciona en Actitud defensiva y escala con el Poder de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno funciona en Actitud defensiva y escala con el Poder de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ataque."
+        "plain": "Ataque.",
+        "rich": "Ataque.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ataque de la victoria (20) te cura un 10 % tras cada muerte: casi no comes entre peleas."
+        "plain": "Ataque de la victoria (20) te cura un 10 % tras cada muerte: casi no comes entre peleas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Ataque de la victoria (20) te cura un 10 % tras cada muerte: casi no comes entre peleas.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Furia (dos armas, Huracán y Sed de sangre al 40) es la alternativa si prefieres más daño y te importa menos la seguridad. La guía de"
+        "plain": "Furia (dos armas, Huracán y Sed de sangre al 40) es la alternativa si prefieres más daño y te importa menos la seguridad. La guía de",
+        "rich": "Furia ( dos armas, Huracán y Sed de sangre al 40) es la alternativa si prefieres más daño y te importa menos la seguridad. La guía de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Conquest Capped propone Protección del 16 al 30 y luego seguir en Protección o pasar a Furia."
+        "plain": "Conquest Capped propone Protección del 16 al 30 y luego seguir en Protección o pasar a Furia.",
+        "rich": "Conquest Capped propone Protección del 16 al 30 y luego seguir en Protección o pasar a Furia.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -227,37 +236,26 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Legado:secorrigióqueelCampeónreverenciado(Revered",
-            "Blizzard",
-            "Siantesnoteloofrecía vuelveahablarconél , ."
-          ],
-          [
-            "Champion)noofrecieraLegacyofValor⚠alosGuerrerosque cumplenlosrequisitos .",
-            "16nov",
-            ""
-          ],
-          [
-            "Furia: GolpeheroicoyMellarahorasíactivanIra",
-            "Blizzard",
-            "SolocambialavariantedeFuria:Golpeheroicoy"
-          ],
-          [
-            "desenfrenada(UnbridledWrath)⚠y Golpestemerarios yya ,",
-            "16nov",
-            "Mellarvuelvenaserbuenosparagastarira Labuild ."
-          ],
-          [
-            "nogastanlascargasdeRáfaga(Flurry) .",
             "",
-            "deProtecciónnocambia ."
+            "Legado: se corrigió que el Campeón reverenciado (Revered Champion) no ofreciera Legacy of Valor ⚠ a los Guerreros que cumplen los requisitos.",
+            "<span class=\"badge-src b\">Blizzard 16 nov</span>",
+            "Si antes no te lo ofrecía, vuelve a hablar con él."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia: <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Golpe heroico y Mellar ahora sí activan Ira desenfrenada (Unbridled Wrath) ⚠ y <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Golpes temerarios, y ya no gastan las cargas de Ráfaga (Flurry).",
+            "<span class=\"badge-src b\">Blizzard 16 nov</span>",
+            "Solo cambia la variante de Furia: Golpe heroico y Mellar vuelven a ser buenos para gastar ira. La build de Protección no cambia."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -267,57 +265,32 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Irarabiosa(BerserkerRage)ahorasíquitaZapar(Sap) .",
-            "Blizzard 13",
-            "EnPvP Irarabiosateliberadeun ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/12f642394aff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ira rabiosa (Berserker Rage) ahora sí quita Zapar (Sap).",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "En PvP, Ira rabiosa te libera de un Zapar de pícaro."
           ],
           [
             "",
-            "nov",
-            "Zapardepícaro ."
-          ],
-          [
-            "Mazmorras:losenemigosdeunamazmorranodanexperienciaanadiedel",
-            "Blizzard 13",
-            "Subemazmorrascongentedenivel"
-          ],
-          [
-            "gruposisontrivialesparaalgunodesusmiembros El14denoviembreBlizzard .",
-            "y14nov",
-            "parecido Unamigomuyporencima ."
-          ],
-          [
-            "losuavizó:soloseanulacuandoeljugadordemásnivelestámásde12niveles",
-            "",
-            "delgrupoyanoteregalaniveles ."
-          ],
-          [
-            "porencimadelenemigo .",
-            "",
-            ""
-          ],
-          [
-            "Aturdimientos:secorrigióquelosjugadoresnotuvieranrendimientos",
-            "Blizzard 13",
-            "Dosaturdimientosseguidossobreel"
-          ],
-          [
-            "decrecientescontralosaturdimientosdelascriaturas nialaturdirlasellos , .",
-            "nov",
-            "mismoobjetivoduranmenos;no"
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
           ],
           [
             "",
-            "",
-            "cuentesconencadenarlos ."
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -326,99 +299,171 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Nivel 1–9 (Valle de los Retos, Durotar):"
+        "plain": "Nivel 1–9 (Valle de los Retos, Durotar):",
+        "rich": "Nivel 1–9 ( Valle de los Retos, Durotar ): <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpe heroico y"
+        "plain": "Golpe heroico y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Golpe heroico y <img class=\"inline-ic\" src=\"assets/pdf-icons/b0b10da12987.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Grito de guerra desde el 1. Al 4,"
+        "plain": "Grito de guerra desde el 1. Al 4,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b0b10da12987.jpeg\" alt=\"\" loading=\"lazy\"> Grito de guerra desde el 1. Al 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Embestir y"
+        "plain": "Embestir y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Embestir y <img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desgarrar; al 6,"
+        "plain": "Desgarrar; al 6,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\"> Desgarrar; al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno;"
+        "plain": "Trueno;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno;",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "al 8, Seccionar. Lleva escudo desde ya si encuentras uno."
+        "plain": "al 8, Seccionar. Lleva escudo desde ya si encuentras uno.",
+        "rich": "al 8, Seccionar. Lleva escudo desde ya si encuentras uno.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 10–15: Actitud defensiva, Irritar,"
+        "plain": "Nivel 10–15: Actitud defensiva, Irritar,",
+        "rich": "Nivel 10–15: Actitud defensiva, Irritar, <img class=\"inline-ic\" src=\"assets/pdf-icons/a15565db2c2b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Hender armadura y"
+        "plain": "Hender armadura y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a15565db2c2b.jpeg\" alt=\"\" loading=\"lazy\"> Hender armadura y <img class=\"inline-ic\" src=\"assets/pdf-icons/162d096879f5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sanguinario al 10. Talentos: Desgarrar mejorado."
+        "plain": "Sanguinario al 10. Talentos: Desgarrar mejorado.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/162d096879f5.jpeg\" alt=\"\" loading=\"lazy\"> Sanguinario al 10. Talentos: Desgarrar mejorado. <img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Revancha y"
+        "plain": "Revancha y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\"> Revancha y <img class=\"inline-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Maestría"
+        "plain": "Maestría",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\"> Maestría",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "táctica al 14."
+        "plain": "táctica al 14.",
+        "rich": "táctica al 14.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 16–20:"
+        "plain": "Nivel 16–20:",
+        "rich": "Nivel 16–20: <img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bloquear con escudo al 16 y paso definitivo a Actitud defensiva. Al 20:"
+        "plain": "Bloquear con escudo al 16 y paso definitivo a Actitud defensiva. Al 20:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Bloquear con escudo al 16 y paso definitivo a Actitud defensiva. Al 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ataque de la victoria, Mellar y Represalias."
+        "plain": "Ataque de la victoria, Mellar y Represalias.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Ataque de la victoria, Mellar y Represalias.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20–30:"
+        "plain": "Nivel 20–30:",
+        "rich": "Nivel 20–30: <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Vanguardia al 28: Embestir sin salir de Actitud defensiva. Ejecutar al 24,"
+        "plain": "Vanguardia al 28: Embestir sin salir de Actitud defensiva. Ejecutar al 24,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguardia al 28: Embestir sin salir de Actitud defensiva. Ejecutar al 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/2fc2cae587b8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Muro de escudo al 28. Al 30: Actitud rabiosa e"
+        "plain": "Muro de escudo al 28. Al 30: Actitud rabiosa e",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2fc2cae587b8.jpeg\" alt=\"\" loading=\"lazy\"> Muro de escudo al 28. Al 30: Actitud rabiosa e",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Interceptar (misión de clase en el Classic original ⚠)."
+        "plain": "Interceptar (misión de clase en el Classic original ⚠).",
+        "rich": "Interceptar ( misión de clase en el Classic original ⚠ ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 30–43: Golpe de concusión, Ira enfocada y"
+        "plain": "Nivel 30–43: Golpe de concusión, Ira enfocada y",
+        "rich": "Nivel 30–43: Golpe de concusión, Ira enfocada y <img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bastión."
+        "plain": "Bastión.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastión. <img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Embate con escudo al 43."
+        "plain": "Embate con escudo al 43.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Embate con escudo al 43.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 44–60: defensa para mazmorras (Anticipación, Desafío) y Crueldad. Misiones del 48 en adelante: ahora dan oro (10 nov)."
+        "plain": "Nivel 44–60: defensa para mazmorras (Anticipación, Desafío) y Crueldad. Misiones del 48 en adelante: ahora dan oro (10 nov).",
+        "rich": "Nivel 44–60: defensa para mazmorras ( Anticipación, Desafío ) y Crueldad. Misiones del 48 en adelante: ahora dan oro (10 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -427,59 +472,101 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Ira normalizada por velocidad de arma: los golpes lentos o rápidos dan la misma ira por segundo. Comunidad"
+        "plain": "Ira normalizada por velocidad de arma: los golpes lentos o rápidos dan la misma ira por segundo. Comunidad",
+        "rich": "Ira normalizada por velocidad de arma: los golpes lentos o rápidos dan la misma ira por segundo. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Maestría táctica es de base (nivel 14): guardas hasta 10 de ira al cambiar de actitud."
+        "plain": "Maestría táctica es de base (nivel 14): guardas hasta 10 de ira al cambiar de actitud.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\"> Maestría táctica es de base ( nivel 14): guardas hasta 10 de ira al cambiar de actitud.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ataque de la victoria cura un 10 % de vida a todos los Guerreros desde el 20."
+        "plain": "Ataque de la victoria cura un 10 % de vida a todos los Guerreros desde el 20.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Ataque de la victoria cura un 10 % de vida a todos los Guerreros desde el 20.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talentos nuevos:"
+        "plain": "Talentos nuevos:",
+        "rich": "Talentos nuevos: <img class=\"inline-ic\" src=\"assets/pdf-icons/17989ddc9d9e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lanzazo (Armas),"
+        "plain": "Lanzazo (Armas),",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/17989ddc9d9e.jpeg\" alt=\"\" loading=\"lazy\"> Lanzazo ( Armas ), <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpes temerarios,"
+        "plain": "Golpes temerarios,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Golpes temerarios, <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bebedor de entrañas, Ira persistente y Precisión furiosa (Furia),"
+        "plain": "Bebedor de entrañas, Ira persistente y Precisión furiosa (Furia),",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Bebedor de entrañas, Ira persistente y Precisión furiosa ( Furia ), <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Vanguardia,"
+        "plain": "Vanguardia,",
+        "rich": "Vanguardia, <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Maestro de defensa,"
+        "plain": "Maestro de defensa,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Maestro de defensa, <img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bastión e"
+        "plain": "Bastión e",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastión e <img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ira enfocada (Protección). Comunidad (árbol del servidor)"
+        "plain": "Ira enfocada (Protección). Comunidad (árbol del servidor)",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\"> Ira enfocada ( Protección ). <span class=\"badge-src c\">Comunidad</span> ( árbol del servidor )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Represalias: 15 min de reutilización, ya no compartida con Temeridad ni Muro de escudo."
+        "plain": "Represalias: 15 min de reutilización, ya no compartida con Temeridad ni Muro de escudo.",
+        "rich": "Represalias: 15 min de reutilización, ya no compartida con Temeridad ni Muro de escudo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno funciona en Actitud defensiva y escala con el Poder de Ataque. Desgarrar escala con el Poder de Ataque y puede ser crítico."
+        "plain": "Trueno funciona en Actitud defensiva y escala con el Poder de Ataque. Desgarrar escala con el Poder de Ataque y puede ser crítico.",
+        "rich": "Trueno funciona en Actitud defensiva y escala con el Poder de Ataque. Desgarrar escala con el Poder de Ataque y puede ser crítico.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad"
+        "plain": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad",
+        "rich": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -489,42 +576,38 @@
       {
         "type": "table",
         "headers": [
-          "Poderracial",
+          "Icono",
+          "Poder racial",
           "Tipo",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
-            "Furiasangrienta",
-            "Activa·15s·2",
-            "+10%dePoderdeAtaque(ydePoderconHechizos)durante15s Blizzard ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia sangrienta",
+            "Activa · 15 s · 2 min",
+            "+10 % de Poder de Ataque (y de Poder con Hechizos) durante 15 s. <span class=\"badge-src b\">Blizzard</span> <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "",
-            "min",
-            "Comunidad"
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
             "Firmeza",
             "Pasiva",
-            "−20 % de duración de los aturdimientos Blizzard ."
+            "−20 % de duración de los aturdimientos. <span class=\"badge-src b\">Blizzard</span>"
           ],
           [
-            "Trizarmaldición(Shatter",
-            "Activa·3min",
-            "Quitaalinstantemaldicionesyterroresyreduceun5%eldañomágicorecibido"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4054c1906c94.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trizar maldición (Shatter Curse)",
+            "Activa · 3 min",
+            "Quita al instante maldiciones y terrores y reduce un 5 % el daño mágico recibido durante 8 s. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "Curse)",
-            "",
-            "durante8s Comunidad ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b8666e61465f.jpeg\" alt=\"\" loading=\"lazy\">",
             "Ordenar",
             "Pasiva",
-            "+5%dedañodemascotas NosirvealGuerrero . ."
+            "+5 % de daño de mascotas. No sirve al Guerrero."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -534,46 +617,45 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Raza",
-          "Racialesútiles",
-          "Quéteaporta"
+          "Raciales útiles",
+          "Qué te aporta"
         ],
         "rows": [
           [
-            "Orco",
-            "Furiasangrienta FirmezayTrizarmaldición , .",
-            "Lamejoropcióncompleta:dañocada2min menos ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Orco (recomendado)",
+            "Furia sangrienta, Firmeza y Trizar maldición.",
+            "La mejor opción completa: daño cada 2 min, menos aturdimientos y defensa contra magia. <span class=\"badge-src c\">Comunidad</span> (Conquest Capped, RankedBoost)"
           ],
           [
-            "(recomendado)",
-            "",
-            "aturdimientosydefensacontramagia Comunidad ."
-          ],
-          [
-            "",
-            "",
-            "(ConquestCapped RankedBoost) ,"
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e72fc819ad81.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/23e8ca3ec107.jpeg\" alt=\"\" loading=\"lazy\">",
             "Trol",
-            "Iracundia(+10%develocidadde ataque15s) Matanzadebestiasy , Regeneración .",
-            "Muycómodoparasubir:menostiempocomiendo ."
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/e72fc819ad81.jpeg\" alt=\"\" loading=\"lazy\"> Iracundia (+10 % de velocidad de ataque 15 s), Matanza de bestias y <img class=\"inline-ic\" src=\"assets/pdf-icons/23e8ca3ec107.jpeg\" alt=\"\" loading=\"lazy\"> Regeneración.",
+            "Muy cómodo para subir: menos tiempo comiendo."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c93e9421d42.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/14f024340a4d.jpeg\" alt=\"\" loading=\"lazy\">",
             "Tauren",
-            "Aguante(+5%devida)y Pisotón deguerra(aturdea5enemigos2s) .",
-            "Buenoparatanqueargrupos ."
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c93e9421d42.jpeg\" alt=\"\" loading=\"lazy\"> Aguante (+5 % de vida) y <img class=\"inline-ic\" src=\"assets/pdf-icons/14f024340a4d.jpeg\" alt=\"\" loading=\"lazy\"> Pisotón de guerra (aturde a 5 enemigos 2 s).",
+            "Bueno para tanquear grupos."
           ],
           [
-            "Elfodelanoche (Alianza)",
-            "LuzdeElune(+10%decrítico15s)y Quickness(+2%develocidad)⚠ .",
-            "LamejoropcióndelaAlianzajuntoalHumano Mismabuild . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8a9acf394236.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elfo de la noche (Alianza)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/8a9acf394236.jpeg\" alt=\"\" loading=\"lazy\"> Luz de Elune (+10 % de crítico 15 s) y Quickness (+2 % de velocidad) ⚠.",
+            "La mejor opción de la Alianza junto al Humano. Misma build."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Comunidad"
+        "plain": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Comunidad",
+        "rich": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -583,187 +665,110 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Habilidad",
-          "Nivelesderango",
-          "CómofuncionaenForever"
+          "Niveles de rango",
+          "Cómo funciona en Forever"
         ],
         "rows": [
           [
-            "Embestir(Cargar)",
-            "4 26 46 , ,",
-            "Abrecadapeleaconirayaturdimiento Con Vanguardia(28)lo . usasenActituddefensiva ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Embestir (Cargar)",
+            "4, 26, 46",
+            "Abre cada pelea con ira y aturdimiento. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguardia (28) lo usas en Actitud defensiva."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\">",
             "Desgarrar",
-            "4 10 20 30 40 50 60 , , , , , ,",
-            "EnForeverescalaconelPoderdeAtaqueypuedesercrítico Úsalo ."
+            "4, 10, 20, 30, 40, 50, 60",
+            "En Forever escala con el Poder de Ataque y puede ser crítico. Úsalo en enemigos que vivan 9 s o más."
           ],
           [
-            "",
-            "",
-            "enenemigosquevivan9somás ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
             "Trueno",
-            "6 18 28 38 48 58 , , , , ,",
-            "Golpeaa4enemigos lesralentizalosataquesun20%10s , ."
+            "6, 18, 28, 38, 48, 58",
+            "Golpea a 4 enemigos, les ralentiza los ataques un 20 % 10 s. Funciona en Actitud defensiva. 6 s de reutilización."
           ],
           [
-            "",
-            "",
-            "FuncionaenActituddefensiva 6sdereutilización . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8db6935c0e63.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ae81ceb96a9d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Actitud defensiva, Irritar y Hender armadura",
+            "10 (Hender: 10, 22, 34, 46, 58)",
+            "Tu actitud de siempre desde el 16. En el Classic original Actitud defensiva venía de una misión de clase al 10 ⚠."
           ],
           [
-            "Actituddefensiva Irritary ,",
-            "10(Hender:10 22 34 46 , , , ,",
-            "Tuactituddesiempredesdeel16 EnelClassicoriginalActitud ."
-          ],
-          [
-            "Henderarmadura",
-            "58)",
-            "defensivaveníadeunamisióndeclaseal10⚠ ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\">",
             "Revancha",
-            "14 24 34 44 54 60 , , , , ,",
-            "Trasbloquear esquivaroparar 5deiray5sdereutilización Con , . ."
+            "14, 24, 34, 44, 54, 60",
+            "Tras bloquear, esquivar o parar. 5 de ira y 5 s de reutilización. Con Revancha mejorada es tu golpe más fuerte."
           ],
           [
-            "",
-            "",
-            "Revanchamejoradaestugolpemásfuerte ."
-          ],
-          [
-            "Maestríatáctica",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría táctica",
             "14",
-            "AhoraesdebaseparatodoslosGuerreros:conservashasta10de"
+            "Ahora es de base para todos los Guerreros: conservas hasta 10 de ira al cambiar de actitud <span class=\"badge-src c\">Comunidad</span>."
           ],
           [
-            "",
-            "",
-            "iraalcambiardeactitud Comunidad ."
-          ],
-          [
-            "Bloquearconescudo",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bloquear con escudo",
             "16",
-            "+75%debloqueodurante7s máximo2bloqueos 10deira 5s , . , ."
+            "+75 % de bloqueo durante 7 s, máximo 2 bloqueos. 10 de ira, 5 s. Fuera del tiempo global: úsalo siempre que esté listo."
           ],
           [
-            "",
-            "",
-            "Fueradeltiempoglobal:úsalosiemprequeestélisto ."
-          ],
-          [
-            "Ataquedelavictoria",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ataque de la victoria",
             "20",
-            "Curaun10%detuvidamáximatrasmataraunenemigoqueda"
+            "Cura un 10 % de tu vida máxima tras matar a un enemigo que da experiencia (20 s para usarlo, 30 s de reutilización). Gratis. Úsalo después de cada muerte."
           ],
           [
-            "",
-            "",
-            "experiencia(20sparausarlo 30sdereutilización) Gratis Úsalo , . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe heroico",
+            "1, 8, 16, 24, 32, 40, 48, 56, 60",
+            "Gasta la ira sobrante cuando el enemigo baja del 50 %."
           ],
           [
-            "",
-            "",
-            "despuésdecadamuerte ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b0b10da12987.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Grito de guerra y Grito desmoralizador",
+            "Guerra: 1, 12, 22, 32, 42, 52, 60 · Desmoralizador: 14, 24, 34, 44, 54",
+            "Grito de guerra siempre activo. Desmoralizador en enemigos duros y grupos (no genera amenaza al abrir)."
           ],
           [
-            "Golpeheroico",
-            "1 8 16 24 32 40 48 56 , , , , , , , ,",
-            "Gastalairasobrantecuandoelenemigobajadel50% ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Azote de escudo",
+            "12, 32, 52",
+            "Interrumpe hechizos. Con el talento también silencia."
           ],
           [
-            "",
-            "60",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2fc2cae587b8.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9c39d0eae07c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Muro de escudo (28) y Represalias (20)",
+            "Rango único",
+            "Represalias tiene 15 min de reutilización y ya no comparte tiempo con Temeridad ni Muro de escudo <span class=\"badge-src c\">Comunidad</span>."
           ],
           [
-            "GritodeguerrayGrito",
-            "Guerra:1 12 22 32 42 , , , , ,",
-            "Gritodeguerrasiempreactivo Desmoralizadorenenemigosdurosy ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Embate con escudo (talento)",
+            "43 (talento), 48, 54, 60",
+            "Daño + valor de bloqueo; mucha amenaza."
           ],
           [
-            "desmoralizador",
-            "52 , 60 · Desmoralizador: 14 ,",
-            "grupos(nogeneraamenazaalabrir) ."
-          ],
-          [
-            "",
-            "24 34 44 54 , , ,",
-            ""
-          ],
-          [
-            "Azotedeescudo",
-            "12 32 52 , ,",
-            "Interrumpehechizos Coneltalentotambiénsilencia . ."
-          ],
-          [
-            "Murodeescudo(28)y",
-            "Rangoúnico",
-            "Represaliastiene15mindereutilizaciónyyanocompartetiempocon"
-          ],
-          [
-            "Represalias(20)",
-            "",
-            "TemeridadniMurodeescudo Comunidad ."
-          ],
-          [
-            "Embateconescudo",
-            "43(talento) 48 54 60 , , ,",
-            "Daño+valordebloqueo;muchaamenaza ."
-          ],
-          [
-            "(talento)",
-            "",
-            ""
-          ],
-          [
-            "Lanzazo(talentonuevode",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17989ddc9d9e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lanzazo (talento nuevo de Armas)",
             "Talento",
-            "75%dedañodearma +75%contragigantes dragonantesy , ,"
+            "75 % de daño de arma, +75 % contra gigantes, dragonantes y enemigos montados (los desmonta). Actitud de batalla. No entra en esta build."
           ],
           [
-            "Armas)",
-            "",
-            "enemigosmontados(losdesmonta) Actituddebatalla Noentraen . ."
-          ],
-          [
-            "",
-            "",
-            "estabuild ."
-          ],
-          [
-            "Golpestemerariosy",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpes temerarios y Bebedor de entrañas (talentos nuevos de Furia)",
             "Talentos",
-            "Golpestemerarios:tus4siguientesataquesdan5deiraextra"
+            "Golpes temerarios: tus 4 siguientes ataques dan 5 de ira extra (cuesta 25 % de la vida base). Bebedor de entrañas: tras Ira rabiosa, Sanguinario, Golpes temerarios, etc., tus 3 siguientes ataques curan un 1 % de tu vida máxima. Para la variante de Furia."
           ],
           [
-            "Bebedordeentrañas",
-            "",
-            "(cuesta25%delavidabase) Bebedordeentrañas:trasIrarabiosa . ,"
-          ],
-          [
-            "(talentosnuevosdeFuria)",
-            "",
-            "Sanguinario Golpestemerarios etc tus3siguientesataquescuran , , .,"
-          ],
-          [
-            "",
-            "",
-            "un1%detuvidamáxima ParalavariantedeFuria . ."
-          ],
-          [
-            "Huracán(36)yEjecutar",
-            "Actitudrabiosa/debatalla",
-            "ParalavariantedeFuriaoArmas ActitudrabiosaeIrarabiosallegan ."
-          ],
-          [
-            "(24 32 40 48 56) , , , ,",
-            "",
-            "al30 ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c903a07fda26.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d39c47e6c85f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Huracán (36) y Ejecutar (24, 32, 40, 48, 56)",
+            "Actitud rabiosa / de batalla",
+            "Para la variante de Furia o Armas. Actitud rabiosa e Ira rabiosa llegan al 30."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -772,119 +777,200 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Nivel 1 a 15 (antes del escudo completo)"
+        "plain": "Nivel 1 a 15 (antes del escudo completo)",
+        "rich": "Nivel 1 a 15 ( antes del escudo completo )",
+        "bold": false,
+        "sz": 8.625
       },
       {
         "type": "line",
-        "text": "Embestir desde lejos (Actitud de batalla)."
+        "plain": "Embestir desde lejos (Actitud de batalla).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Embestir desde lejos ( Actitud de batalla ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "1."
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desgarrar si el enemigo va a vivir 9 s o más."
+        "plain": "Desgarrar si el enemigo va a vivir 9 s o más.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\"> Desgarrar si el enemigo va a vivir 9 s o más.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2."
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpe heroico con la ira sobrante;"
+        "plain": "Golpe heroico con la ira sobrante;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Golpe heroico con la ira sobrante; <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno si hay 2 enemigos."
+        "plain": "Trueno si hay 2 enemigos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno si hay 2 enemigos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3."
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 16 en adelante (Actitud defensiva)"
+        "plain": "Nivel 16 en adelante (Actitud defensiva)",
+        "rich": "Nivel 16 en adelante ( Actitud defensiva )",
+        "bold": false,
+        "sz": 8.625
       },
       {
         "type": "line",
-        "text": "Embestir (desde Actitud de batalla hasta el 28; con"
+        "plain": "Embestir (desde Actitud de batalla hasta el 28; con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Embestir ( desde Actitud de batalla hasta el 28; con <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Vanguardia, directamente en Actitud defensiva)."
+        "plain": "Vanguardia, directamente en Actitud defensiva).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguardia, directamente en Actitud defensiva ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "1. Entra con"
+        "plain": "1. Entra con",
+        "rich": "1. Entra con <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bloquear con escudo cada vez que esté listo: está fuera del tiempo global y cada bloqueo te da ira."
+        "plain": "Bloquear con escudo cada vez que esté listo: está fuera del tiempo global y cada bloqueo te da ira.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Bloquear con escudo cada vez que esté listo: está fuera del tiempo global y cada bloqueo te da ira.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2."
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Revancha cada vez que se ilumine."
+        "plain": "Revancha cada vez que se ilumine.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\"> Revancha cada vez que se ilumine.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3."
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno y"
+        "plain": "Trueno y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno y <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Grito desmoralizador en enemigos duros y siempre con 2 o más enemigos."
+        "plain": "Grito desmoralizador en enemigos duros y siempre con 2 o más enemigos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Grito desmoralizador en enemigos duros y siempre con 2 o más enemigos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4."
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Hender armadura; luego"
+        "plain": "Hender armadura; luego",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a15565db2c2b.jpeg\" alt=\"\" loading=\"lazy\"> Hender armadura; luego <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpe heroico cuando el enemigo baje del 50 %."
+        "plain": "Golpe heroico cuando el enemigo baje del 50 %.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Golpe heroico cuando el enemigo baje del 50 %. <img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Azote de escudo para cortar a los"
+        "plain": "Azote de escudo para cortar a los",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\"> Azote de escudo para cortar a los",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Ira sobrante:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "lanzadores.",
+        "rich": "lanzadores.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "5. Ira sobrante:"
-      },
+        "plain": "Embate con escudo cada 6 s, antes que Hender.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Embate con escudo cada 6 s, antes que Hender.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Desde el 43:",
+    "blocks": [
       {
         "type": "line",
-        "text": "lanzadores."
-      },
+        "plain": "Ataque de la victoria (cura 10 %).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Ataque de la victoria ( cura 10 %).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Después de cada muerte:",
+    "blocks": [
       {
         "type": "line",
-        "text": "Embate con escudo cada 6 s, antes que Hender."
-      },
-      {
-        "type": "line",
-        "text": "6. Desde el 43:"
-      },
-      {
-        "type": "line",
-        "text": "Ataque de la victoria (cura 10 %)."
-      },
-      {
-        "type": "line",
-        "text": "7. Después de cada muerte:"
-      },
-      {
-        "type": "line",
-        "text": "Furia sangrienta y Última posición en las peleas difíciles. Muro de escudo si te sale mal un grupo. Comunidad (Conquest Capped)"
+        "plain": "Furia sangrienta y Última posición en las peleas difíciles. Muro de escudo si te sale mal un grupo. Comunidad (Conquest Capped)",
+        "rich": "Furia sangrienta y Última posición en las peleas difíciles. Muro de escudo si te sale mal un grupo. <span class=\"badge-src c\">Comunidad</span> ( Conquest Capped )",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -893,51 +979,87 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Grupos de 2 a 4: Embestir al primero,"
+        "plain": "Grupos de 2 a 4: Embestir al primero,",
+        "rich": "Grupos de 2 a 4: Embestir al primero, <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno y"
+        "plain": "Trueno y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno y <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Grito desmoralizador enseguida,"
+        "plain": "Grito desmoralizador enseguida,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Grito desmoralizador enseguida, <img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bloquear con escudo en cada reutilización y"
+        "plain": "Bloquear con escudo en cada reutilización y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Bloquear con escudo en cada reutilización y <img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Revancha cada vez que salga. Mellar (20) con la ira sobrante. Con"
+        "plain": "Revancha cada vez que salga. Mellar (20) con la ira sobrante. Con",
+        "rich": "Revancha cada vez que salga. Mellar (20) con la ira sobrante. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Maestro de defensa y"
+        "plain": "Maestro de defensa y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Maestro de defensa y <img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Especialización en escudos, más enemigos ="
+        "plain": "Especialización en escudos, más enemigos =",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\"> Especialización en escudos, más enemigos =",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "más ira."
+        "plain": "más ira.",
+        "rich": "más ira.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno solo golpea a 4 enemigos: no juntes más de 4 hasta tener buen equipo."
+        "plain": "Trueno solo golpea a 4 enemigos: no juntes más de 4 hasta tener buen equipo.",
+        "rich": "Trueno solo golpea a 4 enemigos: no juntes más de 4 hasta tener buen equipo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpe de concusión (33) y"
+        "plain": "Golpe de concusión (33) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de concusión (33) y <img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Azote de escudo para el lanzador del grupo;"
+        "plain": "Azote de escudo para el lanzador del grupo;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\"> Azote de escudo para el lanzador del grupo; <img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Última posición si la vida cae rápido."
+        "plain": "Última posición si la vida cae rápido.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\"> Última posición si la vida cae rápido.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -946,15 +1068,24 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Maestro de defensa pide Especialización en escudos 5/5 y"
+        "plain": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Maestro de defensa pide Especialización en escudos 5/5 y",
+        "rich": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Maestro de defensa pide Especialización en escudos 5/5 y",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Embate con escudo pide Golpe de concusión. Propuesta basada en la build de misiones de Conquest Capped (Desgarrar mejorado, Crueldad,"
+        "plain": "Embate con escudo pide Golpe de concusión. Propuesta basada en la build de misiones de Conquest Capped (Desgarrar mejorado, Crueldad,",
+        "rich": "Embate con escudo pide Golpe de concusión. <span class=\"badge-src n\">Propuesta</span> basada en la build de misiones de Conquest Capped ( Desgarrar mejorado, Crueldad,",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Especialización en escudos, Revancha mejorada, Maestro de defensa, Vanguardia y, del 31 al 60, Ira enfocada, Bastión y Embate con escudo)."
+        "plain": "Especialización en escudos, Revancha mejorada, Maestro de defensa, Vanguardia y, del 31 al 60, Ira enfocada, Bastión y Embate con escudo).",
+        "rich": "Especialización en escudos, Revancha mejorada, Maestro de defensa, Vanguardia y, del 31 al 60, Ira enfocada, Bastión y Embate con escudo ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "table",
@@ -962,378 +1093,402 @@
           "Niveles",
           "Icono",
           "Talento",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
             "10–12",
-            "",
-            "Desgarrarmejorado3/3",
-            "Másdañodesangradode Desgarrar EnForeverDesgarrarescalaconelPoderdeAtaquey ."
-          ],
-          [
-            "",
-            "",
-            "(Armas)",
-            "puedesercrítico Comunidad :estumejordañodel10al15 ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ce6a228c1ddb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Desgarrar mejorado 3/3 (Armas)",
+            "Más daño de sangrado de <img class=\"inline-ic\" src=\"assets/pdf-icons/ce6a228c1ddb.jpeg\" alt=\"\" loading=\"lazy\"> Desgarrar. En Forever Desgarrar escala con el Poder de Ataque y puede ser crítico <span class=\"badge-src c\">Comunidad</span>: es tu mejor daño del 10 al 15."
           ],
           [
             "13–17",
-            "",
-            "Especializaciónen",
-            "Másbloqueoconescudoy5deiracadavezquebloqueas(basededatos) Funcionadesdeque ."
-          ],
-          [
-            "",
-            "",
-            "escudos5/5",
-            "llevasescudo aunqueaúnnotengasBloquearconescudo , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Especialización en escudos 5/5",
+            "Más bloqueo con escudo y 5 de ira cada vez que bloqueas (base de datos). Funciona desde que llevas escudo, aunque aún no tengas Bloquear con escudo."
           ],
           [
             "18–20",
-            "",
-            "Revanchamejorada3/3",
-            "+60%dedañode Revancha(basededatosyConquestCapped) Revanchapasaasertu . golpeprincipal ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Revancha mejorada 3/3",
+            "+60 % de daño de <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revancha (base de datos y Conquest Capped). Revancha pasa a ser tu golpe principal."
           ],
           [
             "21–22",
-            "",
-            "Truenomejorado2/3",
-            "Truenocuestamenosira EnForeverfuncionaenActituddefensiva escalaconelPoderde . ,"
-          ],
-          [
-            "",
-            "",
-            "",
-            "Ataqueyralentizalosataquesun20% Comunidad ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trueno mejorado 2/3",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Trueno cuesta menos ira. En Forever funciona en Actitud defensiva, escala con el Poder de Ataque y ralentiza los ataques un 20 % <span class=\"badge-src c\">Comunidad</span>."
           ],
           [
             "23–24",
-            "",
-            "Maestrodedefensa2/2",
-            "5deiracuandoesquivasoparasconescudo(ConquestCapped) RequiereEspecializaciónen ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "escudos5/5 ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestro de defensa 2/2",
+            "5 de ira cuando esquivas o paras con escudo (Conquest Capped). Requiere Especialización en escudos 5/5."
           ],
           [
             "25",
-            "",
-            "Truenomejorado3/3",
-            "Truenoaúnmásbarato:úsaloencadapeleacontra2omásenemigos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trueno mejorado 3/3",
+            "Trueno aún más barato: úsalo en cada pelea contra 2 o más enemigos."
           ],
           [
             "26–27",
-            "",
-            "Sanguinariomejorado 2/2",
-            "Másirade SanguinarioparaabrirpeleassinEmbestir ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sanguinario mejorado 2/2",
+            "Más ira de <img class=\"inline-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\"> Sanguinario para abrir peleas sin Embestir."
           ],
           [
             "28",
-            "",
-            "Vanguardia1/1",
-            "EmbestirenActituddefensiva:yanocambiasdeactitudparaabriryconservaslairaacumulada entrepeleas ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vanguardia 1/1",
+            "Embestir en Actitud defensiva: ya no cambias de actitud para abrir y conservas la ira acumulada entre peleas."
           ],
           [
             "29–30",
-            "",
-            "Azotedeescudo mejorado2/2",
-            "Azotedeescudosilencia3s:loslanzadoresyanotehuyennisecuran ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c4f136214d85.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Azote de escudo mejorado 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/c4f136214d85.jpeg\" alt=\"\" loading=\"lazy\"> Azote de escudo silencia 3 s: los lanzadores ya no te huyen ni se curan."
           ],
           [
             "31",
-            "",
-            "Últimaposición1/1",
-            "+30%devidamáximadurante20s(3min) Tubotóndeemergencia . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Última posición 1/1",
+            "+30 % de vida máxima durante 20 s (3 min). Tu botón de emergencia."
           ],
           [
             "32",
-            "",
-            "Henderarmadura mejorado1/3",
-            "Completalos20puntosparalafila5 ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hender armadura mejorado 1/3",
+            "Completa los 20 puntos para la fila 5."
           ],
           [
             "33",
-            "",
-            "Golpedeconcusión1/1",
-            "Aturde 5 s (45 s) Requisito de Embate con escudo . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe de concusión 1/1",
+            "Aturde 5 s (45 s). Requisito de Embate con escudo."
           ],
           [
             "34–36",
-            "",
-            "Iraenfocada3/3",
-            "−3 de ira en tus habilidades ofensivas (Revancha Hender Golpe heroico Embate con escudo) , , , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ira enfocada 3/3",
+            "−3 de ira en tus habilidades ofensivas (Revancha, Hender, Golpe heroico, Embate con escudo)."
           ],
           [
             "37–38",
-            "",
-            "Henderarmadura mejorado3/3",
-            "−3 de ira en Hender armadura: gasta la ira sobrante en Hender ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hender armadura mejorado 3/3",
+            "−3 de ira en <img class=\"inline-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\"> Hender armadura: gasta la ira sobrante en Hender."
           ],
           [
             "39–42",
-            "",
-            "Bastión4/5",
-            "Másdañomientrasllevasescudo(hasta+10%al5/5) Necesitas30puntosenProtecciónpara ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "Embateconescudo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bastión 4/5",
+            "Más daño mientras llevas escudo (hasta +10 % al 5/5). Necesitas 30 puntos en Protección para Embate con escudo."
           ],
           [
             "43",
-            "",
-            "Embateconescudo1/1",
-            "Golpeconelescudoqueescalacontuvalordebloqueoydisipa1efectomágico(50%) 6sde ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "reutilización Rangossiguientesenelinstructor:48 54y60 . , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Embate con escudo 1/1",
+            "Golpe con el escudo que escala con tu valor de bloqueo y disipa 1 efecto mágico (50 %). 6 s de reutilización. Rangos siguientes en el instructor: 48, 54 y 60."
           ],
           [
             "44",
-            "",
-            "Bastión5/5",
-            "+10%detodotudañoconescudo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bastión 5/5",
+            "+10 % de todo tu daño con escudo."
           ],
           [
             "45–49",
-            "",
-            "Anticipación5/5",
-            "+20deDefensa:menosgolpesycríticosrecibidos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/494ea357d1ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Anticipación 5/5",
+            "+20 de Defensa: menos golpes y críticos recibidos."
+          ],
+          [
+            "50–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/15b8838cc05b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Desafío 3/3",
+            "+15 % de amenaza en Actitud defensiva con escudo. Para tanquear mazmorras de nivel alto."
+          ],
+          [
+            "53–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca712bb8110a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Muro de escudo mejorado 2/2",
+            "Reduce mucho la reutilización de <img class=\"inline-ic\" src=\"assets/pdf-icons/ca712bb8110a.jpeg\" alt=\"\" loading=\"lazy\"> Muro de escudo."
+          ],
+          [
+            "55–59",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Crueldad 5/5 (Furia)",
+            "+5 % de probabilidad de crítico cuerpo a cuerpo."
+          ],
+          [
+            "60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a26a89e07630.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Voluntad férrea 1/5",
+            "Menos duración de aturdimientos y miedos. Termina los 51 puntos: 43 Protección / 5 Furia / 3 Armas."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Niveles"
+        "plain": "Build alternativa: para subir en solitario o tanquear mazmorras",
+        "rich": "Build alternativa: para subir en solitario o tanquear mazmorras",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Icono"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Talento"
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Efecto en Forever"
+        "plain": "Misiones en solitario (32 Protección / 19 Furia / 0 Armas): del 10 al 40 son los mismos talentos de Protección, pero en este orden:",
+        "rich": "Misiones en solitario (32 Protección / 19 Furia / 0 Armas ): del 10 al 40 son los mismos talentos de Protección, pero en este orden: <img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desafío 3/3"
+        "plain": "Especialización en escudos 10–14,",
+        "rich": "Especialización en escudos 10–14, <img class=\"inline-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "+15 % de amenaza en Actitud defensiva con escudo. Para tanquear mazmorras de nivel alto."
+        "plain": "Sanguinario mejorado 15–16,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\"> Sanguinario mejorado 15–16, <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "50–52"
+        "plain": "Revancha mejorada 17–19,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revancha mejorada 17–19, <img class=\"inline-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Muro de escudo"
+        "plain": "Trueno mejorado 20–22,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\"> Trueno mejorado 20–22, <img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "53–54"
+        "plain": "Última",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\"> Última",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Muro de escudo."
+        "plain": "posición 23,",
+        "rich": "posición 23, <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Reduce mucho la reutilización de"
+        "plain": "Maestro de defensa 24 y 26,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Maestro de defensa 24 y 26, <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "mejorado 2/2"
+        "plain": "Vanguardia 25,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguardia 25, <img class=\"inline-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Crueldad 5/5 (Furia)"
+        "plain": "Hender armadura mejorado 27–29,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\"> Hender armadura mejorado 27–29, <img class=\"inline-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "+5 % de probabilidad de crítico cuerpo a cuerpo."
+        "plain": "Golpe de concusión 30, Muro",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de concusión 30, Muro",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "55–59"
+        "plain": "Ira enfocada 33–35,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\"> Ira enfocada 33–35, <img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Voluntad férrea 1/5"
+        "plain": "Bastión 36–39 y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastión 36–39 y <img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Menos duración de aturdimientos y miedos. Termina los 51 puntos: 43 Protección / 5 Furia / 3"
+        "plain": "Embate con escudo al 40 (tres niveles antes). Del 41 al 60",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Embate con escudo al 40 ( tres niveles antes ). Del 41 al 60",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "60"
+        "plain": "de escudo mejorado 31–32,",
+        "rich": "de escudo mejorado 31–32, <img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Armas."
+        "plain": "Crueldad 41–45, Cólera desbocada 46–50, Manía sangrienta 51–53 ⚠, Enfurecer 54–58, Bastión 5/5 al 59 e Ira",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\"> Crueldad 41–45, Cólera desbocada 46–50, Manía sangrienta 51–53 ⚠, Enfurecer 54–58, Bastión 5/5 al 59 e Ira",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Build alternativa: para subir en solitario o tanquear mazmorras"
+        "plain": "todo va a Furia:",
+        "rich": "todo va a Furia: <img class=\"inline-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "persistente 1/5 al 60. Matas más rápido y no usas los 3 puntos de Armas.",
+        "rich": "persistente 1/5 al 60. Matas más rápido y no usas los 3 puntos de Armas.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Propuesta"
+        "plain": "Mazmorras como tanque: usa la tabla de arriba (43 Protección), con Anticipación y Desafío para más defensa y amenaza.",
+        "rich": "Mazmorras como tanque: usa la tabla de arriba (43 Protección ), con Anticipación y Desafío para más defensa y amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Misiones en solitario (32 Protección / 19 Furia / 0 Armas): del 10 al 40 son los mismos talentos de Protección, pero en este orden:"
+        "plain": "Las dos builds llegan a Embate con escudo con el mismo núcleo de Protección. La de arriba es más segura; la alternativa mata más rápido. Los textos de Cólera",
+        "rich": "Las dos builds llegan a Embate con escudo con el mismo núcleo de Protección. La de arriba es más segura; la alternativa mata más rápido. Los textos de Cólera",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Especialización en escudos 10–14,"
+        "plain": "desbocada, Enfurecer y Manía sangrienta no están todavía en las fuentes que usé: léelos en tu cliente.",
+        "rich": "desbocada, Enfurecer y Manía sangrienta no están todavía en las fuentes que usé: léelos en tu cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Sanguinario mejorado 15–16,"
+        "plain": "Los efectos y porcentajes salen de la base de datos de WoW Forever. Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el",
+        "rich": "Los efectos y porcentajes salen de la base de datos de WoW Forever. Algunos textos del cliente muestran &quot;0 %&quot; en talentos de varios rangos ( error de escalado del texto ); el",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Revancha mejorada 17–19,"
+        "plain": "efecto real funciona.",
+        "rich": "efecto real funciona.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Trueno mejorado 20–22,"
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Última"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "posición 23,"
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Maestro de defensa 24 y 26,"
+        "plain": "Furia con dos armas (20–60): Crueldad, Precisión furiosa (+10 % de golpe con la mano izquierda), Especialización en doble empuñadura, Ira",
+        "rich": "Furia con dos armas (20–60): Crueldad, Precisión furiosa (+10 % de golpe con la mano izquierda ), Especialización en doble empuñadura, Ira",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Vanguardia 25,"
+        "plain": "Bebedor de entrañas y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Bebedor de entrañas y <img class=\"inline-ic\" src=\"assets/pdf-icons/1cfd9ded14d4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Hender armadura mejorado 27–29,"
+        "plain": "Sed de sangre al 40. Huracán al 36. Más daño, menos seguridad.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cfd9ded14d4.jpeg\" alt=\"\" loading=\"lazy\"> Sed de sangre al 40. Huracán al 36. Más daño, menos seguridad.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Golpe de concusión 30, Muro"
+        "plain": "persistente,",
+        "rich": "persistente, <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ira enfocada 33–35,"
+        "plain": "Armas con arma de dos manos:",
+        "rich": "Armas con arma de dos manos: <img class=\"inline-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bastión 36–39 y"
+        "plain": "Golpes de barrido y Huracán con un arma lenta (por ejemplo, Ravager ⚠). Desde el 10 nov Golpes de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\"> Golpes de barrido y Huracán con un arma lenta ( por ejemplo, Ravager ⚠ ). Desde el 10 nov Golpes de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Embate con escudo al 40 (tres niveles antes). Del 41 al 60"
+        "plain": "barrido ya no pierde cargas.",
+        "rich": "barrido ya no pierde cargas.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "de escudo mejorado 31–32,"
-      },
-      {
-        "type": "line",
-        "text": "Crueldad 41–45, Cólera desbocada 46–50, Manía sangrienta 51–53 ⚠, Enfurecer 54–58, Bastión 5/5 al 59 e Ira"
-      },
-      {
-        "type": "line",
-        "text": "todo va a Furia:"
-      },
-      {
-        "type": "line",
-        "text": "persistente 1/5 al 60. Matas más rápido y no usas los 3 puntos de Armas."
-      },
-      {
-        "type": "line",
-        "text": "Mazmorras como tanque: usa la tabla de arriba (43 Protección), con Anticipación y Desafío para más defensa y amenaza."
-      },
-      {
-        "type": "line",
-        "text": "Las dos builds llegan a Embate con escudo con el mismo núcleo de Protección. La de arriba es más segura; la alternativa mata más rápido. Los textos de Cólera"
-      },
-      {
-        "type": "line",
-        "text": "desbocada, Enfurecer y Manía sangrienta no están todavía en las fuentes que usé: léelos en tu cliente."
-      },
-      {
-        "type": "line",
-        "text": "Los efectos y porcentajes salen de la base de datos de WoW Forever. Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el"
-      },
-      {
-        "type": "line",
-        "text": "efecto real funciona."
-      },
-      {
-        "type": "line",
-        "text": "Variantes"
-      },
-      {
-        "type": "line",
-        "text": "Comunidad"
-      },
-      {
-        "type": "line",
-        "text": "Propuesta"
-      },
-      {
-        "type": "line",
-        "text": "Furia con dos armas (20–60): Crueldad, Precisión furiosa (+10 % de golpe con la mano izquierda), Especialización en doble empuñadura, Ira"
-      },
-      {
-        "type": "line",
-        "text": "Bebedor de entrañas y"
-      },
-      {
-        "type": "line",
-        "text": "Sed de sangre al 40. Huracán al 36. Más daño, menos seguridad."
-      },
-      {
-        "type": "line",
-        "text": "persistente,"
-      },
-      {
-        "type": "line",
-        "text": "Armas con arma de dos manos:"
-      },
-      {
-        "type": "line",
-        "text": "Golpes de barrido y Huracán con un arma lenta (por ejemplo, Ravager ⚠). Desde el 10 nov Golpes de"
-      },
-      {
-        "type": "line",
-        "text": "barrido ya no pierde cargas."
-      },
-      {
-        "type": "line",
-        "text": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; adelanta Vanguardia y Embate con escudo."
+        "plain": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; adelanta Vanguardia y Embate con escudo.",
+        "rich": "Talento de Legado &quot; Talented &quot; ⚠: 5 puntos extra pronto; adelanta Vanguardia y Embate con escudo.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1342,39 +1497,66 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Protección: Aguante primero (más vida = más curación de Ataque de la victoria y Thrill of Adventure), luego Fuerza y Agilidad. El Espíritu ayuda a"
+        "plain": "Protección: Aguante primero (más vida = más curación de Ataque de la victoria y Thrill of Adventure), luego Fuerza y Agilidad. El Espíritu ayuda a",
+        "rich": "Protección: Aguante primero ( más vida = más curación de Ataque de la victoria y Thrill of Adventure ), luego Fuerza y Agilidad. El Espíritu ayuda a",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "regenerar vida fuera de combate. Comunidad"
+        "plain": "regenerar vida fuera de combate. Comunidad",
+        "rich": "regenerar vida fuera de combate. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Furia / Armas: Fuerza, luego Agilidad (crítico); algo de Espíritu."
+        "plain": "Furia / Armas: Fuerza, luego Agilidad (crítico); algo de Espíritu.",
+        "rich": "Furia / Armas: Fuerza, luego Agilidad ( crítico ); algo de Espíritu.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "El escudo importa tanto como el arma: su armadura reduce el daño físico (~8 %) y cada bloqueo da ira. Mejóralo con las mismas ganas que el"
+        "plain": "El escudo importa tanto como el arma: su armadura reduce el daño físico (~8 %) y cada bloqueo da ira. Mejóralo con las mismas ganas que el",
+        "rich": "El escudo importa tanto como el arma: su armadura reduce el daño físico (~8 %) y cada bloqueo da ira. Mejóralo con las mismas ganas que el",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "arma."
+        "plain": "arma.",
+        "rich": "arma.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Arma rápida (1,3–1,7 de velocidad) con piedra de afilar: los bonos planos se aplican más veces y la ira normalizada ya no castiga la velocidad."
+        "plain": "Arma rápida (1,3–1,7 de velocidad) con piedra de afilar: los bonos planos se aplican más veces y la ira normalizada ya no castiga la velocidad.",
+        "rich": "Arma rápida (1,3–1,7 de velocidad ) con piedra de afilar: los bonos planos se aplican más veces y la ira normalizada ya no castiga la velocidad.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ten siempre una piedra de afilar o de peso puesta."
+        "plain": "Ten siempre una piedra de afilar o de peso puesta.",
+        "rich": "Ten siempre una piedra de afilar o de peso puesta.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Mejoras de arma que recomienda la comunidad: Cruel Barb ⚠ (17–20), Wingblade ⚠ (18–22), Whirlwind Axe ⚠ (30–36), Ravager ⚠ (38–45)."
+        "plain": "Mejoras de arma que recomienda la comunidad: Cruel Barb ⚠ (17–20), Wingblade ⚠ (18–22), Whirlwind Axe ⚠ (30–36), Ravager ⚠ (38–45).",
+        "rich": "Mejoras de arma que recomienda la comunidad: Cruel Barb ⚠ (17–20), Wingblade ⚠ (18–22), Whirlwind Axe ⚠ (30–36), Ravager ⚠ (38–45).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sube la habilidad de cada arma nueva en enemigos fáciles antes de usarla en serio."
+        "plain": "Sube la habilidad de cada arma nueva en enemigos fáciles antes de usarla en serio.",
+        "rich": "Sube la habilidad de cada arma nueva en enemigos fáciles antes de usarla en serio.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1382,60 +1564,30 @@
     "title": "9. Ahorro de oro: qué comprar y qué no",
     "blocks": [
       {
-        "type": "line",
-        "text": "Icono"
-      },
-      {
-        "type": "line",
-        "text": "Habilidad"
-      },
-      {
-        "type": "line",
-        "text": "¿Comprar cada rango?"
-      },
-      {
-        "type": "line",
-        "text": "Sí, siempre."
-      },
-      {
-        "type": "line",
-        "text": "Revancha, Trueno, Hender armadura, Embate con escudo, Grito de"
-      },
-      {
-        "type": "line",
-        "text": "guerra, Desgarrar"
-      },
-      {
-        "type": "line",
-        "text": "Golpe heroico, Grito desmoralizador, Embestir"
-      },
-      {
-        "type": "line",
-        "text": "Sí, pero si vas justo de oro, después de los de"
-      },
-      {
-        "type": "line",
-        "text": "arriba."
-      },
-      {
-        "type": "line",
-        "text": "Icono"
-      },
-      {
-        "type": "line",
-        "text": "Habilidad"
-      },
-      {
-        "type": "line",
-        "text": "¿Comprar cada rango?"
-      },
-      {
-        "type": "line",
-        "text": "Solo el primer rango si juegas Protección."
-      },
-      {
-        "type": "line",
-        "text": "Abrumar, Ejecutar, Mellar, Embate, Seccionar, Falsa arremetida"
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "¿Comprar cada rango?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Revancha, Trueno, Hender armadura, Embate con escudo, Grito de guerra, Desgarrar",
+            "Sí, siempre."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe heroico, Grito desmoralizador, Embestir",
+            "Sí, pero si vas justo de oro, después de los de arriba."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a9ca898cfe1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d39c47e6c85f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec1de8a379e5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Abrumar, Ejecutar, Mellar, Embate, Seccionar, Falsa arremetida",
+            "Solo el primer rango si juegas Protección."
+          ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -1444,47 +1596,80 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Minería + Herrería: piedras de afilar y de peso para tener siempre una puesta. Desde el 10 nov la Piedra de afilar basta sube Herrería hasta 90."
+        "plain": "Minería + Herrería: piedras de afilar y de peso para tener siempre una puesta. Desde el 10 nov la Piedra de afilar basta sube Herrería hasta 90.",
+        "rich": "Minería + Herrería: piedras de afilar y de peso para tener siempre una puesta. Desde el 10 nov la Piedra de afilar basta sube Herrería hasta 90.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Desuello al principio para financiar habilidades y bolsas; se puede cambiar luego por Minería."
+        "plain": "Desuello al principio para financiar habilidades y bolsas; se puede cambiar luego por Minería.",
+        "rich": "Desuello al principio para financiar habilidades y bolsas; se puede cambiar luego por Minería.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Herboristería + Alquimia: pociones de curación y elixires de Agilidad."
+        "plain": "Herboristería + Alquimia: pociones de curación y elixires de Agilidad.",
+        "rich": "Herboristería + Alquimia: pociones de curación y elixires de Agilidad.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ingeniería: bombas para separar grupos; muy fuerte en JcJ al 60."
+        "plain": "Ingeniería: bombas para separar grupos; muy fuerte en JcJ al 60.",
+        "rich": "Ingeniería: bombas para separar grupos; muy fuerte en JcJ al 60.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Primeros auxilios, Pesca y Cocina siempre al día: vendas y comida gratis."
+        "plain": "Primeros auxilios, Pesca y Cocina siempre al día: vendas y comida gratis.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d45f94ef0f15.jpeg\" alt=\"\" loading=\"lazy\"> Primeros auxilios, Pesca y Cocina siempre al día: vendas y comida gratis.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de"
+        "plain": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "rich": "Talentos de Legado recomendados <span class=\"badge-src c\">Comunidad</span>: &quot; Thrill of Adventure &quot; ⚠ ( nombre en inglés ): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en"
+        "plain": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en",
+        "rich": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. &quot; Talented &quot; ⚠ da 5 puntos de talento extra pronto ( en",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)"
+        "plain": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "rich": "personajes secundarios ). Cada profesión de fabricación da puntos de Legado al subirla ( por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "⚠."
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       }
     ]
   },
@@ -1495,54 +1680,67 @@
         "type": "table",
         "headers": [
           "Niveles",
-          "Zonasdemisiones(Horda)"
+          "Zonas de misiones (Horda)"
         ],
         "rows": [
           [
             "1–10",
-            "Durotar (Valle de los Retos) Claros de Tirisfal si empiezas como No-muerto ,"
+            "Durotar (Valle de los Retos), Claros de Tirisfal si empiezas como No-muerto"
           ],
           [
             "10–20",
-            "LosBaldíos BosquedeArgénteos ,"
+            "Los Baldíos, Bosque de Argénteos"
           ],
           [
             "20–30",
-            "SierraEspolón Vallefresno LaderasdeTrabalomas , ,"
+            "Sierra Espolón, Vallefresno, Laderas de Trabalomas"
           ],
           [
             "30–40",
-            "LasMilAgujas Desolace TierrasAltasdeArathi VegadeTuercespina , , ,"
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina"
           ],
           [
             "35–45",
-            "Riverglades(zonanuevadeForever)⚠"
+            "Riverglades (zona nueva de Forever) ⚠"
           ],
           [
             "40–50",
-            "Tanaris Feralas TierrasdelInterior TierrasInhóspitas , , ,"
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
           ],
           [
             "50–60",
-            "CráterdeUn'Goro Frondavil LasEstepasArdientes CunadelInvierno TierrasdelaPestedelOesteydelEste , , , ,"
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–"
+        "plain": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en"
+        "plain": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
+        "rich": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ ( nombres en",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de"
+        "plain": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "rich": "inglés de las mazmorras nuevas ). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos."
+        "plain": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "rich": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1551,19 +1749,31 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Furia sangrienta: +10 % de Poder de Ataque cada 2 minutos, justo en las peleas difíciles."
+        "plain": "Furia sangrienta: +10 % de Poder de Ataque cada 2 minutos, justo en las peleas difíciles.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\"> Furia sangrienta: +10 % de Poder de Ataque cada 2 minutos, justo en las peleas difíciles.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Firmeza: −20 % de aturdimientos, para élites, mazmorras y JcJ."
+        "plain": "Firmeza: −20 % de aturdimientos, para élites, mazmorras y JcJ.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\"> Firmeza: −20 % de aturdimientos, para élites, mazmorras y JcJ.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trizar maldición: quita maldiciones y terrores y reduce el daño mágico."
+        "plain": "Trizar maldición: quita maldiciones y terrores y reduce el daño mágico.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4054c1906c94.jpeg\" alt=\"\" loading=\"lazy\"> Trizar maldición: quita maldiciones y terrores y reduce el daño mágico.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Empiezas en Durotar, con Orgrimmar y su instructor de Guerrero al lado."
+        "plain": "Empiezas en Durotar, con Orgrimmar y su instructor de Guerrero al lado.",
+        "rich": "Empiezas en Durotar, con Orgrimmar y su instructor de Guerrero al lado.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1572,31 +1782,52 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Los tanques de Protección encuentran grupo al instante. Comunidad"
+        "plain": "Los tanques de Protección encuentran grupo al instante. Comunidad",
+        "rich": "Los tanques de Protección encuentran grupo al instante. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cambia de objetivo con Tab para que cada enemigo reciba un Hender o una Revancha. Irritar cuando un enemigo va a por el sanador."
+        "plain": "Cambia de objetivo con Tab para que cada enemigo reciba un Hender o una Revancha. Irritar cuando un enemigo va a por el sanador.",
+        "rich": "Cambia de objetivo con Tab para que cada enemigo reciba un Hender o una Revancha. Irritar cuando un enemigo va a por el sanador.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Grito desmoralizador: no genera amenaza."
+        "plain": "Grito desmoralizador: no genera amenaza.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Grito desmoralizador: no genera amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "No abras con"
+        "plain": "No abras con",
+        "rich": "No abras con <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "A los lanzadores, tíralos con un arma a distancia y escóndete detrás de una pared para que vengan a ti."
+        "plain": "A los lanzadores, tíralos con un arma a distancia y escóndete detrás de una pared para que vengan a ti.",
+        "rich": "A los lanzadores, tíralos con un arma a distancia y escóndete detrás de una pared para que vengan a ti.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desafío para más amenaza."
+        "plain": "Desafío para más amenaza.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/15b8838cc05b.jpeg\" alt=\"\" loading=\"lazy\"> Desafío para más amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desde el 50:"
+        "plain": "Desde el 50:",
+        "rich": "Desde el 50: <img class=\"inline-ic\" src=\"assets/pdf-icons/15b8838cc05b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1605,79 +1836,136 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Escribe los nombres tal como aparecen en TU cliente."
+        "plain": "Escribe los nombres tal como aparecen en TU cliente.",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 1 — Embestir con ataque automático"
+        "plain": "Macro 1 — Embestir con ataque automático",
+        "rich": "Macro 1 — Embestir con ataque automático",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip"
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Embestir"
+        "plain": "/cast Embestir",
+        "rich": "/cast Embestir",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/startattack"
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 2 — Grito de guerra solo si falta"
+        "plain": "Macro 2 — Grito de guerra solo si falta",
+        "rich": "Macro 2 — Grito de guerra solo si falta",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip"
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [nobuff:Grito de guerra] Grito de guerra"
+        "plain": "/cast [nobuff:Grito de guerra] Grito de guerra",
+        "rich": "/cast [nobuff:Grito de guerra] Grito de guerra",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 3 — Irritar con el ratón encima"
+        "plain": "Macro 3 — Irritar con el ratón encima",
+        "rich": "Macro 3 — Irritar con el ratón encima",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip"
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/startattack [harm,nodead]"
+        "plain": "/startattack [harm,nodead]",
+        "rich": "/startattack [harm,nodead]",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Actitud defensiva"
+        "plain": "/cast Actitud defensiva",
+        "rich": "/cast Actitud defensiva",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@mouseover,harm,nodead] Irritar"
+        "plain": "/cast [@mouseover,harm,nodead] Irritar",
+        "rich": "/cast [@mouseover,harm,nodead] Irritar",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Las tres macros son de la guía de Conquest Capped, con los nombres en español. Comunidad"
+        "plain": "Las tres macros son de la guía de Conquest Capped, con los nombres en español. Comunidad",
+        "rich": "Las tres macros son de la guía de Conquest Capped, con los nombres en español. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 4 — Furia sangrienta + Revancha"
+        "plain": "Macro 4 — Furia sangrienta + Revancha",
+        "rich": "Macro 4 — Furia sangrienta + Revancha",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Revancha"
+        "plain": "#showtooltip Revancha",
+        "rich": "#showtooltip Revancha",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Furia sangrienta"
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Revancha"
+        "plain": "/cast Revancha",
+        "rich": "/cast Revancha",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Furia sangrienta no usa el tiempo global. Si no funciona junta en tu cliente, sepárala ⚠. Propuesta"
+        "plain": "Furia sangrienta no usa el tiempo global. Si no funciona junta en tu cliente, sepárala ⚠. Propuesta",
+        "rich": "Furia sangrienta no usa el tiempo global. Si no funciona junta en tu cliente, sepárala ⚠. <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1688,34 +1976,27 @@
         "type": "table",
         "headers": [
           "Addon",
-          "ParaquésirvealGuerrero"
+          "Para qué sirve al Guerrero"
         ],
         "rows": [
           [
             "WeakAuras",
-            "AvisograndedeRevanchalista BloquearconescudoactivoyAtaquedelavictoria ,"
-          ],
-          [
-            "",
-            "disponible ."
+            "Aviso grande de Revancha lista, Bloquear con escudo activo y Ataque de la victoria disponible."
           ],
           [
             "OmniCC",
-            "CuentaatrásdeEmbateconescudo Trueno GolpedeconcusiónyÚltimaposición , , ."
+            "Cuenta atrás de Embate con escudo, Trueno, Golpe de concusión y Última posición."
           ],
           [
-            "PlaterNameplates",
-            "VesaquiénlefaltaHenderoTruenoyquiénvaaporelsanador ."
+            "Plater Nameplates",
+            "Ves a quién le falta Hender o Trueno y quién va a por el sanador."
           ],
           [
-            "LeatrixPlus·Questie·Auctionator·Baganator·",
-            "Botínrápido;misiones;precios;inventario;correo ."
-          ],
-          [
-            "Postal",
-            ""
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Botín rápido; misiones; precios; inventario; correo."
           ]
-        ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -1725,84 +2006,84 @@
       {
         "type": "table",
         "headers": [
-          "Enestaguía",
-          "Puedesverlocomo",
-          "Eninglés"
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
         ],
         "rows": [
           [
             "Embestir",
-            "Cargar(enalgunasguíasyeneltextodelos",
+            "Cargar (en algunas guías y en el texto de los talentos)",
             "Charge"
           ],
           [
-            "",
-            "talentos)",
-            ""
-          ],
-          [
             "Trueno",
-            "Atronar(eneltextodeTruenomejorado)",
-            "ThunderClap"
+            "Atronar (en el texto de Trueno mejorado)",
+            "Thunder Clap"
           ],
           [
             "Huracán",
-            "Torbellino(eneltextodeTorbellinomejorado)",
+            "Torbellino (en el texto de Torbellino mejorado)",
             "Whirlwind"
           ],
           [
             "Revancha",
-            "Venganza(traduccióndeMéxico)",
+            "Venganza (traducción de México)",
             "Revenge"
           ],
           [
             "Sanguinario",
-            "Irasangrienta(eneltextodelostalentos)",
+            "Ira sangrienta (en el texto de los talentos)",
             "Bloodrage"
           ],
           [
-            "Ataquedelavictoria",
+            "Ataque de la victoria",
             "—",
-            "VictoryRush"
+            "Victory Rush"
           ],
           [
-            "Embateconescudo·Golpedeconcusión",
+            "Embate con escudo · Golpe de concusión",
             "—",
-            "ShieldSlam·ConcussionBlow"
+            "Shield Slam · Concussion Blow"
           ],
           [
-            "Lanzazo·Golpestemerarios·Bebedorde",
+            "Lanzazo · Golpes temerarios · Bebedor de entrañas",
             "—",
-            "SpearingStrike·RecklessSwings·Gore"
+            "Spearing Strike · Reckless Swings · Gore Drinker"
           ],
           [
-            "entrañas",
-            "",
-            "Drinker"
-          ],
-          [
-            "Desactivar(asísaleenlabasededatos)",
+            "Desactivar (así sale en la base de datos)",
             "Desarmar",
             "Disarm"
           ],
           [
-            "Furiasangrienta·Trizarmaldición·Firmeza",
+            "Furia sangrienta · Trizar maldición · Firmeza",
             "—",
-            "BloodFury·ShatterCurse·Hardiness"
+            "Blood Fury · Shatter Curse · Hardiness"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 16 nov 2026), base"
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 16 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 16 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la"
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y niveles de cada rango ), árbol de talentos y datos del simulador wowsims / forever, y guías de la",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 17 nov 2026."
+        "plain": "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 17 nov 2026.",
+        "rich": "comunidad ( Conquest Capped, Maxroll, RankedBoost ). Revisión: 17 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   }

@@ -13,20 +13,35 @@ const TREE_REGISTRY = {
   Druida: { tree: DRUIDA, presets: { 'druida-feral': ORDEN_DRUIDA }, defaultPreset: 'druida-feral' }
 };
 
+const CLASS_BG = {
+  Mago: 'assets/arte/bg-mago.jpg',
+  Guerrero: 'assets/arte/bg-guerrero.jpg',
+  Cazador: 'assets/arte/bg-cazador.jpg',
+  Paladín: 'assets/arte/bg-paladin.jpg',
+  Brujo: 'assets/arte/bg-brujo.jpg',
+  Chamán: 'assets/arte/bg-chaman.jpg',
+  Druida: 'assets/arte/bg-druida.jpg',
+  Sacerdote: 'assets/arte/bg-sacerdote.jpg',
+  Pícaro: 'assets/arte/bg-picaro.jpg'
+};
+
 const state = {
   faction: 'all',
   clase: 'all',
   search: '',
-  activeTab: 'resumen'
+  activeTab: 'completa',
+  activeGuide: null,
+  tocObserver: null
 };
 
 const el = {
+  readProgress: document.getElementById('readProgress'),
   catalogView: document.getElementById('catalogView'),
   calcView: document.getElementById('calcView'),
   detailView: document.getElementById('detailView'),
   featuredSection: document.getElementById('featuredSection'),
   videoGrid: document.getElementById('videoGrid'),
-  archiveList: document.getElementById('archiveList'),
+  archiveGrid: document.getElementById('archiveGrid'),
   classFilters: document.getElementById('classFilters'),
   factionFilters: document.getElementById('factionFilters'),
   searchInput: document.getElementById('searchInput'),
@@ -36,11 +51,14 @@ const el = {
   calcClassSwitch: document.getElementById('calcClassSwitch'),
   standaloneCalcBody: document.getElementById('standaloneCalcBody'),
   backBtn: document.getElementById('backBtn'),
-  detailHeader: document.getElementById('detailHeader'),
+  detailHero: document.getElementById('detailHero'),
+  sidebarToc: document.getElementById('sidebarToc'),
   detailVideoWrap: document.getElementById('detailVideoWrap'),
   detailIframe: document.getElementById('detailIframe'),
   detailTabs: document.getElementById('detailTabs'),
   detailBody: document.getElementById('detailBody'),
+  detailReportBtn: document.getElementById('detailReportBtn'),
+  detailSupportBtn: document.getElementById('detailSupportBtn'),
   lightbox: document.getElementById('lightbox'),
   modalImg: document.getElementById('modalImg'),
   closeModal: document.getElementById('closeModal'),
@@ -67,7 +85,7 @@ function init() {
   renderCatalog();
 
   if (location.hash === '#calculadora') {
-    openStandaloneCalc();
+    openStandaloneCalc('Mago');
   } else if (location.hash.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === location.hash.replace('#guia=', ''));
     if (found) openGuide(found);
@@ -77,12 +95,21 @@ function init() {
 function renderClassFilters() {
   const classes = ['all', ...Object.keys(CLASS_COLORS)];
   el.classFilters.innerHTML = classes.map(c => {
-    const label = c === 'all' ? 'Todas las clases' : c;
-    return `<button class="chip ${state.clase === c ? 'active' : ''}" data-class="${c}">${label}</button>`;
+    if (c === 'all') {
+      return `<button class="chip ${state.clase === 'all' ? 'active' : ''}" data-class="all" type="button">Todas las clases</button>`;
+    }
+    const dot = `<span class="cls-dot" style="background:${CLASS_COLORS[c]}"></span>`;
+    return `<button class="chip ${state.clase === c ? 'active' : ''}" data-class="${c}" type="button">${dot}${c}</button>`;
   }).join('');
 }
 
 function bindEvents() {
+  window.addEventListener('scroll', () => {
+    const docH = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
+    el.readProgress.style.width = `${pct}%`;
+  }, { passive: true });
+
   el.factionFilters.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
@@ -104,12 +131,12 @@ function bindEvents() {
     renderCatalog();
   });
 
+  el.brandBtn.addEventListener('click', closeToHome);
   el.openAoeBtn.addEventListener('click', () => {
     const aoe = GUIDES.find(g => g.id === 'trol-mago-aoe');
     if (aoe) openGuide(aoe);
   });
 
-  el.brandBtn.addEventListener('click', closeToHome);
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc('Mago'));
   el.closeCalcBtn.addEventListener('click', closeToHome);
 
@@ -117,6 +144,7 @@ function bindEvents() {
   el.openSupportBtn.addEventListener('click', openSupport);
   el.bannerSupportBtn.addEventListener('click', openSupport);
   el.footerSupportBtn.addEventListener('click', openSupport);
+  el.detailSupportBtn.addEventListener('click', openSupport);
   el.closeSupportBtn.addEventListener('click', () => el.supportModal.classList.add('hidden'));
   el.supportModal.addEventListener('click', e => {
     if (e.target === el.supportModal) el.supportModal.classList.add('hidden');
@@ -139,14 +167,12 @@ function bindEvents() {
 
   const openReport = () => {
     el.reportStatus.textContent = '';
-    const activeTitle = el.detailHeader.querySelector('h2')?.textContent || '';
-    if (!el.detailView.classList.contains('hidden') && activeTitle) {
-      el.reportGuideInput.value = activeTitle;
-    }
+    el.reportGuideInput.value = state.activeGuide ? state.activeGuide.title : '';
     el.reportModal.classList.remove('hidden');
   };
   el.openReportBtn.addEventListener('click', openReport);
   el.footerReportBtn.addEventListener('click', openReport);
+  el.detailReportBtn.addEventListener('click', openReport);
   el.closeReportBtn.addEventListener('click', () => el.reportModal.classList.add('hidden'));
   el.reportModal.addEventListener('click', e => {
     if (e.target === el.reportModal) el.reportModal.classList.add('hidden');
@@ -169,7 +195,7 @@ function bindEvents() {
           Contacto: data.contacto || 'No indicado'
         })
       });
-      if (!res.ok) throw new Error('Error de envío');
+      if (!res.ok) throw new Error('Error');
       el.reportStatus.textContent = '¡Enviado! Gracias por ayudar a mejorar las guías.';
       el.reportForm.reset();
     } catch {
@@ -186,15 +212,18 @@ function openLightbox(src) {
 }
 
 function openStandaloneCalc(selectedClass = 'Mago') {
+  delete document.body.dataset.themeClass;
+  document.body.dataset.themeClass = selectedClass;
   location.hash = 'calculadora';
   el.catalogView.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
 
   const classes = Object.keys(TREE_REGISTRY);
-  el.calcClassSwitch.innerHTML = classes.map(c =>
-    `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${c}</button>`
-  ).join('');
+  el.calcClassSwitch.innerHTML = classes.map(c => {
+    const dot = `<span class="cls-dot" style="background:${CLASS_COLORS[c]}"></span>`;
+    return `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${dot}${c}</button>`;
+  }).join('');
   el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
     btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls));
   });
@@ -205,12 +234,15 @@ function openStandaloneCalc(selectedClass = 'Mago') {
 }
 
 function closeToHome() {
+  state.activeGuide = null;
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
   el.detailIframe.src = '';
   history.replaceState(null, '', location.pathname);
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function matches(g) {
@@ -230,26 +262,34 @@ function renderCatalog() {
   const filtered = GUIDES.filter(matches);
   const videos = filtered.filter(g => g.youtubeId);
 
+  document.getElementById('videoSection').classList.toggle('hidden', videos.length === 0);
+
   el.videoGrid.innerHTML = videos.map(g => {
-    const color = CLASS_COLORS[g.clase] || '#e2b24a';
+    const color = CLASS_COLORS[g.clase] || '#e6b84c';
     const thumb = `https://i.ytimg.com/vi/${g.youtubeId}/hqdefault.jpg`;
     return `
-      <article class="work">
+      <article class="work-card">
         <div class="frame" data-yt="${g.youtubeId}">
           <img src="${thumb}" alt="${g.title}" loading="lazy" />
           <button class="play" type="button" aria-label="Reproducir ${g.title}"><span>▶</span></button>
         </div>
-        <div class="meta">
-          <div class="kind" style="color:${color}">${g.faction} · ${g.raza} ${g.clase}</div>
-          <h3>${g.title}</h3>
-          <p>${g.summary}</p>
-          <div class="work-links">
-            <button class="link-btn" data-open="${g.id}" type="button">Leer guía completa →</button>
+        <div class="work-body">
+          <div>
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
+              <span class="fac-pill ${g.faction}">${g.faction}</span>
+              <span class="eyebrow" style="color:${color}">${g.raza} · ${g.clase}</span>
+            </div>
+            <h3>${g.title}</h3>
+            <p>${g.summary}</p>
+          </div>
+          <div class="work-foot">
+            <span style="font-size:12px;color:var(--muted)">Rev. ${g.updated}</span>
+            <button class="btn-glass" data-open="${g.id}" type="button">Abrir guía maestra →</button>
           </div>
         </div>
       </article>
     `;
-  }).join('') || `<p class="sub">No hay videos que coincidan con el filtro.</p>`;
+  }).join('');
 
   el.videoGrid.querySelectorAll('.play').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -259,29 +299,31 @@ function renderCatalog() {
     });
   });
 
-  el.videoGrid.querySelectorAll('[data-open]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const g = GUIDES.find(x => x.id === btn.dataset.open);
-      if (g) openGuide(g);
-    });
-  });
-
-  el.archiveList.innerHTML = filtered.map(g => {
-    const color = CLASS_COLORS[g.clase] || '#e2b24a';
+  el.archiveGrid.innerHTML = filtered.map(g => {
+    const color = CLASS_COLORS[g.clase] || '#e6b84c';
+    const hasCalc = Boolean(TREE_REGISTRY[g.clase]);
     return `
-      <li class="archive-item">
+      <button class="lib-card" style="--cls-color:${color}" data-open="${g.id}" type="button">
         <div>
-          <b style="color:${color}">${g.title}</b>
-          <span>${g.faction} · Rev. ${g.updated}${g.youtubeId ? ' · Incluye video' : ''}${g.talentPreset ? ' · Calculadora' : ''}</span>
+          <div class="lib-top">
+            <span class="fac-pill ${g.faction}">${g.faction}</span>
+            <div class="lib-badges">
+              ${g.youtubeId ? '<span>▶ Video</span>' : ''}
+              ${hasCalc ? '<span>⊞ Ventana N</span>' : ''}
+            </div>
+          </div>
+          <h3 class="lib-title">${g.title}</h3>
+          <p class="lib-sub">${g.summary}</p>
         </div>
-        <div class="archive-actions">
-          <button class="link-btn" data-open="${g.id}" type="button">Abrir guía</button>
+        <div class="lib-foot">
+          <span style="color:var(--muted)">Rev. ${g.updated}</span>
+          <span>Leer guía completa →</span>
         </div>
-      </li>
+      </button>
     `;
-  }).join('');
+  }).join('') || `<p class="sub">No hay guías que coincidan con tu búsqueda.</p>`;
 
-  el.archiveList.querySelectorAll('[data-open]').forEach(btn => {
+  document.querySelectorAll('[data-open]').forEach(btn => {
     btn.addEventListener('click', () => {
       const g = GUIDES.find(x => x.id === btn.dataset.open);
       if (g) openGuide(g);
@@ -290,18 +332,27 @@ function renderCatalog() {
 }
 
 function openGuide(guide) {
-  document.body.dataset.themeClass = guide.clase;
+  state.activeGuide = guide;
   state.activeTab = 'completa';
+  document.body.dataset.themeClass = guide.clase;
   location.hash = `guia=${guide.id}`;
+
   el.catalogView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
 
-  const color = CLASS_COLORS[guide.clase] || '#e2b24a';
-  el.detailHeader.innerHTML = `
-    <div class="kind" style="color:${color}">${guide.faction} · ${guide.raza} ${guide.clase} · Rev. ${guide.updated}</div>
-    <h2 style="color:${color}">${guide.title}</h2>
-    <p>${guide.summary}</p>
+  const bg = CLASS_BG[guide.clase] || 'assets/arte/masthead.jpg';
+  el.detailHero.innerHTML = `
+    <div class="guide-hero-bg" style="background-image:url('${bg}')"></div>
+    <div class="guide-hero-inner">
+      <div class="guide-meta-pills">
+        <span class="fac-pill ${guide.faction}">${guide.faction}</span>
+        <span class="cls-badge"><span class="cls-dot" style="background:var(--theme-accent)"></span>${guide.raza} · ${guide.clase}</span>
+        <span class="pill-subtle">Actualizada: ${guide.updated}</span>
+      </div>
+      <h2>${guide.title}</h2>
+      <p>${guide.summary}</p>
+    </div>
   `;
 
   if (guide.youtubeId) {
@@ -318,14 +369,14 @@ function openGuide(guide) {
 }
 
 function renderTabs(guide) {
-  const tabs = [{ id: 'completa', label: 'Guía Completa' }];
-  if (guide.talentClass || guide.talents?.length) tabs.push({ id: 'talentos', label: 'Talentos (Ventana N)' });
-  if (guide.rotation?.length || guide.spots?.length || guide.maps?.length) tabs.push({ id: 'rotacion', label: 'Rotación, Spots y Mapas' });
-  if (guide.gear?.length || guide.gold?.length || guide.professions?.length) tabs.push({ id: 'equipo', label: 'Equipo, Oro y Profesiones' });
-  if (guide.macros?.length) tabs.push({ id: 'macros', label: 'Macros' });
+  const hasCalc = Boolean(TREE_REGISTRY[guide.clase]);
+  const tabs = [{ id: 'completa', label: 'Guía Maestra Completa' }];
+  if (hasCalc) tabs.push({ id: 'talentos', label: `Calculadora Ventana N (${guide.clase})` });
+  if (guide.maps?.length) tabs.push({ id: 'mapas', label: `Mapas Marcados (${guide.maps.length})` });
+  if (guide.macros?.length) tabs.push({ id: 'macros', label: 'Macros Rápidas' });
 
   el.detailTabs.innerHTML = tabs.map(t =>
-    `<button class="tab-btn ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}">${t.label}</button>`
+    `<button class="tab-btn ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}" type="button">${t.label}</button>`
   ).join('');
 
   el.detailTabs.querySelectorAll('.tab-btn').forEach(btn => {
@@ -337,138 +388,191 @@ function renderTabs(guide) {
   });
 }
 
-function decorateText(str) {
-  const withBadges = str
-    .replace(/\bBlizzard\b/g, '<span class="badge-src b">Blizzard</span>')
-    .replace(/\bComunidad\b/g, '<span class="badge-src c">Comunidad</span>')
-    .replace(/\bPropuesta\b/g, '<span class="badge-src n">Propuesta</span>');
-  return enrichSpells(withBadges);
+function maybeEnrich(richHtml) {
+  // Only run enrichSpells if the HTML doesn't already have embedded PDF icons
+  if (richHtml.includes('inline-ic') || richHtml.includes('cell-ic')) return richHtml;
+  return enrichSpells(richHtml);
 }
 
 function renderSectionBlocks(blocks) {
   const out = [];
   let lineBuf = [];
+
   const flushLines = () => {
     if (!lineBuf.length) return;
-    let cur = [];
-    for (const raw of lineBuf) {
-      const t = raw.trim();
-      if (!t || t === 'Icono') continue;
-      if (/^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura)/.test(t)) {
-        if (cur.length) { out.push(`<p>${decorateText(cur.join(' '))}</p>`); cur = []; }
-        out.push(`<pre class="macro-box" style="margin:6px 0;font-family:'JetBrains Mono',monospace;font-size:13px">${t}</pre>`);
-      } else if (/^(\d+[\.–-]\d+|\d+\.|Macro\s+\d+|Nivel\s+\d+|Desde el\s+\d+)/.test(t)) {
-        if (cur.length) { out.push(`<p>${decorateText(cur.join(' '))}</p>`); cur = []; }
-        cur.push(t);
-      } else {
-        cur.push(t);
-        if (/[.:!?]$/.test(t) && cur.join(' ').length > 130) {
-          out.push(`<p>${decorateText(cur.join(' '))}</p>`);
-          cur = [];
+    let i = 0;
+    while (i < lineBuf.length) {
+      const item = lineBuf[i];
+      const p = item.plain.trim();
+      if (!p || p === 'Icono') { i++; continue; }
+
+      // Macro code block grouping
+      if (/^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|\/use|\/target)/.test(p)) {
+        const codeLines = [];
+        while (i < lineBuf.length && /^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|\/use|\/target)/.test(lineBuf[i].plain.trim())) {
+          codeLines.push(lineBuf[i].plain.trim());
+          i++;
         }
+        const code = codeLines.join('\n');
+        const encoded = encodeURIComponent(code);
+        out.push(`
+          <div class="macro-box">
+            <div class="macro-head">
+              <strong>Macro lista para copiar</strong>
+              <button class="btn-glass copy-inline" data-code="${encoded}" style="padding:5px 12px;font-size:12px" type="button">Copiar macro</button>
+            </div>
+            <pre>${code}</pre>
+          </div>
+        `);
+        continue;
       }
+
+      // Subheading inside section (bold short line or Macro title)
+      if ((item.bold && item.sz >= 9.5 && p.length < 75 && !/[.:]$/.test(p)) || /^Macro\s+\d+\s+[—-]/.test(p)) {
+        out.push(`<h4>${maybeEnrich(item.rich)}</h4>`);
+        i++;
+        continue;
+      }
+
+      // Group normal lines into concise readable paragraphs / bullet items
+      const para = [maybeEnrich(item.rich)];
+      i++;
+      while (i < lineBuf.length) {
+        const np = lineBuf[i].plain.trim();
+        if (!np || /^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|Macro\s+\d+|\d+\.\s+|Nivel\s+\d+|Desde el\s+\d+)/.test(np)) break;
+        if (lineBuf[i].bold && lineBuf[i].sz >= 9.5 && np.length < 75 && !/[.:]$/.test(np)) break;
+        para.push(maybeEnrich(lineBuf[i].rich));
+        i++;
+        if (/[.:!?]$/.test(np) && para.join(' ').length > 160) break;
+      }
+      out.push(`<p>${para.join(' ')}</p>`);
     }
-    if (cur.length) out.push(`<p>${decorateText(cur.join(' '))}</p>`);
     lineBuf = [];
   };
 
   for (const blk of blocks) {
     if (blk.type === 'table') {
       flushLines();
-      const ths = blk.headers.map(h => `<th>${h}</th>`).join('');
-      const trs = blk.rows.map(r => `<tr>${r.map(c => `<td>${decorateText(c)}</td>`).join('')}</tr>`).join('');
-      out.push(`<div style="overflow-x:auto"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
+      const hasIc = blk.hasIconCol;
+      // If table has Icono header but ZERO rows actually contain an icon image, hide the empty Icono column
+      const anyIconImg = hasIc && blk.rows.some(r => r[0] && r[0].includes('<img'));
+      const headers = (hasIc && !anyIconImg) ? blk.headers.slice(1) : blk.headers;
+      const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${h}</th>`).join('');
+      const trs = blk.rows.map(r => {
+        const cells = (hasIc && !anyIconImg) ? r.slice(1) : r;
+        return `<tr>${cells.map((c, idx) => `<td class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${maybeEnrich(c)}</td>`).join('')}</tr>`;
+      }).join('');
+      out.push(`<div class="table-scroll"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
     } else {
-      lineBuf.push(blk.text);
+      lineBuf.push(blk);
     }
   }
   flushLines();
   return out.join('');
 }
 
+function setupTocSpy() {
+  if (state.tocObserver) state.tocObserver.disconnect();
+  const links = Array.from(el.sidebarToc.querySelectorAll('.toc-link'));
+  if (!links.length) return;
+  state.tocObserver = new IntersectionObserver(entries => {
+    for (const ent of entries) {
+      if (ent.isIntersecting) {
+        links.forEach(l => l.classList.toggle('active', l.dataset.jump === ent.target.id));
+        break;
+      }
+    }
+  }, { rootMargin: '-95px 0px -68% 0px', threshold: 0 });
+
+  el.detailBody.querySelectorAll('.full-section').forEach(sec => state.tocObserver.observe(sec));
+}
+
 async function renderTabBody(guide) {
   const tab = state.activeTab;
+  const sidebarEl = document.querySelector('.guide-sidebar');
+
   if (tab === 'completa') {
-    el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía completa...</p>`;
+    sidebarEl.classList.remove('hidden');
+    el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
       const res = await fetch(`data/guides-full/${guide.id}.json`);
-      if (!res.ok) throw new Error('No full JSON');
+      if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
-      const toc = `
-        <div class="toc-bar">
-          ${sections.map((s, i) => `<button class="toc-pill" data-jump="sec-${i}" type="button">${s.title}</button>`).join('')}
-        </div>
-      `;
+
+      el.sidebarToc.innerHTML = sections.map((s, i) =>
+        `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${s.title}</button>`
+      ).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">Mapas marcados (${guide.maps.length})</button>` : '');
+
+      el.sidebarToc.querySelectorAll('.toc-link').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
       const body = sections.map((s, i) => `
         <section class="full-section" id="sec-${i}">
           <h3>${s.title}</h3>
           ${renderSectionBlocks(s.blocks || [])}
         </section>
       `).join('');
+
       const mapsExtra = guide.maps?.length
-        ? `<section class="full-section" id="sec-maps"><h3>Mapas marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
+        ? `<section class="full-section" id="sec-maps"><h3>Mapas de Zonas con Spots Marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
         : '';
-      el.detailBody.innerHTML = toc + body + mapsExtra;
-      el.detailBody.querySelectorAll('[data-jump]').forEach(b => {
-        b.addEventListener('click', () => {
-          document.getElementById(b.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      el.detailBody.innerHTML = body + mapsExtra;
+
+      el.detailBody.querySelectorAll('.copy-inline').forEach(btn => {
+        btn.addEventListener('click', () => {
+          navigator.clipboard.writeText(decodeURIComponent(btn.dataset.code));
+          btn.textContent = '¡Copiado!';
+          setTimeout(() => (btn.textContent = 'Copiar macro'), 1500);
         });
       });
       el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+      setupTocSpy();
     } catch {
-      const hf = guide.hotfixes?.length ? `<h3>Ajustes recientes</h3><ul>${guide.hotfixes.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-      const rm = guide.roadmap?.length ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-      const rot = guide.rotation?.length ? `<h3>Rotación</h3><ul>${guide.rotation.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-      const maps = guide.maps?.length ? `<h3>Mapas marcados</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div>` : '';
-      el.detailBody.innerHTML = hf + rm + rot + maps || `<p>${enrichSpells(guide.summary)}</p>`;
-      el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+      el.detailBody.innerHTML = `<p>${enrichSpells(guide.summary)}</p>`;
     }
-  } else if (tab === 'talentos') {
-    el.detailBody.innerHTML = `<div id="guideCalcSlot"></div><div id="guideTalTable"></div>`;
-    const entry = guide.talentClass ? TREE_REGISTRY[guide.talentClass] : null;
-    if (entry) {
-      const order = entry.presets[guide.talentPreset] || entry.presets[entry.defaultPreset];
-      renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order);
-    }
-    if (guide.talents?.length) {
-      document.getElementById('guideTalTable').innerHTML = `
-        <h3 style="margin-top:26px">Orden recomendado nivel por nivel</h3>
-        <table>
-          <thead><tr><th style="width:14%">Niveles</th><th style="width:34%">Talento</th><th>Por qué se elige</th></tr></thead>
-          <tbody>${guide.talents.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${enrichSpells(r[1])}</td><td>${enrichSpells(r[2])}</td></tr>`).join('')}</tbody>
-        </table>
+  } else {
+    sidebarEl.classList.add('hidden');
+    if (tab === 'talentos') {
+      el.detailBody.innerHTML = `<div id="guideCalcSlot"></div>`;
+      const entry = TREE_REGISTRY[guide.clase];
+      if (entry) {
+        const order = entry.presets[guide.talentPreset] || entry.presets[entry.defaultPreset];
+        renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order);
+      }
+    } else if (tab === 'mapas') {
+      el.detailBody.innerHTML = `
+        <section class="full-section" style="padding-top:0">
+          <h3>Mapas de Zonas con Spots Marcados</h3>
+          <div class="maps-grid">
+            ${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}
+          </div>
+        </section>
       `;
-    }
-  } else if (tab === 'rotacion') {
-    const rot = guide.rotation?.length ? `<h3>Rotación paso a paso</h3><ul>${guide.rotation.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    const spots = guide.spots?.length
-      ? `<h3>Spots de farmeo (XP/hora)</h3><table><thead><tr><th>Nivel</th><th>Zona</th><th>Spot exacto</th></tr></thead><tbody>${guide.spots.map(s => `<tr><td><strong>${s[0]}</strong></td><td>${s[1]}</td><td>${enrichSpells(s[2])}</td></tr>`).join('')}</tbody></table>` : '';
-    const maps = guide.maps?.length
-      ? `<h3>Mapas marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div>` : '';
-    el.detailBody.innerHTML = rot + spots + maps;
-    el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
-  } else if (tab === 'equipo') {
-    const g = guide.gear?.length ? `<h3>Equipo y estadísticas</h3><ul>${guide.gear.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    const o = guide.gold?.length ? `<h3>Ahorro de oro en el instructor</h3><ul>${guide.gold.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    const p = guide.professions?.length ? `<h3>Profesiones recomendadas</h3><ul>${guide.professions.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    el.detailBody.innerHTML = g + o + p;
-  } else if (tab === 'macros') {
-    el.detailBody.innerHTML = `
-      <h3>Macros recomendadas</h3>
-      ${guide.macros.map((m, idx) => `
-        <div class="macro-box">
-          <div class="macro-head"><strong>${m.name}</strong><button class="cta ghost" style="padding:5px 12px;font-size:12px" data-idx="${idx}" type="button">Copiar</button></div>
-          <pre>${m.code}</pre>
-        </div>
-      `).join('')}
-    `;
-    el.detailBody.querySelectorAll('[data-idx]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        navigator.clipboard.writeText(guide.macros[btn.dataset.idx].code);
-        btn.textContent = '¡Copiado!';
-        setTimeout(() => (btn.textContent = 'Copiar'), 1500);
+      el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+    } else if (tab === 'macros') {
+      el.detailBody.innerHTML = `
+        <section class="full-section" style="padding-top:0">
+          <h3>Macros listas para copiar</h3>
+          ${guide.macros.map((m, idx) => `
+            <div class="macro-box">
+              <div class="macro-head"><strong>${m.name}</strong><button class="btn-glass" style="padding:5px 12px;font-size:12px" data-idx="${idx}" type="button">Copiar macro</button></div>
+              <pre>${m.code}</pre>
+            </div>
+          `).join('')}
+        </section>
+      `;
+      el.detailBody.querySelectorAll('[data-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          navigator.clipboard.writeText(guide.macros[btn.dataset.idx].code);
+          btn.textContent = '¡Copiado!';
+          setTimeout(() => (btn.textContent = 'Copiar macro'), 1500);
+        });
       });
-    });
+    }
   }
 }
 

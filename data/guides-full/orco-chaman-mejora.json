@@ -1,0 +1,2634 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mejora (Horda, 1–60)",
+        "rich": "Mejora ( Horda, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Mejora (cuerpo a cuerpo) para la Horda con el Orco: Golpe de tormenta, Viento Furioso, tótems, maná, talentos validados contra el árbol del servidor,",
+        "rich": "Mejora ( cuerpo a cuerpo ) para la Horda con el Orco: Golpe de tormenta, Viento Furioso, tótems, maná, talentos validados contra el árbol del servidor,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "misiones de tótem de la Horda, armas por nivel, ahorro de oro y farmeo con Nova de Fuego, con los hotfixes hasta el 16 de noviembre de 2026.",
+        "rich": "misiones de tótem de la Horda, armas por nivel, ahorro de oro y farmeo con Nova de Fuego, con los hotfixes hasta el 16 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 16 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 16 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía nueva: 17 de noviembre de 2026.",
+        "rich": "Guía nueva: 17 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> base de datos del servidor o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
+        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español ( Wowhead );",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de los hotfixes (hasta el 16 de noviembre) para el Chamán Mejora",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta recortado: 100 % del daño de arma (antes 150 %) y 8 s de reutilización (antes 6 s).",
+            "<span class=\"badge-src b\">Blizzard</span> notas del 13 nov (Icy Veins: &quot;hotfix del 12 nov&quot;) ⚠",
+            "Sigue siendo tu mejor golpe, pero esperas más y el salto del 25 es más suave. Usa el hueco con Choque de tierra y el auto-ataque."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\"> Maña mental da ahora el 33 / 66 / 100 % de tu Intelecto como poder de ataque (antes 50 / 100 / 150 %).",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "La Fuerza vuelve a ser tu mejor estadística. El Intelecto sigue valiendo por el maná, pero ya no lo persigas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine: 20 % de menos tiempo y maná por acumulación en todos los rangos; la probabilidad sube con el rango (6 / 7 / 8 / 9 / 10 veces por minuto; antes 20 por minuto en todos).",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Con 1 punto casi no la verás; con 5 sí. En la build de subida basta 1 punto (Icy Veins)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Las armas imbuidas y los tótems de arma se pueden usar a la vez (Viento Furioso arma + Viento Furioso tótem). El tótem se activa ahora con todas las habilidades cuerpo a cuerpo.",
+            "<span class=\"badge-src b\">Blizzard</span> 12–13 nov",
+            "Viento Furioso es el imbue que <span class=\"badge-src b\">Blizzard</span> quiere para Mejora: desde el 30, siempre puesto."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arreglado el rango 2 de Tótem lengua de Fuego (no funcionaba). Arma vorágine se ve en el Administrador de reutilizaciones.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Más cómodo seguir tu Arma vorágine sin addons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento furioso corregido: sus golpes extra ignoraban la armadura y no tenían reutilización interna (arreglado); ya se activa con todas las habilidades cuerpo a cuerpo. <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine ya no puede beneficiar dos lanzamientos y <img class=\"inline-ic\" src=\"assets/pdf-icons/e326d20e89d3.jpeg\" alt=\"\" loading=\"lazy\"> Golpes de trueno ya no exige llevar un arma para dar su crítico.",
+            "<span class=\"badge-src b\">Blizzard 16 nov</span>",
+            "Viento Furioso rinde más de lo que veías el 13: sigue siendo el imbue y el tótem de tu daño. Tu Arma vorágine ya no &quot;regala&quot; un segundo lanzamiento."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Casi todas las misiones de nivel 48 o más dan oro; mazmorras +50 % de experiencia; las monturas de los vendedores raciales se ligan al recogerlas.",
+            "<span class=\"badge-src b\">Blizzard</span> 9–13 nov",
+            "Entrega tus misiones al momento. <span class=\"badge-src b\">Blizzard</span> prometió revisar de nuevo los chamanes a principios de 2027 ⚠."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "La fecha exacta del recorte de Mejora varía según la fuente: Icy Veins lo llama \"hotfix del 12 de noviembre\" y la lista de Blizzard lo muestra en las notas del 13. Los efectos",
+        "rich": "La fecha exacta del recorte de Mejora varía según la fuente: Icy Veins lo llama &quot; hotfix del 12 de noviembre &quot; y la lista de <span class=\"badge-src b\">Blizzard</span> lo muestra en las notas del 13. Los efectos",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "son los mismos. ⚠",
+        "rich": "son los mismos. ⚠",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "Análisis: cómo se sube un Chamán Mejora en Forever.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins 13 nov, Mobalytics 7 nov, Wowhead 6 nov)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins 13 nov, Mobalytics 7 nov, Wowhead 6 nov )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Es de las mejores especializaciones para subir. Method la señala como la mejor de Chamán para subir; Mobalytics dice que sube suave,",
+        "rich": "Es de las mejores especializaciones para subir. Method la señala como la mejor de Chamán para subir; Mobalytics dice que sube suave,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "con mucho daño, y que vale incluso si vas a jugar Elemental o Restauración al 60.",
+        "rich": "con mucho daño, y que vale incluso si vas a jugar Elemental o Restauración al 60.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Su daño viene de un arma de dos manos lenta +",
+        "rich": "Su daño viene de un arma de dos manos lenta + <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma tótem Viento Furioso +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso + <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta y Choques. Cuanto más lenta y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta y Choques. Cuanto más lenta y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "fuerte el arma, mejor (Icy Veins: ideal entre 3,3 y 3,8 de velocidad).",
+        "rich": "fuerte el arma, mejor ( Icy Veins: ideal entre 3,3 y 3,8 de velocidad ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El maná es tu límite: los primeros 30 niveles se juegan con cuidado (",
+        "rich": "El maná es tu límite: los primeros 30 niveles se juegan con cuidado ( <img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Enfoque chamanístico al 21,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\"> Enfoque chamanístico al 21, <img class=\"inline-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta mejorado al",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta mejorado al",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Conciencia al 38). Después casi no bebes.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\"> Conciencia al 38). Después casi no bebes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30,",
+        "rich": "30, <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hasta el 24 todavía no tienes Golpe de tormenta: es normal que vaya más lento. No retrases el 25 por coger Escudo de agua antes",
+        "rich": "Hasta el 24 todavía no tienes Golpe de tormenta: es normal que vaya más lento. No retrases el 25 por coger Escudo de agua antes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(Mobalytics: \"se siente horrible\").",
+        "rich": "( Mobalytics: &quot; se siente horrible &quot;).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Muy móvil:",
+        "rich": "Muy móvil: <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lobo fantasmal mejorado (instantáneo y en interiores) desde el 20 hace que viajar sea rapidísimo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Lobo fantasmal mejorado ( instantáneo y en interiores ) desde el 20 hace que viajar sea rapidísimo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Armas de espíritu.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\"> Armas de espíritu.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aguanta 1 o 2 enemigos a la vez; con más, usa Nova de Fuego y tótems. Genera mucha amenaza hasta",
+        "rich": "Aguanta 1 o 2 enemigos a la vez; con más, usa Nova de Fuego y tótems. Genera mucha amenaza hasta <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Hoja de ruta del nivel 1 al 60 (Orco)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1–9 (Valle de los Retos, Durotar): tu instructor de Chamán es Canaga Earthcaller. Con",
+        "rich": "1–9 ( Valle de los Retos, Durotar ): tu instructor de Chamán es Canaga Earthcaller. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma comerrocas,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas, <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos y, al",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos y, al",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de tierra. Al 4: misión Llamada de la Tierra. Al 8:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra. Al 4: misión Llamada de la Tierra. Al 8: <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de relámpagos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4,",
+        "rich": "4, <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "10–19: misión Llamada del Fuego (nivel 10; Los Baldíos y sur de Durotar): te da el",
+        "rich": "10–19: misión Llamada del Fuego ( nivel 10; Los Baldíos y sur de Durotar ): te da el <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador. Al 12 sale",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador. Al 12 sale <img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego. Zonas: Los",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego. Zonas: Los",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Baldíos y Bosque de Argénteos. Arma: Axe of Orgrimmar (Sima Ígnea, 12–15) y después Forsaken Greataxe (16–20) o Hammerbone (17–21).",
+        "rich": "Baldíos y Bosque de Argénteos. Arma: Axe of Orgrimmar ( Sima Ígnea, 12–15) y después Forsaken Greataxe (16–20) o Hammerbone (17–21).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins, Mobalytics)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lobo fantasmal,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Lobo fantasmal, <img class=\"inline-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Llamada de los elementos y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de los elementos y <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Regreso totémico. Empieza Llamada del Agua (larga: hazla poco a poco).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico. Empieza Llamada del Agua ( larga: hazla poco a poco ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "20:",
+        "rich": "20: <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta, tu primer gran salto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta, tu primer gran salto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "25:",
+        "rich": "25: <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma tótem Viento Furioso (segundo gran salto),",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso ( segundo gran salto ), <img class=\"inline-ic\" src=\"assets/pdf-icons/e038fc947cf7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem derribador y la misión Llamada del Aire (Las Mil Agujas). Arma:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e038fc947cf7.jpeg\" alt=\"\" loading=\"lazy\"> Tótem derribador y la misión Llamada del Aire ( Las Mil Agujas ). Arma:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30:",
+        "rich": "30: <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Heavehammer (26–30) o Striking Staff (28–32). The Tempest's Weapons ⚠ no se recomienda hacerla ahora.",
+        "rich": "Heavehammer (26–30) o Striking Staff (28–32). The Tempest &#x27; s Weapons ⚠ no se recomienda hacerla ahora.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cadena de relámpagos y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\"> Cadena de relámpagos y <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Viento furioso.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento furioso.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "32:",
+        "rich": "32: <img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40–60: Bigger Rock on Bigger Stick (42–45, Krol'dok Stronghold; Icy Veins: te llega al 60), Beastslayer (50–55, Un'Goro) y Bonecrusher (58–60,",
+        "rich": "40–60: Bigger Rock on Bigger Stick (42–45, Krol &#x27; dok Stronghold; Icy Veins: te llega al 60), Beastslayer (50–55, Un &#x27; Goro ) y Bonecrusher (58–60,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Dire Maul Oeste) según Mobalytics. Misiones del 48 en adelante dan oro. Comunidad",
+        "rich": "Dire Maul Oeste ) según Mobalytics. Misiones del 48 en adelante dan oro. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nombres de objetos y de misiones en inglés ⚠: tu cliente en español puede mostrarlos distintos; Questie marca cada paso.",
+        "rich": "Nombres de objetos y de misiones en inglés ⚠: tu cliente en español puede mostrarlos distintos; Questie marca cada paso.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Chamán Mejora en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dos manos, sin dual-wield: no hay planes de dual-wield; Mejora es un híbrido de dos manos entre físico y magia. Comunidad (Icy Veins)",
+        "rich": "Dos manos, sin dual - wield: no hay planes de dual - wield; Mejora es un híbrido de dos manos entre físico y magia. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sin \"twisting\":",
+        "rich": "Sin &quot; twisting &quot;: <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Viento furioso es un aura y ya no se alterna con Gracia del aire; lo pones y lo mantienes.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento furioso es un aura y ya no se alterna con Gracia del aire; lo pones y lo mantienes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Árbol nuevo de Mejora:",
+        "rich": "Árbol nuevo de Mejora: <img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Maña mental y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\"> Maña mental y <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Presura mental convierten Intelecto en poder,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\"> Presura mental convierten Intelecto en poder, <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Armas de espíritu da paradas,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\"> Armas de espíritu da paradas, <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "vorágine y",
+        "rich": "vorágine y <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ira del clarividente (+30 % de velocidad de ataque 25 s; 3 min). No uses listas de talentos del Classic.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\"> Ira del clarividente (+30 % de velocidad de ataque 25 s; 3 min ). No uses listas de talentos del Classic.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego es un hechizo, ya no un tótem, y sale de tu tótem de Fuego activo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego es un hechizo, ya no un tótem, y sale de tu tótem de Fuego activo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta desde el 25, con 8 s de reutilización (antes 20 en Classic y 6 s en la beta).",
+        "rich": "Golpe de tormenta desde el 25, con 8 s de reutilización ( antes 20 en Classic y 6 s en la beta ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Todos los beneficios de tótem llegan a toda la banda; Llamada de los elementos suelta los cuatro a la vez tras 3 s. Comunidad (Mobalytics)",
+        "rich": "Todos los beneficios de tótem llegan a toda la banda; Llamada de los elementos suelta los cuatro a la vez tras 3 s. <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 para todas las clases Comunidad (notas de desarrollo, 2 nov).",
+        "rich": "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 para todas las clases <span class=\"badge-src c\">Comunidad</span> ( notas de desarrollo, 2 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Tus poderes raciales de Orco",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia sangrienta (Blood Fury)",
+            "Activa · 15 s · 2 min",
+            "+10 % de poder de ataque y de poder con hechizos, sin reducir la curación recibida. Úsala con Ira del clarividente y Viento Furioso en élites, jefes o cuando te rodeen. <span class=\"badge-src b\">Blizzard</span> <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/48a8148ca0da.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trizar maldición (Shatter Curse)",
+            "Activa · 3 min",
+            "Quita maldiciones y terrores; −5 % de daño mágico 8 s. <span class=\"badge-src c\">Comunidad</span> (Mobalytics: &quot;un gran cleanse&quot;)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5b2515a8e876.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Firmeza (Hardiness)",
+            "Pasiva",
+            "−20 % de duración de aturdimientos: sobre todo PvP. <span class=\"badge-src c\">Comunidad</span>"
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Ordenar (+5 % de daño a mascotas) solo afecta a Cazadores y Brujos. Propuesta : no la guardes para \"un día importante\"; con 2 min de reutilización, úsala en cada pelea",
+        "rich": "Ordenar (+5 % de daño a mascotas ) solo afecta a Cazadores y Brujos. <span class=\"badge-src n\">Propuesta</span>: no la guardes para &quot; un día importante &quot;; con 2 min de reutilización, úsala en cada pelea",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "larga o élite.",
+        "rich": "larga o élite.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Qué raza de la Horda es mejor para Chamán Mejora: la respuesta honesta.",
+        "rich": "Qué raza de la Horda es mejor para Chamán Mejora: la respuesta honesta.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins, Mobalytics, ConquestCapped, Reddit; 12–17",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics, ConquestCapped, Reddit; 12–17",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "nov)",
+        "rich": "nov )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Raza",
+          "Lo que aporta a un Mejora",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Orco",
+            "Furia sangrienta: +10 % de poder de ataque y de hechizos 15 s cada 2 min (Mobalytics: &quot;fuerte para Chamán&quot;); Trizar maldición (quita maldiciones). Firmeza solo vale en PvP.",
+            "Más jugado y más burst. Es la opción segura de la Horda."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trol",
+            "Berserking: +10 % de celeridad de ataque y de lanzamiento 15 s cada 3 min. Mobalytics: junto a Ira del clarividente &quot;burst combinado insano&quot; a un objetivo. Matanza de bestias +5 %.",
+            "Muy buen burst; cooldown más largo que el del Orco."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cielonato (Formavientos)",
+            "+2 % de celeridad pasiva siempre, +5 % de daño a elementales, movimiento extra y planeo. Mobalytics: &quot;la más sin probar&quot;.",
+            "Daño constante y movilidad; necesita el Pack Heroico (de pago)."
+          ],
+          [
+            "",
+            "Tauren",
+            "Pisotón de guerra (aturdimiento de 2 s, 1,5 min), +5 % de vida, correr por la llanura. Cultivo solo sirve para profesiones.",
+            "Por detrás en daño; gana en utilidad y vida."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Las fuentes no se ponen de acuerdo en una \"mejor\": Icy Veins y Mobalytics dicen que las razas quedan a menos de un 1 % de DPS entre",
+        "rich": "Las fuentes no se ponen de acuerdo en una &quot; mejor &quot;: Icy Veins y Mobalytics dicen que las razas quedan a menos de un 1 % de DPS entre",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "ellas; Method y la comunidad lo reparten entre Orco, Trol y Cielonato según si prefieres burst (Furia sangrienta, Berserking) o celeridad",
+        "rich": "ellas; Method y la comunidad lo reparten entre Orco, Trol y Cielonato según si prefieres burst ( Furia sangrienta, Berserking ) o celeridad",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "constante (Viento bendecido). Elige la que te guste, no la que te digan.",
+        "rich": "constante ( Viento bendecido ). Elige la que te guste, no la que te digan.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Popularidad (todas las clases): Orco 9,4 %, Tauren 7,8 %, Trol 7,1 % y Cielonato Formavientos 6,2 % de todos los personajes",
+        "rich": "Popularidad ( todas las clases ): Orco 9,4 %, Tauren 7,8 %, Trol 7,1 % y Cielonato Formavientos 6,2 % de todos los personajes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(ConquestCapped, 12 nov). Entre los jugadores de Horda, Reddit: No-muerto > Orco > Cielonato > Trol > Tauren. Son cifras de todas las",
+        "rich": "( ConquestCapped, 12 nov ). Entre los jugadores de Horda, Reddit: No - muerto &gt; Orco &gt; Cielonato &gt; Trol &gt; Tauren. Son cifras de todas las",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "clases: nadie ha publicado el censo de Chamán por raza ⚠.",
+        "rich": "clases: nadie ha publicado el censo de Chamán por raza ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta de DaftPlay: si quieres la combinación con más burst y más jugada, Orco; si quieres daño constante y no te importa el Pack",
+        "rich": "<span class=\"badge-src n\">Propuesta</span> de DaftPlay: si quieres la combinación con más burst y más jugada, Orco; si quieres daño constante y no te importa el Pack",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Heroico, Cielonato; el Trol es el burst más largo (cada 3 min). No hay mala elección.",
+        "rich": "Heroico, Cielonato; el Trol es el burst más largo ( cada 3 min ). No hay mala elección.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de habilidades",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Se aprende",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de relámpagos",
+            "Niveles 1, 8, 14, 20, 26, 32, 38, 44, 50, 56",
+            "Tu hechizo para tirar de los enemigos y para gastar Arma vorágine. Rango 1 para tirar (barato), rango máximo cuando tengas 5 acumulaciones. <span class=\"badge-src c\">Comunidad</span> (Wowhead, Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de tierra",
+            "Niveles 4, 8, 14, 24, 36, 48, 60",
+            "Daño de Naturaleza que interrumpe al enemigo mientras lanza. Barato con Enfoque chamanístico. Comparte reutilización con <img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\"> Choque de Escarcha y <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de llamas",
+            "Niveles 10, 18, 28, 40, 52, 60",
+            "Daño periódico; en grupo alterna con Choque de tierra. Dura más con Llamada de la llama. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de Escarcha",
+            "Niveles 20, 34, 46, 58",
+            "Ralentiza al enemigo 8 s y genera menos amenaza: úsalo en vez de Choque de tierra si tiras de amenaza en mazmorra. <span class=\"badge-src c\">Comunidad</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de relámpagos",
+            "Niveles 8, 16, 24, 32, 40, 48, 56",
+            "Tu hechizo más eficiente: ponlo siempre entre peleas. Dura poco si te están pegando. <span class=\"badge-src c\">Comunidad</span> (Wowhead)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nova de Fuego",
+            "Niveles 12, 22, 32, 42, 52",
+            "Ya no es un tótem: es un hechizo que estalla a 10 m alrededor de tu tótem de Fuego activo. Tu daño en área. Necesita un tótem de Fuego puesto y mucho maná. <span class=\"badge-src c\">Comunidad</span> (Mobalytics, Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem abrasador",
+            "Misión de Fuego (nivel 10) + rangos 20, 30, 40, 50, 60",
+            "Hace daño a un objetivo y sirve de ancla para <img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego. Es el tótem que más compensa."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem de magma",
+            "Niveles 26, 36, 46, 56",
+            "Daño en área constante; también ancla de Nova de Fuego. Cuesta muchísimo maná: solo con 3 o más enemigos que van a vivir 15 s o más. <span class=\"badge-src c\">Comunidad</span> (Mobalytics)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arma comerrocas",
+            "Niveles 1, 8, 16, 24, 34, 44, 54",
+            "Más poder de ataque y más amenaza. Tu imbuición hasta el 30, y en mazmorra si tanqueas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arma lengua de Fuego",
+            "Niveles 10, 18, 26, 36, 46, 56",
+            "Daño de Fuego extra en cada ataque. En solitario y en grupo antes del 30 es mejor que Comerrocas si no tanqueas. <span class=\"badge-src c\">Comunidad</span> (Mobalytics)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arma tótem Viento Furioso",
+            "Nivel 30 (rangos 30, 40, 50, 60)",
+            "El gran salto del nivel 30: 20 % de probabilidad en cada golpe de pegar dos veces más. Dura 1 hora. Desde el hotfix funciona a la vez que el Tótem Viento Furioso. <span class=\"badge-src b\">Blizzard</span> <span class=\"badge-src c\">Comunidad</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem Viento furioso",
+            "Niveles 32, 42, 52",
+            "Aura de grupo (ya no hay &quot;twisting&quot;). Se activa con todas tus habilidades cuerpo a cuerpo desde el 13 nov. Mucho maná; en grupo con otro cuerpo a cuerpo. <span class=\"badge-src b\">Blizzard 13 nov</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lobo fantasmal",
+            "Nivel 20",
+            "+40 % de velocidad sin límite de tiempo; con Lobo fantasmal mejorado es instantáneo y vale en interiores. Pero no puedes atacar. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cadena de relámpagos",
+            "Niveles 32, 40, 48, 56",
+            "Salta entre enemigos; con Concusión sube su daño. Poco usada en Mejora."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fc234e218e71.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación y Onda inferior de curación",
+            "Niveles 1+ (Onda), 20+ (Inferior)",
+            "Tus curas: Onda para rellenar entre peleas, Inferior (más rápida) si estás en peligro en combate."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ca0d532c95c4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nexo Terrestre, Garra de piedra y Tremor",
+            "Niveles 6, 8, 18",
+            "Nexo ralentiza un 50 % (kiting); Garra de piedra &quot;tanquea&quot; un momento si coges demasiados; Tremor quita miedo, encantamiento y sueño cada 5 s. <span class=\"badge-src c\">Comunidad</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/40b9213cf01a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de los elementos, Regreso totémico, Llamada totémica",
+            "Niveles 20, 20, 22",
+            "Los tótems se ponen uno a uno en 1 s; Llamada de los elementos trae un juego de 4 tras 3 s de lanzamiento. Regreso totémico recoge los tuyos y devuelve el 25 % del maná ⚠. Llamada totémica cuesta muchísimo maná."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Misiones de tótem de la Horda (Orco)",
+        "rich": "Misiones de tótem de la Horda ( Orco )",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "El Orco empieza con las misiones de tótem de Durotar y Los Baldíos Comunidad (Icy Veins, 4 nov):",
+        "rich": "El Orco empieza con las misiones de tótem de Durotar y Los Baldíos <span class=\"badge-src c\">Comunidad</span> ( Icy Veins, 4 nov ):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Llamada de la Tierra (nivel 4): en el Valle de los Retos habla con Canaga Earthcaller. Llévale 2 Felstalker Hooves de la Cueva de la Espada",
+        "rich": "1. Llamada de la Tierra ( nivel 4): en el Valle de los Retos habla con Canaga Earthcaller. Llévale 2 Felstalker Hooves de la Cueva de la Espada",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ardiente, bebe la Sapta de tierra junto a la Roca de los Espíritus (camino oculto en 44,76 ⚠), habla con el elemental y vuelve. Te da el Tótem de",
+        "rich": "Ardiente, bebe la Sapta de tierra junto a la Roca de los Espíritus ( camino oculto en 44,76 ⚠ ), habla con el elemental y vuelve. Te da el Tótem de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem piel de piedra ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem piel de piedra ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tierra y aprendes",
+        "rich": "Tierra y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Llamada del Fuego (nivel 10): Kranal Fiss en Los Baldíos y luego Telf Joolan (camino oculto en 36,56, sur de Durotar). Consigue una Bolsa de",
+        "rich": "2. Llamada del Fuego ( nivel 10): Kranal Fiss en Los Baldíos y luego Telf Joolan ( camino oculto en 36,56, sur de Durotar ). Consigue una Bolsa de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "reactivos de los Cultistas de la Espada Ardiente (norte de Sendanavaja (Razor Hill)) y Alquitrán de fuego de las Tejedoras de espinas Rajaespina",
+        "rich": "reactivos de los Cultistas de la Espada Ardiente ( norte de Sendanavaja ( Razor Hill )) y Alquitrán de fuego de las Tejedoras de espinas Rajaespina",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(Los Baldíos); bebe la Sapta de fuego, mata al elemental, enciende el brasero y vuelve con Kranal. Te da el Tótem de Fuego y aprendes",
+        "rich": "( Los Baldíos ); bebe la Sapta de fuego, mata al elemental, enciende el brasero y vuelve con Kranal. Te da el Tótem de Fuego y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador. Hazla en cuanto puedas.",
+        "rich": "Tótem abrasador. Hazla en cuanto puedas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Llamada del Agua (nivel 20): empieza en Ratchet y es una cadena larguísima por medio mundo: Brine (sur de Los Baldíos) → Molino Tarren →",
+        "rich": "3. Llamada del Agua ( nivel 20): empieza en Ratchet y es una cadena larguísima por medio mundo: Brine ( sur de Los Baldíos ) → Molino Tarren →",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\"> Tótem",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Vallefresno → Bosque de Argénteos (a matar a la manifestación de Agua) → Brine. Tu instructor te da el Tótem de Agua y aprendes",
+        "rich": "Vallefresno → Bosque de Argénteos ( a matar a la manifestación de Agua ) → Brine. Tu instructor te da el Tótem de Agua y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fuente de maná y el de curación ⚠. Los tótems no son vitales: hazla poco a poco entre otras misiones (Icy Veins). El 10 nov Blizzard arregló que",
+        "rich": "Fuente de maná y el de curación ⚠. Los tótems no son vitales: hazla poco a poco entre otras misiones ( Icy Veins ). El 10 nov <span class=\"badge-src b\">Blizzard</span> arregló que",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "el final no siempre se completaba Blizzard .",
+        "rich": "el final no siempre se completaba <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Llamada del Aire (nivel 30): Prate Cloudseer en Las Mil Agujas y después Rau Cliffrunner en Freewind Post. Corta y sencilla: te da el Tótem de",
+        "rich": "4. Llamada del Aire ( nivel 30): Prate Cloudseer en Las Mil Agujas y después Rau Cliffrunner en Freewind Post. Corta y sencilla: te da el Tótem de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aire y abre la cadena The Tempest's Weapons ⚠.",
+        "rich": "Aire y abre la cadena The Tempest &#x27; s Weapons ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "La cadena final (The Tempest's Weapons). Empieza al 30 pero es difícil: en Horado Rajacieno (Razorfen Kraul) recoges una nota (Tattered",
+        "rich": "La cadena final ( The Tempest &#x27; s Weapons ). Empieza al 30 pero es difícil: en Horado Rajacieno ( Razorfen Kraul ) recoges una nota ( Tattered",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Note, de Charlga Cuchillanavaja); después cuatro juegos de 5 Tótems Retorcidos: Aire (Centauros Maraudine, Desolace 37–41), Tierra (Perdidos,",
+        "rich": "Note, de Charlga Cuchillanavaja ); después cuatro juegos de 5 Tótems Retorcidos: Aire ( Centauros Maraudine, Desolace 37–41), Tierra ( Perdidos,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Pantano de las Penas 34–37), Fuego (Trogs de Cripta de Piedra, Tierras Inhóspitas 39–41) y Agua (Murlocs Charcaguas, Marjal Revolcafango",
+        "rich": "Pantano de las Penas 34–37), Fuego ( Trogs de Cripta de Piedra, Tierras Inhóspitas 39–41) y Agua ( Murlocs Charcaguas, Marjal Revolcafango",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "35–38). Al final, unas aguas termales bajo la Cumbre Nubeoscura (4 oleadas y 2 jefes, algunos inmunes a Naturaleza), el Ojo de la Tempestad y",
+        "rich": "35–38). Al final, unas aguas termales bajo la Cumbre Nubeoscura (4 oleadas y 2 jefes, algunos inmunes a Naturaleza ), el Ojo de la Tempestad y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bath'rah el Vigía del Viento en las Montañas de Alterac. Recompensa: Elementalist's Guard y arma a elegir entre Lightning's Grasp, Tidebringer's",
+        "rich": "Bath &#x27; rah el Vigía del Viento en las Montañas de Alterac. Recompensa: Elementalist &#x27; s Guard y arma a elegir entre Lightning &#x27; s Grasp, Tidebringer &#x27; s",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Claw y Rage of the Storm (la de Mejora: 16 Fuerza y velocidad 3,6 tras el hotfix ⚠). Mobalytics: \"con ayuda hacia el 30 y solo hacia el 37; no la",
+        "rich": "Claw y Rage of the Storm ( la de Mejora: 16 Fuerza y velocidad 3,6 tras el hotfix ⚠ ). Mobalytics: &quot; con ayuda hacia el 30 y solo hacia el 37; no la",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "recomiendo, tarda una eternidad\". Comunidad (Icy Veins, Mobalytics)",
+        "rich": "recomiendo, tarda una eternidad &quot;. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nombres de PNJ en inglés; objetos y zonas en tu cliente pueden variar ⚠. Las guías no coinciden en qué hechizo concede cada misión de tierra y fuego: comprueba en tu",
+        "rich": "Nombres de PNJ en inglés; objetos y zonas en tu cliente pueden variar ⚠. Las guías no coinciden en qué hechizo concede cada misión de tierra y fuego: comprueba en tu",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "libro de hechizos.",
+        "rich": "libro de hechizos.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "4. Armas imbuidas y tótems: qué pones y cuándo",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nivel 1–29:",
+        "rich": "Nivel 1–29: <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma comerrocas si tanqueas o vas con poca vida;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas con poca vida; <img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma lengua de Fuego si no tanqueas. Dura 1 hora.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma lengua de Fuego si no tanqueas. Dura 1 hora.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desde el 30: siempre",
+        "rich": "Desde el 30: siempre <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma tótem Viento Furioso. Es el gran salto del nivel 30 (Icy Veins). Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso. Es el gran salto del nivel 30 ( Icy Veins ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótems de Tierra:",
+        "rich": "Tótems de Tierra: <img class=\"inline-ic\" src=\"assets/pdf-icons/096d080b9329.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Fuerza de la tierra para daño,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/096d080b9329.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra para daño, <img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem piel de piedra si te pegan mucho. Fuego:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem piel de piedra si te pegan mucho. Fuego: <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem de magma si tienes maná de sobra). Agua:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma si tienes maná de sobra ). Agua: <img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Fuente de maná. Aire:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná. Aire: <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Viento furioso en grupo o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento furioso en grupo o",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "siempre (o",
+        "rich": "siempre ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem derribador contra lanzadores.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e038fc947cf7.jpeg\" alt=\"\" loading=\"lazy\"> Tótem derribador contra lanzadores.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Regreso totémico (sin tiempo global) para recoger tus tótems y recuperar el 25 % del maná ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico ( sin tiempo global ) para recoger tus tótems y recuperar el 25 % del maná ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Al cambiar de zona, usa",
+        "rich": "Al cambiar de zona, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Poner todos los tótems en cada pelea te deja sin maná: solo Tótem abrasador y Fuerza de la tierra si estás solo; el resto, en peleas largas o",
+        "rich": "Poner todos los tótems en cada pelea te deja sin maná: solo Tótem abrasador y Fuerza de la tierra si estás solo; el resto, en peleas largas o",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "contra élites. Comunidad (Mobalytics)",
+        "rich": "contra élites. <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación de misiones (un enemigo)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Arma comerrocas si tanqueas o vas solo;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas solo; <img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma lengua de Fuego si no tanqueas; desde el",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma lengua de Fuego si no tanqueas; desde el",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Antes de pelear: pon siempre un arma imbuida (",
+        "rich": "Antes de pelear: pon siempre un arma imbuida ( <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma tótem Viento Furioso) y un escudo (",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso ) y un escudo ( <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de relámpagos). Pon el tótem de Fuego antes de entrar al combate.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos ). Pon el tótem de Fuego antes de entrar al combate.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30 siempre",
+        "rich": "30 siempre <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins, Mobalytics)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 1 a 9",
+        "rich": "Nivel 1 a 9",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos mientras el enemigo se acerca.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos mientras el enemigo se acerca.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. 2–3",
+        "rich": "1. 2–3 <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de tierra en cuanto esté listo (desde el 4). Interrumpe lanzamientos peligrosos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra en cuanto esté listo ( desde el 4). Interrumpe lanzamientos peligrosos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de relámpagos al 8.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos al 8.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Auto-ataque para acabar. Pon",
+        "rich": "3. Auto - ataque para acabar. Pon <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 10 a 24 (todavía sin Golpe de tormenta)",
+        "rich": "Nivel 10 a 24 ( todavía sin Golpe de tormenta )",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de relámpagos antes de pelear y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos antes de pelear y <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador antes de entrar en cuerpo a cuerpo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador antes de entrar en cuerpo a cuerpo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de llamas (o una Descarga) y pega. Guarda el Choque si el enemigo está a punto de morir.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas ( o una Descarga ) y pega. Guarda el Choque si el enemigo está a punto de morir.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Abre con",
+        "rich": "2. Abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de tierra cada vez que esté listo si te sobra maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra cada vez que esté listo si te sobra maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego con 3 o más enemigos y maná de sobra.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego con 3 o más enemigos y maná de sobra.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 25 en adelante",
+        "rich": "Nivel 25 en adelante",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta cada vez que esté listo (y cuando se reinicie con un esquive o parada).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta cada vez que esté listo ( y cuando se reinicie con un esquive o parada ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos (rango máximo) cuando tengas 5 acumulaciones de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos ( rango máximo ) cuando tengas 5 acumulaciones de <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma vorágine si la tienes.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine si la tienes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de tierra cada vez que esté listo; cambia a",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra cada vez que esté listo; cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de Escarcha si tiras de amenaza.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\"> Choque de Escarcha si tiras de amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego solo con un tótem de Fuego activo y 4 o más enemigos (o 3 si te sobra maná).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego solo con un tótem de Fuego activo y 4 o más enemigos ( o 3 si te sobra maná ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ira del clarividente ⚠ en el cooldown si la tienes (build de banda).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\"> Ira del clarividente ⚠ en el cooldown si la tienes ( build de banda ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "5. Auto-ataque hasta que muera. Usa",
+        "rich": "5. Auto - ataque hasta que muera. Usa <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Onda de curación y a seguir. Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\"> Onda de curación y a seguir. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Si el maná aprieta: deja de usar Choques y deja que el auto-ataque y Viento Furioso hagan el trabajo. Entre peleas,",
+        "rich": "Si el maná aprieta: deja de usar Choques y deja que el auto - ataque y Viento Furioso hagan el trabajo. Entre peleas, <img class=\"inline-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "(Wowhead, Icy Veins)",
+        "rich": "( Wowhead, Icy Veins )",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Si la pelea se pone fea",
+        "rich": "Si la pelea se pone fea",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Garra de piedra para que tanquee un momento y te cures con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Garra de piedra para que tanquee un momento y te cures con <img class=\"inline-ic\" src=\"assets/pdf-icons/fc234e218e71.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Onda inferior de curación.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fc234e218e71.jpeg\" alt=\"\" loading=\"lazy\"> Onda inferior de curación.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de Escarcha o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\"> Choque de Escarcha o <img class=\"inline-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Nexo Terrestre para ralentizar y huir;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Nexo Terrestre para ralentizar y huir; <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lobo fantasmal para escapar (sin tiempo de lanzamiento).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Lobo fantasmal para escapar ( sin tiempo de lanzamiento ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Petraforma para quitar sangrados o venenos y bajar el daño físico. Y como último recurso,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e4aa9c3e3a49.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma para quitar sangrados o venenos y bajar el daño físico. Y como último recurso, <img class=\"inline-ic\" src=\"assets/pdf-icons/cef189d90b70.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Reencarnación (1 hora, necesita un ankh) ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cef189d90b70.jpeg\" alt=\"\" loading=\"lazy\"> Reencarnación (1 hora, necesita un ankh ) ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Varios enemigos y farmeo de oro en área",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Lo importante:",
+        "rich": "Lo importante: <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego explota a 10 m del tótem de Fuego que tengas activo, no de ti, y cuesta bastante maná. Mobalytics lo",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego explota a 10 m del tótem de Fuego que tengas activo, no de ti, y cuesta bastante maná. Mobalytics lo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "recomienda con 4 o más enemigos, y con 3 si te sobra maná. Se acaba el maná rápido: por eso Mejora no farmea grupos enormes. Comunidad",
+        "rich": "recomienda con 4 o más enemigos, y con 3 si te sobra maná. Se acaba el maná rápido: por eso Mejora no farmea grupos enormes. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(Mobalytics, Icy Veins)",
+        "rich": "( Mobalytics, Icy Veins )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador (o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem de magma con maná de sobra) donde vas a pelear. Ponlo antes de que lleguen los enemigos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma con maná de sobra ) donde vas a pelear. Ponlo antes de que lleguen los enemigos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Pon",
+        "rich": "1. Pon <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Tira de 3 o 4 enemigos hacia el tótem; deja que tu aliado o tu entorno los junte. Cuidado: Nova de Fuego genera mucha amenaza.",
+        "rich": "2. Tira de 3 o 4 enemigos hacia el tótem; deja que tu aliado o tu entorno los junte. Cuidado: Nova de Fuego genera mucha amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego; aplica",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; aplica <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de llamas a todos los que puedas; termina con auto-ataque a los más débiles.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas a todos los que puedas; termina con auto - ataque a los más débiles.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Prueba de fuego (nivel 59), Nova de Fuego espera 4 s menos y hace +20 % de daño.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Prueba de fuego ( nivel 59), Nova de Fuego espera 4 s menos y hace +20 % de daño.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Con",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Lugares de farmeo de oro (precios de subasta EU, 9 nov) Comunidad (ConquestCapped). Propuesta : solo son sitios con grupos de 3-4 enemigos",
+        "rich": "Lugares de farmeo de oro ( precios de subasta EU, 9 nov ) <span class=\"badge-src c\">Comunidad</span> ( ConquestCapped ). <span class=\"badge-src n\">Propuesta</span>: solo son sitios con grupos de 3-4 enemigos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "juntos y valen para Mejora con Nova de Fuego; las cifras exactas de oro por hora para Chamán no están medidas ⚠. Nombres de objetos y criaturas",
+        "rich": "juntos y valen para Mejora con Nova de Fuego; las cifras exactas de oro por hora para Chamán no están medidas ⚠. Nombres de objetos y criaturas",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "en español ⚠:",
+        "rich": "en español ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Nivel",
+          "Dónde y qué",
+          "Por qué vale"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "38– 39",
+            "Tierras Altas de Arathi: exiliados de trueno, fuego y agua. Amuletos y elementales (Aire, Fuego, Agua).",
+            "Los guerreros pagan bien los amuletos para su misión del hacha; los elementales se venden siempre."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "37– 40",
+            "Tierras Inhóspitas: elementales de roca. Tierra elemental.",
+            "Material de profesiones."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "40– 44",
+            "Feralas: ogros Gordunni (tejido mágico, pociones) y aulladores Dientelargo (carne).",
+            "Tela para Sastrería y Primeros auxilios."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "41–47",
+            "Tanaris: rocs. Tierras del Interior: lechúcicos. Huevos gigantes, plumas.",
+            "Los Huevos gigantes los piden la misión de Cocina de artesano y las recetas nuevas de Forever."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0950a0bbc517.jpeg\" alt=\"\" loading=\"lazy\">",
+            "48+",
+            "Misiones de nivel 48 o más.",
+            "Casi todas dan oro desde el 10 nov <span class=\"badge-src b\">Blizzard</span>: entrégalas al momento."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Lleva Desuello o Minería: cada grupo de bestias da cuero.",
+        "rich": "Lleva Desuello o Minería: cada grupo de bestias da cuero. <img class=\"inline-ic\" src=\"assets/pdf-icons/4755a41a841e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Buscar tesoro marca cofres cercanos y da objetos extra. Nunca compres ni vendas oro por dinero real:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4755a41a841e.jpeg\" alt=\"\" loading=\"lazy\"> Buscar tesoro marca cofres cercanos y da objetos extra. Nunca compres ni vendas oro por dinero real:",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard lo castiga.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span> lo castiga.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (26 Mejora / 8 Restauración / 17 Elemental)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor (wowsims/forever): cada fila pide 5 puntos más (Golpe de tormenta, 15 puntos en Mejora; Arma vorágine,",
+        "rich": "Orden validado contra el árbol del servidor ( wowsims / forever ): cada fila pide 5 puntos más ( Golpe de tormenta, 15 puntos en Mejora; Arma vorágine,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "25) y se llega justo al 25 con Golpe de tormenta. Base: la build de \"solo y mazmorra\" de Icy Veins (13 nov, tras el hotfix), con el orden de subida de",
+        "rich": "25) y se llega justo al 25 con Golpe de tormenta. Base: la build de &quot; solo y mazmorra &quot; de Icy Veins (13 nov, tras el hotfix ), con el orden de subida de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mobalytics (7 nov). Comunidad",
+        "rich": "Mobalytics (7 nov ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e326d20e89d3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpes de trueno 5/5",
+            "+1 % de probabilidad de crítico con hechizos y ataques por rango. Más críticos = más <img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> Aluvión y <img class=\"inline-ic\" src=\"assets/pdf-icons/0c7e8576d4db.jpeg\" alt=\"\" loading=\"lazy\"> Devastación elemental después."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maña mental 3/3",
+            "Convierte Intelecto en poder de ataque: 33 / 66 / 100 % de tu Intelecto (recortado en el hotfix; antes 50 / 100 / 150 %). Pide 5 puntos en Mejora."
+          ],
+          [
+            "18–20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/623ed4651d6e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conocimiento ancestral 3/5",
+            "+2 % de Intelecto por rango: más maná y más poder de ataque con Maña mental. Los dos puntos restantes no entran en esta build."
+          ],
+          [
+            "21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque chamanístico 1/1",
+            "−45 % de maná en tus Choques y en <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos. Tu primer gran ahorro de maná."
+          ],
+          [
+            "22–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/08f5c195f40d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Armas elementales 3/3",
+            "Más fuerza de tus armas imbuidas: +20 % de poder de ataque de <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas, +40 % del efecto de <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y +15 % de daño de Lengua de Fuego y Estigma de Escarcha (al 3/3)."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe de tormenta 1/1",
+            "Tu habilidad estrella. Golpe instantáneo con 100 % de daño de arma (8 s de reutilización tras el hotfix) y tu siguiente Descarga de relámpagos, Cadena de relámpagos o Choque de tierra hace +20 % de daño. Se puede coger desde el 25 (pide 15 puntos en Mejora)."
+          ],
+          [
+            "26–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9961edb6b9d6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lobo fantasmal mejorado 2/2",
+            "Lobo fantasmal sin tiempo de lanzamiento y se puede usar en interiores. Tu movilidad desde el 20."
+          ],
+          [
+            "28–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aluvión 2/5",
+            "+6 % de velocidad de ataque por rango durante 3 golpes tras un crítico cuerpo a cuerpo (12 % con 2/2)."
+          ],
+          [
+            "30–31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe de tormenta mejorado 2/2",
+            "Al usar Golpe de tormenta, 15 s de regeneración de maná mientras lanzas hechizos (50 %), y si esquivas o paras se reinicia su reutilización. Tu primera mejora de maná en combate. Sube justo cuando sale <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso (nivel 30)."
+          ],
+          [
+            "32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Armas de espíritu 1/1",
+            "Te da probabilidad de parar golpes (más reinicios de Golpe de tormenta) y reduce un 30 % la amenaza de tus ataques si no llevas Arma comerrocas."
+          ],
+          [
+            "33–37",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/10cd7461655a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las mareas 5/5 (Restauración)",
+            "−1 % de maná de curaciones y +1 % de probabilidad de golpe por rango (+5 % de golpe al 5/5). Pasa a la rama Restauración solo para llegar a Conciencia."
+          ],
+          [
+            "38–40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conciencia 3/3 (Restauración)",
+            "Hasta el 50 % de tu regeneración de maná sigue mientras lanzas (se suma a Golpe de tormenta mejorado). Con esto casi no tienes que beber."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Presura mental 2/2",
+            "Poder con hechizos por Intelecto (hasta 30 % de tu Intelecto) y, con los 2 puntos, abre la fila de Arma vorágine."
+          ],
+          [
+            "43",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arma vorágine 1/5",
+            "Tras tus golpes cuerpo a cuerpo hay una probabilidad (depende de la velocidad de tu arma) de que tu siguiente <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos salga más rápida y cueste menos maná (20 % por acumulación, hasta 5). Un solo punto basta para desbloquearla; no gastes más aquí (Icy Veins, tras el hotfix)."
+          ],
+          [
+            "44–48",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ad85f9b3fbff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concusión 5/5 (Elemental)",
+            "+1 % de daño por rango de Descarga de relámpagos, Cadena de relámpagos y <img class=\"inline-ic\" src=\"assets/pdf-icons/ad85f9b3fbff.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra."
+          ],
+          [
+            "49–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17cf83efe929.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 3/3 (Elemental)",
+            "+15 % de daño de tus tótems de Fuego, <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas y <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego, y Choque de llamas dura 9 s más."
+          ],
+          [
+            "52–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0c7e8576d4db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Devastación elemental 3/3 (Elemental)",
+            "Cuando un hechizo directo tuyo es crítico, ganas +9 % de crítico cuerpo a cuerpo durante 10 s. Alimenta <img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> Aluvión."
+          ],
+          [
+            "55",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2a649231f27a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque elemental 1/1 (Elemental)",
+            "10 % de probabilidad de entrar en Estado de conjuro libre tras un hechizo de Fuego, Escarcha o Naturaleza: tu siguiente hechizo cuesta 0 maná."
+          ],
+          [
+            "56–58",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5efc6b558ab0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reverberación 3/5 (Elemental)",
+            "−0,2 s de reutilización de tus Choques por rango (−0,6 s con 3/5)."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Prueba de fuego 2/2 (Elemental)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego hace +20 % de daño y espera 4 s menos; <img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma dura 20 s más. Cierra los 51 puntos: 26 Mejora / 8 Restauración / 17 Elemental."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Al 60: build de banda (34 Mejora / 17 Elemental)",
+        "rich": "Al 60: build de banda (34 Mejora / 17 Elemental )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins, 13 nov)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins, 13 nov )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aluvión 5/5,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> Aluvión 5/5, <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma vorágine 5/5 y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine 5/5 y <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ira del",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\"> Ira del",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cambia los puntos de Restauración (Enfoque de las mareas y Conciencia) por:",
+        "rich": "Cambia los puntos de Restauración ( Enfoque de las mareas y Conciencia ) por: <img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "clarividente (tu cooldown de +30 % de velocidad de ataque). El resto de Elemental se queda igual.",
+        "rich": "clarividente ( tu cooldown de +30 % de velocidad de ataque ). El resto de Elemental se queda igual.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Es para banda con el Juicio de Sabiduría de un Paladín. Si juegas solo o en mazmorras sin él, queda la build de subida.",
+        "rich": "Es para banda con el Juicio de Sabiduría de un Paladín. Si juegas solo o en mazmorras sin él, queda la build de subida.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Icy Veins dice que Lobo fantasmal mejorado es opcional pero muy recomendable; si no lo coges, pon 2 puntos en Enfoque de las mareas.",
+        "rich": "Icy Veins dice que Lobo fantasmal mejorado es opcional pero muy recomendable; si no lo coges, pon 2 puntos en Enfoque de las mareas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Variantes de subida",
+        "rich": "Variantes de subida",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Mobalytics, Wowhead)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Mobalytics, Wowhead )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mobalytics y Wowhead (6-7 nov, antes del hotfix) suben más puntos en Aluvión y Arma vorágine y terminan con Concusión y Devastación",
+        "rich": "Mobalytics y Wowhead (6-7 nov, antes del hotfix ) suben más puntos en Aluvión y Arma vorágine y terminan con Concusión y Devastación",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "elemental; el hotfix las dejó menos atractivas.",
+        "rich": "elemental; el hotfix las dejó menos atractivas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad : Golpes de trueno 10–14, Maña mental 15–17, Conocimiento",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: Golpes de trueno 10–14, Maña mental 15–17, Conocimiento",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Orden alternativo de Mobalytics (Nicktew, guía del 15 nov)",
+        "rich": "Orden alternativo de Mobalytics ( Nicktew, guía del 15 nov )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "ancestral 18–19, Enfoque chamanístico 20, Armas elementales 21–23, Anticipación 24 ⚠, Golpe de tormenta 25, Lobo fantasmal mejorado",
+        "rich": "ancestral 18–19, Enfoque chamanístico 20, Armas elementales 21–23, Anticipación 24 ⚠, Golpe de tormenta 25, Lobo fantasmal mejorado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "26–27, Aluvión 28–29, Golpe de tormenta mejorado 30–31, Armas de espíritu 32, Aluvión 33–34, Arma vorágine 35, Enfoque de las mareas",
+        "rich": "26–27, Aluvión 28–29, Golpe de tormenta mejorado 30–31, Armas de espíritu 32, Aluvión 33–34, Arma vorágine 35, Enfoque de las mareas",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "36–40, Conciencia 41–43, Enfoque totémico 44–45, Escudo de agua 46, Arma vorágine 47–48, Presura mental 49–50, Ira del clarividente 51,",
+        "rich": "36–40, Conciencia 41–43, Enfoque totémico 44–45, Escudo de agua 46, Arma vorágine 47–48, Presura mental 49–50, Ira del clarividente 51,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aluvión 52, Arma vorágine 53, Concusión 54–58, Devastación elemental 59–60. Es la ruta \"sube con Restauración primero\": más maná",
+        "rich": "Aluvión 52, Arma vorágine 53, Concusión 54–58, Devastación elemental 59–60. Es la ruta &quot; sube con Restauración primero &quot;: más maná",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "temprano y banda al final. Ojo: pide más puntos en Arma vorágine que la build de Icy Veins tras el hotfix ⚠; prefiere la de arriba salvo que el",
+        "rich": "temprano y banda al final. Ojo: pide más puntos en Arma vorágine que la build de Icy Veins tras el hotfix ⚠; prefiere la de arriba salvo que el",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "maná te mate.",
+        "rich": "maná te mate.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Respec opcional al 25 (Icy Veins): hasta el 24 puedes ir directo a Conciencia en Restauración y, al 25, reasignar para llegar a Golpe de",
+        "rich": "Respec opcional al 25 ( Icy Veins ): hasta el 24 puedes ir directo a Conciencia en Restauración y, al 25, reasignar para llegar a Golpe de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "tormenta. Cuesta oro; no es necesario.",
+        "rich": "tormenta. Cuesta oro; no es necesario.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de agua (Restauración, 10 puntos): da maná al ser golpeado o crítico, pero quita tu Escudo de relámpagos. Las guías de la beta",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6599686362c4.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de agua ( Restauración, 10 puntos ): da maná al ser golpeado o crítico, pero quita tu Escudo de relámpagos. Las guías de la beta",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "lo ponían al 43-46; la build de Icy Veins tras el hotfix ya no lo lleva. Propuesta : pruébalo si el maná te sigue apretando.",
+        "rich": "lo ponían al 43-46; la build de Icy Veins tras el hotfix ya no lo lleva. <span class=\"badge-src n\">Propuesta</span>: pruébalo si el maná te sigue apretando.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Estadísticas, equipo y armas (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Daño del arma: lo primero. Arma de dos manos lenta (Icy Veins: ideal 3,3 a 3,8;",
+        "rich": "Daño del arma: lo primero. Arma de dos manos lenta ( Icy Veins: ideal 3,3 a 3,8; <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe de tormenta normaliza en 3,3 con dos manos).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Golpe de tormenta normaliza en 3,3 con dos manos ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mobalytics: \"nada es ni remotamente tan importante como tu arma\". Cada ataque pega más y Viento Furioso y Golpe de tormenta lo copian.",
+        "rich": "Mobalytics: &quot; nada es ni remotamente tan importante como tu arma &quot;. Cada ataque pega más y Viento Furioso y Golpe de tormenta lo copian.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Orden de estadísticas (Icy Veins, 13 nov): daño del arma > golpe (tope 8 %) > experticia (6,5 %) > Fuerza ≈ Intelecto > poder con hechizos.",
+        "rich": "Orden de estadísticas ( Icy Veins, 13 nov ): daño del arma &gt; golpe ( tope 8 %) &gt; experticia (6,5 %) &gt; Fuerza ≈ Intelecto &gt; poder con hechizos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mobalytics: Fuerza (2 de poder de ataque por punto) > Intelecto (1 de poder por punto con Maña mental, más maná y crítico) > poder de ataque",
+        "rich": "Mobalytics: Fuerza (2 de poder de ataque por punto ) &gt; Intelecto (1 de poder por punto con Maña mental, más maná y crítico ) &gt; poder de ataque",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "> Agilidad > Espíritu > poder con hechizos. Los hechizos del Chamán escalan la mitad con poder con hechizos, así que no lo persigas.",
+        "rich": "&gt; Agilidad &gt; Espíritu &gt; poder con hechizos. Los hechizos del Chamán escalan la mitad con poder con hechizos, así que no lo persigas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Equipo \"del Gorila\" (of the Gorilla) da Fuerza + Intelecto y es barato en subasta; no vayas con 0 de Aguante. El resto lo hacen las misiones y las",
+        "rich": "Equipo &quot; del Gorila &quot; ( of the Gorilla ) da Fuerza + Intelecto y es barato en subasta; no vayas con 0 de Aguante. El resto lo hacen las misiones y las",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "mazmorras que vayas encontrando. Comunidad (Mobalytics)",
+        "rich": "mazmorras que vayas encontrando. <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Peletería (cuero ligado al recoger, tope nivel 40): Totemic Leather Armor (nivel 15, habilidad 80) y Tunic (22, 110), Brawler's Leather Gloves (15,",
+        "rich": "Peletería ( cuero ligado al recoger, tope nivel 40): Totemic Leather Armor ( nivel 15, habilidad 80) y Tunic (22, 110), Brawler &#x27; s Leather Gloves (15,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "75), Defender's Hood (20, 100) y Helm (25, 130). Pasados los 40 te pones malla ⚠. Comunidad (Icy Veins)",
+        "rich": "75), Defender &#x27; s Hood (20, 100) y Helm (25, 130). Pasados los 40 te pones malla ⚠. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mejoras de misión para la Horda (Icy Veins, nombres en inglés ⚠): hasta el 18 casi nada; Screecher Belt (18+), Loop of Sacrifice anillo (20+),",
+        "rich": "Mejoras de misión para la Horda ( Icy Veins, nombres en inglés ⚠ ): hasta el 18 casi nada; Screecher Belt (18+), Loop of Sacrifice anillo (20+),",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Stomping Boots (21+), Wildhunter Cloak (24+), Tundra Boots (24+), Ribbed Breastplate (26+), Tiger Hunter Gloves (28+). Comunidad",
+        "rich": "Stomping Boots (21+), Wildhunter Cloak (24+), Tundra Boots (24+), Ribbed Breastplate (26+), Tiger Hunter Gloves (28+). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consumibles baratos que merecen la pena (Mobalytics): Longjaw Mud Snapper (10 de poder de ataque y +5 % de experiencia), Elixir of Ogre",
+        "rich": "Consumibles baratos que merecen la pena ( Mobalytics ): Longjaw Mud Snapper (10 de poder de ataque y +5 % de experiencia ), Elixir of Ogre",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Strength, Lesser Mageblood Elixir (6 maná cada 5 s), Scroll of Strength e Intellect, y la mejor Coarse Sharpening Stone / Weightstone de tu nivel.",
+        "rich": "Strength, Lesser Mageblood Elixir (6 maná cada 5 s ), Scroll of Strength e Intellect, y la mejor Coarse Sharpening Stone / Weightstone de tu nivel.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "En el campamento: Mana Well, Fish Bowl (8 % de estadísticas), Camp Tent de Peletería (5 % de descanso). Comunidad",
+        "rich": "En el campamento: Mana Well, Fish Bowl (8 % de estadísticas ), Camp Tent de Peletería (5 % de descanso ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Arma",
+          "De dónde"
+        ],
+        "rows": [
+          [
+            "12–15",
+            "Axe of Orgrimmar",
+            "Misión Hidden Enemies · Sima Ígnea (Ragefire Chasm), Orgrimmar. Tu primera arma de dos manos seria."
+          ],
+          [
+            "16– 20",
+            "Forsaken Greataxe",
+            "Misión The Wrath of Rath&#x27;mael · Ruinas de Lordaeron (Ruins of Lordaeron)"
+          ],
+          [
+            "17–21",
+            "Hammerbone",
+            "Misión Leaders of the Fang · Cuevas de los Lamentos (Wailing Caverns) Mobalytics"
+          ],
+          [
+            "18+",
+            "Smite&#x27;s Mighty Hammer",
+            "Mr. Smite · Las Minas de la Muerte, en Páramos de Poniente (mínimo 18; Mobalytics la da para ambas facciones ⚠)"
+          ],
+          [
+            "26– 30",
+            "Heavehammer",
+            "Misión Earthen Echo (Horda) · Excavation Site: Wetlands"
+          ],
+          [
+            "28– 32",
+            "Striking Staff",
+            "Misión Heart of Disruption · Ciudad de Dalaran (City of Dalaran)"
+          ],
+          [
+            "29",
+            "Corpsemaker",
+            "Overlord Ramtusk · Horado Rajacieno (mínimo 29)"
+          ],
+          [
+            "30– 37",
+            "Rage of the Storm",
+            "Final de The Tempest&#x27;s Weapons (con ayuda hacia el 30, sola hacia el 37); 16 Fuerza, velocidad 3,6 tras el hotfix. Mobalytics: &quot;no la recomiendo, tarda una eternidad&quot; ⚠"
+          ],
+          [
+            "35– 40",
+            "Abandoned Ferocity",
+            "Cadena de Khan Jehn (Desolace, pide Honrado con los Gelkis); larga ⚠ Mobalytics"
+          ],
+          [
+            "37",
+            "Ravager",
+            "Herod · Monasterio Escarlata, Armería (mínimo 37)"
+          ],
+          [
+            "42– 45",
+            "Bigger Rock on Bigger Stick",
+            "Misión Eye of Mugg · Krol&#x27;dok Stronghold. Icy Veins: te dura hasta el 60."
+          ],
+          [
+            "50– 55",
+            "Beastslayer",
+            "Misión The Mighty U&#x27;cha · Cráter de Un&#x27;Goro Mobalytics"
+          ],
+          [
+            "58– 60",
+            "Bonecrusher",
+            "Misión The Treasure of the Shen&#x27;dralar (se abre con The Madness Within) · Dire Maul Oeste Mobalytics"
+          ],
+          [
+            "Armas de objetos y manos en",
+            "la lista que son solo de Alianz misiones en inglés ⚠. Mejora n cuanto pises una capital de la",
+            "za (Ironforge Greathammer, Defender of Dalaran, Bonebiter) no están: aquí solo las que pueden coger los de la Horda. Nombres de puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve &quot;claramente peor&quot;. Aprende <img class=\"inline-ic\" src=\"assets/pdf-icons/70c52d89e992.jpeg\" alt=\"\" loading=\"lazy\"> Hachas y mazas de dos a Horda (Orgrimmar, Cima del Trueno o Entrañas): Mobalytics lo marca como &quot;aprende todas tus especializaciones de arma pronto&quot;."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Ahorro de oro: qué entrenar y qué no",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "¿Comprar cada rango?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de tierra, Choque de llamas, Arma tótem Viento Furioso, Escudo de relámpagos, Nova de Fuego, Tótem Fuerza de la tierra, Tótem Viento furioso, Tótem abrasador",
+            "Sí, siempre. Es tu daño (lista &quot;imprescindible&quot; de Wowhead). <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación, Onda inferior de curación, Descarga de relámpagos, Arma comerrocas, Arma lengua de Fuego",
+            "Rangos pares: curación y la imbuición que uses."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ca0d532c95c4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem de magma, Tótem Garra de piedra, Tótem Nexo Terrestre, Tótem de tremor, Cadena de relámpagos, Choque de Escarcha",
+            "Rango 1 basta y sube más tarde."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/40b9213cf01a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e038fc947cf7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de los elementos, Llamada de los ancestros, Llamada de los espíritus, Llamada totémica, Tótem Fuente de maná, Tótem Corriente de sanación, Tótem derribador",
+            "Opcional. Wowhead los pone como &quot;opcionales&quot;; cómpralos después. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/424e2a6d446a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8c6df4d8913f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/593fad9cdf96.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótems de resistencia, Tótem muro de viento, Tótem centinela, Caminar sobre el agua, Respiración acuática",
+            "No. Ahorras ese oro para tu arma y tu montura al 40 (100 de oro). <span class=\"badge-src n\">Propuesta</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Profesiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Peletería + Desuello: la combinación que recomiendan Icy Veins y Mobalytics (3.ª en su lista): las piezas de Fuerza de Peletería llegan hasta el",
+        "rich": "Peletería + Desuello: la combinación que recomiendan Icy Veins y Mobalytics (3.ª en su lista ): las piezas de Fuerza de Peletería llegan hasta el",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40, la Tienda de campaña da 5 % de experiencia en descanso, y Desuello es la forma más fácil de reunir material. Comunidad",
+        "rich": "40, la Tienda de campaña da 5 % de experiencia en descanso, y Desuello es la forma más fácil de reunir material. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herrería + Minería o Ingeniería + Minería: las otras dos que cita Icy Veins; sirven si prefieres vender metal o armas/artilugios propios.",
+        "rich": "Herrería + Minería o Ingeniería + Minería: las otras dos que cita Icy Veins; sirven si prefieres vender metal o armas / artilugios propios.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Encantamiento (primero en la lista de Mobalytics): tómalo hacia el nivel 20, usa otras profesiones del 1 al 20, y suéltalo cuando consigas el",
+        "rich": "Encantamiento ( primero en la lista de Mobalytics ): tómalo hacia el nivel 20, usa otras profesiones del 1 al 20, y suéltalo cuando consigas el",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Polished Driftwood Icon (ídolo ligado al recoger, de los cofres de favores de comerciante) ⚠.",
+        "rich": "Polished Driftwood Icon ( ídolo ligado al recoger, de los cofres de favores de comerciante ) ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alquimia + Herboristería: hay muchas más hierbas que en el Classic; pociones de maná cuando las necesites (Mobalytics).",
+        "rich": "Alquimia + Herboristería: hay muchas más hierbas que en el Classic; pociones de maná cuando las necesites ( Mobalytics ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cocina (comida da +5 % de experiencia según la comunidad ⚠) y Primeros auxilios: vendas con la tela que sueltan los enemigos y curas sin",
+        "rich": "Cocina ( comida da +5 % de experiencia según la comunidad ⚠ ) y Primeros auxilios: vendas con la tela que sueltan los enemigos y curas sin",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "gastar maná.",
+        "rich": "gastar maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Legado: Thrill of Adventure ⚠ (al 5/5, cada muerte de un enemigo no trivial te devuelve un 5 % de vida y maná en 10 s; \"sorprendentemente",
+        "rich": "Legado: Thrill of Adventure ⚠ ( al 5/5, cada muerte de un enemigo no trivial te devuelve un 5 % de vida y maná en 10 s; &quot; sorprendentemente",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "mucho maná entre mobs\", Icy Veins), Bien descansado y Talentoso ⚠. Comunidad",
+        "rich": "mucho maná entre mobs &quot;, Icy Veins ), Bien descansado y Talentoso ⚠. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "11. Ruta de zonas (Horda)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonas de misiones (Horda)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Durotar (Valle de los Retos) o Mulgore; Cielonato: Isla de Zephras"
+          ],
+          [
+            "10–20",
+            "Los Baldíos y Bosque de Argénteos"
+          ],
+          [
+            "20–30",
+            "Sierra Espolón, Vallefresno y Laderas de Trabalomas"
+          ],
+          [
+            "30–40",
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi y Vega de Tuercespina"
+          ],
+          [
+            "35–45",
+            "Riverglades (zona nueva de Forever) ⚠"
+          ],
+          [
+            "#showtoolt /stopcasti /cast [@mo",
+            "tip ing ouseover,exists] Choque de tierra; Choque de tierra"
+          ],
+          [
+            "#showtoolt /cast [@mo",
+            "tip ouseover,exists] Choque de llamas; Choque de llamas"
+          ],
+          [
+            "#showtoolt /cast [@mo",
+            "tip ouseover,exists] Onda inferior de curación; Onda inferior de curación"
+          ],
+          [
+            "#showtoolt /startatta /cast Golp",
+            "tip Golpe de tormenta ack pe de tormenta"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "13. Por qué el Orco Chamán Mejora",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Es la opción segura de la Horda: la raza de Horda más jugada después del No-muerto (9,4 % de todos los personajes) y la que más recomiendan",
+        "rich": "Es la opción segura de la Horda: la raza de Horda más jugada después del No - muerto (9,4 % de todos los personajes ) y la que más recomiendan",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "las guías para Chamán de la Horda por Furia sangrienta (+10 % de poder en ráfagas de 15 s). Comunidad",
+        "rich": "las guías para Chamán de la Horda por Furia sangrienta (+10 % de poder en ráfagas de 15 s ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Pero no es la única buena: el Trol y el Cielonato quedan a menos de un 1 % de DPS según Icy Veins y Mobalytics. Mira la tabla de razas arriba. Si",
+        "rich": "Pero no es la única buena: el Trol y el Cielonato quedan a menos de un 1 % de DPS según Icy Veins y Mobalytics. Mira la tabla de razas arriba. Si",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "te gusta la celeridad constante y no te importa pagar el Pack Heroico, la guía de Cielonato es la hermana de esta.",
+        "rich": "te gusta la celeridad constante y no te importa pagar el Pack Heroico, la guía de Cielonato es la hermana de esta.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Misma build y rotación que cualquier raza de Chamán: solo cambian los raciales y la ruta de misiones.",
+        "rich": "Misma build y rotación que cualquier raza de Chamán: solo cambian los raciales y la ruta de misiones.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mejora es de las especializaciones que mejor suben de nivel (Method; Mobalytics: \"la forma más rápida y fácil de subir a 60\") y está en el nivel A",
+        "rich": "Mejora es de las especializaciones que mejor suben de nivel ( Method; Mobalytics: &quot; la forma más rápida y fácil de subir a 60&quot;) y está en el nivel A",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de Wowhead. Comunidad",
+        "rich": "de Wowhead. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Reutilización de Golpe de tormenta, acumulaciones de Arma vorágine, tus tótems y tu Escudo de relámpagos."
+          ],
+          [
+            "OmniCC",
+            "Cuentas atrás de Golpe de tormenta, Choques y Nova de Fuego."
+          ],
+          [
+            "Questie · Leatrix Plus · GatherMate2 · Auctionator · Baganator · Postal",
+            "Misiones; botín rápido; vetas y hierbas; precios; inventario; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "15. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Golpe de tormenta",
+            "—",
+            "Stormstrike"
+          ],
+          [
+            "Arma vorágine",
+            "—",
+            "Maelstrom Weapon"
+          ],
+          [
+            "Maña mental · Presura mental",
+            "—",
+            "Mental Dexterity · Mental Quickness"
+          ],
+          [
+            "Golpe de tormenta mejorado",
+            "—",
+            "Improved Stormstrike"
+          ],
+          [
+            "Ira del clarividente",
+            "—",
+            "Rage of the Farseer"
+          ],
+          [
+            "Arma tótem Viento Furioso",
+            "Arma de Viento Furioso",
+            "Windfury Weapon"
+          ],
+          [
+            "Tótem Viento furioso",
+            "—",
+            "Windfury Totem"
+          ],
+          [
+            "Conciencia",
+            "—",
+            "Mindfulness"
+          ],
+          [
+            "Enfoque de las mareas",
+            "—",
+            "Tidal Focus"
+          ],
+          [
+            "Nova de Fuego",
+            "—",
+            "Fire Nova"
+          ],
+          [
+            "Descarga de relámpagos",
+            "Rayo relámpago",
+            "Lightning Bolt"
+          ],
+          [
+            "Devastación elemental",
+            "—",
+            "Elemental Devastation"
+          ],
+          [
+            "Petraforma · Caza mayor · Precisión de artesano · Buscar tesoro",
+            "Forma de piedra · —",
+            "Stoneform · Big Game Hunter · Artisan&#x27;s Precision · Find Treasure"
+          ],
+          [
+            "Furia sangrienta · Trizar maldición · Firmeza",
+            "—",
+            "Blood Fury · Shatter Curse · Hardiness"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 13 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 13 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, niveles de cada rango), guías de Icy Veins (13 nov), Mobalytics (Nicktew, 7 nov) y Wowhead (Yebb, 6 nov), árbol",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, niveles de cada rango ), guías de Icy Veins (13 nov ), Mobalytics ( Nicktew, 7 nov ) y Wowhead ( Yebb, 6 nov ), árbol",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de talentos del simulador wowsims/forever, TimeSaver (oro) y censos de la comunidad (ConquestCapped, AOTC.gg). Revisión: 15 nov 2026.",
+        "rich": "de talentos del simulador wowsims / forever, TimeSaver ( oro ) y censos de la comunidad ( ConquestCapped, AOTC. gg ). Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 16 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 16 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, niveles de cada rango), guías de Icy Veins (13 nov, clases y razas), Mobalytics (Tiqqle 12 nov y Nicktew 15 nov),",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, niveles de cada rango ), guías de Icy Veins (13 nov, clases y razas ), Mobalytics ( Tiqqle 12 nov y Nicktew 15 nov ),",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Wowhead, árbol de talentos del simulador wowsims/forever, Warcraft Tavern, ConquestCapped (censo y rutas de zonas, 12–17 nov), Method, lfcarry, TimeSaver (oro).",
+        "rich": "Wowhead, árbol de talentos del simulador wowsims / forever, Warcraft Tavern, ConquestCapped ( censo y rutas de zonas, 12–17 nov ), Method, lfcarry, TimeSaver ( oro ).",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Revisión: 17 nov 2026.",
+        "rich": "Revisión: 17 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

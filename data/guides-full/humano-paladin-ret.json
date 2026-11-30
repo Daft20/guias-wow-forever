@@ -1,0 +1,1688 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Retribución (Alianza, 1–60)",
+        "rich": "Retribución ( Alianza, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Retribución, la especialización más usada para subir el Paladín: sellos, rotación, talentos validados contra el árbol del servidor, armas, ahorro de oro y",
+        "rich": "Retribución, la especialización más usada para subir el Paladín: sellos, rotación, talentos validados contra el árbol del servidor, armas, ahorro de oro y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026.",
+        "rich": "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
+        "rich": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> base de datos del servidor o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
+        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español ( Wowhead );",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de los hotfixes (9, 10 y 11 de noviembre) para el Paladín",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia ahora cuenta como ataque a distancia: usa tu probabilidad de golpe a distancia y ya no activa efectos de objetos ni de talentos que dependen de golpes cuerpo a cuerpo.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Puede fallar más contra enemigos de nivel alto. <img class=\"inline-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"> Precisión (golpe cuerpo a cuerpo) no la ayuda; el equipo con &quot;+% de probabilidad de golpe&quot; suele contar para ambos ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración ya no deja de hacer su daño extra cuando desaparecen enemigos que estaban dentro.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Tu daño en área con grupos de 3-4 es más estable."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Los sellos ya se pueden seguir en el Administrador de reutilizaciones del juego.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Ves cuánto le queda a tu sello sin addons."
+          ],
+          [
+            "",
+            "Gloves of Holy Might ⚠ ahora funcionan como deben.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Guantes válidos para Retribución si te salen."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/52f8e97343c6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mazmorras: +50 % de experiencia por enemigo (9 nov). Casi todas las misiones de nivel 48 o más ahora también dan oro (10 nov). Las monturas de los vendedores raciales se ligan al recogerlas (10 nov).",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Entrega tus misiones al momento: ya no vale la pena guardarlas. Las mazmorras rinden más que en el lanzamiento."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05e5cca09c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sastrería: las bolsas de lana, seda y tejido mágico piden 1 rollo más y tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de seda verde y negra: 12; Bolsa de tejido mágico rojo: 14).",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Las bolsas valen más: cómpralas o pídelas a un sastre."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/604ff0866439.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Granadas de hierro: el vendedor las paga a 1 plata 25 cobres (antes 5 platas). Encantar botas y brazales con Espíritu inferior ahora da Espíritu de verdad (antes daba resistencia). Los vendedores pagan menos por algunas armaduras ligadas de Peletería, Sastrería y Herrería.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "No fabriques esas piezas para venderlas al vendedor. Las granadas se usan, no se venden."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Análisis: cómo se sube un Paladín Retribución en Forever.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins, Mobalytics 12 nov, simulador wowsims/forever)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics 12 nov, simulador wowsims / forever )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tu daño viene de mantener un sello y usar",
+        "rich": "Tu daño viene de mantener un sello y usar <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado cada vez que estén listos. Sentencia no gasta el sello.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado cada vez que estén listos. Sentencia no gasta el sello.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma lenta de dos manos para",
+        "rich": "Arma lenta de dos manos para <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de orden (desde el 22). Con arma rápida o mucho poder con hechizos,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden ( desde el 22). Con arma rápida o mucho poder con hechizos, <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de rectitud.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Luz Sagrada y sigue sin parar a comer.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Luz Sagrada y sigue sin parar a comer.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con",
+        "rich": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "No eres un farmeador de área grande:",
+        "rich": "No eres un farmeador de área grande: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración solo le da el daño fuerte a los primeros 4 enemigos. Grupos de 3-4 como máximo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración solo le da el daño fuerte a los primeros 4 enemigos. Grupos de 3-4 como máximo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cólera desellada (simulador wowsims/forever, 12 nov).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\"> Cólera desellada ( simulador wowsims / forever, 12 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Al nivel 60 la build de banda también es Retribución con",
+        "rich": "Al nivel 60 la build de banda también es Retribución con <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia de orden ahora activa efectos al golpear y cuenta como ataque cuerpo a cuerpo. Las demás sentencias siguen siendo ataques a distancia.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Si usas el Sello de orden, su sentencia entra en los efectos de objetos y talentos que piden golpes cuerpo a cuerpo."
+          ],
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Hoja de ruta del nivel 1 al 60",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1–5 (Valle de Villanorte, Bosque de Elwynn): instructor de Paladín de la abadía ⚠.",
+        "rich": "1–5 ( Valle de Villanorte, Bosque de Elwynn ): instructor de Paladín de la abadía ⚠. <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de rectitud y, al 4,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud y, al 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "6–12 (Elwynn y Ventormenta):",
+        "rich": "6–12 ( Elwynn y Ventormenta ): <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado al 6. En Ventormenta (Catedral de la Luz) está tu instructor; ahí empieza la misión de clase de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado al 6. En Ventormenta ( Catedral de la Luz ) está tu instructor; ahí empieza la misión de clase de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Redención hacia el 12 ⚠.",
+        "rich": "Redención hacia el 12 ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "9–20 (armas): misión del Salón de los Feudales por el Ironforge Greathammer ⚠ (desde el 9, en grupo). En Las Minas de la Muerte: Rhahk'Zor's",
+        "rich": "9–20 ( armas ): misión del Salón de los Feudales por el Ironforge Greathammer ⚠ ( desde el 9, en grupo ). En Las Minas de la Muerte: Rhahk &#x27; Zor &#x27; s",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hammer, Rockslicer o Smite's Mighty Hammer ⚠. Zonas: Páramos de Poniente o Loch Modan, Montañas Crestagrana.",
+        "rich": "Hammer, Rockslicer o Smite &#x27; s Mighty Hammer ⚠. Zonas: Páramos de Poniente o Loch Modan, Montañas Crestagrana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración, <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de los Reyes y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes y <img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Exorcismo. Empieza la cadena del arma de clase de la Alianza, Verigan's Fist ⚠",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\"> Exorcismo. Empieza la cadena del arma de clase de la Alianza, Verigan &#x27; s Fist ⚠",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "20:",
+        "rich": "20: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(nombre en español sin confirmar): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. Comunidad (Icy Veins)",
+        "rich": "( nombre en español sin confirmar ): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo divino al 34. Zonas: Bosque del Ocaso, Los Humedales, Vallefresno, Tierras Altas",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Escudo divino al 34. Zonas: Bosque del Ocaso, Los Humedales, Vallefresno, Tierras Altas",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "22–40: Sello de orden al 22, Arrepentimiento al 33,",
+        "rich": "22–40: Sello de orden al 22, Arrepentimiento al 33, <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Invocar caballo de guerra gratis según la comunidad ⚠ y placas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e99af5fd2d12.jpeg\" alt=\"\" loading=\"lazy\"> Invocar caballo de guerra gratis según la comunidad ⚠ y placas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de Arathi. Al 40:",
+        "rich": "de Arathi. Al 40: <img class=\"inline-ic\" src=\"assets/pdf-icons/e99af5fd2d12.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Martillo de cólera al 44. Misiones del 48 en adelante dan oro (10 nov).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de cólera al 44. Misiones del 48 en adelante dan oro (10 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40–60: Cólera desellada al 40,",
+        "rich": "40–60: Cólera desellada al 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nombres de PNJ y de las misiones de clase de la Alianza en Forever sin confirmar ⚠: Questie te marca cada paso.",
+        "rich": "Nombres de PNJ y de las misiones de clase de la Alianza en Forever sin confirmar ⚠: Questie te marca cada paso.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Paladín Retribución en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Sentencia no consume tu sello",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia no consume tu sello",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (base de datos): sentencias y sigues con el mismo sello. Desde el 11 nov es ataque a distancia",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( base de datos ): sentencias y sigues con el mismo sello. Desde el 11 nov es ataque a distancia",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard .",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado (nivel 6) es tu ataque de botón: barato y con daño de arma + Sagrado.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado ( nivel 6) es tu ataque de botón: barato y con daño de arma + Sagrado.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Árbol de Reprensión nuevo:",
+        "rich": "Árbol de Reprensión nuevo: <img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Enjuiciador Sagrado (renueva tus sentencias),",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\"> Enjuiciador Sagrado ( renueva tus sentencias ), <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Campeón de la Luz (Intelecto → daño con hechizos),",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Campeón de la Luz ( Intelecto → daño con hechizos ), <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cólera desellada (copias de sello) y",
+        "rich": "Cólera desellada ( copias de sello ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Búsqueda de justicia al 20. Ya no es el árbol del Classic: no uses listas de talentos antiguas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\"> Búsqueda de justicia al 20. Ya no es el árbol del Classic: no uses listas de talentos antiguas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de orden (doble daño a incapacitados).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden ( doble daño a incapacitados ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arrepentimiento está en Reprensión (fila 5) y combina con la Sentencia de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Arrepentimiento está en Reprensión ( fila 5) y combina con la Sentencia de <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Montura gratis al 40 y misión del arma de clase al 20 Comunidad (Mobalytics, Icy Veins) ⚠.",
+        "rich": "Montura gratis al 40 y misión del arma de clase al 20 <span class=\"badge-src c\">Comunidad</span> ( Mobalytics, Icy Veins ) ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 Comunidad .",
+        "rich": "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Tus poderes raciales de Humano",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Crueldad (Ruthless)",
+            "Pasiva",
+            "+1 % de probabilidad de crítico con todos los hechizos y ataques. Ya no pide espada: sirve con cualquier arma de dos manos. Más críticos = más Venganza. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38cfc3d2204.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El espíritu humano",
+            "Pasiva",
+            "+10 % de Espíritu: más regeneración de maná y vida entre peleas. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/25eb9948ea21.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Voluntad de supervivencia",
+            "Activa · 3 min",
+            "Quita al instante todos los aturdimientos. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Percepción",
+            "Activa · 20 s · 3 min",
+            "Detectas mucho mejor a los enemigos en sigilo."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Raza",
+          "Para Retribución"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d38cfc3d2204.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Humano (recomendado)",
+            "Crítico para Venganza y Espíritu para gastar menos tiempo bebiendo. Es el Paladín más jugado de la Alianza: 5.4 % a 5.6 % de todos los personajes (12 nov). <span class=\"badge-src c\">Comunidad</span> (ConquestCapped, AOTC.gg)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enano",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma y <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"> Precisión de artesano (+1 % de golpe). La comunidad lo prefiere para tanque; para Retribución la diferencia es pequeña."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Todas las razas de Paladín están cerca en fuerza; juega la que te guste. Comunidad (Mobalytics)",
+        "rich": "Todas las razas de Paladín están cerca en fuerza; juega la que te guste. <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de habilidades",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Se aprende",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de rectitud",
+            "Nivel 1",
+            "Daño Sagrado extra en cada golpe; las armas lentas hacen más por golpe. Escala mejor con poder con hechizos. <span class=\"badge-src c\">Comunidad</span> (base de datos)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sentencia",
+            "Nivel 4",
+            "Desata tu sello sobre el enemigo sin gastarlo. 10 m, 10 s. Desde el 11 nov cuenta como ataque a distancia. Fuera del tiempo global ⚠ (Icy Veins)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe Sagrado",
+            "Nivel 6",
+            "Golpe instantáneo con daño de arma y Sagrado. Barato: úsalo cada vez que esté listo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello del Cruzado",
+            "Nivel bajo ⚠",
+            "Su Sentencia hace que el enemigo reciba más daño Sagrado durante 40 s (tus golpes la renuevan). Con el sello activo atacas un 40 % más rápido pero con menos daño por golpe: sentencia y cambia de sello. <span class=\"badge-src c\">Comunidad</span> (base de datos)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Imposición de manos y Bendición de Protección",
+            "Nivel 10",
+            "Imposición: te cura toda la vida gastando todo tu maná. Bendición de Protección: inmune al daño físico. <span class=\"badge-src c\">Comunidad</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Consagración",
+            "Nivel 20",
+            "Daño Sagrado en área 8 s a todos los que la pisan, pero solo los primeros 4 enemigos reciben el daño extra grande. Cara en maná. <span class=\"badge-src c\">Comunidad</span> (base de datos)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bendición de los Reyes",
+            "Nivel 20",
+            "Tu mejor bendición: sube todas las estadísticas. Antes del 20, <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\"> Bendición del poderío."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Exorcismo",
+            "Nivel 20",
+            "Solo contra no-muertos y demonios: golpe fuerte desde 30 m, 15 s. Sirve para marcar enemigos de lejos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de orden (talento)",
+            "Nivel 22 (talento)",
+            "70 % de daño de arma extra unas 7 veces por minuto; su Sentencia hace el doble a enemigos aturdidos o incapacitados."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arrepentimiento (talento)",
+            "Nivel 33 (talento)",
+            "Incapacita a un humanoide hasta 6 s; cualquier daño lo despierta."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo divino",
+            "Nivel 34",
+            "Inmune a todo, pero haces la mitad de daño. <span class=\"badge-src c\">Comunidad</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Martillo de cólera",
+            "Nivel 44",
+            "Remate a 30 m contra enemigos con 20 % de vida o menos (1 s de lanzamiento; Campeón de la Luz lo acelera)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4f32e8e45ce9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Martillo de justicia, Bendición de Libertad, Purificar",
+            "—",
+            "Aturdir; inmunidad a frenados y raíces; quitar venenos y enfermedades."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. ¿Qué sello uso?",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nivel 1–21:",
+        "rich": "Nivel 1–21: <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de rectitud. No hay otro sello de daño.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud. No hay otro sello de daño.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desde el 22:",
+        "rich": "Desde el 22: <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de orden con arma lenta (3.3 de velocidad o más). Se activa unas 7 veces por minuto sin importar la velocidad del",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden con arma lenta (3.3 de velocidad o más ). Se activa unas 7 veces por minuto sin importar la velocidad del",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "arma, así que un arma lenta y fuerte pega más en cada activación. Comunidad (Icy Veins, Mobalytics)",
+        "rich": "arma, así que un arma lenta y fuerte pega más en cada activación. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins, Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Vuelve a",
+        "rich": "Vuelve a <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de rectitud si consigues un arma rápida muy buena (como el Manual Crowd Pummeler ⚠ de Gnomeregan) o mucho",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud si consigues un arma rápida muy buena ( como el Manual Crowd Pummeler ⚠ de Gnomeregan ) o mucho",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "poder con hechizos: escala mejor con poder con hechizos y con cada golpe.",
+        "rich": "poder con hechizos: escala mejor con poder con hechizos y con cada golpe.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello del Cruzado para abrir contra enemigos que duran (élites, jefes): sentencia con él para que el enemigo reciba más daño Sagrado",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Sello del Cruzado para abrir contra enemigos que duran ( élites, jefes ): sentencia con él para que el enemigo reciba más daño Sagrado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40 s y cambia a tu sello de daño.",
+        "rich": "40 s y cambia a tu sello de daño.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desde el 40,",
+        "rich": "Desde el 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cólera desellada: pega con un sello para guardar copias (hasta 3) y cambia al otro: cada copia tiene su probabilidad de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\"> Cólera desellada: pega con un sello para guardar copias ( hasta 3) y cambia al otro: cada copia tiene su probabilidad de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "activarse. Para misiones basta con mantener Sello de orden; el cambio de sellos importa más al 60. Propuesta",
+        "rich": "activarse. Para misiones basta con mantener Sello de orden; el cambio de sellos importa más al 60. <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación de misiones (un enemigo)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Aura de devoción para recibir menos daño;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Aura de devoción para recibir menos daño; <img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aura de castigo con varios enemigos o en grupo) y una bendición (",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"> Aura de castigo con varios enemigos o en grupo ) y una bendición ( <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Antes de pelear: un aura (",
+        "rich": "Antes de pelear: un aura ( <img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición del poderío, y desde el 20",
+        "rich": "Bendición del poderío, y desde el 20 <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de los Reyes). Vuelve a ponerla después de usar",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes ). Vuelve a ponerla después de usar <img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de Libertad o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad o <img class=\"inline-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Protección.",
+        "rich": "Protección.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 1 a 19",
+        "rich": "Nivel 1 a 19",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Sello de rectitud siempre puesto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud siempre puesto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado cada vez que estén listos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado cada vez que estén listos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Golpes automáticos entre medias; renueva el sello cuando esté por acabar.",
+        "rich": "3. Golpes automáticos entre medias; renueva el sello cuando esté por acabar.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 20 en adelante",
+        "rich": "Nivel 20 en adelante",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Sello del Cruzado →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Sello del Cruzado → <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia → cambia a",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia → cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de orden.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Contra enemigos que duran:",
+        "rich": "1. Contra enemigos que duran: <img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Martillo de justicia o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia o <img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arrepentimiento justo antes",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Arrepentimiento justo antes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de la Sentencia: pega el doble.",
+        "rich": "de la Sentencia: pega el doble.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Exorcismo contra no-muertos y demonios (también para marcarlos de lejos).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\"> Exorcismo contra no - muertos y demonios ( también para marcarlos de lejos ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración solo si te sobra maná o tienes 3-4 enemigos que vivirán los 8 s.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración solo si te sobra maná o tienes 3-4 enemigos que vivirán los 8 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Martillo de cólera para rematar a los que huyen con poca vida.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de cólera para rematar a los que huyen con poca vida.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Desde el 44:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No gastes Sentencia ni Golpe Sagrado si el siguiente golpe automático ya lo mata: guarda el maná para curarte. Comunidad (Icy Veins)",
+        "rich": "No gastes Sentencia ni Golpe Sagrado si el siguiente golpe automático ya lo mata: guarda el maná para curarte. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Si la pelea se pone fea",
+        "rich": "Si la pelea se pone fea",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Martillo de justicia y cúrate con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia y cúrate con <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Luz Sagrada mientras está aturdido.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Luz Sagrada mientras está aturdido.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Protección divina o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Protección divina o <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo divino (34) para curarte o huir.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Escudo divino (34) para curarte o huir. <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Imposición de manos solo como último recurso: gasta todo tu maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\"> Imposición de manos solo como último recurso: gasta todo tu maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de Libertad +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad + <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Búsqueda de justicia para escapar de frenados.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\"> Búsqueda de justicia para escapar de frenados.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Varios enemigos y farmeo de oro en área",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Lo importante:",
+        "rich": "Lo importante: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración daña a todos los que la pisan, pero solo los primeros 4 reciben el daño extra grande (base de datos del",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración daña a todos los que la pisan, pero solo los primeros 4 reciben el daño extra grande ( base de datos del",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "servidor). Por eso Retribución no hace grandes grupos como un mago. Junta 3-4 enemigos, ponte en el centro, Consagración, y Sentencia +",
+        "rich": "servidor ). Por eso Retribución no hace grandes grupos como un mago. Junta 3-4 enemigos, ponte en el centro, Consagración, y Sentencia +",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado al que tenga menos vida. Comunidad",
+        "rich": "Golpe Sagrado al que tenga menos vida. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lugares de farmeo de oro (precios de subasta EU, 9 nov) Comunidad (ConquestCapped). Nombres de objetos y criaturas en español ⚠:",
+        "rich": "Lugares de farmeo de oro ( precios de subasta EU, 9 nov ) <span class=\"badge-src c\">Comunidad</span> ( ConquestCapped ). Nombres de objetos y criaturas en español ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Nivel",
+          "Dónde y qué",
+          "Por qué vale"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "38– 39",
+            "Tierras Altas de Arathi: exiliados de trueno, fuego y agua. Amuletos y elementales (Aire, Fuego, Agua).",
+            "Los guerreros pagan bien los amuletos para su misión del hacha; los elementales se venden siempre."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "37– 40",
+            "Tierras Inhóspitas: elementales de roca. Tierra elemental.",
+            "Material de profesiones."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "40– 44",
+            "Feralas: ogros Gordunni (tejido mágico, pociones) y aulladores Dientelargo (carne).",
+            "Tela para Sastrería y Primeros auxilios."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "41–47",
+            "Tanaris: rocs. Tierras del Interior: lechúcicos. Huevos gigantes, plumas.",
+            "Los Huevos gigantes los piden la misión de Cocina de artesano y las recetas nuevas de Forever."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "48+",
+            "Misiones de nivel 48 o más.",
+            "Casi todas dan oro desde el 10 nov <span class=\"badge-src b\">Blizzard</span>: entrégalas al momento."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3079f058a733.jpeg\" alt=\"\" loading=\"lazy\">",
+            "esuello y",
+            "Minería o Herboristería: cada grupo de bestias que matas con Consagración",
+            "n da cuero. Nunca compres ni vendas oro por dinero real: <span class=\"badge-src b\">Blizzard</span> lo"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (12 Sagrado / 8 Protección / 31 Reprensión)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor (wowsims/forever, 12 nov): cada fila pide 5 puntos más, Venganza pide Sello de orden y Cólera desellada",
+        "rich": "Orden validado contra el árbol del servidor ( wowsims / forever, 12 nov ): cada fila pide 5 puntos más, Venganza pide Sello de orden y Cólera desellada",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "pide Arrepentimiento y 30 puntos. Base: Mobalytics (12 nov) Comunidad .",
+        "rich": "pide Arrepentimiento y 30 puntos. Base: Mobalytics (12 nov ) <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Desvío 5/5",
+            "+1 % de parada por rango. Menos daño recibido peleando solo. (Alternativa: Oración para ahorrar maná.)"
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Convicción 3/3",
+            "Más probabilidad de crítico con hechizos y ataques. Activa más seguido Venganza más adelante."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sentencia mejorada 2/2",
+            "−1 s de reutilización de <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia por rango: más Sentencias por pelea."
+          ],
+          [
+            "20–21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Búsqueda de justicia 2/2",
+            "Más velocidad de movimiento, también en montura (no se acumula con otros efectos de velocidad). Clave para la misión del arma de clase, que cruza los dos continentes."
+          ],
+          [
+            "22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de orden 1/1",
+            "Tu sello principal para subir con arma lenta (ver sección 4). Su Sentencia hace el doble contra enemigos aturdidos o incapacitados."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sentencia santificada 2/3",
+            "Tu Sentencia te devuelve parte del maná del sello sentenciado."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa78f064bae8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Especialización en armas de dos manos 3/3",
+            "+2 % de daño físico y Sagrado por rango con arma de dos manos, y menos amenaza."
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enjuiciador Sagrado 1/1",
+            "+20 % de daño de <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado y renueva tus sentencias sobre el objetivo."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sentencia santificada 3/3",
+            "Completa el talento: más maná devuelto."
+          ],
+          [
+            "30–32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8f0e3521742c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Venganza 3/3",
+            "Tras un crítico, más daño físico y Sagrado durante 30 s (se acumula hasta 5 veces). Requiere Sello de orden."
+          ],
+          [
+            "33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arrepentimiento 1/1",
+            "Incapacita a un humanoide hasta 6 s (1 min). Respiro para curarte o Sentencia doble con Sello de orden (macro en la sección 12)."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Oración 1/5",
+            "Abre la fila 6 (25 puntos en Reprensión). Menos coste de maná de lo instantáneo."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Campeón de la Luz 5/5",
+            "Convierte parte de tu Intelecto en daño con hechizos y acelera <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de cólera. Desde aquí el Intelecto vale mucho más (ver sección 8). Valor exacto ⚠ (las fuentes no coinciden)."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cólera desellada 1/1",
+            "Talento final. Tus golpes guardan copias de tu sello activo (hasta 3); al golpear con otro sello, cada copia guardada tiene su probabilidad de activarse. Ver sección 4."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2cc6b62f0b26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuerza divina 5/5 (Sagrado)",
+            "+2 % de Fuerza por rango."
+          ],
+          [
+            "46–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe5ad94a8214.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reverencia 2/2 (Sagrado)",
+            "Parte de tu regeneración de maná sigue mientras lanzas."
+          ],
+          [
+            "48–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sellos mejorados 5/5 (Sagrado)",
+            "Más daño de tus sellos y sentencias. (El cliente puede mostrar &quot;0 %&quot;: error del texto.)"
+          ],
+          [
+            "53–57",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intelecto divino 5/5 (Protección)",
+            "+2 % de Intelecto por rango; sube Campeón de la Luz."
+          ],
+          [
+            "58–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Precisión 3/3 (Protección)",
+            "+1 % de probabilidad de golpe por rango. Cierra los 51 puntos: 12 Sagrado / 8 Protección / 31 Reprensión."
+          ],
+          [
+            "Variant Al p <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Si ju",
+            "es Comuni principio pu Sentencia uegas con",
+            "dad (Icy Veins) uedes ir por <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Oración en vez d a mejorada y <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Convicción ant mucho poder con hechizos y Se",
+            "de <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Desvío (más maná, menos defensa). tes que <img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia santificada si quieres más daño que maná. ello de rectitud, el punto de Sello de orden puede ir a otro lado (pero Venganza lo pide)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Estadísticas, equipo y armas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Daño del arma: lo más importante. Arma de dos manos lenta (3.3+) para Sello de orden. Un arma más rápida solo vale si su DPS es mucho mayor",
+        "rich": "Daño del arma: lo más importante. Arma de dos manos lenta (3.3+) para Sello de orden. Un arma más rápida solo vale si su DPS es mucho mayor",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(+15 %). Comunidad (Mobalytics)",
+        "rich": "(+15 %). <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 (con",
+        "rich": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 ( con <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Campeón de la Luz): más daño con hechizos y más maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Campeón de la Luz ): más daño con hechizos y más maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fuerza y poder con hechizos: buenos los dos; el poder con hechizos sube Consagración, sellos y Sentencia. A veces vale llevar cuero o tela con",
+        "rich": "Fuerza y poder con hechizos: buenos los dos; el poder con hechizos sube Consagración, sellos y Sentencia. A veces vale llevar cuero o tela con",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "poder con hechizos.",
+        "rich": "poder con hechizos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe y crítico: muy fuertes pero raros hasta el 60. Desde el 11 nov, el golpe a distancia también importa para Sentencia.",
+        "rich": "Golpe y crítico: muy fuertes pero raros hasta el 60. Desde el 11 nov, el golpe a distancia también importa para Sentencia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Armas clave",
+        "rich": "Armas clave",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins) ⚠ nombres: Ironforge Greathammer (Salón de los Feudales, misión desde el 9), Rhahk'Zor's Hammer y",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins ) ⚠ nombres: Ironforge Greathammer ( Salón de los Feudales, misión desde el 9), Rhahk &#x27; Zor &#x27; s Hammer y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Smite's Mighty Hammer (Las Minas de la Muerte), Verigan's Fist (arma de clase, desde el 20) y el Manual Crowd Pummeler (Gnomeregan), que",
+        "rich": "Smite &#x27; s Mighty Hammer ( Las Minas de la Muerte ), Verigan &#x27; s Fist ( arma de clase, desde el 20) y el Manual Crowd Pummeler ( Gnomeregan ), que",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "puede durarte hasta el 60 con Sello de rectitud.",
+        "rich": "puede durarte hasta el 60 con Sello de rectitud.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herrería: Crusader's Silvered Chain Helm ⚠ al 20 (ligado al recoger, tienes que fabricarlo tú).",
+        "rich": "Herrería: Crusader &#x27; s Silvered Chain Helm ⚠ al 20 ( ligado al recoger, tienes que fabricarlo tú ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Ahorro de oro: qué entrenar y qué no",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "¿Comprar cada rango?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de rectitud, Golpe Sagrado, Consagración, Exorcismo, Martillo de cólera, Bendición del poderío / de los Reyes",
+            "Sí, siempre. Es tu daño. (Sello de orden se mejora con los rangos del talento ⚠.)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Luz Sagrada, Destello de Luz, Aura de devoción, Aura de castigo",
+            "Rangos pares: te curas entre peleas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Martillo de justicia, Protección divina, Escudo divino, Imposición de manos, Sello del Cruzado",
+            "Rango 1 basta (Imposición: subir desde el 50)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6dec0cb9f4fe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f717a3d15a87.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de justicia, Sello de luz, Sello de sabiduría, Sello de furia y Furia justa (si no tanqueas), Cólera sagrada, Ahuyentar a no-muerto 2+, Intervención divina, Bendición de Sacrificio, auras de resistencia 2+",
+            "No. Ahorras ese oro para tu arma y tus placas. <span class=\"badge-src n\">Propuesta</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Profesiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Minería + Herrería: tus armas, malla y luego placas. Comunidad",
+        "rich": "Minería + Herrería: tus armas, malla y luego placas. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herboristería + Alquimia: pociones para subir y buen oro.",
+        "rich": "Herboristería + Alquimia: pociones para subir y buen oro.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ingeniería: granadas para JcJ (tu punto débil es no tener frenados) y cargar el Manual Crowd Pummeler ⚠.",
+        "rich": "Ingeniería: granadas para JcJ ( tu punto débil es no tener frenados ) y cargar el Manual Crowd Pummeler ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desuello: con Consagración matas varias bestias a la vez.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3079f058a733.jpeg\" alt=\"\" loading=\"lazy\"> Desuello: con Consagración matas varias bestias a la vez.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cocina (comer da +5 % de experiencia según la comunidad ⚠) y Primeros auxilios (vendas sin gastar maná). Cada zona de inicio tiene una",
+        "rich": "Cocina ( comer da +5 % de experiencia según la comunidad ⚠ ) y Primeros auxilios ( vendas sin gastar maná ). Cada zona de inicio tiene una",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "misión nueva que da \"Mining for Dummies\" ⚠ para aprender Minería sin ir a la capital. Comunidad (Mobalytics)",
+        "rich": "misión nueva que da &quot; Mining for Dummies &quot; ⚠ para aprender Minería sin ir a la capital. <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "rich": "Talentos de Legado recomendados <span class=\"badge-src c\">Comunidad</span>: &quot; Thrill of Adventure &quot; ⚠ ( nombre en inglés ): al 5/5, cada muerte de un enemigo no trivial fuera de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en",
+        "rich": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. &quot; Talented &quot; ⚠ da 5 puntos de talento extra pronto ( en",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "rich": "personajes secundarios ). Cada profesión de fabricación da puntos de Legado al subirla ( por ejemplo, Herrería a 150 y Alquimia a 225)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Ruta de zonas (Alianza)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonas de misiones (Alianza)"
+        ],
+        "rows": [
+          [
+            "#showtool /cast Arr /cast Sen",
+            "ltip repentimiento ntencia"
+          ],
+          [
+            "#showtool /startatt /cast Gol",
+            "ltip Golpe Sagrado tack lpe Sagrado"
+          ],
+          [
+            "#showtool /cast Mar /cast Sen",
+            "ltip Martillo de justicia rtillo de justicia ntencia"
+          ],
+          [
+            "#showtool /cast [@p",
+            "ltip Bendición de Protección player] Bendición de Protección"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "13. Por qué el Paladín Humano Retribución",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Es el Paladín más jugado de la Alianza y la segunda combinación de raza y clase de todo Forever (5.4 % a 5.6 %, 12 nov). Comunidad",
+        "rich": "Es el Paladín más jugado de la Alianza y la segunda combinación de raza y clase de todo Forever (5.4 % a 5.6 %, 12 nov ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Crueldad sin espada: +1 % de crítico con tu arma de dos manos, más Venganza activa.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Crueldad sin espada: +1 % de crítico con tu arma de dos manos, más Venganza activa.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El espíritu humano: menos tiempo bebiendo entre peleas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d38cfc3d2204.jpeg\" alt=\"\" loading=\"lazy\"> El espíritu humano: menos tiempo bebiendo entre peleas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Misma build y rotación que el No-Muerto: solo cambian los raciales y la ruta.",
+        "rich": "Misma build y rotación que el No - Muerto: solo cambian los raciales y la ruta.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Tiempo de tu sello, Venganza, copias de Cólera desellada y reutilización de Sentencia."
+          ],
+          [
+            "OmniCC",
+            "Cuentas atrás de Sentencia, Golpe Sagrado, Arrepentimiento y Martillo de justicia."
+          ],
+          [
+            "Questie · Leatrix Plus · GatherMate2 · Auctionator · Baganator · Postal",
+            "Misiones; botín rápido; vetas y hierbas; precios; inventario; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "15. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Sentencia",
+            "Juicio",
+            "Judgement"
+          ],
+          [
+            "Sello de orden",
+            "Sello de mando",
+            "Seal of Command"
+          ],
+          [
+            "Sello de rectitud",
+            "Sello de rectitud",
+            "Seal of Righteousness"
+          ],
+          [
+            "Golpe Sagrado",
+            "Golpe sagrado",
+            "Holy Strike"
+          ],
+          [
+            "Enjuiciador Sagrado",
+            "—",
+            "Sacred Arbiter"
+          ],
+          [
+            "Cólera desellada",
+            "Ira sin sello",
+            "Unsealed Wrath"
+          ],
+          [
+            "Campeón de la Luz",
+            "—",
+            "Champion of the Light"
+          ],
+          [
+            "Oración",
+            "Bendición (talento)",
+            "Benediction"
+          ],
+          [
+            "Desvío",
+            "Desviación",
+            "Deflection"
+          ],
+          [
+            "Búsqueda de justicia",
+            "—",
+            "Pursuit of Justice"
+          ],
+          [
+            "Sentencia santificada",
+            "Juicio santificado",
+            "Sanctified Judgement"
+          ],
+          [
+            "Aura de castigo",
+            "Aura de retribución",
+            "Retribution Aura"
+          ],
+          [
+            "Reprensión (árbol)",
+            "Retribución",
+            "Retribution"
+          ],
+          [
+            "Crueldad · El espíritu humano · Voluntad de supervivencia",
+            "—",
+            "Ruthless · The Human Spirit · Will to Survive"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y niveles de cada rango ), árbol de talentos y datos del simulador wowsims / forever, y guías de la",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "comunidad (Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern). Revisión: 15 nov 2026.",
+        "rich": "comunidad ( Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern ). Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

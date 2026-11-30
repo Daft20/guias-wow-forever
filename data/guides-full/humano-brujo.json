@@ -1,0 +1,1298 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Aflicción (Alianza, 1–60)",
+        "rich": "Aflicción ( Alianza, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Actualizada con los hotfixes del 10 y 11 de noviembre de 2026: Arruinar rehecho, Succión de alma solo con tus 3 hechizos de daño periódico,",
+        "rich": "Actualizada con los hotfixes del 10 y 11 de noviembre de 2026: Arruinar rehecho, Succión de alma solo con tus 3 hechizos de daño periódico,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "demonios con más vida y la nueva rotación.",
+        "rich": "demonios con más vida y la nueva rotación.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre (build 1.60.1.70862). Esta revisión: 16 de",
+        "rich": "El servidor abrió el 4 de noviembre ( build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre ( build 1.60.1.70862). Esta revisión: 16 de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "noviembre de 2026.",
+        "rich": "noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span> recomendación de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "DaftPlay · ⚠ por confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); al final hay una tabla con los",
+        "rich": "DaftPlay · ⚠ por confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español ( Wowhead ); al final hay una tabla con los",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "nombres que puedes ver distintos.",
+        "rich": "nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de esta versión (hotfixes del 6, 9, 10 y 11 de noviembre)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\"> Arruinar rehecho: hace un 30 % menos de daño y ya no aumenta el daño de tus efectos periódicos. A cambio, mientras lo canalizas (6 s), tu <img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"> Succionar vida, <img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"> Corrupción y <img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Terror de agonía sobre ese objetivo hacen su daño periódico un 100 % más rápido.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Primero los 3 hechizos de daño periódico, después Arruinar. Sin ellos, Arruinar es solo un canalizado un 30 % más débil."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+            "Arruinar acelera los ticks, no acorta la duración: Terror de agonía sigue durando 24 s, pero mientras canalizas pega el doble de veces. El tiempo que adelantas se conserva aunque cortes el canal.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Puedes interrumpir Arruinar para moverte o curarte sin perder lo ganado. Ya no hace falta &quot;esperar al tick&quot;."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\"> Succión de alma ahora solo cuenta Corrupción, Succionar vida y Terror de agonía: 4/8/12 % por cada uno sobre el objetivo, hasta 36 %, para Drenar vida, Drenar alma y Arruinar. Antes contaba cualquier hechizo de Aflicción.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Las maldiciones ya no suman. Para el 36 % necesitas los 3 hechizos puestos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4346854e873d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b80552e9a899.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/52f8c452bb53.png\" alt=\"\" loading=\"lazy\">",
+            "Demonios: Diablillo, Abisario, Íncubo y Súcubo ganan ~15 % de vida base. El Diablillo pega más con los rangos 1 a 4 de Descarga de Fuego. Antes (6 nov) el Abisario ya había ganado ~40 de vida en todos los niveles.",
+            "<span class=\"badge-src b\">Blizzard 6 y 10 nov</span>",
+            "El Abisario vuelve a tanquear bien en las cuevas; el Diablillo rinde más del 1 al 10."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec8439fcb75e.png\" alt=\"\" loading=\"lazy\">",
+            "Completar la misión del Corcel vil ahora da la habilidad de montar. Si la hiciste antes, invócalo una vez y aprendes equitación de aprendiz.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Puedes usar otras monturas tras la misión."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d528cff7f031.png\" alt=\"\" loading=\"lazy\">",
+            "Incinerar ya no está disponible fuera de Destrucción. Terror de caos (Destrucción) ahora sí activa el tiempo global.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "No afecta a esta build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8d3545fdb959.png\" alt=\"\" loading=\"lazy\">",
+            "Ordenar (racial del Orco, no del Humano): se corrigió que algunas habilidades de mascota de brujo se beneficiaran de más.",
+            "<span class=\"badge-src b\">Blizzard 6 nov</span>",
+            "No te afecta como Humano."
+          ],
+          [
+            "",
+            "Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: ahora dan oro.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Entrega tus misiones al momento; subir por mazmorras rinde más."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Análisis: cómo se juega Aflicción ahora. Blizzard explicó el porqué: antes, canalizar Arruinar sin parar rendía más que mantener tus hechizos de",
+        "rich": "Análisis: cómo se juega Aflicción ahora. <span class=\"badge-src b\">Blizzard</span> explicó el porqué: antes, canalizar Arruinar sin parar rendía más que mantener tus hechizos de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "daño periódico, y el aumento por porcentaje se perdía si cortabas el canal justo antes de un tick. El objetivo declarado era que valga la pena",
+        "rich": "daño periódico, y el aumento por porcentaje se perdía si cortabas el canal justo antes de un tick. El objetivo declarado era que valga la pena",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "poner Corrupción, Succionar vida y Terror de agonía sin cambiar el daño total de Aflicción. Blizzard Las notas del 10 de nov no dicen si ese",
+        "rich": "poner Corrupción, Succionar vida y Terror de agonía sin cambiar el daño total de Aflicción. <span class=\"badge-src b\">Blizzard</span> Las notas del 10 de nov no dicen si ese",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "daño total se mantuvo, así que esta guía no da números de DPS. Lo que sí cambia seguro:",
+        "rich": "daño total se mantuvo, así que esta guía no da números de DPS. Lo que sí cambia seguro:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Los 3 hechizos de daño periódico vuelven a ser obligatorios: hacen su propio daño, suben Succión de alma al 36 % y Arruinar los acelera.",
+        "rich": "Los 3 hechizos de daño periódico vuelven a ser obligatorios: hacen su propio daño, suben Succión de alma al 36 % y Arruinar los acelera.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arruinar ya no te cura: úsalo con vida y maná altos; si necesitas vida,",
+        "rich": "Arruinar ya no te cura: úsalo con vida y maná altos; si necesitas vida, <img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drenar vida (también recibe el 36 %).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\"> Drenar vida ( también recibe el 36 %).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Pandemia gana valor: duplica el bonus de crítico de tus hechizos de daño periódico, y con Arruinar esos ticks salen el doble de veces.",
+        "rich": "Pandemia gana valor: duplica el bonus de crítico de tus hechizos de daño periódico, y con Arruinar esos ticks salen el doble de veces.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Varios enemigos: Arruinar solo acelera los hechizos del objetivo que canalizas.",
+        "rich": "Varios enemigos: Arruinar solo acelera los hechizos del objetivo que canalizas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"> Succionar vida rango 1 ya no se puede lanzar mientras estás silenciado.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Ponlo antes de que te silencien; con silencio ya no entra."
+          ],
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ],
+          [
+            "",
+            "Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Hoja de ruta del nivel 1 al 60",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nivel 1–4 (Abadía de Villanorte, Bosque de Elwynn): empiezas con",
+        "rich": "Nivel 1–4 ( Abadía de Villanorte, Bosque de Elwynn ): empiezas con <img class=\"inline-ic\" src=\"assets/pdf-icons/cfae26dede25.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de las Sombras e",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cfae26dede25.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de las Sombras e <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Inmolar y con el Diablillo de serie (",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\"> Inmolar y con el Diablillo de serie ( <img class=\"inline-ic\" src=\"assets/pdf-icons/b80552e9a899.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Invocar a diablillo). Desde el 10 nov su Descarga de Fuego pega más en los rangos 1-4. Tu instructor de Brujo está en la abadía ⚠.",
+        "rich": "Invocar a diablillo ). Desde el 10 nov su Descarga de Fuego pega más en los rangos 1-4. Tu instructor de Brujo está en la abadía ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 4–10: al 4 entrena",
+        "rich": "Nivel 4–10: al 4 entrena <img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Corrupción y al 8",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"> Corrupción y al 8 <img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terror de agonía. Al 6,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Terror de agonía. Al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Transfusión de vida. Al 10, la misión del Abisario te lleva a",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\"> Transfusión de vida. Al 10, la misión del Abisario te lleva a",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ventormenta (barrio de los Magos) ⚠; Questie te marca cada paso.",
+        "rich": "Ventormenta ( barrio de los Magos ) ⚠; Questie te marca cada paso.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drenar alma rango 1 al final del combate para Cosecha de almas. Corrupción instantánea al 14.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\"> Drenar alma rango 1 al final del combate para Cosecha de almas. Corrupción instantánea al 14.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 10–20:",
+        "rich": "Nivel 10–20: <img class=\"inline-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 20–40: Súcubo en exteriores, Abisario en cuevas. Al 30,",
+        "rich": "Nivel 20–40: Súcubo en exteriores, Abisario en cuevas. Al 30, <img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Succionar vida: ya tienes los 3 hechizos que cuenta Succión de alma. Al 40,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"> Succionar vida: ya tienes los 3 hechizos que cuenta Succión de alma. Al 40,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arruinar y la misión del Corcel vil (ahora da equitación).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\"> Arruinar y la misión del Corcel vil ( ahora da equitación ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 40–60: 3 hechizos de daño periódico → Arruinar o Drenar vida según tu vida y maná.",
+        "rich": "Nivel 40–60: 3 hechizos de daño periódico → Arruinar o Drenar vida según tu vida y maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Brujo en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blizzard : las antiguas Maldición de agonía y de Apocalipsis ahora son",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: las antiguas Maldición de agonía y de Apocalipsis ahora son <img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terror de agonía y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Terror de agonía y <img class=\"inline-ic\" src=\"assets/pdf-icons/a8216db9b73a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terror de fatalidad. Puedes",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a8216db9b73a.jpeg\" alt=\"\" loading=\"lazy\"> Terror de fatalidad. Puedes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terrores (Banes)",
+        "rich": "Terrores ( Banes )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "tener 1 Terror + 1 Maldición en el mismo objetivo. Maldición de las Sombras se eliminó y Maldición de los Elementos ahora aumenta el daño de",
+        "rich": "tener 1 Terror + 1 Maldición en el mismo objetivo. Maldición de las Sombras se eliminó y Maldición de los Elementos ahora aumenta el daño de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "todas las escuelas.",
+        "rich": "todas las escuelas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arruinar (Wrack, talento final de Aflicción, nivel 40): canalizado de 6 s, daño de Sombras cada segundo. Desde el 10 nov: −30 % de daño y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\"> Arruinar ( Wrack, talento final de Aflicción, nivel 40): canalizado de 6 s, daño de Sombras cada segundo. Desde el 10 nov: −30 % de daño y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "acelera al 100 % tus Corrupción, Succionar vida y Terror de agonía mientras lo canalizas. Requiere Succionar vida. Blizzard",
+        "rich": "acelera al 100 % tus Corrupción, Succionar vida y Terror de agonía mientras lo canalizas. Requiere Succionar vida. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Pandemia: +100 % al bonus de daño crítico de Corrupción, Terror de agonía, Terror de fatalidad, Drenar alma, Drenar vida, Succionar vida y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2aecd72800b0.jpeg\" alt=\"\" loading=\"lazy\"> Pandemia: +100 % al bonus de daño crítico de Corrupción, Terror de agonía, Terror de fatalidad, Drenar alma, Drenar vida, Succionar vida y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arruinar (con 3/3). Comunidad (base de datos del servidor).",
+        "rich": "Arruinar ( con 3/3). <span class=\"badge-src c\">Comunidad</span> ( base de datos del servidor ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Transfusión de vida escala con tu Espíritu según su descripción.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\"> Transfusión de vida escala con tu Espíritu según su descripción.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drenar alma: probabilidad de Fragmento de alma en cada tick, que sube con cada tick sin fragmento (reducida el 2 nov para ticks que no",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\"> Drenar alma: probabilidad de Fragmento de alma en cada tick, que sube con cada tick sin fragmento ( reducida el 2 nov para ticks que no",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "matan). Blizzard",
+        "rich": "matan ). <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mascotas: ganan 2 de salud por punto de tu Aguante (antes 7,5). Tras el 6 y el 10 nov tienen más vida base (ver arriba). Blizzard",
+        "rich": "Mascotas: ganan 2 de salud por punto de tu Aguante ( antes 7,5). Tras el 6 y el 10 nov tienen más vida base ( ver arriba ). <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases; al Brujo se le restó el costo de los Grimorios. Comunidad",
+        "rich": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases; al Brujo se le restó el costo de los Grimorios. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Avisos del cliente: los hechizos nuevos no se colocan solos en la barra (ábrelos con P); las bolsas no se equipan solas.",
+        "rich": "Avisos del cliente: los hechizos nuevos no se colocan solos en la barra ( ábrelos con P ); las bolsas no se equipan solas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Tus poderes raciales de Humano",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/97f02e0e0d10.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Crueldad (Ruthless)",
+            "Pasiva",
+            "+1 % de probabilidad de crítico con todos los hechizos y ataques, también con tus hechizos de daño periódico. Ya no pide espada. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e770ed2bd34c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El espíritu humano",
+            "Pasiva",
+            "+10 % de Espíritu. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a69771f028a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Voluntad de supervivencia",
+            "Activa · 3 min",
+            "Quita al instante todos los aturdimientos. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/120d27693818.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Percepción",
+            "Activa · 20 s · 3 min",
+            "Detectas mucho mejor a los enemigos en sigilo."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "¿Humano o Gnomo? Las dos razas de Brujo de la Alianza",
+        "rich": "¿ Humano o Gnomo? Las dos razas de Brujo de la Alianza",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Raza",
+          "Raciales útiles para Brujo",
+          "Qué te aporta"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/97f02e0e0d10.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e770ed2bd34c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Humano (recomendado)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/97f02e0e0d10.jpeg\" alt=\"\" loading=\"lazy\"> Crueldad (+1 % de crítico, también en tus hechizos de daño periódico) y <img class=\"inline-ic\" src=\"assets/pdf-icons/e770ed2bd34c.jpeg\" alt=\"\" loading=\"lazy\"> El espíritu humano (+10 % de Espíritu).",
+            "Con <img class=\"inline-ic\" src=\"assets/pdf-icons/2aecd72800b0.jpeg\" alt=\"\" loading=\"lazy\"> Pandemia los críticos de daño periódico valen el doble, y el Espíritu hace más fuerte <img class=\"inline-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\"> Transfusión de vida. La comunidad lo da como el mejor Brujo de la Alianza."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/eb9b3dc68cd6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/48011ca81b23.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gnomo",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/eb9b3dc68cd6.jpeg\" alt=\"\" loading=\"lazy\"> ¡Eureka! (versión del Brujo: −10 % de maná y +10 % de daño 8 s solo en hechizos no periódicos), <img class=\"inline-ic\" src=\"assets/pdf-icons/48011ca81b23.jpeg\" alt=\"\" loading=\"lazy\"> Mente expansiva (+5 % de maná) y <img class=\"inline-ic\" src=\"assets/pdf-icons/2e899860c50b.jpeg\" alt=\"\" loading=\"lazy\"> Artista del escape.",
+            "Buena opción, pero ¡Eureka! no mejora Corrupción, Terror de agonía ni Succionar vida: rinde menos en Aflicción."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Ordenar (+5 % a los demonios) es solo del Orco. Comunidad",
+        "rich": "Ordenar (+5 % a los demonios ) es solo del Orco. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de poderes (niveles de compra)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo / talento",
+          "Niveles de rango",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Inmolar",
+            "1, 10, 20 (hasta rango 3)",
+            "Útil al principio. No cuenta para Succión de alma ni lo acelera Arruinar: déjalo hacia el 24- 30."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\">",
+            "Corrupción",
+            "4, 14, 24, 34, 44, 54",
+            "Instantánea con Corrupción mejorada 5/5. Uno de tus 3 hechizos clave."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+            "Terror de agonía",
+            "8, 18, 28, 38, 48, 58",
+            "Terror, no maldición: puedes poner otra maldición a la vez. 24 s de daño creciente; con Arruinar pega el doble de veces."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+            "Succionar vida (talento)",
+            "Nivel 30",
+            "Te cura y es el tercer hechizo que cuenta Succión de alma. Requisito de Arruinar."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\">",
+            "Arruinar (talento final)",
+            "Nivel 40",
+            "Canalizado 6 s: daño de Sombras y tus 3 hechizos de daño periódico al doble de velocidad. No cura."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drenar vida",
+            "14, 22, 30, 38, 46, 54",
+            "Tu sustento. Con Drenajes mejorados (+20 %) y Succión de alma (+36 % con los 3 hechizos) se vuelve muy fuerte. Salto grande en el rango 4 (nv. 38)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Transfusión de vida",
+            "Desde el 6, cada 10 niveles",
+            "Salud a maná. Con Energías demoníacas también da maná a tu demonio."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drenar alma",
+            "Nivel 10 (rango 1)",
+            "Fragmentos de alma y, con Cosecha de almas, +100 % de regeneración de maná 10 s al matar."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotación del nivel 10 al 60 (actualizada al 10 de noviembre)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nivel 10 a 29: Abisario + hechizos de daño periódico + varita",
+        "rich": "Nivel 10 a 29: Abisario + hechizos de daño periódico + varita",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Envía al Abisario (macro 1): toma la amenaza con",
+        "rich": "1. Envía al Abisario ( macro 1): toma la amenaza con <img class=\"inline-ic\" src=\"assets/pdf-icons/d61600aeb034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tormento. Con +15 % de vida aguanta mejor que la semana pasada.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d61600aeb034.jpeg\" alt=\"\" loading=\"lazy\"> Tormento. Con +15 % de vida aguanta mejor que la semana pasada.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Inmolar (solo hasta el 24-30) →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\"> Inmolar ( solo hasta el 24-30) → <img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Corrupción →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"> Corrupción → <img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terror de agonía.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Terror de agonía.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Remata con la varita y",
+        "rich": "3. Remata con la varita y <img class=\"inline-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drenar alma rango 1 al final para activar Cosecha de almas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\"> Drenar alma rango 1 al final para activar Cosecha de almas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 20+: Súcubo o Abisario",
+        "rich": "Nivel 20+: Súcubo o Abisario",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Súcubo (mundo abierto): más daño con",
+        "rich": "Súcubo ( mundo abierto ): más daño con <img class=\"inline-ic\" src=\"assets/pdf-icons/6e4bf65f947c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Látigo doloroso.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6e4bf65f947c.jpeg\" alt=\"\" loading=\"lazy\"> Látigo doloroso.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Abisario (cuevas y élites): más vida desde el 6 y el 10 nov; escudo de emergencia con",
+        "rich": "Abisario ( cuevas y élites ): más vida desde el 6 y el 10 nov; escudo de emergencia con <img class=\"inline-ic\" src=\"assets/pdf-icons/424cac10dfa0.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sacrificio.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/424cac10dfa0.jpeg\" alt=\"\" loading=\"lazy\"> Sacrificio.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Energías demoníacas (2/2): tu daño con hechizos cura al demonio un 15 %. Con el +15 % de vida base, el demonio muere mucho menos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/532ab54900b6.jpeg\" alt=\"\" loading=\"lazy\"> Energías demoníacas (2/2): tu daño con hechizos cura al demonio un 15 %. Con el +15 % de vida base, el demonio muere mucho menos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 30 a 39: tres hechizos + Drenar vida",
+        "rich": "Nivel 30 a 39: tres hechizos + Drenar vida",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Succionar vida (ya no hace falta Inmolar).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"> Succionar vida ( ya no hace falta Inmolar ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Corrupción →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"> Corrupción → <img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Terror de agonía →",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"> Terror de agonía → <img class=\"inline-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Canaliza",
+        "rich": "2. Canaliza <img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drenar vida con Succión de alma al 36 %.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\"> Drenar vida con Succión de alma al 36 %.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 40 a 60: tres hechizos + Arruinar o Drenar vida",
+        "rich": "Nivel 40 a 60: tres hechizos + Arruinar o Drenar vida",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Pon los 3: Corrupción, Terror de agonía y Succionar vida (macro 2 en un solo botón).",
+        "rich": "1. Pon los 3: Corrupción, Terror de agonía y Succionar vida ( macro 2 en un solo botón ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Vida y maná altos: canaliza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Arruinar sobre ese objetivo. Los 3 hechizos pegan el doble de rápido durante 6 s.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\"> Arruinar sobre ese objetivo. Los 3 hechizos pegan el doble de rápido durante 6 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Vida baja: canaliza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Drenar vida en vez de Arruinar (Arruinar no cura).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\"> Drenar vida en vez de Arruinar ( Arruinar no cura ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad : pon tus hechizos en el primero y usa",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: pon tus hechizos en el primero y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/ee5e72570586.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Miedo; pelea el segundo con tu demonio. Usa Arruinar sobre el enemigo de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ee5e72570586.jpeg\" alt=\"\" loading=\"lazy\"> Miedo; pelea el segundo con tu demonio. Usa Arruinar sobre el enemigo de",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Dos enemigos",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "tu demonio, porque solo acelera los hechizos de su objetivo. Evita golpes directos grandes sobre el enemigo con Miedo.",
+        "rich": "tu demonio, porque solo acelera los hechizos de su objetivo. Evita golpes directos grandes sobre el enemigo con Miedo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Varitas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Varita",
+          "DPS (guía original)",
+          "Cómo conseguirla"
+        ],
+        "rows": [
+          [
+            "5 / 13",
+            "Varita mágica menor / superior",
+            "11,3 / 17,5",
+            "Encantamiento (habilidad 10 y 70) o Casa de Subastas."
+          ],
+          [
+            "15",
+            "Varita brillante ⚠",
+            "18,9",
+            "Encantamiento (habilidad 95)."
+          ],
+          [
+            "18",
+            "Cetro de lápida",
+            "29,0",
+            "Misión de las Cavernas de Brazanegra."
+          ],
+          [
+            "43 / 49 / 55",
+            "Varitas de Encantamiento de nivel alto ⚠",
+            "hasta 53,3",
+            "En Forever las varitas ya no ganan daño de tu poder con hechizos."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Sparklance Wand (nombre en español ⚠): desde el 10 nov hace daño Arcano en vez de Naturaleza Blizzard .",
+        "rich": "Sparklance Wand ( nombre en español ⚠ ): desde el 10 nov hace daño Arcano en vez de Naturaleza <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Ahorro de oro: qué comprar y qué no",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Pasa por el instructor en los niveles clave (4, 6, 8, 10, 14, 18, 20, 24, 28, 30, 34, 38, 40, 44, 48, 50, 54, 58 y 60).",
+        "rich": "Pasa por el instructor en los niveles clave (4, 6, 8, 10, 14, 18, 20, 24, 28, 30, 34, 38, 40, 44, 48, 50, 54, 58 y 60).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo",
+          "Hasta qué rango",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5da5d96fd4df.png\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2f189b162ee0.png\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b183625cbf0d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corrupción, Terror de agonía, Succionar vida, Drenar vida",
+            "Todos los rangos",
+            "Desde el 10 nov son el centro de tu daño."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2133e1bb947f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9ad72e02bdfc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Transfusión de vida, Armadura demoníaca",
+            "Todos los rangos",
+            "Tu maná y tu armadura."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec8439fcb75e.png\" alt=\"\" loading=\"lazy\">",
+            "Corcel vil",
+            "Nivel 40",
+            "Desde el 9 nov también te da la habilidad de montar. Costo exacto ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dcf4e3ff0b7c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Inmolar",
+            "Hasta rango 3 (1, 10, 20)",
+            "No cuenta para Succión de alma: desde el 24-30 ya no lo usas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f52e30676ec5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drenar alma",
+            "Solo rango 1 ⚠",
+            "Barato y activa Cosecha de almas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ee5e72570586.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8d1a45ca0274.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/94c139dedd5c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Miedo, Cauce de salud, Maldición de debilidad",
+            "Solo rango 1",
+            "Basta para controlar. Las maldiciones ya no suben Succión de alma."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cfae26dede25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de las Sombras",
+            "Rango 1 hasta el 26; desde el 28 con Ocaso",
+            "Del 3 al 26 gasta demasiado maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4468cda4bb64.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d61600aeb034.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/424cac10dfa0.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6e4bf65f947c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Grimorios",
+            "Solo: Pacto de sangre R1, Tormento y Sacrificio R1, Látigo doloroso",
+            "Evita Escudo de Fuego, Cambio de fase, Consumir sombras e Invisibilidad inferior."
+          ],
+          [
+            "",
+            "No compres: Dolor abrasador, Fuego de alma, Lluvia de Fuego, Llamas infernales, Drenar maná, maldiciones superiores, Ojo de Kilrogg, Subyugar demonio, Piedra de fuego y Piedra de hechizo",
+            "Ninguno mientras subes",
+            "Ahorras todo ese oro."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : las misiones de nivel 48 o más dan oro (salvo las que ya dan objetos valiosos, repetibles y triviales); las",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: las misiones de nivel 48 o más dan oro ( salvo las que ya dan objetos valiosos, repetibles y triviales ); las",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "monturas raciales de vendedor se ligan al recogerlas; el depósito mínimo de la subasta baja a 1 cobre; el Elixir arcano menor se vende al",
+        "rich": "monturas raciales de vendedor se ligan al recogerlas; el depósito mínimo de la subasta baja a 1 cobre; el Elixir arcano menor se vende al",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "vendedor por solo 5 cobres.",
+        "rich": "vendedor por solo 5 cobres.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (38 Aflicción / 13 Demonología)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor. La build no cambia de puntos tras el 10 nov, pero ahora cada pieza tiene otro motivo.",
+        "rich": "Orden validado contra el árbol del servidor. La build no cambia de puntos tras el 10 nov, pero ahora cada pieza tiene otro motivo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/14e6f9c41bd0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corrupción mejorada 5/5",
+            "Corrupción instantánea y +10 % de daño."
+          ],
+          [
+            "15–16",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa0fa94c2804.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cosecha de almas 2/2",
+            "Matar con Drenar alma: +100 % de regeneración de maná 10 s."
+          ],
+          [
+            "17–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9294aa1ab904.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drenajes mejorados 3/3",
+            "+20 % a Drenar vida, Drenar alma y Drenar maná."
+          ],
+          [
+            "20–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1ac21cc37a23.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concentración vil 3/3",
+            "70 % de no perder tiempo de lanzamiento en Drenados y Arruinar al recibir daño."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3e3bde2359ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Alcance macabro 2/2",
+            "+20 % de alcance de Aflicción."
+          ],
+          [
+            "25–26",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/766e2e912b7f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ocaso 2/2",
+            "Corrupción, Drenados y Arruinar pueden darte Descarga de las Sombras instantánea."
+          ],
+          [
+            "27–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aecd72800b0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pandemia 3/3",
+            "+100 % al bonus de crítico de tus hechizos de daño periódico. Vale más desde el 10 nov."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/939f1eddce15.png\" alt=\"\" loading=\"lazy\">",
+            "Succionar vida 1/1",
+            "El tercer hechizo que cuenta Succión de alma."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/08f8e4e3c4dc.png\" alt=\"\" loading=\"lazy\">",
+            "Succión de alma 3/3",
+            "+12 % por cada uno de tus 3 hechizos sobre el objetivo, hasta +36 %."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/41d4fb55ef1a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Transfusión de vida mejorada 1/2",
+            "Completa los puntos de la fila."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a200ed158fb7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de las Sombras 5/5",
+            "+10 % de daño de Sombras."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c77230fa659.png\" alt=\"\" loading=\"lazy\">",
+            "Arruinar 1/1",
+            "Ver el análisis de arriba."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/485fb3af7b6f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Poder profano 5/5 (Demonología)",
+            "+10 % de daño de tus demonios."
+          ],
+          [
+            "46–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/532ab54900b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Energías demoníacas 2/2",
+            "Cura a tu demonio con tu daño y le da maná de Transfusión."
+          ],
+          [
+            "48–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/535aba965a8c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Malevolencia 5/5 (Aflicción)",
+            "+5 % de crítico con Sombras; con Pandemia, más ticks críticos fuertes."
+          ],
+          [
+            "/cast [ /petatt",
+            "pet] Tormento; [nopet] Inv tack [pet]",
+            "ocar a abisario",
+            ""
+          ],
+          [
+            "#showto /petatt /castse",
+            "ooltip tack equence reset=target Corrup",
+            "ción, Terror de agonía, Succionar vida, Arrui",
+            "inar"
+          ],
+          [
+            "#showto /cast!",
+            "ooltip Disparar Disparar",
+            "",
+            ""
+          ],
+          [
+            "#showto /cast V /cast M",
+            "ooltip Miedo Voluntad de supervivencia Miedo",
+            "",
+            ""
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Voluntad de supervivencia no debería usar el tiempo global; si en tu cliente lo usa, sepáralo en dos pulsaciones ⚠.",
+        "rich": "Voluntad de supervivencia no debería usar el tiempo global; si en tu cliente lo usa, sepáralo en dos pulsaciones ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Súcubo todo en uno",
+        "rich": "Macro 5 — Súcubo todo en uno",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso",
+        "rich": "/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Seducción con el ratón encima",
+        "rich": "Macro 6 — Seducción con el ratón encima",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Seducción",
+        "rich": "#showtooltip Seducción",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow [pet:Súcubo]",
+        "rich": "/petfollow [pet:Súcubo]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [pet:Súcubo,@mouseover,harm,nodead][pet:Súcubo] Seducción",
+        "rich": "/cast [pet:Súcubo,@mouseover,harm,nodead][pet:Súcubo] Seducción",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al Brujo"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates",
+            "Temporizadores de Corrupción, Terror de agonía y Succionar vida sobre cada enemigo."
+          ],
+          [
+            "WeakAuras",
+            "Aviso de &quot;faltan hechizos&quot; antes de Arruinar; Trance de las Sombras (Ocaso); Armadura demoníaca."
+          ],
+          [
+            "OmniCC",
+            "Cuenta atrás sobre tus iconos y los de tu demonio."
+          ],
+          [
+            "Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Botín rápido; misiones; hierbas; precios; inventario y fragmentos de alma; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Arruinar",
+            "Wrack (en guías anteriores: &quot;Tormento&quot;, que es otro hechizo del Abisario)",
+            "Wrack"
+          ],
+          [
+            "Terror de agonía · Terror de fatalidad",
+            "Condena / Maldición de agonía · Condena de Apocalipsis",
+            "Bane of Agony · Bane of Doom"
+          ],
+          [
+            "Succión de alma",
+            "Soul Siphon (en guías en inglés)",
+            "Soul Siphon"
+          ],
+          [
+            "Drenajes mejorados",
+            "Drenados mejorados",
+            "Improved Drains"
+          ],
+          [
+            "Terror de caos",
+            "Bane of Havoc (en guías en inglés)",
+            "Bane of Havoc"
+          ],
+          [
+            "Invocar a abisario · Invocar a súcubo · Invocar a corcel nefasto",
+            "Invocar abisario · Invocar súcubo · Invocar Corcel vil",
+            "Summon Voidwalker · Summon Succubus · Summon Felsteed"
+          ],
+          [
+            "Látigo doloroso",
+            "Latigazo doloroso",
+            "Lash of Pain"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (2 al 14 nov 2026,",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (2 al 14 nov 2026,",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "incluidas las notas de los desarrolladores sobre Arruinar), base de datos de WoW Forever en Wowhead (nombres, iconos y descripciones) y guías de la comunidad (Warcraft",
+        "rich": "incluidas las notas de los desarrolladores sobre Arruinar ), base de datos de WoW Forever en Wowhead ( nombres, iconos y descripciones ) y guías de la comunidad ( Warcraft",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Tavern, ForeverSpec, Conquest Capped). Revisión: 15 nov 2026. Raciales de Alianza: base de datos de WoW Forever en Wowhead y lista de razas de Conquest Capped (7",
+        "rich": "Tavern, ForeverSpec, Conquest Capped ). Revisión: 15 nov 2026. Raciales de Alianza: base de datos de WoW Forever en Wowhead y lista de razas de Conquest Capped (7",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "nov 2026).",
+        "rich": "nov 2026).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

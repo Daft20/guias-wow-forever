@@ -1,0 +1,1394 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cazador Dominio de Bestias (Alianza, 1–60)",
+        "rich": "Cazador Dominio de Bestias ( Alianza, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Versión de Alianza, actualizada con los hotfixes del 10 y 11 de noviembre de 2026: halcón más fuerte, mascotas al 115 % de vida, Tiro Arcano al 11 %",
+        "rich": "Versión de Alianza, actualizada con los hotfixes del 10 y 11 de noviembre de 2026: halcón más fuerte, mascotas al 115 % de vida, Tiro Arcano al 11 %",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "del maná base y lo que cambia en tu build.",
+        "rich": "del maná base y lo que cambia en tu build.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre (build 1.60.1.70862). Esta revisión: 15 de",
+        "rich": "El servidor abrió el 4 de noviembre ( build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre ( build 1.60.1.70862). Esta revisión: 15 de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "noviembre de 2026.",
+        "rich": "noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cómo leer las marcas: Blizzard confirmado en las notas oficiales · Comunidad dato de bases de datos, simulaciones o guías de la comunidad ·",
+        "rich": "Cómo leer las marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> dato de bases de datos, simulaciones o guías de la comunidad ·",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres siguen la base de datos de WoW Forever en español",
+        "rich": "<span class=\"badge-src n\">Propuesta</span> recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres siguen la base de datos de WoW Forever en español",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(Wowhead); al final tienes una tabla con los nombres que puedes ver distintos en tu cliente.",
+        "rich": "( Wowhead ); al final tienes una tabla con los nombres que puedes ver distintos en tu cliente.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de esta versión (hotfixes del 9, 10 y 11 de noviembre)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El halcón pega un ~80 % más cuerpo a cuerpo y <img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Invocar halcón cuesta el 11 % del maná base en todos los rangos.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "El halcón vuelve a ser tu prioridad desde el nivel 25: mantén 2 halcones activos y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano en los huecos (comparten tiempo de reutilización)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano cuesta el 11 % del maná base en todos los rangos. <span class=\"badge-src b\">Blizzard</span> dice que a nivel 6 y 60 cuesta casi lo mismo que antes y algo menos en los niveles intermedios.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Como todos los rangos cuestan lo mismo, compra todos los rangos: el daño sube y el maná no."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mascotas: de 150 % a 115 % de su vida normal. El 150 % era un error de <span class=\"badge-src b\">Blizzard</span>.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Tu mascota sigue siendo un 15 % más resistente que en Classic, pero ya no aguanta élites sola. Ten <img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Sanar mascota en una tecla cómoda y úsala antes del 40 % de vida."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Consecuencia en el árbol: los puntos de supervivencia de la mascota valen más que antes.",
+            "<span class=\"badge-src n\">Propuesta</span>",
+            "En los niveles 17–19 pon los 3 puntos en <img class=\"inline-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\"> Entrenamiento en aguante (antes los repartíamos con Revivir mascota mejorado)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Salva (Volley) ya no activa efectos de proc y se cancela al moverte. Arreglado el fallo que te hacía atacar enemigos muy lejanos solo por seleccionarlos.",
+            "<span class=\"badge-src b\">Blizzard 9 y 11 nov</span>",
+            "No cambia tu build (Salva sigue en la lista de &quot;no comprar&quot; mientras subes)."
+          ],
+          [
+            "",
+            "Mazmorras: +50 % de experiencia por cada enemigo. Misiones de nivel 48 o más: ahora también dan oro.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Subir por mazmorras rinde más. No guardes misiones para el 60: <span class=\"badge-src b\">Blizzard</span> pagó oro ahora para que las entregues al momento."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Análisis: ¿halcón o Tiro Arcano? Antes del hotfix, la guía de Maxroll recomendaba usar sobre todo",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tiro Arcano porque el halcón pegaba",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano porque el halcón pegaba",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "poco. Con el +80 % de daño cuerpo a cuerpo eso cambia: el simulador de la comunidad wowsims (WoW Forever) ajustó el halcón con registros",
+        "rich": "poco. Con el +80 % de daño cuerpo a cuerpo eso cambia: el simulador de la comunidad wowsims ( WoW Forever ) ajustó el halcón con registros",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de combate tomados después del hotfix y su build de Dominio de Bestias a nivel 60 hace 912,6 DPS con la rotación del halcón frente a 886,4",
+        "rich": "de combate tomados después del hotfix y su build de Dominio de Bestias a nivel 60 hace 912,6 DPS con la rotación del halcón frente a 886,4",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "DPS solo con Tiro Arcano (antes del hotfix el halcón perdía por 34 DPS). Comunidad Es una simulación, no un dato de Blizzard, y mide un",
+        "rich": "DPS solo con Tiro Arcano ( antes del hotfix el halcón perdía por 34 DPS ). <span class=\"badge-src c\">Comunidad</span> Es una simulación, no un dato de <span class=\"badge-src b\">Blizzard</span>, y mide un",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "personaje de nivel 60 con equipo; mientras subes la diferencia es pequeña. Conclusión práctica: 2 halcones arriba siempre que puedas y Tiro",
+        "rich": "personaje de nivel 60 con equipo; mientras subes la diferencia es pequeña. Conclusión práctica: 2 halcones arriba siempre que puedas y Tiro",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arcano cuando ya tengas los 2. Furia desatada y Ferocidad también suben el daño y el crítico de los halcones (lo dice su descripción en la base",
+        "rich": "Arcano cuando ya tengas los 2. Furia desatada y Ferocidad también suben el daño y el crítico de los halcones ( lo dice su descripción en la base",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de datos del servidor).",
+        "rich": "de datos del servidor ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Guía rápida: tu mascota al nivel 10 (Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Del nivel 1 al 9 peleas sin mascota. Al llegar al nivel 10, el instructor de Cazadores de tu zona te da la misión de domar bestias Comunidad :",
+        "rich": "Del nivel 1 al 9 peleas sin mascota. Al llegar al nivel 10, el instructor de Cazadores de tu zona te da la misión de domar bestias <span class=\"badge-src c\">Comunidad</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Elfo de la noche: instructor de Cazadores en Dolanaar (Teldrassil). Doma con la vara de misión 3 bestias de Teldrassil, una por una, y vuelve con",
+        "rich": "1. Elfo de la noche: instructor de Cazadores en Dolanaar ( Teldrassil ). Doma con la vara de misión 3 bestias de Teldrassil, una por una, y vuelve con",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "él cada vez.",
+        "rich": "él cada vez.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Enano o Humano de Dun Morogh: instructor de Cazadores en Kharanos. Domas 3 bestias de Dun Morogh (jabalí, felino y oso de las montañas).",
+        "rich": "2. Enano o Humano de Dun Morogh: instructor de Cazadores en Kharanos. Domas 3 bestias de Dun Morogh ( jabalí, felino y oso de las montañas ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Paso final (no lo olvides): el instructor te envía a la capital (Darnassus para el Elfo de la noche, Forjaz para el Enano). Ahí aprendes",
+        "rich": "3. Paso final ( no lo olvides ): el instructor te envía a la capital ( Darnassus para el Elfo de la noche, Forjaz para el Enano ). Ahí aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alimentar",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\"> Alimentar",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "mascota,",
+        "rich": "mascota, <img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Revivir mascota y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\"> Revivir mascota y <img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Doma de bestias.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\"> Doma de bestias.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Primera mascota: en Teldrassil, un sable de la noche (felino: daño) o un oso (más resistente). Con la mascota al 115 % de vida desde el 10 nov, el",
+        "rich": "4. Primera mascota: en Teldrassil, un sable de la noche ( felino: daño ) o un oso ( más resistente ). Con la mascota al 115 % de vida desde el 10 nov, el",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "oso perdona más errores.",
+        "rich": "oso perdona más errores.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nombres de PNJ, de las bestias y coordenadas ⚠: Questie te las marca en el mapa. Todas las razas de Cazador de la Alianza: Elfo de la noche, Enano, Humano y Skyborne",
+        "rich": "Nombres de PNJ, de las bestias y coordenadas ⚠: Questie te las marca en el mapa. Todas las razas de Cazador de la Alianza: Elfo de la noche, Enano, Humano y Skyborne",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "del Alto Orden.",
+        "rich": "del Alto Orden.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Cazador Bestias en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blizzard . Según la comunidad: 2 de salud por cada punto de tu Aguante, 30 % de tu Armadura,",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>. Según la comunidad: 2 de salud por cada punto de tu Aguante, 30 % de tu Armadura,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "La mascota gana estadísticas según tu equipo",
+        "rich": "La mascota gana estadísticas según tu equipo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "10 % de tu Poder de Ataque y 100 % de tu probabilidad de crítico. Comunidad Ya no recibe mejoras de otros jugadores. Desde el 10 de",
+        "rich": "10 % de tu Poder de Ataque y 100 % de tu probabilidad de crítico. <span class=\"badge-src c\">Comunidad</span> Ya no recibe mejoras de otros jugadores. Desde el 10 de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "noviembre su vida es el 115 % de lo normal (no 150 %).",
+        "rich": "noviembre su vida es el 115 % de lo normal ( no 150 %).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aspecto del halcón activo,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto del halcón activo, <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro automático tiene un 10 % de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Tiro automático tiene un 10 % de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aspectos letales (reemplaza a Aspecto del halcón mejorado): con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspectos letales ( reemplaza a Aspecto del halcón mejorado ): con <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aspecto de la bestia, lo mismo",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto de la bestia, lo mismo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "probabilidad (con 5/5, un 2 % por rango) de darte +30 % de velocidad de ataque a distancia durante 12 s; con",
+        "rich": "probabilidad ( con 5/5, un 2 % por rango ) de darte +30 % de velocidad de ataque a distancia durante 12 s; con <img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "cuerpo a cuerpo. Comunidad (base de datos del servidor; antes los rangos altos no estaban publicados).",
+        "rich": "cuerpo a cuerpo. <span class=\"badge-src c\">Comunidad</span> ( base de datos del servidor; antes los rangos altos no estaban publicados ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Invocar halcón (talento de Dominio de Bestias, requiere nivel 25): daño inmediato y un halcón que ataca a tu objetivo 18 s; máximo 2 a la vez;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Invocar halcón ( talento de Dominio de Bestias, requiere nivel 25): daño inmediato y un halcón que ataca a tu objetivo 18 s; máximo 2 a la vez;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro Arcano; cuesta el 11 % del maná base. Blizzard Daño inicial por rango según la",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano; cuesta el 11 % del maná base. <span class=\"badge-src b\">Blizzard</span> Daño inicial por rango según la",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "comparte su tiempo de reutilización (6 s) con",
+        "rich": "comparte su tiempo de reutilización (6 s ) con <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "comunidad: 58 / 96 / 119 ⚠.",
+        "rich": "comunidad: 58 / 96 / 119 ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Disciplina de bestias: +100 % de regeneración de Enfoque de la mascota y el 50 % de tu regeneración de maná sigue activa mientras lanzas",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fda749d0ff.jpeg\" alt=\"\" loading=\"lazy\"> Disciplina de bestias: +100 % de regeneración de Enfoque de la mascota y el 50 % de tu regeneración de maná sigue activa mientras lanzas",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(con 2/2). Comunidad",
+        "rich": "( con 2/2). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ataques letales (rama Puntería): +1 % de crítico por rango a todos tus ataques (5 % con 5/5).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\"> Ataques letales ( rama Puntería ): +1 % de crítico por rango a todos tus ataques (5 % con 5/5). <img class=\"inline-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Afinar la puntería: tu Poder de Ataque",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\"> Afinar la puntería: tu Poder de Ataque",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "sube hasta un 100 % de tu Intelecto con 5/5. Comunidad",
+        "rich": "sube hasta un 100 % de tu Intelecto con 5/5. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard :",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: <img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Otros cambios",
+        "rich": "Otros cambios",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro de puntería viene de base al nivel 20 y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Tiro de puntería viene de base al nivel 20 y <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Multidisparo comparte tiempo de reutilización con él; las trampas",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Multidisparo comparte tiempo de reutilización con él; las trampas",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "se usan en combate; hay zorros como familia nueva de mascotas.",
+        "rich": "se usan en combate; hay zorros como familia nueva de mascotas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard :",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: <img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hotfix del 3 de noviembre",
+        "rich": "Hotfix del 3 de noviembre",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aguijón de serpiente suma el 5 % de tu Poder de Ataque por tick;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Aguijón de serpiente suma el 5 % de tu Poder de Ataque por tick; <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro Arcano escala con el 15 %",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano escala con el 15 %",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aspecto del halcón da",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto del halcón da",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de tu Poder de Ataque (daño base 25 a 280); todas las trampas comparten un solo tiempo de reutilización de 30 s;",
+        "rich": "de tu Poder de Ataque ( daño base 25 a 280); todas las trampas comparten un solo tiempo de reutilización de 30 s; <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "+20/35/50/70/90/110 de Poder de Ataque a distancia según el rango.",
+        "rich": "+20/35/50/70/90/110 de Poder de Ataque a distancia según el rango.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Costos de entrenamiento: entrenar todo del 1 al 60 cuesta unos 206-207 de oro, igual para todas las clases. Comunidad",
+        "rich": "Costos de entrenamiento: entrenar todo del 1 al 60 cuesta unos 206-207 de oro, igual para todas las clases. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro automático: necesita 0,5 s quieto antes de salir; no cambies de dirección justo antes de cada disparo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Tiro automático: necesita 0,5 s quieto antes de salir; no cambies de dirección justo antes de cada disparo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Tus poderes raciales de Elfo de la noche",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto en WoW: Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Luz de Elune",
+            "Activa · 15 s · 3 min",
+            "+10 % de probabilidad de crítico con hechizos y ataques durante 15 s. Tu mascota hereda tu probabilidad de crítico, así que también le sube a ella. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Prontitud",
+            "Pasiva",
+            "+1 % de esquivar y +2 % de velocidad de movimiento. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fusión de las Sombras",
+            "Activa",
+            "Te escondes en las sombras quieto: útil para salir de combate o en JcJ."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Espíritu de fuego fatuo",
+            "Pasiva",
+            "Al morir te conviertes en fuego fatuo con +75 % de velocidad: llegas antes a tu cuerpo."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "¿Por qué Elfo de la noche? Comparación de razas de Cazador de la Alianza",
+        "rich": "¿ Por qué Elfo de la noche? Comparación de razas de Cazador de la Alianza",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Raza",
+          "Raciales útiles para Cazador",
+          "Qué te aporta"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elfo de la noche (recomendado)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Luz de Elune (+10 % de crítico 15 s), <img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Prontitud y <img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\"> Fusión de las Sombras.",
+            "Tu mascota copia tu crítico: el +10 % lo ganáis los dos. Por eso la comunidad lo pone como el mejor Cazador de la Alianza."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enano",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"> Precisión de artesano (+1 % de golpe), <img class=\"inline-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\"> Caza mayor (+5 % contra bestias) y <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma.",
+            "Muy buena segunda opción para subir: casi todo lo que matas son bestias."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Humano (nuevo como Cazador)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Crueldad (+1 % de crítico, también para la mascota), <img class=\"inline-ic\" src=\"assets/pdf-icons/d38cfc3d2204.jpeg\" alt=\"\" loading=\"lazy\"> El espíritu humano y <img class=\"inline-ic\" src=\"assets/pdf-icons/25eb9948ea21.jpeg\" alt=\"\" loading=\"lazy\"> Voluntad de supervivencia.",
+            "Opción sólida si quieres salir en el Bosque de Elwynn."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cf1d30b9b51c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Skyborne del Alto Orden (raza nueva)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\"> Bendición del viento (+2 % de celeridad), <img class=\"inline-ic\" src=\"assets/pdf-icons/eb52373a3ca8.jpeg\" alt=\"\" loading=\"lazy\"> Perspicacia elemental (+5 % contra elementales) y <img class=\"inline-ic\" src=\"assets/pdf-icons/cf1d30b9b51c.jpeg\" alt=\"\" loading=\"lazy\"> Leer línea Ley (+50 % de regeneración de vida y maná 15 s).",
+            "Más velocidad de ataque y menos tiempo bebiendo. Aún hay poca experiencia de la comunidad."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "La diferencia entre razas es pequeña: juega la que te guste. Comunidad",
+        "rich": "La diferencia entre razas es pequeña: juega la que te guste. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de poderes (niveles de compra)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Niveles de rango",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del halcón Guepardo: nv. 20",
+            "10, 18, 28, 38, 48, 58",
+            "Sube tu Poder de Ataque a distancia; con Aspectos letales da procs de velocidad. <img class=\"inline-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto del guepardo (nv. 20): +30 % de velocidad (+36 % con Encontrar camino)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aguijón de serpiente",
+            "4, 10, 18, 26, 34, 42, 50, 58",
+            "Tu gasto fijo de maná por monstruo junto al auto-disparo. Suma 5 % de tu Poder de Ataque por tick."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tiro Arcano",
+            "6, 12, 20 y siguientes",
+            "Cuesta el 11 % del maná base en todos los rangos (10 nov). Escala con el 15 % de tu Poder de Ataque. Comparte reutilización con Invocar halcón: úsalo cuando ya tengas 2 halcones."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Invocar halcón",
+            "Talento, nivel 25",
+            "Prioridad n.º 1 desde el 25. Hasta 2 halcones de 18 s. Daño cuerpo a cuerpo +80 % desde el 10 nov. Escala con Furia desatada y Ferocidad. Rangos extra en el instructor ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Multidisparo",
+            "18, 30, 42, 54",
+            "Daño a 3 objetivos; ideal en campamentos de 2-3 enemigos y mazmorras."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sanar mascota",
+            "12, 20, 28, 36, 44, 52, 60",
+            "Más importante desde el 10 nov (mascota al 115 %). Úsala antes de que la mascota baje del 40 %."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bc09ad4b6b31.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intimidación (nv. 39) y Ira de bestias (nv. 40)",
+            "Talentos",
+            "Intimidación: tu mascota aturde 3 s. Ira de bestias: la mascota inflige +50 % de daño 18 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e660e2061d20.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuego rápido (nv. 26) y Fingir muerte (nv. 30)",
+            "Rango único",
+            "Fuego rápido: gran subida de velocidad a distancia 15 s. Fingir muerte borra tu amenaza."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotación del nivel 10 al 60 (actualizada al 10 de noviembre)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "La clave sigue siendo dejar trabajar a tu mascota y al auto-disparo, pero ahora el halcón entra en la rotación principal:",
+        "rich": "La clave sigue siendo dejar trabajar a tu mascota y al auto - disparo, pero ahora el halcón entra en la rotación principal:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el",
+        "rich": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro automático.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Tiro automático. <img class=\"inline-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marca del cazador solo en élites y jefes.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\"> Marca del cazador solo en élites y jefes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aguijón de serpiente tras el primer disparo, si el monstruo va a vivir más de 9-10 s.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Aguijón de serpiente tras el primer disparo, si el monstruo va a vivir más de 9-10 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Desde el nivel 25:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Invocar halcón en cuanto la mascota tenga la amenaza. En peleas largas vuelve a lanzarlo cuando el primero termine,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Invocar halcón en cuanto la mascota tenga la amenaza. En peleas largas vuelve a lanzarlo cuando el primero termine,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "para tener 2 halcones a la vez. No lo relances antes de que expire: gastas maná.",
+        "rich": "para tener 2 halcones a la vez. No lo relances antes de que expire: gastas maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tiro Arcano solo cuando ya tengas 2 halcones o el monstruo esté a punto de morir (el halcón dura 18 s y no aporta en peleas de 5 s).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Tiro Arcano solo cuando ya tengas 2 halcones o el monstruo esté a punto de morir ( el halcón dura 18 s y no aporta en peleas de 5 s ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "5. Deja trabajar al auto-disparo: 0,5 s de quietud antes de cada disparo; muévete justo después, no antes.",
+        "rich": "5. Deja trabajar al auto - disparo: 0,5 s de quietud antes de cada disparo; muévete justo después, no antes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Élites o 2+ monstruos:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Sanar mascota temprano,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Sanar mascota temprano, <img class=\"inline-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Trampa congelante al segundo enemigo y, desde el 40, la macro 3 de ráfaga.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\"> Trampa congelante al segundo enemigo y, desde el 40, la macro 3 de ráfaga.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Monstruos normales que mueren en menos de 10 s: auto-disparo + Aguijón + mascota bastan; el halcón rinde en peleas largas, élites y jefes.",
+        "rich": "Monstruos normales que mueren en menos de 10 s: auto - disparo + Aguijón + mascota bastan; el halcón rinde en peleas largas, élites y jefes.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "5. Mascotas, carcajes y proyectiles",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Datos de la guía original (sistema de carcajes de Classic). ⚠ confirma bonos y precios en tu cliente.",
+        "rich": "Datos de la guía original ( sistema de carcajes de Classic ). ⚠ confirma bonos y precios en tu cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Qué conseguir",
+          "Bono",
+          "Dónde"
+        ],
+        "rows": [
+          [
+            "10",
+            "Mascota: sable de la noche (felino) u oso de Teldrassil",
+            "Felino: más daño; oso: más resistente ⚠",
+            "Domar en Teldrassil tras la misión del nivel 10. Para enseñar un rango nuevo de Mordedura o Zarpa: guarda tu mascota, doma una bestia con ese rango, úsala 2 peleas hasta ver &quot;Has aprendido…&quot;, abandónala y enséñaselo con <img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\"> Doma de bestias."
+          ],
+          [
+            "10 y 25",
+            "Carcaj mediano + Flecha afilada (10); Flecha navaja (25)",
+            "~+10 % velocidad ⚠",
+            "Vendedores de arcos y suministros en Dolanaar, Darnassus, Auberdine (Costa Oscura) y Forjaz ⚠."
+          ],
+          [
+            "30 y 40",
+            "Carcaj pesado (30), Carcaj de desenfunde rápido (40), Flecha dentada (40)",
+            "~+12 % y +13 % ⚠",
+            "Peleteros (Casa de Subastas); la flecha la vende un NPC."
+          ],
+          [
+            "60 (bandas)",
+            "Swiftfeather Arrow y Swiftstrike Shot (nombres en español ⚠)",
+            "Munición de banda",
+            "Ingeniería. Desde el 10 nov ya no se ligan al recogerlas: se podrán comprar y vender. <span class=\"badge-src b\">Blizzard</span> aclara que no estarán disponibles hasta que abran las bandas <span class=\"badge-src b\">Blizzard</span> (el 9 dic, según la comunidad)."
+          ],
+          [
+            "28-60",
+            "Mejores armas a distancia por misiones",
+            "Alto daño por golpe",
+            "Misiones de Hemet Nesingwary en la Vega de Tuercespina (armas de nivel 33- 38); las hacen las dos facciones. Otras armas de la guía original: ⚠."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta : como la mascota bajó de 150 % a 115 % de vida, para mundo abierto con 2-3 monstruos",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>: como la mascota bajó de 150 % a 115 % de vida, para mundo abierto con 2-3 monstruos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Elección de mascota tras el 10 de nov",
+        "rich": "Elección de mascota tras el 10 de nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "prefiere una familia resistente (jabalí, oso o tortuga) y deja las mascotas de daño (felino, ave rapaz) para un solo objetivo. Mantén la felicidad alta",
+        "rich": "prefiere una familia resistente ( jabalí, oso o tortuga ) y deja las mascotas de daño ( felino, ave rapaz ) para un solo objetivo. Mantén la felicidad alta",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alimentar mascota.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\"> Alimentar mascota.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "con",
+        "rich": "con <img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Ahorro de oro: qué comprar y qué no (llega al 60 con más oro)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Pasa por el instructor solo en los niveles pares clave: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58 y 60.",
+        "rich": "Pasa por el instructor solo en los niveles pares clave: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58 y 60.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Hasta qué rango",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del halcón, Aguijón de serpiente, Multidisparo, Sanar mascota",
+            "Todos los rangos",
+            "Tu daño y tu sustento del 10 al 60."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tiro Arcano e Invocar halcón",
+            "Todos los rangos (cambio)",
+            "Desde el 10 nov todos los rangos cuestan el mismo 11 % del maná base: el rango alto te da más daño sin gastar más maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e660e2061d20.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspecto del guepardo (20), Fuego rápido (26), Fingir muerte (30)",
+            "Rango único",
+            "Movilidad, ráfaga de daño y reinicio de combate."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Marca del cazador",
+            "Niveles 6, 22, 40, 58",
+            "Jefes, élites y enemigos duros."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f3954249f16f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5b23e8c5580a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cortar alas y Golpe de raptor",
+            "Cortar alas: rango 1 · Raptor: hasta el nv. 16",
+            "Cortar alas rango 1 frena igual por casi 0 de maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/788e71f9d75b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trampa congelante y Trampa de Escarcha",
+            "Congelante: rangos del nv. 20 y 40; Escarcha: nv. 28",
+            "Congelan a un segundo monstruo mientras tu mascota mata al primero."
+          ],
+          [
+            "",
+            "No compres: Mordisco de mangosta, Picadura de escorpión, Picadura de víbora, Disparo de distracción (rango 2+), Separación, Trampa de inmolación, Trampa explosiva, Ojo de la bestia, Vista de halcón, Aspecto de la manada y de la naturaleza, Salva",
+            "Ningún rango",
+            "Ahorras todo ese oro."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 de noviembre",
+        "rich": "Oro nuevo desde el 10 de noviembre",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Misiones de nivel 48 o más ahora dan oro (salvo las que ya dan objetos valiosos, las repetibles y las triviales). Entrégalas al momento.",
+        "rich": "Misiones de nivel 48 o más ahora dan oro ( salvo las que ya dan objetos valiosos, las repetibles y las triviales ). Entrégalas al momento.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Monturas raciales de vendedor: ahora se ligan al recogerlas; cómprala tú mismo en el vendedor, ya no se pueden revender.",
+        "rich": "Monturas raciales de vendedor: ahora se ligan al recogerlas; cómprala tú mismo en el vendedor, ya no se pueden revender.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Casa de Subastas: el depósito mínimo bajó a 1 cobre. Los vendedores pagan menos por algunas piezas ligadas de Peletería, Sastrería y",
+        "rich": "Casa de Subastas: el depósito mínimo bajó a 1 cobre. Los vendedores pagan menos por algunas piezas ligadas de Peletería, Sastrería y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herrería.",
+        "rich": "Herrería.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bolsas de Sastrería (11 nov): algunas bolsas piden más tela y ahora tienen más espacios: Red/Green Woolen Bag 10, Green/Black Silk Pack",
+        "rich": "Bolsas de Sastrería (11 nov ): algunas bolsas piden más tela y ahora tienen más espacios: Red / Green Woolen Bag 10, Green / Black Silk Pack",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "12 y Red Mageweave Bag 14 (nombres en español ⚠).",
+        "rich": "12 y Red Mageweave Bag 14 ( nombres en español ⚠ ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (31 Dominio de Bestias / 20 Puntería)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden revisado y validado contra el árbol del servidor (cada fila pide 5 puntos más que la anterior). Cambio de esta versión: los puntos de los niveles",
+        "rich": "Orden revisado y validado contra el árbol del servidor ( cada fila pide 5 puntos más que la anterior ). Cambio de esta versión: los puntos de los niveles",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "17–19.",
+        "rich": "17–19.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspectos letales 5/5",
+            "10 % de probabilidad de +30 % de velocidad a distancia 12 s con Aspecto del halcón."
+          ],
+          [
+            "15–16",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/efd484219993.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fuego enfocado 2/2",
+            "Más daño para ti y tu mascota mientras la mascota está activa."
+          ],
+          [
+            "17–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Entrenamiento en aguante 3/5 (cambio)",
+            "+9 % de salud y armadura de la mascota (3 % por punto). Compensa el ajuste de 150 % a 115 %. <span class=\"badge-src n\">Propuesta</span>"
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4a22ea103132.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rapidez de bestias 1/1",
+            "Tu mascota corre un 30 % más y llega primero al enemigo."
+          ],
+          [
+            "21–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Encontrar camino 2/2",
+            "Aspecto del guepardo más rápido (+36 % en total)."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1555e157c0db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia desatada 2/5",
+            "Primeros puntos de daño para mascota y halcones."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Invocar halcón 1/1",
+            "Tu nuevo botón principal (ver recuadro de arriba)."
+          ],
+          [
+            "26–28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1555e157c0db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia desatada 5/5",
+            "+20 % de daño de tu mascota y de los halcones."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fc73bbc82012.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ferocidad 1/5",
+            "Abre la fila 5."
+          ],
+          [
+            "30–31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fda749d0ff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Disciplina de bestias 2/2",
+            "Enfoque para la mascota; el 50 % de tu regeneración de maná sigue al lanzar."
+          ],
+          [
+            "32–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fc73bbc82012.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ferocidad 5/5",
+            "Más crítico para mascota y halcones."
+          ],
+          [
+            "36–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e0e7c2819134.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frenesí 3/5",
+            "Cada crítico de la mascota le da velocidad de ataque 8 s."
+          ],
+          [
+            "#showto /petatt /cast!",
+            "ooltip Tir tack Tiro auto",
+            "ro automático omático",
+            ""
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Halcón y Tiro Arcano en un botón (desde el 25)",
+        "rich": "Macro 2 — Halcón y Tiro Arcano en un botón ( desde el 25)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=18 Invocar halcón, Invocar halcón, Tiro Arcano",
+        "rich": "/castsequence reset=18 Invocar halcón, Invocar halcón, Tiro Arcano",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Pulsa en cada enfriamiento: pone 2 halcones y luego usa Tiro Arcano; se reinicia a los 18 s, cuando caduca el primer halcón. Propuesta Pruébala en un muñeco de",
+        "rich": "Pulsa en cada enfriamiento: pone 2 halcones y luego usa Tiro Arcano; se reinicia a los 18 s, cuando caduca el primer halcón. <span class=\"badge-src n\">Propuesta</span> Pruébala en un muñeco de",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "entrenamiento.",
+        "rich": "entrenamiento.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Ráfaga de poder (Luz de Elune + Ira de bestias + Fuego rápido)",
+        "rich": "Macro 3 — Ráfaga de poder ( Luz de Elune + Ira de bestias + Fuego rápido )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ira de bestias",
+        "rich": "#showtooltip Ira de bestias",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Luz de Elune",
+        "rich": "/cast Luz de Elune",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ira de bestias",
+        "rich": "/cast Ira de bestias",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fuego rápido",
+        "rich": "/cast Fuego rápido",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Reinicio de combate",
+        "rich": "Macro 4 — Reinicio de combate",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fingir muerte",
+        "rich": "#showtooltip Fingir muerte",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fingir muerte",
+        "rich": "/cast Fingir muerte",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Lanza la Trampa congelante con su propio botón después de Fingir muerte.",
+        "rich": "Lanza la Trampa congelante con su propio botón después de Fingir muerte.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al Cazador Bestias"
+        ],
+        "rows": [
+          [
+            "WeaponSwingTimer (o WeakAuras AutoShot)",
+            "Barra del auto-disparo para moverte entre disparos."
+          ],
+          [
+            "WeakAuras",
+            "Vida baja de la mascota (Sanar mascota), número de halcones activos y su duración, Ira de bestias activa."
+          ],
+          [
+            "Plater Nameplates",
+            "Si el monstruo sigue en tu mascota; duración del Aguijón de serpiente."
+          ],
+          [
+            "OmniCC",
+            "Segundos restantes de Fuego rápido, Intimidación, Fingir muerte, Ira de bestias e Invocar halcón."
+          ],
+          [
+            "Leatrix Plus · Questie · GatherMate2 · Auctionator · Postal",
+            "Botín rápido y venta de grises; misiones y domas en el mapa; nodos y bestias; precios de la subasta; correo con un clic."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "El Administrador de reutilizaciones (Cooldown Manager) del juego también sirve para seguir tus enfriamientos sin addons.",
+        "rich": "El Administrador de reutilizaciones ( Cooldown Manager ) del juego también sirve para seguir tus enfriamientos sin addons.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta guía usa los nombres de la base de datos de WoW Forever en español. Si tu cliente muestra otros (por ejemplo, español de México), estos son los equivalentes:",
+        "rich": "Esta guía usa los nombres de la base de datos de WoW Forever en español. Si tu cliente muestra otros ( por ejemplo, español de México ), estos son los equivalentes:",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Tiro Arcano",
+            "Disparo Arcano",
+            "Arcane Shot"
+          ],
+          [
+            "Tiro automático",
+            "Disparo automático",
+            "Auto Shot"
+          ],
+          [
+            "Aguijón de serpiente",
+            "Picadura de serpiente",
+            "Serpent Sting"
+          ],
+          [
+            "Sanar mascota",
+            "Aliviar mascota",
+            "Mend Pet"
+          ],
+          [
+            "Ira de bestias",
+            "Cólera de las bestias",
+            "Bestial Wrath"
+          ],
+          [
+            "Aspectos letales",
+            "Aspectos mortales",
+            "Deadly Aspects"
+          ],
+          [
+            "Ataques letales",
+            "Disparos letales",
+            "Lethal Attacks"
+          ],
+          [
+            "Afinar la puntería",
+            "Puntería cuidadosa",
+            "Careful Aim"
+          ],
+          [
+            "Rapidez de bestias · Disciplina de bestias",
+            "Presteza bestial · Disciplina de las bestias",
+            "Bestial Swiftness · Bestial Discipline"
+          ],
+          [
+            "Entrenamiento en aguante · Doma de bestias",
+            "Adiestramiento de resistencia · Adiestramiento de bestias",
+            "Endurance Training · Beast Training"
+          ],
+          [
+            "Luz de Elune · Fusión de las Sombras",
+            "—",
+            "Elune&#x27;s Light · Shadowmeld"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (3 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (3 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos y descripciones), simulador wowsims/forever (cambio #950, halcón tras el hotfix) y guías de la comunidad",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos y descripciones ), simulador wowsims / forever ( cambio #950, halcón tras el hotfix ) y guías de la comunidad",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "(Maxroll, Conquest Capped, Warcraft Tavern). Revisión: 15 nov 2026. Raciales de Alianza: base de datos de WoW Forever en Wowhead y lista de razas de Conquest Capped",
+        "rich": "( Maxroll, Conquest Capped, Warcraft Tavern ). Revisión: 15 nov 2026. Raciales de Alianza: base de datos de WoW Forever en Wowhead y lista de razas de Conquest Capped",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "(7 nov 2026).",
+        "rich": "(7 nov 2026).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

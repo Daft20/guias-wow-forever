@@ -1,0 +1,1063 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Muerto Protección (1–60)",
+        "rich": "Muerto Protección (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: Sentencia ahora es ataque a distancia, Sello de furia, Baluarte de templario,",
+        "rich": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: Sentencia ahora es ataque a distancia, Sello de furia, Baluarte de templario,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juramento de escudo, Canibalizar, árbol corregido y ahorro de oro.",
+        "rich": "Juramento de escudo, Canibalizar, árbol corregido y ahorro de oro.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: 7 de noviembre. Esta revisión: 15 de noviembre de 2026. Es una guía de",
+        "rich": "El servidor abrió el 4 de noviembre ( build 1.60.1.70790). Versión anterior: 7 de noviembre. Esta revisión: 15 de noviembre de 2026. Es una guía de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "comunidad; Blizzard no publica una ruta oficial para Paladín No-Muerto.",
+        "rich": "comunidad; <span class=\"badge-src b\">Blizzard</span> no publica una ruta oficial para Paladín No - Muerto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de DaftPlay · ⚠ por",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span> recomendación de DaftPlay · ⚠ por",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); equivalencias al final.",
+        "rich": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español ( Wowhead ); equivalencias al final.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de esta versión",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia ahora cuenta como ataque a distancia: usa tu probabilidad de golpe a distancia y ya no activa efectos de objetos ni de talentos que dependen de golpes cuerpo a cuerpo.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Tu provocación con Sentencia + Sello de furia puede fallar contra enemigos de nivel más alto: el talento <img class=\"inline-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"> Precisión (golpe cuerpo a cuerpo) ya no la ayuda. El equipo con &quot;+% de probabilidad de golpe&quot; suele contar para ambos ⚠ (mira la descripción del objeto)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración ya no deja de hacer su daño extra cuando desaparecen enemigos que estaban dentro.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Tu amenaza en área es más estable en mazmorras."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\"> Baluarte (Redoubt) y los sellos ya se pueden seguir en el Administrador de reutilizaciones del juego.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Puedes ver sus procs sin addons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Datos que antes estaban por confirmar (base de datos del servidor): Juicio presto (1 min, no gasta el sello, no comparte reutilización con Sentencia); Baluarte de templario (5 min + 1 min de Abstinencia); Deber sagrado (−60 s); Credo férreo (−15 % de daño 6 s, no −6 %).",
+            "<span class=\"badge-src c\">Comunidad</span>",
+            "Ver secciones 1 y 7 corregidas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corrección de esta guía: el talento de la fila 5 de Protección se llama <img class=\"inline-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\"> La hora de la verdad (Reckoning), no &quot;Arrepentimiento&quot; (que es de Reprensión). Y &quot;Consistencia&quot; es <img class=\"inline-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\"> Dureza.",
+            "<span class=\"badge-src c\">Comunidad</span>",
+            "Busca los nombres correctos en tu árbol."
+          ],
+          [
+            "",
+            "Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: dan oro. Monturas raciales de vendedor ligadas al recogerlas.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Como tanque, las mazmorras son ahora tu mejor ruta."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia de orden ahora activa efectos al golpear y cuenta como ataque cuerpo a cuerpo. Las demás sentencias siguen siendo ataques a distancia.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Si usas el Sello de orden, su sentencia entra en los efectos de objetos y talentos que piden golpes cuerpo a cuerpo."
+          ],
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Hoja de ruta del nivel 1 al 60",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1–5 (Camposanto, Claros de Tirisfal): en la capilla con Aramis Hammerhand (31,0; 66,2). Misiones: Redescubriendo la Luz (curar a 5 guardias;",
+        "rich": "1–5 ( Camposanto, Claros de Tirisfal ): en la capilla con Aramis Hammerhand (31,0; 66,2). Misiones: Redescubriendo la Luz ( curar a 5 guardias;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "desde el 6 nov Blizzard arregló que a veces no se podía curar a los PNJ) y Aceptando la realidad.",
+        "rich": "desde el 6 nov <span class=\"badge-src b\">Blizzard</span> arregló que a veces no se podía curar a los PNJ ) y Aceptando la realidad.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "6–12 (Rémol y Fortaleza Bandarion): en Rémol, Shari Stilwell (60,2; 52,6) enseña",
+        "rich": "6–12 ( Rémol y Fortaleza Bandarion ): en Rémol, Shari Stilwell (60,2; 52,6) enseña <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado. Hacia el 8–11, Un segundo hogar te lleva a",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado. Hacia el 8–11, Un segundo hogar te lleva a",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "la Fortaleza Bandarion (Redención al 12).",
+        "rich": "la Fortaleza Bandarion ( Redención al 12).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "14–18 (Ruinas de Lordaeron): 4 misiones de la Horda. Desde el 6 nov la misión \"Unending Torment\" (cabeza de The Baron) se ofrece a la Horda",
+        "rich": "14–18 ( Ruinas de Lordaeron ): 4 misiones de la Horda. Desde el 6 nov la misión &quot; Unending Torment &quot; ( cabeza de The Baron ) se ofrece a la Horda",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "desde el nivel 15. Tanquea con",
+        "rich": "desde el nivel 15. Tanquea con <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de furia.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Sello de furia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "18–22 (misión de clase): Danitha Morr te envía a El Sepulcro y luego a la Isla de Fenris por la espada de clase.",
+        "rich": "18–22 ( misión de clase ): Danitha Morr te envía a El Sepulcro y luego a la Isla de Fenris por la espada de clase.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración y <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de los Reyes en el instructor al 20;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes en el instructor al 20; <img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Baluarte de templario al 20;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"> Baluarte de templario al 20; <img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juicio presto hacia el 25.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Juicio presto hacia el 25.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "20–40:",
+        "rich": "20–40: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40–60: Placas al 40, montura y",
+        "rich": "40–60: Placas al 40, montura y <img class=\"inline-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juramento de escudo al 40.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\"> Juramento de escudo al 40.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Misiones y coordenadas de la guía original; Questie las marca. Nombres exactos de misiones ⚠.",
+        "rich": "Misiones y coordenadas de la guía original; Questie las marca. Nombres exactos de misiones ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Cambios exclusivos del Paladín Protección en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Sentencia ya no consume tu Sello y, desde el 11 nov, es un ataque a distancia (golpe a distancia, sin procs cuerpo a cuerpo) Blizzard .",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia ya no consume tu Sello y, desde el 11 nov, es un ataque a distancia ( golpe a distancia, sin procs cuerpo a cuerpo ) <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alcance de 10 m.",
+        "rich": "Alcance de 10 m.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Furia justa (nivel 10): cada golpe añade daño Sagrado y, con escudo, te da absorción; Sentencia con Sello de furia",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\"> Furia justa ( nivel 10): cada golpe añade daño Sagrado y, con escudo, te da absorción; Sentencia con Sello de furia",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de furia +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Sello de furia + <img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "provoca al enemigo. Valores exactos ⚠. Furia justa subió su amenaza.",
+        "rich": "provoca al enemigo. Valores exactos ⚠. Furia justa subió su amenaza.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juicio presto (talento): libera la energía de tu sello sin gastarlo; 1 min de reutilización y no comparte reutilización con Sentencia Comunidad .",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Juicio presto ( talento ): libera la energía de tu sello sin gastarlo; 1 min de reutilización y no comparte reutilización con Sentencia <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Es una segunda Sentencia de emergencia (doble provocación).",
+        "rich": "Es una segunda Sentencia de emergencia ( doble provocación ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe Sagrado (nivel 6): ataque instantáneo con 10 s de reutilización; 6 s con Juramento de escudo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado ( nivel 6): ataque instantáneo con 10 s de reutilización; 6 s con Juramento de escudo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición de los Reyes en el instructor al 20. Bendiciones de 1 hora.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes en el instructor al 20. Bendiciones de 1 hora.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consagración y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración y <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Baluarte de templario (talento): escudo de absorción igual al 100 % de tu salud máxima durante 8 s; 5 min de reutilización y 1 min de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"> Baluarte de templario ( talento ): escudo de absorción igual al 100 % de tu salud máxima durante 8 s; 5 min de reutilización y 1 min de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Abstinencia Comunidad .",
+        "rich": "Abstinencia <span class=\"badge-src c\">Comunidad</span>. <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Deber sagrado le quita 60 s (y a Escudo divino y Protección divina).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Deber sagrado le quita 60 s ( y a Escudo divino y Protección divina ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Especialización en escudos: +30 % de absorción del escudo y maná al bloquear (cantidad ⚠).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a4eb4009bdd2.jpeg\" alt=\"\" loading=\"lazy\"> Especialización en escudos: +30 % de absorción del escudo y maná al bloquear ( cantidad ⚠ ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juramento de escudo (talento final): Golpe Sagrado −4 s de reutilización, golpea con el escudo activando Escudo Sagrado y Especialización",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\"> Juramento de escudo ( talento final ): Golpe Sagrado −4 s de reutilización, golpea con el escudo activando Escudo Sagrado y Especialización",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "en escudos sin gastar cargas, y bloqueas hechizos 6 s Comunidad .",
+        "rich": "en escudos sin gastar cargas, y bloqueas hechizos 6 s <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Credo férreo: +30 % de amenaza de Golpe Sagrado y, con Furia justa, Golpe Sagrado reduce un 15 % el daño que recibes 6 s.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\"> Credo férreo: +30 % de amenaza de Golpe Sagrado y, con Furia justa, Golpe Sagrado reduce un 15 % el daño que recibes 6 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Baluarte (Redoubt): los golpes cuerpo a cuerpo que recibes tienen un 10 % de probabilidad de subir tu bloqueo durante 10 s o 5 bloqueos",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\"> Baluarte ( Redoubt ): los golpes cuerpo a cuerpo que recibes tienen un 10 % de probabilidad de subir tu bloqueo durante 10 s o 5 bloqueos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "(porcentaje por rango ⚠).",
+        "rich": "( porcentaje por rango ⚠ ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo divino cambió en Forever ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Escudo divino cambió en Forever ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Poderes raciales de No-Muerto",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Voluntad de los Renegados",
+            "Activa · 2 min",
+            "Quita al instante embelesamiento, miedo y sueño <span class=\"badge-src c\">Comunidad</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Canibalizar",
+            "Activa · 2 min · 10 s",
+            "7 % de salud y 7 % de maná cada 2 s durante 10 s junto a un cadáver humanoide o no-muerto (5 m); moverte lo cancela. <span class=\"badge-src c\">Comunidad</span> (antes ⚠, ya confirmado en la base de datos del servidor)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/96a693f89f2e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Respiración subacuática",
+            "Pasiva",
+            "+300 % de tiempo de aliento bajo el agua <span class=\"badge-src c\">Comunidad</span>."
+          ],
+          [
+            "",
+            "Toque de la tumba",
+            "Pasiva",
+            "No aparece en la base de datos de WoW Forever ⚠: no cuentes con él."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de poderes",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Niveles de rango",
+          "Cómo funciona"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe Sagrado",
+            "6, 14, 22, 30, 38, 46, 54, 60",
+            "Ataque instantáneo con daño Sagrado; 6 s con Juramento de escudo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia justa",
+            "Nivel 10",
+            "Amenaza Sagrada extra; la reducción de daño viene de talentos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sentencia",
+            "Nivel 4",
+            "No consume tu Sello; 10 m; ataque a distancia desde el 11 nov. Con Sello de furia provoca."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Consagración",
+            "20, 30, 40, 50, 60",
+            "Daño en área 8 s; golpea a los primeros 4 enemigos ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bendición de los Reyes",
+            "Nivel 20",
+            "Más estadísticas durante 1 hora."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo Sagrado (talento)",
+            "30, 40, 50, 60",
+            "+30 % de bloqueo 10 s y daño Sagrado al bloquear; 10 s de reutilización."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Exorcismo",
+            "Nivel 20",
+            "Daño contra no-muertos y demonios."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Imposición de manos",
+            "20, 28, 36, 44, 52, 60",
+            "Reutilización de 20 min en Forever según la guía original ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Baluarte de templario (talento)",
+            "Nivel 20",
+            "Ver sección 1."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotación del 1 al 60",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Bendición de los Reyes (desde el 20; antes",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes ( desde el 20; antes <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bendición del poderío) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\"> Bendición del poderío ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Antes de pelear lleva activos:",
+        "rich": "Antes de pelear lleva activos: <img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Furia justa,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\"> Furia justa, <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sello de furia,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Sello de furia, <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aura de castigo (o",
+        "rich": "Aura de castigo ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aura de devoción contra enemigos lentos que pegan fuerte).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Aura de devoción contra enemigos lentos que pegan fuerte ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Niveles 1 a 19",
+        "rich": "Niveles 1 a 19",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "1. Del 1 al 9:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Sello de rectitud, Sentencia y Golpe Sagrado; arma rápida + escudo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud, Sentencia y Golpe Sagrado; arma rápida + escudo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Termina cada pelea con",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Canibalizar si hay un cadáver humanoide o no-muerto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar si hay un cadáver humanoide o no - muerto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Niveles 20 a 60",
+        "rich": "Niveles 20 a 60",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Atrae 3-4 monstruos, activa",
+        "rich": "Atrae 3-4 monstruos, activa <img class=\"inline-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo Sagrado (desde el 30), quédate de frente (no puedes bloquear por la espalda), pisa Consagración y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\"> Escudo Sagrado ( desde el 30), quédate de frente ( no puedes bloquear por la espalda ), pisa Consagración y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "alterna Golpe Sagrado y Sentencia.",
+        "rich": "alterna Golpe Sagrado y Sentencia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desde el 11 nov: si un enemigo se escapa y tu Sentencia falla, usa",
+        "rich": "Desde el 11 nov: si un enemigo se escapa y tu Sentencia falla, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Juicio presto como segunda provocación (no comparte reutilización).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Juicio presto como segunda provocación ( no comparte reutilización ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Si la vida baja:",
+        "rich": "Si la vida baja: <img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Baluarte de templario. No lances",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"> Baluarte de templario. No lances <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Luz Sagrada con 3-4 monstruos encima: mientras lanzas no bloqueas. Primero Baluarte,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Luz Sagrada con 3-4 monstruos encima: mientras lanzas no bloqueas. Primero Baluarte,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Protección divina o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Protección divina o <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Martillo de justicia.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Armas rápidas y escudos",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mazmorras confirmadas por Blizzard: Sima Ígnea, Cuevas de los Lamentos, Castillo de Colmillo Oscuro, Cavernas de Brazanegra, Monasterio Escarlata, Zul'Farrak,",
+        "rich": "Mazmorras confirmadas por <span class=\"badge-src b\">Blizzard</span>: Sima Ígnea, Cuevas de los Lamentos, Castillo de Colmillo Oscuro, Cavernas de Brazanegra, Monasterio Escarlata, Zul &#x27; Farrak,",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Profundidades de Roca Negra, Scholomance, Stratholme, The Drowned City, Blackmaw Hold y, desde los hotfixes del 6 y 9 nov, también Ruins of Lordaeron, Alcaz Prison,",
+        "rich": "Profundidades de Roca Negra, Scholomance, Stratholme, The Drowned City, Blackmaw Hold y, desde los hotfixes del 6 y 9 nov, también Ruins of Lordaeron, Alcaz Prison,",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "The Shaper's Terrace y Deathless Marrow. Krol'dok Stronghold: ⚠.",
+        "rich": "The Shaper &#x27; s Terrace y Deathless Marrow. Krol &#x27; dok Stronghold: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Arma / escudo",
+          "Dónde"
+        ],
+        "rows": [
+          [
+            "14–18",
+            "Espada o maza rápida y escudo",
+            "Ruinas de Lordaeron o Sima Ígnea."
+          ],
+          [
+            "18– 24",
+            "Escudos de Castillo de Colmillo Oscuro / Cuevas de los Lamentos",
+            "Castillo de Colmillo Oscuro y Cavernas de Brazanegra."
+          ],
+          [
+            "29– 40",
+            "Knightly Longsword (1,50 s) + Aegis of the Scarlet Commander",
+            "Monasterio Escarlata; The Drowned City (desde el 9 nov sus criaturas pegan un 30 % menos, como debía ser)."
+          ],
+          [
+            "41– 52",
+            "Armas rápidas con Poder con Hechizos",
+            "Zul&#x27;Farrak; placas desde el 40."
+          ],
+          [
+            "55– 60",
+            "Escudo de Draconis, armas pre-BiS",
+            "Profundidades de Roca Negra, Scholomance, Stratholme, Blackmaw Hold. Desde el 9 nov, Corazón de la Montaña (Profundidades) se puede saquear más de una vez."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Gloves of Holy Might ahora funcionan como deben (9 nov) Blizzard .",
+        "rich": "Gloves of Holy Might ahora funcionan como deben (9 nov ) <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Ahorro de oro",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Entrenar todo del 1 al 60 cuesta unos 206-207 de oro. Montura del Paladín No-Muerto al 40: si es gratis o barata está en conflicto entre fuentes ⚠;",
+        "rich": "Entrenar todo del 1 al 60 cuesta unos 206-207 de oro. Montura del Paladín No - Muerto al 40: si es gratis o barata está en conflicto entre fuentes ⚠;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "ten ahorrado el oro de una montura normal. Las monturas raciales de vendedor ahora se ligan al recogerlas Blizzard .",
+        "rich": "ten ahorrado el oro de una montura normal. Las monturas raciales de vendedor ahora se ligan al recogerlas <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Hasta qué rango",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de furia, Golpe Sagrado, Consagración, Escudo Sagrado, Furia justa",
+            "Todos los rangos",
+            "Amenaza, daño y maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aura de castigo, Aura de devoción, Bendición de los Reyes, Exorcismo",
+            "Todos los rangos",
+            "Auras y bendición de tanqueo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Luz Sagrada y Destello de Luz",
+            "Rangos pares; Destello desde el 20",
+            "Curarte entre combates."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Martillo de justicia, Protección divina, Escudo divino, Imposición de manos",
+            "Rango 1 (Imposición: subir desde el 50)",
+            "Basta para cortar o salvarte."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sello de rectitud y Bendición del poderío",
+            "Dejar de subir al 10/20",
+            "Los reemplazan Sello de furia y Bendición de los Reyes."
+          ],
+          [
+            "",
+            "No compres: Sello del Cruzado (rango 2+), Sello de justicia, Sello de luz, Sello de sabiduría, Ahuyentar a no-muerto (rango 2+), Cólera sagrada, Martillo de cólera, Intervención divina, Bendición de Sacrificio, Aura de concentración y auras de resistencia (rango 2+)",
+            "—",
+            "Ahorras ese oro."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : misiones de nivel 48 o más dan oro; depósito mínimo de subasta a 1 cobre; los vendedores pagan menos",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; depósito mínimo de subasta a 1 cobre; los vendedores pagan menos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "por piezas ligadas de Herrería.",
+        "rich": "por piezas ligadas de Herrería.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (~36 Protección / ~15 Reprensión)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor; nombres corregidos.",
+        "rich": "Orden validado contra el árbol del servidor; nombres corregidos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Baluarte 5/5",
+            "10 % al recibir golpes de subir tu bloqueo 10 s o 5 bloqueos."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Precisión 3/3",
+            "+3 % de golpe cuerpo a cuerpo (ya no ayuda a Sentencia)."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Deber sagrado 2/2",
+            "−60 s a Baluarte de templario, Escudo divino y Protección divina."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Baluarte de templario 1/1",
+            "Absorción del 100 % de tu vida 8 s."
+          ],
+          [
+            "21–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a4eb4009bdd2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Especialización en escudos 2/2",
+            "+30 % de absorción del escudo y maná al bloquear."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dureza 2/5",
+            "Más armadura de objetos."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Juicio presto 1/1",
+            "Segunda Sentencia de 1 min, independiente."
+          ],
+          [
+            "#showto /starta /cast G",
+            "ooltip Golpe Sagrado attack Golpe Sagrado",
+            "",
+            ""
+          ],
+          [
+            "#showto /starta /cast S",
+            "ooltip Sentencia attack Sentencia",
+            "",
+            ""
+          ],
+          [
+            "#showto /stopca /cast B",
+            "ooltip Baluarte de templari asting Baluarte de templario",
+            "o",
+            ""
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Bendición de Protección al sanador",
+        "rich": "Macro 4 — Bendición de Protección al sanador",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Bendición de Protección",
+        "rich": "#showtooltip Bendición de Protección",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@focus,help,nodead][@mouseover,help,nodead] Bendición de Protección",
+        "rich": "/cast [@focus,help,nodead][@mouseover,help,nodead] Bendición de Protección",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al tanque"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates (o ThreatClassic2)",
+            "Ver quién te tiene fijado y a quién provocar."
+          ],
+          [
+            "WeakAuras",
+            "Cargas de Escudo Sagrado, Baluarte de templario y Abstinencia."
+          ],
+          [
+            "OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Cuentas atrás; botín; misiones de la Fortaleza Bandarion; vetas; precios; inventario; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Baluarte",
+            "Reducto",
+            "Redoubt"
+          ],
+          [
+            "Baluarte de templario",
+            "Baluarte del templario",
+            "Templar&#x27;s Bulwark"
+          ],
+          [
+            "Juicio presto",
+            "Sentencia presta",
+            "Swift Judgement"
+          ],
+          [
+            "Juramento de escudo",
+            "Juramentado del escudo",
+            "Shieldsworn"
+          ],
+          [
+            "Credo férreo",
+            "Credo de hierro",
+            "Iron Creed"
+          ],
+          [
+            "La hora de la verdad",
+            "(la guía anterior decía &quot;Arrepentimiento&quot; por error)",
+            "Reckoning"
+          ],
+          [
+            "Dureza",
+            "(la guía anterior decía &quot;Consistencia&quot;)",
+            "Toughness"
+          ],
+          [
+            "Canibalizar",
+            "Canibalismo",
+            "Cannibalize"
+          ],
+          [
+            "Aura de castigo",
+            "Aura de retribución",
+            "Retribution Aura"
+          ],
+          [
+            "Bendición de los Reyes · Bendición del poderío",
+            "Bendición de reyes · Bendición de poderío",
+            "Blessing of Kings · Blessing of Might"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (2 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (2 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y árbol) y guías de la comunidad. Revisión: 15 nov 2026.",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y árbol ) y guías de la comunidad. Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

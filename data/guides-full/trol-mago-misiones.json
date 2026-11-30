@@ -1,38 +1,62 @@
 [
   {
-    "title": "Presentación y aviso",
+    "title": "Presentación",
     "blocks": [
       {
         "type": "line",
-        "text": "Escarcha (Horda) (1–60)"
+        "plain": "Escarcha (Horda) (1–60)",
+        "rich": "Escarcha ( Horda ) (1–60)",
+        "bold": false,
+        "sz": 15.75
       },
       {
         "type": "line",
-        "text": "Mago de Escarcha para la Horda: build de misiones con Lanza de hielo, granjeo en grupo de enemigos, la mejor raza (incluido el Orco, nuevo en"
+        "plain": "Mago de Escarcha para la Horda: build de misiones con Lanza de hielo, granjeo en grupo de enemigos, la mejor raza (incluido el Orco, nuevo en",
+        "rich": "Mago de Escarcha para la Horda: build de misiones con Lanza de hielo, granjeo en grupo de enemigos, la mejor raza ( incluido el Orco, nuevo en",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Forever) y lo que cambió con los hotfixes hasta el 20 de noviembre de 2026."
+        "plain": "Forever) y lo que cambió con los hotfixes hasta el 20 de noviembre de 2026.",
+        "rich": "Forever ) y lo que cambió con los hotfixes hasta el 20 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 20 de noviembre de 2026."
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 20 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 20 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Guía nueva: 13 de noviembre de 2026, actualizada el 21 de noviembre."
+        "plain": "Guía nueva: 13 de noviembre de 2026, actualizada el 21 de noviembre.",
+        "rich": "Guía nueva: 13 de noviembre de 2026, actualizada el 21 de noviembre.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de"
+        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span> recomendación de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "DaftPlay · ⚠ por confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); al final hay una tabla con los"
+        "plain": "DaftPlay · ⚠ por confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); al final hay una tabla con los",
+        "rich": "DaftPlay · ⚠ por confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español ( Wowhead ); al final hay una tabla con los",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "nombres que puedes ver distintos."
+        "plain": "nombres que puedes ver distintos.",
+        "rich": "nombres que puedes ver distintos.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -42,200 +66,187 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "El 10 y el 11 de noviembre no tocaron al Mago . La build de Escarcha de esta",
-            "Blizzard",
-            "SigueconEscarcha:esla"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El 10 y el 11 de noviembre no tocaron al Mago. La build de Escarcha de esta guía no cambió por los hotfixes.",
+            "<span class=\"badge-src b\">Blizzard 10 y 11 nov</span>",
+            "Sigue con Escarcha: es la especialización más rápida y segura para subir."
           ],
           [
-            "guíanocambióporloshotfixes .",
-            "10y11nov",
-            "especializaciónmásrápidaysegura"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"> Concentración Arcana: su probabilidad ahora se reparte entre el lanzamiento y cada misil (antes daba un 10 % en el lanzamiento y en cada misil). Los ticks de <img class=\"inline-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"> Fogonazo en el suelo ya no gastan Conjuro libre.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Solo afecta a Arcano. Esta build no usa Concentración Arcana."
           ],
           [
-            "",
-            "",
-            "parasubir ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\"> Explosión Arcana (talento Arcano) vuelve a durar 18 s. Se quitó el hechizo &quot;Research&quot;: solo debes tener &quot;Study&quot; tras la misión correspondiente.",
+            "<span class=\"badge-src b\">Blizzard 6 nov</span>",
+            "Si te aparece &quot;Research&quot;, no es tuyo: se pierde al reconectar."
           ],
           [
-            "ConcentraciónArcana:suprobabilidadahorasereparteentreel",
-            "Blizzard 9",
-            "SoloafectaaArcano Estabuildno ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "El Nifty Stopwatch (abalorio de Ingeniería) ya no comparte reutilización con <img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Traslación ni con otros movimientos.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Puedes usar los dos seguidos para escapar."
           ],
           [
-            "lanzamientoycadamisil(antesdabaun10%enellanzamientoyencada misil) Losticksde FogonazoenelsueloyanogastanConjurolibre . .",
-            "nov",
-            "usaConcentraciónArcana ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a79dfde89956.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sparklance Wand ⚠ (nombre en español por confirmar) ahora hace daño Arcano (antes Naturaleza).",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Más útil contra enemigos que resisten Naturaleza."
           ],
           [
-            "ExplosiónArcana(talentoArcano)vuelveadurar18s Sequitóel .",
-            "Blizzard 6",
-            "Siteaparece\"Research\" noes ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7af296b78439.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Granadas de hierro (Ingeniería): el vendedor ahora las paga a 1 plata 25 cobre (antes 5 platas).",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Ya no vale la pena venderlas al vendedor: guárdalas para los grupos grandes."
           ],
           [
-            "hechizo\"Research\":solodebestener\"Study\"traslamisión",
-            "nov",
-            "tuyo:sepierdealreconectar ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a73995a3872.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sastrería: bolsas de lana, seda y tejido mágico ahora piden 1 rollo más y tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de seda verde y negra: 12; Bolsa de tejido mágico rojo: 14). Las Zapatillas de seda terrestre ⚠ (Earthen Silk Slippers) dan menos daño con hechizos.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Si eres sastre, tus bolsas valen más. Las zapatillas siguen sirviendo, pero ya no son tan fuertes."
           ],
           [
-            "correspondiente .",
-            "",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec1fe5bc1920.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: ahora dan oro. Monturas de vendedor racial: ligadas al recogerlas.",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Entrega tus misiones al momento. Las mazmorras rinden más, pero aún dan menos que en el Classic original."
           ],
           [
-            "ElNiftyStopwatch(abaloriodeIngeniería)yanocompartereutilizacióncon",
-            "Blizzard 9",
-            "Puedesusarlosdosseguidospara"
-          ],
-          [
-            "Traslaciónniconotrosmovimientos .",
-            "nov",
-            "escapar ."
-          ],
-          [
-            "SparklanceWand⚠(nombreenespañolporconfirmar)ahorahacedaño",
-            "Blizzard",
-            "Másútilcontraenemigosque"
-          ],
-          [
-            "Arcano(antesNaturaleza) .",
-            "10nov",
-            "resistenNaturaleza ."
-          ],
-          [
-            "Granadasdehierro(Ingeniería):elvendedorahoralaspagaa1plata25",
-            "Blizzard",
-            "Yanovalelapenavenderlasal"
-          ],
-          [
-            "cobre(antes5platas) .",
-            "10nov",
-            "vendedor:guárdalasparalosgrupos"
-          ],
-          [
-            "",
-            "",
-            "grandes ."
-          ],
-          [
-            "Sastrería:bolsasdelana sedaytejidomágicoahorapiden1rollomásy ,",
-            "Blizzard 11",
-            "Sieressastre tusbolsasvalenmás , ."
-          ],
-          [
-            "tienenmáscasillas(Bolsadelanarojayverde:10;Mochiladesedaverdey",
-            "nov",
-            "Laszapatillassiguensirviendo pero ,"
-          ],
-          [
-            "negra:12;Bolsadetejidomágicorojo:14) LasZapatillasdesedaterrestre⚠ . (EarthenSilkSlippers)danmenosdañoconhechizos .",
-            "",
-            "yanosontanfuertes ."
-          ],
-          [
-            "Mazmorras:+50%deexperienciaporenemigo Misionesdenivel48omás: .",
-            "Blizzard 9",
-            "Entregatusmisionesalmomento ."
-          ],
-          [
-            "ahoradanoro Monturasdevendedorracial:ligadasalrecogerlas . .",
-            "y10nov",
-            "Lasmazmorrasrindenmás pero ,"
-          ],
-          [
-            "",
-            "",
-            "aúndanmenosqueenelClassic"
-          ],
-          [
-            "",
-            "",
-            "original ."
-          ],
-          [
-            "EncantarbotasybrazalesconEspírituinferiorahoradaEspíritudeverdad",
-            "Blizzard",
-            "ElEspírituaceleraturegeneración"
-          ],
-          [
-            "(antesdabaresistencia) .",
-            "10nov",
-            "demanáentrepeleas ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Encantar botas y brazales con Espíritu inferior ahora da Espíritu de verdad (antes daba resistencia).",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "El Espíritu acelera tu regeneración de maná entre peleas."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "Análisis: cómo se arma el Mago ahora. Los hotfixes no cambiaron al Mago de Escarcha, así que el análisis se basa en cómo funciona Forever"
+        "plain": "Análisis: cómo se arma el Mago ahora. Los hotfixes no cambiaron al Mago de Escarcha, así que el análisis se basa en cómo funciona Forever",
+        "rich": "Análisis: cómo se arma el Mago ahora. Los hotfixes no cambiaron al Mago de Escarcha, así que el análisis se basa en cómo funciona Forever",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "desde su lanzamiento:"
+        "plain": "desde su lanzamiento:",
+        "rich": "desde su lanzamiento:",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad : Descarga de Escarcha ralentiza,"
+        "plain": "Comunidad : Descarga de Escarcha ralentiza,",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: Descarga de Escarcha ralentiza, <img class=\"inline-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Mordiescarcha convierte esa"
+        "plain": "Mordiescarcha convierte esa",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\"> Mordiescarcha convierte esa",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Escarcha es la mejor especialización para subir"
+        "plain": "Escarcha es la mejor especialización para subir",
+        "rich": "Escarcha es la mejor especialización para subir",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "ralentización en congelación y"
+        "plain": "ralentización en congelación y",
+        "rich": "ralentización en congelación y <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lanza de hielo hace +300 % de daño al objetivo congelado. Los enemigos casi no te alcanzan y pierdes"
+        "plain": "Lanza de hielo hace +300 % de daño al objetivo congelado. Los enemigos casi no te alcanzan y pierdes",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo hace +300 % de daño al objetivo congelado. Los enemigos casi no te alcanzan y pierdes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "menos tiempo comiendo y bebiendo."
+        "plain": "menos tiempo comiendo y bebiendo.",
+        "rich": "menos tiempo comiendo y bebiendo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lanza de hielo es un talento (nivel 20, 10 puntos en Escarcha) con 8 s de reutilización. Por eso esta build va directo a ella: 10 puntos del 10 al"
+        "plain": "Lanza de hielo es un talento (nivel 20, 10 puntos en Escarcha) con 8 s de reutilización. Por eso esta build va directo a ella: 10 puntos del 10 al",
+        "rich": "Lanza de hielo es un talento ( nivel 20, 10 puntos en Escarcha ) con 8 s de reutilización. Por eso esta build va directo a ella: 10 puntos del 10 al",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "19 y Lanza de hielo al 20."
+        "plain": "19 y Lanza de hielo al 20.",
+        "rich": "19 y Lanza de hielo al 20.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Dedos de Escarcha (30) y Trizar (25) son el salto de daño: dos hechizos seguidos tratan al objetivo como congelado y con +50 % de crítico."
+        "plain": "Dedos de Escarcha (30) y Trizar (25) son el salto de daño: dos hechizos seguidos tratan al objetivo como congelado y con +50 % de crítico.",
+        "rich": "Dedos de Escarcha (30) y Trizar (25) son el salto de daño: dos hechizos seguidos tratan al objetivo como congelado y con +50 % de crítico.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad : spamear Descarga de Escarcha rango 1 para congelar barato (los rangos bajos casi no activan efectos),"
+        "plain": "Comunidad : spamear Descarga de Escarcha rango 1 para congelar barato (los rangos bajos casi no activan efectos),",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: spamear Descarga de Escarcha rango 1 para congelar barato ( los rangos bajos casi no activan efectos ),",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lo que ya no funciona"
+        "plain": "Lo que ya no funciona",
+        "rich": "Lo que ya no funciona",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "y el granjeo fácil con Ventisca (ahora ralentiza menos y rompe la congelación). Las varitas ya no suben con el poder con hechizos y tienes"
+        "plain": "y el granjeo fácil con Ventisca (ahora ralentiza menos y rompe la congelación). Las varitas ya no suben con el poder con hechizos y tienes",
+        "rich": "y el granjeo fácil con Ventisca ( ahora ralentiza menos y rompe la congelación ). Las varitas ya no suben con el poder con hechizos y tienes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "que quedarte quieto 0,5 s antes de disparar."
+        "plain": "que quedarte quieto 0,5 s antes de disparar.",
+        "rich": "que quedarte quieto 0,5 s antes de disparar.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Fuego y Arcano sirven del 1 al 20 (Bola de Fuego tiene 35 m de alcance), pero Escarcha no necesita reiniciar talentos y tiene todo el kit de"
+        "plain": "Fuego y Arcano sirven del 1 al 20 (Bola de Fuego tiene 35 m de alcance), pero Escarcha no necesita reiniciar talentos y tiene todo el kit de",
+        "rich": "Fuego y Arcano sirven del 1 al 20 ( Bola de Fuego tiene 35 m de alcance ), pero Escarcha no necesita reiniciar talentos y tiene todo el kit de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "área. Si no vas a granjear grupos, quedarte en Fuego también funciona. Comunidad"
+        "plain": "área. Si no vas a granjear grupos, quedarte en Fuego también funciona. Comunidad",
+        "rich": "área. Si no vas a granjear grupos, quedarte en Fuego también funciona. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -245,77 +256,38 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "NovadeEscarchaahoraserompecorrectamenteconeldañodeefectos",
-            "Blizzard 13",
-            "Notequedesdentrodetupropia"
-          ],
-          [
-            "ydeVentisca .",
-            "nov",
-            "VentiscaesperandoquelaNova"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Escarcha ahora se rompe correctamente con el daño de efectos y de Ventisca.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "No te quedes dentro de tu propia Ventisca esperando que la Nova aguante."
           ],
           [
             "",
-            "",
-            "aguante ."
-          ],
-          [
-            "Mazmorras:losenemigosdeunamazmorranodanexperienciaanadiedel",
-            "Blizzard 13",
-            "Subemazmorrascongentedenivel"
-          ],
-          [
-            "gruposisontrivialesparaalgunodesusmiembros El14denoviembre .",
-            "y14nov",
-            "parecido Unamigomuyporencimadel ."
-          ],
-          [
-            "Blizzardlosuavizó:soloseanulacuandoeljugadordemásnivelestámásde",
-            "",
-            "grupoyanoteregalaniveles ."
-          ],
-          [
-            "12nivelesporencimadelenemigo .",
-            "",
-            ""
-          ],
-          [
-            "Aturdimientos:secorrigióquelosjugadoresnotuvieranrendimientos",
-            "Blizzard 13",
-            "Dosaturdimientosseguidossobreel"
-          ],
-          [
-            "decrecientescontralosaturdimientosdelascriaturas nialaturdirlasellos , .",
-            "nov",
-            "mismoobjetivoduranmenos;no"
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
           ],
           [
             "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ],
+          [
             "",
-            "cuentesconencadenarlos ."
-          ],
-          [
-            "Objetoscorregidos:elAnillodelCanalizador(Channeler'sRing)dapodercon",
-            "Blizzard 13",
-            "PuedescambiarlaBandabenditadeluz"
-          ],
-          [
-            "hechizosenvezdeespíritu ylaBandabenditadeluz(BlessedBandofLight) ,",
-            "nov",
-            "porunAnillodelCanalizadorconPix"
-          ],
-          [
-            "pierdesugolpe Nombresdeobjetoseninglés⚠ . .",
-            "",
-            "Xizzix;elcambionosepuededeshacer ."
+            "Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -325,87 +297,50 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Cambio",
           "Fuente",
-          "Quéhacesahora"
+          "Qué haces ahora"
         ],
         "rows": [
           [
-            "Del 16 al 20 de noviembre no hubo cambios específicos del Mago La .",
-            "Blizzard 17",
-            "Siencuentrasunodelosdos esun ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Del 16 al 20 de noviembre no hubo cambios específicos del Mago. La build de Escarcha de esta guía sigue igual. Los bastones Whiteout y Crackling (nombres en inglés ⚠) quedan igualados: 25 Aguante, 25 Intelecto y 74 de poder con hechizos.",
+            "<span class=\"badge-src b\">Blizzard 17 nov</span>",
+            "Si encuentras uno de los dos, es un buen bastón para subir."
           ],
           [
-            "builddeEscarchadeestaguíasigueigual LosbastonesWhiteouty . Crackling(nombreseninglés⚠)quedanigualados:25Aguante 25 ,",
-            "nov",
-            "buenbastónparasubir ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mazmorras: cada jugador puede reiniciar y entrar como máximo 5 veces por hora a cada mazmorra (antes 10).",
+            "<span class=\"badge-src b\">Blizzard 20 nov</span>",
+            "Si granjeas una mazmorra en bucle, cuenta 5 entradas por hora, no 10. El granjeo de área al aire libre no tiene ese límite."
           ],
           [
-            "Intelectoy74depoderconhechizos .",
-            "",
-            ""
-          ],
-          [
-            "Mazmorras:cadajugadorpuedereiniciaryentrarcomomáximo5veces",
-            "Blizzard",
-            "Sigranjeasunamazmorraenbucle ,"
-          ],
-          [
-            "porhoraacadamazmorra(antes10) .",
-            "20nov",
-            "cuenta5entradasporhora no10 El , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cumbre de Roca Negra Superior: la vida y el daño de los enemigos vuelven a su nivel previsto. Necesita grupo completo.",
+            "<span class=\"badge-src b\">Blizzard 17 nov</span>",
+            "Ve con 5 jugadores preparados."
           ],
           [
             "",
-            "",
-            "granjeodeáreaalairelibrenotieneese"
+            "Poderío de Ventormenta y Bendición del Jefe de Guerra ⚠ (nombres en español por confirmar) se cancelan siempre al morir y ya no se aplican a criaturas.",
+            "<span class=\"badge-src b\">Blizzard 17 nov</span>",
+            "No mueras con el beneficio puesto: se pierde."
           ],
           [
             "",
-            "",
-            "límite ."
+            "JcJ: las misiones de la batalla por el Valle de Alterac piden nivel 58.",
+            "<span class=\"badge-src b\">Blizzard 17 nov</span>",
+            "Hasta el 58 no puedes aceptarlas."
           ],
           [
-            "CumbredeRocaNegraSuperior:lavidayeldañodelosenemigos",
-            "Blizzard 17",
-            "Vecon5jugadorespreparados ."
-          ],
-          [
-            "vuelvenasunivelprevisto Necesitagrupocompleto . .",
-            "nov",
-            ""
-          ],
-          [
-            "PoderíodeVentormentayBendicióndelJefedeGuerra⚠(nombresen",
-            "Blizzard 17",
-            "Nomuerasconelbeneficiopuesto:se"
-          ],
-          [
-            "españolporconfirmar)secancelansiemprealmoriryyanoseaplicana",
-            "nov",
-            "pierde ."
-          ],
-          [
-            "criaturas .",
-            "",
-            ""
-          ],
-          [
-            "JcJ:lasmisionesdelabatallaporelValledeAlteracpidennivel58 .",
-            "Blizzard 17",
-            "Hastael58nopuedesaceptarlas ."
-          ],
-          [
-            "",
-            "nov",
-            ""
-          ],
-          [
-            "Acampada:elHibridadordesemillasvuelveconvaloresnuevosy probabilidaddefallar ElsacodedormirdaauradeDescansoynose . puedeusarmontado .",
-            "Blizzard 17 y19nov",
-            "Combinarsemillasyapuedefallar:no metaslasquenoquierasperder ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a73995a3872.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Acampada: el Hibridador de semillas vuelve con valores nuevos y probabilidad de fallar. El saco de dormir da aura de Descanso y no se puede usar montado.",
+            "<span class=\"badge-src b\">Blizzard 17 y 19 nov</span>",
+            "Combinar semillas ya puede fallar: no metas las que no quieras perder."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -414,119 +349,206 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Nivel 1–9 (Valle de los Retos en Durotar (Trol y Orco) o Claros de Tirisfal (No-muerto)): empiezas con"
+        "plain": "Nivel 1–9 (Valle de los Retos en Durotar (Trol y Orco) o Claros de Tirisfal (No-muerto)): empiezas con",
+        "rich": "Nivel 1–9 ( Valle de los Retos en Durotar ( Trol y Orco ) o Claros de Tirisfal ( No - muerto )): empiezas con <img class=\"inline-ic\" src=\"assets/pdf-icons/49fc4d65b05a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bola de Fuego y"
+        "plain": "Bola de Fuego y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49fc4d65b05a.jpeg\" alt=\"\" loading=\"lazy\"> Bola de Fuego y <img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Armadura de"
+        "plain": "Armadura de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\"> Armadura de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Escarcha. Al 4 llegan"
+        "plain": "Escarcha. Al 4 llegan",
+        "rich": "Escarcha. Al 4 llegan <img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Descarga de Escarcha y"
+        "plain": "Descarga de Escarcha y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de Escarcha y <img class=\"inline-ic\" src=\"assets/pdf-icons/10fc643f1193.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Crear agua; al 6,"
+        "plain": "Crear agua; al 6,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/10fc643f1193.jpeg\" alt=\"\" loading=\"lazy\"> Crear agua; al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión de Fuego y"
+        "plain": "Explosión de Fuego y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Fuego y <img class=\"inline-ic\" src=\"assets/pdf-icons/3af733b7ff7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Conjurar comida; al 8,"
+        "plain": "Conjurar comida; al 8,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3af733b7ff7c.jpeg\" alt=\"\" loading=\"lazy\"> Conjurar comida; al 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Polimorfia."
+        "plain": "Polimorfia.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\"> Polimorfia.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Mantén"
+        "plain": "Mantén",
+        "rich": "Mantén <img class=\"inline-ic\" src=\"assets/pdf-icons/9ec7404f2049.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Intelecto Arcano y Armadura de Escarcha siempre."
+        "plain": "Intelecto Arcano y Armadura de Escarcha siempre.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9ec7404f2049.jpeg\" alt=\"\" loading=\"lazy\"> Intelecto Arcano y Armadura de Escarcha siempre.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 10–19: Nova de Escarcha al 10. Talentos: Descarga de Escarcha mejorada, Mordiescarcha y Nova mejorada. Consigue una varita lo antes"
+        "plain": "Nivel 10–19: Nova de Escarcha al 10. Talentos: Descarga de Escarcha mejorada, Mordiescarcha y Nova mejorada. Consigue una varita lo antes",
+        "rich": "Nivel 10–19: Nova de Escarcha al 10. Talentos: Descarga de Escarcha mejorada, Mordiescarcha y Nova mejorada. Consigue una varita lo antes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "posible."
+        "plain": "posible.",
+        "rich": "posible.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Evocación y"
+        "plain": "Evocación y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ede733b3af37.jpeg\" alt=\"\" loading=\"lazy\"> Evocación y <img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Ventisca. Aprende los teletransportes (Orgrimmar y Entrañas al 20; Cima del"
+        "plain": "Ventisca. Aprende los teletransportes (Orgrimmar y Entrañas al 20; Cima del",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\"> Ventisca. Aprende los teletransportes ( Orgrimmar y Entrañas al 20; Cima del",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20:"
+        "plain": "Nivel 20:",
+        "rich": "Nivel 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lanza de hielo,"
+        "plain": "Lanza de hielo,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo, <img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Traslación,"
+        "plain": "Traslación,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Traslación, <img class=\"inline-ic\" src=\"assets/pdf-icons/ede733b3af37.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trueno al 30) y úsalos en vez de la piedra de hogar."
+        "plain": "Trueno al 30) y úsalos en vez de la piedra de hogar.",
+        "rich": "Trueno al 30) y úsalos en vez de la piedra de hogar.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28."
+        "plain": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28.",
+        "rich": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28. <img class=\"inline-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Contrahechizo y"
+        "plain": "Contrahechizo y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo y <img class=\"inline-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión de Escarcha al 24,"
+        "plain": "Explosión de Escarcha al 24,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Escarcha al 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cono de frío al 26,"
+        "plain": "Cono de frío al 26,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío al 26, <img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Armadura de"
+        "plain": "Armadura de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\"> Armadura de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "hielo al 30."
+        "plain": "hielo al 30.",
+        "rich": "hielo al 30.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Dedos de Escarcha al 30. Mordedura helada y Escalofrío del invierno. Gema de maná desde el 28."
+        "plain": "Dedos de Escarcha al 30. Mordedura helada y Escalofrío del invierno. Gema de maná desde el 28.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha al 30. Mordedura helada y Escalofrío del invierno. Gema de maná desde el 28.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 30–40:"
+        "plain": "Nivel 30–40:",
+        "rich": "Nivel 30–40: <img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Barrera de hielo al 40. Misiones del 48 en adelante: ahora dan oro (10 nov)."
+        "plain": "Barrera de hielo al 40. Misiones del 48 en adelante: ahora dan oro (10 nov).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Barrera de hielo al 40. Misiones del 48 en adelante: ahora dan oro (10 nov ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 40–60:"
+        "plain": "Nivel 40–60:",
+        "rich": "Nivel 40–60: <img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -535,71 +557,122 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Lanza de hielo es un talento de Escarcha (nivel 20) con 8 s de reutilización y +300 % contra congelados. Comunidad (base de datos del"
+        "plain": "Lanza de hielo es un talento de Escarcha (nivel 20) con 8 s de reutilización y +300 % contra congelados. Comunidad (base de datos del",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo es un talento de Escarcha ( nivel 20) con 8 s de reutilización y +300 % contra congelados. <span class=\"badge-src c\">Comunidad</span> ( base de datos del",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "servidor)"
+        "plain": "servidor)",
+        "rich": "servidor )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Dedos de Escarcha y el nuevo"
+        "plain": "Dedos de Escarcha y el nuevo",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha y el nuevo <img class=\"inline-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Escalofrío del invierno (ahora potencia tu Cono de frío) son talentos nuevos en el árbol de Escarcha."
+        "plain": "Escalofrío del invierno (ahora potencia tu Cono de frío) son talentos nuevos en el árbol de Escarcha.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\"> Escalofrío del invierno ( ahora potencia tu Cono de frío ) son talentos nuevos en el árbol de Escarcha.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Bloqueo de hielo es un talento (fila 4 de Escarcha)."
+        "plain": "Bloqueo de hielo es un talento (fila 4 de Escarcha).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\"> Bloqueo de hielo es un talento ( fila 4 de Escarcha ). <img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Barrera de hielo es el talento final y además sube un 15 % tu daño de Escarcha."
+        "plain": "Barrera de hielo es el talento final y además sube un 15 % tu daño de Escarcha.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Barrera de hielo es el talento final y además sube un 15 % tu daño de Escarcha.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión de Escarcha: hechizo nuevo de Escarcha (24, 36 y 48), barato y rápido, que ralentiza. Comunidad"
+        "plain": "Explosión de Escarcha: hechizo nuevo de Escarcha (24, 36 y 48), barato y rápido, que ralentiza. Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Escarcha: hechizo nuevo de Escarcha (24, 36 y 48), barato y rápido, que ralentiza. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Arcano tiene"
+        "plain": "Arcano tiene",
+        "rich": "Arcano tiene <img class=\"inline-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Tromba de misiles y"
+        "plain": "Tromba de misiles y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\"> Tromba de misiles y <img class=\"inline-ic\" src=\"assets/pdf-icons/d874fafc1ebb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cólera Arcana; Fuego tiene"
+        "plain": "Cólera Arcana; Fuego tiene",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d874fafc1ebb.jpeg\" alt=\"\" loading=\"lazy\"> Cólera Arcana; Fuego tiene <img class=\"inline-ic\" src=\"assets/pdf-icons/493c0e8d2baa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Calentamiento y Descarga de Pirofrío. Son"
+        "plain": "Calentamiento y Descarga de Pirofrío. Son",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/493c0e8d2baa.jpeg\" alt=\"\" loading=\"lazy\"> Calentamiento y Descarga de Pirofrío. Son",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión Arcana,"
+        "plain": "Explosión Arcana,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\"> Explosión Arcana, <img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "opciones de nivel 60, no de subida."
+        "plain": "opciones de nivel 60, no de subida.",
+        "rich": "opciones de nivel 60, no de subida.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Varitas: ya no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. Comunidad"
+        "plain": "Varitas: ya no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. Comunidad",
+        "rich": "Varitas: ya no suben con el poder con hechizos y piden 0,5 s quieto antes de disparar. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad"
+        "plain": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad",
+        "rich": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Avisos del cliente: los hechizos nuevos no se colocan solos en la barra (ábrelos con P)."
+        "plain": "Avisos del cliente: los hechizos nuevos no se colocan solos en la barra (ábrelos con P).",
+        "rich": "Avisos del cliente: los hechizos nuevos no se colocan solos en la barra ( ábrelos con P ).",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -609,37 +682,32 @@
       {
         "type": "table",
         "headers": [
-          "Poderracial",
+          "Icono",
+          "Poder racial",
           "Tipo",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
-            "Iracundia",
-            "Activa·15s·3",
-            "+10%develocidaddelanzamientodehechizosydeataquedurante15s Comunidad (basede ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iracundia (Berserking)",
+            "Activa · 15 s · 3 min",
+            "+10 % de velocidad de lanzamiento de hechizos y de ataque durante 15 s. <span class=\"badge-src c\">Comunidad</span> (base de datos del servidor)"
           ],
           [
-            "(Berserking)",
-            "min",
-            "datosdelservidor)"
-          ],
-          [
-            "Matanzade bestias",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Matanza de bestias",
             "Pasiva",
-            "+5%dedañocontrabestias:DurotaryLosBaldíosestánllenosdeellas ."
+            "+5 % de daño contra bestias: Durotar y Los Baldíos están llenos de ellas."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17f00ade9597.jpeg\" alt=\"\" loading=\"lazy\">",
             "Regeneración",
             "Pasiva",
-            "+20%deregeneracióndevida yel20%sigueactivoencombate(textodelabasededatos) , ."
-          ],
-          [
-            "",
-            "",
-            "Algunasguíasladescribendistinto⚠ ."
+            "+20 % de regeneración de vida, y el 20 % sigue activo en combate (texto de la base de datos). Algunas guías la describen distinto ⚠."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -649,76 +717,46 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Raza",
-          "RacialesútilesparaMago",
-          "Quéteaporta"
+          "Raciales útiles para Mago",
+          "Qué te aporta"
         ],
         "rows": [
           [
-            "Trol(recomendado)",
-            "Iracundia(+10%develocidaddelanzamiento15s) ,",
-            "MásDescargasdeEscarchaporminutoen"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trol (recomendado)",
+            "Iracundia (+10 % de velocidad de lanzamiento 15 s), Matanza de bestias y Regeneración.",
+            "Más Descargas de Escarcha por minuto en cada pelea difícil y ventaja en las zonas de bestias."
           ],
           [
-            "",
-            "MatanzadebestiasyRegeneración .",
-            "cadapeleadifícilyventajaenlaszonasde"
-          ],
-          [
-            "",
-            "",
-            "bestias ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6904b12e6593.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c5181f6b7a1f.jpeg\" alt=\"\" loading=\"lazy\">",
             "No-muerto",
-            "Toquedelatumba:probabilidadderobarhastaun5% detuvidamáximaalenemigo(cada15s) Canibalizar(7 . %devidaymanácada2s)y Voluntaddelos Renegadoscontramiedos .",
-            "Muycómodoparamisiones Ojoengranjeo . degrupos:eldrenajedeToquedela tumba puede romper la Nova de Escarcha . Comunidad"
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6904b12e6593.jpeg\" alt=\"\" loading=\"lazy\"> Toque de la tumba: probabilidad de robar hasta un 5 % de tu vida máxima al enemigo (cada 15 s). <img class=\"inline-ic\" src=\"assets/pdf-icons/c5181f6b7a1f.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar (7 % de vida y maná cada 2 s) y <img class=\"inline-ic\" src=\"assets/pdf-icons/507189d65515.jpeg\" alt=\"\" loading=\"lazy\"> Voluntad de los Renegados contra miedos.",
+            "Muy cómodo para misiones. Ojo en granjeo de grupos: el drenaje de Toque de la tumba puede romper la Nova de Escarcha. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ff159e24227b.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/070c0be5e820.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Orco (nuevo como Mago en Forever)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff159e24227b.jpeg\" alt=\"\" loading=\"lazy\"> Furia sangrienta (+10 % de Poder con Hechizos 15 s, cada 2 min), <img class=\"inline-ic\" src=\"assets/pdf-icons/070c0be5e820.jpeg\" alt=\"\" loading=\"lazy\"> Trizar maldición y <img class=\"inline-ic\" src=\"assets/pdf-icons/da61c18b298c.jpeg\" alt=\"\" loading=\"lazy\"> Firmeza. Ordenar no sirve al Mago.",
+            "Buena ráfaga y defensa. Si ya juegas Orco, es una opción válida."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "Orco (nuevo como"
+        "plain": "Las guías de la comunidad coinciden: Trol o No-muerto son las mejores opciones de la Horda para subir, pero la diferencia es pequeña. Juega la raza que te guste.",
+        "rich": "Las guías de la comunidad coinciden: Trol o No - muerto son las mejores opciones de la Horda para subir, pero la diferencia es pequeña. Juega la raza que te guste.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Buena ráfaga y defensa. Si ya juegas Orco,"
-      },
-      {
-        "type": "line",
-        "text": "Furia sangrienta (+10 % de Poder con Hechizos 15 s,"
-      },
-      {
-        "type": "line",
-        "text": "Mago en Forever)"
-      },
-      {
-        "type": "line",
-        "text": "es una opción válida."
-      },
-      {
-        "type": "line",
-        "text": "cada 2 min),"
-      },
-      {
-        "type": "line",
-        "text": "Trizar maldición y"
-      },
-      {
-        "type": "line",
-        "text": "Firmeza. Ordenar no"
-      },
-      {
-        "type": "line",
-        "text": "sirve al Mago."
-      },
-      {
-        "type": "line",
-        "text": "Las guías de la comunidad coinciden: Trol o No-muerto son las mejores opciones de la Horda para subir, pero la diferencia es pequeña. Juega la raza que te guste."
-      },
-      {
-        "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       }
     ]
   },
@@ -728,147 +766,122 @@
       {
         "type": "table",
         "headers": [
-          "Hechizo/talento",
-          "Nivelesderango",
-          "CómofuncionaenForever"
+          "Icono",
+          "Hechizo / talento",
+          "Niveles de rango",
+          "Cómo funciona en Forever"
         ],
         "rows": [
           [
-            "DescargadeEscarcha",
-            "4 8 14 20 26 32 38 , , , , , , ,",
-            "Tuhechizoprincipal Usasiempreelrangomásalto:desdelabeta los . ,"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de Escarcha",
+            "4, 8, 14, 20, 26, 32, 38, 44, 50, 56, 60",
+            "Tu hechizo principal. Usa siempre el rango más alto: desde la beta, los rangos bajos casi nunca activan Mordiescarcha. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "",
-            "44 50 56 60 , , ,",
-            "rangosbajoscasinuncaactivanMordiescarcha Comunidad ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lanza de hielo (talento)",
+            "20 (talento), 28, 34, 42, 48, 56",
+            "Contra objetivos congelados hace +300 %. Úsala en cuanto el enemigo quede congelado: el daño rompe la congelación."
           ],
           [
-            "Lanzadehielo(talento)",
-            "20(talento) 28 34 42 , , , ,",
-            "Contraobjetivoscongeladoshace+300% Úsalaencuantoel ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nova de Escarcha",
+            "10, 26, 40, 54",
+            "Congela a los enemigos cercanos: Nova, paso atrás y Lanza de hielo."
           ],
           [
-            "",
-            "48 56 ,",
-            "enemigoquedecongelado:eldañorompelacongelación ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Explosión de Escarcha (nuevo en Forever)",
+            "24, 36, 48",
+            "Estallido de 1,5 s, barato, que ralentiza un 40 % 9 s. Útil para ralentizar barato a un segundo enemigo. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "NovadeEscarcha",
-            "10 26 40 54 , , ,",
-            "Congelaalosenemigoscercanos:Nova pasoatrásyLanzadehielo , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Explosión de Fuego",
+            "6, 14, 22, 30, 38, 46, 54",
+            "Remate instantáneo mientras te mueves."
           ],
           [
-            "ExplosióndeEscarcha",
-            "24 36 48 , ,",
-            "Estallidode15s barato queralentizaun40%9s Útilpararalentizar , , , ."
-          ],
-          [
-            "(nuevoenForever)",
-            "",
-            "baratoaunsegundoenemigo Comunidad ."
-          ],
-          [
-            "ExplosióndeFuego",
-            "6 14 22 30 38 46 54 , , , , , ,",
-            "Remateinstantáneomientrastemueves ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
             "Traslación",
             "20",
-            "20mhaciadelante ParaescaparorecolocartetraslaNova . ."
+            "20 m hacia delante. Para escapar o recolocarte tras la Nova."
           ],
           [
-            "Conodefrío",
-            "26 34 42 50 58 , , , ,",
-            "Ralentizaencono;conEscalofríodelinviernoa5acumulacionesesun"
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cono de frío",
+            "26, 34, 42, 50, 58",
+            "Ralentiza en cono; con Escalofrío del invierno a 5 acumulaciones es un golpe fuerte."
           ],
           [
-            "",
-            "",
-            "golpefuerte ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Deflagración Arcana",
+            "14, 22, 30, 38, 46, 54",
+            "Daño en área alrededor tuyo. Solo si granjeas grupos."
           ],
           [
-            "DeflagraciónArcana",
-            "14 22 30 38 46 54 , , , , ,",
-            "Daño en área alrededor tuyo Solo si granjeas grupos . ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\">",
             "Fogonazo",
-            "16 24 32 40 48 56 , , , , ,",
-            "Áreadefuego Desdeel9novsusticksenelsueloyanogastan ."
+            "16, 24, 32, 40, 48, 56",
+            "Área de fuego. Desde el 9 nov sus ticks en el suelo ya no gastan Conjuro libre. <span class=\"badge-src b\">Blizzard</span> Solo si granjeas grupos."
           ],
           [
-            "",
-            "",
-            "Conjuro libre Blizzard Solo si granjeas grupos . ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
             "Ventisca",
-            "20 28 36 44 52 60 , , , , ,",
-            "EnForeverralentizamenosyrompelacongelación Solosigranjeas ."
+            "20, 28, 36, 44, 52, 60",
+            "En Forever ralentiza menos y rompe la congelación. Solo si granjeas grupos. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "",
-            "",
-            "grupos Comunidad ."
-          ],
-          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\">",
             "Polimorfia",
-            "8 20 40 60 , , ,",
-            "Aíslaalenemigopeligrosodecadagrupo ."
+            "8, 20, 40, 60",
+            "Aísla al enemigo peligroso de cada grupo."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Contrahechizo",
             "24",
-            "Interrumpeasanadoresylanzadores ."
+            "Interrumpe a sanadores y lanzadores."
           ],
           [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ede733b3af37.jpeg\" alt=\"\" loading=\"lazy\">",
             "Evocación",
             "20",
-            "Recuperamanárápidoen8s(8mindereutilización) ."
+            "Recupera maná rápido en 8 s (8 min de reutilización)."
           ],
           [
-            "Armadura de Escarcha →",
-            "1 10 20 30 40 50 60 , , → , , ,",
-            "Armadurayralentizaaquientepega CambiaaArmadurademagoen ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Armadura de Escarcha → Armadura de hielo",
+            "1, 10, 20 → 30, 40, 50, 60",
+            "Armadura y ralentiza a quien te pega. Cambia a Armadura de mago en jefes de mazmorra."
           ],
           [
-            "Armaduradehielo",
-            "",
-            "jefesdemazmorra ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Barrera de hielo (talento)",
+            "40 (talento), 46, 52, 58",
+            "Escudo + daño de Escarcha (ver talentos)."
           ],
           [
-            "Barreradehielo(talento)",
-            "40(talento) 46 52 58 , , ,",
-            "Escudo+dañodeEscarcha(vertalentos) ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/10fc643f1193.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3af733b7ff7c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Crear agua y Conjurar comida",
+            "Agua 4, 10, 20, 30… · Comida 6, 12, 22, 32…",
+            "Nunca pagues bebida: conjura un montón antes de salir."
           ],
           [
-            "CrearaguayConjurar",
-            "Agua 4 , 10 , 20 , 30 … ·",
-            "Nuncapaguesbebida:conjuraunmontónantesdesalir ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/64c523d40dac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gemas de maná",
+            "Ágata 28 · Jade 38 · Citrino 48 · Rubí 58",
+            "Maná instantáneo para la pelea que se complica."
           ],
           [
-            "comida",
-            "Comida6 12 22 32 , , , …",
-            ""
-          ],
-          [
-            "Gemasdemaná",
-            "Ágata28·Jade38·",
-            "Manáinstantáneoparalapeleaquesecomplica ."
-          ],
-          [
-            "",
-            "Citrino48·Rubí58",
-            ""
-          ],
-          [
-            "IntelectoArcano",
-            "1 14 28 42 56 , , , ,",
-            "Siemprepuestoentiyentugrupo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9ec7404f2049.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intelecto Arcano",
+            "1, 14, 28, 42, 56",
+            "Siempre puesto en ti y en tu grupo."
           ]
-        ]
+        ],
+        "hasIconCol": true
       }
     ]
   },
@@ -877,227 +890,378 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Nivel 1 a 19"
+        "plain": "Nivel 1 a 19",
+        "rich": "Nivel 1 a 19",
+        "bold": false,
+        "sz": 8.625
       },
       {
         "type": "line",
-        "text": "1. Abre con"
+        "plain": "1. Abre con",
+        "rich": "1. Abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Descarga de Escarcha desde el alcance máximo y sigue lanzándola mientras el enemigo camina ralentizado."
+        "plain": "Descarga de Escarcha desde el alcance máximo y sigue lanzándola mientras el enemigo camina ralentizado.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de Escarcha desde el alcance máximo y sigue lanzándola mientras el enemigo camina ralentizado.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Explosión de Fuego como remate o mientras te mueves."
+        "plain": "Explosión de Fuego como remate o mientras te mueves.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Fuego como remate o mientras te mueves.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2."
+        "plain": "2.",
+        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3. Si llega a ti:"
+        "plain": "3. Si llega a ti:",
+        "rich": "3. Si llega a ti: <img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nova de Escarcha, da unos pasos atrás y vuelve a Descarga de Escarcha."
+        "plain": "Nova de Escarcha, da unos pasos atrás y vuelve a Descarga de Escarcha.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Escarcha, da unos pasos atrás y vuelve a Descarga de Escarcha.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4. Remata con la varita ("
+        "plain": "4. Remata con la varita (",
+        "rich": "4. Remata con la varita ( <img class=\"inline-ic\" src=\"assets/pdf-icons/a79dfde89956.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Disparar) para no gastar maná en un enemigo casi muerto."
+        "plain": "Disparar) para no gastar maná en un enemigo casi muerto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a79dfde89956.jpeg\" alt=\"\" loading=\"lazy\"> Disparar ) para no gastar maná en un enemigo casi muerto.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nivel 20 en adelante (con Lanza de hielo)"
+        "plain": "Nivel 20 en adelante (con Lanza de hielo)",
+        "rich": "Nivel 20 en adelante ( con Lanza de hielo )",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "2. Si",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mordiescarcha congela al objetivo, o si salta",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\"> Mordiescarcha congela al objetivo, o si salta <img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "1. Descarga de Escarcha desde lejos."
+        "plain": "Dedos de Escarcha (desde el 30):",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha ( desde el 30): <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2. Si"
+        "plain": "Lanza de hielo al instante. El daño rompe la",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo al instante. El daño rompe la",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Mordiescarcha congela al objetivo, o si salta"
+        "plain": "congelación: no esperes.",
+        "rich": "congelación: no esperes.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Dedos de Escarcha (desde el 30):"
+        "plain": "3. Si llega a ti: Nova de Escarcha → paso atrás → Lanza de hielo → Descarga de Escarcha.",
+        "rich": "3. Si llega a ti: Nova de Escarcha → paso atrás → Lanza de hielo → Descarga de Escarcha.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lanza de hielo al instante. El daño rompe la"
+        "plain": "Traslación si necesitas distancia rápido; Explosión de Fuego si el objetivo no está congelado y te estás moviendo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Traslación si necesitas distancia rápido; Explosión de Fuego si el objetivo no está congelado y te estás moviendo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "congelación: no esperes."
+        "plain": "4.",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Desde el 35: con 5 acumulaciones de Escalofrío del invierno,",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cono de frío es un golpe muy fuerte.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío es un golpe muy fuerte.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Desde el 40:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Barrera de hielo antes de la pelea (escudo + 15 % de daño de Escarcha 1 min).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Barrera de hielo antes de la pelea ( escudo + 15 % de daño de Escarcha 1 min ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3. Si llega a ti: Nova de Escarcha → paso atrás → Lanza de hielo → Descarga de Escarcha."
+        "plain": "Peleas contra enemigos de mayor nivel: un hechizo resistido te cuesta maná, daño y la ralentización. Adelanta Precisión 3/3 si te pasa mucho. Comunidad",
+        "rich": "Peleas contra enemigos de mayor nivel: un hechizo resistido te cuesta maná, daño y la ralentización. Adelanta Precisión 3/3 si te pasa mucho. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Granjeo de grupos de enemigos (área)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Comunidad : junta 3 o 4 enemigos,",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: junta 3 o 4 enemigos, <img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Traslación si necesitas distancia rápido; Explosión de Fuego si el objetivo no está congelado y te estás moviendo."
+        "plain": "Nova de Escarcha, paso atrás,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Escarcha, paso atrás, <img class=\"inline-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4."
+        "plain": "Fogonazo sobre el grupo",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"> Fogonazo sobre el grupo",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "5. Desde el 35: con 5 acumulaciones de Escalofrío del invierno,"
+        "plain": "Desde el 14, con",
+        "rich": "Desde el 14, con <img class=\"inline-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cono de frío es un golpe muy fuerte."
+        "plain": "Deflagración Arcana",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\"> Deflagración Arcana",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "6. Desde el 40:"
+        "plain": "congelado, luego",
+        "rich": "congelado, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Barrera de hielo antes de la pelea (escudo + 15 % de daño de Escarcha 1 min)."
+        "plain": "Cono de frío y Deflagración Arcana para rematar. Sigue siendo lo más fiable hasta grupos de 7.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío y Deflagración Arcana para rematar. Sigue siendo lo más fiable hasta grupos de 7.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Peleas contra enemigos de mayor nivel: un hechizo resistido te cuesta maná, daño y la ralentización. Adelanta Precisión 3/3 si te pasa mucho. Comunidad"
+        "plain": "Desde el 20, con",
+        "rich": "Desde el 20, con <img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "6. Granjeo de grupos de enemigos (área)"
+        "plain": "Ventisca (grupos de 8 a 10):",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\"> Ventisca ( grupos de 8 a 10):",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad : junta 3 o 4 enemigos,"
+        "plain": "1. Junta a los enemigos y mantenlos pegados a ti con Deflagración Arcana.",
+        "rich": "1. Junta a los enemigos y mantenlos pegados a ti con Deflagración Arcana.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Nova de Escarcha, paso atrás,"
+        "plain": "2. Empieza la Ventisca en el último segundo de la Nova: en Forever la Ventisca rompe la congelación y los separa si la tiras antes.",
+        "rich": "2. Empieza la Ventisca en el último segundo de la Nova: en Forever la Ventisca rompe la congelación y los separa si la tiras antes.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Al terminar la Ventisca, Cono de frío para mantenerlos lentos hasta que vuelva la Nova.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "4. Segunda Nova → Fogonazo sobre el grupo congelado → Cono de frío al caer (críticos de Trizar) → 2 Deflagraciones para los que huyen.",
+        "rich": "4. Segunda Nova → Fogonazo sobre el grupo congelado → Cono de frío al caer ( críticos de Trizar ) → 2 Deflagraciones para los que huyen.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Fogonazo sobre el grupo"
+        "plain": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla.",
+        "rich": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla. <img class=\"inline-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desde el 14, con"
+        "plain": "Bloqueo de hielo salva una pelea que sale mal.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\"> Bloqueo de hielo salva una pelea que sale mal.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Deflagración Arcana"
+        "plain": "Elige sitio por el rango de tus hechizos de área, no por el color de los enemigos.",
+        "rich": "Elige sitio por el rango de tus hechizos de área, no por el color de los enemigos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "congelado, luego"
+        "plain": "Lleva pociones de maná, gema de maná y granadas (las Granadas de hierro ahora valen poco en el vendedor: úsalas).",
+        "rich": "Lleva pociones de maná, gema de maná y granadas ( las Granadas de hierro ahora valen poco en el vendedor: úsalas ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cono de frío y Deflagración Arcana para rematar. Sigue siendo lo más fiable hasta grupos de 7."
+        "plain": "Granjeo de oro en área: el punto fuerte del Mago",
+        "rich": "Granjeo de oro en área: el punto fuerte del Mago",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Desde el 20, con"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Ventisca (grupos de 8 a 10):"
+        "plain": "El Mago de Escarcha es la clase que mejor junta grupos de enemigos: todo lo que sueltan es oro y objetos para vender, y la experiencia va",
+        "rich": "El Mago de Escarcha es la clase que mejor junta grupos de enemigos: todo lo que sueltan es oro y objetos para vender, y la experiencia va",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "1. Junta a los enemigos y mantenlos pegados a ti con Deflagración Arcana."
+        "plain": "incluida. Lugares que recomienda la comunidad, por rango de nivel ⚠ (en Forever no todos están probados):",
+        "rich": "incluida. Lugares que recomienda la comunidad, por rango de nivel ⚠ ( en Forever no todos están probados ):",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "2. Empieza la Ventisca en el último segundo de la Nova: en Forever la Ventisca rompe la congelación y los separa si la tiras antes."
+        "plain": "10-20: Alianza: furbolgs de Costa Oscura y, desde el 14, los campamentos Defias de los Páramos de Poniente. Horda: leones y zancudas de",
+        "rich": "10-20: Alianza: furbolgs de Costa Oscura y, desde el 14, los campamentos Defias de los Páramos de Poniente. Horda: leones y zancudas de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "3. Al terminar la Ventisca, Cono de frío para mantenerlos lentos hasta que vuelva la Nova."
+        "plain": "Los Baldíos.",
+        "rich": "Los Baldíos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "4. Segunda Nova → Fogonazo sobre el grupo congelado → Cono de frío al caer (críticos de Trizar) → 2 Deflagraciones para los que huyen."
+        "plain": "20-30: Campos de Trabalomas, gnolls Pielmusgo de Los Humedales, y el Cerro del Cuervo y los huargen del Bosque del Ocaso.",
+        "rich": "20-30: Campos de Trabalomas, gnolls Pielmusgo de Los Humedales, y el Cerro del Cuervo y los huargen del Bosque del Ocaso.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla."
+        "plain": "30-40: Mina Azurita, granja de Dabyrie y Go'Shek en Arathi, múrlocs de Marjal Revolcafango.",
+        "rich": "30-40: Mina Azurita, granja de Dabyrie y Go &#x27; Shek en Arathi, múrlocs de Marjal Revolcafango.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bloqueo de hielo salva una pelea que sale mal."
+        "plain": "35-45: Riverglades (zona nueva de Forever, nombre en inglés ⚠), aún sin probar.",
+        "rich": "35-45: Riverglades ( zona nueva de Forever, nombre en inglés ⚠ ), aún sin probar.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Elige sitio por el rango de tus hechizos de área, no por el color de los enemigos."
+        "plain": "40-50: Cala del Aparejo Perdido y campamentos de bandidos (Wastewander ⚠) en Tanaris.",
+        "rich": "40-50: Cala del Aparejo Perdido y campamentos de bandidos ( Wastewander ⚠ ) en Tanaris.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Lleva pociones de maná, gema de maná y granadas (las Granadas de hierro ahora valen poco en el vendedor: úsalas)."
+        "plain": "50-60: trols de Frondavil, campamentos Escarlata de las Tierras de la Peste.",
+        "rich": "50-60: trols de Frondavil, campamentos Escarlata de las Tierras de la Peste.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Granjeo de oro en área: el punto fuerte del Mago"
+        "plain": "Dónde NO: una sola mazmorra de 40 a 52 casi no funciona (la experiencia de mazmorra sigue baja y ahora hay un máximo de 5 entradas por",
+        "rich": "Dónde NO: una sola mazmorra de 40 a 52 casi no funciona ( la experiencia de mazmorra sigue baja y ahora hay un máximo de 5 entradas por",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "hora, 20 nov). Vende la basura en cuanto valga unos 50 cobres.",
+        "rich": "hora, 20 nov ). Vende la basura en cuanto valga unos 50 cobres.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "El Mago de Escarcha es la clase que mejor junta grupos de enemigos: todo lo que sueltan es oro y objetos para vender, y la experiencia va"
-      },
-      {
-        "type": "line",
-        "text": "incluida. Lugares que recomienda la comunidad, por rango de nivel ⚠ (en Forever no todos están probados):"
-      },
-      {
-        "type": "line",
-        "text": "10-20: Alianza: furbolgs de Costa Oscura y, desde el 14, los campamentos Defias de los Páramos de Poniente. Horda: leones y zancudas de"
-      },
-      {
-        "type": "line",
-        "text": "Los Baldíos."
-      },
-      {
-        "type": "line",
-        "text": "20-30: Campos de Trabalomas, gnolls Pielmusgo de Los Humedales, y el Cerro del Cuervo y los huargen del Bosque del Ocaso."
-      },
-      {
-        "type": "line",
-        "text": "30-40: Mina Azurita, granja de Dabyrie y Go'Shek en Arathi, múrlocs de Marjal Revolcafango."
-      },
-      {
-        "type": "line",
-        "text": "35-45: Riverglades (zona nueva de Forever, nombre en inglés ⚠), aún sin probar."
-      },
-      {
-        "type": "line",
-        "text": "40-50: Cala del Aparejo Perdido y campamentos de bandidos (Wastewander ⚠) en Tanaris."
-      },
-      {
-        "type": "line",
-        "text": "50-60: trols de Frondavil, campamentos Escarlata de las Tierras de la Peste."
-      },
-      {
-        "type": "line",
-        "text": "Dónde NO: una sola mazmorra de 40 a 52 casi no funciona (la experiencia de mazmorra sigue baja y ahora hay un máximo de 5 entradas por"
-      },
-      {
-        "type": "line",
-        "text": "hora, 20 nov). Vende la basura en cuanto valga unos 50 cobres."
-      },
-      {
-        "type": "line",
-        "text": "Fuente: guía de Mago de Conquest Capped (rev. 8 nov) y comunidad. Nombres de zonas en español de Wowhead Classic ⚠ por confirmar en tu cliente."
+        "plain": "Fuente: guía de Mago de Conquest Capped (rev. 8 nov) y comunidad. Nombres de zonas en español de Wowhead Classic ⚠ por confirmar en tu cliente.",
+        "rich": "Fuente: guía de Mago de Conquest Capped ( rev. 8 nov ) y comunidad. Nombres de zonas en español de Wowhead Classic ⚠ por confirmar en tu cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1106,11 +1270,17 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior, Dedos de Escarcha pide Lanza de hielo y Barrera de hielo"
+        "plain": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior, Dedos de Escarcha pide Lanza de hielo y Barrera de hielo",
+        "rich": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior, Dedos de Escarcha pide Lanza de hielo y Barrera de hielo",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "pide Mordedura helada. Propuesta basada en la build de misiones de la comunidad."
+        "plain": "pide Mordedura helada. Propuesta basada en la build de misiones de la comunidad.",
+        "rich": "pide Mordedura helada. <span class=\"badge-src n\">Propuesta</span> basada en la build de misiones de la comunidad.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "table",
@@ -1118,330 +1288,298 @@
           "Niveles",
           "Icono",
           "Talento",
-          "EfectoenForever"
+          "Efecto en Forever"
         ],
         "rows": [
           [
             "10–14",
-            "",
-            "DescargadeEscarcha",
-            "−0 ,5 s al lanzamiento de Descarga de Escarcha (0 ,1 s por punto) Comunidad ."
-          ],
-          [
-            "",
-            "",
-            "mejorada5/5",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/08cbffad0e44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de Escarcha mejorada 5/5",
+            "−0,5 s al lanzamiento de Descarga de Escarcha (0,1 s por punto). <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
             "15–17",
-            "",
-            "Mordiescarcha3/3",
-            "Tusralentizacionestienenun15%deprobabilidaddecongelar5s:esloqueabretus"
-          ],
-          [
-            "",
-            "",
-            "",
-            "Lanzas de hielo Quítalo si vas a granjear grupos (ver variantes) . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mordiescarcha 3/3",
+            "Tus ralentizaciones tienen un 15 % de probabilidad de congelar 5 s: es lo que abre tus Lanzas de hielo. Quítalo si vas a granjear grupos (ver variantes)."
           ],
           [
             "18–19",
-            "",
-            "NovadeEscarcha",
-            "−4 s a la Nova de Escarcha: más ventanas de congelación para Lanza de hielo ."
-          ],
-          [
-            "",
-            "",
-            "mejorada2/2",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/648cf784fcdc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nova de Escarcha mejorada 2/2",
+            "−4 s a la Nova de Escarcha: más ventanas de congelación para Lanza de hielo."
           ],
           [
             "20",
-            "",
-            "Lanzadehielo1/1",
-            "La pieza clave Instantánea 8 s de reutilización +300 % de daño contra objetivos . , ,"
-          ],
-          [
-            "",
-            "",
-            "",
-            "congelados Requiere10puntosenEscarcha Losrangossiguientessecompranal . ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "entrenador(28 34 42 48 56) , , , , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lanza de hielo 1/1",
+            "La pieza clave. Instantánea, 8 s de reutilización, +300 % de daño contra objetivos congelados. Requiere 10 puntos en Escarcha. Los rangos siguientes se compran al entrenador (28, 34, 42, 48, 56)."
           ],
           [
             "21–23",
-            "",
-            "CanalizacióndeEscarcha",
-            "−15 % de maná y −30 % de amenaza en tus hechizos de Escarcha ."
-          ],
-          [
-            "",
-            "",
-            "3/3",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d6d0ec24709.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Canalización de Escarcha 3/3",
+            "−15 % de maná y −30 % de amenaza en tus hechizos de Escarcha."
           ],
           [
             "24",
-            "",
-            "Ventiscamejorada1/3",
-            "LaVentiscaralentiza(ycuentacomoefectodeescalofrío) Unpuntobastaparamisiones . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1bfb50b478bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ventisca mejorada 1/3",
+            "La Ventisca ralentiza (y cuenta como efecto de escalofrío). Un punto basta para misiones."
           ],
           [
             "25–27",
-            "",
-            "Trizar3/3",
-            "+50%deprobabilidaddecríticodetodostushechizoscontraobjetivoscongelados(el"
-          ],
-          [
-            "",
-            "",
-            "",
-            "textodelclientemuestraunvalormenorporunerrordeescalado;lacifrarealsaledelos"
-          ],
-          [
-            "",
-            "",
-            "",
-            "datosdeljuego) Comunidad ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a86489b755e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trizar 3/3",
+            "+50 % de probabilidad de crítico de todos tus hechizos contra objetivos congelados (el texto del cliente muestra un valor menor por un error de escalado; la cifra real sale de los datos del juego). <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
             "28",
-            "",
-            "Bloqueodehielo1/1",
-            "EnForeveresuntalento:10sinmuneatodo Tesalvadeunapeleaperdida . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bloqueo de hielo 1/1",
+            "En Forever es un talento: 10 s inmune a todo. Te salva de una pelea perdida."
           ],
           [
             "29",
-            "",
-            "Escarchapermanente1/3",
-            "Completalos20puntosparalafiladeDedosdeEscarcha ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/90d3732e50ad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escarcha permanente 1/3",
+            "Completa los 20 puntos para la fila de Dedos de Escarcha."
           ],
           [
             "30–31",
-            "",
-            "DedosdeEscarcha2/2",
-            "Tusralentizacionestienenun15%deprobabilidaddequetus2siguienteshechizostraten"
-          ],
-          [
-            "",
-            "",
-            "",
-            "alobjetivocomocongelado(15s):LanzadehielosinnecesitarNova RequiereLanzade ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "hielo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dedos de Escarcha 2/2",
+            "Tus ralentizaciones tienen un 15 % de probabilidad de que tus 2 siguientes hechizos traten al objetivo como congelado (15 s): Lanza de hielo sin necesitar Nova. Requiere Lanza de hielo."
           ],
           [
             "32",
-            "",
-            "Mordedurahelada1/1",
-            "ReiniciatushechizosdeEscarcha:segundaNova segundoBloqueodehielo Requisitode , ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "Barreradehielo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8240402826bc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mordedura helada 1/1",
+            "Reinicia tus hechizos de Escarcha: segunda Nova, segundo Bloqueo de hielo. Requisito de Barrera de hielo."
           ],
           [
             "33–34",
-            "",
-            "Fragmentosdehielo2/5",
-            "MásdañocríticodeEscarchaycompletalos25puntos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca90c8caac26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fragmentos de hielo 2/5",
+            "Más daño crítico de Escarcha y completa los 25 puntos."
           ],
           [
             "35–39",
-            "",
-            "Escalofríodelinvierno5/5",
-            "DescargadeEscarchayLanzadehieloconDedosdeEscarchaacumulanEscalofrío"
-          ],
-          [
-            "",
-            "",
-            "",
-            "invernal(hasta5):tusiguienteConodefríorecibe+20%dedañoporacumulaciónymás"
-          ],
-          [
-            "",
-            "",
-            "",
-            "poderconhechizos Comunidad (valoresdelosdatosdeljuego) . ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escalofrío del invierno 5/5",
+            "Descarga de Escarcha y Lanza de hielo con Dedos de Escarcha acumulan Escalofrío invernal (hasta 5): tu siguiente Cono de frío recibe +20 % de daño por acumulación y más poder con hechizos. <span class=\"badge-src c\">Comunidad</span> (valores de los datos del juego)."
           ],
           [
             "40",
-            "",
-            "Barreradehielo1/1",
-            "Escudoqueabsorbedañoyteda+15%dedañodeEscarchadurante1min;conel"
-          ],
-          [
-            "",
-            "",
-            "",
-            "escudoactivo +5%másynopierdestiempodelanzamientoalrecibirgolpes , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Barrera de hielo 1/1",
+            "Escudo que absorbe daño y te da +15 % de daño de Escarcha durante 1 min; con el escudo activo, +5 % más y no pierdes tiempo de lanzamiento al recibir golpes."
           ],
           [
             "41–43",
-            "",
-            "Fragmentosdehielo5/5",
-            "+100%dedañocríticoextradeEscarcha:tusLanzasdehielocríticaspeganmuchísimo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca90c8caac26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fragmentos de hielo 5/5",
+            "+100 % de daño crítico extra de Escarcha: tus Lanzas de hielo críticas pegan muchísimo."
           ],
           [
             "44–46",
-            "",
-            "Conodefríomejorado3/3",
-            "+15%dedañodeConodefrío;conEscalofríodelinviernoesturemate ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8ef6ee0c895a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cono de frío mejorado 3/3",
+            "+15 % de daño de Cono de frío; con Escalofrío del invierno es tu remate."
           ],
           [
             "47–48",
-            "",
-            "Alcanceártico2/2",
-            "MásalcanceparaDescargadeEscarcha LanzadehieloyVentisca ymásradioparaNova , ,"
-          ],
-          [
-            "",
-            "",
-            "",
-            "yCono ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2081c3eb79a5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Alcance ártico 2/2",
+            "Más alcance para Descarga de Escarcha, Lanza de hielo y Ventisca, y más radio para Nova y Cono."
           ],
           [
             "49–51",
-            "",
-            "Precisión3/3",
-            "+6%deprobabilidaddeacertarconhechizos Adelántalosipeleasmuchocontra ."
-          ],
-          [
-            "",
-            "",
-            "",
-            "enemigosdemayornivel ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/acae79d1ffa8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Precisión 3/3",
+            "+6 % de probabilidad de acertar con hechizos. Adelántalo si peleas mucho contra enemigos de mayor nivel."
           ],
           [
             "52–55",
-            "",
-            "Ventiscamejorada3/3y Escarchapermanente3/3",
-            "Máscontrolparalaspeleasconvariosenemigos ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1bfb50b478bb.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/90d3732e50ad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ventisca mejorada 3/3 y Escarcha permanente 3/3",
+            "Más control para las peleas con varios enemigos."
           ],
           [
             "56–57",
-            "",
-            "CustodiadeEscarcha2/2",
-            "+15%dearmadurayresistenciasdeArmaduradeEscarchaydehielo ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac1c95ad59cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Custodia de Escarcha 2/2",
+            "+15 % de armadura y resistencias de Armadura de Escarcha y de hielo."
           ],
           [
             "58–60",
-            "",
-            "RecuperaciónArcana3/3",
-            "Armaduraigualal50%detuIntelecto Terminalos51puntos:48Escarcha/3Arcano . ."
-          ],
-          [
-            "",
-            "",
-            "(Arcano)",
-            ""
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9bcc434659bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Recuperación Arcana 3/3 (Arcano)",
+            "Armadura igual al 50 % de tu Intelecto. Termina los 51 puntos: 48 Escarcha / 3 Arcano."
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Variantes"
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Propuesta"
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Build de área: cambia Mordiescarcha 3/3 por Escarcha permanente 3/3 (las congelaciones al azar separan el grupo)."
+        "plain": "Build de área: cambia Mordiescarcha 3/3 por Escarcha permanente 3/3 (las congelaciones al azar separan el grupo).",
+        "rich": "Build de área: cambia Mordiescarcha 3/3 por Escarcha permanente 3/3 ( las congelaciones al azar separan el grupo ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Inicio con Tromba de misiles (Warcraft Tavern): 7 puntos en Arcano primero (Especialización en varitas 2/2, Recuperación Arcana 3/3 y"
+        "plain": "Inicio con Tromba de misiles (Warcraft Tavern): 7 puntos en Arcano primero (Especialización en varitas 2/2, Recuperación Arcana 3/3 y",
+        "rich": "Inicio con Tromba de misiles ( Warcraft Tavern ): 7 puntos en Arcano primero ( Especialización en varitas 2/2, Recuperación Arcana 3/3 y <img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Tromba de misiles 2/2) para Misiles Arcanos gratis. Retrasa Lanza de hielo hasta el 27."
+        "plain": "Tromba de misiles 2/2) para Misiles Arcanos gratis. Retrasa Lanza de hielo hasta el 27.",
+        "rich": "Tromba de misiles 2/2) para Misiles Arcanos gratis. Retrasa Lanza de hielo hasta el 27.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Talento de Legado \"Talented\" ⚠ (nombre en inglés): da 5 puntos extra pronto en un personaje secundario y adelanta Lanza de hielo o"
+        "plain": "Talento de Legado \"Talented\" ⚠ (nombre en inglés): da 5 puntos extra pronto en un personaje secundario y adelanta Lanza de hielo o",
+        "rich": "Talento de Legado &quot; Talented &quot; ⚠ ( nombre en inglés ): da 5 puntos extra pronto en un personaje secundario y adelanta Lanza de hielo o",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Trizar. Este orden no cuenta esos puntos."
+        "plain": "Trizar. Este orden no cuenta esos puntos.",
+        "rich": "Trizar. Este orden no cuenta esos puntos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Build alternativa para mazmorras y grupo: 41 Escarcha / 10 Arcano"
+        "plain": "Build alternativa para mazmorras y grupo: 41 Escarcha / 10 Arcano",
+        "rich": "Build alternativa para mazmorras y grupo: 41 Escarcha / 10 Arcano",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "⚠"
+        "plain": "⚠",
+        "rich": "⚠",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Comunidad"
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",
-        "text": "Cambia a esta build cuando vayas a mazmorras o a grupo. Es la misma base de Escarcha, con 10 puntos de Arcano en vez de los 7 últimos de"
+        "plain": "Cambia a esta build cuando vayas a mazmorras o a grupo. Es la misma base de Escarcha, con 10 puntos de Arcano en vez de los 7 últimos de",
+        "rich": "Cambia a esta build cuando vayas a mazmorras o a grupo. Es la misma base de Escarcha, con 10 puntos de Arcano en vez de los 7 últimos de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Escarcha y Arcano de la build principal. Claves:"
+        "plain": "Escarcha y Arcano de la build principal. Claves:",
+        "rich": "Escarcha y Arcano de la build principal. Claves:",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Escalofrío del invierno 5/5 y"
+        "plain": "Escalofrío del invierno 5/5 y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\"> Escalofrío del invierno 5/5 y <img class=\"inline-ic\" src=\"assets/pdf-icons/8ef6ee0c895a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cono de frío mejorado 3/3: Descargas de Escarcha para acumular y Cono de frío como"
+        "plain": "Cono de frío mejorado 3/3: Descargas de Escarcha para acumular y Cono de frío como",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8ef6ee0c895a.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío mejorado 3/3: Descargas de Escarcha para acumular y Cono de frío como",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "golpe final contra los enemigos de delante."
+        "plain": "golpe final contra los enemigos de delante.",
+        "rich": "golpe final contra los enemigos de delante.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Tromba de misiles 2/2: cada Descarga de Escarcha tiene un 20 % de hacer que tus próximos Misiles Arcanos sean gratis y"
+        "plain": "Tromba de misiles 2/2: cada Descarga de Escarcha tiene un 20 % de hacer que tus próximos Misiles Arcanos sean gratis y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\"> Tromba de misiles 2/2: cada Descarga de Escarcha tiene un 20 % de hacer que tus próximos Misiles Arcanos sean gratis y",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "disparen el doble de rápido. Si te sale tras una Descarga, lanza los Misiles antes de la siguiente."
+        "plain": "disparen el doble de rápido. Si te sale tras una Descarga, lanza los Misiles antes de la siguiente.",
+        "rich": "disparen el doble de rápido. Si te sale tras una Descarga, lanza los Misiles antes de la siguiente.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Concentración Arcana 3/3: un 6 % de Conjuro libre al impactar, ideal para Ventiscas gratis en mazmorra larga. Desde el 9 nov su"
+        "plain": "Concentración Arcana 3/3: un 6 % de Conjuro libre al impactar, ideal para Ventiscas gratis en mazmorra larga. Desde el 9 nov su",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"> Concentración Arcana 3/3: un 6 % de Conjuro libre al impactar, ideal para Ventiscas gratis en mazmorra larga. Desde el 9 nov su",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "probabilidad se reparte entre el lanzamiento y cada misil."
+        "plain": "probabilidad se reparte entre el lanzamiento y cada misil.",
+        "rich": "probabilidad se reparte entre el lanzamiento y cada misil.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Mantén Barrera de hielo antes de cada pelea (+15 % de daño de Escarcha) y Armadura de mago con jefes lanzadores."
+        "plain": "Mantén Barrera de hielo antes de cada pelea (+15 % de daño de Escarcha) y Armadura de mago con jefes lanzadores.",
+        "rich": "Mantén Barrera de hielo antes de cada pelea (+15 % de daño de Escarcha ) y Armadura de mago con jefes lanzadores.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Fuente: ForeverDB, build «Frost dungeon at 60» (datos del 20 nov, parche 1.60.1). Ojo: ForeverDB avisa de que el nivel 60 no se pudo probar en la beta (se detuvo en el"
+        "plain": "Fuente: ForeverDB, build «Frost dungeon at 60» (datos del 20 nov, parche 1.60.1). Ojo: ForeverDB avisa de que el nivel 60 no se pudo probar en la beta (se detuvo en el",
+        "rich": "Fuente: ForeverDB, build « Frost dungeon at 60» ( datos del 20 nov, parche 1.60.1). Ojo: ForeverDB avisa de que el nivel 60 no se pudo probar en la beta ( se detuvo en el",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "30): es un plan hecho con los datos del cliente, sin probar en juego."
+        "plain": "30): es un plan hecho con los datos del cliente, sin probar en juego.",
+        "rich": "30): es un plan hecho con los datos del cliente, sin probar en juego.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1450,31 +1588,52 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Misiones: Poder con hechizos → Intelecto → Espíritu → Aguante. En Forever las armas de lanzador tienen poder con hechizos de verdad: un"
+        "plain": "Misiones: Poder con hechizos → Intelecto → Espíritu → Aguante. En Forever las armas de lanzador tienen poder con hechizos de verdad: un",
+        "rich": "Misiones: Poder con hechizos → Intelecto → Espíritu → Aguante. En Forever las armas de lanzador tienen poder con hechizos de verdad: un",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "bastón o una daga mejor es más daño. Comunidad"
+        "plain": "bastón o una daga mejor es más daño. Comunidad",
+        "rich": "bastón o una daga mejor es más daño. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Granjeo de área: Intelecto y Aguante primero (más maná y vida = grupos más grandes)."
+        "plain": "Granjeo de área: Intelecto y Aguante primero (más maná y vida = grupos más grandes).",
+        "rich": "Granjeo de área: Intelecto y Aguante primero ( más maná y vida = grupos más grandes ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Los objetos verdes \"del Águila\" y \"del Hechicero\" ⚠ son los mejores para los dos estilos."
+        "plain": "Los objetos verdes \"del Águila\" y \"del Hechicero\" ⚠ son los mejores para los dos estilos.",
+        "rich": "Los objetos verdes &quot; del Águila &quot; y &quot; del Hechicero &quot; ⚠ son los mejores para los dos estilos.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Varita: consíguela pronto. Los encantadores hacen una varita mágica menor al nivel 5 y una mayor al 13 ⚠ (nombres por confirmar). Aceite de"
+        "plain": "Varita: consíguela pronto. Los encantadores hacen una varita mágica menor al nivel 5 y una mayor al 13 ⚠ (nombres por confirmar). Aceite de",
+        "rich": "Varita: consíguela pronto. Los encantadores hacen una varita mágica menor al nivel 5 y una mayor al 13 ⚠ ( nombres por confirmar ). Aceite de",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "zahorí menor ⚠ para el arma al principio."
+        "plain": "zahorí menor ⚠ para el arma al principio.",
+        "rich": "zahorí menor ⚠ para el arma al principio.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Usa \"Comprender pergamino\" ⚠ (Comprehend Scroll) con los pergaminos que encuentras: dan bonificaciones temporales gratis."
+        "plain": "Usa \"Comprender pergamino\" ⚠ (Comprehend Scroll) con los pergaminos que encuentras: dan bonificaciones temporales gratis.",
+        "rich": "Usa &quot; Comprender pergamino &quot; ⚠ ( Comprehend Scroll ) con los pergaminos que encuentras: dan bonificaciones temporales gratis.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1484,35 +1643,40 @@
       {
         "type": "table",
         "headers": [
+          "Icono",
           "Hechizo",
-          "¿Comprarcadarango?"
+          "¿Comprar cada rango?"
         ],
         "rows": [
           [
-            "DescargadeEscarcha Lanzadehielo NovadeEscarcha Intelecto , , , Arcano Crearagua Conjurarcomida , ,",
-            "Sí siempre , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de Escarcha, Lanza de hielo, Nova de Escarcha, Intelecto Arcano, Crear agua, Conjurar comida",
+            "Sí, siempre."
           ],
           [
-            "DeflagraciónArcana Fogonazo Ventisca , ,",
-            "Solosigranjeasgrupos Sisolohaces ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Deflagración Arcana, Fogonazo, Ventisca",
+            "Solo si granjeas grupos. Si solo haces misiones, ahorra ese oro."
           ],
           [
-            "",
-            "misiones ahorraeseoro , ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49fc4d65b05a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/32461e99eaf6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bola de Fuego, Misiles Arcanos",
+            "No después del 20 si juegas Escarcha."
           ],
           [
-            "BoladeFuego MisilesArcanos ,",
-            "Nodespuésdel20sijuegasEscarcha ."
-          ],
-          [
-            "CustodiadeFuego CustodiadeEscarcha Escudodemaná Amplificary , , , Empaparmagia",
-            "Primerrangoyluegosolosilosusas ."
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a0be25cc4f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ac1c95ad59cc.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8cbff32c4087.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Custodia de Fuego, Custodia de Escarcha, Escudo de maná, Amplificar y Empapar magia",
+            "Primer rango y luego solo si los usas."
           ]
-        ]
+        ],
+        "hasIconCol": true
       },
       {
         "type": "line",
-        "text": "Propuesta Los teletransportes cuestan runas: úsalos para entrenar y vender en la capital (Orgrimmar y Entrañas) en el mismo viaje."
+        "plain": "Propuesta Los teletransportes cuestan runas: úsalos para entrenar y vender en la capital (Orgrimmar y Entrañas) en el mismo viaje.",
+        "rich": "<span class=\"badge-src n\">Propuesta</span> Los teletransportes cuestan runas: úsalos para entrenar y vender en la capital ( Orgrimmar y Entrañas ) en el mismo viaje.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1521,31 +1685,52 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Encantamiento: la mejor pareja Comunidad . Desde el 10, Sastrería hace equipo azul de lanzador, y algunas piezas ligadas"
+        "plain": "Encantamiento: la mejor pareja Comunidad . Desde el 10, Sastrería hace equipo azul de lanzador, y algunas piezas ligadas",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\"> Encantamiento: la mejor pareja <span class=\"badge-src c\">Comunidad</span>. Desde el 10, Sastrería hace equipo azul de lanzador, y algunas piezas ligadas",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sastrería +"
+        "plain": "Sastrería +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8b35016106f3.jpeg\" alt=\"\" loading=\"lazy\"> Sastrería + <img class=\"inline-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta."
+        "plain": "potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta.",
+        "rich": "potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Bolsas de Sastrería tras el 11 nov Blizzard : más casillas pero 1 rollo más de tela (ver tabla de cambios)."
+        "plain": "Bolsas de Sastrería tras el 11 nov Blizzard : más casillas pero 1 rollo más de tela (ver tabla de cambios).",
+        "rich": "Bolsas de Sastrería tras el 11 nov <span class=\"badge-src b\">Blizzard</span>: más casillas pero 1 rollo más de tela ( ver tabla de cambios ).",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Primeros auxilios: oveja o Nova y venda."
+        "plain": "Primeros auxilios: oveja o Nova y venda.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cdd45709b10e.jpeg\" alt=\"\" loading=\"lazy\"> Primeros auxilios: oveja o Nova y venda.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Cada profesión de fabricación da un punto de Legado a 150, 225 y 300 Comunidad . Talento de Legado recomendado: \"Thrill of Adventure\" ⚠"
+        "plain": "Cada profesión de fabricación da un punto de Legado a 150, 225 y 300 Comunidad . Talento de Legado recomendado: \"Thrill of Adventure\" ⚠",
+        "rich": "Cada profesión de fabricación da un punto de Legado a 150, 225 y 300 <span class=\"badge-src c\">Comunidad</span>. Talento de Legado recomendado: &quot; Thrill of Adventure &quot; ⚠",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "(nombre en inglés): al 5/5 cada muerte fuera de mazmorras te devuelve un 5 % de vida y maná en 10 s."
+        "plain": "(nombre en inglés): al 5/5 cada muerte fuera de mazmorras te devuelve un 5 % de vida y maná en 10 s.",
+        "rich": "( nombre en inglés ): al 5/5 cada muerte fuera de mazmorras te devuelve un 5 % de vida y maná en 10 s.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1556,73 +1741,68 @@
         "type": "table",
         "headers": [
           "Niveles",
-          "Zonasdemisiones(Horda)",
-          "Sitiosparagranjeargrupos"
+          "Zonas de misiones (Horda)",
+          "Sitios para granjear grupos"
         ],
         "rows": [
           [
             "1–10",
-            "Durotar ClarosdeTirisfal ,",
-            "Ninguno:misionesyvarita"
+            "Durotar, Claros de Tirisfal",
+            "Ninguno: misiones y varita"
           ],
           [
             "10–20",
-            "LosBaldíos BosquedeArgénteos ,",
-            "LeonesyzancudosdeLosBaldíos(desdeel14)"
+            "Los Baldíos, Bosque de Argénteos",
+            "Leones y zancudos de Los Baldíos (desde el 14)"
           ],
           [
             "20–30",
-            "SierraEspolón Vallefresno LaderasdeTrabalomas , ,",
-            "CamposdeTrabalomas"
+            "Sierra Espolón, Vallefresno, Laderas de Trabalomas",
+            "Campos de Trabalomas"
           ],
           [
             "30–40",
-            "LasMilAgujas Desolace TierrasAltasdeArathi VegadeTuercespina , , ,",
-            "MinaAzurelodeygranjasdeArathi;múrlocsdelPantano"
-          ],
-          [
-            "",
-            "",
-            "deRevolcafango"
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina",
+            "Mina Azurelode y granjas de Arathi; múrlocs del Pantano de Revolcafango"
           ],
           [
             "35–45",
-            "Riverglades(zonanuevadeForever)⚠",
-            "Sinprobartodavía"
+            "Riverglades (zona nueva de Forever) ⚠",
+            "Sin probar todavía"
           ],
           [
             "40–50",
-            "Tanaris Feralas TierrasdelInterior TierrasInhóspitas , , ,",
-            "CaladelAparejoPerdidoycampamentosWastewander"
-          ],
-          [
-            "",
-            "",
-            "enTanaris"
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas",
+            "Cala del Aparejo Perdido y campamentos Wastewander en Tanaris"
           ],
           [
             "50–60",
-            "CráterdeUn'Goro Frondavil LasEstepasArdientes CunadelInvierno , , , ,",
-            "TrolsdeFrondavil campamentosEscarlataenlasTierras ,"
-          ],
-          [
-            "",
-            "TierrasdelaPestedelEste",
-            "delaPeste"
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Este",
+            "Trols de Frondavil, campamentos Escarlata en las Tierras de la Peste"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Comunidad (guía de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea, las"
+        "plain": "Comunidad (guía de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea, las",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( guía de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea, las",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro, Cavernas de Brazanegra y la nueva City of Dalaran ⚠ (nombres en inglés de las"
+        "plain": "nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro, Cavernas de Brazanegra y la nueva City of Dalaran ⚠ (nombres en inglés de las",
+        "rich": "nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro, Cavernas de Brazanegra y la nueva City of Dalaran ⚠ ( nombres en inglés de las",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "mazmorras nuevas). Cuando una zona se pone verde, cambia de zona: en Forever los enemigos de bajo nivel dan menos."
+        "plain": "mazmorras nuevas). Cuando una zona se pone verde, cambia de zona: en Forever los enemigos de bajo nivel dan menos.",
+        "rich": "mazmorras nuevas ). Cuando una zona se pone verde, cambia de zona: en Forever los enemigos de bajo nivel dan menos.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1631,19 +1811,31 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Iracundia acelera tus Descargas de Escarcha justo en las peleas difíciles."
+        "plain": "Iracundia acelera tus Descargas de Escarcha justo en las peleas difíciles.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\"> Iracundia acelera tus Descargas de Escarcha justo en las peleas difíciles.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Matanza de bestias: Durotar, Los Baldíos y muchas zonas de la Horda están llenos de bestias."
+        "plain": "Matanza de bestias: Durotar, Los Baldíos y muchas zonas de la Horda están llenos de bestias.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\"> Matanza de bestias: Durotar, Los Baldíos y muchas zonas de la Horda están llenos de bestias.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Sales en Durotar: Orgrimmar y su entrenador de Mago están al lado, y el teletransporte a Orgrimmar llega al 20."
+        "plain": "Sales en Durotar: Orgrimmar y su entrenador de Mago están al lado, y el teletransporte a Orgrimmar llega al 20.",
+        "rich": "Sales en Durotar: Orgrimmar y su entrenador de Mago están al lado, y el teletransporte a Orgrimmar llega al 20.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Si prefieres No-muerto u Orco, la build y la rotación de esta guía son las mismas."
+        "plain": "Si prefieres No-muerto u Orco, la build y la rotación de esta guía son las mismas.",
+        "rich": "Si prefieres No - muerto u Orco, la build y la rotación de esta guía son las mismas.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1652,23 +1844,38 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Conjura agua y comida para todos antes del primer enemigo y pon Intelecto Arcano a todo el grupo."
+        "plain": "Conjura agua y comida para todos antes del primer enemigo y pon Intelecto Arcano a todo el grupo.",
+        "rich": "Conjura agua y comida para todos antes del primer enemigo y pon Intelecto Arcano a todo el grupo.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Polimorfia a un enemigo peligroso de cada grupo antes de que el tanque empiece."
+        "plain": "Polimorfia a un enemigo peligroso de cada grupo antes de que el tanque empiece.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\"> Polimorfia a un enemigo peligroso de cada grupo antes de que el tanque empiece.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Contrahechizo a sanadores y lanzadores desde el 24."
+        "plain": "Contrahechizo a sanadores y lanzadores desde el 24.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo a sanadores y lanzadores desde el 24. <img class=\"inline-ic\" src=\"assets/pdf-icons/9d781af0b028.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Deshacer maldición inferior desde el 18."
+        "plain": "Deshacer maldición inferior desde el 18.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9d781af0b028.jpeg\" alt=\"\" loading=\"lazy\"> Deshacer maldición inferior desde el 18.",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "Espera a que el tanque tenga amenaza antes de usar área. Si un enemigo va a por ti: Nova y Traslación, no corras al sanador."
+        "plain": "Espera a que el tanque tenga amenaza antes de usar área. Si un enemigo va a por ti: Nova y Traslación, no corras al sanador.",
+        "rich": "Espera a que el tanque tenga amenaza antes de usar área. Si un enemigo va a por ti: Nova y Traslación, no corras al sanador.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1677,91 +1884,157 @@
     "blocks": [
       {
         "type": "line",
-        "text": "Escribe los nombres tal como aparecen en TU cliente. Una macro solo lanza una habilidad que use el tiempo global."
+        "plain": "Escribe los nombres tal como aparecen en TU cliente. Una macro solo lanza una habilidad que use el tiempo global.",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente. Una macro solo lanza una habilidad que use el tiempo global.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 1 — Polimorfia al foco"
+        "plain": "Macro 1 — Polimorfia al foco",
+        "rich": "Macro 1 — Polimorfia al foco",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Polimorfia"
+        "plain": "#showtooltip Polimorfia",
+        "rich": "#showtooltip Polimorfia",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@focus,harm,nodead][] Polimorfia"
+        "plain": "/cast [@focus,harm,nodead][] Polimorfia",
+        "rich": "/cast [@focus,harm,nodead][] Polimorfia",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Pon el foco en el enemigo peligroso (/focus) y sigue atacando a tu objetivo."
+        "plain": "Pon el foco en el enemigo peligroso (/focus) y sigue atacando a tu objetivo.",
+        "rich": "Pon el foco en el enemigo peligroso (/ focus ) y sigue atacando a tu objetivo.",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 2 — Varita sin cancelarse"
+        "plain": "Macro 2 — Varita sin cancelarse",
+        "rich": "Macro 2 — Varita sin cancelarse",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Disparar"
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast !Disparar"
+        "plain": "/cast !Disparar",
+        "rich": "/cast!Disparar",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 3 — Ráfaga trol (Iracundia + Descarga de Escarcha)"
+        "plain": "Macro 3 — Ráfaga trol (Iracundia + Descarga de Escarcha)",
+        "rich": "Macro 3 — Ráfaga trol ( Iracundia + Descarga de Escarcha )",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Descarga de Escarcha"
+        "plain": "#showtooltip Descarga de Escarcha",
+        "rich": "#showtooltip Descarga de Escarcha",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Iracundia"
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Descarga de Escarcha"
+        "plain": "/cast Descarga de Escarcha",
+        "rich": "/cast Descarga de Escarcha",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Úsala en peleas largas (élites, enemigos de mayor nivel o un grupo de granjeo): 15 s de lanzamientos más rápidos. Si Iracundia activa el tiempo global, sepáralo en dos"
+        "plain": "Úsala en peleas largas (élites, enemigos de mayor nivel o un grupo de granjeo): 15 s de lanzamientos más rápidos. Si Iracundia activa el tiempo global, sepáralo en dos",
+        "rich": "Úsala en peleas largas ( élites, enemigos de mayor nivel o un grupo de granjeo ): 15 s de lanzamientos más rápidos. Si Iracundia activa el tiempo global, sepáralo en dos",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "pulsaciones ⚠. Propuesta"
+        "plain": "pulsaciones ⚠. Propuesta",
+        "rich": "pulsaciones ⚠. <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "Macro 4 — Contrahechizo con el ratón encima"
+        "plain": "Macro 4 — Contrahechizo con el ratón encima",
+        "rich": "Macro 4 — Contrahechizo con el ratón encima",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Contrahechizo"
+        "plain": "#showtooltip Contrahechizo",
+        "rich": "#showtooltip Contrahechizo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast [@mouseover,harm,nodead][] Contrahechizo"
+        "plain": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "rich": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Macro 5 — Bloqueo de hielo que entra y sale"
+        "plain": "Macro 5 — Bloqueo de hielo que entra y sale",
+        "rich": "Macro 5 — Bloqueo de hielo que entra y sale",
+        "bold": false,
+        "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "text": "#showtooltip Bloqueo de hielo"
+        "plain": "#showtooltip Bloqueo de hielo",
+        "rich": "#showtooltip Bloqueo de hielo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cancelaura Bloqueo de hielo"
+        "plain": "/cancelaura Bloqueo de hielo",
+        "rich": "/cancelaura Bloqueo de hielo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "/cast Bloqueo de hielo"
+        "plain": "/cast Bloqueo de hielo",
+        "rich": "/cast Bloqueo de hielo",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",
-        "text": "Primera pulsación: te encierras. Segunda: sales antes de los 10 s."
+        "plain": "Primera pulsación: te encierras. Segunda: sales antes de los 10 s.",
+        "rich": "Primera pulsación: te encierras. Segunda: sales antes de los 10 s.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   },
@@ -1772,34 +2045,27 @@
         "type": "table",
         "headers": [
           "Addon",
-          "ParaquésirvealMago"
+          "Para qué sirve al Mago"
         ],
         "rows": [
           [
             "WeakAuras",
-            "AvisograndedeDedosdeEscarcha enemigocongelado(Lanzadehielolista)yacumulacionesde ,"
-          ],
-          [
-            "",
-            "Escalofríodelinvierno ."
+            "Aviso grande de Dedos de Escarcha, enemigo congelado (Lanza de hielo lista) y acumulaciones de Escalofrío del invierno."
           ],
           [
             "OmniCC",
-            "CuentaatrásdeNova Lanzadehielo TraslaciónyBloqueodehielo , , ."
+            "Cuenta atrás de Nova, Lanza de hielo, Traslación y Bloqueo de hielo."
           ],
           [
-            "PlaterNameplates",
-            "Vesquéenemigosestáncongeladosoralentizadosenelgranjeodeárea ."
+            "Plater Nameplates",
+            "Ves qué enemigos están congelados o ralentizados en el granjeo de área."
           ],
           [
-            "LeatrixPlus·Questie·Auctionator·",
-            "Botínrápido;misiones;precios;inventario(elaguaylacomidaocupancasillas);correo ."
-          ],
-          [
-            "Baganator·Postal",
-            ""
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Botín rápido; misiones; precios; inventario (el agua y la comida ocupan casillas); correo."
           ]
-        ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -1809,39 +2075,29 @@
       {
         "type": "table",
         "headers": [
-          "Enestaguía",
-          "Puedesverlocomo",
-          "Eninglés"
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
         ],
         "rows": [
           [
-            "DeflagraciónArcana",
-            "ExplosiónArcana(enguíasantiguas;enForever\"Explosión",
-            "ArcaneExplosion"
+            "Deflagración Arcana",
+            "Explosión Arcana (en guías antiguas; en Forever &quot;Explosión Arcana&quot; es otro hechizo)",
+            "Arcane Explosion"
           ],
           [
-            "",
-            "Arcana\"esotrohechizo)",
-            ""
+            "Explosión Arcana",
+            "Arcane Blast",
+            "Arcane Blast"
           ],
           [
-            "ExplosiónArcana",
-            "ArcaneBlast",
-            "ArcaneBlast"
-          ],
-          [
-            "ExplosióndeEscarcha",
-            "FrostBlast(enguíaseninglés) NoconfundirconNovade .",
-            "FrostBlast"
-          ],
-          [
-            "",
-            "Escarcha",
-            ""
+            "Explosión de Escarcha",
+            "Frost Blast (en guías en inglés). No confundir con Nova de Escarcha",
+            "Frost Blast"
           ],
           [
             "Fogonazo",
-            "Piroataque(nombrequeusaeltalentoFogonazomejorado)",
+            "Piroataque (nombre que usa el talento Fogonazo mejorado)",
             "Flamestrike"
           ],
           [
@@ -1850,43 +2106,48 @@
             "Blink"
           ],
           [
-            "Mordiescarcha·Mordedurahelada",
+            "Mordiescarcha · Mordedura helada",
             "—",
-            "Frostbite·ColdSnap"
+            "Frostbite · Cold Snap"
           ],
           [
-            "Trizar·Escalofríodelinvierno",
-            "Escalofríoinvernal(elefectoquedejaenelenemigo)",
-            "Shatter·Winter'sChill"
+            "Trizar · Escalofrío del invierno",
+            "Escalofrío invernal (el efecto que deja en el enemigo)",
+            "Shatter · Winter&#x27;s Chill"
           ],
           [
-            "Crearagua·Conjurarcomida",
+            "Crear agua · Conjurar comida",
             "—",
-            "ConjureWater·ConjureFood"
+            "Conjure Water · Conjure Food"
           ],
           [
-            "Iracundia·LeerlíneaLey·Toquede",
+            "Iracundia · Leer línea Ley · Toque de la tumba",
             "—",
-            "Berserking·ReadLeyline·Touchof"
-          ],
-          [
-            "latumba",
-            "",
-            "theGrave"
+            "Berserking · Read Leyline · Touch of the Grave"
           ]
-        ]
+        ],
+        "hasIconCol": false
       },
       {
         "type": "line",
-        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base"
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (5 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles), árbol de talentos y datos del simulador wowsims/forever, y guías de la comunidad"
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles), árbol de talentos y datos del simulador wowsims/forever, y guías de la comunidad",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y niveles ), árbol de talentos y datos del simulador wowsims / forever, y guías de la comunidad",
+        "bold": false,
+        "sz": 6.600000381469727
       },
       {
         "type": "line",
-        "text": "(Warcraft Tavern, Conquest Capped). Revisión: 21 nov 2026."
+        "plain": "(Warcraft Tavern, Conquest Capped). Revisión: 21 nov 2026.",
+        "rich": "( Warcraft Tavern, Conquest Capped ). Revisión: 21 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
       }
     ]
   }

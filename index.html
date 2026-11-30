@@ -6,23 +6,29 @@
   <title>DaftPlay · Guías Maestras WoW: Forever (1–60)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Barra de progreso de lectura -->
+  <div id="readProgress" class="read-progress"></div>
   <div class="ambient" aria-hidden="true"></div>
 
-  <!-- Barra superior flotante con blur -->
+  <!-- Navegación superior translúcida -->
   <nav class="glass-nav">
     <div class="glass-nav-inner">
       <button id="brandBtn" class="brand" type="button">
-        <span class="brand-dot">⚔</span>
-        <span class="brand-name">DAFTPLAY</span>
-        <span class="brand-tag">WoW Forever · 1.60.1</span>
+        <img src="assets/arte/forever-emblema.png" alt="" class="brand-emblem" />
+        <span class="brand-copy">
+          <span class="brand-name">DAFTPLAY</span>
+          <span class="brand-tag">Archivo Maestro · WoW Forever 1.60.1</span>
+        </span>
       </button>
 
       <div class="nav-actions">
-        <button id="openCalcBtn" class="btn-glass" type="button">Calculadora (Ventana N)</button>
+        <button id="openCalcBtn" class="btn-glass" type="button">
+          <span>⊞</span> Calculadora (Ventana N)
+        </button>
         <button id="openReportBtn" class="btn-glass" type="button">Reportar / Sugerir</button>
         <button id="openSupportBtn" class="btn-gold-sm" type="button">♥ Apoyar</button>
       </div>
@@ -30,58 +36,70 @@
   </nav>
 
   <div class="wrap">
-    <!-- Vista Principal -->
+    <!-- ================= VISTA CATÁLOGO ================= -->
     <div id="catalogView" class="view-enter">
-      <header class="hero">
-        <div class="tag">Actualizado con hotfixes hasta el 29 de noviembre de 2026</div>
-        <h1>Guías Maestras<br>del <em>1 al 60</em> en Forever.</h1>
-        <p class="lead">
-          <b>Talentos validados, tablas claras, mapas marcados y mis videos en YouTube.</b>
-          Todo interactivo y gratis en la misma página, sin descargas ni rodeos.
-        </p>
-
-        <!-- Enlaces directos de 1 clic -->
-        <div class="social-strip" aria-label="Redes de DaftPlay">
-          <a class="social-pill yt" href="https://www.youtube.com/@daftplay-1" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
-            <span>YouTube</span>
-          </a>
-          <a class="social-pill ig" href="https://www.instagram.com/daftexplica" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
-            <span>Instagram</span>
-          </a>
-          <a class="social-pill tt" href="https://www.tiktok.com/@daftplay" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.3 0 .59.04.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66 6.34 6.34 0 0 0 9.34 22a6.34 6.34 0 0 0 6.34-6.34V8.7a8.16 8.16 0 0 0 4.77 1.53V6.78c-.3 0-.59-.03-.86-.09Z"/></svg>
-            <span>TikTok</span>
-          </a>
-          <a class="social-pill wa" href="https://wa.me/13475440273" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.54 15.2L2 22l4.94-1.4A10 10 0 1 0 12 2Zm5.5 14.1c-.24.67-1.38 1.28-1.92 1.36-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.66-.62-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.82 2 .9 2.15.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.74-.16 1.41Z"/></svg>
-            <span>WhatsApp</span>
-          </a>
-        </div>
-
-        <div class="controls">
-          <input id="searchInput" class="search" type="search" placeholder="Buscar clase, raza, AoE..." />
-          <div class="chips" id="factionFilters">
-            <button class="chip active" data-faction="all">Todas</button>
-            <button class="chip" data-faction="Horda">Horda</button>
-            <button class="chip" data-faction="Alianza">Alianza</button>
+      <header class="hero-card">
+        <div class="hero-bg" style="background-image:url('assets/arte/masthead.jpg')"></div>
+        <div class="hero-inner">
+          <div class="hero-badge-row">
+            <span class="pill-live"><span class="pulse"></span> 22 Guías Completas · Parche 1.60.1</span>
+            <span class="pill-subtle">Hotfixes al 29 nov 2026</span>
           </div>
-          <div class="chips" id="classFilters"></div>
+
+          <h1>Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
+          <p class="lead">
+            Las 22 guías completas con sus tablas originales, todos sus iconos del servidor,
+            mapas de farmeo marcados, calculadoras de talentos y mis videos en YouTube.
+            <b>100 % gratis en un solo lugar.</b>
+          </p>
+
+          <!-- Redes oficiales en 1 clic -->
+          <div class="social-strip" aria-label="Redes oficiales de DaftPlay">
+            <a class="social-pill yt" href="https://www.youtube.com/@daftplay-1" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+              <span>YouTube</span>
+            </a>
+            <a class="social-pill tt" href="https://www.tiktok.com/@daftplay" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.3 0 .59.04.88.13V9.4a6.33 6.33 0 0 0-1-.08A6.34 6.34 0 0 0 3 15.66 6.34 6.34 0 0 0 9.34 22a6.34 6.34 0 0 0 6.34-6.34V8.7a8.16 8.16 0 0 0 4.77 1.53V6.78c-.3 0-.59-.03-.86-.09Z"/></svg>
+              <span>TikTok</span>
+            </a>
+            <a class="social-pill ig" href="https://www.instagram.com/daftexplica" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2Zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6Zm9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+              <span>Instagram</span>
+            </a>
+            <a class="social-pill wa" href="https://wa.me/13475440273" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.54 15.2L2 22l4.94-1.4A10 10 0 1 0 12 2Zm5.5 14.1c-.24.67-1.38 1.28-1.92 1.36-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.66-.62-2.92-1.26-4.82-4.2-4.97-4.4-.14-.2-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.58.82 2 .9 2.15.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.45 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.67-.15.28.1 1.75.83 2.05.98.3.15.5.22.57.35.08.13.08.74-.16 1.41Z"/></svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
         </div>
       </header>
 
+      <!-- Barra de búsqueda y filtros pegajosa suave -->
+      <section class="filter-dock" aria-label="Filtrar guías">
+        <div class="search-wrap">
+          <span class="search-ic">⌕</span>
+          <input id="searchInput" class="search" type="search" placeholder="Buscar clase, raza, especialización o AoE..." />
+        </div>
+        <div class="chips" id="factionFilters">
+          <button class="chip active" data-faction="all" type="button">Todas (22)</button>
+          <button class="chip" data-faction="Horda" type="button">Horda</button>
+          <button class="chip" data-faction="Alianza" type="button">Alianza</button>
+        </div>
+        <div class="chips" id="classFilters"></div>
+      </section>
+
       <!-- Destacado Nuevo: Trol Mago AoE -->
-      <section class="featured" id="featuredSection">
+      <section class="featured-card" id="featuredSection">
         <div class="featured-copy">
-          <div class="kind" style="color:#3FC7EB">Nueva guía · Horda · 29 nov</div>
+          <div class="eyebrow" style="color:#3FC7EB">★ Nueva guía especializada · Horda · 29 nov</div>
           <h2>Trol Mago Escarcha — Farmeo en Área (AoE 1–60)</h2>
           <p>
-            Subida rápida desde nivel 1/3 sin perder tiempo: por qué empezar en Escarcha (y no Arcano),
-            rotación adaptada a la Ventisca de Forever y 7 mapas de la Horda marcados por nivel.
+            Ruta acelerada desde nivel 1/3 para subir lo más rápido posible: orden exacto de talentos empezando en Escarcha,
+            rotación adaptada a la Ventisca de Forever y 7 mapas marcados por rango de nivel.
           </p>
           <div class="featured-actions">
-            <button id="openAoeBtn" class="cta" type="button">Abrir guía interactiva y talentos</button>
+            <button id="openAoeBtn" class="cta" type="button">Leer guía completa y ver mapas →</button>
           </div>
         </div>
         <div class="featured-maps">
@@ -104,67 +122,90 @@
         </div>
       </section>
 
-      <!-- Guías en Video -->
-      <section id="videoSection">
-        <h2 class="sec-title">Guías en video</h2>
-        <p class="sub">Toca cualquier portada para reproducir el video o abre la guía completa con sus tablas y talentos.</p>
+      <!-- Guías con Video -->
+      <section id="videoSection" class="block-sec">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Guías con Video en YouTube</h2>
+            <p class="sub">Reproduce el video aquí mismo o entra a la guía maestra con todas sus tablas e iconos.</p>
+          </div>
+        </div>
         <div id="videoGrid" class="video-grid"></div>
       </section>
 
-      <!-- Aviso de apoyo voluntario -->
-      <section class="support-banner">
-        <div>
-          <div class="kind" style="color:var(--gold)">Proyecto gratuito para la comunidad</div>
-          <h3>¿Te sirvieron las guías para subir tu personaje?</h3>
-          <p>Todo el contenido, mapas y calculadoras son 100 % gratis. Si quieres apoyar el canal para seguir creando guías actualizadas, puedes hacerlo aquí.</p>
+      <!-- Biblioteca Completa de las 22 Guías -->
+      <section id="archiveSection" class="block-sec">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title">Biblioteca Completa de Clases (1–60)</h2>
+            <p class="sub">Las 22 guías maestras completas con sus 14 a 21 secciones, tablas originales e iconos del servidor.</p>
+          </div>
         </div>
-        <button id="bannerSupportBtn" class="cta" type="button">♥ Apoyar a DaftPlay</button>
+        <div id="archiveGrid" class="library-grid"></div>
       </section>
 
-      <!-- Índice completo -->
-      <section id="archiveSection">
-        <h2 class="sec-title">Todas las guías disponibles</h2>
-        <p class="sub">Haz clic en cualquier clase para leer la guía completa dentro de la página.</p>
-        <ul id="archiveList" class="archive-list"></ul>
+      <!-- Banner de apoyo voluntario -->
+      <section class="support-banner">
+        <div class="support-copy">
+          <div class="eyebrow" style="color:var(--gold)">Proyecto gratuito para la comunidad</div>
+          <h3>¿Te sirvieron estas guías para subir tu personaje?</h3>
+          <p>Todas las guías, mapas y calculadoras son 100 % gratuitas. Si quieres apoyar a DaftPlay para seguir actualizando cada parche, puedes colaborar por Binance Pay o seguir mis canales.</p>
+        </div>
+        <button id="bannerSupportBtn" class="cta" type="button">♥ Apoyar por Binance / Redes</button>
       </section>
     </div>
 
-    <!-- Vista Calculadora Libre -->
+    <!-- ================= VISTA CALCULADORA LIBRE ================= -->
     <section id="calcView" class="hidden view-enter">
       <div class="detail-top">
-        <button id="closeCalcBtn" class="cta ghost" type="button">← Todas las guías</button>
+        <button id="closeCalcBtn" class="btn-glass" type="button">← Volver al catálogo</button>
       </div>
-      <article class="sheet">
-        <header class="sheet-head">
-          <div class="kind" style="color:var(--gold)">Herramienta interactiva · WoW Forever 1.60.1</div>
+      <article class="sheet-card">
+        <header class="calc-hero">
+          <div class="eyebrow" style="color:var(--gold)">Herramienta interactiva · WoW Forever 1.60.1</div>
           <h2>Calculadora de Talentos (Ventana N)</h2>
-          <p>Elige clase y arma tu build punto a punto con el árbol real del servidor. Clic izquierdo suma, clic derecho quita.</p>
+          <p>Selecciona clase y prueba tus puntos sobre el árbol real del servidor. Clic izquierdo suma, clic derecho resta.</p>
           <div id="calcClassSwitch" class="chips" style="margin-top:14px"></div>
         </header>
-        <div class="sheet-body" id="standaloneCalcBody"></div>
+        <div class="sheet-pad" id="standaloneCalcBody"></div>
       </article>
     </section>
 
-    <!-- Vista Detalle de Guía -->
+    <!-- ================= VISTA DETALLE DE GUÍA (2 COLUMNAS) ================= -->
     <section id="detailView" class="hidden view-enter">
       <div class="detail-top">
-        <button id="backBtn" class="cta ghost" type="button">← Todas las guías</button>
+        <button id="backBtn" class="btn-glass" type="button">← Todas las guías</button>
+        <div class="detail-top-right">
+          <button id="detailReportBtn" class="btn-glass" type="button">Reportar cambio en esta guía</button>
+          <button id="detailSupportBtn" class="btn-gold-sm" type="button">♥ Apoyar</button>
+        </div>
       </div>
 
-      <article class="sheet">
-        <header id="detailHeader" class="sheet-head"></header>
+      <!-- Banner Hero con Arte Oficial de la Clase -->
+      <header id="detailHero" class="guide-hero"></header>
 
-        <div id="detailVideoWrap" class="sheet-video hidden">
-          <div class="video-frame">
-            <iframe id="detailIframe" src="" title="Video guía de YouTube" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen></iframe>
+      <!-- Layout Editorial: Sidebar Sticky + Lectura -->
+      <div class="guide-layout">
+        <aside class="guide-sidebar">
+          <div class="sidebar-box">
+            <div class="sidebar-label">Secciones de la guía</div>
+            <nav id="sidebarToc" class="sidebar-toc" aria-label="Índice de secciones"></nav>
           </div>
-        </div>
+        </aside>
 
-        <nav id="detailTabs" class="tabs" role="tablist"></nav>
-        <div id="detailBody" class="sheet-body"></div>
-      </article>
+        <div class="guide-main">
+          <div id="detailVideoWrap" class="guide-video-card hidden">
+            <div class="video-frame">
+              <iframe id="detailIframe" src="" title="Video guía de YouTube" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <nav id="detailTabs" class="seg-tabs" role="tablist"></nav>
+          <article id="detailBody" class="guide-content-card"></article>
+        </div>
+      </div>
     </section>
 
     <footer class="footer">
@@ -175,14 +216,14 @@
         </div>
         <div class="footer-links">
           <a href="https://www.youtube.com/@daftplay-1" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.instagram.com/daftexplica" target="_blank" rel="noopener">Instagram</a>
           <a href="https://www.tiktok.com/@daftplay" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://www.instagram.com/daftexplica" target="_blank" rel="noopener">Instagram</a>
           <a href="https://wa.me/13475440273" target="_blank" rel="noopener">WhatsApp</a>
         </div>
       </div>
       <div class="footer-actions">
         <button id="footerReportBtn" class="link-btn" type="button">Reportar error o sugerir guía →</button>
-        <button id="footerSupportBtn" class="link-btn" type="button">♥ Apoyar el proyecto</button>
+        <button id="footerSupportBtn" class="link-btn" type="button">♥ Apoyar el proyecto (Binance ID: 25299180)</button>
       </div>
     </footer>
   </div>
@@ -238,7 +279,7 @@
         </label>
         <label>
           Guía o sección (opcional)
-          <input id="reportGuideInput" name="guia" type="text" placeholder="Ej: Trol Mago AoE, Calculadora..." />
+          <input id="reportGuideInput" name="guia" type="text" placeholder="Ej: Orco Chamán Restauración..." />
         </label>
         <label>
           Mensaje

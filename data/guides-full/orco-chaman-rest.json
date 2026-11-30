@@ -1,0 +1,1088 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Restauración (1–60)",
+        "rich": "Restauración (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: Mareas vivas, Escudo de agua, Conciencia, Tótem de marea de maná, ahorro de",
+        "rich": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: Mareas vivas, Escudo de agua, Conciencia, Tótem de marea de maná, ahorro de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "oro y subir de nivel sin atascarte.",
+        "rich": "oro y subir de nivel sin atascarte.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: 7 de noviembre. Esta revisión: 15 de noviembre de 2026.",
+        "rich": "El servidor abrió el 4 de noviembre ( build 1.60.1.70790). Versión anterior: 7 de noviembre. Esta revisión: 15 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de DaftPlay · ⚠ por",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span> recomendación de DaftPlay · ⚠ por",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); equivalencias al final.",
+        "rich": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español ( Wowhead ); equivalencias al final.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de esta versión",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué significa para ti (Restauración)"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ahora se pueden tener a la vez un arma imbuida y un tótem de arma.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Tu <img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento Furioso ya no anula el arma imbuida de un chamán Mejora del grupo: los cuerpo a cuerpo te querrán aún más en el grupo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arreglado el rango 2 de <img class=\"inline-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\"> Tótem lengua de Fuego.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Opción de tótem de fuego para grupos con lanzadores."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mejora recortado (Golpe de tormenta, Maña mental, Arma vorágine). Rage of the Storm (misión de chamán) pasa de Intelecto a 16 de Fuerza.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "<span class=\"badge-src b\">Blizzard</span> quiere a Mejora en equipo de Fuerza: menos competencia por el equipo de Intelecto y sanación."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Datos confirmados en la base de datos del servidor: Mareas vivas cuesta 150 de maná (no 230), cura 445 en 15 s, alcance 40 m y 12 s de reutilización.",
+            "<span class=\"badge-src c\">Comunidad</span>",
+            "Más barata de lo que decía la guía anterior: úsala cada vez que esté lista sobre el tanque."
+          ],
+          [
+            "",
+            "Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: dan oro. Alcaz Prison, The Shaper&#x27;s Terrace y Deathless Marrow existen (hotfixes del 9 nov).",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Como sanador entras rápido a mazmorras: ahora suben un 50 % más rápido que al lanzamiento."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ],
+          [
+            "",
+            "Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Regla de oro de los tótems",
+        "rich": "Regla de oro de los tótems",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "1. Tótem de Tierra (nivel 4, obligatorio): Valle de los Retos (Durotar), Canaga Clamatierras (42, 73) y la Roca de los Espíritus (44, 76).",
+        "rich": "1. Tótem de Tierra ( nivel 4, obligatorio ): Valle de los Retos ( Durotar ), Canaga Clamatierras (42, 73) y la Roca de los Espíritus (44, 76).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Tótem de Fuego (nivel 10, opcional si subes en dúo o mazmorras): Cerrotajo (54, 42) → Los Baldíos (55, 20) → Durotar (38, 58).",
+        "rich": "2. Tótem de Fuego ( nivel 10, opcional si subes en dúo o mazmorras ): Cerrotajo (54, 42) → Los Baldíos (55, 20) → Durotar (38, 58).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Tótem de Agua (nivel 20): para un sanador sí vale la pena. Swart en Cerrotajo → Islen Waterseer en la costa sur de Los Baldíos (65, 43) → Brine",
+        "rich": "3. Tótem de Agua ( nivel 20): para un sanador sí vale la pena. Swart en Cerrotajo → Islen Waterseer en la costa sur de Los Baldíos (65, 43) → Brine",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "en el sur de Los Baldíos (43, 77).",
+        "rich": "en el sur de Los Baldíos (43, 77). <img class=\"inline-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Fuente de maná y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y <img class=\"inline-ic\" src=\"assets/pdf-icons/6bfca0ac89ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem de marea de maná lo necesitan: el talento pide la herramienta \"Tótem",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6bfca0ac89ab.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de marea de maná lo necesitan: el talento pide la herramienta &quot; Tótem",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de agua\" Comunidad .",
+        "rich": "de agua &quot; <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Coordenadas de la guía original; Questie las marca. El 11 nov Blizzard devolvió a la bolsa los tótems perdidos por la caída del servidor.",
+        "rich": "Coordenadas de la guía original; Questie las marca. El 11 nov <span class=\"badge-src b\">Blizzard</span> devolvió a la bolsa los tótems perdidos por la caída del servidor.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Cambios del Chamán Restauración en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mareas vivas (talento final, nivel 40): 445 de curación en 15 s, 150 de maná, 12 s de reutilización; tu siguiente",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas ( talento final, nivel 40): 445 de curación en 15 s, 150 de maná, 12 s de reutilización; tu siguiente <img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Curación en cadena sobre",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"> Curación en cadena sobre",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "ese objetivo cura +25 % Comunidad .",
+        "rich": "ese objetivo cura +25 % <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de agua: 0 de maná, 3 esferas, 10 min. Cada golpe recibido o crítico tuyo consume una esfera y devuelve el 2 % de tu maná máximo;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de agua: 0 de maná, 3 esferas, 10 min. Cada golpe recibido o crítico tuyo consume una esfera y devuelve el 2 % de tu maná máximo;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "como máximo una esfera cada 3,5 s Comunidad .",
+        "rich": "como máximo una esfera cada 3,5 s <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem de marea de maná: fila 4 (hacia el nivel 25); 88 de maná cada 3 s a tu grupo en 30 m durante 12 s; 5 min de reutilización Comunidad .",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6bfca0ac89ab.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de marea de maná: fila 4 ( hacia el nivel 25); 88 de maná cada 3 s a tu grupo en 30 m durante 12 s; 5 min de reutilización <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Forma curativa (Healing Way): la base de datos del servidor muestra +33 % a Onda de curación con 3/3; otras fuentes de la comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d122425ddf47.jpeg\" alt=\"\" loading=\"lazy\"> Forma curativa ( Healing Way ): la base de datos del servidor muestra +33 % a Onda de curación con 3/3; otras fuentes de la comunidad",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "daban +8 %. ⚠ Mira la descripción en tu cliente.",
+        "rich": "daban +8 %. ⚠ Mira la descripción en tu cliente.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Conciencia (Mindfulness): 5 % de tu regeneración de maná sigue al lanzar, por punto (15 % con 3/3).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\"> Conciencia ( Mindfulness ): 5 % de tu regeneración de maná sigue al lanzar, por punto (15 % con 3/3).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Llamada totémica trae tus tótems a tus pies; los tótems duran más y llegan más lejos. El 25 % de maná al recoger con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus tótems a tus pies; los tótems duran más y llegan más lejos. El 25 % de maná al recoger con <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Regreso totémico:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de tierra no existe en Forever.",
+        "rich": "Escudo de tierra no existe en Forever.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Enfoque de las mareas: menos costo de maná en curas y, según la base de datos del servidor, también +5 % de probabilidad de golpear con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\"> Enfoque de las mareas: menos costo de maná en curas y, según la base de datos del servidor, también +5 % de probabilidad de golpear con",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "hechizos (antes ⚠, ahora Comunidad ).",
+        "rich": "hechizos ( antes ⚠, ahora <span class=\"badge-src c\">Comunidad</span> ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Subir de nivel:",
+        "rich": "Subir de nivel: <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos con más daño base y 2,5 s de lanzamiento; con Escudo de agua matas bien en mundo abierto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos con más daño base y 2,5 s de lanzamiento; con Escudo de agua matas bien en mundo abierto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Poderes raciales de Orco",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia sangrienta",
+            "Activa · 15 s · 2 min",
+            "+10 % de Poder con Hechizos (y de Ataque) sin bajar la curación recibida <span class=\"badge-src b\">Blizzard</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/48a8148ca0da.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trizar maldición",
+            "Activa · 3 min",
+            "Quita maldiciones y terrores; −5 % de daño mágico 8 s <span class=\"badge-src c\">Comunidad</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5b2515a8e876.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Firmeza",
+            "Pasiva",
+            "−20 % de duración de aturdimientos."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de poderes",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo / talento",
+          "Rangos (niveles)",
+          "Cómo funciona"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación",
+            "1, 6, 12, 18, 24, 32, 40, 48, 56, 60",
+            "Tu cura principal. Con Onda de curación mejorada 5/5 baja 0,5 s el lanzamiento."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mareas vivas",
+            "Nivel 40",
+            "Ver sección 1."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Curación en cadena",
+            "40, 46, 54",
+            "Salta a 3 aliados; lánzala sobre quien tenga tu Mareas vivas (+25 %)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de agua",
+            "Talento, nivel 20",
+            "Maná al recibir golpes o meter críticos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6bfca0ac89ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem de marea de maná",
+            "Talento, fila 4 (~25)",
+            "Maná para todo el grupo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rapidez de la Naturaleza",
+            "Talento, ~30",
+            "Tu siguiente hechizo de Naturaleza de menos de 10 s sale instantáneo; 3 min."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem Fuente de maná",
+            "Requiere Tótem de agua",
+            "Regenera maná del grupo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada totémica / Regreso totémico",
+            "22 / 20",
+            "Mover y recoger tus tótems."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Subir del 1 al 60 y curar mazmorras",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mundo abierto o en dúo con tu Brujo",
+        "rich": "Mundo abierto o en dúo con tu Brujo",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Lleva Escudo de agua. Mata con",
+        "rich": "Lleva Escudo de agua. Mata con <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de llamas +",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas + <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos; cada golpe del monstruo te devuelve maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos; cada golpe del monstruo te devuelve maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Dúo con un Brujo Aflicción:",
+        "rich": "Dúo con un Brujo Aflicción: <img class=\"inline-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mareas vivas u",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas u <img class=\"inline-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Onda de curación sobre él para que use Transfusión de vida tranquilo. Desde el 6 y el 10 nov",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"> Onda de curación sobre él para que use Transfusión de vida tranquilo. Desde el 6 y el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "sus demonios tienen más vida (~+15 %), así que el dúo es más estable Blizzard .",
+        "rich": "sus demonios tienen más vida (~+15 %), así que el dúo es más estable <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mazmorras (ahora +50 % de experiencia)",
+        "rich": "Mazmorras ( ahora +50 % de experiencia )",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "1. Al empezar cada pull, planta",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tótem Fuente de maná y muévelo con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y muévelo con <img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Llamada totémica.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Curación ancestral sube su armadura tras tus críticos (valor exacto ⚠).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b22231467529.jpeg\" alt=\"\" loading=\"lazy\"> Curación ancestral sube su armadura tras tus críticos ( valor exacto ⚠ ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Al tanque: mantén Mareas vivas y cúralo con Onda de curación.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "3. Si todo el grupo recibe daño,",
+        "rich": "3. Si todo el grupo recibe daño, <img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Curación en cadena sobre quien tenga tu Mareas vivas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"> Curación en cadena sobre quien tenga tu Mareas vivas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Emergencia:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Rapidez de la Naturaleza + Onda de curación (macro 1).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Rapidez de la Naturaleza + Onda de curación ( macro 1).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Equipo clave (según la guía original)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mazmorras confirmadas por Blizzard: Cuevas de los Lamentos, Cavernas de Brazanegra, Monasterio Escarlata, Zul'Farrak, Profundidades de Roca Negra, Stratholme, The",
+        "rich": "Mazmorras confirmadas por <span class=\"badge-src b\">Blizzard</span>: Cuevas de los Lamentos, Cavernas de Brazanegra, Monasterio Escarlata, Zul &#x27; Farrak, Profundidades de Roca Negra, Stratholme, The",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Drowned City, Blackmaw Hold, Alcaz Prison, The Shaper's Terrace y Deathless Marrow. Krol'dok Stronghold: ⚠.",
+        "rich": "Drowned City, Blackmaw Hold, Alcaz Prison, The Shaper &#x27; s Terrace y Deathless Marrow. Krol &#x27; dok Stronghold: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Arma / pieza",
+          "Dónde"
+        ],
+        "rows": [
+          [
+            "18–24",
+            "Bastón creciente / Bastón del Caminante de sueños",
+            "Cuevas de los Lamentos y Cavernas de Brazanegra."
+          ],
+          [
+            "34– 40",
+            "Maza Mano de Rectitud / Daga hipnótica + escudo",
+            "Monasterio Escarlata; The Drowned City (desde el 9 nov sus criaturas pegan un 30 % menos, como debía ser)."
+          ],
+          [
+            "42– 50",
+            "Malla con Intelecto/Curación",
+            "Zul&#x27;Farrak. La malla se aprende al nivel 40."
+          ],
+          [
+            "55– 60",
+            "Corona del Penitente, Coraza de escamas de dragón rojo",
+            "Stratholme, Profundidades de Roca Negra, Blackmaw Hold."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "6. Ahorro de oro",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Entrenar toda tu clase del 1 al 60 cuesta unos 206-207 de oro. La montura del 40: costo exacto ⚠.",
+        "rich": "Entrenar toda tu clase del 1 al 60 cuesta unos 206-207 de oro. La montura del 40: costo exacto ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo / tótem",
+          "Hasta qué rango",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4830d914a4c7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación, Curación en cadena, Mareas vivas, Tótem Fuente de maná, Espíritu ancestral",
+            "Todos los rangos",
+            "Tu trabajo en mazmorras. Deja Onda rango 4 y 6 en la barra para daño leve."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de relámpagos y Choque de llamas",
+            "Todos los rangos",
+            "Tu daño para misionar."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0fe704544f1f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2cebd3112831.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9c7e6b29fc35.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótems de utilidad (temblor, purificación de veneno y de enfermedad, derribador)",
+            "Rango único",
+            "Baratos y hacen que te inviten a grupos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8dde01cf28ae.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda inferior de curación",
+            "No comprar hasta el 50+",
+            "Con Mareas vivas y Onda normal te alcanza."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de tierra y Choque de Escarcha",
+            "Solo rango 1",
+            "Cortar o frenar casi sin maná."
+          ],
+          [
+            "",
+            "No compres: Arma tótem Viento Furioso, Arma lengua de Fuego, Arma Estigma de Escarcha, Arma comerrocas tras el 16, Nova de Fuego rango 3+, Tótem de magma, Tótem Garra de piedra rango 2+, Tótem centinela, Tótem muro de viento, tótems de resistencia",
+            "—",
+            "Ahorras ese oro."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de subasta a 1 cobre.",
+        "rich": "de subasta a 1 cobre.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (~38 Restauración / ~13 Elemental)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor (sin cambios de puntos en esta versión).",
+        "rich": "Orden validado contra el árbol del servidor ( sin cambios de puntos en esta versión ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las mareas 5/5",
+            "Menos maná en curas."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conciencia 3/3",
+            "15 % de regeneración de maná al lanzar."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación mejorada 2/5",
+            "Menos lanzamiento de Onda de curación."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de agua 1/1",
+            "Maná al recibir golpes y críticos."
+          ],
+          [
+            "21–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8dde01cf28ae.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque curativo 3/3",
+            "70 % de no perder lanzamiento al recibir golpes."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b22231467529.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Curación ancestral 1/3",
+            "Armadura extra tras tus críticos."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6bfca0ac89ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tótem de marea de maná 1/1",
+            "Maná para el grupo."
+          ],
+          [
+            "26–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef78caa4ce4b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de las mareas 4/5",
+            "Más crítico en curas."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rapidez de la Naturaleza 1/1",
+            "Hechizo instantáneo."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d122425ddf47.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Forma curativa 3/3",
+            "Más curación de Onda de curación (valor ⚠, ver sección 1)."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef78caa4ce4b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de las mareas 5/5",
+            "Más crítico."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8f0314a3c939.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Purificación 5/5",
+            "+10 % a tus curas."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9ff4a757002e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mareas vivas 1/1",
+            "Ver sección 1."
+          ],
+          [
+            "41–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación mejorada 5/5, Tótems restauradores 5/5 y el resto en Elemental (Concusión, Convección)",
+            "Ajusta según tu cliente."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Minería + Desuello (o Herboristería + Alquimia): minerales y cuero pesado a la subasta. Alquimia te da pociones de maná.",
+        "rich": "Minería + Desuello ( o Herboristería + Alquimia ): minerales y cuero pesado a la subasta. Alquimia te da pociones de maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Primeros Auxilios + Cocina.",
+        "rich": "Primeros Auxilios + Cocina.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : los encantamientos de botas y brazales de Espíritu inferior ahora dan Espíritu de verdad (antes daban resistencia).",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: los encantamientos de botas y brazales de Espíritu inferior ahora dan Espíritu de verdad ( antes daban resistencia ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Encantamiento",
+        "rich": "Encantamiento",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : Kit de fogata de oficial con Cocina 90; talentos de Legado existen. Sin confirmar ⚠: Experto al 10, Artesano al 25 y",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Kit de fogata de oficial con Cocina 90; talentos de Legado existen. Sin confirmar ⚠: Experto al 10, Artesano al 25 y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmado",
+        "rich": "Confirmado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "puntos de Legado por profesión.",
+        "rich": "puntos de Legado por profesión.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Por qué el Chamán Restauración es tan buscado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "En bandas se necesitan varios chamanes por sus tótems, Marea de maná, Mareas vivas y Curación en cadena. Las bandas abren el 9 de",
+        "rich": "En bandas se necesitan varios chamanes por sus tótems, Marea de maná, Mareas vivas y Curación en cadena. Las bandas abren el 9 de",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "diciembre Comunidad .",
+        "rich": "diciembre <span class=\"badge-src c\">Comunidad</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Entras rápido a cualquier mazmorra como sanador y, desde el 9 nov, las mazmorras dan un 50 % más de experiencia.",
+        "rich": "Entras rápido a cualquier mazmorra como sanador y, desde el 9 nov, las mazmorras dan un 50 % más de experiencia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Salvavidas instantáneo",
+        "rich": "Macro 1 — Salvavidas instantáneo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Rapidez de la Naturaleza",
+        "rich": "#showtooltip Rapidez de la Naturaleza",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Rapidez de la Naturaleza",
+        "rich": "/cast Rapidez de la Naturaleza",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Onda de curación",
+        "rich": "/cast Onda de curación",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Mareas vivas con mouseover",
+        "rich": "Macro 2 — Mareas vivas con mouseover",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Mareas vivas",
+        "rich": "#showtooltip Mareas vivas",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][help,nodead][@player] Mareas vivas",
+        "rich": "/cast [@mouseover,help,nodead][help,nodead][@player] Mareas vivas",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Curación en cadena con mouseover",
+        "rich": "Macro 3 — Curación en cadena con mouseover",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Curación en cadena",
+        "rich": "#showtooltip Curación en cadena",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][help,nodead][@player] Curación en cadena",
+        "rich": "/cast [@mouseover,help,nodead][help,nodead][@player] Curación en cadena",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Corte barato",
+        "rich": "Macro 4 — Corte barato",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de tierra",
+        "rich": "#showtooltip Choque de tierra",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Choque de tierra(Rango 1)",
+        "rich": "/cast Choque de tierra(Rango 1)",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al sanador"
+        ],
+        "rows": [
+          [
+            "Clique (o Grid2 / VuhDo)",
+            "Curar haciendo clic en las barras de aliados."
+          ],
+          [
+            "WeakAuras",
+            "Esferas de Escudo de agua, Mareas vivas y Rapidez de la Naturaleza."
+          ],
+          [
+            "Plater · OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Postal",
+            "Cortar con Choque de tierra; cuentas atrás de tótems; botín; misiones; nodos; precios; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Onda de curación · Onda inferior de curación",
+            "Ola de sanación · Ola de sanación inferior",
+            "Healing Wave · Lesser Healing Wave"
+          ],
+          [
+            "Curación en cadena",
+            "Sanación en cadena",
+            "Chain Heal"
+          ],
+          [
+            "Forma curativa",
+            "Camino de sanación",
+            "Healing Way"
+          ],
+          [
+            "Conciencia",
+            "Atención plena",
+            "Mindfulness"
+          ],
+          [
+            "Rapidez de la Naturaleza",
+            "Presteza de la naturaleza",
+            "Nature&#x27;s Swiftness"
+          ],
+          [
+            "Maestría de las mareas · Enfoque curativo",
+            "Dominio de las mareas · Enfoque de sanación",
+            "Tidal Mastery · Healing Focus"
+          ],
+          [
+            "Tótem de marea de maná",
+            "Tótem Marea de maná",
+            "Mana Tide Totem"
+          ],
+          [
+            "Regreso totémico",
+            "Reversión totémica",
+            "Totemic Recall"
+          ],
+          [
+            "Trizar maldición",
+            "Romper maldición",
+            "Shatter Curse"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (2 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (2 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y árbol) y guías de la comunidad. Revisión: 15 nov 2026.",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y árbol ) y guías de la comunidad. Revisión: 15 nov 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

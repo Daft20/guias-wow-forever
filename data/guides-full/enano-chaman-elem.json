@@ -1,0 +1,1321 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Elemental (Alianza, 1–60)",
+        "rich": "Elemental ( Alianza, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: tótems del Enano en Dun Morogh y Loch Modan, Sobrecarga de relámpagos",
+        "rich": "Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: tótems del Enano en Dun Morogh y Loch Modan, Sobrecarga de relámpagos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "corregida, armas imbuidas con tótems de arma, árbol de talentos corregido y ahorro de oro.",
+        "rich": "corregida, armas imbuidas con tótems de arma, árbol de talentos corregido y ahorro de oro.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre. Esta revisión: 15 de noviembre de 2026.",
+        "rich": "El servidor abrió el 4 de noviembre ( build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre. Esta revisión: 15 de noviembre de 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Marcas: Blizzard notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de DaftPlay · ⚠ por",
+        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span> recomendación de DaftPlay · ⚠ por",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); tabla de equivalencias al final.",
+        "rich": "confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español ( Wowhead ); tabla de equivalencias al final.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Lo nuevo de esta versión",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué significa para ti (Elemental)"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos ahora hace el daño correcto con Descarga de relámpagos.",
+            "<span class=\"badge-src b\">Blizzard 9 nov</span>",
+            "Tu talento clave rinde lo que debe. Sin cambios en la build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ecbdd562cf25.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/77db76c0aec1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Chamán Mejora recortado: Golpe de tormenta a 100 % del daño de arma y 8 s de reutilización; Maña mental baja a 33/66/100 %; Arma vorágine da 20 % por acumulación y se activa 6-10 veces por minuto.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "No afecta a Elemental. <span class=\"badge-src b\">Blizzard</span> dijo que los cambios de Choque y Descarga de relámpagos pensados para Elemental empujaban a Mejora al equipo de Intelecto: el equipo de Intelecto y Poder con Hechizos vuelve a ser sobre todo tuyo, menos competencia al repartir botín."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ahora puedes tener a la vez un arma imbuida y un tótem de arma (por ejemplo, <img class=\"inline-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y <img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento Furioso).",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "En grupo, tu Tótem Viento Furioso ya no choca con las armas imbuidas de otro chamán."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0784c7b3d64c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arreglado el rango 2 de <img class=\"inline-ic\" src=\"assets/pdf-icons/0784c7b3d64c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem lengua de Fuego, que no funcionaba.",
+            "<span class=\"badge-src b\">Blizzard 11 nov</span>",
+            "Útil para cuerpo a cuerpo del grupo; tú no lo necesitas para subir."
+          ],
+          [
+            "",
+            "Rage of the Storm (recompensa de misión de chamán; nombre en español ⚠) ahora da 16 de Fuerza (antes Intelecto) y velocidad 3,6.",
+            "<span class=\"badge-src b\">Blizzard 10 nov</span>",
+            "Ya no es arma para Elemental."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fdaf7d91f78d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corrección de esta guía: el orden de talentos anterior ponía Ojo de la tormenta en el nivel 24, cuando esa fila pide 15 puntos (solo tenías 14).",
+            "<span class=\"badge-src c\">Comunidad</span> árbol del servidor",
+            "Nuevo orden validado en la sección 7."
+          ],
+          [
+            "",
+            "Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: ahora dan oro. Existen Prisión de Alcaz, Terraza del Modelador y Médula Inmortal (aparecen en los hotfixes del 9 nov).",
+            "<span class=\"badge-src b\">Blizzard 9 y 10 nov</span>",
+            "Subir por mazmorras rinde más; entrega tus misiones al momento."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Novedades del 13 y 14 de noviembre",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Cambio",
+          "Fuente",
+          "Qué haces ahora"
+        ],
+        "rows": [
+          [
+            "",
+            "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre <span class=\"badge-src b\">Blizzard</span> lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo.",
+            "<span class=\"badge-src b\">Blizzard 13 y 14 nov</span>",
+            "Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles."
+          ],
+          [
+            "",
+            "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos."
+          ],
+          [
+            "",
+            "Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠.",
+            "<span class=\"badge-src b\">Blizzard 13 nov</span>",
+            "Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Guía rápida de tótems del Enano (Dun Morogh y Loch Modan)",
+        "rich": "Guía rápida de tótems del Enano ( Dun Morogh y Loch Modan )",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "El Enano es el único Chamán de la Alianza y tiene sus propias misiones de tótem, nuevas en Forever Comunidad (Warcraft Tavern):",
+        "rich": "El Enano es el único Chamán de la Alianza y tiene sus propias misiones de tótem, nuevas en Forever <span class=\"badge-src c\">Comunidad</span> ( Warcraft Tavern ):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Tótem de Tierra (nivel 4): en Crestanevada, dentro de Yunquemar, habla con Teo Hammerstorm (28,8; 66,2). Llévale 2 colgantes de oso",
+        "rich": "1. Tótem de Tierra ( nivel 4): en Crestanevada, dentro de Yunquemar, habla con Teo Hammerstorm (28,8; 66,2). Llévale 2 colgantes de oso",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "garrahielo de los Crías de trol Peloescarcha (27,3; 79,6). Bebe la Sapta de tierra junto a la Roca de los Espíritus (25,0; 62,4; el camino empieza en",
+        "rich": "garrahielo de los Crías de trol Peloescarcha (27,3; 79,6). Bebe la Sapta de tierra junto a la Roca de los Espíritus (25,0; 62,4; el camino empieza en",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "25,8; 69,3), habla con el elemental y vuelve con el cuarzo. Desbloquea",
+        "rich": "25,8; 69,3), habla con el elemental y vuelve con el cuarzo. Desbloquea <img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Fuerza de la tierra y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra y <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Nexo Terrestre.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Nexo Terrestre.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Tótem de Fuego (nivel 10): tu instructor te envía con Bruegs Kindleborn en Dun Morogh (el camino empieza en 86,7; 47,0) y después con Braldir",
+        "rich": "2. Tótem de Fuego ( nivel 10): tu instructor te envía con Bruegs Kindleborn en Dun Morogh ( el camino empieza en 86,7; 47,0) y después con Braldir",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ashmantle en Loch Modan (32,0; 66,3). Consigue Alquitrán de fuego de los Geománticos rata de túnel en la mina de Arroyoplata (35,6; 20,2) y",
+        "rich": "Ashmantle en Loch Modan (32,0; 66,3). Consigue Alquitrán de fuego de los Geománticos rata de túnel en la mina de Arroyoplata (35,6; 20,2) y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "una Bolsa de reactivos de los Videntes Rompepiedras (31,0; 77,4). Bebe la Sapta de fuego en la cima (31,9; 64,5), mata a la manifestación menor",
+        "rich": "una Bolsa de reactivos de los Videntes Rompepiedras (31,0; 77,4). Bebe la Sapta de fuego en la cima (31,9; 64,5), mata a la manifestación menor",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de Fuego, enciende el brasero y lleva la antorcha a Bruegs. Desbloquea",
+        "rich": "de Fuego, enciende el brasero y lleva la antorcha a Bruegs. Desbloquea <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Tótem de Agua (nivel 20): Norric Lochthane en Loch Modan (41,9; 19,0) → Hervdana Saegrund en una cueva tras una cascada de Los",
+        "rich": "3. Tótem de Agua ( nivel 20): Norric Lochthane en Loch Modan (41,9; 19,0) → Hervdana Saegrund en una cueva tras una cascada de Los",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Humedales (65,7; 76,4) → muestras de agua en Los Humedales, Montañas Crestagrana (73,7; 61,6) y el lago de Astranaar en Vallefresno (37,0;",
+        "rich": "Humedales (65,7; 76,4) → muestras de agua en Los Humedales, Montañas Crestagrana (73,7; 61,6) y el lago de Astranaar en Vallefresno (37,0;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "51,6) → santuario junto al estanque de Stendel en Páramos de Poniente (47,5; 60,4). Es larga. El 10 nov Blizzard arregló que el final de las",
+        "rich": "51,6) → santuario junto al estanque de Stendel en Páramos de Poniente (47,5; 60,4). Es larga. El 10 nov <span class=\"badge-src b\">Blizzard</span> arregló que el final de las",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "misiones \"Call of Water\" no siempre se completaba Blizzard .",
+        "rich": "misiones &quot; Call of Water &quot; no siempre se completaba <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Tótem de Aire (nivel 30): Veyric Thundervein en las Tierras Altas de Arathi (59,8; 27,6; el camino empieza en 60,5; 35,2).",
+        "rich": "4. Tótem de Aire ( nivel 30): Veyric Thundervein en las Tierras Altas de Arathi (59,8; 27,6; el camino empieza en 60,5; 35,2).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nombres de PNJ en inglés; los nombres de objetos y zonas en tu cliente pueden variar ⚠. Questie marca cada paso. El 11 nov Blizzard devolvió a la bolsa los tótems que",
+        "rich": "Nombres de PNJ en inglés; los nombres de objetos y zonas en tu cliente pueden variar ⚠. Questie marca cada paso. El 11 nov <span class=\"badge-src b\">Blizzard</span> devolvió a la bolsa los tótems que",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "algunos chamanes perdieron por una caída del servidor.",
+        "rich": "algunos chamanes perdieron por una caída del servidor.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Chamán en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ya no existe Ráfaga de lava (eliminada el 2 nov). El daño pasa a los relámpagos. Blizzard",
+        "rich": "Ya no existe Ráfaga de lava ( eliminada el 2 nov ). El daño pasa a los relámpagos. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos: más daño base en todos los rangos y 2,5 s de lanzamiento base (antes 3). Blizzard",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos: más daño base en todos los rangos y 2,5 s de lanzamiento base ( antes 3). <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "corregido el 9 nov. Blizzard",
+        "rich": "corregido el 9 nov. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Maestría de Relámpago (talento final): 15 s con Descarga de relámpagos 0,5 s más rápida y sin reutilización en",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\"> Maestría de Relámpago ( talento final ): 15 s con Descarga de relámpagos 0,5 s más rápida y sin reutilización en <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cadena de relámpagos;",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> Cadena de relámpagos;",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3 min. Comunidad",
+        "rich": "3 min. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Vinculado a la tierra: tu Tótem Nexo Terrestre inmoviliza a los enemigos cercanos 5 s al colocarlo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8013c77ec6f6.jpeg\" alt=\"\" loading=\"lazy\"> Vinculado a la tierra: tu Tótem Nexo Terrestre inmoviliza a los enemigos cercanos 5 s al colocarlo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Llamada de la llama: +15 % de daño de tótems de Fuego, Choque de llamas y Nova de Fuego, y alarga",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de la llama: +15 % de daño de tótems de Fuego, Choque de llamas y Nova de Fuego, y alarga <img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de llamas hasta 9 s (con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas hasta 9 s ( con",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3/3).",
+        "rich": "3/3).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de agua (3 esferas; 2 % de tu maná máximo por esfera al recibir un golpe o meter un crítico, una esfera",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de agua (3 esferas; 2 % de tu maná máximo por esfera al recibir un golpe o meter un crítico, una esfera",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rama Restauración útil:",
+        "rich": "Rama Restauración útil: <img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "cada 3,5 s como máximo) y",
+        "rich": "cada 3,5 s como máximo ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Conciencia (5 % de tu regeneración de maná sigue al lanzar, por punto). Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\"> Conciencia (5 % de tu regeneración de maná sigue al lanzar, por punto ). <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótems: los de beneficio duran más y llegan más lejos.",
+        "rich": "Tótems: los de beneficio duran más y llegan más lejos. <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego es un hechizo propio, ya no un tótem.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego es un hechizo propio, ya no un tótem. <img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Llamada totémica trae tus",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "tótems a tus pies;",
+        "rich": "tótems a tus pies; <img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Regreso totémico los recoge. El 25 % de maná devuelto: ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico los recoge. El 25 % de maná devuelto: ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Armas imbuidas (Comerrocas, Lengua de Fuego, Estigma de Escarcha, Viento Furioso): 60 minutos. Desde el 10 nov se combinan con los tótems",
+        "rich": "Armas imbuidas ( Comerrocas, Lengua de Fuego, Estigma de Escarcha, Viento Furioso ): 60 minutos. Desde el 10 nov se combinan con los tótems",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de arma.",
+        "rich": "de arma.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Poderes raciales de Enano",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Petraforma (Stoneform)",
+            "Activa · 8 s · 3 min",
+            "Quita al instante sangrados, venenos y enfermedades, te da inmunidad a ellos y reduce un 10 % todo el daño físico recibido durante 8 s. <span class=\"badge-src c\">Comunidad</span> (base de datos del servidor)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Precisión de artesano",
+            "Pasiva",
+            "+1 % de probabilidad de golpear con todos los hechizos y ataques. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/13008abd2321.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Caza mayor",
+            "Pasiva",
+            "+5 % de daño contra bestias. <span class=\"badge-src c\">Comunidad</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Buscar tesoro",
+            "Activa",
+            "Marca tesoros cercanos en el minimapa."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "El Enano es la única raza de Chamán de la Alianza en Forever.",
+        "rich": "El Enano es la única raza de Chamán de la Alianza en Forever. <img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Precisión de artesano (+1 % de golpe con hechizos) evita que tus relámpagos fallen contra enemigos de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\"> Precisión de artesano (+1 % de golpe con hechizos ) evita que tus relámpagos fallen contra enemigos de",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Petraforma te da un enfriamiento defensivo. Comunidad",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma te da un enfriamiento defensivo. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "mayor nivel, y",
+        "rich": "mayor nivel, y <img class=\"inline-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Catálogo de poderes",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo / talento",
+          "Niveles de rango",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de relámpagos",
+            "1, 8, 14, 20, 26, 32, 38, 44, 50, 56",
+            "Tu hechizo principal. 2,5 s de lanzamiento, menos con Prontitud elemental."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cadena de relámpagos",
+            "32, 40, 48, 56",
+            "Salta entre objetivos; sin reutilización durante Maestría de Relámpago."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de llamas",
+            "10, 18, 28, 40, 52, 60",
+            "Tu daño periódico más eficiente; dura más con Llamada de la llama."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nova de Fuego",
+            "12, 22, 32, 42, 52",
+            "Hechizo propio contra grupos."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de tierra",
+            "Rango 1 al nivel 4",
+            "Interrumpe por casi 0 de maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de agua (talento de Restauración)",
+            "Requiere nivel 20 y 10 puntos en Restauración",
+            "0 de maná; 2 % de maná máximo por esfera."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de Relámpago (talento final)",
+            "Nivel 40",
+            "Ver sección 1."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lobo fantasmal y Regreso totémico",
+            "Nivel 20",
+            "Lobo para correr; Regreso totémico recoge tus tótems al terminar."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotación del 1 al 60",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Niveles 1 a 20",
+        "rich": "Niveles 1 a 20",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Lleva",
+        "rich": "1. Lleva <img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arma comerrocas y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas y <img class=\"inline-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Escudo de relámpagos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Abre con 2",
+        "rich": "2. Abre con 2 <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de relámpagos mientras el monstruo se acerca, luego",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos mientras el monstruo se acerca, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Choque de llamas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Con dos o más enemigos, planta",
+        "rich": "3. Con dos o más enemigos, planta <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem abrasador y termina a golpes de arma para regenerar maná con Espíritu.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador y termina a golpes de arma para regenerar maná con Espíritu.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Niveles 20 a 60",
+        "rich": "Niveles 20 a 60",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Arma de una mano y escudo; deja de pelear cuerpo a cuerpo.",
+        "rich": "Arma de una mano y escudo; deja de pelear cuerpo a cuerpo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Combo de control: Descarga de relámpagos + Choque de llamas; cuando se acerque,",
+        "rich": "Combo de control: Descarga de relámpagos + Choque de llamas; cuando se acerque, <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem Nexo Terrestre (con Vinculado a la tierra los",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Nexo Terrestre ( con Vinculado a la tierra los",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "inmoviliza 5 s), retrocede y lanza 2-3 Descargas más.",
+        "rich": "inmoviliza 5 s ), retrocede y lanza 2-3 Descargas más.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Campamentos de 3-4: Tótem Nexo Terrestre,",
+        "rich": "Campamentos de 3-4: Tótem Nexo Terrestre, <img class=\"inline-ic\" src=\"assets/pdf-icons/567c1c9ec178.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tótem de magma y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/567c1c9ec178.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma y <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Fuego; luego",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; luego <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cadena de relámpagos con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> Cadena de relámpagos con <img class=\"inline-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Maestría",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\"> Maestría",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de Relámpago.",
+        "rich": "de Relámpago.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Dúo con un Brujo: desde el 6 y el 10 nov su Abisario y su Súcubo tienen más vida (~+15 %), así que tanquean mejor para ti. Blizzard",
+        "rich": "Dúo con un Brujo: desde el 6 y el 10 nov su Abisario y su Súcubo tienen más vida (~+15 %), así que tanquean mejor para ti. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Armas y escudos clave",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mazmorras confirmadas por Blizzard: Cuevas de los Lamentos, Cavernas de Brazanegra, Sima Ígnea, Monasterio Escarlata, Zul'Farrak, Profundidades de Roca Negra y",
+        "rich": "Mazmorras confirmadas por <span class=\"badge-src b\">Blizzard</span>: Cuevas de los Lamentos, Cavernas de Brazanegra, Sima Ígnea, Monasterio Escarlata, Zul &#x27; Farrak, Profundidades de Roca Negra y",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "nuevas como The Drowned City, Blackmaw Hold, Excavation Site: Wetlands, Alcaz Prison, The Shaper's Terrace y Deathless Marrow (hotfixes del 6 y 9 nov). Krol'dok",
+        "rich": "nuevas como The Drowned City, Blackmaw Hold, Excavation Site: Wetlands, Alcaz Prison, The Shaper &#x27; s Terrace y Deathless Marrow ( hotfixes del 6 y 9 nov ). Krol &#x27; dok",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Stronghold sigue sin confirmar ⚠.",
+        "rich": "Stronghold sigue sin confirmar ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Arma / escudo",
+          "Dónde (guía original)"
+        ],
+        "rows": [
+          [
+            "10–17",
+            "Bastón o maza de Dun Morogh / Loch Modan",
+            "Misiones de Loch Modan y de Las Minas de la Muerte ⚠."
+          ],
+          [
+            "18",
+            "Bastón creciente (25,4 DPS)",
+            "Misión Líderes del Colmillo, Cuevas de los Lamentos."
+          ],
+          [
+            "24–27",
+            "Rod of the Sleepwalker / escudo de Brazanegra",
+            "Cavernas de Brazanegra."
+          ],
+          [
+            "34–39",
+            "Daga hipnótica + orbe o escudo",
+            "Monasterio Escarlata."
+          ],
+          [
+            "44–52",
+            "Gahz&#x27;rilla Fang y armas de Zul&#x27;Farrak",
+            "Zul&#x27;Farrak."
+          ],
+          [
+            "55–60",
+            "Armas pre-BiS",
+            "Profundidades de Roca Negra y Blackmaw Hold."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Las Earthen Silk Slippers (nombre en español ⚠) daban más daño con hechizos del previsto; Blizzard lo corrigió el 11 nov Blizzard .",
+        "rich": "Las Earthen Silk Slippers ( nombre en español ⚠ ) daban más daño con hechizos del previsto; <span class=\"badge-src b\">Blizzard</span> lo corrigió el 11 nov <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Ahorro de oro: qué comprar y qué no",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Entrenar todo del 1 al 60 cuesta unos 206-207 de oro. Visita al instructor en los niveles clave (4, 6, 8, 10, 12, 14, 18, 20, 22, 26, 28, 32, 38, 40, 44, 48,",
+        "rich": "Entrenar todo del 1 al 60 cuesta unos 206-207 de oro. Visita al instructor en los niveles clave (4, 6, 8, 10, 12, 14, 18, 20, 22, 26, 28, 32, 38, 40, 44, 48,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "50, 52, 56 y 60).",
+        "rich": "50, 52, 56 y 60).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Hechizo / tótem",
+          "Hasta qué rango",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Descarga de relámpagos, Cadena de relámpagos, Choque de llamas, Nova de Fuego",
+            "Todos los rangos",
+            "El 100 % de tu daño."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/07d49f99847b.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Onda de curación, Escudo de relámpagos, Tótem abrasador, Tótem Fuente de maná",
+            "Todos los rangos",
+            "Curación y maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3a95a35cca4e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lobo fantasmal, Regreso totémico, Purgar",
+            "Rango único (Purgar: rango 1 hasta el 32)",
+            "Basta para su función."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0428c55280f5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Choque de tierra, Choque de Escarcha",
+            "Solo rango 1",
+            "Cortar o frenar casi sin maná."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arma comerrocas",
+            "Hasta el rango 3 (nv. 16)",
+            "Desde el 20 matas con relámpagos."
+          ],
+          [
+            "",
+            "No compres: Arma tótem Viento Furioso, Arma lengua de Fuego, Arma Estigma de Escarcha, Onda inferior de curación, Tótem Garra de piedra y Tótem piel de piedra (rango 2+), Tótem centinela, Tótem muro de viento, Visión lejana",
+            "Ningún rango",
+            "Ahorras todo ese oro."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de subasta a 1 cobre. La montura del 40: costo exacto ⚠.",
+        "rich": "de subasta a 1 cobre. La montura del 40: costo exacto ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (33 Elemental / 7 Mejora / 11 Restauración)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden corregido y validado contra el árbol del servidor (cada fila pide 5 puntos más que la anterior).",
+        "rich": "Orden corregido y validado contra el árbol del servidor ( cada fila pide 5 puntos más que la anterior ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concusión 5/5",
+            "+5 % de daño de Descarga, Cadena y Choque de tierra."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a9e9b8b218cf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Prontitud elemental 3/3",
+            "Menos tiempo de lanzamiento de tus relámpagos."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/760cacf05978.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Convección 2/5",
+            "Menos costo de maná."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e30d47e401f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque elemental 1/1",
+            "10 % de que tu siguiente hechizo de daño salga gratis."
+          ],
+          [
+            "21–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/760cacf05978.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Convección 5/5",
+            "−10 % de maná en Choques y relámpagos."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 1/3 (cambio)",
+            "Completa los 15 puntos que pide la fila siguiente."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a90f9c2b5929.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ojo de la tormenta 3/3",
+            "70 % de no perder lanzamiento al recibir golpes."
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8013c77ec6f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vinculado a la tierra 1/1",
+            "Tótem Nexo Terrestre inmoviliza 5 s."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 2/3",
+            "Más daño y duración de Choque de llamas."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fca2c11136f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada del trueno 1/1",
+            "+5 % de crítico con tus relámpagos."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sobrecarga de relámpagos 3/3",
+            "30 % de un segundo rayo gratis."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 3/3",
+            "+15 % de daño de Fuego y Choque de llamas de 9 s más."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/58add8d979b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia elemental 5/5",
+            "+100 % al bonus de daño crítico."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de Relámpago 1/1",
+            "Ver sección 1."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Prueba de fuego 2/2",
+            "Nova de Fuego +20 % de daño y menos reutilización."
+          ],
+          [
+            "43–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/98bd3d609490.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las mareas 5/5 (Restauración)",
+            "−5 % de maná en curas."
+          ],
+          [
+            "48–50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conciencia 3/3",
+            "15 % de tu regeneración de maná sigue al lanzar."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/24a393773de5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gracia natural 2/3",
+            "Menos amenaza; completa los 10 puntos."
+          ],
+          [
+            "53",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de agua 1/1",
+            "Maná gratis al recibir golpes y críticos."
+          ],
+          [
+            "54–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/087896f8e8da.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/afea366e78a6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conocimiento ancestral 5/5 y Escudo de relámpagos mejorado 2/3 (Mejora)",
+            "+10 % de Intelecto y más daño del Escudo de relámpagos."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta : toma primero los 11 puntos de Restauración (Enfoque de las mareas, Conciencia, Gracia natural",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>: toma primero los 11 puntos de Restauración ( Enfoque de las mareas, Conciencia, Gracia natural",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alternativa si te falta maná al subir",
+        "rich": "Alternativa si te falta maná al subir",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2 y Escudo de agua al nivel 20) y después Elemental. Pierdes daño del 20 al 30 pero casi no paras a beber.",
+        "rich": "2 y Escudo de agua al nivel 20) y después Elemental. Pierdes daño del 20 al 30 pero casi no paras a beber.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Minería + Desuello (o Herboristería + Alquimia): minerales y cuero pesado a la Casa de Subastas; cuero ligero y medio al NPC.",
+        "rich": "Minería + Desuello ( o Herboristería + Alquimia ): minerales y cuero pesado a la Casa de Subastas; cuero ligero y medio al NPC.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Primeros Auxilios + Cocina: las vendas ahorran maná entre peleas.",
+        "rich": "Primeros Auxilios + Cocina: las vendas ahorran maná entre peleas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : la Coarse Grinding Stone (piedra de afilar basta, nombre ⚠) ahora da puntos hasta 90 (antes 75).",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: la Coarse Grinding Stone ( piedra de afilar basta, nombre ⚠ ) ahora da puntos hasta 90 ( antes 75).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herrería",
+        "rich": "Herrería",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : Kit de fogata de oficial con Cocina 90; Plataforma de curtido con 125; existen los talentos de Legado. Sin confirmar ⚠:",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Kit de fogata de oficial con Cocina 90; Plataforma de curtido con 125; existen los talentos de Legado. Sin confirmar ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmado",
+        "rich": "Confirmado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Experto al 10, Artesano al 25 y puntos de Legado por profesión.",
+        "rich": "Experto al 10, Artesano al 25 y puntos de Legado por profesión.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Macros recomendadas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Ráfaga (Maestría de Relámpago + Cadena de relámpagos)",
+        "rich": "Macro 1 — Ráfaga ( Maestría de Relámpago + Cadena de relámpagos )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Maestría de Relámpago",
+        "rich": "#showtooltip Maestría de Relámpago",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Maestría de Relámpago",
+        "rich": "/cast Maestría de Relámpago",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Sin racial de ráfaga como Enano: activa Maestría de Relámpago y sigue con Cadena de relámpagos y Descarga de relámpagos.",
+        "rich": "Sin racial de ráfaga como Enano: activa Maestría de Relámpago y sigue con Cadena de relámpagos y Descarga de relámpagos.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Corte barato",
+        "rich": "Macro 2 — Corte barato",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de tierra",
+        "rich": "#showtooltip Choque de tierra",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Choque de tierra(Rango 1)",
+        "rich": "/cast Choque de tierra(Rango 1)",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Tótem Nexo Terrestre y Nova de Fuego",
+        "rich": "Macro 3 — Tótem Nexo Terrestre y Nova de Fuego",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Nova de Fuego",
+        "rich": "#showtooltip Nova de Fuego",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=10 Tótem Nexo Terrestre, Nova de Fuego",
+        "rich": "/castsequence reset=10 Tótem Nexo Terrestre, Nova de Fuego",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Apertura eficiente",
+        "rich": "Macro 4 — Apertura eficiente",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de llamas",
+        "rich": "#showtooltip Choque de llamas",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=6 Choque de llamas, Tótem abrasador",
+        "rich": "/castsequence reset=6 Choque de llamas, Tótem abrasador",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "10. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al Chamán Elemental"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates",
+            "Temporizador de Choque de llamas y aviso de amenaza."
+          ],
+          [
+            "WeakAuras",
+            "Enfoque elemental (Lanzamiento libre), esferas de Escudo de agua, reutilización de Nova de Fuego."
+          ],
+          [
+            "OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Cuentas atrás; botín rápido; misiones de tótems; vetas y hierbas; precios; inventario; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Nombres en tu cliente",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Arma comerrocas",
+            "Arma Muerdepiedras",
+            "Rockbiter Weapon"
+          ],
+          [
+            "Arma tótem Viento Furioso",
+            "Arma Viento Furioso",
+            "Windfury Weapon"
+          ],
+          [
+            "Prontitud elemental",
+            "Presteza elemental",
+            "Elemental Alacrity"
+          ],
+          [
+            "Llamada de la llama",
+            "Llamada de las llamas",
+            "Call of Flame"
+          ],
+          [
+            "Vinculado a la tierra",
+            "Ligado a la tierra",
+            "Earthbound"
+          ],
+          [
+            "Maestría de Relámpago",
+            "Maestría en relámpagos",
+            "Lightning Mastery"
+          ],
+          [
+            "Onda de curación",
+            "Ola de sanación",
+            "Healing Wave"
+          ],
+          [
+            "Regreso totémico",
+            "Reversión totémica",
+            "Totemic Recall"
+          ],
+          [
+            "Conciencia",
+            "Atención plena",
+            "Mindfulness"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (2 al 14 nov 2026), base",
+        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales &quot; WoW: Forever Hotfixes &quot; de <span class=\"badge-src b\">Blizzard</span> (2 al 14 nov 2026), base",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y árbol de talentos) y guías de la comunidad. Revisión: 15 nov 2026. Raciales de Alianza: base de",
+        "rich": "de datos de WoW Forever en Wowhead ( nombres, iconos, descripciones y árbol de talentos ) y guías de la comunidad. Revisión: 15 nov 2026. Raciales de Alianza: base de",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "datos de WoW Forever en Wowhead y lista de razas de Conquest Capped (7 nov 2026).",
+        "rich": "datos de WoW Forever en Wowhead y lista de razas de Conquest Capped (7 nov 2026).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]
