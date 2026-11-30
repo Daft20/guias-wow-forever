@@ -1,5 +1,5 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
-import { DUNGEONS, UPCOMING_DUNGEONS } from './data/dungeons.js';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js';
 import { FOREVER_HOTFIXES } from './data/hotfixes.js';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
 import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
@@ -476,17 +476,15 @@ function renderDungeons() {
   el.upcomingDungeonsTable.innerHTML = `
     <table>
       <thead>
-        <tr><th>#</th><th>Facción</th><th>Mazmorra</th><th>Nivel</th><th>Zona</th><th>Llave / Requisito</th></tr>
+        <tr><th>Mazmorra</th><th>Llave / Requisito</th><th>Dónde se consigue</th><th>Nivel mín.</th></tr>
       </thead>
       <tbody>
-        ${UPCOMING_DUNGEONS.map(u => `
+        ${DUNGEON_KEYS.map(u => `
           <tr>
-            <td><strong>${u.num}</strong></td>
-            <td><span class="fac-pill ${u.faction}">${u.faction}</span></td>
-            <td>${u.title} ${u.isNew ? '<span class="badge-new">Nueva</span>' : ''}</td>
-            <td>${u.level}</td>
-            <td>${u.zone}</td>
+            <td><strong>${u.dungeon}</strong></td>
             <td>${u.key}</td>
+            <td>${u.how}</td>
+            <td>${u.min}</td>
           </tr>
         `).join('')}
       </tbody>
