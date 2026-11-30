@@ -6,7 +6,7 @@ import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
 import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
 import { EXTRA_PRESETS } from './data/talents-presets.js';
-import { renderTalentCalculator } from './talent-calc.js';
+import { renderTalentCalculator } from './talent-calc.js?v=20261130c';
 import { enrichSpells } from './data/spell-icons.js';
 
 const PRESETS_BY_CLASS = {
@@ -141,7 +141,17 @@ const el = {
 function syncNavActive(mode) {
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
   el.openCalcBtn?.classList.toggle('active', mode === 'calc');
+  document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
+    const key = b.dataset.mnav;
+    const on = (key === 'home' && (mode === 'home' || mode === 'guide'))
+      || (key === 'dungeons' && mode === 'dungeons')
+      || (key === 'calc' && mode === 'calc');
+    b.classList.toggle('active', on);
+  });
 }
+
+const mobileMQ = window.matchMedia('(max-width: 720px)');
+mobileMQ.addEventListener?.('change', () => renderCatalog());
 
 function closeDungeonModal() {
   el.dungeonModalCard?.querySelectorAll('iframe').forEach(f => { f.src = ''; });
@@ -334,6 +344,17 @@ function bindEvents() {
   });
 
   el.openDungeonsBtn.addEventListener('click', () => openDungeonsView());
+
+  document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
+    b.addEventListener('click', () => {
+      const k = b.dataset.mnav;
+      if (k === 'home') closeToHome();
+      else if (k === 'dungeons') openDungeonsView();
+      else if (k === 'calc') openStandaloneCalc(state.activeGuide?.clase || 'Mago');
+      else if (k === 'report') el.openReportBtn.click();
+      else if (k === 'support') el.openSupportBtn.click();
+    });
+  });
   el.teaserDungeonsBtn.addEventListener('click', () => openDungeonsView());
   el.closeDungeonsBtn.addEventListener('click', () => closeToHome());
   el.dungeonFilters.addEventListener('click', e => {
@@ -774,7 +795,7 @@ function renderCatalog() {
   });
 
   const isFiltered = state.faction !== 'all' || state.clase !== 'all' || Boolean(state.search);
-  const PREVIEW_LIMIT = 6;
+  const PREVIEW_LIMIT = mobileMQ.matches ? 4 : 6;
   const canCollapse = !isFiltered && filtered.length > PREVIEW_LIMIT;
   const visibleArchive = (canCollapse && !state.archiveExpanded) ? filtered.slice(0, PREVIEW_LIMIT) : filtered;
 
@@ -989,7 +1010,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261130c`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 

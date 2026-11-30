@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261130c" />
+  <link rel="stylesheet" href="mobile.css?v=20261130c" media="(max-width: 720px)" />
 </head>
 <body>
   <!-- Barra de progreso de lectura -->
@@ -364,6 +365,15 @@
   <!-- Botón flotante para subir rápido -->
   <button id="scrollTopBtn" class="scroll-top hidden" type="button" aria-label="Volver arriba" title="Volver arriba">↑</button>
 
-  <script type="module" src="app.js"></script>
+  <!-- Navegación inferior (solo teléfono, ver mobile.css) -->
+  <nav class="mobile-nav" aria-label="Navegación principal móvil">
+    <button type="button" data-mnav="home" class="active"><span class="mn-ic">⌂</span>Inicio</button>
+    <button type="button" data-mnav="dungeons"><span class="mn-ic">⚔</span>Mazmorras</button>
+    <button type="button" data-mnav="calc"><span class="mn-ic">⊞</span>Talentos</button>
+    <button type="button" data-mnav="report"><span class="mn-ic">✎</span>Reportar</button>
+    <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
+  </nav>
+
+  <script type="module" src="app.js?v=20261130c"></script>
 </body>
 </html>
