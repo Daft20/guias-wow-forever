@@ -51,7 +51,13 @@ const el = {
   reportForm: document.getElementById('reportForm'),
   reportGuideInput: document.getElementById('reportGuideInput'),
   reportSubmitBtn: document.getElementById('reportSubmitBtn'),
-  reportStatus: document.getElementById('reportStatus')
+  reportStatus: document.getElementById('reportStatus'),
+  brandBtn: document.getElementById('brandBtn'),
+  openSupportBtn: document.getElementById('openSupportBtn'),
+  bannerSupportBtn: document.getElementById('bannerSupportBtn'),
+  footerSupportBtn: document.getElementById('footerSupportBtn'),
+  supportModal: document.getElementById('supportModal'),
+  closeSupportBtn: document.getElementById('closeSupportBtn')
 };
 
 function init() {
@@ -102,8 +108,18 @@ function bindEvents() {
     if (aoe) openGuide(aoe);
   });
 
+  el.brandBtn.addEventListener('click', closeToHome);
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc('Mago'));
   el.closeCalcBtn.addEventListener('click', closeToHome);
+
+  const openSupport = () => el.supportModal.classList.remove('hidden');
+  el.openSupportBtn.addEventListener('click', openSupport);
+  el.bannerSupportBtn.addEventListener('click', openSupport);
+  el.footerSupportBtn.addEventListener('click', openSupport);
+  el.closeSupportBtn.addEventListener('click', () => el.supportModal.classList.add('hidden'));
+  el.supportModal.addEventListener('click', e => {
+    if (e.target === el.supportModal) el.supportModal.classList.add('hidden');
+  });
 
   document.querySelectorAll('.mini-map').forEach(btn => {
     btn.addEventListener('click', () => openLightbox(btn.dataset.src));
@@ -313,35 +329,53 @@ function renderTabs(guide) {
   });
 }
 
-function formatFullItems(items) {
-  const paras = [];
-  let buf = [];
-  const flush = () => {
-    if (!buf.length) return;
-    let txt = buf.join(' ').replace(/\s+/g, ' ').trim();
-    txt = txt
-      .replace(/\bBlizzard\b/g, '<span class="badge-src b">Blizzard</span>')
-      .replace(/\bComunidad\b/g, '<span class="badge-src c">Comunidad</span>')
-      .replace(/\bPropuesta\b/g, '<span class="badge-src n">Propuesta</span>');
-    paras.push(`<p>${enrichSpells(txt)}</p>`);
-    buf = [];
+function decorateText(str) {
+  const withBadges = str
+    .replace(/\bBlizzard\b/g, '<span class="badge-src b">Blizzard</span>')
+    .replace(/\bComunidad\b/g, '<span class="badge-src c">Comunidad</span>')
+    .replace(/\bPropuesta\b/g, '<span class="badge-src n">Propuesta</span>');
+  return enrichSpells(withBadges);
+}
+
+function renderSectionBlocks(blocks) {
+  const out = [];
+  let lineBuf = [];
+  const flushLines = () => {
+    if (!lineBuf.length) return;
+    let cur = [];
+    for (const raw of lineBuf) {
+      const t = raw.trim();
+      if (!t || t === 'Icono') continue;
+      if (/^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura)/.test(t)) {
+        if (cur.length) { out.push(`<p>${decorateText(cur.join(' '))}</p>`); cur = []; }
+        out.push(`<pre class="macro-box" style="margin:6px 0;font-family:'JetBrains Mono',monospace;font-size:13px">${t}</pre>`);
+      } else if (/^(\d+[\.–-]\d+|\d+\.|Macro\s+\d+|Nivel\s+\d+|Desde el\s+\d+)/.test(t)) {
+        if (cur.length) { out.push(`<p>${decorateText(cur.join(' '))}</p>`); cur = []; }
+        cur.push(t);
+      } else {
+        cur.push(t);
+        if (/[.:!?]$/.test(t) && cur.join(' ').length > 130) {
+          out.push(`<p>${decorateText(cur.join(' '))}</p>`);
+          cur = [];
+        }
+      }
+    }
+    if (cur.length) out.push(`<p>${decorateText(cur.join(' '))}</p>`);
+    lineBuf = [];
   };
-  for (const raw of items) {
-    const line = raw.trim();
-    if (!line) continue;
-    if (line.startsWith('#showtooltip') || line.startsWith('/cast') || line.startsWith('/pet') || line.startsWith('/startattack') || line.startsWith('/stop') || line.startsWith('/cancelaura')) {
-      flush();
-      paras.push(`<pre class="macro-box" style="margin:6px 0;font-family:'JetBrains Mono',monospace;font-size:13px">${line}</pre>`);
-    } else if (/^(\d+[\.–-]\d+|\d+\s|Macro\s+\d+|Nivel\s+\d+|Desde el\s+\d+)/.test(line)) {
-      flush();
-      buf.push(line);
+
+  for (const blk of blocks) {
+    if (blk.type === 'table') {
+      flushLines();
+      const ths = blk.headers.map(h => `<th>${h}</th>`).join('');
+      const trs = blk.rows.map(r => `<tr>${r.map(c => `<td>${decorateText(c)}</td>`).join('')}</tr>`).join('');
+      out.push(`<div style="overflow-x:auto"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
     } else {
-      buf.push(line);
-      if (/[.:!?]$/.test(line) && buf.join(' ').length > 140) flush();
+      lineBuf.push(blk.text);
     }
   }
-  flush();
-  return paras.join('');
+  flushLines();
+  return out.join('');
 }
 
 async function renderTabBody(guide) {
@@ -360,7 +394,7 @@ async function renderTabBody(guide) {
       const body = sections.map((s, i) => `
         <section class="full-section" id="sec-${i}">
           <h3>${s.title}</h3>
-          ${formatFullItems(s.items)}
+          ${renderSectionBlocks(s.blocks || [])}
         </section>
       `).join('');
       const mapsExtra = guide.maps?.length

@@ -1,752 +1,1909 @@
 [
   {
     "title": "Presentación y aviso",
-    "items": [
-      "Feral (1–60)",
-      "Druida Feral (oso y felino) para subir del 1 al 60 en Forever: build de Combate feral, grupos en forma de oso, la mejor raza de la Horda (Tauren) y lo",
-      "que cambió con los hotfixes hasta el 20 de noviembre de 2026. Incluye una build alternativa y cómo farmear en área con el oso.",
-      "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 20 de noviembre de 2026.",
-      "Guía nueva: 13 de noviembre de 2026, actualizada el 15 y el 21 de noviembre.",
-      "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
-      "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
-      "al final hay una tabla con los nombres que puedes ver distintos."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Feral (1–60)"
+      },
+      {
+        "type": "line",
+        "text": "Druida Feral (oso y felino) para subir del 1 al 60 en Forever: build de Combate feral, grupos en forma de oso, la mejor raza de la Horda (Tauren) y lo"
+      },
+      {
+        "type": "line",
+        "text": "que cambió con los hotfixes hasta el 20 de noviembre de 2026. Incluye una build alternativa y cómo farmear en área con el oso."
+      },
+      {
+        "type": "line",
+        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 20 de noviembre de 2026."
+      },
+      {
+        "type": "line",
+        "text": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 y el 21 de noviembre."
+      },
+      {
+        "type": "line",
+        "text": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);"
+      },
+      {
+        "type": "line",
+        "text": "al final hay una tabla con los nombres que puedes ver distintos."
+      }
     ]
   },
   {
     "title": "Lo nuevo de los hotfixes (6, 9, 10 y 11 de noviembre) para el Druida",
-    "items": [
-      "Icono",
-      "Cambio",
-      "Fuente",
-      "Qué haces ahora",
-      "Feral:",
-      "Desgarrar y rasgar ahora funciona con el sangrado de",
-      "Lanzarse.",
-      "Blizzard",
-      "11 nov",
-      "Abrir con Lanzarse desde Acechar",
-      "sube todo tu daño siguiente un 20",
-      "% (con el talento al 5/5).",
-      "Augurio de claridad ya se activa tras cambiar de especialización.",
-      "Restauración: Rapidez de la Naturaleza también hace instantáneo",
-      "Crecimiento salvaje.",
-      "Blizzard",
-      "10 nov",
-      "Si cambias entre Feral y otra",
-      "especialización, ya no pierdes",
-      "Augurio.",
-      "Carga feral (felina) ya te pone en combate al instante.",
-      "Instinto",
-      "natural ya se aplica bien a",
-      "Lacerar y Lanzarse. El aturdimiento de",
-      "Lanzarse se ve en el enemigo. El Administrador de reutilizaciones ya no",
-      "muestra Rabiar (Berserk) y sí Lacerar. El Ídolo de ferocidad ⚠ ya no",
-      "menciona Destrozar (Mangle).",
-      "Blizzard 9",
-      "nov",
-      "Lacerar y Lanzarse hacen más",
-      "daño crítico que antes. Destrozar",
-      "no existe en Forever.",
-      "Bloom (Restauración) ya cura bien. Corregidos los textos de",
-      "Forma",
-      "de oso (vida),",
-      "Devastar (daño) y Arreglo rápido; el efecto real no",
-      "cambió.",
-      "Blizzard 6",
-      "nov",
-      "Nada: solo eran textos.",
-      "Mazmorras: +50 % de experiencia por enemigo (9 nov). Casi todas las",
-      "misiones de nivel 48 o más ahora también dan oro (10 nov). Las",
-      "monturas de los vendedores raciales se ligan al recogerlas (10 nov).",
-      "Blizzard 9",
-      "y 10 nov",
-      "Entrega tus misiones al momento:",
-      "ya no vale la pena guardarlas. Las",
-      "mazmorras rinden más que en el",
-      "lanzamiento.",
-      "Sastrería: las bolsas de lana, seda y tejido mágico piden 1 rollo más y",
-      "tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de seda",
-      "verde y negra: 12; Bolsa de tejido mágico rojo: 14).",
-      "Blizzard",
-      "11 nov",
-      "Las bolsas valen más: cómpralas o",
-      "pídelas a un sastre.",
-      "Granadas de hierro: el vendedor las paga a 1 plata 25 cobres (antes 5",
-      "platas). Encantar botas y brazales con Espíritu inferior ahora da Espíritu",
-      "de verdad (antes daba resistencia). Los vendedores pagan menos por",
-      "algunas armaduras ligadas de Peletería, Sastrería y Herrería.",
-      "Blizzard",
-      "10 nov",
-      "No fabriques esas piezas para",
-      "venderlas al vendedor. Las",
-      "granadas se usan, no se venden.",
-      "Análisis: por qué Feral es lo mejor para subir.",
-      "Comunidad (Conquest Capped, guía del 30 de octubre revisada el 8 de noviembre):",
-      "Feral usa ira y energía, no maná: el maná queda para curarte y cambiar de forma entre peleas. Equilibrio tiene que beber mucho más.",
-      "La forma de oso mata grupos de enemigos verdes más rápido (Conquest Capped habla de un 23 % más rápido) y puedes tanquear",
-      "mazmorras al instante.",
-      "Furor está en la primera fila: al 5/5, el oso empieza con 10 de ira y la forma felina recupera su energía. Cada cambio de forma cuesta un",
-      "55 % del maná base.",
-      "Talentos nuevos:",
-      "Mordisco primigenio (31 puntos, desde el hotfix del 30 de octubre),",
-      "Poder cambiante (sustituye a Furia del tigre) y",
-      "Lacerar en la fila 4.",
-      "Los hotfixes del 9 y 11 de noviembre mejoraron al Feral: Instinto natural con Lacerar y Lanzarse, y Desgarrar y rasgar con Lanzarse."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio",
+          "Fuente",
+          "Quéhacesahora"
+        ],
+        "rows": [
+          [
+            "Feral: Desgarraryrasgarahorafuncionaconelsangradode",
+            "Blizzard",
+            "AbrirconLanzarsedesdeAcechar"
+          ],
+          [
+            "Lanzarse .",
+            "11nov",
+            "subetodotudañosiguienteun20"
+          ],
+          [
+            "",
+            "",
+            "%(coneltalentoal5/5) ."
+          ],
+          [
+            "Auguriodeclaridadyaseactivatrascambiardeespecialización .",
+            "Blizzard",
+            "SicambiasentreFeralyotra"
+          ],
+          [
+            "Restauración:RapidezdelaNaturalezatambiénhaceinstantáneo",
+            "10nov",
+            "especialización yanopierdes ,"
+          ],
+          [
+            "Crecimientosalvaje .",
+            "",
+            "Augurio ."
+          ],
+          [
+            "Cargaferal(felina)yateponeencombatealinstante Instinto .",
+            "Blizzard 9",
+            "LaceraryLanzarsehacenmás"
+          ],
+          [
+            "naturalyaseaplicabiena LaceraryLanzarse Elaturdimientode .",
+            "nov",
+            "dañocríticoqueantes Destrozar ."
+          ],
+          [
+            "Lanzarseseveenelenemigo ElAdministradordereutilizacionesyano . muestraRabiar(Berserk)ysíLacerar ElÍdolodeferocidad⚠yano . mencionaDestrozar(Mangle) .",
+            "",
+            "noexisteenForever ."
+          ],
+          [
+            "Bloom(Restauración)yacurabien Corregidoslostextosde Forma .",
+            "Blizzard 6",
+            "Nada:soloerantextos ."
+          ],
+          [
+            "deoso(vida) Devastar(daño)yArreglorápido;elefectorealno , cambió .",
+            "nov",
+            ""
+          ],
+          [
+            "Mazmorras:+50%deexperienciaporenemigo(9nov) Casitodaslas .",
+            "Blizzard 9",
+            "Entregatusmisionesalmomento:"
+          ],
+          [
+            "misionesdenivel48omásahoratambiéndanoro(10nov) Las .",
+            "y10nov",
+            "yanovalelapenaguardarlas Las ."
+          ],
+          [
+            "monturasdelosvendedoresracialesseliganalrecogerlas(10nov) .",
+            "",
+            "mazmorrasrindenmásqueenel"
+          ],
+          [
+            "",
+            "",
+            "lanzamiento ."
+          ],
+          [
+            "Sastrería:lasbolsasdelana sedaytejidomágicopiden1rollomásy ,",
+            "Blizzard",
+            "Lasbolsasvalenmás:cómpralaso"
+          ],
+          [
+            "tienenmáscasillas(Bolsadelanarojayverde:10;Mochiladeseda",
+            "11nov",
+            "pídelasaunsastre ."
+          ],
+          [
+            "verdeynegra:12;Bolsadetejidomágicorojo:14) .",
+            "",
+            ""
+          ],
+          [
+            "Granadasdehierro:elvendedorlaspagaa1plata25cobres(antes5",
+            "Blizzard",
+            "Nofabriquesesaspiezaspara"
+          ],
+          [
+            "platas) EncantarbotasybrazalesconEspírituinferiorahoradaEspíritu .",
+            "10nov",
+            "venderlasalvendedor Las ."
+          ],
+          [
+            "deverdad(antesdabaresistencia) Losvendedorespaganmenospor .",
+            "",
+            "granadasseusan nosevenden , ."
+          ],
+          [
+            "algunasarmadurasligadasdePeletería SastreríayHerrería , .",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Conquest Capped, guía del 30 de octubre revisada el 8 de noviembre):"
+      },
+      {
+        "type": "line",
+        "text": "Análisis: por qué Feral es lo mejor para subir."
+      },
+      {
+        "type": "line",
+        "text": "Feral usa ira y energía, no maná: el maná queda para curarte y cambiar de forma entre peleas. Equilibrio tiene que beber mucho más."
+      },
+      {
+        "type": "line",
+        "text": "La forma de oso mata grupos de enemigos verdes más rápido (Conquest Capped habla de un 23 % más rápido) y puedes tanquear"
+      },
+      {
+        "type": "line",
+        "text": "mazmorras al instante."
+      },
+      {
+        "type": "line",
+        "text": "Furor está en la primera fila: al 5/5, el oso empieza con 10 de ira y la forma felina recupera su energía. Cada cambio de forma cuesta un"
+      },
+      {
+        "type": "line",
+        "text": "55 % del maná base."
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio (31 puntos, desde el hotfix del 30 de octubre),"
+      },
+      {
+        "type": "line",
+        "text": "Poder cambiante (sustituye a Furia del tigre) y"
+      },
+      {
+        "type": "line",
+        "text": "Talentos nuevos:"
+      },
+      {
+        "type": "line",
+        "text": "Lacerar en la fila 4."
+      },
+      {
+        "type": "line",
+        "text": "Los hotfixes del 9 y 11 de noviembre mejoraron al Feral: Instinto natural con Lacerar y Lanzarse, y Desgarrar y rasgar con Lanzarse."
+      }
     ]
   },
   {
     "title": "Novedades del 13 y 14 de noviembre",
-    "items": [
-      "Icono",
-      "Cambio",
-      "Fuente",
-      "Qué haces ahora",
-      "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del",
-      "grupo si son triviales para alguno de sus miembros. El 14 de noviembre Blizzard",
-      "lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles",
-      "por encima del enemigo.",
-      "Blizzard 13",
-      "y 14 nov",
-      "Sube mazmorras con gente de nivel",
-      "parecido. Un amigo muy por encima",
-      "del grupo ya no te regala niveles.",
-      "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos",
-      "decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
-      "Blizzard 13",
-      "nov",
-      "Dos aturdimientos seguidos sobre el",
-      "mismo objetivo duran menos; no",
-      "cuentes con encadenarlos."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio",
+          "Fuente",
+          "Quéhacesahora"
+        ],
+        "rows": [
+          [
+            "Mazmorras:losenemigosdeunamazmorranodanexperienciaanadiedel",
+            "Blizzard 13",
+            "Subemazmorrascongentedenivel"
+          ],
+          [
+            "gruposisontrivialesparaalgunodesusmiembros El14denoviembreBlizzard .",
+            "y14nov",
+            "parecido Unamigomuyporencima ."
+          ],
+          [
+            "losuavizó:soloseanulacuandoeljugadordemásnivelestámásde12niveles",
+            "",
+            "delgrupoyanoteregalaniveles ."
+          ],
+          [
+            "porencimadelenemigo .",
+            "",
+            ""
+          ],
+          [
+            "Aturdimientos:secorrigióquelosjugadoresnotuvieranrendimientos",
+            "Blizzard 13",
+            "Dosaturdimientosseguidossobreel"
+          ],
+          [
+            "decrecientescontralosaturdimientosdelascriaturas nialaturdirlasellos , .",
+            "nov",
+            "mismoobjetivoduranmenos;no"
+          ],
+          [
+            "",
+            "",
+            "cuentesconencadenarlos ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "Novedades del 16 al 20 de noviembre",
-    "items": [
-      "Icono",
-      "Cambio",
-      "Fuente",
-      "Qué haces ahora",
-      "Equilibrio: el talento Génesis ahora sí aumenta el daño del sangrado",
-      "de",
-      "Lanzarse. Restauración: los rangos de Crecimiento salvaje ya",
-      "entran en reutilización.",
-      "Blizzard 16",
-      "nov",
-      "Si llevas puntos en Génesis (variante híbrida con",
-      "Equilibrio), tu apertura con Lanzarse pega más.",
-      "La build principal no cambia.",
-      "Tauren:",
-      "Cultivo ya funciona con Marregal (17 nov), con Loto",
-      "cárdeno y es más fiable con las hierbas que ya sabes recoger con",
-      "Herboristería (19 nov).",
-      "Blizzard 17",
-      "y 19 nov",
-      "Úsalo siempre que pases junto a una hierba:",
-      "ahora falla menos.",
-      "Mazmorras: cada jugador puede reiniciar y entrar en cada mazmorra",
-      "como mucho 5 veces por hora (antes 10). Cumbre de Roca Negra",
-      "superior vuelve a su dificultad real (17 nov).",
-      "Blizzard 17",
-      "y 20 nov",
-      "Si farmeas mazmorras en área con el oso,",
-      "planifica 5 entradas por hora, no 10.",
-      "Objetos: la bonificación de 3 piezas del conjunto Velotormenta",
-      "(Armadura Velotormenta) ahora es un 3 % (antes 4 %) de recuperar",
-      "18 de energía (antes 30) al golpear cuerpo a cuerpo.",
-      "Blizzard 20",
-      "nov",
-      "El set de Peletería sigue sirviendo al felino, pero",
-      "rinde menos: no pagues de más por él.",
-      "Bendición del Jefe de Guerra se cancela al morir y ya no se aplica a",
-      "no jugadores (17 nov). Las búsquedas de grupo ya muestran todos",
-      "los grupos (20 nov).",
-      "Blizzard 17",
-      "y 20 nov",
-      "Nada que cambiar en tu forma de jugar.",
-      "Revisadas las notas de Blizzard del 16, 17, 19 y 20 de noviembre: ningún talento ni número de la build Feral principal cambió."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio",
+          "Fuente",
+          "Quéhacesahora"
+        ],
+        "rows": [
+          [
+            "Equilibrio:eltalentoGénesisahorasíaumentaeldañodelsangrado",
+            "Blizzard 16",
+            "SillevaspuntosenGénesis(variantehíbridacon"
+          ],
+          [
+            "de Lanzarse Restauración:losrangosdeCrecimientosalvajeya .",
+            "nov",
+            "Equilibrio) tuaperturaconLanzarsepegamás , ."
+          ],
+          [
+            "entranenreutilización .",
+            "",
+            "Labuildprincipalnocambia ."
+          ],
+          [
+            "Tauren: CultivoyafuncionaconMarregal(17nov) conLoto ,",
+            "Blizzard 17",
+            "Úsalosiemprequepasesjuntoaunahierba:"
+          ],
+          [
+            "cárdenoyesmásfiableconlashierbasqueyasabesrecogercon Herboristería(19nov) .",
+            "y19nov",
+            "ahorafallamenos ."
+          ],
+          [
+            "Mazmorras:cadajugadorpuedereiniciaryentrarencadamazmorra",
+            "Blizzard 17",
+            "Sifarmeasmazmorrasenáreaconeloso ,"
+          ],
+          [
+            "comomucho5vecesporhora(antes10) CumbredeRocaNegra . superiorvuelveasudificultadreal(17nov) .",
+            "y20nov",
+            "planifica5entradasporhora no10 , ."
+          ],
+          [
+            "Objetos:labonificaciónde3piezasdelconjuntoVelotormenta",
+            "Blizzard 20",
+            "ElsetdePeleteríasiguesirviendoalfelino pero ,"
+          ],
+          [
+            "(ArmaduraVelotormenta)ahoraesun3%(antes4%)derecuperar 18deenergía(antes30)algolpearcuerpoacuerpo .",
+            "nov",
+            "rindemenos:nopaguesdemásporél ."
+          ],
+          [
+            "BendicióndelJefedeGuerrasecancelaalmoriryyanoseaplicaa",
+            "Blizzard 17",
+            "Nadaquecambiarentuformadejugar ."
+          ],
+          [
+            "nojugadores(17nov) Lasbúsquedasdegrupoyamuestrantodos .",
+            "y20nov",
+            ""
+          ],
+          [
+            "losgrupos(20nov) .",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Revisadas las notas de Blizzard del 16, 17, 19 y 20 de noviembre: ningún talento ni número de la build Feral principal cambió."
+      }
     ]
   },
   {
     "title": "Hoja de ruta del nivel 1 al 60",
-    "items": [
-      "Nivel 1–9 (Mulgore):",
-      "Cólera y",
-      "Toque curativo desde el 1,",
-      "Marca de lo salvaje. Al 4,",
-      "Fuegolunar y",
-      "Rejuvenecimiento; al 6,",
-      "Espinas; al 8,",
-      "Enredaderas.",
-      "Nivel 10: misión de",
-      "Forma de oso en Cima del Trueno.",
-      "Machaque y",
-      "Clamor desmoralizador. Enfurecer al 12, Recrecimiento al 12,",
-      "Curar veneno al 14 (misión).",
-      "Nivel 16–20:",
-      "Flagelo y Forma acuática (misión) al 16,",
-      "Fuego feérico al 18. Al 20: misión de",
-      "Forma felina (Cima del Trueno y Claro de la",
-      "Luna),",
-      "Acechar,",
-      "Zarpa,",
-      "Destripar, Triturar, Renacer y",
-      "Augurio de claridad.",
-      "Nivel 20–30:",
-      "Arañazo y Mordedura feroz al 24,",
-      "Carga feral (talento) y Diligencia.",
-      "Líder de la manada al 30 y Forma de viaje.",
-      "Nivel 30–40:",
-      "Lacerar al 31,",
-      "Devastar al 32,",
-      "Lanzarse al 36. Al 40:",
-      "Mordisco primigenio, Forma de oso nefasto y Enervar.",
-      "Nivel 40–60: resto de Feral y",
-      "Poder cambiante al 51. Misiones del 48 en adelante: ahora dan oro (10 nov)."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Cólera y"
+      },
+      {
+        "type": "line",
+        "text": "Toque curativo desde el 1,"
+      },
+      {
+        "type": "line",
+        "text": "Marca de lo salvaje. Al 4,"
+      },
+      {
+        "type": "line",
+        "text": "Fuegolunar y"
+      },
+      {
+        "type": "line",
+        "text": "Rejuvenecimiento; al 6,"
+      },
+      {
+        "type": "line",
+        "text": "Nivel 1–9 (Mulgore):"
+      },
+      {
+        "type": "line",
+        "text": "Espinas; al 8,"
+      },
+      {
+        "type": "line",
+        "text": "Enredaderas."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 10: misión de"
+      },
+      {
+        "type": "line",
+        "text": "Forma de oso en Cima del Trueno."
+      },
+      {
+        "type": "line",
+        "text": "Machaque y"
+      },
+      {
+        "type": "line",
+        "text": "Clamor desmoralizador. Enfurecer al 12, Recrecimiento al 12,"
+      },
+      {
+        "type": "line",
+        "text": "Curar veneno al 14 (misión)."
+      },
+      {
+        "type": "line",
+        "text": "Flagelo y Forma acuática (misión) al 16,"
+      },
+      {
+        "type": "line",
+        "text": "Fuego feérico al 18. Al 20: misión de"
+      },
+      {
+        "type": "line",
+        "text": "Forma felina (Cima del Trueno y Claro de la"
+      },
+      {
+        "type": "line",
+        "text": "Nivel 16–20:"
+      },
+      {
+        "type": "line",
+        "text": "Luna),"
+      },
+      {
+        "type": "line",
+        "text": "Destripar, Triturar, Renacer y"
+      },
+      {
+        "type": "line",
+        "text": "Acechar,"
+      },
+      {
+        "type": "line",
+        "text": "Zarpa,"
+      },
+      {
+        "type": "line",
+        "text": "Augurio de claridad."
+      },
+      {
+        "type": "line",
+        "text": "Arañazo y Mordedura feroz al 24,"
+      },
+      {
+        "type": "line",
+        "text": "Carga feral (talento) y Diligencia."
+      },
+      {
+        "type": "line",
+        "text": "Líder de la manada al 30 y Forma de viaje."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 20–30:"
+      },
+      {
+        "type": "line",
+        "text": "Lacerar al 31,"
+      },
+      {
+        "type": "line",
+        "text": "Devastar al 32,"
+      },
+      {
+        "type": "line",
+        "text": "Lanzarse al 36. Al 40:"
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio, Forma de oso nefasto y Enervar."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 30–40:"
+      },
+      {
+        "type": "line",
+        "text": "Nivel 40–60: resto de Feral y"
+      },
+      {
+        "type": "line",
+        "text": "Poder cambiante al 51. Misiones del 48 en adelante: ahora dan oro (10 nov)."
+      }
     ]
   },
   {
     "title": "1. Lo que cambió para el Druida en Forever",
-    "items": [
-      "Cambiar de forma cuesta un 55 % del maná base (oso o felino). Comunidad",
-      "Augurio de claridad es de base al 20 (no un talento). Comunidad (base de datos)",
-      "Talentos nuevos:",
-      "Mordisco primigenio,",
-      "Poder cambiante,",
-      "Lacerar,",
-      "Desgarrar y rasgar,",
-      "Disciplina depredadora y",
-      "Reacción natural (Feral); Bloom, Crecimiento salvaje y Arreglo rápido (Restauración); Génesis y Eclipse (Equilibrio). Comunidad (árbol del",
-      "servidor)",
-      "Forma de lechúcico lunar es el talento final de Equilibrio (40) y aumenta la probabilidad de Augurio de claridad.",
-      "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Cambiar de forma cuesta un 55 % del maná base (oso o felino). Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Augurio de claridad es de base al 20 (no un talento). Comunidad (base de datos)"
+      },
+      {
+        "type": "line",
+        "text": "Disciplina depredadora y"
+      },
+      {
+        "type": "line",
+        "text": "Talentos nuevos:"
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio,"
+      },
+      {
+        "type": "line",
+        "text": "Poder cambiante,"
+      },
+      {
+        "type": "line",
+        "text": "Lacerar,"
+      },
+      {
+        "type": "line",
+        "text": "Desgarrar y rasgar,"
+      },
+      {
+        "type": "line",
+        "text": "Reacción natural (Feral); Bloom, Crecimiento salvaje y Arreglo rápido (Restauración); Génesis y Eclipse (Equilibrio). Comunidad (árbol del"
+      },
+      {
+        "type": "line",
+        "text": "servidor)"
+      },
+      {
+        "type": "line",
+        "text": "Forma de lechúcico lunar es el talento final de Equilibrio (40) y aumenta la probabilidad de Augurio de claridad."
+      },
+      {
+        "type": "line",
+        "text": "Costo de entrenamiento: 206-207 de oro del 1 al 60 para todas las clases. Comunidad"
+      }
     ]
   },
   {
     "title": "2. Tus poderes raciales de Tauren",
-    "items": [
-      "Icono",
-      "Poder racial",
-      "Tipo",
-      "Efecto en Forever",
-      "Pisotón de guerra",
-      "Activa · 1,5",
-      "min",
-      "Aturde hasta a 5 enemigos en 8 m durante 2 s. Comunidad (base de datos)",
-      "Aguante",
-      "Pasiva",
-      "+5 % de vida total. Comunidad",
-      "Cultivo",
-      "Activa · 15",
-      "min",
-      "Hace brotar una copia de una hierba cercana que puedes recoger sin saber",
-      "Herboristería. Comunidad (base de datos)",
-      "Plainsrunning ⚠ (nombre en español",
-      "por confirmar)",
-      "Pasiva",
-      "Más velocidad entre misiones, hasta un 60 % según Conquest Capped ⚠. El",
-      "icono es de referencia."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Poderracial",
+          "Tipo",
+          "EfectoenForever"
+        ],
+        "rows": [
+          [
+            "Pisotóndeguerra",
+            "Activa · 1 ,5",
+            "Aturdehastaa5enemigosen8mdurante2s Comunidad (basededatos) ."
+          ],
+          [
+            "",
+            "min",
+            ""
+          ],
+          [
+            "Aguante",
+            "Pasiva",
+            "+5%devidatotal Comunidad ."
+          ],
+          [
+            "Cultivo",
+            "Activa·15",
+            "Hacebrotarunacopiadeunahierbacercanaquepuedesrecogersinsaber"
+          ],
+          [
+            "",
+            "min",
+            "Herboristería Comunidad (basededatos) ."
+          ],
+          [
+            "Plainsrunning⚠(nombreenespañol",
+            "Pasiva",
+            "Másvelocidadentremisiones hastaun60%segúnConquestCapped⚠ El , ."
+          ],
+          [
+            "porconfirmar)",
+            "",
+            "iconoesdereferencia ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "3. ¿Por qué Tauren? Comparación de razas de Druida",
-    "items": [
-      "Icono",
-      "Raza",
-      "Raciales útiles",
-      "Qué te aporta",
-      "Tauren (recomendado",
-      "en la Horda)",
-      "Pisotón de guerra, Aguante,",
-      "Plainsrunning ⚠ y Cultivo.",
-      "Pisotón de guerra aturde a todo tu grupo de enemigos en",
-      "forma de oso; +5 % de vida; más velocidad. Comunidad",
-      "(RankedBoost, Conquest Capped)",
-      "Skyborne Windshaper",
-      "(Horda, nuevo)",
-      "Wind Blessed (+2 % de celeridad),",
-      "Skysight (+15 % de velocidad 15 s) y",
-      "Walk on Air ⚠.",
-      "Raza nueva: aún hay poca experiencia de la comunidad.",
-      "Elfo de la noche",
-      "(Alianza)",
-      "Luz de Elune (+10 % de crítico 15",
-      "s), Quickness y",
-      "Fusión de las",
-      "Sombras.",
-      "La mejor opción de la Alianza. Misma build.",
-      "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Solo Tauren, Elfo de la noche y los dos Skyborne pueden ser Druida."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racialesútiles",
+          "Quéteaporta"
+        ],
+        "rows": [
+          [
+            "Tauren(recomendado",
+            "Pisotóndeguerra Aguante , ,",
+            "Pisotóndeguerraaturdeatodotugrupodeenemigosen"
+          ],
+          [
+            "enlaHorda)",
+            "Plainsrunning⚠yCultivo .",
+            "formadeoso;+5%devida;másvelocidad Comunidad ."
+          ],
+          [
+            "",
+            "",
+            "(RankedBoost ConquestCapped) ,"
+          ],
+          [
+            "SkyborneWindshaper (Horda nuevo) ,",
+            "WindBlessed(+2%deceleridad) , Skysight(+15%develocidad15s)y WalkonAir⚠ .",
+            "Razanueva:aúnhaypocaexperienciadelacomunidad ."
+          ],
+          [
+            "Elfodelanoche (Alianza)",
+            "LuzdeElune(+10%decrítico15 s) Quicknessy Fusióndelas , Sombras .",
+            "LamejoropcióndelaAlianza Mismabuild . ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "La diferencia entre razas es pequeña: la build y la rotación son las mismas. Solo Tauren, Elfo de la noche y los dos Skyborne pueden ser Druida."
+      }
     ]
   },
   {
     "title": "4. Catálogo de habilidades (niveles de compra)",
-    "items": [
-      "Icono",
-      "Habilidad",
-      "Niveles de rango",
-      "Cómo funciona en Forever",
-      "Cólera (1…) y Fuegolunar (4…)",
-      "Cólera: 1, 6, 14, 22, 30, 38, 46,",
-      "54 · Fuegolunar: 4, 10, 16…, 58",
-      "Tu daño del 1 al 10 y tu forma de abrir peleas desde",
-      "lejos.",
-      "Forma de oso",
-      "10 (misión de clase)",
-      "Misión en Cima del Trueno para los Tauren",
-      "Comunidad . Con Furor, entras con 10 de ira.",
-      "Machaque (10…) y Flagelo (16…)",
-      "Machaque: 10, 18, 26, 34, 42, 50,",
-      "58 · Flagelo: 16, 24, 34, 44, 54",
-      "Machaque contra uno; Flagelo golpea a 3",
-      "enemigos.",
-      "Enfurecer (12) y Clamor",
-      "desmoralizador (10…)",
-      "Clamor: 10, 20, 32, 42, 52",
-      "Enfurecer: ira al instante al empezar. Clamor en",
-      "cada pelea de oso.",
-      "Forma felina y Acechar",
-      "20 (misión de clase en Claro de",
-      "la Luna)",
-      "Cambiar a oso o felino cuesta un 55 % del maná",
-      "base Comunidad .",
-      "Zarpa (20…), Arañazo (24…) y",
-      "Triturar (20…)",
-      "Zarpa: 20, 28, 38, 48, 58 ·",
-      "Arañazo: 24, 34, 44, 54 ·",
-      "Triturar: 20, 30, 38, 46, 54",
-      "Zarpa genera puntos de combo; Arañazo sangra;",
-      "Triturar por la espalda.",
-      "Destripar (20…) y Mordedura",
-      "feroz (24…)",
-      "Destripar: 20, 28, 36, 44, 52, 60 ·",
-      "Mordedura: 24, 32, 40, 48, 56,",
-      "60",
-      "Destripar solo si el enemigo va a vivir 12 s.",
-      "Icono",
-      "Habilidad",
-      "Niveles de rango",
-      "Cómo funciona en Forever",
-      "Devastar (32…) y Lanzarse (36…)",
-      "Devastar: 32, 42, 50, 58 ·",
-      "Lanzarse: 36, 46, 56",
-      "Aperturas desde Acechar por la espalda. El",
-      "sangrado de Lanzarse cuenta para Desgarrar y",
-      "rasgar desde el 11 nov.",
-      "Augurio de claridad",
-      "20",
-      "En Forever es de base: a veces tu siguiente",
-      "habilidad es gratis. Desde el 10 nov se activa bien",
-      "tras cambiar de especialización.",
-      "Carga feral (talento)",
-      "25–29",
-      "Carga de oso que inmoviliza e interrumpe 4 s.",
-      "Existe una versión felina: desde el 9 nov te pone en",
-      "combate al instante.",
-      "Mordisco primigenio (talento)",
-      "40, 50, 60",
-      "Golpe fuerte de oso, mucha amenaza.",
-      "Forma de oso nefasto (40) y",
-      "Regeneración frenética (36)",
-      "—",
-      "Más armadura y vida; Regeneración convierte ira",
-      "en vida.",
-      "Forma acuática (16) y Forma de",
-      "viaje (30)",
-      "—",
-      "Forma acuática con misión de clase; Forma de",
-      "viaje en el instructor.",
-      "Rejuvenecimiento (4…),",
-      "Recrecimiento (12…) y Toque",
-      "curativo (1…)",
-      "—",
-      "Curas entre peleas y para las peleas difíciles.",
-      "Espinas (6…) y Marca de lo",
-      "salvaje (1…)",
-      "Espinas: 6, 14, 24, 34, 44, 54",
-      "Siempre puestas. Espinas pega más con poder con",
-      "hechizos en el equipo."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Habilidad",
+          "Nivelesderango",
+          "CómofuncionaenForever"
+        ],
+        "rows": [
+          [
+            "Cólera(1 )yFuegolunar(4 ) … …",
+            "Cólera:1 6 14 22 30 38 46 , , , , , , ,",
+            "Tudañodel1al10ytuformadeabrirpeleasdesde"
+          ],
+          [
+            "",
+            "54 · Fuegolunar: 4 , 10 , 16 …, 58",
+            "lejos ."
+          ],
+          [
+            "Formadeoso",
+            "10(misióndeclase)",
+            "MisiónenCimadelTruenoparalosTauren"
+          ],
+          [
+            "",
+            "",
+            "Comunidad ConFuror entrascon10deira . , ."
+          ],
+          [
+            "Machaque(10 )yFlagelo(16 ) … …",
+            "Machaque:10 18 26 34 42 50 , , , , , ,",
+            "Machaquecontrauno;Flagelogolpeaa3"
+          ],
+          [
+            "",
+            "58 · Flagelo: 16 , 24 , 34 , 44 , 54",
+            "enemigos ."
+          ],
+          [
+            "Enfurecer(12)yClamor",
+            "Clamor:10 20 32 42 52 , , , ,",
+            "Enfurecer:iraalinstantealempezar Clamoren ."
+          ],
+          [
+            "desmoralizador(10 ) …",
+            "",
+            "cadapeleadeoso ."
+          ],
+          [
+            "FormafelinayAcechar",
+            "20(misióndeclaseenClarode",
+            "Cambiaraosoofelinocuestaun55%delmaná"
+          ],
+          [
+            "",
+            "laLuna)",
+            "base Comunidad ."
+          ],
+          [
+            "Zarpa(20 ) Arañazo(24 )y …, …",
+            "Zarpa: 20 , 28 , 38 , 48 , 58 ·",
+            "Zarpagenerapuntosdecombo;Arañazosangra;"
+          ],
+          [
+            "Triturar(20 ) …",
+            "Arañazo: 24 , 34 , 44 , 54 ·",
+            "Triturarporlaespalda ."
+          ],
+          [
+            "",
+            "Triturar:20 30 38 46 54 , , , ,",
+            ""
+          ],
+          [
+            "Destripar(20 )yMordedura …",
+            "Destripar: 20 , 28 , 36 , 44 , 52 , 60 ·",
+            "Destriparsolosielenemigovaavivir12s ."
+          ],
+          [
+            "feroz(24 ) …",
+            "Mordedura:24 32 40 48 56 , , , , ,",
+            ""
+          ],
+          [
+            "",
+            "60",
+            ""
+          ],
+          [
+            "Devastar(32 )yLanzarse(36 ) … …",
+            "Devastar: 32 , 42 , 50 , 58 ·",
+            "AperturasdesdeAcecharporlaespalda El ."
+          ],
+          [
+            "",
+            "Lanzarse:36 46 56 , ,",
+            "sangradodeLanzarsecuentaparaDesgarrary"
+          ],
+          [
+            "",
+            "",
+            "rasgardesdeel11nov ."
+          ],
+          [
+            "Auguriodeclaridad",
+            "20",
+            "EnForeveresdebase:avecestusiguiente"
+          ],
+          [
+            "",
+            "",
+            "habilidadesgratis Desdeel10novseactivabien ."
+          ],
+          [
+            "",
+            "",
+            "trascambiardeespecialización ."
+          ],
+          [
+            "Cargaferal(talento)",
+            "25–29",
+            "Cargadeosoqueinmovilizaeinterrumpe4s ."
+          ],
+          [
+            "",
+            "",
+            "Existeunaversiónfelina:desdeel9novteponeen"
+          ],
+          [
+            "",
+            "",
+            "combatealinstante ."
+          ],
+          [
+            "Mordiscoprimigenio(talento)",
+            "40 50 60 , ,",
+            "Golpefuertedeoso muchaamenaza , ."
+          ],
+          [
+            "Formadeosonefasto(40)y",
+            "—",
+            "Másarmadurayvida;Regeneraciónconvierteira"
+          ],
+          [
+            "Regeneraciónfrenética(36)",
+            "",
+            "envida ."
+          ],
+          [
+            "Formaacuática(16)yFormade",
+            "—",
+            "Formaacuáticaconmisióndeclase;Formade"
+          ],
+          [
+            "viaje(30)",
+            "",
+            "viajeenelinstructor ."
+          ],
+          [
+            "Rejuvenecimiento(4 ) …,",
+            "—",
+            "Curasentrepeleasyparalaspeleasdifíciles ."
+          ],
+          [
+            "Recrecimiento(12 )yToque …",
+            "",
+            ""
+          ],
+          [
+            "curativo(1 ) …",
+            "",
+            ""
+          ],
+          [
+            "Espinas(6 )yMarcadelo …",
+            "Espinas:6 14 24 34 44 54 , , , , ,",
+            "Siemprepuestas Espinaspegamásconpodercon ."
+          ],
+          [
+            "salvaje(1 ) …",
+            "",
+            "hechizosenelequipo ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "5. Rotación de misiones",
-    "items": [
-      "Nivel 1 a 10 (lanzador)",
-      "1.",
-      "Cólera desde el alcance máximo, luego",
-      "Fuegolunar, y sigue con Cólera mientras el enemigo se acerca.",
-      "2.",
-      "Enredaderas si llega a ti y da un paso atrás. Cúrate entre peleas con",
-      "Rejuvenecimiento.",
-      "Nivel 10 a 20 (oso)",
-      "1. Abre con 2 Cóleras y un Fuegolunar; cambia a",
-      "Forma de oso cuando el enemigo llegue.",
-      "2.",
-      "Enfurecer (12) y",
-      "Clamor desmoralizador; gasta la ira en",
-      "Machaque (o",
-      "Flagelo con 2-3 enemigos).",
-      "3. Antes de una pelea difícil: Recrecimiento y Rejuvenecimiento.",
-      "Nivel 20 en adelante (felino)",
-      "1.",
-      "Acechar hasta la espalda del enemigo. Desde el 32, abre con",
-      "Devastar; desde el 36, con",
-      "Lanzarse (aturde y sangra).",
-      "2.",
-      "Fuego feérico.",
-      "3. Puntos de combo con",
-      "Zarpa;",
-      "Arañazo desde el 24;",
-      "Triturar si estás detrás.",
-      "4.",
-      "Destripar solo si el enemigo va a vivir el sangrado completo; si no,",
-      "Mordedura feroz o más Zarpa.",
-      "5. Desde el 51:",
-      "Poder cambiante cuando te falte energía.",
-      "Comunidad (Conquest Capped y Maxroll)"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Nivel 1 a 10 (lanzador)"
+      },
+      {
+        "type": "line",
+        "text": "Cólera desde el alcance máximo, luego"
+      },
+      {
+        "type": "line",
+        "text": "Fuegolunar, y sigue con Cólera mientras el enemigo se acerca."
+      },
+      {
+        "type": "line",
+        "text": "1."
+      },
+      {
+        "type": "line",
+        "text": "Enredaderas si llega a ti y da un paso atrás. Cúrate entre peleas con"
+      },
+      {
+        "type": "line",
+        "text": "2."
+      },
+      {
+        "type": "line",
+        "text": "Rejuvenecimiento."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 10 a 20 (oso)"
+      },
+      {
+        "type": "line",
+        "text": "1. Abre con 2 Cóleras y un Fuegolunar; cambia a"
+      },
+      {
+        "type": "line",
+        "text": "Forma de oso cuando el enemigo llegue."
+      },
+      {
+        "type": "line",
+        "text": "Enfurecer (12) y"
+      },
+      {
+        "type": "line",
+        "text": "Clamor desmoralizador; gasta la ira en"
+      },
+      {
+        "type": "line",
+        "text": "Machaque (o"
+      },
+      {
+        "type": "line",
+        "text": "Flagelo con 2-3 enemigos)."
+      },
+      {
+        "type": "line",
+        "text": "2."
+      },
+      {
+        "type": "line",
+        "text": "3. Antes de una pelea difícil: Recrecimiento y Rejuvenecimiento."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 20 en adelante (felino)"
+      },
+      {
+        "type": "line",
+        "text": "Acechar hasta la espalda del enemigo. Desde el 32, abre con"
+      },
+      {
+        "type": "line",
+        "text": "Devastar; desde el 36, con"
+      },
+      {
+        "type": "line",
+        "text": "Lanzarse (aturde y sangra)."
+      },
+      {
+        "type": "line",
+        "text": "1."
+      },
+      {
+        "type": "line",
+        "text": "2."
+      },
+      {
+        "type": "line",
+        "text": "Fuego feérico."
+      },
+      {
+        "type": "line",
+        "text": "3. Puntos de combo con"
+      },
+      {
+        "type": "line",
+        "text": "Arañazo desde el 24;"
+      },
+      {
+        "type": "line",
+        "text": "Triturar si estás detrás."
+      },
+      {
+        "type": "line",
+        "text": "Zarpa;"
+      },
+      {
+        "type": "line",
+        "text": "Destripar solo si el enemigo va a vivir el sangrado completo; si no,"
+      },
+      {
+        "type": "line",
+        "text": "Mordedura feroz o más Zarpa."
+      },
+      {
+        "type": "line",
+        "text": "4."
+      },
+      {
+        "type": "line",
+        "text": "5. Desde el 51:"
+      },
+      {
+        "type": "line",
+        "text": "Poder cambiante cuando te falte energía."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Conquest Capped y Maxroll)"
+      }
     ]
   },
   {
     "title": "6. Grupos de enemigos en forma de oso",
-    "items": [
-      "Tirada de 3 a 5 enemigos",
-      "Comunidad (Conquest Capped): ponte",
-      "Espinas,",
-      "Rejuvenecimiento y Recrecimiento, marca a 3–5 enemigos",
-      "con",
-      "Fuegolunar, cambia a",
-      "Forma de oso y usa",
-      "Flagelo. Desde el 40,",
-      "Mordisco primigenio cuando queden 2 o menos.",
-      "Carga",
-      "feral para cortar a los lanzadores.",
-      "Pisotón de guerra (Tauren) aturde a todo el grupo 2 s: úsalo al juntarlos o si la vida baja.",
-      "Con más poder con hechizos en el equipo, Espinas y Fuegolunar pegan más fuerte en estas tiradas.",
-      "Regeneración frenética (36) convierte la ira sobrante en vida.",
-      "¿Sirve para farmear oro en área? Sí, en forma de oso.",
-      "Comunidad (Conquest Capped y Mobalytics) Propuesta",
-      "En Forever el oso recibió tres mejoras: más ira con los críticos,",
-      "Flagelo escala con el Poder de Ataque y",
-      "Mordisco primigenio desde",
-      "el 40.",
-      "Espinas hace mucho daño cuando te pegan varios a la vez.",
-      "Cuántos: de 3 a 5 enemigos de tu nivel o verdes. Flagelo golpea a 3; con más de 5, la vida baja demasiado rápido.",
-      "Cómo: Espinas, Rejuvenecimiento y Recrecimiento encima,",
-      "Fuegolunar a cada enemigo para juntarlos, Forma de oso,",
-      "Clamor",
-      "desmoralizador y Flagelo sin parar.",
-      "Pisotón de guerra cuando lleguen todos o si la vida baja. Regeneración frenética para convertir la ira",
-      "sobrante en vida.",
-      "El oro sale de lo que sueltan, del cuero con Desuello (Peletería o venta) y de las misiones del 48 en adelante, que ahora dan oro. Si farmeas",
-      "mazmorras, desde el 20 nov solo puedes entrar 5 veces por hora en cada una.",
-      "No pongo sitios concretos de farmeo: las fuentes de Forever todavía no coinciden en cuáles son los mejores. Si cambian, se añadirán aquí."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Comunidad (Conquest Capped): ponte"
+      },
+      {
+        "type": "line",
+        "text": "Rejuvenecimiento y Recrecimiento, marca a 3–5 enemigos"
+      },
+      {
+        "type": "line",
+        "text": "Tirada de 3 a 5 enemigos"
+      },
+      {
+        "type": "line",
+        "text": "Espinas,"
+      },
+      {
+        "type": "line",
+        "text": "con"
+      },
+      {
+        "type": "line",
+        "text": "Fuegolunar, cambia a"
+      },
+      {
+        "type": "line",
+        "text": "Forma de oso y usa"
+      },
+      {
+        "type": "line",
+        "text": "Flagelo. Desde el 40,"
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio cuando queden 2 o menos."
+      },
+      {
+        "type": "line",
+        "text": "Carga"
+      },
+      {
+        "type": "line",
+        "text": "feral para cortar a los lanzadores."
+      },
+      {
+        "type": "line",
+        "text": "Pisotón de guerra (Tauren) aturde a todo el grupo 2 s: úsalo al juntarlos o si la vida baja."
+      },
+      {
+        "type": "line",
+        "text": "Con más poder con hechizos en el equipo, Espinas y Fuegolunar pegan más fuerte en estas tiradas."
+      },
+      {
+        "type": "line",
+        "text": "Regeneración frenética (36) convierte la ira sobrante en vida."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Conquest Capped y Mobalytics) Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "¿Sirve para farmear oro en área? Sí, en forma de oso."
+      },
+      {
+        "type": "line",
+        "text": "En Forever el oso recibió tres mejoras: más ira con los críticos,"
+      },
+      {
+        "type": "line",
+        "text": "Flagelo escala con el Poder de Ataque y"
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio desde"
+      },
+      {
+        "type": "line",
+        "text": "el 40."
+      },
+      {
+        "type": "line",
+        "text": "Espinas hace mucho daño cuando te pegan varios a la vez."
+      },
+      {
+        "type": "line",
+        "text": "Cuántos: de 3 a 5 enemigos de tu nivel o verdes. Flagelo golpea a 3; con más de 5, la vida baja demasiado rápido."
+      },
+      {
+        "type": "line",
+        "text": "Cómo: Espinas, Rejuvenecimiento y Recrecimiento encima,"
+      },
+      {
+        "type": "line",
+        "text": "Fuegolunar a cada enemigo para juntarlos, Forma de oso,"
+      },
+      {
+        "type": "line",
+        "text": "Clamor"
+      },
+      {
+        "type": "line",
+        "text": "desmoralizador y Flagelo sin parar."
+      },
+      {
+        "type": "line",
+        "text": "Pisotón de guerra cuando lleguen todos o si la vida baja. Regeneración frenética para convertir la ira"
+      },
+      {
+        "type": "line",
+        "text": "sobrante en vida."
+      },
+      {
+        "type": "line",
+        "text": "El oro sale de lo que sueltan, del cuero con Desuello (Peletería o venta) y de las misiones del 48 en adelante, que ahora dan oro. Si farmeas"
+      },
+      {
+        "type": "line",
+        "text": "mazmorras, desde el 20 nov solo puedes entrar 5 veces por hora en cada una."
+      },
+      {
+        "type": "line",
+        "text": "No pongo sitios concretos de farmeo: las fuentes de Forever todavía no coinciden en cuáles son los mejores. Si cambian, se añadirán aquí."
+      }
     ]
   },
   {
     "title": "7. Árbol de talentos del 10 al 60 (50 Combate feral / 1 Restauración)",
-    "items": [
-      "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Lacerar pide Furia salvaje, Desgarrar y rasgar pide Golpes",
-      "depredadores, Frenesí sangriento pide Garras afiladas, Mordisco primigenio pide Líder de la manada y Poder cambiante pide Disciplina depredadora.",
-      "Propuesta : del 10 al 30 es la build exacta de Conquest Capped; del 31 al 60 la completamos nosotros.",
-      "Niveles",
-      "Icono",
-      "Talento",
-      "Efecto en Forever",
-      "10–14",
-      "Ferocidad 5/5",
-      "−1 de ira o energía por punto en Machaque, Flagelo, Zarpa, Arañazo y Mordisco",
-      "primigenio.",
-      "15–19",
-      "Presteza feral 2/2 y Instinto",
-      "feral 3/3",
-      "Presteza: +30 % de velocidad en forma felina y más esquiva. Instinto: más",
-      "daño de Flagelo y mejor sigilo.",
-      "20–24",
-      "Furor 5/5",
-      "Al 5/5, 10 de ira al entrar en forma de oso y la forma felina te devuelve la",
-      "energía que tenías más energía por cada segundo fuera de ella Comunidad",
-      "(Conquest Capped).",
-      "25–29",
-      "Garras afiladas 2/2 y Furia",
-      "salvaje 2/2 y Carga feral 1/1",
-      "Más crítico en formas, +20 % de daño de Zarpa, Arañazo, Triturar, Machaque y",
-      "Flagelo, y",
-      "Carga feral para interrumpir.",
-      "30",
-      "Líder de la manada 1/1",
-      "+3 % de crítico para ti y tu grupo en formas.",
-      "31",
-      "Lacerar 1/1",
-      "Sangrado que se acumula en forma de oso y genera mucha amenaza. Requiere",
-      "Furia salvaje. Rangos siguientes en el instructor: 34, 42, 50 y 58.",
-      "32–34",
-      "Golpes depredadores 3/3",
-      "Más Poder de Ataque en formas según tu nivel.",
-      "35–39",
-      "Desgarrar y rasgar 5/5",
-      "+20 % de daño cuerpo a cuerpo contra objetivos que sangran (Arañazo,",
-      "Destripar, Lacerar y, desde el 11 nov, el sangrado de Lanzarse). Requiere",
-      "Golpes depredadores.",
-      "40",
-      "Mordisco primigenio 1/1",
-      "Golpe de oso con mucha amenaza; la comunidad dice que se usa cada 6 s.",
-      "Requiere Líder de la manada.",
-      "41–42",
-      "Instinto natural 2/2",
-      "+20 % de daño crítico cuerpo a cuerpo y más curación según tu Intelecto.",
-      "Desde el 9 nov funciona con Lacerar y Lanzarse.",
-      "43–45",
-      "Pellejo grueso 3/3",
-      "Más armadura base en formas.",
-      "46–47",
-      "Frenesí sangriento 2/2",
-      "5 de ira extra en cada crítico de oso. Requiere Garras afiladas.",
-      "48–49",
-      "Impacto brutal 2/2",
-      "+1 s de aturdimiento de Azote y Lanzarse y 30 s menos de reutilización de",
-      "Azote.",
-      "Niveles",
-      "Icono",
-      "Talento",
-      "Efecto en Forever",
-      "50",
-      "Disciplina depredadora 1/1",
-      "Mordedura feroz ya no gasta la energía extra, pero sigue haciendo daño extra",
-      "por ella. Requisito de Poder cambiante. (En inglés: Predatory Discipline.)",
-      "51",
-      "Poder cambiante 1/1",
-      "Convierte maná en 40 de energía al instante (forma felina). Sustituye a la vieja",
-      "Furia del tigre.",
-      "52–54",
-      "Ataques trituradores 3/3",
-      "−6 de energía en Triturar y −6 de ira en Lacerar.",
-      "55–59",
-      "Reacción natural 5/5",
-      "Más esquiva y ira al esquivar en forma de oso.",
-      "60",
-      "Corazón de lo Salvaje 1/5",
-      "(Restauración)",
-      "Más Intelecto, Aguante en oso y Fuerza en forma felina. Termina los 51 puntos:",
-      "50 Combate feral / 1 Restauración.",
-      "Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el efecto real funciona.",
-      "Build alternativa: híbrida Feral / Restauración (34 / 0 / 17)",
-      "Comunidad (Wowhead Forever, guía de subida Feral de Lexolas, actualizada el 19",
-      "nov)",
-      "Para quién: si subes casi siempre en felino y quieres Poder cambiante once niveles antes (al 40 en vez del 51) y curarte mejor entre peleas",
-      "con",
-      "Arreglo rápido. Pierdes la parte de tanque (Pellejo grueso, Reacción natural), así que para tanquear mazmorras usa la build de",
-      "arriba.",
-      "Feral (34):",
-      "Ferocidad 5/5 (10–14),",
-      "Presteza feral 2/2 (15–16),",
-      "Instinto feral 3/3 (17–19),",
-      "Carga feral (20),",
-      "Furia salvaje 2/2",
-      "(21–22),",
-      "Garras afiladas 2/2 (23–24),",
-      "Disciplina depredadora (25),",
-      "Frenesí sangriento 2/2 (26–27),",
-      "Lacerar (28),",
-      "Golpes",
-      "depredadores 1/3 (29),",
-      "Líder de la manada (30),",
-      "Instinto natural 2/2 (31–32), Golpes depredadores 3/3 (33–34),",
-      "Desgarrar y",
-      "rasgar 5/5 (35–39),",
-      "Poder cambiante (40),",
-      "Mordisco primigenio (41).",
-      "Restauración (17):",
-      "Corazón de lo Salvaje 5/5 (42–46),",
-      "Metamorfosis natural 3/3 (47–49),",
-      "Refracción 3/3 (50–52),",
-      "Naturalista 5/5 (53–57),",
-      "Arreglo rápido (58). Del 59 al 60:",
-      "Impacto brutal 2/2 (Feral).",
-      "La build principal es más fuerte para tanquear y para tiradas grandes con el oso; la alternativa es más cómoda si juegas sobre todo en felino y solo. Los dos órdenes",
-      "respetan las filas del árbol del servidor (5 puntos por fila). La comunidad no se pone de acuerdo en cuál es «la mejor»: elige según cómo juegues.",
-      "Variantes",
-      "Comunidad",
-      "Propuesta",
-      "Equilibrio (Maxroll): Cólera mejorada 5/5 (10–14), Alcance de la naturaleza, Majestuosidad de la naturaleza, Fuegolunar mejorado, Esplendor",
-      "de la naturaleza, Génesis,",
-      "Enjambre de insectos (25), Venganza, Gracia de la naturaleza (30), Eclipse, Furia de luna y",
-      "Forma de",
-      "lechúcico lunar al 40. Bebes más, pero pegas desde lejos.",
-      "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; Líder de la manada antes y Lacerar antes del 30."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Lacerar pide Furia salvaje, Desgarrar y rasgar pide Golpes"
+      },
+      {
+        "type": "line",
+        "text": "depredadores, Frenesí sangriento pide Garras afiladas, Mordisco primigenio pide Líder de la manada y Poder cambiante pide Disciplina depredadora."
+      },
+      {
+        "type": "line",
+        "text": "Propuesta : del 10 al 30 es la build exacta de Conquest Capped; del 31 al 60 la completamos nosotros."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "EfectoenForever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "",
+            "Ferocidad5/5",
+            "−1 de ira o energía por punto en Machaque Flagelo Zarpa Arañazo y Mordisco , , ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "primigenio ."
+          ],
+          [
+            "15–19",
+            "",
+            "Prestezaferal2/2yInstinto",
+            "Presteza:+30%develocidadenformafelinaymásesquiva Instinto:más ."
+          ],
+          [
+            "",
+            "",
+            "feral3/3",
+            "dañodeFlageloymejorsigilo ."
+          ],
+          [
+            "20–24",
+            "",
+            "Furor5/5",
+            "Al5/5 10deiraalentrarenformadeosoylaformafelinatedevuelvela ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "energíaqueteníasmásenergíaporcadasegundofueradeella Comunidad"
+          ],
+          [
+            "",
+            "",
+            "",
+            "(ConquestCapped) ."
+          ],
+          [
+            "25–29",
+            "",
+            "Garrasafiladas2/2yFuria salvaje2/2yCargaferal1/1",
+            "Máscríticoenformas +20%dedañodeZarpa Arañazo Triturar Machaquey , , , , Flagelo y Cargaferalparainterrumpir , ."
+          ],
+          [
+            "30",
+            "",
+            "Líderdelamanada1/1",
+            "+3%decríticoparatiytugrupoenformas ."
+          ],
+          [
+            "31",
+            "",
+            "Lacerar1/1",
+            "Sangradoqueseacumulaenformadeosoygeneramuchaamenaza Requiere ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "Furiasalvaje Rangossiguientesenelinstructor:34 42 50y58 . , , ."
+          ],
+          [
+            "32–34",
+            "",
+            "Golpesdepredadores3/3",
+            "MásPoderdeAtaqueenformassegúntunivel ."
+          ],
+          [
+            "35–39",
+            "",
+            "Desgarraryrasgar5/5",
+            "+20%dedañocuerpoacuerpocontraobjetivosquesangran(Arañazo ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "Destripar Lacerary desdeel11nov elsangradodeLanzarse) Requiere , , , ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "Golpesdepredadores ."
+          ],
+          [
+            "40",
+            "",
+            "Mordiscoprimigenio1/1",
+            "Golpedeosoconmuchaamenaza;lacomunidaddicequeseusacada6s ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "RequiereLíderdelamanada ."
+          ],
+          [
+            "41–42",
+            "",
+            "Instintonatural2/2",
+            "+20%dedañocríticocuerpoacuerpoymáscuraciónsegúntuIntelecto ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "Desdeel9novfuncionaconLaceraryLanzarse ."
+          ],
+          [
+            "43–45",
+            "",
+            "Pellejogrueso3/3",
+            "Másarmadurabaseenformas ."
+          ],
+          [
+            "46–47",
+            "",
+            "Frenesísangriento2/2",
+            "5deiraextraencadacríticodeoso RequiereGarrasafiladas . ."
+          ],
+          [
+            "48–49",
+            "",
+            "Impactobrutal2/2",
+            "+1sdeaturdimientodeAzoteyLanzarsey30smenosdereutilizaciónde"
+          ],
+          [
+            "",
+            "",
+            "",
+            "Azote ."
+          ],
+          [
+            "50",
+            "",
+            "Disciplinadepredadora1/1",
+            "Mordeduraferozyanogastalaenergíaextra perosiguehaciendodañoextra ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "por ella Requisito de Poder cambiante (En inglés: Predatory Discipline .) . ."
+          ],
+          [
+            "51",
+            "",
+            "Podercambiante1/1",
+            "Conviertemanáen40deenergíaalinstante(formafelina) Sustituyealavieja ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "Furiadeltigre ."
+          ],
+          [
+            "52–54",
+            "",
+            "Ataquestrituradores3/3",
+            "−6 de energía en Triturar y −6 de ira en Lacerar ."
+          ],
+          [
+            "55–59",
+            "",
+            "Reacciónnatural5/5",
+            "Másesquivayiraalesquivarenformadeoso ."
+          ],
+          [
+            "60",
+            "",
+            "CorazóndeloSalvaje1/5",
+            "MásIntelecto AguanteenosoyFuerzaenformafelina Terminalos51puntos: , ."
+          ],
+          [
+            "",
+            "",
+            "(Restauración)",
+            "50Combateferal/1Restauración ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el efecto real funciona."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Wowhead Forever, guía de subida Feral de Lexolas, actualizada el 19"
+      },
+      {
+        "type": "line",
+        "text": "Build alternativa: híbrida Feral / Restauración (34 / 0 / 17)"
+      },
+      {
+        "type": "line",
+        "text": "nov)"
+      },
+      {
+        "type": "line",
+        "text": "Para quién: si subes casi siempre en felino y quieres Poder cambiante once niveles antes (al 40 en vez del 51) y curarte mejor entre peleas"
+      },
+      {
+        "type": "line",
+        "text": "con"
+      },
+      {
+        "type": "line",
+        "text": "Arreglo rápido. Pierdes la parte de tanque (Pellejo grueso, Reacción natural), así que para tanquear mazmorras usa la build de"
+      },
+      {
+        "type": "line",
+        "text": "arriba."
+      },
+      {
+        "type": "line",
+        "text": "Feral (34):"
+      },
+      {
+        "type": "line",
+        "text": "Ferocidad 5/5 (10–14),"
+      },
+      {
+        "type": "line",
+        "text": "Presteza feral 2/2 (15–16),"
+      },
+      {
+        "type": "line",
+        "text": "Instinto feral 3/3 (17–19),"
+      },
+      {
+        "type": "line",
+        "text": "Carga feral (20),"
+      },
+      {
+        "type": "line",
+        "text": "Furia salvaje 2/2"
+      },
+      {
+        "type": "line",
+        "text": "(21–22),"
+      },
+      {
+        "type": "line",
+        "text": "Garras afiladas 2/2 (23–24),"
+      },
+      {
+        "type": "line",
+        "text": "Disciplina depredadora (25),"
+      },
+      {
+        "type": "line",
+        "text": "Frenesí sangriento 2/2 (26–27),"
+      },
+      {
+        "type": "line",
+        "text": "Lacerar (28),"
+      },
+      {
+        "type": "line",
+        "text": "Golpes"
+      },
+      {
+        "type": "line",
+        "text": "Instinto natural 2/2 (31–32), Golpes depredadores 3/3 (33–34),"
+      },
+      {
+        "type": "line",
+        "text": "depredadores 1/3 (29),"
+      },
+      {
+        "type": "line",
+        "text": "Líder de la manada (30),"
+      },
+      {
+        "type": "line",
+        "text": "Desgarrar y"
+      },
+      {
+        "type": "line",
+        "text": "rasgar 5/5 (35–39),"
+      },
+      {
+        "type": "line",
+        "text": "Poder cambiante (40),"
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio (41)."
+      },
+      {
+        "type": "line",
+        "text": "Restauración (17):"
+      },
+      {
+        "type": "line",
+        "text": "Corazón de lo Salvaje 5/5 (42–46),"
+      },
+      {
+        "type": "line",
+        "text": "Metamorfosis natural 3/3 (47–49),"
+      },
+      {
+        "type": "line",
+        "text": "Refracción 3/3 (50–52),"
+      },
+      {
+        "type": "line",
+        "text": "Arreglo rápido (58). Del 59 al 60:"
+      },
+      {
+        "type": "line",
+        "text": "Impacto brutal 2/2 (Feral)."
+      },
+      {
+        "type": "line",
+        "text": "Naturalista 5/5 (53–57),"
+      },
+      {
+        "type": "line",
+        "text": "La build principal es más fuerte para tanquear y para tiradas grandes con el oso; la alternativa es más cómoda si juegas sobre todo en felino y solo. Los dos órdenes"
+      },
+      {
+        "type": "line",
+        "text": "respetan las filas del árbol del servidor (5 puntos por fila). La comunidad no se pone de acuerdo en cuál es «la mejor»: elige según cómo juegues."
+      },
+      {
+        "type": "line",
+        "text": "Variantes"
+      },
+      {
+        "type": "line",
+        "text": "Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "Equilibrio (Maxroll): Cólera mejorada 5/5 (10–14), Alcance de la naturaleza, Majestuosidad de la naturaleza, Fuegolunar mejorado, Esplendor"
+      },
+      {
+        "type": "line",
+        "text": "de la naturaleza, Génesis,"
+      },
+      {
+        "type": "line",
+        "text": "Enjambre de insectos (25), Venganza, Gracia de la naturaleza (30), Eclipse, Furia de luna y"
+      },
+      {
+        "type": "line",
+        "text": "Forma de"
+      },
+      {
+        "type": "line",
+        "text": "lechúcico lunar al 40. Bebes más, pero pegas desde lejos."
+      },
+      {
+        "type": "line",
+        "text": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; Líder de la manada antes y Lacerar antes del 30."
+      }
     ]
   },
   {
     "title": "8. Equipo y estadísticas",
-    "items": [
-      "Prioridad: Agilidad → Fuerza → Aguante. Un poco de Espíritu e Intelecto para curarte entre peleas. Comunidad",
-      "Conjunto Velotormenta (Peletería): desde el 20 nov su bonificación de 3 piezas da 18 de energía (antes 30) y salta menos. Sigue siendo útil,",
-      "pero ya no es imprescindible. Blizzard",
-      "El arma importa: el daño Feral depende de tu arma. Mejórala antes que la armadura; haz mazmorras por armas.",
-      "Cuero con Fuerza y poder con hechizos: más daño de Espinas y Fuegolunar en las tiradas de oso.",
-      "Si vas a curar mazmorras, lleva aparte equipo con Intelecto y Espíritu."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Prioridad: Agilidad → Fuerza → Aguante. Un poco de Espíritu e Intelecto para curarte entre peleas. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Conjunto Velotormenta (Peletería): desde el 20 nov su bonificación de 3 piezas da 18 de energía (antes 30) y salta menos. Sigue siendo útil,"
+      },
+      {
+        "type": "line",
+        "text": "pero ya no es imprescindible. Blizzard"
+      },
+      {
+        "type": "line",
+        "text": "El arma importa: el daño Feral depende de tu arma. Mejórala antes que la armadura; haz mazmorras por armas."
+      },
+      {
+        "type": "line",
+        "text": "Cuero con Fuerza y poder con hechizos: más daño de Espinas y Fuegolunar en las tiradas de oso."
+      },
+      {
+        "type": "line",
+        "text": "Si vas a curar mazmorras, lleva aparte equipo con Intelecto y Espíritu."
+      }
     ]
   },
   {
     "title": "9. Ahorro de oro: qué comprar y qué no",
-    "items": [
-      "Icono",
-      "Habilidad",
-      "¿Comprar cada rango?",
-      "Zarpa, Arañazo, Triturar, Destripar, Mordedura feroz, Machaque, Flagelo, Lacerar,",
-      "Mordisco primigenio",
-      "Sí, siempre.",
-      "Rejuvenecimiento, Recrecimiento, Espinas, Marca de lo salvaje, Fuegolunar",
-      "Sí, cuando puedas.",
-      "Icono",
-      "Habilidad",
-      "¿Comprar cada rango?",
-      "Cólera, Fuego estelar, Huracán, Enredaderas",
-      "No después del 20 si juegas",
-      "Feral."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Icono"
+      },
+      {
+        "type": "line",
+        "text": "Habilidad"
+      },
+      {
+        "type": "line",
+        "text": "¿Comprar cada rango?"
+      },
+      {
+        "type": "line",
+        "text": "Zarpa, Arañazo, Triturar, Destripar, Mordedura feroz, Machaque, Flagelo, Lacerar,"
+      },
+      {
+        "type": "line",
+        "text": "Sí, siempre."
+      },
+      {
+        "type": "line",
+        "text": "Mordisco primigenio"
+      },
+      {
+        "type": "line",
+        "text": "Rejuvenecimiento, Recrecimiento, Espinas, Marca de lo salvaje, Fuegolunar"
+      },
+      {
+        "type": "line",
+        "text": "Sí, cuando puedas."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Habilidad",
+          "¿Comprarcadarango?"
+        ],
+        "rows": [
+          [
+            "Cólera Fuegoestelar Huracán Enredaderas , , ,",
+            "Nodespuésdel20sijuegas"
+          ],
+          [
+            "",
+            "Feral ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "10. Profesiones",
-    "items": [
-      "Desuello + Peletería: desuella lo que matas y haz tu propio cuero con Agilidad. Comunidad",
-      "Herboristería + Alquimia: oro y tus propias pociones; el Tauren recoge hierbas extra con",
-      "Cultivo.",
-      "Cocina: comida con bonificación de experiencia.",
-      "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de",
-      "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en",
-      "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)",
-      "Comunidad",
-      "⚠."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Desuello + Peletería: desuella lo que matas y haz tu propio cuero con Agilidad. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Herboristería + Alquimia: oro y tus propias pociones; el Tauren recoge hierbas extra con"
+      },
+      {
+        "type": "line",
+        "text": "Cultivo."
+      },
+      {
+        "type": "line",
+        "text": "Cocina: comida con bonificación de experiencia."
+      },
+      {
+        "type": "line",
+        "text": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de"
+      },
+      {
+        "type": "line",
+        "text": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en"
+      },
+      {
+        "type": "line",
+        "text": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)"
+      },
+      {
+        "type": "line",
+        "text": "⚠."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad"
+      }
     ]
   },
   {
     "title": "11. Ruta de zonas (Horda)",
-    "items": [
-      "Niveles",
-      "Zonas de misiones (Horda)",
-      "1–10",
-      "Mulgore (Tauren)",
-      "10–20",
-      "Los Baldíos, Bosque de Argénteos",
-      "20–30",
-      "Sierra Espolón, Vallefresno, Laderas de Trabalomas",
-      "30–40",
-      "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina",
-      "35–45",
-      "Riverglades (zona nueva de Forever) ⚠",
-      "40–50",
-      "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas",
-      "50–60",
-      "Cráter de Un'Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este",
-      "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
-      "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
-      "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
-      "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonasdemisiones(Horda)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Mulgore(Tauren)"
+          ],
+          [
+            "10–20",
+            "LosBaldíos BosquedeArgénteos ,"
+          ],
+          [
+            "20–30",
+            "SierraEspolón Vallefresno LaderasdeTrabalomas , ,"
+          ],
+          [
+            "30–40",
+            "LasMilAgujas Desolace TierrasAltasdeArathi VegadeTuercespina , , ,"
+          ],
+          [
+            "35–45",
+            "Riverglades(zonanuevadeForever)⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris Feralas TierrasdelInterior TierrasInhóspitas , , ,"
+          ],
+          [
+            "50–60",
+            "CráterdeUn'Goro Frondavil LasEstepasArdientes CunadelInvierno TierrasdelaPestedelOesteydelEste , , , ,"
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–"
+      },
+      {
+        "type": "line",
+        "text": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en"
+      },
+      {
+        "type": "line",
+        "text": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de"
+      },
+      {
+        "type": "line",
+        "text": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos."
+      }
     ]
   },
   {
     "title": "12. Por qué el Tauren es la mejor raza de Druida de la Horda",
-    "items": [
-      "Pisotón de guerra aturde hasta 5 enemigos: encaja perfecto con las tiradas de grupos en forma de oso.",
-      "Aguante +5 % de vida: más margen para tanquear.",
-      "Plainsrunning ⚠ y",
-      "Cultivo: llegas antes a las misiones y ganas hierbas gratis.",
-      "Mulgore y Cima del Trueno: instructor y misiones de forma al lado."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Pisotón de guerra aturde hasta 5 enemigos: encaja perfecto con las tiradas de grupos en forma de oso."
+      },
+      {
+        "type": "line",
+        "text": "Aguante +5 % de vida: más margen para tanquear."
+      },
+      {
+        "type": "line",
+        "text": "Plainsrunning ⚠ y"
+      },
+      {
+        "type": "line",
+        "text": "Cultivo: llegas antes a las misiones y ganas hierbas gratis."
+      },
+      {
+        "type": "line",
+        "text": "Mulgore y Cima del Trueno: instructor y misiones de forma al lado."
+      }
     ]
   },
   {
     "title": "13. En grupo y mazmorras",
-    "items": [
-      "Tanque: forma de oso, abre con",
-      "Carga feral o Fuegolunar,",
-      "Flagelo para mantener a todos,",
-      "Clamor desmoralizador en cada tirada y",
-      "Enfurecer al empezar. Desde el 40, Forma de oso nefasto.",
-      "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu.",
-      "Renacer para resucitar en combate.",
-      "Los tanques Ferales encuentran grupo al instante. Comunidad"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Tanque: forma de oso, abre con"
+      },
+      {
+        "type": "line",
+        "text": "Carga feral o Fuegolunar,"
+      },
+      {
+        "type": "line",
+        "text": "Flagelo para mantener a todos,"
+      },
+      {
+        "type": "line",
+        "text": "Clamor desmoralizador en cada tirada y"
+      },
+      {
+        "type": "line",
+        "text": "Enfurecer al empezar. Desde el 40, Forma de oso nefasto."
+      },
+      {
+        "type": "line",
+        "text": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu."
+      },
+      {
+        "type": "line",
+        "text": "Renacer para resucitar en combate."
+      },
+      {
+        "type": "line",
+        "text": "Los tanques Ferales encuentran grupo al instante. Comunidad"
+      }
     ]
   },
   {
     "title": "14. Macros recomendadas",
-    "items": [
-      "Escribe los nombres tal como aparecen en TU cliente.",
-      "Macro 1 — Una tecla para viajar",
-      "#showtooltip",
-      "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina",
-      "Macro 2 — Resucitar en combate o fuera",
-      "#showtooltip",
-      "/cast [combat] Renacer; Revivir",
-      "Las dos son de Conquest Capped, con los nombres en español. Comunidad",
-      "Macro 3 — Pisotón de guerra en forma de oso",
-      "#showtooltip Pisotón de guerra",
-      "/cast Pisotón de guerra",
-      "Pisotón de guerra se puede usar en forma de oso ⚠ (en el Classic original sí). Propuesta",
-      "Macro 4 — Apertura felina",
-      "#showtooltip",
-      "/cast [stealth] Lanzarse; Zarpa"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Escribe los nombres tal como aparecen en TU cliente."
+      },
+      {
+        "type": "line",
+        "text": "Macro 1 — Una tecla para viajar"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip"
+      },
+      {
+        "type": "line",
+        "text": "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina"
+      },
+      {
+        "type": "line",
+        "text": "Macro 2 — Resucitar en combate o fuera"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip"
+      },
+      {
+        "type": "line",
+        "text": "/cast [combat] Renacer; Revivir"
+      },
+      {
+        "type": "line",
+        "text": "Las dos son de Conquest Capped, con los nombres en español. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Macro 3 — Pisotón de guerra en forma de oso"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip Pisotón de guerra"
+      },
+      {
+        "type": "line",
+        "text": "/cast Pisotón de guerra"
+      },
+      {
+        "type": "line",
+        "text": "Pisotón de guerra se puede usar en forma de oso ⚠ (en el Classic original sí). Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "Macro 4 — Apertura felina"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip"
+      },
+      {
+        "type": "line",
+        "text": "/cast [stealth] Lanzarse; Zarpa"
+      }
     ]
   },
   {
     "title": "15. Addons recomendados (CurseForge, perfil Classic)",
-    "items": [
-      "Addon",
-      "Para qué sirve al Druida",
-      "WeakAuras",
-      "Augurio de claridad activo, energía y maná para cambiar de forma, acumulaciones de",
-      "Lacerar.",
-      "OmniCC",
-      "Cuenta atrás de Mordisco primigenio, Carga feral, Pisotón de guerra y Enfurecer.",
-      "Plater Nameplates",
-      "Qué enemigos tienen tu Fuegolunar o tu sangrado.",
-      "Leatrix Plus · Questie · GatherMate2 · Auctionator ·",
-      "Postal",
-      "Botín rápido; misiones; hierbas; precios; correo."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "ParaquésirvealDruida"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Auguriodeclaridadactivo energíaymanáparacambiardeforma acumulacionesde , ,"
+          ],
+          [
+            "",
+            "Lacerar ."
+          ],
+          [
+            "OmniCC",
+            "CuentaatrásdeMordiscoprimigenio Cargaferal PisotóndeguerrayEnfurecer , , ."
+          ],
+          [
+            "PlaterNameplates",
+            "QuéenemigostienentuFuegolunarotusangrado ."
+          ],
+          [
+            "LeatrixPlus·Questie·GatherMate2·Auctionator·",
+            "Botínrápido;misiones;hierbas;precios;correo ."
+          ],
+          [
+            "Postal",
+            ""
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "16. Nombres en tu cliente",
-    "items": [
-      "En esta guía",
-      "Puedes verlo como",
-      "En inglés",
-      "Forma felina",
-      "Forma de gato",
-      "Cat Form",
-      "Forma de oso nefasto",
-      "Forma de oso temible",
-      "Dire Bear Form",
-      "Machaque",
-      "Magullar (en el texto de los talentos)",
-      "Maul",
-      "Flagelo",
-      "Vapulear",
-      "Swipe",
-      "Lanzarse",
-      "Abalanzarse (en el texto de Impacto brutal)",
-      "Pounce",
-      "Triturar · Arañazo · Zarpa",
-      "Desgarrar / Rastrillo / Garra",
-      "Shred · Rake · Claw",
-      "Destripar",
-      "Desgarrar",
-      "Rip",
-      "Acechar",
-      "Merodear",
-      "Prowl",
-      "Fuegolunar",
-      "Fuego lunar",
-      "Moonfire",
-      "Mordisco primigenio · Poder cambiante",
-      "—",
-      "Primal Bite · Shifting Power",
-      "Desgarrar y rasgar",
-      "—",
-      "Rend and Tear",
-      "Pisotón de guerra · Aguante · Cultivo",
-      "—",
-      "War Stomp · Endurance · Cultivation",
-      "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 20 nov 2026), base",
-      "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la",
-      "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 21 nov 2026 (build alternativa de Wowhead Forever, guía de Lexolas del 19 nov; Mobalytics del 15 nov)."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Enestaguía",
+          "Puedesverlocomo",
+          "Eninglés"
+        ],
+        "rows": [
+          [
+            "Formafelina",
+            "Formadegato",
+            "CatForm"
+          ],
+          [
+            "Formadeosonefasto",
+            "Formadeosotemible",
+            "DireBearForm"
+          ],
+          [
+            "Machaque",
+            "Magullar(eneltextodelostalentos)",
+            "Maul"
+          ],
+          [
+            "Flagelo",
+            "Vapulear",
+            "Swipe"
+          ],
+          [
+            "Lanzarse",
+            "Abalanzarse(eneltextodeImpactobrutal)",
+            "Pounce"
+          ],
+          [
+            "Triturar·Arañazo·Zarpa",
+            "Desgarrar/Rastrillo/Garra",
+            "Shred·Rake·Claw"
+          ],
+          [
+            "Destripar",
+            "Desgarrar",
+            "Rip"
+          ],
+          [
+            "Acechar",
+            "Merodear",
+            "Prowl"
+          ],
+          [
+            "Fuegolunar",
+            "Fuegolunar",
+            "Moonfire"
+          ],
+          [
+            "Mordiscoprimigenio·Podercambiante",
+            "—",
+            "PrimalBite·ShiftingPower"
+          ],
+          [
+            "Desgarraryrasgar",
+            "—",
+            "RendandTear"
+          ],
+          [
+            "Pisotóndeguerra·Aguante·Cultivo",
+            "—",
+            "WarStomp·Endurance·Cultivation"
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 20 nov 2026), base"
+      },
+      {
+        "type": "line",
+        "text": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la"
+      },
+      {
+        "type": "line",
+        "text": "comunidad (Conquest Capped, Maxroll, RankedBoost). Revisión: 21 nov 2026 (build alternativa de Wowhead Forever, guía de Lexolas del 19 nov; Mobalytics del 15 nov)."
+      }
     ]
   }
 ]

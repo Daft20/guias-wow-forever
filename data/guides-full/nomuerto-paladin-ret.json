@@ -1,663 +1,1592 @@
 [
   {
     "title": "Presentación y aviso",
-    "items": [
-      "Muerto Retribución (Horda, 1–60)",
-      "Retribución, la especialización más usada para subir el Paladín: sellos, rotación, talentos validados contra el árbol del servidor, armas, ahorro de oro y",
-      "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026.",
-      "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
-      "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
-      "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
-      "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
-      "al final hay una tabla con los nombres que puedes ver distintos."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Muerto Retribución (Horda, 1–60)"
+      },
+      {
+        "type": "line",
+        "text": "Retribución, la especialización más usada para subir el Paladín: sellos, rotación, talentos validados contra el árbol del servidor, armas, ahorro de oro y"
+      },
+      {
+        "type": "line",
+        "text": "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026."
+      },
+      {
+        "type": "line",
+        "text": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026."
+      },
+      {
+        "type": "line",
+        "text": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre."
+      },
+      {
+        "type": "line",
+        "text": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);"
+      },
+      {
+        "type": "line",
+        "text": "al final hay una tabla con los nombres que puedes ver distintos."
+      }
     ]
   },
   {
     "title": "Lo nuevo de los hotfixes (9, 10 y 11 de noviembre) para el Paladín",
-    "items": [
-      "Icono",
-      "Cambio",
-      "Fuente",
-      "Qué haces ahora",
-      "Sentencia ahora cuenta como ataque a distancia: usa tu",
-      "probabilidad de golpe a distancia y ya no activa efectos de objetos",
-      "ni de talentos que dependen de golpes cuerpo a cuerpo.",
-      "Blizzard",
-      "11 nov",
-      "Puede fallar más contra enemigos de nivel",
-      "alto.",
-      "Precisión (golpe cuerpo a cuerpo)",
-      "no la ayuda; el equipo con \"+% de",
-      "probabilidad de golpe\" suele contar para",
-      "ambos ⚠.",
-      "Consagración ya no deja de hacer su daño extra cuando",
-      "desaparecen enemigos que estaban dentro.",
-      "Blizzard 9",
-      "nov",
-      "Tu daño en área con grupos de 3-4 es más",
-      "estable.",
-      "Los sellos ya se pueden seguir en el Administrador de",
-      "reutilizaciones del juego.",
-      "Blizzard 9",
-      "y 10 nov",
-      "Ves cuánto le queda a tu sello sin addons.",
-      "Gloves of Holy Might ⚠ ahora funcionan como deben.",
-      "Blizzard 9",
-      "nov",
-      "Guantes válidos para Retribución si te salen.",
-      "Mazmorras: +50 % de experiencia por enemigo (9 nov). Casi todas",
-      "las misiones de nivel 48 o más ahora también dan oro (10 nov). Las",
-      "monturas de los vendedores raciales se ligan al recogerlas (10 nov).",
-      "Blizzard 9",
-      "y 10 nov",
-      "Entrega tus misiones al momento: ya no vale",
-      "la pena guardarlas. Las mazmorras rinden",
-      "más que en el lanzamiento.",
-      "Sastrería: las bolsas de lana, seda y tejido mágico piden 1 rollo más",
-      "y tienen más casillas (Bolsa de lana roja y verde: 10; Mochila de",
-      "seda verde y negra: 12; Bolsa de tejido mágico rojo: 14).",
-      "Blizzard",
-      "11 nov",
-      "Las bolsas valen más: cómpralas o pídelas a",
-      "un sastre.",
-      "Granadas de hierro: el vendedor las paga a 1 plata 25 cobres (antes",
-      "5 platas). Encantar botas y brazales con Espíritu inferior ahora da",
-      "Espíritu de verdad (antes daba resistencia). Los vendedores pagan",
-      "menos por algunas armaduras ligadas de Peletería, Sastrería y",
-      "Herrería.",
-      "Blizzard",
-      "10 nov",
-      "No fabriques esas piezas para venderlas al",
-      "vendedor. Las granadas se usan, no se",
-      "venden.",
-      "Análisis: cómo se sube un Paladín Retribución en Forever.",
-      "Comunidad (Icy Veins, Mobalytics 12 nov, simulador wowsims/forever)",
-      "Tu daño viene de mantener un sello y usar",
-      "Sentencia y",
-      "Golpe Sagrado cada vez que estén listos. Sentencia no gasta el sello.",
-      "Arma lenta de dos manos para",
-      "Sello de orden (desde el 22). Con arma rápida o mucho poder con hechizos,",
-      "Sello de rectitud.",
-      "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con",
-      "Luz Sagrada y sigue sin parar a comer.",
-      "No eres un farmeador de área grande:",
-      "Consagración solo le da el daño fuerte a los primeros 4 enemigos. Grupos de 3-4 como máximo.",
-      "Al nivel 60 la build de banda también es Retribución con",
-      "Cólera desellada (simulador wowsims/forever, 12 nov).",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 1 de 8"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio",
+          "Fuente",
+          "Quéhacesahora"
+        ],
+        "rows": [
+          [
+            "Sentenciaahoracuentacomoataqueadistancia:usatu",
+            "Blizzard",
+            "Puedefallarmáscontraenemigosdenivel"
+          ],
+          [
+            "probabilidaddegolpeadistanciayyanoactivaefectosdeobjetos",
+            "11nov",
+            "alto Precisión(golpecuerpoacuerpo) ."
+          ],
+          [
+            "nidetalentosquedependendegolpescuerpoacuerpo .",
+            "",
+            "nolaayuda;elequipocon\"+%de"
+          ],
+          [
+            "",
+            "",
+            "probabilidaddegolpe\"suelecontarpara"
+          ],
+          [
+            "",
+            "",
+            "ambos⚠ ."
+          ],
+          [
+            "Consagraciónyanodejadehacersudañoextracuando",
+            "Blizzard 9",
+            "Tudañoenáreacongruposde3-4esmás"
+          ],
+          [
+            "desaparecenenemigosqueestabandentro .",
+            "nov",
+            "estable ."
+          ],
+          [
+            "LossellosyasepuedenseguirenelAdministradorde",
+            "Blizzard 9",
+            "Vescuántolequedaatusellosinaddons ."
+          ],
+          [
+            "reutilizacionesdeljuego .",
+            "y10nov",
+            ""
+          ],
+          [
+            "GlovesofHolyMight⚠ahorafuncionancomodeben .",
+            "Blizzard 9",
+            "GuantesválidosparaRetribuciónsitesalen ."
+          ],
+          [
+            "",
+            "nov",
+            ""
+          ],
+          [
+            "Mazmorras:+50%deexperienciaporenemigo(9nov) Casitodas .",
+            "Blizzard 9",
+            "Entregatusmisionesalmomento:yanovale"
+          ],
+          [
+            "lasmisionesdenivel48omásahoratambiéndanoro(10nov) Las .",
+            "y10nov",
+            "lapenaguardarlas Lasmazmorrasrinden ."
+          ],
+          [
+            "monturasdelosvendedoresracialesseliganalrecogerlas(10nov) .",
+            "",
+            "másqueenellanzamiento ."
+          ],
+          [
+            "Sastrería:lasbolsasdelana sedaytejidomágicopiden1rollomás ,",
+            "Blizzard",
+            "Lasbolsasvalenmás:cómpralasopídelasa"
+          ],
+          [
+            "ytienenmáscasillas(Bolsadelanarojayverde:10;Mochilade sedaverdeynegra:12;Bolsadetejidomágicorojo:14) .",
+            "11nov",
+            "unsastre ."
+          ],
+          [
+            "Granadasdehierro:elvendedorlaspagaa1plata25cobres(antes",
+            "Blizzard",
+            "Nofabriquesesaspiezasparavenderlasal"
+          ],
+          [
+            "5platas) EncantarbotasybrazalesconEspírituinferiorahorada .",
+            "10nov",
+            "vendedor Lasgranadasseusan nose . ,"
+          ],
+          [
+            "Espíritudeverdad(antesdabaresistencia) Losvendedorespagan .",
+            "",
+            "venden ."
+          ],
+          [
+            "menosporalgunasarmadurasligadasdePeletería Sastreríay ,",
+            "",
+            ""
+          ],
+          [
+            "Herrería .",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Análisis: cómo se sube un Paladín Retribución en Forever."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Icy Veins, Mobalytics 12 nov, simulador wowsims/forever)"
+      },
+      {
+        "type": "line",
+        "text": "Tu daño viene de mantener un sello y usar"
+      },
+      {
+        "type": "line",
+        "text": "Sentencia y"
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado cada vez que estén listos. Sentencia no gasta el sello."
+      },
+      {
+        "type": "line",
+        "text": "Arma lenta de dos manos para"
+      },
+      {
+        "type": "line",
+        "text": "Sello de orden (desde el 22). Con arma rápida o mucho poder con hechizos,"
+      },
+      {
+        "type": "line",
+        "text": "Sello de rectitud."
+      },
+      {
+        "type": "line",
+        "text": "Luz Sagrada y sigue sin parar a comer."
+      },
+      {
+        "type": "line",
+        "text": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con"
+      },
+      {
+        "type": "line",
+        "text": "No eres un farmeador de área grande:"
+      },
+      {
+        "type": "line",
+        "text": "Consagración solo le da el daño fuerte a los primeros 4 enemigos. Grupos de 3-4 como máximo."
+      },
+      {
+        "type": "line",
+        "text": "Cólera desellada (simulador wowsims/forever, 12 nov)."
+      },
+      {
+        "type": "line",
+        "text": "Al nivel 60 la build de banda también es Retribución con"
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 1 de 8"
+      }
     ]
   },
   {
     "title": "Novedades del 13 y 14 de noviembre",
-    "items": [
-      "Icono",
-      "Cambio",
-      "Fuente",
-      "Qué haces ahora",
-      "Sentencia de orden ahora activa efectos al golpear y cuenta como ataque",
-      "cuerpo a cuerpo. Las demás sentencias siguen siendo ataques a distancia.",
-      "Blizzard 13",
-      "nov",
-      "Si usas el Sello de orden, su sentencia",
-      "entra en los efectos de objetos y",
-      "talentos que piden golpes cuerpo a",
-      "cuerpo.",
-      "Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del",
-      "grupo si son triviales para alguno de sus miembros. El 14 de noviembre",
-      "Blizzard lo suavizó: solo se anula cuando el jugador de más nivel está más de",
-      "12 niveles por encima del enemigo.",
-      "Blizzard 13",
-      "y 14 nov",
-      "Sube mazmorras con gente de nivel",
-      "parecido. Un amigo muy por encima del",
-      "grupo ya no te regala niveles.",
-      "Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos",
-      "decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos.",
-      "Blizzard 13",
-      "nov",
-      "Dos aturdimientos seguidos sobre el",
-      "mismo objetivo duran menos; no",
-      "cuentes con encadenarlos."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio",
+          "Fuente",
+          "Quéhacesahora"
+        ],
+        "rows": [
+          [
+            "Sentenciadeordenahoraactivaefectosalgolpearycuentacomoataque",
+            "Blizzard 13",
+            "SiusaselSellodeorden susentencia ,"
+          ],
+          [
+            "cuerpoacuerpo Lasdemássentenciassiguensiendoataquesadistancia . .",
+            "nov",
+            "entraenlosefectosdeobjetosy"
+          ],
+          [
+            "",
+            "",
+            "talentosquepidengolpescuerpoa"
+          ],
+          [
+            "",
+            "",
+            "cuerpo ."
+          ],
+          [
+            "Mazmorras:losenemigosdeunamazmorranodanexperienciaanadiedel",
+            "Blizzard 13",
+            "Subemazmorrascongentedenivel"
+          ],
+          [
+            "gruposisontrivialesparaalgunodesusmiembros El14denoviembre .",
+            "y14nov",
+            "parecido Unamigomuyporencimadel ."
+          ],
+          [
+            "Blizzardlosuavizó:soloseanulacuandoeljugadordemásnivelestámásde",
+            "",
+            "grupoyanoteregalaniveles ."
+          ],
+          [
+            "12nivelesporencimadelenemigo .",
+            "",
+            ""
+          ],
+          [
+            "Aturdimientos:secorrigióquelosjugadoresnotuvieranrendimientos",
+            "Blizzard 13",
+            "Dosaturdimientosseguidossobreel"
+          ],
+          [
+            "decrecientescontralosaturdimientosdelascriaturas nialaturdirlasellos , .",
+            "nov",
+            "mismoobjetivoduranmenos;no"
+          ],
+          [
+            "",
+            "",
+            "cuentesconencadenarlos ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "Hoja de ruta del nivel 1 al 60",
-    "items": [
-      "1–5 (Camposanto, Claros de Tirisfal): en la capilla con Aramis Hammerhand. Misiones Redescubriendo la Luz (curar a 5 guardias heridos: la Luz",
-      "Sagrada te hace daño al principio, es parte de la historia) y Aceptando la realidad.",
-      "Sello de rectitud y, al 4,",
-      "Sentencia.",
-      "6–12 (Rémol y Fortaleza Bandarion): en Rémol aprendes",
-      "Golpe Sagrado al 6. Hacia el 8–11, Un segundo hogar te lleva a la Fortaleza",
-      "Bandarion, el hogar de los paladines renegados en el Bosque Susurrante ⚠ de Tirisfal; ahí están casi todas tus misiones de clase.",
-      "9–18 (armas): misión de Sima Ígnea por el Hacha de Orgrimmar ⚠ (desde el 9, en grupo); en Ruinas de Lordaeron, la misión The Wrath of",
-      "Rath'mael da el Forsaken Greataxe ⚠, y en Cuevas de los Lamentos, Leaders of the Fang da Hammerbone ⚠.",
-      "20:",
-      "Consagración,",
-      "Bendición de los Reyes y",
-      "Exorcismo. Empieza la cadena del arma de clase de la Horda, Wolfsbane ⚠ (nombre",
-      "en español sin confirmar): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. Comunidad (Icy Veins)",
-      "22–40: Sello de orden al 22, Arrepentimiento al 33,",
-      "Escudo divino al 34. Al 40: tu caballo de guerra propio de Paladín No-Muerto (gratis",
-      "según la comunidad ⚠) y placas.",
-      "40–60: Cólera desellada al 40,",
-      "Martillo de cólera al 44. Misiones del 48 en adelante dan oro (10 nov). Al 60, cadena de montura épica de",
-      "clase. Comunidad",
-      "Misiones y coordenadas de la guía de Protección; Questie las marca. Nombres exactos de misiones y armas en español ⚠."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "1–5 (Camposanto, Claros de Tirisfal): en la capilla con Aramis Hammerhand. Misiones Redescubriendo la Luz (curar a 5 guardias heridos: la Luz"
+      },
+      {
+        "type": "line",
+        "text": "Sagrada te hace daño al principio, es parte de la historia) y Aceptando la realidad."
+      },
+      {
+        "type": "line",
+        "text": "Sello de rectitud y, al 4,"
+      },
+      {
+        "type": "line",
+        "text": "Sentencia."
+      },
+      {
+        "type": "line",
+        "text": "6–12 (Rémol y Fortaleza Bandarion): en Rémol aprendes"
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado al 6. Hacia el 8–11, Un segundo hogar te lleva a la Fortaleza"
+      },
+      {
+        "type": "line",
+        "text": "Bandarion, el hogar de los paladines renegados en el Bosque Susurrante ⚠ de Tirisfal; ahí están casi todas tus misiones de clase."
+      },
+      {
+        "type": "line",
+        "text": "9–18 (armas): misión de Sima Ígnea por el Hacha de Orgrimmar ⚠ (desde el 9, en grupo); en Ruinas de Lordaeron, la misión The Wrath of"
+      },
+      {
+        "type": "line",
+        "text": "Rath'mael da el Forsaken Greataxe ⚠, y en Cuevas de los Lamentos, Leaders of the Fang da Hammerbone ⚠."
+      },
+      {
+        "type": "line",
+        "text": "Consagración,"
+      },
+      {
+        "type": "line",
+        "text": "Bendición de los Reyes y"
+      },
+      {
+        "type": "line",
+        "text": "Exorcismo. Empieza la cadena del arma de clase de la Horda, Wolfsbane ⚠ (nombre"
+      },
+      {
+        "type": "line",
+        "text": "20:"
+      },
+      {
+        "type": "line",
+        "text": "en español sin confirmar): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. Comunidad (Icy Veins)"
+      },
+      {
+        "type": "line",
+        "text": "Escudo divino al 34. Al 40: tu caballo de guerra propio de Paladín No-Muerto (gratis"
+      },
+      {
+        "type": "line",
+        "text": "22–40: Sello de orden al 22, Arrepentimiento al 33,"
+      },
+      {
+        "type": "line",
+        "text": "según la comunidad ⚠) y placas."
+      },
+      {
+        "type": "line",
+        "text": "Martillo de cólera al 44. Misiones del 48 en adelante dan oro (10 nov). Al 60, cadena de montura épica de"
+      },
+      {
+        "type": "line",
+        "text": "40–60: Cólera desellada al 40,"
+      },
+      {
+        "type": "line",
+        "text": "clase. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Misiones y coordenadas de la guía de Protección; Questie las marca. Nombres exactos de misiones y armas en español ⚠."
+      }
     ]
   },
   {
     "title": "1. Lo que cambió para el Paladín Retribución en Forever",
-    "items": [
-      "Sentencia no consume tu sello",
-      "Comunidad (base de datos): sentencias y sigues con el mismo sello. Desde el 11 nov es ataque a distancia",
-      "Blizzard .",
-      "Golpe Sagrado (nivel 6) es tu ataque de botón: barato y con daño de arma + Sagrado.",
-      "Árbol de Reprensión nuevo:",
-      "Enjuiciador Sagrado (renueva tus sentencias),",
-      "Campeón de la Luz (Intelecto → daño con hechizos),",
-      "Cólera desellada (copias de sello) y",
-      "Búsqueda de justicia al 20. Ya no es el árbol del Classic: no uses listas de talentos antiguas.",
-      "Arrepentimiento está en Reprensión (fila 5) y combina con la Sentencia de",
-      "Sello de orden (doble daño a incapacitados).",
-      "Montura gratis al 40 y misión del arma de clase al 20 Comunidad (Mobalytics, Icy Veins) ⚠.",
-      "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 Comunidad ."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Sentencia no consume tu sello"
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (base de datos): sentencias y sigues con el mismo sello. Desde el 11 nov es ataque a distancia"
+      },
+      {
+        "type": "line",
+        "text": "Blizzard ."
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado (nivel 6) es tu ataque de botón: barato y con daño de arma + Sagrado."
+      },
+      {
+        "type": "line",
+        "text": "Árbol de Reprensión nuevo:"
+      },
+      {
+        "type": "line",
+        "text": "Enjuiciador Sagrado (renueva tus sentencias),"
+      },
+      {
+        "type": "line",
+        "text": "Campeón de la Luz (Intelecto → daño con hechizos),"
+      },
+      {
+        "type": "line",
+        "text": "Cólera desellada (copias de sello) y"
+      },
+      {
+        "type": "line",
+        "text": "Búsqueda de justicia al 20. Ya no es el árbol del Classic: no uses listas de talentos antiguas."
+      },
+      {
+        "type": "line",
+        "text": "Sello de orden (doble daño a incapacitados)."
+      },
+      {
+        "type": "line",
+        "text": "Arrepentimiento está en Reprensión (fila 5) y combina con la Sentencia de"
+      },
+      {
+        "type": "line",
+        "text": "Montura gratis al 40 y misión del arma de clase al 20 Comunidad (Mobalytics, Icy Veins) ⚠."
+      },
+      {
+        "type": "line",
+        "text": "Costo de entrenamiento: unos 206-207 de oro del 1 al 60 Comunidad ."
+      }
     ]
   },
   {
     "title": "2. Tus poderes raciales de No-Muerto",
-    "items": [
-      "Icono",
-      "Poder racial",
-      "Tipo",
-      "Efecto",
-      "Canibalizar",
-      "Activa · 2",
-      "min · 10 s",
-      "7 % de vida y 7 % de maná cada 2 s durante 10 s junto a un cadáver humanoide o no-muerto (5 m);",
-      "moverte lo cancela. Termina las peleas con él: es comida y bebida gratis. Comunidad (base de",
-      "datos)",
-      "Voluntad de los",
-      "Renegados",
-      "Activa · 2",
-      "min",
-      "Quita al instante miedo, sueño y embelesamiento. Comunidad",
-      "Toque de la tumba",
-      "Pasiva",
-      "Tus ataques a veces drenan vida del enemigo. Existe según varias guías; la probabilidad exacta no",
-      "coincide entre fuentes ⚠.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 2 de 8",
-      "Icono",
-      "Poder racial",
-      "Tipo",
-      "Efecto",
-      "Respiración",
-      "subacuática",
-      "Pasiva",
-      "+300 % de tiempo de aliento bajo el agua.",
-      "En la Horda, el Paladín solo puede ser No-Muerto en Forever (no hay Elfos de sangre). Comunidad"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Poderracial",
+          "Tipo",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "Canibalizar",
+            "Activa·2",
+            "7 % de vida y 7 % de maná cada 2 s durante 10 s junto a un cadáver humanoide o no-muerto (5 m);"
+          ],
+          [
+            "",
+            "min·10s",
+            "movertelocancela Terminalaspeleasconél:escomidaybebidagratis Comunidad (basede . ."
+          ],
+          [
+            "",
+            "",
+            "datos)"
+          ],
+          [
+            "Voluntaddelos",
+            "Activa·2",
+            "Quitaalinstantemiedo sueñoyembelesamiento Comunidad , ."
+          ],
+          [
+            "Renegados",
+            "min",
+            ""
+          ],
+          [
+            "Toquedelatumba",
+            "Pasiva",
+            "Tusataquesavecesdrenanvidadelenemigo Existesegúnvariasguías;laprobabilidadexactano ."
+          ],
+          [
+            "",
+            "",
+            "coincideentrefuentes⚠ ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 2 de 8"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Poderracial",
+          "Tipo",
+          "Efecto"
+        ],
+        "rows": [
+          [
+            "Respiración subacuática",
+            "Pasiva",
+            "+300%detiempodealientobajoelagua ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "En la Horda, el Paladín solo puede ser No-Muerto en Forever (no hay Elfos de sangre). Comunidad"
+      }
     ]
   },
   {
     "title": "3. Catálogo de habilidades",
-    "items": [
-      "Icono",
-      "Habilidad",
-      "Se",
-      "aprende",
-      "Cómo funciona en Forever",
-      "Sello de rectitud",
-      "Nivel 1",
-      "Daño Sagrado extra en cada golpe; las armas lentas hacen más por golpe.",
-      "Escala mejor con poder con hechizos. Comunidad (base de datos)",
-      "Sentencia",
-      "Nivel 4",
-      "Desata tu sello sobre el enemigo sin gastarlo. 10 m, 10 s. Desde el 11 nov cuenta",
-      "como ataque a distancia. Fuera del tiempo global ⚠ (Icy Veins).",
-      "Golpe Sagrado",
-      "Nivel 6",
-      "Golpe instantáneo con daño de arma y Sagrado. Barato: úsalo cada vez que esté",
-      "listo.",
-      "Sello del Cruzado",
-      "Nivel bajo",
-      "⚠",
-      "Su Sentencia hace que el enemigo reciba más daño Sagrado durante 40 s (tus",
-      "golpes la renuevan). Con el sello activo atacas un 40 % más rápido pero con",
-      "menos daño por golpe: sentencia y cambia de sello. Comunidad (base de",
-      "datos)",
-      "Imposición de manos y",
-      "Bendición de Protección",
-      "Nivel 10",
-      "Imposición: te cura toda la vida gastando todo tu maná. Bendición de Protección:",
-      "inmune al daño físico. Comunidad (Icy Veins)",
-      "Consagración",
-      "Nivel 20",
-      "Daño Sagrado en área 8 s a todos los que la pisan, pero solo los primeros 4",
-      "enemigos reciben el daño extra grande. Cara en maná. Comunidad (base de",
-      "datos)",
-      "Bendición de los Reyes",
-      "Nivel 20",
-      "Tu mejor bendición: sube todas las estadísticas. Antes del 20,",
-      "Bendición del",
-      "poderío.",
-      "Exorcismo",
-      "Nivel 20",
-      "Solo contra no-muertos y demonios: golpe fuerte desde 30 m, 15 s. Sirve para",
-      "marcar enemigos de lejos.",
-      "Sello de orden (talento)",
-      "Nivel 22",
-      "(talento)",
-      "70 % de daño de arma extra unas 7 veces por minuto; su Sentencia hace el",
-      "doble a enemigos aturdidos o incapacitados.",
-      "Arrepentimiento (talento)",
-      "Nivel 33",
-      "(talento)",
-      "Incapacita a un humanoide hasta 6 s; cualquier daño lo despierta.",
-      "Escudo divino",
-      "Nivel 34",
-      "Inmune a todo, pero haces la mitad de daño. Comunidad (Icy Veins)",
-      "Martillo de cólera",
-      "Nivel 44",
-      "Remate a 30 m contra enemigos con 20 % de vida o menos (1 s de lanzamiento;",
-      "Campeón de la Luz lo acelera).",
-      "Martillo de justicia,",
-      "Bendición de Libertad,",
-      "Purificar",
-      "—",
-      "Aturdir; inmunidad a frenados y raíces; quitar venenos y enfermedades.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 3 de 8"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Habilidad",
+          "Se aprende",
+          "CómofuncionaenForever"
+        ],
+        "rows": [
+          [
+            "Selloderectitud",
+            "Nivel1",
+            "DañoSagradoextraencadagolpe;lasarmaslentashacenmásporgolpe ."
+          ],
+          [
+            "",
+            "",
+            "Escalamejorconpoderconhechizos Comunidad (basededatos) ."
+          ],
+          [
+            "Sentencia",
+            "Nivel4",
+            "Desatatusellosobreelenemigosingastarlo 10m 10s Desdeel11novcuenta . , ."
+          ],
+          [
+            "",
+            "",
+            "comoataqueadistancia Fueradeltiempoglobal⚠(IcyVeins) . ."
+          ],
+          [
+            "GolpeSagrado",
+            "Nivel6",
+            "GolpeinstantáneocondañodearmaySagrado Barato:úsalocadavezqueesté ."
+          ],
+          [
+            "",
+            "",
+            "listo ."
+          ],
+          [
+            "SellodelCruzado",
+            "Nivelbajo",
+            "SuSentenciahacequeelenemigorecibamásdañoSagradodurante40s(tus"
+          ],
+          [
+            "",
+            "⚠",
+            "golpeslarenuevan) Conelselloactivoatacasun40%másrápidoperocon . menosdañoporgolpe:sentenciaycambiadesello Comunidad (basede ."
+          ],
+          [
+            "",
+            "",
+            "datos)"
+          ],
+          [
+            "Imposicióndemanosy",
+            "Nivel10",
+            "Imposición:tecuratodalavidagastandotodotumaná BendicióndeProtección: ."
+          ],
+          [
+            "BendicióndeProtección",
+            "",
+            "inmunealdañofísico Comunidad (IcyVeins) ."
+          ],
+          [
+            "Consagración",
+            "Nivel20",
+            "DañoSagradoenárea8satodoslosquelapisan perosololosprimeros4 , enemigosrecibeneldañoextragrande Caraenmaná Comunidad (basede . . datos)"
+          ],
+          [
+            "BendicióndelosReyes",
+            "Nivel20",
+            "Tumejorbendición:subetodaslasestadísticas Antesdel20 Bendicióndel . , poderío ."
+          ],
+          [
+            "Exorcismo",
+            "Nivel20",
+            "Solo contra no-muertos y demonios: golpe fuerte desde 30 m 15 s Sirve para , ."
+          ],
+          [
+            "",
+            "",
+            "marcarenemigosdelejos ."
+          ],
+          [
+            "Sellodeorden(talento)",
+            "Nivel22",
+            "70%dedañodearmaextraunas7vecesporminuto;suSentenciahaceel"
+          ],
+          [
+            "",
+            "(talento)",
+            "dobleaenemigosaturdidosoincapacitados ."
+          ],
+          [
+            "Arrepentimiento(talento)",
+            "Nivel33",
+            "Incapacitaaunhumanoidehasta6s;cualquierdañolodespierta ."
+          ],
+          [
+            "",
+            "(talento)",
+            ""
+          ],
+          [
+            "Escudodivino",
+            "Nivel34",
+            "Inmuneatodo perohaceslamitaddedaño Comunidad (IcyVeins) , ."
+          ],
+          [
+            "Martillodecólera",
+            "Nivel44",
+            "Rematea30mcontraenemigoscon20%devidaomenos(1sdelanzamiento;"
+          ],
+          [
+            "",
+            "",
+            "CampeóndelaLuzloacelera) ."
+          ],
+          [
+            "Martillodejusticia , BendicióndeLibertad , Purificar",
+            "—",
+            "Aturdir;inmunidadafrenadosyraíces;quitarvenenosyenfermedades ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 3 de 8"
+      }
     ]
   },
   {
     "title": "4. ¿Qué sello uso?",
-    "items": [
-      "Nivel 1–21:",
-      "Sello de rectitud. No hay otro sello de daño.",
-      "Desde el 22:",
-      "Sello de orden con arma lenta (3.3 de velocidad o más). Se activa unas 7 veces por minuto sin importar la velocidad del",
-      "arma, así que un arma lenta y fuerte pega más en cada activación. Comunidad (Icy Veins, Mobalytics)",
-      "Vuelve a",
-      "Sello de rectitud si consigues un arma rápida muy buena (como el Manual Crowd Pummeler ⚠ de Gnomeregan) o mucho",
-      "poder con hechizos: escala mejor con poder con hechizos y con cada golpe.",
-      "Sello del Cruzado para abrir contra enemigos que duran (élites, jefes): sentencia con él para que el enemigo reciba más daño Sagrado",
-      "40 s y cambia a tu sello de daño.",
-      "Desde el 40,",
-      "Cólera desellada: pega con un sello para guardar copias (hasta 3) y cambia al otro: cada copia tiene su probabilidad de",
-      "activarse. Para misiones basta con mantener Sello de orden; el cambio de sellos importa más al 60. Propuesta"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Nivel 1–21:"
+      },
+      {
+        "type": "line",
+        "text": "Sello de rectitud. No hay otro sello de daño."
+      },
+      {
+        "type": "line",
+        "text": "Desde el 22:"
+      },
+      {
+        "type": "line",
+        "text": "Sello de orden con arma lenta (3.3 de velocidad o más). Se activa unas 7 veces por minuto sin importar la velocidad del"
+      },
+      {
+        "type": "line",
+        "text": "arma, así que un arma lenta y fuerte pega más en cada activación. Comunidad (Icy Veins, Mobalytics)"
+      },
+      {
+        "type": "line",
+        "text": "Vuelve a"
+      },
+      {
+        "type": "line",
+        "text": "Sello de rectitud si consigues un arma rápida muy buena (como el Manual Crowd Pummeler ⚠ de Gnomeregan) o mucho"
+      },
+      {
+        "type": "line",
+        "text": "poder con hechizos: escala mejor con poder con hechizos y con cada golpe."
+      },
+      {
+        "type": "line",
+        "text": "Sello del Cruzado para abrir contra enemigos que duran (élites, jefes): sentencia con él para que el enemigo reciba más daño Sagrado"
+      },
+      {
+        "type": "line",
+        "text": "40 s y cambia a tu sello de daño."
+      },
+      {
+        "type": "line",
+        "text": "Desde el 40,"
+      },
+      {
+        "type": "line",
+        "text": "Cólera desellada: pega con un sello para guardar copias (hasta 3) y cambia al otro: cada copia tiene su probabilidad de"
+      },
+      {
+        "type": "line",
+        "text": "activarse. Para misiones basta con mantener Sello de orden; el cambio de sellos importa más al 60. Propuesta"
+      }
     ]
   },
   {
     "title": "5. Rotación de misiones (un enemigo)",
-    "items": [
-      "Antes de pelear: un aura (",
-      "Aura de devoción para recibir menos daño;",
-      "Aura de castigo con varios enemigos o en grupo) y una bendición (",
-      "Bendición del poderío, y desde el 20",
-      "Bendición de los Reyes). Vuelve a ponerla después de usar",
-      "Bendición de Libertad o",
-      "Bendición de",
-      "Protección.",
-      "Nivel 1 a 19",
-      "1.",
-      "Sello de rectitud siempre puesto.",
-      "2.",
-      "Sentencia y",
-      "Golpe Sagrado cada vez que estén listos.",
-      "3. Golpes automáticos entre medias; renueva el sello cuando esté por acabar.",
-      "Nivel 20 en adelante",
-      "1. Contra enemigos que duran:",
-      "Sello del Cruzado →",
-      "Sentencia → cambia a",
-      "Sello de orden.",
-      "2.",
-      "Sentencia y",
-      "Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa",
-      "Martillo de justicia o",
-      "Arrepentimiento justo antes",
-      "de la Sentencia: pega el doble.",
-      "3.",
-      "Exorcismo contra no-muertos y demonios (también para marcarlos de lejos).",
-      "4.",
-      "Consagración solo si te sobra maná o tienes 3-4 enemigos que vivirán los 8 s.",
-      "5. Desde el 44:",
-      "Martillo de cólera para rematar a los que huyen con poca vida.",
-      "No gastes Sentencia ni Golpe Sagrado si el siguiente golpe automático ya lo mata: guarda el maná para curarte. Comunidad (Icy Veins)",
-      "Si la pelea se pone fea",
-      "Martillo de justicia y cúrate con",
-      "Luz Sagrada mientras está aturdido.",
-      "Protección divina o",
-      "Escudo divino (34) para curarte o huir.",
-      "Imposición de manos solo como último recurso: gasta todo tu maná.",
-      "Bendición de Libertad +",
-      "Búsqueda de justicia para escapar de frenados."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Aura de devoción para recibir menos daño;"
+      },
+      {
+        "type": "line",
+        "text": "Aura de castigo con varios enemigos o en grupo) y una bendición ("
+      },
+      {
+        "type": "line",
+        "text": "Antes de pelear: un aura ("
+      },
+      {
+        "type": "line",
+        "text": "Bendición del poderío, y desde el 20"
+      },
+      {
+        "type": "line",
+        "text": "Bendición de los Reyes). Vuelve a ponerla después de usar"
+      },
+      {
+        "type": "line",
+        "text": "Bendición de Libertad o"
+      },
+      {
+        "type": "line",
+        "text": "Bendición de"
+      },
+      {
+        "type": "line",
+        "text": "Protección."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 1 a 19"
+      },
+      {
+        "type": "line",
+        "text": "Sello de rectitud siempre puesto."
+      },
+      {
+        "type": "line",
+        "text": "1."
+      },
+      {
+        "type": "line",
+        "text": "Sentencia y"
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado cada vez que estén listos."
+      },
+      {
+        "type": "line",
+        "text": "2."
+      },
+      {
+        "type": "line",
+        "text": "3. Golpes automáticos entre medias; renueva el sello cuando esté por acabar."
+      },
+      {
+        "type": "line",
+        "text": "Nivel 20 en adelante"
+      },
+      {
+        "type": "line",
+        "text": "Sello del Cruzado →"
+      },
+      {
+        "type": "line",
+        "text": "Sentencia → cambia a"
+      },
+      {
+        "type": "line",
+        "text": "Sello de orden."
+      },
+      {
+        "type": "line",
+        "text": "1. Contra enemigos que duran:"
+      },
+      {
+        "type": "line",
+        "text": "Sentencia y"
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa"
+      },
+      {
+        "type": "line",
+        "text": "Martillo de justicia o"
+      },
+      {
+        "type": "line",
+        "text": "Arrepentimiento justo antes"
+      },
+      {
+        "type": "line",
+        "text": "2."
+      },
+      {
+        "type": "line",
+        "text": "de la Sentencia: pega el doble."
+      },
+      {
+        "type": "line",
+        "text": "Exorcismo contra no-muertos y demonios (también para marcarlos de lejos)."
+      },
+      {
+        "type": "line",
+        "text": "3."
+      },
+      {
+        "type": "line",
+        "text": "Consagración solo si te sobra maná o tienes 3-4 enemigos que vivirán los 8 s."
+      },
+      {
+        "type": "line",
+        "text": "4."
+      },
+      {
+        "type": "line",
+        "text": "Martillo de cólera para rematar a los que huyen con poca vida."
+      },
+      {
+        "type": "line",
+        "text": "5. Desde el 44:"
+      },
+      {
+        "type": "line",
+        "text": "No gastes Sentencia ni Golpe Sagrado si el siguiente golpe automático ya lo mata: guarda el maná para curarte. Comunidad (Icy Veins)"
+      },
+      {
+        "type": "line",
+        "text": "Si la pelea se pone fea"
+      },
+      {
+        "type": "line",
+        "text": "Martillo de justicia y cúrate con"
+      },
+      {
+        "type": "line",
+        "text": "Luz Sagrada mientras está aturdido."
+      },
+      {
+        "type": "line",
+        "text": "Protección divina o"
+      },
+      {
+        "type": "line",
+        "text": "Escudo divino (34) para curarte o huir."
+      },
+      {
+        "type": "line",
+        "text": "Imposición de manos solo como último recurso: gasta todo tu maná."
+      },
+      {
+        "type": "line",
+        "text": "Bendición de Libertad +"
+      },
+      {
+        "type": "line",
+        "text": "Búsqueda de justicia para escapar de frenados."
+      }
     ]
   },
   {
     "title": "6. Varios enemigos y farmeo de oro en área",
-    "items": [
-      "Lo importante:",
-      "Consagración daña a todos los que la pisan, pero solo los primeros 4 reciben el daño extra grande (base de datos del",
-      "servidor). Por eso Retribución no hace grandes grupos como un mago. Junta 3-4 enemigos, ponte en el centro, Consagración, y Sentencia +",
-      "Golpe Sagrado al que tenga menos vida. Comunidad",
-      "Lugares de farmeo de oro (precios de subasta EU, 9 nov) Comunidad (ConquestCapped). Nombres de objetos y criaturas en español ⚠:",
-      "Icono",
-      "Nivel",
-      "Dónde y qué",
-      "Por qué vale",
-      "38–",
-      "39",
-      "Tierras Altas de Arathi: exiliados de trueno, fuego y agua.",
-      "Amuletos y elementales (Aire, Fuego, Agua).",
-      "Los guerreros pagan bien los amuletos para su misión del",
-      "hacha; los elementales se venden siempre.",
-      "37–",
-      "40",
-      "Tierras Inhóspitas: elementales de roca. Tierra elemental.",
-      "Material de profesiones.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 4 de 8",
-      "Icono",
-      "Nivel",
-      "Dónde y qué",
-      "Por qué vale",
-      "40–",
-      "44",
-      "Feralas: ogros Gordunni (tejido mágico, pociones) y aulladores",
-      "Dientelargo (carne).",
-      "Tela para Sastrería y Primeros auxilios.",
-      "41–47",
-      "Tanaris: rocs. Tierras del Interior: lechúcicos. Huevos gigantes,",
-      "plumas.",
-      "Los Huevos gigantes los piden la misión de Cocina de",
-      "artesano y las recetas nuevas de Forever.",
-      "48+",
-      "Misiones de nivel 48 o más.",
-      "Casi todas dan oro desde el 10 nov Blizzard : entrégalas al",
-      "momento.",
-      "Lleva",
-      "Desuello y Minería o Herboristería: cada grupo de bestias que matas con Consagración da cuero. Nunca compres ni vendas oro por dinero real: Blizzard lo",
-      "castiga."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Lo importante:"
+      },
+      {
+        "type": "line",
+        "text": "Consagración daña a todos los que la pisan, pero solo los primeros 4 reciben el daño extra grande (base de datos del"
+      },
+      {
+        "type": "line",
+        "text": "servidor). Por eso Retribución no hace grandes grupos como un mago. Junta 3-4 enemigos, ponte en el centro, Consagración, y Sentencia +"
+      },
+      {
+        "type": "line",
+        "text": "Golpe Sagrado al que tenga menos vida. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Lugares de farmeo de oro (precios de subasta EU, 9 nov) Comunidad (ConquestCapped). Nombres de objetos y criaturas en español ⚠:"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Dóndeyqué",
+          "Porquévale"
+        ],
+        "rows": [
+          [
+            "38–",
+            "TierrasAltasdeArathi:exiliadosdetrueno fuegoyagua , .",
+            "Losguerrerospaganbienlosamuletosparasumisióndel"
+          ],
+          [
+            "39",
+            "Amuletosyelementales(Aire Fuego Agua) , , .",
+            "hacha;loselementalessevendensiempre ."
+          ],
+          [
+            "37– 40",
+            "TierrasInhóspitas:elementalesderoca Tierraelemental . .",
+            "Materialdeprofesiones ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 4 de 8"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Dóndeyqué",
+          "Porquévale"
+        ],
+        "rows": [
+          [
+            "40–",
+            "Feralas:ogrosGordunni(tejidomágico pociones)yaulladores ,",
+            "TelaparaSastreríayPrimerosauxilios ."
+          ],
+          [
+            "44",
+            "Dientelargo(carne) .",
+            ""
+          ],
+          [
+            "41–47",
+            "Tanaris:rocs TierrasdelInterior:lechúcicos Huevosgigantes . . ,",
+            "LosHuevosgiganteslospidenlamisióndeCocinade"
+          ],
+          [
+            "",
+            "plumas .",
+            "artesanoylasrecetasnuevasdeForever ."
+          ],
+          [
+            "48+",
+            "Misionesdenivel48omás .",
+            "Casitodasdanorodesdeel10nov Blizzard :entrégalasal"
+          ],
+          [
+            "",
+            "",
+            "momento ."
+          ],
+          [
+            "",
+            "MineríaoHerboristería:cadagrupodebestiasquematasconConsagración",
+            "da cuero. Nunca compres ni vendas oro por dinero real: Blizzard lo"
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "7. Árbol de talentos del 10 al 60 (12 Sagrado / 8 Protección / 31 Reprensión)",
-    "items": [
-      "Orden validado contra el árbol del servidor (wowsims/forever, 12 nov): cada fila pide 5 puntos más, Venganza pide Sello de orden y Cólera desellada",
-      "pide Arrepentimiento y 30 puntos. Base: Mobalytics (12 nov) Comunidad .",
-      "Niveles",
-      "Icono",
-      "Talento",
-      "Efecto en Forever",
-      "10–14",
-      "Desvío 5/5",
-      "+1 % de parada por rango. Menos daño recibido peleando solo. (Alternativa: Oración para",
-      "ahorrar maná.)",
-      "15–17",
-      "Convicción 3/3",
-      "Más probabilidad de crítico con hechizos y ataques. Activa más seguido Venganza más",
-      "adelante.",
-      "18–19",
-      "Sentencia mejorada 2/2",
-      "−1 s de reutilización de",
-      "Sentencia por rango: más Sentencias por pelea.",
-      "20–21",
-      "Búsqueda de justicia 2/2",
-      "Más velocidad de movimiento, también en montura (no se acumula con otros efectos de",
-      "velocidad). Clave para la misión del arma de clase, que cruza los dos continentes.",
-      "22",
-      "Sello de orden 1/1",
-      "Tu sello principal para subir con arma lenta (ver sección 4). Su Sentencia hace el doble contra",
-      "enemigos aturdidos o incapacitados.",
-      "23–24",
-      "Sentencia santificada 2/3",
-      "Tu Sentencia te devuelve parte del maná del sello sentenciado.",
-      "25–27",
-      "Especialización en armas de",
-      "dos manos 3/3",
-      "+2 % de daño físico y Sagrado por rango con arma de dos manos, y menos amenaza.",
-      "28",
-      "Enjuiciador Sagrado 1/1",
-      "+20 % de daño de",
-      "Golpe Sagrado y renueva tus sentencias sobre el objetivo.",
-      "29",
-      "Sentencia santificada 3/3",
-      "Completa el talento: más maná devuelto.",
-      "30–32",
-      "Venganza 3/3",
-      "Tras un crítico, más daño físico y Sagrado durante 30 s (se acumula hasta 5 veces). Requiere",
-      "Sello de orden.",
-      "33",
-      "Arrepentimiento 1/1",
-      "Incapacita a un humanoide hasta 6 s (1 min). Respiro para curarte o Sentencia doble con Sello",
-      "de orden (macro en la sección 12).",
-      "34",
-      "Oración 1/5",
-      "Abre la fila 6 (25 puntos en Reprensión). Menos coste de maná de lo instantáneo.",
-      "35–39",
-      "Campeón de la Luz 5/5",
-      "Convierte parte de tu Intelecto en daño con hechizos y acelera",
-      "Martillo de cólera. Desde",
-      "aquí el Intelecto vale mucho más (ver sección 8). Valor exacto ⚠ (las fuentes no coinciden).",
-      "40",
-      "Cólera desellada 1/1",
-      "Talento final. Tus golpes guardan copias de tu sello activo (hasta 3); al golpear con otro sello,",
-      "cada copia guardada tiene su probabilidad de activarse. Ver sección 4.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 5 de 8",
-      "Niveles",
-      "Icono",
-      "Talento",
-      "Efecto en Forever",
-      "41–45",
-      "Fuerza divina 5/5 (Sagrado)",
-      "+2 % de Fuerza por rango.",
-      "46–47",
-      "Reverencia 2/2 (Sagrado)",
-      "Parte de tu regeneración de maná sigue mientras lanzas.",
-      "48–52",
-      "Sellos mejorados 5/5",
-      "(Sagrado)",
-      "Más daño de tus sellos y sentencias. (El cliente puede mostrar \"0 %\": error del texto.)",
-      "53–57",
-      "Intelecto divino 5/5",
-      "(Protección)",
-      "+2 % de Intelecto por rango; sube Campeón de la Luz.",
-      "58–60",
-      "Precisión 3/3 (Protección)",
-      "+1 % de probabilidad de golpe por rango. Cierra los 51 puntos: 12 Sagrado / 8 Protección / 31",
-      "Reprensión.",
-      "Variantes",
-      "Comunidad (Icy Veins)",
-      "Al principio puedes ir por",
-      "Oración en vez de",
-      "Desvío (más maná, menos defensa).",
-      "Sentencia mejorada y",
-      "Convicción antes que",
-      "Sentencia santificada si quieres más daño que maná.",
-      "Si juegas con mucho poder con hechizos y Sello de rectitud, el punto de Sello de orden puede ir a otro lado (pero Venganza lo pide)."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Orden validado contra el árbol del servidor (wowsims/forever, 12 nov): cada fila pide 5 puntos más, Venganza pide Sello de orden y Cólera desellada"
+      },
+      {
+        "type": "line",
+        "text": "pide Arrepentimiento y 30 puntos. Base: Mobalytics (12 nov) Comunidad ."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "EfectoenForever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "",
+            "Desvío5/5",
+            "+1%deparadaporrango Menosdañorecibidopeleandosolo (Alternativa:Oraciónpara . ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "ahorrarmaná) ."
+          ],
+          [
+            "15–17",
+            "",
+            "Convicción3/3",
+            "Másprobabilidaddecríticoconhechizosyataques ActivamásseguidoVenganzamás . adelante ."
+          ],
+          [
+            "18–19",
+            "",
+            "Sentenciamejorada2/2",
+            "−1 s de reutilización de Sentencia por rango: más Sentencias por pelea ."
+          ],
+          [
+            "20–21",
+            "",
+            "Búsquedadejusticia2/2",
+            "Másvelocidaddemovimiento tambiénenmontura(noseacumulaconotrosefectosde ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "velocidad) Claveparalamisióndelarmadeclase quecruzalosdoscontinentes . , ."
+          ],
+          [
+            "22",
+            "",
+            "Sellodeorden1/1",
+            "Tuselloprincipalparasubirconarmalenta(versección4) SuSentenciahaceeldoblecontra ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "enemigosaturdidosoincapacitados ."
+          ],
+          [
+            "23–24",
+            "",
+            "Sentenciasantificada2/3",
+            "TuSentenciatedevuelvepartedelmanádelsellosentenciado ."
+          ],
+          [
+            "25–27",
+            "",
+            "Especializaciónenarmasde dosmanos3/3",
+            "+2%dedañofísicoySagradoporrangoconarmadedosmanos ymenosamenaza , ."
+          ],
+          [
+            "28",
+            "",
+            "EnjuiciadorSagrado1/1",
+            "+20%dedañode GolpeSagradoyrenuevatussentenciassobreelobjetivo ."
+          ],
+          [
+            "29",
+            "",
+            "Sentenciasantificada3/3",
+            "Completaeltalento:másmanádevuelto ."
+          ],
+          [
+            "30–32",
+            "",
+            "Venganza3/3",
+            "Trasuncrítico másdañofísicoySagradodurante30s(seacumulahasta5veces) Requiere , ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "Sellodeorden ."
+          ],
+          [
+            "33",
+            "",
+            "Arrepentimiento1/1",
+            "Incapacitaaunhumanoidehasta6s(1min) RespiroparacurarteoSentenciadobleconSello ."
+          ],
+          [
+            "",
+            "",
+            "",
+            "deorden(macroenlasección12) ."
+          ],
+          [
+            "34",
+            "",
+            "Oración1/5",
+            "Abrelafila6(25puntosenReprensión) Menoscostedemanádeloinstantáneo . ."
+          ],
+          [
+            "35–39",
+            "",
+            "CampeóndelaLuz5/5",
+            "ConviertepartedetuIntelectoendañoconhechizosyacelera Martillodecólera Desde . aquíelIntelectovalemuchomás(versección8) Valorexacto⚠(lasfuentesnocoinciden) . ."
+          ],
+          [
+            "40",
+            "",
+            "Cóleradesellada1/1",
+            "Talentofinal Tusgolpesguardancopiasdetuselloactivo(hasta3);algolpearconotrosello . ,"
+          ],
+          [
+            "",
+            "",
+            "",
+            "cadacopiaguardadatienesuprobabilidaddeactivarse Versección4 . ."
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 5 de 8"
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles Icono Talento EfectoenForever"
+        ],
+        "rows": [
+          [
+            "41–45 Fuerza divina 5/5 (Sagrado) +2 % de Fuerza por rango ."
+          ],
+          [
+            "46–47 Reverencia 2/2 (Sagrado) Parte de tu regeneración de maná sigue mientras lanzas ."
+          ],
+          [
+            "48–52 Sellos mejorados 5/5 Más daño de tus sellos y sentencias (El cliente puede mostrar \"0 %\": error del texto .) . (Sagrado)"
+          ],
+          [
+            "53–57 Intelecto divino 5/5 +2 % de Intelecto por rango; sube Campeón de la Luz . (Protección)"
+          ],
+          [
+            "58–60 Precisión 3/3 (Protección) +1 % de probabilidad de golpe por rango Cierra los 51 puntos: 12 Sagrado / 8 Protección / 31 . Reprensión ."
+          ],
+          [
+            "Variantes Comunidad (IcyVeins) Alprincipiopuedesirpor Oraciónenvezde Desvío(másmaná menosdefensa) , . Sentenciamejoraday Convicciónantesque Sentenciasantificadasiquieresmásdañoquemaná . SijuegasconmuchopoderconhechizosySelloderectitud elpuntodeSellodeordenpuedeiraotrolado(peroVenganzalopide) , ."
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "8. Estadísticas, equipo y armas",
-    "items": [
-      "Daño del arma: lo más importante. Arma de dos manos lenta (3.3+) para Sello de orden. Un arma más rápida solo vale si su DPS es mucho mayor",
-      "(+15 %). Comunidad (Mobalytics)",
-      "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 (con",
-      "Campeón de la Luz): más daño con hechizos y más maná.",
-      "Fuerza y poder con hechizos: buenos los dos; el poder con hechizos sube Consagración, sellos y Sentencia. A veces vale llevar cuero o tela con",
-      "poder con hechizos.",
-      "Golpe y crítico: muy fuertes pero raros hasta el 60. Desde el 11 nov, el golpe a distancia también importa para Sentencia.",
-      "Armas clave",
-      "Comunidad (Icy Veins) ⚠ nombres: Hacha de Orgrimmar (Sima Ígnea, misión desde el 9), Forsaken Greataxe (Ruinas de",
-      "Lordaeron), Hammerbone (Cuevas de los Lamentos), Wolfsbane (arma de clase, desde el 20) y el Manual Crowd Pummeler (Gnomeregan), que",
-      "puede durarte hasta el 60 con Sello de rectitud.",
-      "Herrería: Crusader's Silvered Chain Helm ⚠ al 20 (ligado al recoger, tienes que fabricarlo tú)."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Daño del arma: lo más importante. Arma de dos manos lenta (3.3+) para Sello de orden. Un arma más rápida solo vale si su DPS es mucho mayor"
+      },
+      {
+        "type": "line",
+        "text": "(+15 %). Comunidad (Mobalytics)"
+      },
+      {
+        "type": "line",
+        "text": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 (con"
+      },
+      {
+        "type": "line",
+        "text": "Campeón de la Luz): más daño con hechizos y más maná."
+      },
+      {
+        "type": "line",
+        "text": "Fuerza y poder con hechizos: buenos los dos; el poder con hechizos sube Consagración, sellos y Sentencia. A veces vale llevar cuero o tela con"
+      },
+      {
+        "type": "line",
+        "text": "poder con hechizos."
+      },
+      {
+        "type": "line",
+        "text": "Golpe y crítico: muy fuertes pero raros hasta el 60. Desde el 11 nov, el golpe a distancia también importa para Sentencia."
+      },
+      {
+        "type": "line",
+        "text": "Armas clave"
+      },
+      {
+        "type": "line",
+        "text": "Comunidad (Icy Veins) ⚠ nombres: Hacha de Orgrimmar (Sima Ígnea, misión desde el 9), Forsaken Greataxe (Ruinas de"
+      },
+      {
+        "type": "line",
+        "text": "Lordaeron), Hammerbone (Cuevas de los Lamentos), Wolfsbane (arma de clase, desde el 20) y el Manual Crowd Pummeler (Gnomeregan), que"
+      },
+      {
+        "type": "line",
+        "text": "puede durarte hasta el 60 con Sello de rectitud."
+      },
+      {
+        "type": "line",
+        "text": "Herrería: Crusader's Silvered Chain Helm ⚠ al 20 (ligado al recoger, tienes que fabricarlo tú)."
+      }
     ]
   },
   {
     "title": "9. Ahorro de oro: qué entrenar y qué no",
-    "items": [
-      "Icono",
-      "Habilidad",
-      "¿Comprar cada rango?",
-      "Sello de rectitud, Golpe Sagrado, Consagración, Exorcismo, Martillo de cólera,",
-      "Bendición del poderío / de los Reyes",
-      "Sí, siempre. Es tu daño. (Sello de",
-      "orden se mejora con los rangos del",
-      "talento ⚠.)",
-      "Luz Sagrada, Destello de Luz, Aura de devoción, Aura de castigo",
-      "Rangos pares: te curas entre",
-      "peleas.",
-      "Martillo de justicia, Protección divina, Escudo divino, Imposición de manos,",
-      "Sello del Cruzado",
-      "Rango 1 basta (Imposición: subir",
-      "desde el 50).",
-      "Sello de justicia, Sello de luz, Sello de sabiduría, Sello de furia y Furia justa (si",
-      "no tanqueas), Cólera sagrada, Ahuyentar a no-muerto 2+, Intervención divina,",
-      "Bendición de Sacrificio, auras de resistencia 2+",
-      "No. Ahorras ese oro para tu arma y",
-      "tus placas. Propuesta"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Habilidad",
+          "¿Comprarcadarango?"
+        ],
+        "rows": [
+          [
+            "Selloderectitud GolpeSagrado Consagración Exorcismo Martillodecólera , , , , ,",
+            "Sí siempre Es tu daño (Sello de , . ."
+          ],
+          [
+            "Bendicióndelpoderío/delosReyes",
+            "ordensemejoraconlosrangosdel"
+          ],
+          [
+            "",
+            "talento⚠) ."
+          ],
+          [
+            "LuzSagrada DestellodeLuz Auradedevoción Auradecastigo , , ,",
+            "Rangospares:tecurasentre"
+          ],
+          [
+            "",
+            "peleas ."
+          ],
+          [
+            "Martillodejusticia Proteccióndivina Escudodivino Imposicióndemanos , , , ,",
+            "Rango1basta(Imposición:subir"
+          ],
+          [
+            "SellodelCruzado",
+            "desdeel50) ."
+          ],
+          [
+            "Sellodejusticia Sellodeluz Sellodesabiduría SellodefuriayFuriajusta(si , , ,",
+            "No . Ahorras ese oro para tu arma y"
+          ],
+          [
+            "no tanqueas) Cólera sagrada Ahuyentar a no-muerto 2+ Intervención divina , , , ,",
+            "tusplacas Propuesta ."
+          ],
+          [
+            "BendicióndeSacrificio aurasderesistencia2+ ,",
+            ""
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "10. Profesiones",
-    "items": [
-      "Minería + Herrería: tus armas, malla y luego placas. Comunidad",
-      "Herboristería + Alquimia: pociones para subir y buen oro.",
-      "Ingeniería: granadas para JcJ (tu punto débil es no tener frenados) y cargar el Manual Crowd Pummeler ⚠.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 6 de 8",
-      "Desuello: con Consagración matas varias bestias a la vez.",
-      "Cocina (comer da +5 % de experiencia según la comunidad ⚠) y Primeros auxilios (vendas sin gastar maná). Cada zona de inicio tiene una",
-      "misión nueva que da \"Mining for Dummies\" ⚠ para aprender Minería sin ir a la capital. Comunidad (Mobalytics)",
-      "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de",
-      "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en",
-      "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)",
-      "Comunidad",
-      "⚠."
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Minería + Herrería: tus armas, malla y luego placas. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Herboristería + Alquimia: pociones para subir y buen oro."
+      },
+      {
+        "type": "line",
+        "text": "Ingeniería: granadas para JcJ (tu punto débil es no tener frenados) y cargar el Manual Crowd Pummeler ⚠."
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 6 de 8"
+      },
+      {
+        "type": "line",
+        "text": "Desuello: con Consagración matas varias bestias a la vez."
+      },
+      {
+        "type": "line",
+        "text": "Cocina (comer da +5 % de experiencia según la comunidad ⚠) y Primeros auxilios (vendas sin gastar maná). Cada zona de inicio tiene una"
+      },
+      {
+        "type": "line",
+        "text": "misión nueva que da \"Mining for Dummies\" ⚠ para aprender Minería sin ir a la capital. Comunidad (Mobalytics)"
+      },
+      {
+        "type": "line",
+        "text": "Talentos de Legado recomendados Comunidad : \"Thrill of Adventure\" ⚠ (nombre en inglés): al 5/5, cada muerte de un enemigo no trivial fuera de"
+      },
+      {
+        "type": "line",
+        "text": "mazmorras, bandas y campos de batalla te devuelve un 5 % de vida y maná en 10 s. \"Talented\" ⚠ da 5 puntos de talento extra pronto (en"
+      },
+      {
+        "type": "line",
+        "text": "personajes secundarios). Cada profesión de fabricación da puntos de Legado al subirla (por ejemplo, Herrería a 150 y Alquimia a 225)"
+      },
+      {
+        "type": "line",
+        "text": "⚠."
+      },
+      {
+        "type": "line",
+        "text": "Comunidad"
+      }
     ]
   },
   {
     "title": "11. Ruta de zonas (Horda)",
-    "items": [
-      "Niveles",
-      "Zonas de misiones (Horda)",
-      "1–10",
-      "Claros de Tirisfal y Fortaleza Bandarion",
-      "10–20",
-      "Los Baldíos, Bosque de Argénteos",
-      "20–30",
-      "Sierra Espolón, Vallefresno, Laderas de Trabalomas",
-      "30–40",
-      "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina",
-      "35–45",
-      "Riverglades (zona nueva de Forever) ⚠",
-      "40–50",
-      "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas",
-      "50–60",
-      "Cráter de Un'Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonasdemisiones(Horda)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "ClarosdeTirisfalyFortalezaBandarion"
+          ],
+          [
+            "10–20",
+            "LosBaldíos BosquedeArgénteos ,"
+          ],
+          [
+            "20–30",
+            "SierraEspolón Vallefresno LaderasdeTrabalomas , ,"
+          ],
+          [
+            "30–40",
+            "LasMilAgujas Desolace TierrasAltasdeArathi VegadeTuercespina , , ,"
+          ],
+          [
+            "35–45",
+            "Riverglades(zonanuevadeForever)⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris Feralas TierrasdelInterior TierrasInhóspitas , , ,"
+          ],
+          [
+            "50–60",
+            "CráterdeUn'Goro Frondavil LasEstepasArdientes CunadelInvierno TierrasdelaPestedelOesteydelEste , , , ,"
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "12. Macros",
-    "items": [
-      "Escribe los nombres tal como aparecen en TU cliente. Propuesta",
-      "Macro 1 — Arrepentimiento + Sentencia (doble daño con Sello de orden)",
-      "#showtooltip",
-      "/cast Arrepentimiento",
-      "/cast Sentencia",
-      "Funciona porque Sentencia no usa el tiempo global y no despierta al enemigo. Comunidad (Icy Veins)",
-      "Macro 2 — Golpe Sagrado con ataque automático",
-      "#showtooltip Golpe Sagrado",
-      "/startattack",
-      "/cast Golpe Sagrado",
-      "Macro 3 — Aturdir + Sentencia",
-      "#showtooltip Martillo de justicia",
-      "/cast Martillo de justicia",
-      "/cast Sentencia",
-      "Macro 4 — Bendición de Protección a ti (pánico)",
-      "#showtooltip Bendición de Protección",
-      "/cast [@player] Bendición de Protección"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Escribe los nombres tal como aparecen en TU cliente. Propuesta"
+      },
+      {
+        "type": "line",
+        "text": "Macro 1 — Arrepentimiento + Sentencia (doble daño con Sello de orden)"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip"
+      },
+      {
+        "type": "line",
+        "text": "/cast Arrepentimiento"
+      },
+      {
+        "type": "line",
+        "text": "/cast Sentencia"
+      },
+      {
+        "type": "line",
+        "text": "Funciona porque Sentencia no usa el tiempo global y no despierta al enemigo. Comunidad (Icy Veins)"
+      },
+      {
+        "type": "line",
+        "text": "Macro 2 — Golpe Sagrado con ataque automático"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip Golpe Sagrado"
+      },
+      {
+        "type": "line",
+        "text": "/startattack"
+      },
+      {
+        "type": "line",
+        "text": "/cast Golpe Sagrado"
+      },
+      {
+        "type": "line",
+        "text": "Macro 3 — Aturdir + Sentencia"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip Martillo de justicia"
+      },
+      {
+        "type": "line",
+        "text": "/cast Martillo de justicia"
+      },
+      {
+        "type": "line",
+        "text": "/cast Sentencia"
+      },
+      {
+        "type": "line",
+        "text": "Macro 4 — Bendición de Protección a ti (pánico)"
+      },
+      {
+        "type": "line",
+        "text": "#showtooltip Bendición de Protección"
+      },
+      {
+        "type": "line",
+        "text": "/cast [@player] Bendición de Protección"
+      }
     ]
   },
   {
     "title": "13. Por qué el Paladín No-Muerto Retribución",
-    "items": [
-      "Es la combinación de raza y clase más jugada de Forever: entre el 5.5 % y el 6.1 % de todos los personajes según dos censos públicos del 12",
-      "nov. Comunidad (ConquestCapped, AOTC.gg)",
-      "Retribución es la especialización con más guías de subida (Wowhead, Icy Veins, Mobalytics) y la más recomendada para subir solo. El censo no",
-      "mide especialización ⚠.",
-      "Canibalizar te ahorra comida y bebida en cada pelea, y",
-      "Voluntad de los Renegados te salva de los miedos.",
-      "Primera vez que la Horda tiene paladines: historia propia en la Fortaleza Bandarion y montura de clase única. Comunidad",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 7 de 8"
+    "blocks": [
+      {
+        "type": "line",
+        "text": "Es la combinación de raza y clase más jugada de Forever: entre el 5.5 % y el 6.1 % de todos los personajes según dos censos públicos del 12"
+      },
+      {
+        "type": "line",
+        "text": "nov. Comunidad (ConquestCapped, AOTC.gg)"
+      },
+      {
+        "type": "line",
+        "text": "Retribución es la especialización con más guías de subida (Wowhead, Icy Veins, Mobalytics) y la más recomendada para subir solo. El censo no"
+      },
+      {
+        "type": "line",
+        "text": "mide especialización ⚠."
+      },
+      {
+        "type": "line",
+        "text": "Canibalizar te ahorra comida y bebida en cada pelea, y"
+      },
+      {
+        "type": "line",
+        "text": "Voluntad de los Renegados te salva de los miedos."
+      },
+      {
+        "type": "line",
+        "text": "Primera vez que la Horda tiene paladines: historia propia en la Fortaleza Bandarion y montura de clase única. Comunidad"
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 7 de 8"
+      }
     ]
   },
   {
     "title": "14. Addons recomendados (CurseForge, perfil Classic)",
-    "items": [
-      "Addon",
-      "Para qué sirve",
-      "WeakAuras",
-      "Tiempo de tu sello, Venganza, copias de Cólera desellada y reutilización de",
-      "Sentencia.",
-      "OmniCC",
-      "Cuentas atrás de Sentencia, Golpe Sagrado, Arrepentimiento y Martillo de",
-      "justicia.",
-      "Questie · Leatrix Plus · GatherMate2 · Auctionator · Baganator ·",
-      "Postal",
-      "Misiones; botín rápido; vetas y hierbas; precios; inventario; correo."
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Paraquésirve"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Tiempodetusello Venganza copiasdeCóleradeselladayreutilizaciónde , ,"
+          ],
+          [
+            "",
+            "Sentencia ."
+          ],
+          [
+            "OmniCC",
+            "CuentasatrásdeSentencia GolpeSagrado ArrepentimientoyMartillode , ,"
+          ],
+          [
+            "",
+            "justicia ."
+          ],
+          [
+            "Questie·LeatrixPlus·GatherMate2·Auctionator·Baganator·",
+            "Misiones;botínrápido;vetasyhierbas;precios;inventario;correo ."
+          ],
+          [
+            "Postal",
+            ""
+          ]
+        ]
+      }
     ]
   },
   {
     "title": "15. Nombres en tu cliente",
-    "items": [
-      "En esta guía",
-      "Puedes verlo como",
-      "En inglés",
-      "Sentencia",
-      "Juicio",
-      "Judgement",
-      "Sello de orden",
-      "Sello de mando",
-      "Seal of Command",
-      "Sello de rectitud",
-      "Sello de rectitud",
-      "Seal of Righteousness",
-      "Golpe Sagrado",
-      "Golpe sagrado",
-      "Holy Strike",
-      "Enjuiciador Sagrado",
-      "—",
-      "Sacred Arbiter",
-      "Cólera desellada",
-      "Ira sin sello",
-      "Unsealed Wrath",
-      "Campeón de la Luz",
-      "—",
-      "Champion of the Light",
-      "Oración",
-      "Bendición (talento)",
-      "Benediction",
-      "Desvío",
-      "Desviación",
-      "Deflection",
-      "Búsqueda de justicia",
-      "—",
-      "Pursuit of Justice",
-      "Sentencia santificada",
-      "Juicio santificado",
-      "Sanctified Judgement",
-      "Aura de castigo",
-      "Aura de retribución",
-      "Retribution Aura",
-      "Reprensión (árbol)",
-      "Retribución",
-      "Retribution",
-      "Canibalizar · Voluntad de los Renegados · Toque de la tumba",
-      "Canibalismo",
-      "Cannibalize · Will of the Forsaken · Touch of the Grave",
-      "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base",
-      "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la",
-      "comunidad (Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern). Revisión: 15 nov 2026.",
-      "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 8 de 8"
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Enestaguía",
+          "Puedesverlocomo",
+          "Eninglés"
+        ],
+        "rows": [
+          [
+            "Sentencia",
+            "Juicio",
+            "Judgement"
+          ],
+          [
+            "Sellodeorden",
+            "Sellodemando",
+            "SealofCommand"
+          ],
+          [
+            "Selloderectitud",
+            "Selloderectitud",
+            "SealofRighteousness"
+          ],
+          [
+            "GolpeSagrado",
+            "Golpesagrado",
+            "HolyStrike"
+          ],
+          [
+            "EnjuiciadorSagrado",
+            "—",
+            "SacredArbiter"
+          ],
+          [
+            "Cóleradesellada",
+            "Irasinsello",
+            "UnsealedWrath"
+          ],
+          [
+            "CampeóndelaLuz",
+            "—",
+            "ChampionoftheLight"
+          ],
+          [
+            "Oración",
+            "Bendición(talento)",
+            "Benediction"
+          ],
+          [
+            "Desvío",
+            "Desviación",
+            "Deflection"
+          ],
+          [
+            "Búsquedadejusticia",
+            "—",
+            "PursuitofJustice"
+          ],
+          [
+            "Sentenciasantificada",
+            "Juiciosantificado",
+            "SanctifiedJudgement"
+          ],
+          [
+            "Auradecastigo",
+            "Auraderetribución",
+            "RetributionAura"
+          ],
+          [
+            "Reprensión(árbol)",
+            "Retribución",
+            "Retribution"
+          ],
+          [
+            "Canibalizar·VoluntaddelosRenegados·Toquedelatumba",
+            "Canibalismo",
+            "Cannibalize·WilloftheForsaken·TouchoftheGrave"
+          ]
+        ]
+      },
+      {
+        "type": "line",
+        "text": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales \"WoW: Forever Hotfixes\" de Blizzard (5 al 14 nov 2026), base"
+      },
+      {
+        "type": "line",
+        "text": "de datos de WoW Forever en Wowhead (nombres, iconos, descripciones y niveles de cada rango), árbol de talentos y datos del simulador wowsims/forever, y guías de la"
+      },
+      {
+        "type": "line",
+        "text": "comunidad (Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern). Revisión: 15 nov 2026."
+      },
+      {
+        "type": "line",
+        "text": "Guía No-Muerto Paladín Retribución — WoW: Forever · parche 1.60.1 + hotfixes hasta el 14 nov · rev. 15 nov 2026 — Página 8 de 8"
+      }
     ]
   }
 ]
