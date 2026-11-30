@@ -71,6 +71,7 @@ const state = {
   activeTab: 'completa',
   activeGuide: null,
   calcClass: 'Mago',
+  archiveExpanded: false,
   tocObserver: null
 };
 
@@ -83,6 +84,8 @@ const el = {
   featuredSection: document.getElementById('featuredSection'),
   videoGrid: document.getElementById('videoGrid'),
   archiveGrid: document.getElementById('archiveGrid'),
+  archiveToggleWrap: document.getElementById('archiveToggleWrap'),
+  archiveToggleBtn: document.getElementById('archiveToggleBtn'),
   classFilters: document.getElementById('classFilters'),
   factionFilters: document.getElementById('factionFilters'),
   searchInput: document.getElementById('searchInput'),
@@ -314,6 +317,14 @@ function bindEvents() {
   el.searchInput.addEventListener('input', e => {
     state.search = e.target.value.trim().toLowerCase();
     renderCatalog();
+  });
+
+  el.archiveToggleBtn?.addEventListener('click', () => {
+    state.archiveExpanded = !state.archiveExpanded;
+    renderCatalog();
+    if (!state.archiveExpanded) {
+      document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   });
 
   el.brandBtn.addEventListener('click', () => closeToHome());
@@ -762,7 +773,21 @@ function renderCatalog() {
     });
   });
 
-  el.archiveGrid.innerHTML = filtered.map(g => {
+  const isFiltered = state.faction !== 'all' || state.clase !== 'all' || Boolean(state.search);
+  const PREVIEW_LIMIT = 6;
+  const canCollapse = !isFiltered && filtered.length > PREVIEW_LIMIT;
+  const visibleArchive = (canCollapse && !state.archiveExpanded) ? filtered.slice(0, PREVIEW_LIMIT) : filtered;
+
+  if (el.archiveToggleWrap && el.archiveToggleBtn) {
+    el.archiveToggleWrap.classList.toggle('hidden', !canCollapse);
+    if (canCollapse) {
+      el.archiveToggleBtn.textContent = state.archiveExpanded
+        ? 'Mostrar menos guías ↑'
+        : `Ver todas las ${filtered.length} guías de clase (${filtered.length - PREVIEW_LIMIT} más) ↓`;
+    }
+  }
+
+  el.archiveGrid.innerHTML = visibleArchive.map(g => {
     const color = CLASS_COLORS[g.clase] || '#e6b84c';
     const hasCalc = Boolean(TREE_REGISTRY[g.clase]);
     return `
