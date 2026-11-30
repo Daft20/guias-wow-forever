@@ -12,7 +12,7 @@ import { enrichSpells } from './data/spell-icons.js';
 const PRESETS_BY_CLASS = {
   Mago: {
     presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES },
-    labels: { 'mago-aoe': 'Escarcha AoE (10/0/41)', 'mago-misiones': 'Escarcha Misiones (9/0/42)' },
+    labels: { 'mago-aoe': 'Escarcha AoE (16/0/35)', 'mago-misiones': 'Escarcha Misiones (9/0/42)' },
     defaultPreset: 'mago-aoe'
   },
   Guerrero: {

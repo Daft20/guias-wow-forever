@@ -1353,102 +1353,121 @@
         "type": "table",
         "headers": [
           "Niveles",
+          "Icono",
           "Talento",
           "Efecto en Forever"
         ],
         "rows": [
           [
             "10–14",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\">",
             "Aspectos mortales 5/5 (Dominio de Bestias)",
             "Procs de +30 % de velocidad con Aspecto del halcón (2 % de probabilidad por rango)."
           ],
           [
             "15–16",
+            "<img class=\"cell-ic\" src=\"assets/talentos/inv_weapon_crossbow_10.jpg\" alt=\"\" loading=\"lazy\">",
             "Fuego enfocado 2/2",
             "Más daño para ti y tu mascota mientras la mascota está activa (+1 % por rango)."
           ],
           [
             "17–19",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_reincarnation.jpg\" alt=\"\" loading=\"lazy\">",
             "Adiestramiento de resistencia / Revivir mascota mejorado (3 pts)",
             "Más salud y armadura para la mascota; abre la fila 3. Más útil desde el 10 nov."
           ],
           [
             "20",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\">",
             "Presteza bestial 1/1",
             "Tu mascota corre más y llega primero al enemigo."
           ],
           [
             "21–22",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_mount_jungletiger.jpg\" alt=\"\" loading=\"lazy\">",
             "Encontrar camino 2/2",
             "Más velocidad con Aspecto del guepardo (+36 % en total)."
           ],
           [
             "23–24",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\">",
             "Furia desatada 2/5",
             "Primeros puntos de daño para mascota y halcones."
           ],
           [
             "~25",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_hunter_animalhandler.jpg\" alt=\"\" loading=\"lazy\">",
             "Invocar halcón 1/1 ⚠",
             "Ver sección 1 (halcón +80 % desde el 10 nov)."
           ],
           [
             "26–28",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\">",
             "Completar Furia desatada 5/5",
             "+20 % de daño para tu mascota y los halcones."
           ],
           [
             "29",
+            "<img class=\"cell-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\">",
             "Ferocidad 1/5",
             "Abre la fila 5."
           ],
           [
             "30–31",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_abolishmagic.png\" alt=\"\" loading=\"lazy\">",
             "Disciplina de las bestias 2/2",
             "Más Enfoque para la mascota; parte de tu regeneración de maná sigue activa al lanzar."
           ],
           [
             "32–35",
+            "<img class=\"cell-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\">",
             "Completar Ferocidad 5/5",
             "Más probabilidad de crítico para la mascota."
           ],
           [
             "36–38",
+            "<img class=\"cell-ic\" src=\"assets/talentos/inv_misc_monsterclaw_03.jpg\" alt=\"\" loading=\"lazy\">",
             "Frenesí 3/5",
             "Cada crítico de la mascota le da velocidad de ataque 8 s."
           ],
           [
             "39",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_devour.jpg\" alt=\"\" loading=\"lazy\">",
             "Intimidación 1/1",
             "Aturdimiento de 3 s con crítico asegurado."
           ],
           [
             "40",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_druid_ferociousbite.jpg\" alt=\"\" loading=\"lazy\">",
             "Cólera de las bestias 1/1",
             "Furia de la mascota 18 s (+50 % de daño)."
           ],
           [
             "41–45",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\">",
             "Ataques letales 5/5 (Puntería)",
             "+5 % de crítico a todos tus ataques."
           ],
           [
             "46–50",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_hunter_zenarchery.jpg\" alt=\"\" loading=\"lazy\">",
             "Puntería cuidadosa 5/5",
             "Tu Poder de Ataque sube con el Intelecto (hasta 100 % con 5/5)."
           ],
           [
             "51–52",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_hunter_rapidkilling.jpg\" alt=\"\" loading=\"lazy\">",
             "Matanza rápida 2/2",
             "Reduce el enfriamiento de Fuego rápido y potencia tu siguiente disparo tras una muerte."
           ],
           [
             "53–55",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_hunter_quickshot.jpg\" alt=\"\" loading=\"lazy\">",
             "Picaduras mejoradas 3/3",
             "+20 % de daño de Picadura de serpiente."
           ]
         ],
-        "hasIconCol": false
+        "hasIconCol": true
       },
       {
         "type": "line",

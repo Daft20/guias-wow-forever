@@ -18,8 +18,8 @@
       },
       {
         "type": "line",
-        "plain": "qué hacer desde nivel 1/3, orden exacto de talentos (sin Arcano temprano), rotación en Forever y",
-        "rich": "qué hacer desde nivel 1/3, orden exacto de talentos (sin Arcano temprano), rotación en Forever y",
+        "plain": "qué hacer desde nivel 1/3, orden exacto de talentos (ruta Arcano 10–25 + respec a Escarcha, o Escarcha directo), rotación en Forever y",
+        "rich": "qué hacer desde nivel 1/3, orden exacto de talentos (ruta Arcano 10–25 + respec a Escarcha, o Escarcha directo), rotación en Forever y",
         "bold": false,
         "sz": 10.5
       },
@@ -128,8 +128,8 @@
       },
       {
         "type": "line",
-        "plain": "Empiezas a poner puntos en Escarcha (nada de Arcano todavía). Haz misiones rápidas de bestias en",
-        "rich": "Empiezas a poner puntos en Escarcha (nada de Arcano todavía). Haz misiones rápidas de bestias en",
+        "plain": "Opción A (más rápida hasta el 25): sube en Arcano del 10 al 25 (Concentración Arcana + Meditación) y al 25 haces respec a Escarcha. Opción B (sin gastar oro): empiezas directo en Escarcha desde el 10.",
+        "rich": "Opción A (más rápida hasta el 25): sube en Arcano del 10 al 25 (Concentración Arcana + Meditación) y al 25 haces respec a Escarcha. Opción B (sin gastar oro): empiezas directo en Escarcha desde el 10.",
         "bold": true,
         "sz": 10.5
       },
@@ -156,8 +156,8 @@
       },
       {
         "type": "line",
-        "plain": "Nivel 20–25 (Despegue AoE real): desbloqueas Ventisca, Traslación, Evocación y Teletransporte:",
-        "rich": "Nivel 20–25 (Despegue AoE real): desbloqueas Ventisca, Traslación, Evocación y Teletransporte:",
+        "plain": "Nivel 20–25 (Despegue AoE real y respec al 25): desbloqueas Ventisca, Traslación y Evocación; al 25 reinicias talentos si venías de Arcano para entrar con Ventisca mejorada 3/3 y haces pulls de 6–8 enemigos en Trabalomas.",
+        "rich": "Nivel 20–25 (Despegue AoE real y respec al 25): desbloqueas Ventisca, Traslación y Evocación; al 25 reinicias talentos si venías de Arcano para entrar con Ventisca mejorada 3/3 y haces pulls de 6–8 enemigos en Trabalomas.",
         "bold": true,
         "sz": 10.5
       },
@@ -820,407 +820,169 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Respuesta directa: empieza en ESCARCHA al nivel 10, NO en Arcano.",
-        "rich": "Respuesta directa: empieza en ESCARCHA al nivel 10, NO en Arcano.",
+        "plain": "Dos formas de subir del 10 al 25 (tú eliges según tu oro):",
+        "rich": "Dos formas de subir del 10 al 25 (tú eliges según tu oro):",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Meter puntos en Arcano del 10 al 19 retrasa Nova de Escarcha mejorada, Escarcha permanente y",
-        "rich": "Meter puntos en Arcano del 10 al 19 retrasa Nova de Escarcha mejorada, Escarcha permanente y",
+        "plain": "• Ruta A — Arcano 10–25 → Respec a Escarcha al nivel 25 (recomendada para farmear más rápido): del 10 al 24 aún no tienes Cono de frío (26) ni todo el kit AoE, y muchas veces haces misiones o pulls cortos con Deflagración Arcana (14). Poner tus primeros 16 puntos en Arcano (10–11 Especialización en varitas 2/2, 12–14 Canalización mejorada 3/5, 15–19 Concentración Arcana 5/5 para Conjuro libre, 20–21 Sutileza Arcana 2/2, 22–24 Impacto Arcano 3/3 y 25 Meditación Arcana 1/3) te da mucho mejor maná y ritmo. Al llegar al nivel 25 vas al instructor, reinicias talentos (~1 oro) y metes los 16 puntos directo en Escarcha.",
+        "rich": "• <b>Ruta A — Arcano 10–25 → Respec a Escarcha al nivel 25 (recomendada para farmear más rápido):</b> del 10 al 24 aún no tienes Cono de frío (26) ni todo el kit AoE, y alternas misiones con pulls cortos de Deflagración Arcana (14). Poner los primeros 16 puntos en Arcano (Especialización en varitas 2/2 → Canalización mejorada 3/5 → <b>Concentración Arcana 5/5</b> → Sutileza 2/2 → Impacto Arcano 3/3 → Meditación Arcana 1/3) te da muchísimo más maná y velocidad. Al llegar al <b>nivel 25</b> reinicias talentos (~1 oro) y pasas tus 16 puntos directo a Escarcha (con Ventisca mejorada 3/3 ya lista). <span class=\"badge-src c\">Comunidad</span>",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Ventisca mejorada justo cuando llegas al nivel 20. En Forever las varitas ya no justifican gastar puntos",
-        "rich": "Ventisca mejorada justo cuando llegas al nivel 20. En Forever las varitas ya no justifican gastar puntos",
+        "plain": "• Ruta B — Escarcha directo desde el nivel 10 (económica, 0 oro de respec): ideal si quieres ahorrar el oro de la montura del 40 y empezar a practicar Descarga y Nova mejorada desde el principio.",
+        "rich": "• <b>Ruta B — Escarcha directo desde el nivel 10 (económica, 0 oro de respec):</b> si no quieres gastar oro reiniciando al 25, sigue esta tabla desde el nivel 10 directamente. <span class=\"badge-src n\">Propuesta</span>",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "en Especialización en varitas. Primero aseguramos todo el kit de control y supervivencia de Escarcha",
-        "rich": "en Especialización en varitas. Primero aseguramos todo el kit de control y supervivencia de Escarcha",
+        "plain": "¿Por qué incluimos Dedos de Escarcha (Dedos de Hielo) 2/2 en Forever? En WoW Forever 1.60.1, Dedos de Escarcha está en la fila 5 de Escarcha (requiere Lanza de hielo 1/1). Cada vez que ralentizas con Ventisca mejorada o Cono de frío puede saltar y hacer que tus 2 siguientes hechizos (Cono de frío o Lanza de hielo) cuenten el objetivo como congelado (+50 % crítico de Trizar y +300 % daño de Lanza de hielo), incluso después de que Ventisca rompa la Nova.",
+        "rich": "<b>¿Por qué es clave Dedos de Escarcha (Dedos de Hielo) 2/2 en Forever?</b> En WoW Forever 1.60.1 está en la fila 5 de Escarcha (requiere Lanza de hielo 1/1). Con tus ralentizaciones de Ventisca mejorada y Cono de frío salta todo el tiempo y hace que tus <b>2 siguientes hechizos</b> traten al enemigo como congelado (+50 % de crítico con Trizar y +300 % de daño en Lanza de hielo), compensando que Ventisca rompa la Nova. <span class=\"badge-src b\">Forever 1.60.1</span>",
         "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "(10–40) y al nivel 41–50 pasamos a Arcano para tener Concentración Arcana y Meditación Arcana",
-        "rich": "(10–40) y al nivel 41–50 pasamos a Arcano para tener Concentración Arcana y Meditación Arcana",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "(maná infinito entre pulls). Comunidad Propuesta",
-        "rich": "(maná infinito entre pulls). <span class=\"badge-src c\">Comunidad</span> <span class=\"badge-src n\">Propuesta</span>",
-        "bold": true,
         "sz": 10.5
       },
       {
         "type": "table",
         "headers": [
           "Niveles",
+          "Icono",
           "Talento",
           "Efecto y motivo en AoE"
         ],
+        "hasIconCol": true,
         "rows": [
           [
             "10–14",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostbolt02.png\" alt=\"\" loading=\"lazy\">",
             "Descarga de Escarcha mejorada 5/5",
-            "−0,5 s al casteo de Descarga de Escarcha. Acelera el farmeo del 10 al 19 y los pulls iniciales."
+            "−0,5 s al casteo de Descarga de Escarcha. Acelera el farmeo inicial y remates."
           ],
           [
             "15–17",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_wisp.png\" alt=\"\" loading=\"lazy\">",
             "Escarcha permanente 3/3",
             "+3 s de duración y +10 % de ralentización a tus efectos de frío. No pongas Mordiescarcha (separa el grupo)."
           ],
           [
             "18–19",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_freezingbreath.png\" alt=\"\" loading=\"lazy\">",
             "Nova de Escarcha mejorada 2/2",
             "−4 s de reutilización en Nova de Escarcha: más pulls por minuto y más margen de seguridad."
           ],
           [
             "20–22",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_icestorm.png\" alt=\"\" loading=\"lazy\">",
             "Ventisca mejorada 3/3",
             "Justo al aprender Ventisca al 20, la vuelves capaz de ralentizar grupos enteros."
           ],
           [
             "23–25",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_stun.png\" alt=\"\" loading=\"lazy\">",
             "Canalización de Escarcha 3/3",
-            "−15 % costo de maná en hechizos de Escarcha (vital en Ventisca y Cono de frío) y −30 % amenaza."
+            "−15 % costo de maná en Escarcha (vital en Ventisca y Cono de frío) y −30 % amenaza. Si subiste Arcano 10–25, aquí haces respec y metes estos 16 puntos de golpe."
           ],
           [
             "26–27",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_darkritual.png\" alt=\"\" loading=\"lazy\">",
             "Alcance ártico 2/2",
             "+20 % de alcance en Ventisca y más radio en Nova y Cono de frío (te golpean menos veces)."
           ],
           [
             "28",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frost.png\" alt=\"\" loading=\"lazy\">",
             "Bloqueo de hielo 1/1",
             "10 s de inmunidad total para agrupar enemigos o salvarte si falla una Nova."
           ],
           [
             "29–31",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostshock.png\" alt=\"\" loading=\"lazy\">",
             "Trizar 3/3",
-            "+50 % de crítico contra objetivos congelados: tu combo Nova + Fogonazo + Cono de frío destroza grupos."
+            "+50 % de crítico contra objetivos congelados (o con Dedos de Escarcha activo)."
           ],
           [
             "32",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_wizardmark.png\" alt=\"\" loading=\"lazy\">",
             "Mordedura helada 1/1",
-            "Reinicia Nova, Cono de frío y Bloqueo de hielo al instante. Permite pulls dobles o salvar errores."
+            "Reinicia Nova, Cono de frío y Bloqueo de hielo al instante para pulls dobles o emergencias."
           ],
           [
             "33–35",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_glacier.png\" alt=\"\" loading=\"lazy\">",
             "Cono de frío mejorado 3/3",
-            "+15 % de daño de Cono de frío, tu remate instantáneo principal."
+            "+35 % de daño de Cono de frío, tu remate instantáneo principal."
+          ],
+          [
+            "36–39",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\">",
+            "Fragmentos de hielo 4/5",
+            "+80 % de daño crítico extra en Escarcha (se completa a 5/5 tras Barrera de hielo)."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_ice_lament.png\" alt=\"\" loading=\"lazy\">",
+            "Barrera de hielo 1/1",
+            "Escudo de absorción + 15 % daño de Escarcha + evita interrupciones al castear Ventisca."
+          ],
+          [
+            "41–43",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_arcane_arcaneresilience.png\" alt=\"\" loading=\"lazy\">",
+            "Recuperación Arcana 3/3 (Arcano)",
+            "Armadura extra igual al 75 % de tu Intelecto para aguantar golpes físicos al juntar el pull."
+          ],
+          [
+            "44–45",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\">",
+            "Canalización mejorada 2/5 (Arcano)",
+            "Abre la fila 2 de Arcano para alcanzar Concentración Arcana."
+          ],
+          [
+            "46–50",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\">",
+            "Concentración Arcana 5/5 (Arcano)",
+            "10 % de probabilidad de entrar en Conjuro libre (siguiente Ventisca o Fogonazo gratis)."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\">",
+            "Sutileza Arcana 2/2 (Arcano)",
+            "Reduce resistencias enemigas y abre paso hacia Impacto Arcano."
+          ],
+          [
+            "53–55",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\">",
+            "Impacto Arcano 3/3 (Arcano)",
+            "+6 % de probabilidad de golpe crítico con Deflagración Arcana y hechizos Arcanos."
+          ],
+          [
+            "56",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\">",
+            "Meditación Arcana 1/3 (Arcano)",
+            "Mantiene regeneración de maná activa mientras lanzas hechizos entre pulls."
+          ],
+          [
+            "57",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\">",
+            "Fragmentos de hielo 5/5",
+            "Completa el +100 % de daño crítico en hechizos de Escarcha."
+          ],
+          [
+            "58",
+            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostblast.png\" alt=\"\" loading=\"lazy\">",
+            "Lanza de hielo 1/1",
+            "Instantánea para rematar objetivos congelados (+300 % daño) y requisito directo de Dedos de Escarcha."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/talentos/ability_mage_wintersgrasp.png\" alt=\"\" loading=\"lazy\">",
+            "Dedos de Escarcha 2/2",
+            "Tus ralentizaciones de Ventisca y Cono de frío activan cargas para que tus 2 siguientes hechizos peguen como si el enemigo estuviera congelado."
           ]
-        ],
-        "hasIconCol": false
-      },
-      {
-        "type": "line",
-        "plain": "36–39",
-        "rich": "36–39",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Fragmentos de hielo 4/5",
-        "rich": "Fragmentos de hielo 4/5",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "+80 % de daño crítico en Escarcha (sube a 5/5 después del 40).",
-        "rich": "+80 % de daño crítico en Escarcha (sube a 5/5 después del 40).",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "40",
-        "rich": "40",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Barrera de hielo 1/1",
-        "rich": "Barrera de hielo 1/1",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Escudo de absorción + 15 % daño de Escarcha + no pierdes",
-        "rich": "Escudo de absorción + 15 % daño de Escarcha + no pierdes",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "tiempo de lanzamiento si te golpean.",
-        "rich": "tiempo de lanzamiento si te golpean.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "41–42",
-        "rich": "41–42",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Sutileza Arcana 2/2 (Arcano)",
-        "rich": "Sutileza Arcana 2/2 (Arcano)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Desbloquea la segunda fila de Arcano (−40 % amenaza y",
-        "rich": "Desbloquea la segunda fila de Arcano (−40 % amenaza y",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "+resistencia a disipaciones).",
-        "rich": "+resistencia a disipaciones).",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "43–45",
-        "rich": "43–45",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Concentración Arcana 3/3",
-        "rich": "Concentración Arcana 3/3",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "6 % de Conjuro libre (siguiente hechizo gratis). En AoE significa",
-        "rich": "6 % de Conjuro libre (siguiente hechizo gratis). En AoE significa",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Ventiscas o Fogonazos sin costo.",
-        "rich": "Ventiscas o Fogonazos sin costo.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(Arcano)",
-        "rich": "(Arcano)",
-        "bold": false,
-        "sz": 8.797499656677246
-      },
-      {
-        "type": "line",
-        "plain": "46–48",
-        "rich": "46–48",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Meditación Arcana 3/3 (Arcano)",
-        "rich": "Meditación Arcana 3/3 (Arcano)",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Regeneración de maná activa mientras lanzas hechizos. Reduce",
-        "rich": "Regeneración de maná activa mientras lanzas hechizos. Reduce",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "muchísimo las paradas a beber.",
-        "rich": "muchísimo las paradas a beber.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "49–50",
-        "rich": "49–50",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Recuperación Arcana 2/3",
-        "rich": "Recuperación Arcana 2/3",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Armadura extra igual a porcentaje de tu Intelecto para aguantar",
-        "rich": "Armadura extra igual a porcentaje de tu Intelecto para aguantar",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "golpes físicos al juntar.",
-        "rich": "golpes físicos al juntar.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(Arcano)",
-        "rich": "(Arcano)",
-        "bold": false,
-        "sz": 8.797499656677246
-      },
-      {
-        "type": "line",
-        "plain": "51",
-        "rich": "51",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Fragmentos de hielo 5/5",
-        "rich": "Fragmentos de hielo 5/5",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Completa +100 % daño crítico de Escarcha.",
-        "rich": "Completa +100 % daño crítico de Escarcha.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "52–54",
-        "rich": "52–54",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Precisión 3/3",
-        "rich": "Precisión 3/3",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "+6 % probabilidad de golpe con hechizos (evita que resistan tu",
-        "rich": "+6 % probabilidad de golpe con hechizos (evita que resistan tu",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Nova en pulls de nivel superior).",
-        "rich": "Nova en pulls de nivel superior).",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "55–57",
-        "rich": "55–57",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Custodia de Escarcha 2/2 +",
-        "rich": "Custodia de Escarcha 2/2 +",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Más armadura y resistencias mientras juntas el pull.",
-        "rich": "Más armadura y resistencias mientras juntas el pull.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Recuperación Arcana 3/3",
-        "rich": "Recuperación Arcana 3/3",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "58–60",
-        "rich": "58–60",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Lanza de hielo 1/1 + Escalofrío",
-        "rich": "Lanza de hielo 1/1 + Escalofrío",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Opcional al final para rematar rezagados o transicionar a",
-        "rich": "Opcional al final para rematar rezagados o transicionar a",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "del invierno 2/5",
-        "rich": "del invierno 2/5",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "mazmorras/60.",
-        "rich": "mazmorras/60.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Nota sobre puntos: en Forever cada fila pide 5 puntos en la rama. Verifica en tu ventana de talentos (tecla N) si necesitas",
-        "rich": "Nota sobre puntos: en Forever cada fila pide 5 puntos en la rama. Verifica en tu ventana de talentos (tecla N) si necesitas",
-        "bold": true,
-        "sz": 8.797499656677246
-      },
-      {
-        "type": "line",
-        "plain": "mover 1 punto en la fila 4/5 para llegar exactamente a Barrera de hielo al 40. ⚠",
-        "rich": "mover 1 punto en la fila 4/5 para llegar exactamente a Barrera de hielo al 40. ⚠",
-        "bold": false,
-        "sz": 8.797499656677246
+        ]
       }
     ]
   },
