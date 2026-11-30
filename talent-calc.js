@@ -40,6 +40,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   const className = options.className || treeData.clase || 'Mago';
   let state = trees.map(() => ({}));
   let targetLevel = 60;
+  let tapMode = 1; // 1 = sumar, -1 = quitar (ideal en teléfono)
+  let lastInfo = 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
 
   function getReqs(tree) {
     if (tree.reqs) return tree.reqs;
@@ -140,9 +142,12 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
           <div class="calc-summary">
             <span class="calc-pts">Puntos: <strong>${pts}</strong> / ${MAX_POINTS}</span>
             <span class="calc-split">(${counts.join(' / ')})</span>
-            <span class="calc-hint">Clic izq: +1 · Clic der: −1</span>
+            <span class="calc-hint">PC: izq +1 / der −1 · Móvil: usa el modo</span>
           </div>
           <div class="calc-actions">
+            <button class="cta ${tapMode === -1 ? '' : 'ghost'} calc-btn" id="calcModeBtn" type="button">
+              ${tapMode === 1 ? 'Toque: +1 Sumar' : 'Toque: −1 Quitar'}
+            </button>
             ${presetOrder ? `
               <label class="calc-level">
                 Nivel: <strong id="calcLvlVal">${targetLevel}</strong>
@@ -199,7 +204,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
             `;
           }).join('')}
         </div>
-        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su descripción de WoW Forever.</div>
+        <div id="calcTooltip" class="calc-info">${lastInfo}</div>
       </div>
     `;
 
@@ -208,34 +213,56 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
       const r = Number(btn.dataset.r);
       const c = Number(btn.dataset.c);
       const tal = trees[tIdx].tal.find(t => t[0] === r && t[1] === c);
+      const formatInfo = (curPts) => {
+        const desc = tal[5] || `Talento de ${trees[tIdx].nombre} (rango ${curPts}/${tal[2]}).`;
+        return `<strong>${tal[3]}</strong> (${curPts}/${tal[2]}): ${desc}`;
+      };
 
       btn.addEventListener('mouseenter', () => {
         const cur = state[tIdx][`${r}-${c}`] || 0;
-        const desc = tal[5] || `Talento de ${trees[tIdx].nombre} (rango ${cur}/${tal[2]}).`;
-        container.querySelector('#calcTooltip').innerHTML =
-          `<strong>${tal[3]}</strong> (${cur}/${tal[2]}): ${desc}`;
+        lastInfo = formatInfo(cur);
+        container.querySelector('#calcTooltip').innerHTML = lastInfo;
       });
 
       btn.addEventListener('click', () => {
-        if (canAdd(tIdx, tal)) {
-          state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) + 1;
+        if (tapMode === 1 && canAdd(tIdx, tal)) {
+          const next = (state[tIdx][`${r}-${c}`] || 0) + 1;
+          state[tIdx][`${r}-${c}`] = next;
+          lastInfo = formatInfo(next);
           notifyChange();
           draw();
+        } else if (tapMode === -1 && canRemove(tIdx, tal)) {
+          const next = (state[tIdx][`${r}-${c}`] || 0) - 1;
+          state[tIdx][`${r}-${c}`] = next;
+          lastInfo = formatInfo(next);
+          notifyChange();
+          draw();
+        } else {
+          lastInfo = formatInfo(state[tIdx][`${r}-${c}`] || 0);
+          container.querySelector('#calcTooltip').innerHTML = lastInfo;
         }
       });
 
       btn.addEventListener('contextmenu', e => {
         e.preventDefault();
         if (canRemove(tIdx, tal)) {
-          state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) - 1;
+          const next = (state[tIdx][`${r}-${c}`] || 0) - 1;
+          state[tIdx][`${r}-${c}`] = next;
+          lastInfo = formatInfo(next);
           notifyChange();
           draw();
         }
       });
     });
 
+    container.querySelector('#calcModeBtn').addEventListener('click', () => {
+      tapMode = tapMode === 1 ? -1 : 1;
+      draw();
+    });
+
     container.querySelector('#calcResetBtn').addEventListener('click', () => {
       state = trees.map(() => ({}));
+      lastInfo = 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
       notifyChange();
       draw();
     });

@@ -388,9 +388,7 @@ function resolveTooltipData(target) {
 }
 
 function bindGlobalTooltips() {
-  document.addEventListener('mouseover', e => {
-    const info = resolveTooltipData(e.target);
-    if (!info) return;
+  const showTip = (info, clientX, clientY) => {
     el.wowTooltip.innerHTML = `
       <div class="wow-tt-head">
         ${info.icon ? `<img class="wow-tt-icon" src="${info.icon}" alt="" />` : ''}
@@ -402,13 +400,31 @@ function bindGlobalTooltips() {
       <div class="wow-tt-desc">${info.desc}</div>
     `;
     el.wowTooltip.classList.remove('hidden');
-    positionWowTooltip(e.clientX, e.clientY);
+    positionWowTooltip(clientX, clientY);
+  };
+
+  document.addEventListener('mouseover', e => {
+    const info = resolveTooltipData(e.target);
+    if (info) showTip(info, e.clientX, e.clientY);
   });
 
   document.addEventListener('mousemove', e => {
     if (!el.wowTooltip.classList.contains('hidden')) {
       positionWowTooltip(e.clientX, e.clientY);
     }
+  });
+
+  document.addEventListener('click', e => {
+    const chip = e.target.closest('.spell-chip.has-tt, .inline-ic.has-tt');
+    if (chip) {
+      const info = resolveTooltipData(chip);
+      if (info) {
+        const rect = chip.getBoundingClientRect();
+        showTip(info, rect.left + rect.width / 2, rect.bottom + 8);
+        return;
+      }
+    }
+    if (!e.target.closest('.tal-node')) hideWowTooltip();
   });
 
   document.addEventListener('mouseout', e => {

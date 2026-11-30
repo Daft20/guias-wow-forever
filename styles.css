@@ -593,9 +593,38 @@ img { max-width: 100%; display: block; }
   .calc-trees { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
+  html, body { overflow-x: clip; }
+  .wrap { padding: 16px 14px 64px; }
+  .glass-nav-inner { padding: 10px 14px; gap: 10px; }
+  .nav-actions {
+    width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
+    padding-bottom: 2px; -webkit-overflow-scrolling: touch;
+  }
+  .nav-actions::-webkit-scrollbar, .seg-tabs::-webkit-scrollbar { display: none; }
+  .btn-glass, .btn-gold-sm { white-space: nowrap; flex-shrink: 0; padding: 8px 12px; font-size: 12px; }
+  .hero-card { min-height: 280px; }
+  .hero-bg { background-position: center 75%; }
+  .hero-inner { padding: 24px 18px; }
+  .social-strip { gap: 8px; }
+  .social-pill { flex: 1 1 calc(50% - 6px); justify-content: center; padding: 10px 12px; }
+  .search, .report-form input, .report-form select, .report-form textarea { font-size: 16px; }
   .featured-card, .video-grid, .library-grid, .maps-grid, .dungeon-maps-grid { grid-template-columns: 1fr; }
-  .hero-inner { padding: 28px 22px; }
-  .guide-content-card { padding: 20px 18px; }
+  .dungeon-teaser, .support-banner { padding: 20px 18px; }
+  .dungeon-teaser .cta, .support-banner .cta, .featured-actions .cta { width: 100%; text-align: center; justify-content: center; }
+  .seg-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tab-btn { white-space: nowrap; flex-shrink: 0; }
+  .guide-content-card { padding: 18px 14px; }
+  .calc-toolbar { padding: 12px; }
+  .calc-actions { width: 100%; }
+  .calc-btn { flex: 1 1 auto; text-align: center; justify-content: center; }
+  .lightbox { padding: 10px; }
+  .report-card, .report-card.modal-wide { width: 100%; max-width: calc(100vw - 20px); max-height: 90dvh; padding: 18px 15px; border-radius: 14px; }
+  .chg-items li { flex-direction: column; align-items: flex-start; gap: 8px; }
+  .binance-qr { width: 104px; height: 104px; }
+}
+@media (max-width: 420px) {
+  .tal-grid { padding: 12px 8px; gap: 8px 6px; }
+  .tal-node, .tal-empty { width: 42px; height: 42px; }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
