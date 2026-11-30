@@ -4,6 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>DaftPlay · Guías Maestras WoW: Forever (1–60)</title>
+  <link rel="icon" type="image/png" href="assets/arte/forever-emblema.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -26,6 +27,7 @@
       </button>
 
       <div class="nav-actions">
+        <button id="openDungeonsBtn" class="btn-glass" type="button">⚔ Mazmorras (12)</button>
         <button id="openCalcBtn" class="btn-glass" type="button">
           <span>⊞</span> Calculadora (Ventana N)
         </button>
@@ -43,7 +45,7 @@
         <div class="hero-inner">
           <div class="hero-badge-row">
             <span class="pill-live"><span class="pulse"></span> 22 Guías Completas · Parche 1.60.1</span>
-            <span class="pill-subtle">Hotfixes al 29 nov 2026</span>
+            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button">Hotfixes al 29 nov 2026 · Ver novedades →</button>
           </div>
 
           <h1>Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
@@ -144,6 +146,16 @@
         <div id="archiveGrid" class="library-grid"></div>
       </section>
 
+      <!-- Acceso rápido a Mazmorras -->
+      <section class="dungeon-teaser">
+        <div class="support-copy">
+          <div class="eyebrow" style="color:#3FC7EB">Nuevo archivo en progreso · Límite 5 resets/hora</div>
+          <h3>Guías de Mazmorras y Prequests (12 listas + Ruta 1–60)</h3>
+          <p>Desde Sima Ígnea hasta Gnomeregan, incluyendo las nuevas instancias exclusivas de WoW Forever (Salón de los Feudales, Ruinas de Lordaeron, Excavación Los Humedales y Ciudad de Dalaran).</p>
+        </div>
+        <button id="teaserDungeonsBtn" class="cta" type="button">Explorar Mazmorras (12) →</button>
+      </section>
+
       <!-- Banner de apoyo voluntario -->
       <section class="support-banner">
         <div class="support-copy">
@@ -163,11 +175,39 @@
       <article class="sheet-card">
         <header class="calc-hero">
           <div class="eyebrow" style="color:var(--gold)">Herramienta interactiva · WoW Forever 1.60.1</div>
-          <h2>Calculadora de Talentos (Ventana N)</h2>
-          <p>Selecciona clase y prueba tus puntos sobre el árbol real del servidor. Clic izquierdo suma, clic derecho resta.</p>
+          <h2>Calculadora de Talentos (Ventana N) · 9 Clases</h2>
+          <p>Selecciona cualquiera de las 9 clases sobre los árboles oficiales en español de Forever y comparte tu build por enlace. Clic izq: +1 · Clic der: −1.</p>
           <div id="calcClassSwitch" class="chips" style="margin-top:14px"></div>
         </header>
         <div class="sheet-pad" id="standaloneCalcBody"></div>
+      </article>
+    </section>
+
+    <!-- ================= VISTA MAZMORRAS Y PREQUESTS ================= -->
+    <section id="dungeonsView" class="hidden view-enter">
+      <div class="detail-top">
+        <button id="closeDungeonsBtn" class="btn-glass" type="button">← Volver al catálogo</button>
+      </div>
+      <article class="sheet-card">
+        <header class="calc-hero">
+          <div class="eyebrow" style="color:#3FC7EB">Serie de Mazmorras y Prequests · Parche 1.60.1</div>
+          <h2>Guías de Mazmorras (1–60) · Límite 5 resets/hora</h2>
+          <p>Las 12 guías de prequests ya completadas con su orden de recogida, NPCs, objetivos y recompensas, más el calendario completo hasta nivel 60 con llaves obligatorias.</p>
+          <div id="dungeonFilters" class="chips" style="margin-top:14px">
+            <button class="chip active" data-df="all" type="button">Todas (12)</button>
+            <button class="chip" data-df="Horda" type="button">Horda (6)</button>
+            <button class="chip" data-df="Alianza" type="button">Alianza (6)</button>
+            <button class="chip" data-df="new" type="button">★ Nuevas en Forever (4)</button>
+          </div>
+        </header>
+        <div class="sheet-pad">
+          <div id="dungeonsGrid" class="library-grid"></div>
+          <div class="upcoming-wrap">
+            <h3>Calendario Completo (13–34) · Llaves y Prerrequisitos de Acceso</h3>
+            <p class="sub" style="margin:4px 0 14px">Siguientes guías de la serie alternando Horda y Alianza hasta nivel 60.</p>
+            <div id="upcomingDungeonsTable" class="table-scroll"></div>
+          </div>
+        </div>
       </article>
     </section>
 
@@ -296,6 +336,26 @@
       </form>
     </div>
   </div>
+
+  <!-- Modal Últimos Hotfixes -->
+  <div id="changelogModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="report-card modal-wide">
+      <div class="report-head">
+        <h3>Últimos Hotfixes de WoW Forever</h3>
+        <button id="closeChangelogBtn" class="link-btn" type="button">Cerrar ✕</button>
+      </div>
+      <p class="report-sub">Cambios de noviembre 2026 ya aplicados en nuestras guías. Haz clic en cualquier enlace para abrir la guía afectada.</p>
+      <div id="changelogBody" class="changelog-list"></div>
+    </div>
+  </div>
+
+  <!-- Modal Detalle de Mazmorra -->
+  <div id="dungeonModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="report-card modal-wide" id="dungeonModalCard"></div>
+  </div>
+
+  <!-- Tooltip flotante estilo Wowhead -->
+  <div id="wowTooltip" class="wow-tooltip hidden" role="tooltip"></div>
 
   <script type="module" src="app.js"></script>
 </body>

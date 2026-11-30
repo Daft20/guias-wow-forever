@@ -506,6 +506,65 @@ img { max-width: 100%; display: block; }
 .binance-label { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 700; }
 .binance-id { font-family: 'JetBrains Mono', monospace; font-size: 22px; color: #f0b90b; letter-spacing: 0.04em; }
 
+.pill-btn { cursor: pointer; font-family: var(--font-sans); transition: transform .16s ease, border-color .16s ease, color .16s ease; }
+.pill-btn:hover { transform: translateY(-1px); border-color: var(--gold); color: var(--gold-bright); }
+
+.dungeon-teaser {
+  margin-bottom: 24px;
+  padding: 26px 32px; border-radius: 18px;
+  background: linear-gradient(135deg, rgba(63, 199, 235, 0.11), rgba(19, 23, 32, 0.92));
+  border: 1px solid rgba(63, 199, 235, 0.34);
+  display: flex; justify-content: space-between; align-items: center; gap: 22px; flex-wrap: wrap;
+}
+.dungeon-teaser h3 { margin: 4px 0 6px; font-size: 20px; font-weight: 800; color: #fff; }
+.dungeon-teaser p { margin: 0; color: var(--fg-soft); font-size: 14.5px; max-width: 62ch; }
+
+.badge-new {
+  font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
+  background: rgba(63, 199, 235, 0.14); color: #7ae2ff; border: 1px solid rgba(63, 199, 235, 0.38);
+}
+.upcoming-wrap { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.upcoming-wrap h3 { margin: 0; font-size: 18px; color: #fff; }
+
+.modal-wide { width: min(740px, 95vw); max-height: 88vh; overflow-y: auto; }
+.changelog-list { display: grid; gap: 14px; }
+.chg-group {
+  background: rgba(9, 11, 16, 0.72); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px;
+}
+.chg-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.chg-date { font-size: 11.5px; font-weight: 700; color: var(--gold-bright); text-transform: uppercase; letter-spacing: .06em; }
+.chg-tag { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: rgba(255,255,255,.07); color: var(--fg-soft); }
+.chg-group h4 { margin: 0 0 10px; font-size: 15px; color: #fff; }
+.chg-items { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.chg-items li { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-size: 13.5px; color: var(--fg-soft); line-height: 1.45; }
+.chg-jump { flex-shrink: 0; padding: 4px 10px !important; font-size: 11.5px !important; }
+
+.dungeon-steps { display: grid; gap: 10px; margin: 14px 0 16px; }
+.d-step { display: flex; gap: 12px; align-items: flex-start; padding: 11px 13px; background: rgba(9, 11, 16, 0.72); border: 1px solid var(--line); border-radius: 10px; }
+.d-step-num { width: 24px; height: 24px; border-radius: 999px; background: var(--gold); color: var(--gold-fg); font: 800 12px/24px var(--font-sans); text-align: center; flex-shrink: 0; }
+.d-step-body strong { display: block; font-size: 13px; color: #fff; margin-bottom: 2px; }
+.d-step-body p { margin: 0; font-size: 13px; color: var(--fg-soft); line-height: 1.45; }
+.dungeon-meta-box { display: grid; gap: 8px; padding: 12px 14px; background: rgba(230, 184, 76, 0.08); border: 1px solid rgba(230, 184, 76, 0.3); border-radius: 10px; font-size: 13px; color: var(--fg-soft); }
+.dungeon-meta-box strong { color: var(--gold-bright); }
+
+.spell-chip.has-tt, [data-tt-name] { cursor: help; }
+.spell-chip.has-tt:hover { border-color: rgba(230, 184, 76, 0.65); }
+
+.wow-tooltip {
+  position: fixed; z-index: 95; pointer-events: none;
+  width: min(330px, 88vw);
+  padding: 12px 14px; border-radius: 10px;
+  background: rgba(9, 12, 20, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(230, 184, 76, 0.55);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.8);
+}
+.wow-tt-head { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+.wow-tt-icon { width: 32px; height: 32px; border-radius: 6px; border: 1px solid rgba(230, 184, 76, 0.6); flex-shrink: 0; }
+.wow-tt-name { font-size: 14px; font-weight: 700; color: var(--gold-bright); line-height: 1.2; }
+.wow-tt-meta { font-size: 11.5px; color: #7ae2ff; margin-top: 2px; }
+.wow-tt-desc { font-size: 12.5px; color: var(--fg-soft); line-height: 1.45; }
+
 .link-btn { background: none; border: 0; padding: 0; color: var(--gold-bright); font: 600 13.5px/1 var(--font-sans); cursor: pointer; }
 .link-btn:hover { text-decoration: underline; }
 

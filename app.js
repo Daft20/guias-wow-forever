@@ -1,4 +1,6 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
+import { DUNGEONS, UPCOMING_DUNGEONS } from './data/dungeons.js';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
 import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
@@ -6,12 +8,22 @@ import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.j
 import { renderTalentCalculator } from './talent-calc.js';
 import { enrichSpells } from './data/spell-icons.js';
 
-const TREE_REGISTRY = {
-  Mago: { tree: MAGE_TREES, presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES }, defaultPreset: 'mago-aoe' },
-  Guerrero: { tree: GUERRERO, presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT }, defaultPreset: 'guerrero-prot' },
-  Sacerdote: { tree: SACERDOTE, presets: { 'sacerdote-sombras': ORDEN_SACERDOTE }, defaultPreset: 'sacerdote-sombras' },
-  Druida: { tree: DRUIDA, presets: { 'druida-feral': ORDEN_DRUIDA }, defaultPreset: 'druida-feral' }
+const PRESETS_BY_CLASS = {
+  Mago: { presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES }, defaultPreset: 'mago-aoe' },
+  Guerrero: { presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT }, defaultPreset: 'guerrero-prot' },
+  Sacerdote: { presets: { 'sacerdote-sombras': ORDEN_SACERDOTE }, defaultPreset: 'sacerdote-sombras' },
+  Druida: { presets: { 'druida-feral': ORDEN_DRUIDA }, defaultPreset: 'druida-feral' }
 };
+
+let TREE_REGISTRY = {
+  Mago: { tree: MAGE_TREES, ...PRESETS_BY_CLASS.Mago },
+  Guerrero: { tree: GUERRERO, ...PRESETS_BY_CLASS.Guerrero },
+  Sacerdote: { tree: SACERDOTE, ...PRESETS_BY_CLASS.Sacerdote },
+  Druida: { tree: DRUIDA, ...PRESETS_BY_CLASS.Druida }
+};
+
+const TALENT_TOOLTIPS_BY_CLASS = new Map();
+const TALENT_TOOLTIPS_ANY = new Map();
 
 const CLASS_BG = {
   Mago: 'assets/arte/bg-mago.jpg',
@@ -29,8 +41,10 @@ const state = {
   faction: 'all',
   clase: 'all',
   search: '',
+  dungeonFilter: 'all',
   activeTab: 'completa',
   activeGuide: null,
+  calcClass: 'Mago',
   tocObserver: null
 };
 
@@ -38,6 +52,7 @@ const el = {
   readProgress: document.getElementById('readProgress'),
   catalogView: document.getElementById('catalogView'),
   calcView: document.getElementById('calcView'),
+  dungeonsView: document.getElementById('dungeonsView'),
   detailView: document.getElementById('detailView'),
   featuredSection: document.getElementById('featuredSection'),
   videoGrid: document.getElementById('videoGrid'),
@@ -46,6 +61,18 @@ const el = {
   factionFilters: document.getElementById('factionFilters'),
   searchInput: document.getElementById('searchInput'),
   openAoeBtn: document.getElementById('openAoeBtn'),
+  openDungeonsBtn: document.getElementById('openDungeonsBtn'),
+  teaserDungeonsBtn: document.getElementById('teaserDungeonsBtn'),
+  closeDungeonsBtn: document.getElementById('closeDungeonsBtn'),
+  dungeonFilters: document.getElementById('dungeonFilters'),
+  dungeonsGrid: document.getElementById('dungeonsGrid'),
+  upcomingDungeonsTable: document.getElementById('upcomingDungeonsTable'),
+  dungeonModal: document.getElementById('dungeonModal'),
+  dungeonModalCard: document.getElementById('dungeonModalCard'),
+  openHotfixBtn: document.getElementById('openHotfixBtn'),
+  changelogModal: document.getElementById('changelogModal'),
+  closeChangelogBtn: document.getElementById('closeChangelogBtn'),
+  changelogBody: document.getElementById('changelogBody'),
   openCalcBtn: document.getElementById('openCalcBtn'),
   closeCalcBtn: document.getElementById('closeCalcBtn'),
   calcClassSwitch: document.getElementById('calcClassSwitch'),
@@ -76,18 +103,84 @@ const el = {
   footerSupportBtn: document.getElementById('footerSupportBtn'),
   supportModal: document.getElementById('supportModal'),
   closeSupportBtn: document.getElementById('closeSupportBtn'),
-  copyBinanceBtn: document.getElementById('copyBinanceBtn')
+  copyBinanceBtn: document.getElementById('copyBinanceBtn'),
+  wowTooltip: document.getElementById('wowTooltip')
 };
 
-function init() {
-  renderClassFilters();
-  bindEvents();
-  renderCatalog();
+async function loadForeverData() {
+  try {
+    const [talRes, ttRes] = await Promise.all([
+      fetch('data/all-talents.json'),
+      fetch('data/spell-tooltips.json')
+    ]);
+    if (talRes.ok) {
+      const allTrees = await talRes.json();
+      const nextRegistry = {};
+      for (const [cls, treeObj] of Object.entries(allTrees)) {
+        const presetInfo = PRESETS_BY_CLASS[cls] || { presets: {}, defaultPreset: null };
+        nextRegistry[cls] = { tree: treeObj, ...presetInfo };
+        for (const arb of treeObj.arboles || []) {
+          for (const t of arb.tal || []) {
+            const [, , max, name, icon, desc] = t;
+            const rec = {
+              name,
+              meta: `${cls} · ${arb.nombre} (máx. ${max} pts)`,
+              icon: `assets/talentos/${icon.includes('.') ? icon : `${icon}.png`}`,
+              desc
+            };
+            TALENT_TOOLTIPS_BY_CLASS.set(`${cls}::${name.toLowerCase()}`, rec);
+            if (!TALENT_TOOLTIPS_ANY.has(name.toLowerCase())) {
+              TALENT_TOOLTIPS_ANY.set(name.toLowerCase(), rec);
+            }
+          }
+        }
+      }
+      TREE_REGISTRY = nextRegistry;
+    }
+    if (ttRes.ok) {
+      const rawTt = await ttRes.json();
+      for (const item of Object.values(rawTt)) {
+        const key = (item.name || '').toLowerCase();
+        if (!key || TALENT_TOOLTIPS_ANY.has(key)) continue;
+        TALENT_TOOLTIPS_ANY.set(key, {
+          name: item.name,
+          meta: `${item.cls} · ${item.tree} (máx. ${item.ranks} pts)`,
+          icon: item.icon,
+          desc: item.desc
+        });
+      }
+    }
+  } catch {
+    // Mantiene fallback de los 4 árboles locales si se abre sin servidor
+  }
+}
 
-  if (location.hash === '#calculadora') {
-    openStandaloneCalc('Mago');
-  } else if (location.hash.startsWith('#guia=')) {
-    const found = GUIDES.find(g => g.id === location.hash.replace('#guia=', ''));
+function parseCalcHash(hashStr) {
+  const clean = hashStr.replace(/^#/, '');
+  if (!clean.startsWith('calculadora')) return null;
+  const qIdx = clean.indexOf('?');
+  if (qIdx === -1) return { cls: 'Mago', build: null };
+  const params = new URLSearchParams(clean.slice(qIdx + 1));
+  return { cls: params.get('c') || 'Mago', build: params.get('b') || null };
+}
+
+async function init() {
+  await loadForeverData();
+  renderClassFilters();
+  renderChangelog();
+  bindEvents();
+  bindGlobalTooltips();
+  renderCatalog();
+  renderDungeons();
+
+  const h = location.hash || '';
+  if (h.startsWith('#calculadora')) {
+    const { cls, build } = parseCalcHash(h);
+    openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build);
+  } else if (h === '#mazmorras') {
+    openDungeonsView();
+  } else if (h.startsWith('#guia=')) {
+    const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
     if (found) openGuide(found);
   }
 }
@@ -103,11 +196,40 @@ function renderClassFilters() {
   }).join('');
 }
 
+function renderChangelog() {
+  el.changelogBody.innerHTML = FOREVER_HOTFIXES.map(group => `
+    <div class="chg-group">
+      <div class="chg-head">
+        <span class="chg-date">${group.date}</span>
+        <span class="chg-tag">${group.tag}</span>
+      </div>
+      <h4>${group.title}</h4>
+      <ul class="chg-items">
+        ${group.items.map(it => `
+          <li>
+            <span>${it.text}</span>
+            ${it.guideId ? `<button class="btn-glass chg-jump" data-jump-guide="${it.guideId}" type="button">${it.guideLabel} →</button>` : ''}
+          </li>
+        `).join('')}
+      </ul>
+    </div>
+  `).join('');
+
+  el.changelogBody.querySelectorAll('[data-jump-guide]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const g = GUIDES.find(x => x.id === btn.dataset.jumpGuide);
+      el.changelogModal.classList.add('hidden');
+      if (g) openGuide(g);
+    });
+  });
+}
+
 function bindEvents() {
   window.addEventListener('scroll', () => {
     const docH = document.documentElement.scrollHeight - window.innerHeight;
     const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
     el.readProgress.style.width = `${pct}%`;
+    hideWowTooltip();
   }, { passive: true });
 
   el.factionFilters.addEventListener('click', e => {
@@ -137,7 +259,27 @@ function bindEvents() {
     if (aoe) openGuide(aoe);
   });
 
-  el.openCalcBtn.addEventListener('click', () => openStandaloneCalc('Mago'));
+  el.openDungeonsBtn.addEventListener('click', openDungeonsView);
+  el.teaserDungeonsBtn.addEventListener('click', openDungeonsView);
+  el.closeDungeonsBtn.addEventListener('click', closeToHome);
+  el.dungeonFilters.addEventListener('click', e => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    state.dungeonFilter = btn.dataset.df;
+    el.dungeonFilters.querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+    renderDungeons();
+  });
+  el.dungeonModal.addEventListener('click', e => {
+    if (e.target === el.dungeonModal) el.dungeonModal.classList.add('hidden');
+  });
+
+  el.openHotfixBtn.addEventListener('click', () => el.changelogModal.classList.remove('hidden'));
+  el.closeChangelogBtn.addEventListener('click', () => el.changelogModal.classList.add('hidden'));
+  el.changelogModal.addEventListener('click', e => {
+    if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
+  });
+
+  el.openCalcBtn.addEventListener('click', () => openStandaloneCalc(state.activeGuide?.clase || 'Mago'));
   el.closeCalcBtn.addEventListener('click', closeToHome);
 
   const openSupport = () => el.supportModal.classList.remove('hidden');
@@ -206,17 +348,206 @@ function bindEvents() {
   });
 }
 
+function hideWowTooltip() {
+  if (el.wowTooltip) el.wowTooltip.classList.add('hidden');
+}
+
+function positionWowTooltip(clientX, clientY) {
+  const tt = el.wowTooltip;
+  if (!tt || tt.classList.contains('hidden')) return;
+  const pad = 14;
+  const w = tt.offsetWidth || 320;
+  const h = tt.offsetHeight || 120;
+  let x = clientX + pad;
+  let y = clientY + pad;
+  if (x + w > window.innerWidth - 10) x = Math.max(10, clientX - w - pad);
+  if (y + h > window.innerHeight - 10) y = Math.max(10, clientY - h - pad);
+  tt.style.left = `${x}px`;
+  tt.style.top = `${y}px`;
+}
+
+function resolveTooltipData(target) {
+  const explicit = target.closest('[data-tt-name]');
+  if (explicit) {
+    return {
+      name: explicit.dataset.ttName,
+      meta: explicit.dataset.ttMeta || '',
+      icon: explicit.dataset.ttIcon || '',
+      desc: explicit.dataset.ttDesc || ''
+    };
+  }
+  const chip = target.closest('.spell-chip, .inline-ic');
+  if (!chip) return null;
+  const rawName = chip.textContent.trim().toLowerCase();
+  if (!rawName) return null;
+  const activeCls = state.activeGuide?.clase;
+  if (activeCls && TALENT_TOOLTIPS_BY_CLASS.has(`${activeCls}::${rawName}`)) {
+    return TALENT_TOOLTIPS_BY_CLASS.get(`${activeCls}::${rawName}`);
+  }
+  return TALENT_TOOLTIPS_ANY.get(rawName) || null;
+}
+
+function bindGlobalTooltips() {
+  document.addEventListener('mouseover', e => {
+    const info = resolveTooltipData(e.target);
+    if (!info) return;
+    el.wowTooltip.innerHTML = `
+      <div class="wow-tt-head">
+        ${info.icon ? `<img class="wow-tt-icon" src="${info.icon}" alt="" />` : ''}
+        <div>
+          <div class="wow-tt-name">${info.name}</div>
+          ${info.meta ? `<div class="wow-tt-meta">${info.meta}</div>` : ''}
+        </div>
+      </div>
+      <div class="wow-tt-desc">${info.desc}</div>
+    `;
+    el.wowTooltip.classList.remove('hidden');
+    positionWowTooltip(e.clientX, e.clientY);
+  });
+
+  document.addEventListener('mousemove', e => {
+    if (!el.wowTooltip.classList.contains('hidden')) {
+      positionWowTooltip(e.clientX, e.clientY);
+    }
+  });
+
+  document.addEventListener('mouseout', e => {
+    const trigger = e.target.closest('[data-tt-name], .spell-chip, .inline-ic');
+    if (trigger && (!e.relatedTarget || !trigger.contains(e.relatedTarget))) {
+      hideWowTooltip();
+    }
+  });
+}
+
 function openLightbox(src) {
   el.modalImg.src = src;
   el.lightbox.classList.remove('hidden');
 }
 
-function openStandaloneCalc(selectedClass = 'Mago') {
+function openDungeonsView() {
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
-  document.body.dataset.themeClass = selectedClass;
-  location.hash = 'calculadora';
+  el.detailIframe.src = '';
+  location.hash = 'mazmorras';
   el.catalogView.classList.add('hidden');
   el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.remove('hidden');
+  renderDungeons();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderDungeons() {
+  const list = DUNGEONS.filter(d => {
+    if (state.dungeonFilter === 'new') return d.isNew;
+    if (state.dungeonFilter !== 'all') return d.faction === state.dungeonFilter;
+    return true;
+  });
+
+  el.dungeonsGrid.innerHTML = list.map(d => `
+    <button class="lib-card" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
+      <div>
+        <div class="lib-top">
+          <span class="fac-pill ${d.faction}">#${d.num} · ${d.faction}</span>
+          <div class="lib-badges">
+            <span>Nv. ${d.level}</span>
+            ${d.isNew ? '<span class="badge-new">Nueva Forever</span>' : ''}
+            ${d.youtubeId ? '<span>▶ Video</span>' : ''}
+          </div>
+        </div>
+        <h3 class="lib-title">${d.title}</h3>
+        <p class="lib-sub">${d.summary}</p>
+      </div>
+      <div class="lib-foot">
+        <span style="color:var(--muted)">${d.steps.length} pasos · ${d.english}</span>
+        <span>Ver prequests →</span>
+      </div>
+    </button>
+  `).join('');
+
+  el.dungeonsGrid.querySelectorAll('[data-dungeon]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const d = DUNGEONS.find(x => x.id === btn.dataset.dungeon);
+      if (d) openDungeonModal(d);
+    });
+  });
+
+  el.upcomingDungeonsTable.innerHTML = `
+    <table>
+      <thead>
+        <tr><th>#</th><th>Facción</th><th>Mazmorra</th><th>Nivel</th><th>Zona</th><th>Llave / Requisito</th></tr>
+      </thead>
+      <tbody>
+        ${UPCOMING_DUNGEONS.map(u => `
+          <tr>
+            <td><strong>${u.num}</strong></td>
+            <td><span class="fac-pill ${u.faction}">${u.faction}</span></td>
+            <td>${u.title} ${u.isNew ? '<span class="badge-new">Nueva</span>' : ''}</td>
+            <td>${u.level}</td>
+            <td>${u.zone}</td>
+            <td>${u.key}</td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+}
+
+function openDungeonModal(d) {
+  el.dungeonModalCard.innerHTML = `
+    <div class="report-head">
+      <div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
+          <span class="fac-pill ${d.faction}">Guía ${d.num} · ${d.faction}</span>
+          <span class="pill-subtle">Nivel ${d.level}${d.minLevel ? ` (mín. ${d.minLevel})` : ''}</span>
+          ${d.isNew ? '<span class="badge-new">Exclusiva de WoW Forever</span>' : ''}
+        </div>
+        <h3>${d.title} <span style="font-weight:500;color:var(--muted);font-size:15px">(${d.english})</span></h3>
+      </div>
+      <button id="closeDungeonModalBtn" class="link-btn" type="button">Cerrar ✕</button>
+    </div>
+    <p class="report-sub">${d.summary}</p>
+    ${d.youtubeId ? `
+      <div class="video-frame" style="margin-bottom:16px">
+        <iframe src="https://www.youtube.com/embed/${d.youtubeId}" title="${d.title}" frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    ` : ''}
+    <div class="dungeon-meta-box">
+      <div><strong>Zona y entrada:</strong> ${d.zone}</div>
+      <div><strong>Llave / Prerrequisito:</strong> ${d.prereq}</div>
+    </div>
+    <div class="dungeon-steps">
+      ${d.steps.map((s, idx) => `
+        <div class="d-step">
+          <span class="d-step-num">${idx + 1}</span>
+          <div class="d-step-body">
+            <strong>${s.where} · ${s.npc}</strong>
+            <p>${s.text}</p>
+          </div>
+        </div>
+      `).join('')}
+    </div>
+    <div class="dungeon-meta-box">
+      <div><strong>Premios destacados:</strong> ${d.rewards}</div>
+      <div><strong>Consejo rápido:</strong> ${d.tip}</div>
+    </div>
+  `;
+  el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', () => el.dungeonModal.classList.add('hidden'));
+  el.dungeonModal.classList.remove('hidden');
+}
+
+function openStandaloneCalc(selectedClass = 'Mago', initialCode = null) {
+  state.calcClass = selectedClass;
+  delete document.body.dataset.themeClass;
+  document.body.dataset.themeClass = selectedClass;
+  const hashBase = initialCode
+    ? `calculadora?c=${encodeURIComponent(selectedClass)}&b=${initialCode}`
+    : `calculadora?c=${encodeURIComponent(selectedClass)}`;
+  location.hash = hashBase;
+  el.catalogView.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
 
   const classes = Object.keys(TREE_REGISTRY);
@@ -225,11 +556,22 @@ function openStandaloneCalc(selectedClass = 'Mago') {
     return `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${dot}${c}</button>`;
   }).join('');
   el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
-    btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls));
+    btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls, null));
   });
 
   const entry = TREE_REGISTRY[selectedClass] || TREE_REGISTRY.Mago;
-  renderTalentCalculator(el.standaloneCalcBody, entry.tree, entry.presets[entry.defaultPreset]);
+  const preset = entry.defaultPreset ? entry.presets[entry.defaultPreset] : null;
+  renderTalentCalculator(el.standaloneCalcBody, entry.tree, preset, {
+    className: selectedClass,
+    initialCode,
+    onChange: code => {
+      history.replaceState(null, '', `#calculadora?c=${encodeURIComponent(selectedClass)}&b=${code}`);
+    },
+    onShare: (url, hash) => {
+      history.replaceState(null, '', `#${hash}`);
+      navigator.clipboard.writeText(url);
+    }
+  });
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -237,10 +579,12 @@ function closeToHome() {
   state.activeGuide = null;
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
+  hideWowTooltip();
   el.detailIframe.src = '';
   history.replaceState(null, '', location.pathname);
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -339,6 +683,7 @@ function openGuide(guide) {
 
   el.catalogView.classList.add('hidden');
   el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
 
   const bg = CLASS_BG[guide.clase] || 'assets/arte/masthead.jpg';
@@ -389,7 +734,6 @@ function renderTabs(guide) {
 }
 
 function maybeEnrich(richHtml) {
-  // Only run enrichSpells if the HTML doesn't already have embedded PDF icons
   if (richHtml.includes('inline-ic') || richHtml.includes('cell-ic')) return richHtml;
   return enrichSpells(richHtml);
 }
@@ -406,7 +750,6 @@ function renderSectionBlocks(blocks) {
       const p = item.plain.trim();
       if (!p || p === 'Icono') { i++; continue; }
 
-      // Macro code block grouping
       if (/^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|\/use|\/target)/.test(p)) {
         const codeLines = [];
         while (i < lineBuf.length && /^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|\/use|\/target)/.test(lineBuf[i].plain.trim())) {
@@ -427,14 +770,12 @@ function renderSectionBlocks(blocks) {
         continue;
       }
 
-      // Subheading inside section (bold short line or Macro title)
       if ((item.bold && item.sz >= 9.5 && p.length < 75 && !/[.:]$/.test(p)) || /^Macro\s+\d+\s+[—-]/.test(p)) {
         out.push(`<h4>${maybeEnrich(item.rich)}</h4>`);
         i++;
         continue;
       }
 
-      // Group normal lines into concise readable paragraphs / bullet items
       const para = [maybeEnrich(item.rich)];
       i++;
       while (i < lineBuf.length) {
@@ -454,7 +795,6 @@ function renderSectionBlocks(blocks) {
     if (blk.type === 'table') {
       flushLines();
       const hasIc = blk.hasIconCol;
-      // If table has Icono header but ZERO rows actually contain an icon image, hide the empty Icono column
       const anyIconImg = hasIc && blk.rows.some(r => r[0] && r[0].includes('<img'));
       const headers = (hasIc && !anyIconImg) ? blk.headers.slice(1) : blk.headers;
       const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${h}</th>`).join('');
@@ -485,6 +825,12 @@ function setupTocSpy() {
   }, { rootMargin: '-95px 0px -68% 0px', threshold: 0 });
 
   el.detailBody.querySelectorAll('.full-section').forEach(sec => state.tocObserver.observe(sec));
+}
+
+function markInteractiveChips() {
+  el.detailBody.querySelectorAll('.spell-chip, .inline-ic').forEach(chip => {
+    if (resolveTooltipData(chip)) chip.classList.add('has-tt');
+  });
 }
 
 async function renderTabBody(guide) {
@@ -521,6 +867,7 @@ async function renderTabBody(guide) {
         : '';
 
       el.detailBody.innerHTML = body + mapsExtra;
+      markInteractiveChips();
 
       el.detailBody.querySelectorAll('.copy-inline').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -533,6 +880,7 @@ async function renderTabBody(guide) {
       setupTocSpy();
     } catch {
       el.detailBody.innerHTML = `<p>${enrichSpells(guide.summary)}</p>`;
+      markInteractiveChips();
     }
   } else {
     sidebarEl.classList.add('hidden');
@@ -540,8 +888,11 @@ async function renderTabBody(guide) {
       el.detailBody.innerHTML = `<div id="guideCalcSlot"></div>`;
       const entry = TREE_REGISTRY[guide.clase];
       if (entry) {
-        const order = entry.presets[guide.talentPreset] || entry.presets[entry.defaultPreset];
-        renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order);
+        const order = entry.presets[guide.talentPreset] || (entry.defaultPreset ? entry.presets[entry.defaultPreset] : null);
+        renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order, {
+          className: guide.clase,
+          onShare: url => navigator.clipboard.writeText(url)
+        });
       }
     } else if (tab === 'mapas') {
       el.detailBody.innerHTML = `

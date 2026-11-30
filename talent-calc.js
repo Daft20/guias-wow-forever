@@ -1,6 +1,43 @@
-export function renderTalentCalculator(container, treeData, presetOrder = null) {
+function escAttr(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function resolveIconFile(icon) {
+  if (!icon) return 'inv_misc_questionmark.jpg';
+  return icon.includes('.') ? icon : `${icon}.png`;
+}
+
+export function encodeBuild(trees, state) {
+  return trees.map((tree, tIdx) => {
+    const sorted = [...tree.tal].sort((a, b) => (a[0] - b[0]) || (a[1] - b[1]));
+    const digits = sorted.map(([r, c]) => String(Math.min(9, state[tIdx][`${r}-${c}`] || 0))).join('');
+    return digits.replace(/0+$/, '') || '0';
+  }).join('-');
+}
+
+export function decodeBuild(code, trees) {
+  const state = trees.map(() => ({}));
+  if (!code || typeof code !== 'string') return state;
+  const parts = code.split('-');
+  trees.forEach((tree, tIdx) => {
+    const str = parts[tIdx] || '';
+    const sorted = [...tree.tal].sort((a, b) => (a[0] - b[0]) || (a[1] - b[1]));
+    sorted.forEach(([r, c, max], i) => {
+      const n = Number(str[i] || 0);
+      if (n > 0) state[tIdx][`${r}-${c}`] = Math.min(max, n);
+    });
+  });
+  return state;
+}
+
+export function renderTalentCalculator(container, treeData, presetOrder = null, options = {}) {
   const MAX_POINTS = 51;
   const trees = treeData.arboles;
+  const className = options.className || treeData.clase || 'Mago';
   let state = trees.map(() => ({}));
   let targetLevel = 60;
 
@@ -81,7 +118,17 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
     return valid;
   }
 
-  if (presetOrder) applyOrderUpTo(presetOrder, 60);
+  if (options.initialCode) {
+    state = decodeBuild(options.initialCode, trees);
+  } else if (presetOrder) {
+    applyOrderUpTo(presetOrder, 60);
+  }
+
+  function notifyChange() {
+    if (typeof options.onChange === 'function') {
+      options.onChange(encodeBuild(trees, state));
+    }
+  }
 
   function draw() {
     const pts = totalPoints();
@@ -103,6 +150,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
               </label>
               <button class="cta ghost calc-btn" id="calcPresetBtn" type="button">Cargar build de la guía</button>
             ` : ''}
+            <button class="cta ghost calc-btn" id="calcShareBtn" type="button">Copiar link de mi build</button>
             <button class="cta ghost calc-btn" id="calcResetBtn" type="button">Reiniciar</button>
           </div>
         </div>
@@ -119,13 +167,19 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
                 }
                 const [, , max, name, icon] = tal;
                 const desc = tal[5] || `Rango máximo: ${max} puntos`;
+                const iconSrc = `assets/talentos/${resolveIconFile(icon)}`;
                 const cur = state[tIdx][`${r}-${c}`] || 0;
                 const avail = canAdd(tIdx, tal);
                 const maxed = cur >= max;
                 const cls = maxed ? 'maxed' : cur > 0 ? 'active' : avail ? 'avail' : 'locked';
                 cells.push(`
-                  <button class="tal-node ${cls}" type="button" data-t="${tIdx}" data-r="${r}" data-c="${c}" title="${name} (${cur}/${max}) — ${desc}">
-                    <img src="assets/talentos/${icon}.png" alt="${name}" loading="lazy" />
+                  <button class="tal-node ${cls}" type="button"
+                    data-t="${tIdx}" data-r="${r}" data-c="${c}"
+                    data-tt-name="${escAttr(name)}"
+                    data-tt-meta="${escAttr(`${tree.nombre} · Rango ${cur}/${max}`)}"
+                    data-tt-icon="${escAttr(iconSrc)}"
+                    data-tt-desc="${escAttr(desc)}">
+                    <img src="${iconSrc}" alt="${escAttr(name)}" loading="lazy" />
                     <span class="tal-rank">${cur}/${max}</span>
                   </button>
                 `);
@@ -134,7 +188,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
             return `
               <div class="tal-tree">
                 <div class="tal-tree-head">
-                  <img src="${tree.icono}" alt="${tree.nombre}" />
+                  <img src="${tree.icono}" alt="${escAttr(tree.nombre)}" />
                   <span>${tree.nombre}</span>
                   <strong>${counts[tIdx]}</strong>
                 </div>
@@ -145,7 +199,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
             `;
           }).join('')}
         </div>
-        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su detalle en WoW Forever.</div>
+        <div id="calcTooltip" class="calc-info">Pasa el ratón o toca un talento para ver su descripción de WoW Forever.</div>
       </div>
     `;
 
@@ -165,6 +219,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
       btn.addEventListener('click', () => {
         if (canAdd(tIdx, tal)) {
           state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) + 1;
+          notifyChange();
           draw();
         }
       });
@@ -173,6 +228,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
         e.preventDefault();
         if (canRemove(tIdx, tal)) {
           state[tIdx][`${r}-${c}`] = (state[tIdx][`${r}-${c}`] || 0) - 1;
+          notifyChange();
           draw();
         }
       });
@@ -180,14 +236,32 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
 
     container.querySelector('#calcResetBtn').addEventListener('click', () => {
       state = trees.map(() => ({}));
+      notifyChange();
       draw();
     });
+
+    const shareBtn = container.querySelector('#calcShareBtn');
+    if (shareBtn) {
+      shareBtn.addEventListener('click', () => {
+        const code = encodeBuild(trees, state);
+        const hash = `calculadora?c=${encodeURIComponent(className)}&b=${code}`;
+        const url = `${location.origin}${location.pathname}#${hash}`;
+        if (typeof options.onShare === 'function') {
+          options.onShare(url, hash);
+        } else {
+          navigator.clipboard.writeText(url);
+        }
+        shareBtn.textContent = '¡Link copiado!';
+        setTimeout(() => (shareBtn.textContent = 'Copiar link de mi build'), 1800);
+      });
+    }
 
     const presetBtn = container.querySelector('#calcPresetBtn');
     if (presetBtn) {
       presetBtn.addEventListener('click', () => {
         targetLevel = 60;
         applyOrderUpTo(presetOrder, 60);
+        notifyChange();
         draw();
       });
     }
@@ -197,6 +271,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null) 
       slider.addEventListener('input', e => {
         targetLevel = Number(e.target.value);
         applyOrderUpTo(presetOrder, targetLevel);
+        notifyChange();
         draw();
       });
     }
