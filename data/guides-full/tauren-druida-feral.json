@@ -1871,11 +1871,197 @@
         ],
         "rows": [
           [
-            "#showtool /cast [sw",
-            "ltip wimming] Forma acuática; [outdoors] Forma de viaje; Forma felina"
+            "1–10",
+            "Mulgore (Tauren)"
+          ],
+          [
+            "10–20",
+            "Los Baldíos, Bosque de Argénteos"
+          ],
+          [
+            "20–30",
+            "Sierra Espolón, Vallefresno, Laderas de Trabalomas"
+          ],
+          [
+            "30–40",
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina"
+          ],
+          [
+            "35–45",
+            "Riverglades (zona nueva de Forever) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
+          ],
+          [
+            "50–60",
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
+        "rich": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ ( nombres en",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "rich": "inglés de las mazmorras nuevas ). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "rich": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Por qué el Tauren es la mejor raza de Druida de la Horda",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Pisotón de guerra aturde hasta 5 enemigos: encaja perfecto con las tiradas de grupos en forma de oso.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\"> Pisotón de guerra aturde hasta 5 enemigos: encaja perfecto con las tiradas de grupos en forma de oso.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aguante +5 % de vida: más margen para tanquear.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0ef60e6c3056.jpeg\" alt=\"\" loading=\"lazy\"> Aguante +5 % de vida: más margen para tanquear.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Plainsrunning ⚠ y",
+        "rich": "Plainsrunning ⚠ y <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cultivo: llegas antes a las misiones y ganas hierbas gratis.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\"> Cultivo: llegas antes a las misiones y ganas hierbas gratis.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mulgore y Cima del Trueno: instructor y misiones de forma al lado.",
+        "rich": "Mulgore y Cima del Trueno: instructor y misiones de forma al lado.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. En grupo y mazmorras",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tanque: forma de oso, abre con",
+        "rich": "Tanque: forma de oso, abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Carga feral o Fuegolunar,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral o Fuegolunar, <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Flagelo para mantener a todos,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo para mantener a todos, <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Clamor desmoralizador en cada tirada y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Clamor desmoralizador en cada tirada y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Enfurecer al empezar. Desde el 40, Forma de oso nefasto.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"> Enfurecer al empezar. Desde el 40, Forma de oso nefasto.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu.",
+        "rich": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu. <img class=\"inline-ic\" src=\"assets/pdf-icons/599dd27d0e69.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Renacer para resucitar en combate.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/599dd27d0e69.jpeg\" alt=\"\" loading=\"lazy\"> Renacer para resucitar en combate.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Los tanques Ferales encuentran grupo al instante. Comunidad",
+        "rich": "Los tanques Ferales encuentran grupo al instante. <span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Macros recomendadas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe los nombres tal como aparecen en TU cliente.",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Una tecla para viajar",
+        "rich": "Macro 1 — Una tecla para viajar",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina",
+        "rich": "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",

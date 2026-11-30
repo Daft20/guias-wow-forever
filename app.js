@@ -131,8 +131,19 @@ const el = {
   supportModal: document.getElementById('supportModal'),
   closeSupportBtn: document.getElementById('closeSupportBtn'),
   copyBinanceBtn: document.getElementById('copyBinanceBtn'),
-  wowTooltip: document.getElementById('wowTooltip')
+  wowTooltip: document.getElementById('wowTooltip'),
+  scrollTopBtn: document.getElementById('scrollTopBtn')
 };
+
+function syncNavActive(mode) {
+  el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
+  el.openCalcBtn?.classList.toggle('active', mode === 'calc');
+}
+
+function closeDungeonModal() {
+  el.dungeonModalCard?.querySelectorAll('iframe').forEach(f => { f.src = ''; });
+  el.dungeonModal.classList.add('hidden');
+}
 
 async function loadForeverData() {
   try {
@@ -191,6 +202,22 @@ function parseCalcHash(hashStr) {
   return { cls: params.get('c') || 'Mago', build: params.get('b') || null };
 }
 
+function applyRouteFromLocation() {
+  const h = location.hash || '';
+  if (h.startsWith('#calculadora')) {
+    const { cls, build } = parseCalcHash(h);
+    openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
+  } else if (h === '#mazmorras') {
+    openDungeonsView(true);
+  } else if (h.startsWith('#guia=')) {
+    const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
+    if (found) openGuide(found, true);
+    else closeToHome(true);
+  } else {
+    closeToHome(true);
+  }
+}
+
 async function init() {
   await loadForeverData();
   renderClassFilters();
@@ -199,17 +226,8 @@ async function init() {
   bindGlobalTooltips();
   renderCatalog();
   renderDungeons();
-
-  const h = location.hash || '';
-  if (h.startsWith('#calculadora')) {
-    const { cls, build } = parseCalcHash(h);
-    openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build);
-  } else if (h === '#mazmorras') {
-    openDungeonsView();
-  } else if (h.startsWith('#guia=')) {
-    const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
-    if (found) openGuide(found);
-  }
+  if (location.hash) applyRouteFromLocation();
+  window.addEventListener('popstate', applyRouteFromLocation);
 }
 
 function renderClassFilters() {
@@ -256,8 +274,26 @@ function bindEvents() {
     const docH = document.documentElement.scrollHeight - window.innerHeight;
     const pct = docH > 0 ? Math.min(100, Math.max(0, (window.scrollY / docH) * 100)) : 0;
     el.readProgress.style.width = `${pct}%`;
+    el.scrollTopBtn?.classList.toggle('hidden', window.scrollY < 500);
     hideWowTooltip();
   }, { passive: true });
+
+  el.scrollTopBtn?.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    hideWowTooltip();
+    if (!el.lightbox.classList.contains('hidden')) {
+      el.lightbox.classList.add('hidden');
+      return;
+    }
+    if (!el.dungeonModal.classList.contains('hidden')) closeDungeonModal();
+    el.changelogModal.classList.add('hidden');
+    el.supportModal.classList.add('hidden');
+    el.reportModal.classList.add('hidden');
+  });
 
   el.factionFilters.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
@@ -280,15 +316,15 @@ function bindEvents() {
     renderCatalog();
   });
 
-  el.brandBtn.addEventListener('click', closeToHome);
+  el.brandBtn.addEventListener('click', () => closeToHome());
   el.openAoeBtn.addEventListener('click', () => {
     const aoe = GUIDES.find(g => g.id === 'trol-mago-aoe');
     if (aoe) openGuide(aoe);
   });
 
-  el.openDungeonsBtn.addEventListener('click', openDungeonsView);
-  el.teaserDungeonsBtn.addEventListener('click', openDungeonsView);
-  el.closeDungeonsBtn.addEventListener('click', closeToHome);
+  el.openDungeonsBtn.addEventListener('click', () => openDungeonsView());
+  el.teaserDungeonsBtn.addEventListener('click', () => openDungeonsView());
+  el.closeDungeonsBtn.addEventListener('click', () => closeToHome());
   el.dungeonFilters.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
@@ -297,7 +333,7 @@ function bindEvents() {
     renderDungeons();
   });
   el.dungeonModal.addEventListener('click', e => {
-    if (e.target === el.dungeonModal) el.dungeonModal.classList.add('hidden');
+    if (e.target === el.dungeonModal) closeDungeonModal();
   });
 
   el.openHotfixBtn.addEventListener('click', () => el.changelogModal.classList.remove('hidden'));
@@ -307,7 +343,7 @@ function bindEvents() {
   });
 
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc(state.activeGuide?.clase || 'Mago'));
-  el.closeCalcBtn.addEventListener('click', closeToHome);
+  el.closeCalcBtn.addEventListener('click', () => closeToHome());
 
   const openSupport = () => el.supportModal.classList.remove('hidden');
   el.openSupportBtn.addEventListener('click', openSupport);
@@ -328,7 +364,7 @@ function bindEvents() {
     btn.addEventListener('click', () => openLightbox(btn.dataset.src));
   });
 
-  el.backBtn.addEventListener('click', closeToHome);
+  el.backBtn.addEventListener('click', () => closeToHome());
   el.closeModal.addEventListener('click', () => el.lightbox.classList.add('hidden'));
   el.lightbox.addEventListener('click', e => {
     if (e.target === el.lightbox) el.lightbox.classList.add('hidden');
@@ -467,11 +503,14 @@ function openLightbox(src) {
   el.lightbox.classList.remove('hidden');
 }
 
-function openDungeonsView() {
+function openDungeonsView(fromPop = false) {
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
+  syncNavActive('dungeons');
   el.detailIframe.src = '';
-  location.hash = 'mazmorras';
+  if (!fromPop && location.hash !== '#mazmorras') {
+    history.pushState(null, '', '#mazmorras');
+  }
   el.catalogView.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -587,21 +626,24 @@ function openDungeonModal(d) {
       <div><strong>Consejo rápido:</strong> ${d.tip}</div>
     </div>
   `;
-  el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', () => el.dungeonModal.classList.add('hidden'));
+  el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', closeDungeonModal);
   el.dungeonModalCard.querySelectorAll('.map-card').forEach(c => {
     c.addEventListener('click', () => openLightbox(c.dataset.src));
   });
   el.dungeonModal.classList.remove('hidden');
 }
 
-function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selectedPreset = null) {
+function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selectedPreset = null, fromPop = false) {
   state.calcClass = selectedClass;
   delete document.body.dataset.themeClass;
   document.body.dataset.themeClass = selectedClass;
+  syncNavActive('calc');
   const hashBase = initialCode
-    ? `calculadora?c=${encodeURIComponent(selectedClass)}&b=${initialCode}`
-    : `calculadora?c=${encodeURIComponent(selectedClass)}`;
-  location.hash = hashBase;
+    ? `#calculadora?c=${encodeURIComponent(selectedClass)}&b=${initialCode}`
+    : `#calculadora?c=${encodeURIComponent(selectedClass)}`;
+  if (!fromPop && location.hash !== hashBase) {
+    history.pushState(null, '', hashBase);
+  }
   el.catalogView.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -649,13 +691,16 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function closeToHome() {
+function closeToHome(fromPop = false) {
   state.activeGuide = null;
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
+  syncNavActive('home');
   hideWowTooltip();
   el.detailIframe.src = '';
-  history.replaceState(null, '', location.pathname);
+  if (!fromPop && location.hash) {
+    history.pushState(null, '', location.pathname);
+  }
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -749,11 +794,15 @@ function renderCatalog() {
   });
 }
 
-function openGuide(guide) {
+function openGuide(guide, fromPop = false) {
   state.activeGuide = guide;
   state.activeTab = 'completa';
   document.body.dataset.themeClass = guide.clase;
-  location.hash = `guia=${guide.id}`;
+  syncNavActive('guide');
+  const nextHash = `#guia=${guide.id}`;
+  if (!fromPop && location.hash !== nextHash) {
+    history.pushState(null, '', nextHash);
+  }
 
   el.catalogView.classList.add('hidden');
   el.calcView.classList.add('hidden');

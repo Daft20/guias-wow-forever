@@ -1114,13 +1114,253 @@
             "Cada crítico de la mascota le da velocidad de ataque 8 s."
           ],
           [
-            "#showto /petatt /cast!",
-            "ooltip Tir tack Tiro auto",
-            "ro automático omático",
-            ""
+            "39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bc09ad4b6b31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intimidación 1/1",
+            "Aturdimiento de 3 s."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ira de bestias 1/1",
+            "La mascota hace +50 % de daño 18 s."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ataques letales 5/5 (Puntería)",
+            "+5 % de crítico en todos tus ataques."
+          ],
+          [
+            "46–50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Afinar la puntería 5/5",
+            "Poder de Ataque igual al 100 % de tu Intelecto."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/508c6aacc59c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Matanza rápida 2/2",
+            "−2 min a Fuego rápido y +20 % al siguiente disparo tras una muerte."
+          ],
+          [
+            "53–55",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Picaduras mejoradas 3/3",
+            "+20 % de daño de Aguijón de serpiente."
+          ],
+          [
+            "56–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe43ac4a4f94.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Disparos mortales 5/5",
+            "+30 % de daño crítico a distancia."
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Alternativa Propuesta : si subes casi siempre en grupo y tu mascota no muere, puedes volver a Revivir mascota mejorado 2/2 + Entrenamiento en aguante 1/5 en los",
+        "rich": "Alternativa <span class=\"badge-src n\">Propuesta</span>: si subes casi siempre en grupo y tu mascota no muere, puedes volver a Revivir mascota mejorado 2/2 + Entrenamiento en aguante 1/5 en los",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "niveles 17–19. Los puntos de Legado (talentos de Legado) existen en Forever Blizzard ; cómo se ganan exactamente: ⚠.",
+        "rich": "niveles 17–19. Los puntos de Legado ( talentos de Legado ) existen en Forever <span class=\"badge-src b\">Blizzard</span>; cómo se ganan exactamente: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones: ahorra y gana oro mientras subes",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Desuello + Herboristería/Minería: vende el cuero ligero y medio al NPC; guarda el cuero pesado y superior, las hierbas y los minerales para la",
+        "rich": "Desuello + Herboristería / Minería: vende el cuero ligero y medio al NPC; guarda el cuero pesado y superior, las hierbas y los minerales para la",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Casa de Subastas.",
+        "rich": "Casa de Subastas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cocina + Primeros Auxilios: cocina la carne de lo que desuellas para alimentar gratis a tu mascota y usa vendas para curarte sin gastar maná.",
+        "rich": "Cocina + Primeros Auxilios: cocina la carne de lo que desuellas para alimentar gratis a tu mascota y usa vendas para curarte sin gastar maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : las Granadas de hierro del vendedor bajan a 1 plata 25 cobres; la munición de banda (Swiftfeather Arrow, Swiftstrike Shot)",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: las Granadas de hierro del vendedor bajan a 1 plata 25 cobres; la munición de banda ( Swiftfeather Arrow, Swiftstrike Shot )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ingeniería",
+        "rich": "Ingeniería",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "deja de ligarse al recogerla. Si piensas hacer bandas, Ingeniería gana valor.",
+        "rich": "deja de ligarse al recogerla. Si piensas hacer bandas, Ingeniería gana valor.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : existe el Kit de fogata de oficial y desde el 10 nov pide Cocina 90 para colocarlo (antes 140). La",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: existe el Kit de fogata de oficial y desde el 10 nov pide Cocina 90 para colocarlo ( antes 140). La",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmado desde la versión anterior",
+        "rich": "Confirmado desde la versión anterior",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Plataforma de curtido pide habilidad 125. Los talentos de Legado existen.",
+        "rich": "Plataforma de curtido pide habilidad 125. Los talentos de Legado existen.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sigue sin confirmar ⚠: Experto al nivel 10 y Artesano al 25, ganar puntos de Legado al subir profesiones a 150/225/300 y los materiales raros",
+        "rich": "Sigue sin confirmar ⚠: Experto al nivel 10 y Artesano al 25, ganar puntos de Legado al subir profesiones a 150/225/300 y los materiales raros",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "extra al desollar.",
+        "rich": "extra al desollar.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Por qué el Elfo de la noche es la mejor raza de Cazador de la Alianza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Luz de Elune sube un 10 % el crítico tuyo y de tu mascota durante 15 s: úsala junto a",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Luz de Elune sube un 10 % el crítico tuyo y de tu mascota durante 15 s: úsala junto a <img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ira de bestias y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\"> Ira de bestias y <img class=\"inline-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fuego rápido.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"> Fuego rápido.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Prontitud (+2 % de velocidad) y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Prontitud (+2 % de velocidad ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fusión de las Sombras te ayudan a moverte y a salir de peleas en JcJ.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\"> Fusión de las Sombras te ayudan a moverte y a salir de peleas en JcJ.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ruta de la Alianza en Kalimdor: Teldrassil → Costa Oscura → Vallefresno → Desolace / Las Mil Agujas → Feralas y Tanaris Propuesta . Si prefieres",
+        "rich": "Ruta de la Alianza en Kalimdor: Teldrassil → Costa Oscura → Vallefresno → Desolace / Las Mil Agujas → Feralas y Tanaris <span class=\"badge-src n\">Propuesta</span>. Si prefieres",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "los Reinos del Este, viaja en barco desde Auberdine a Menethil (Los Humedales).",
+        "rich": "los Reinos del Este, viaja en barco desde Auberdine a Menethil ( Los Humedales ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Dominio de Bestias sigue siendo de las rutas más rápidas en solitario. Desde el 10 nov, con la mascota al 115 %, cuídala con Sanar mascota en",
+        "rich": "Dominio de Bestias sigue siendo de las rutas más rápidas en solitario. Desde el 10 nov, con la mascota al 115 %, cuídala con Sanar mascota en",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "élites.",
+        "rich": "élites.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Macros recomendadas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe cada nombre tal como aparece en TU cliente (ver la tabla de nombres al final). En una macro solo se lanza una habilidad que use el tiempo global.",
+        "rich": "Escribe cada nombre tal como aparece en TU cliente ( ver la tabla de nombres al final ). En una macro solo se lanza una habilidad que use el tiempo global.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Apertura universal (mascota + auto-disparo)",
+        "rich": "Macro 1 — Apertura universal ( mascota + auto - disparo )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Tiro automático",
+        "rich": "#showtooltip Tiro automático",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Tiro automático",
+        "rich": "/cast!Tiro automático",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",

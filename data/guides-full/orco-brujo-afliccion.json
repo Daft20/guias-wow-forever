@@ -1081,15 +1081,30 @@
             "<img class=\"cell-ic\" src=\"assets/pdf-icons/249123a719b0.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/bd895096867a.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/4d014bdb0afd.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/4af0e9514051.jpeg\" alt=\"\" loading=\"lazy\">",
             "Supresión 2/5, Vitalidad vil 3/3, Égida demoníaca 2/2 y Sacrificio demoníaco 1/1",
             "Vitalidad vil: +15 % de vida y maná a tus demonios. Sacrificio demoníaco dura 2 horas."
-          ],
-          [
-            "Variant",
-            "es <span class=\"badge-src c\">Comunidad</span> <span class=\"badge-src n\">Propuesta</span>",
-            "",
-            ""
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
       },
       {
         "type": "line",

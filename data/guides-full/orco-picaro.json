@@ -1204,11 +1204,176 @@
         ],
         "rows": [
           [
-            "#showtool /startatt /cast Est /cast Gol",
-            "ltip tack tocada lpe siniestro"
+            "1–10",
+            "Durotar (Valle de los Retos), Claros de Tirisfal si empiezas como No-muerto"
+          ],
+          [
+            "10–20",
+            "Los Baldíos, Bosque de Argénteos"
+          ],
+          [
+            "20–30",
+            "Sierra Espolón, Vallefresno, Laderas de Trabalomas"
+          ],
+          [
+            "30–40",
+            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina"
+          ],
+          [
+            "35–45",
+            "Riverglades (zona nueva de Forever) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
+          ],
+          [
+            "50–60",
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
+        "rich": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ ( nombres en",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "rich": "inglés de las mazmorras nuevas ). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "rich": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Por qué el Orco es la mejor raza de Pícaro de la Horda",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Furia sangrienta: +10 % de Poder de Ataque cada 2 min, que también sube el daño de los venenos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\"> Furia sangrienta: +10 % de Poder de Ataque cada 2 min, que también sube el daño de los venenos.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Firmeza: −20 % de aturdimientos; contra otros Pícaros es enorme.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5b2515a8e876.jpeg\" alt=\"\" loading=\"lazy\"> Firmeza: −20 % de aturdimientos; contra otros Pícaros es enorme.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Trizar maldición contra lanzadores y maldiciones.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/48a8148ca0da.jpeg\" alt=\"\" loading=\"lazy\"> Trizar maldición contra lanzadores y maldiciones.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Durotar y Orgrimmar: instructor de Pícaro y venenos al lado.",
+        "rich": "Durotar y Orgrimmar: instructor de Pícaro y venenos al lado.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. En grupo y mazmorras",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Pega siempre por la espalda: los enemigos no pueden parar ni bloquear por detrás (pero así no activas Estocada).",
+        "rich": "Pega siempre por la espalda: los enemigos no pueden parar ni bloquear por detrás ( pero así no activas Estocada ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Patada a los lanzadores, Zapar (10) para quitar un enemigo del grupo antes de empezar.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> Patada a los lanzadores, Zapar (10) para quitar un enemigo del grupo antes de empezar.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hacer picadillo siempre activo;",
+        "rich": "Hacer picadillo siempre activo; <img class=\"inline-ic\" src=\"assets/pdf-icons/5a3ff5f6f6fb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Amago si el enemigo se gira hacia ti.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5a3ff5f6f6fb.jpeg\" alt=\"\" loading=\"lazy\"> Amago si el enemigo se gira hacia ti.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Macros recomendadas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe los nombres tal como aparecen en TU cliente.",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Estocada o Golpe siniestro",
+        "rich": "Macro 1 — Estocada o Golpe siniestro",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Estocada",
+        "rich": "/cast Estocada",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe siniestro",
+        "rich": "/cast Golpe siniestro",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",

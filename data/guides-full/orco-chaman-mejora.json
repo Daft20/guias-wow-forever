@@ -2395,23 +2395,160 @@
             "Riverglades (zona nueva de Forever) ⚠"
           ],
           [
-            "#showtoolt /stopcasti /cast [@mo",
-            "tip ing ouseover,exists] Choque de tierra; Choque de tierra"
+            "40–50",
+            "Tanaris, Feralas, Tierras del Interior y Tierras Inhóspitas"
           ],
           [
-            "#showtoolt /cast [@mo",
-            "tip ouseover,exists] Choque de llamas; Choque de llamas"
-          ],
-          [
-            "#showtoolt /cast [@mo",
-            "tip ouseover,exists] Onda inferior de curación; Onda inferior de curación"
-          ],
-          [
-            "#showtoolt /startatta /cast Golp",
-            "tip Golpe de tormenta ack pe de tormenta"
+            "50–60",
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno y Tierras de la Peste del Este"
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (ConquestCapped 17 nov; Icy Veins 13 nov). Mazmorras para la Horda: Sima Ígnea (Ragefire Chasm), Cuevas de los Lamentos, Castillo de Colmillo Oscuro,",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ConquestCapped 17 nov; Icy Veins 13 nov ). Mazmorras para la Horda: Sima Ígnea ( Ragefire Chasm ), Cuevas de los Lamentos, Castillo de Colmillo Oscuro,",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Cavernas de Brazanegra, Ruinas de Lordaeron, Ciudad de Dalaran, Horado Rajacieno, Monasterio Escarlata, Krol'dok Stronghold ⚠ (nombres de las nuevas en inglés).",
+        "rich": "Cavernas de Brazanegra, Ruinas de Lordaeron, Ciudad de Dalaran, Horado Rajacieno, Monasterio Escarlata, Krol &#x27; dok Stronghold ⚠ ( nombres de las nuevas en inglés ).",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Hazlas una vez por sus misiones y su arma; recuerda que con el cambio del 14 nov solo pierdes experiencia si alguien del grupo está más de 12 niveles por encima del",
+        "rich": "Hazlas una vez por sus misiones y su arma; recuerda que con el cambio del 14 nov solo pierdes experiencia si alguien del grupo está más de 12 niveles por encima del",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "enemigo.",
+        "rich": "enemigo.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe los nombres tal como aparecen en TU cliente. Propuesta (basadas en las de Mobalytics)",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente. <span class=\"badge-src n\">Propuesta</span> ( basadas en las de Mobalytics )",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Interrumpir con Choque de tierra (cualquier objetivo)",
+        "rich": "Macro 1 — Interrumpir con Choque de tierra ( cualquier objetivo )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Choque de tierra; Choque de tierra",
+        "rich": "/cast [@mouseover,exists] Choque de tierra; Choque de tierra",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Lo mismo con Choque de llamas y Choque de Escarcha: solo cambia el nombre. Puedes dejar rango 1 solo para interrumpir (más barato). Comunidad (Mobalytics)",
+        "rich": "Lo mismo con Choque de llamas y Choque de Escarcha: solo cambia el nombre. Puedes dejar rango 1 solo para interrumpir ( más barato ). <span class=\"badge-src c\">Comunidad</span> ( Mobalytics )",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Choque de llamas en varios objetivos",
+        "rich": "Macro 2 — Choque de llamas en varios objetivos",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Choque de llamas; Choque de llamas",
+        "rich": "/cast [@mouseover,exists] Choque de llamas; Choque de llamas",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Curar a un aliado con el cursor",
+        "rich": "Macro 3 — Curar a un aliado con el cursor",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Onda inferior de curación; Onda inferior de curación",
+        "rich": "/cast [@mouseover,exists] Onda inferior de curación; Onda inferior de curación",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Golpe de tormenta con ataque automático",
+        "rich": "Macro 4 — Golpe de tormenta con ataque automático",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe de tormenta",
+        "rich": "#showtooltip Golpe de tormenta",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe de tormenta",
+        "rich": "/cast Golpe de tormenta",
+        "bold": false,
+        "sz": 7.0425004959106445
       }
     ]
   },

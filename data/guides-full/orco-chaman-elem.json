@@ -789,15 +789,30 @@
             "No compres: Arma tótem Viento Furioso, Arma lengua de Fuego, Arma Estigma de Escarcha, Onda inferior de curación, Tótem Garra de piedra y Tótem piel de piedra (rango 2+), Tótem centinela, Tótem muro de viento, Visión lejana",
             "Ningún rango",
             "Ahorras todo ese oro."
-          ],
-          [
-            "",
-            "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vendedor ntura del 40: costo exacto ⚠.",
-            "ligadas al recogerla",
-            "s; depósito mínimo"
           ]
         ],
         "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de subasta a 1 cobre. La montura del 40: costo exacto ⚠.",
+        "rich": "de subasta a 1 cobre. La montura del 40: costo exacto ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -869,13 +884,187 @@
             "Tótem Nexo Terrestre inmoviliza 5 s."
           ],
           [
-            "#showto /cast F /cast M",
-            "ooltip Maestría Furia sangrient Maestría de Rel",
-            "de Relámpago a ámpago",
-            ""
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 2/3",
+            "Más daño y duración de Choque de llamas."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fca2c11136f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada del trueno 1/1",
+            "+5 % de crítico con tus relámpagos."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sobrecarga de relámpagos 3/3",
+            "30 % de un segundo rayo gratis."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Llamada de la llama 3/3",
+            "+15 % de daño de Fuego y Choque de llamas de 9 s más."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/58add8d979b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia elemental 5/5",
+            "+100 % al bonus de daño crítico."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maestría de Relámpago 1/1",
+            "Ver sección 1."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Prueba de fuego 2/2",
+            "Nova de Fuego +20 % de daño y menos reutilización."
+          ],
+          [
+            "43–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enfoque de las mareas 5/5 (Restauración)",
+            "−5 % de maná en curas."
+          ],
+          [
+            "48–50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conciencia 3/3",
+            "15 % de tu regeneración de maná sigue al lanzar."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/16ab6f1bc482.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gracia natural 2/3",
+            "Menos amenaza; completa los 10 puntos."
+          ],
+          [
+            "53",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo de agua 1/1",
+            "Maná gratis al recibir golpes y críticos."
+          ],
+          [
+            "54–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa7428490a67.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conocimiento ancestral 5/5 y Escudo de relámpagos mejorado 2/3 (Mejora)",
+            "+10 % de Intelecto y más daño del Escudo de relámpagos."
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta : toma primero los 11 puntos de Restauración (Enfoque de las mareas, Conciencia, Gracia natural",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>: toma primero los 11 puntos de Restauración ( Enfoque de las mareas, Conciencia, Gracia natural",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alternativa si te falta maná al subir",
+        "rich": "Alternativa si te falta maná al subir",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2 y Escudo de agua al nivel 20) y después Elemental. Pierdes daño del 20 al 30 pero casi no paras a beber.",
+        "rich": "2 y Escudo de agua al nivel 20) y después Elemental. Pierdes daño del 20 al 30 pero casi no paras a beber.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Minería + Desuello (o Herboristería + Alquimia): minerales y cuero pesado a la Casa de Subastas; cuero ligero y medio al NPC.",
+        "rich": "Minería + Desuello ( o Herboristería + Alquimia ): minerales y cuero pesado a la Casa de Subastas; cuero ligero y medio al NPC.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Primeros Auxilios + Cocina: las vendas ahorran maná entre peleas.",
+        "rich": "Primeros Auxilios + Cocina: las vendas ahorran maná entre peleas.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : la Coarse Grinding Stone (piedra de afilar basta, nombre ⚠) ahora da puntos hasta 90 (antes 75).",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: la Coarse Grinding Stone ( piedra de afilar basta, nombre ⚠ ) ahora da puntos hasta 90 ( antes 75).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herrería",
+        "rich": "Herrería",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : Kit de fogata de oficial con Cocina 90; Plataforma de curtido con 125; existen los talentos de Legado. Sin confirmar ⚠:",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Kit de fogata de oficial con Cocina 90; Plataforma de curtido con 125; existen los talentos de Legado. Sin confirmar ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmado",
+        "rich": "Confirmado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Experto al 10, Artesano al 25 y puntos de Legado por profesión.",
+        "rich": "Experto al 10, Artesano al 25 y puntos de Legado por profesión.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Macros recomendadas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Ráfaga (Furia sangrienta + Maestría de Relámpago)",
+        "rich": "Macro 1 — Ráfaga ( Furia sangrienta + Maestría de Relámpago )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Maestría de Relámpago",
+        "rich": "#showtooltip Maestría de Relámpago",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Maestría de Relámpago",
+        "rich": "/cast Maestría de Relámpago",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",

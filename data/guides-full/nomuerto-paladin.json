@@ -910,25 +910,231 @@
             "Segunda Sentencia de 1 min, independiente."
           ],
           [
-            "#showto /starta /cast G",
-            "ooltip Golpe Sagrado attack Golpe Sagrado",
-            "",
-            ""
+            "26–28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furia justa mejorada 3/3",
+            "−6 % de daño recibido con Furia justa."
           ],
           [
-            "#showto /starta /cast S",
-            "ooltip Sentencia attack Sentencia",
-            "",
-            ""
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dureza 3/5",
+            "Abre la fila 5."
           ],
           [
-            "#showto /stopca /cast B",
-            "ooltip Baluarte de templari asting Baluarte de templario",
-            "o",
-            ""
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Escudo Sagrado 1/1",
+            "+30 % de bloqueo y daño reflejado."
+          ],
+          [
+            "31–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
+            "La hora de la verdad 5/5",
+            "Ataques extra tras bloquear o recibir críticos."
+          ],
+          [
+            "36–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Credo férreo 3/3",
+            "+30 % de amenaza de Golpe Sagrado y −15 % de daño 6 s."
+          ],
+          [
+            "39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f2f6ef14c126.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Anticipación 1/5",
+            "Más Defensa."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Juramento de escudo 1/1",
+            "Ver sección 1."
+          ],
+          [
+            "41–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3, Búsqueda de justicia 2/2 y puntos finales",
+            "Reprensión; ajusta a tu cliente."
           ]
         ],
         "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones y trucos de experiencia",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Desuello + Minería (o Herboristería): Consagración mata varias bestias a la vez.",
+        "rich": "Desuello + Minería ( o Herboristería ): Consagración mata varias bestias a la vez.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Minería + Herrería para tus armas y escudos (la piedra de afilar basta ahora da puntos hasta 90).",
+        "rich": "Minería + Herrería para tus armas y escudos ( la piedra de afilar basta ahora da puntos hasta 90).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Primeros Auxilios + Cocina. Comer da experiencia extra, el Saco de dormir acogedor y las cajas de Suministros extraviados: ⚠. Desde el 9 nov",
+        "rich": "Primeros Auxilios + Cocina. Comer da experiencia extra, el Saco de dormir acogedor y las cajas de Suministros extraviados: ⚠. Desde el 9 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "las cajas extraviadas y los encargos de artesano también caen en mazmorras Blizzard .",
+        "rich": "las cajas extraviadas y los encargos de artesano también caen en mazmorras <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : Kit de fogata de oficial con Cocina 90; talentos de Legado existen. Sin confirmar ⚠: Experto al 10, Artesano al 25 y",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Kit de fogata de oficial con Cocina 90; talentos de Legado existen. Sin confirmar ⚠: Experto al 10, Artesano al 25 y",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmado",
+        "rich": "Confirmado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "puntos de Legado por profesión.",
+        "rich": "puntos de Legado por profesión.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Por qué el Paladín No-Muerto Protección es especial",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Según la guía original es la primera vez que existe el Paladín No-Muerto en la Horda, con historia propia en la Fortaleza Bandarion ⚠.",
+        "rich": "Según la guía original es la primera vez que existe el Paladín No - Muerto en la Horda, con historia propia en la Fortaleza Bandarion ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Como tanque entras a grupos en segundos y, desde el 9 nov, las mazmorras dan un 50 % más de experiencia.",
+        "rich": "Como tanque entras a grupos en segundos y, desde el 9 nov, las mazmorras dan un 50 % más de experiencia.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Golpe Sagrado",
+        "rich": "Macro 1 — Golpe Sagrado",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe Sagrado",
+        "rich": "#showtooltip Golpe Sagrado",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe Sagrado",
+        "rich": "/cast Golpe Sagrado",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Sentencia (y Juicio presto aparte)",
+        "rich": "Macro 2 — Sentencia ( y Juicio presto aparte )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sentencia",
+        "rich": "#showtooltip Sentencia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sentencia",
+        "rich": "/cast Sentencia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Pon",
+        "rich": "Pon <img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Juicio presto en su propio botón: tiene 1 min de reutilización y no comparte con Sentencia, así que una secuencia lo dejaría bloqueado.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Juicio presto en su propio botón: tiene 1 min de reutilización y no comparte con Sentencia, así que una secuencia lo dejaría bloqueado.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Pánico (Baluarte de templario)",
+        "rich": "Macro 3 — Pánico ( Baluarte de templario )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Baluarte de templario",
+        "rich": "#showtooltip Baluarte de templario",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Baluarte de templario",
+        "rich": "/cast Baluarte de templario",
+        "bold": false,
+        "sz": 7.0425004959106445
       },
       {
         "type": "line",

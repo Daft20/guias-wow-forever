@@ -66,26 +66,26 @@
         ],
         "rows": [
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
-            "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos ahora hace el daño correcto con Descarga de relámpagos.",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos ahora hace el daño correcto con Descarga de relámpagos.",
             "<span class=\"badge-src b\">Blizzard 9 nov</span>",
             "Tu talento clave rinde lo que debe. Sin cambios en la build."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ecbdd562cf25.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/77db76c0aec1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\">",
             "Chamán Mejora recortado: Golpe de tormenta a 100 % del daño de arma y 8 s de reutilización; Maña mental baja a 33/66/100 %; Arma vorágine da 20 % por acumulación y se activa 6-10 veces por minuto.",
             "<span class=\"badge-src b\">Blizzard 10 nov</span>",
             "No afecta a Elemental. <span class=\"badge-src b\">Blizzard</span> dijo que los cambios de Choque y Descarga de relámpagos pensados para Elemental empujaban a Mejora al equipo de Intelecto: el equipo de Intelecto y Poder con Hechizos vuelve a ser sobre todo tuyo, menos competencia al repartir botín."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Ahora puedes tener a la vez un arma imbuida y un tótem de arma (por ejemplo, <img class=\"inline-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y <img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento Furioso).",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ahora puedes tener a la vez un arma imbuida y un tótem de arma (por ejemplo, <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y <img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Viento Furioso).",
             "<span class=\"badge-src b\">Blizzard 10 nov</span>",
             "En grupo, tu Tótem Viento Furioso ya no choca con las armas imbuidas de otro chamán."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0784c7b3d64c.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Arreglado el rango 2 de <img class=\"inline-ic\" src=\"assets/pdf-icons/0784c7b3d64c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem lengua de Fuego, que no funcionaba.",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arreglado el rango 2 de <img class=\"inline-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\"> Tótem lengua de Fuego, que no funcionaba.",
             "<span class=\"badge-src b\">Blizzard 11 nov</span>",
             "Útil para cuerpo a cuerpo del grupo; tú no lo necesitas para subir."
           ],
@@ -96,7 +96,7 @@
             "Ya no es arma para Elemental."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fdaf7d91f78d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Corrección de esta guía: el orden de talentos anterior ponía Ojo de la tormenta en el nivel 24, cuando esa fila pide 15 puntos (solo tenías 14).",
             "<span class=\"badge-src c\">Comunidad</span> árbol del servidor",
             "Nuevo orden validado en la sección 7."
@@ -176,14 +176,14 @@
       {
         "type": "line",
         "plain": "25,8; 69,3), habla con el elemental y vuelve con el cuarzo. Desbloquea",
-        "rich": "25,8; 69,3), habla con el elemental y vuelve con el cuarzo. Desbloquea <img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "25,8; 69,3), habla con el elemental y vuelve con el cuarzo. Desbloquea <img class=\"inline-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem Fuerza de la tierra y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra y <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra y <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -300,7 +300,7 @@
       {
         "type": "line",
         "plain": "Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\"> Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -342,14 +342,14 @@
       {
         "type": "line",
         "plain": "Llamada de la llama: +15 % de daño de tótems de Fuego, Choque de llamas y Nova de Fuego, y alarga",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de la llama: +15 % de daño de tótems de Fuego, Choque de llamas y Nova de Fuego, y alarga <img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de la llama: +15 % de daño de tótems de Fuego, Choque de llamas y Nova de Fuego, y alarga <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Choque de llamas hasta 9 s (con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas hasta 9 s ( con",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas hasta 9 s ( con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -377,49 +377,49 @@
       {
         "type": "line",
         "plain": "cada 3,5 s como máximo) y",
-        "rich": "cada 3,5 s como máximo ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "cada 3,5 s como máximo ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Conciencia (5 % de tu regeneración de maná sigue al lanzar, por punto). Comunidad",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\"> Conciencia (5 % de tu regeneración de maná sigue al lanzar, por punto ). <span class=\"badge-src c\">Comunidad</span>",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\"> Conciencia (5 % de tu regeneración de maná sigue al lanzar, por punto ). <span class=\"badge-src c\">Comunidad</span>",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótems: los de beneficio duran más y llegan más lejos.",
-        "rich": "Tótems: los de beneficio duran más y llegan más lejos. <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Tótems: los de beneficio duran más y llegan más lejos. <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Nova de Fuego es un hechizo propio, ya no un tótem.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego es un hechizo propio, ya no un tótem. <img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego es un hechizo propio, ya no un tótem. <img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Llamada totémica trae tus",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "tótems a tus pies;",
-        "rich": "tótems a tus pies; <img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "tótems a tus pies; <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Regreso totémico los recoge. El 25 % de maná devuelto: ⚠.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico los recoge. El 25 % de maná devuelto: ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico los recoge. El 25 % de maná devuelto: ⚠.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -452,25 +452,25 @@
         ],
         "rows": [
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\">",
             "Petraforma (Stoneform)",
             "Activa · 8 s · 3 min",
             "Quita al instante sangrados, venenos y enfermedades, te da inmunidad a ellos y reduce un 10 % todo el daño físico recibido durante 8 s. <span class=\"badge-src c\">Comunidad</span> (base de datos del servidor)"
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\">",
             "Precisión de artesano",
             "Pasiva",
             "+1 % de probabilidad de golpear con todos los hechizos y ataques. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/13008abd2321.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\">",
             "Caza mayor",
             "Pasiva",
             "+5 % de daño contra bestias. <span class=\"badge-src c\">Comunidad</span>"
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/69bc2ae56e07.jpeg\" alt=\"\" loading=\"lazy\">",
             "Buscar tesoro",
             "Activa",
             "Marca tesoros cercanos en el minimapa."
@@ -481,28 +481,28 @@
       {
         "type": "line",
         "plain": "El Enano es la única raza de Chamán de la Alianza en Forever.",
-        "rich": "El Enano es la única raza de Chamán de la Alianza en Forever. <img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "El Enano es la única raza de Chamán de la Alianza en Forever. <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 6.600000381469727
       },
       {
         "type": "line",
         "plain": "Precisión de artesano (+1 % de golpe con hechizos) evita que tus relámpagos fallen contra enemigos de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\"> Precisión de artesano (+1 % de golpe con hechizos ) evita que tus relámpagos fallen contra enemigos de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"> Precisión de artesano (+1 % de golpe con hechizos ) evita que tus relámpagos fallen contra enemigos de",
         "bold": false,
         "sz": 6.600000381469727
       },
       {
         "type": "line",
         "plain": "Petraforma te da un enfriamiento defensivo. Comunidad",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma te da un enfriamiento defensivo. <span class=\"badge-src c\">Comunidad</span>",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma te da un enfriamiento defensivo. <span class=\"badge-src c\">Comunidad</span>",
         "bold": false,
         "sz": 6.600000381469727
       },
       {
         "type": "line",
         "plain": "mayor nivel, y",
-        "rich": "mayor nivel, y <img class=\"inline-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "mayor nivel, y <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 6.600000381469727
       }
@@ -533,19 +533,19 @@
             "Salta entre objetivos; sin reutilización durante Maestría de Relámpago."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
             "Choque de llamas",
             "10, 18, 28, 40, 52, 60",
             "Tu daño periódico más eficiente; dura más con Llamada de la llama."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
             "Nova de Fuego",
             "12, 22, 32, 42, 52",
             "Hechizo propio contra grupos."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Choque de tierra",
             "Rango 1 al nivel 4",
             "Interrumpe por casi 0 de maná."
@@ -563,7 +563,7 @@
             "Ver sección 1."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\">",
             "Lobo fantasmal y Regreso totémico",
             "Nivel 20",
             "Lobo para correr; Regreso totémico recoge tus tótems al terminar."
@@ -586,21 +586,21 @@
       {
         "type": "line",
         "plain": "1. Lleva",
-        "rich": "1. Lleva <img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Lleva <img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma comerrocas y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas y <img class=\"inline-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas y <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Escudo de relámpagos.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -614,14 +614,14 @@
       {
         "type": "line",
         "plain": "Descarga de relámpagos mientras el monstruo se acerca, luego",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos mientras el monstruo se acerca, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos mientras el monstruo se acerca, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Choque de llamas.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -677,21 +677,21 @@
       {
         "type": "line",
         "plain": "Campamentos de 3-4: Tótem Nexo Terrestre,",
-        "rich": "Campamentos de 3-4: Tótem Nexo Terrestre, <img class=\"inline-ic\" src=\"assets/pdf-icons/567c1c9ec178.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Campamentos de 3-4: Tótem Nexo Terrestre, <img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem de magma y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/567c1c9ec178.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma y <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma y <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Nova de Fuego; luego",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; luego <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; luego <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -826,31 +826,31 @@
         ],
         "rows": [
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
             "Descarga de relámpagos, Cadena de relámpagos, Choque de llamas, Nova de Fuego",
             "Todos los rangos",
             "El 100 % de tu daño."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/07d49f99847b.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
             "Onda de curación, Escudo de relámpagos, Tótem abrasador, Tótem Fuente de maná",
             "Todos los rangos",
             "Curación y maná."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3a95a35cca4e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3a95a35cca4e.jpeg\" alt=\"\" loading=\"lazy\">",
             "Lobo fantasmal, Regreso totémico, Purgar",
             "Rango único (Purgar: rango 1 hasta el 32)",
             "Basta para su función."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0428c55280f5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\">",
             "Choque de tierra, Choque de Escarcha",
             "Solo rango 1",
             "Cortar o frenar casi sin maná."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\">",
             "Arma comerrocas",
             "Hasta el rango 3 (nv. 16)",
             "Desde el 20 matas con relámpagos."
@@ -908,19 +908,19 @@
         "rows": [
           [
             "10–14",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Concusión 5/5",
             "+5 % de daño de Descarga, Cadena y Choque de tierra."
           ],
           [
             "15–17",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a9e9b8b218cf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a8185f1b64e2.jpeg\" alt=\"\" loading=\"lazy\">",
             "Prontitud elemental 3/3",
             "Menos tiempo de lanzamiento de tus relámpagos."
           ],
           [
             "18–19",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/760cacf05978.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Convección 2/5",
             "Menos costo de maná."
           ],
@@ -932,7 +932,7 @@
           ],
           [
             "21–23",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/760cacf05978.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Convección 5/5",
             "−10 % de maná en Choques y relámpagos."
           ],
@@ -968,7 +968,7 @@
           ],
           [
             "31–33",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\">",
             "Sobrecarga de relámpagos 3/3",
             "30 % de un segundo rayo gratis."
           ],
@@ -998,19 +998,19 @@
           ],
           [
             "43–47",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/98bd3d609490.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\">",
             "Enfoque de las mareas 5/5 (Restauración)",
             "−5 % de maná en curas."
           ],
           [
             "48–50",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
             "Conciencia 3/3",
             "15 % de tu regeneración de maná sigue al lanzar."
           ],
           [
             "51–52",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/24a393773de5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/16ab6f1bc482.jpeg\" alt=\"\" loading=\"lazy\">",
             "Gracia natural 2/3",
             "Menos amenaza; completa los 10 puntos."
           ],
@@ -1022,7 +1022,7 @@
           ],
           [
             "54–60",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/087896f8e8da.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/afea366e78a6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa7428490a67.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
             "Conocimiento ancestral 5/5 y Escudo de relámpagos mejorado 2/3 (Mejora)",
             "+10 % de Intelecto y más daño del Escudo de relámpagos."
           ]

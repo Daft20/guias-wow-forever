@@ -44,9 +44,19 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   let lastInfo = 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
 
   function getReqs(tree) {
-    if (tree.reqs) return tree.reqs;
+    if (tree.reqs) {
+      return tree.reqs.map(q => ({
+        ...q,
+        dir: q.col > q.reqCol ? 'right' : 'down',
+        len: q.col > q.reqCol ? (q.col - q.reqCol) : (q.row - q.reqRow)
+      }));
+    }
     if (!tree.ar) return [];
-    return tree.ar.map(([r, c, len]) => ({ row: r + len, col: c, reqRow: r, reqCol: c }));
+    return tree.ar.map(([r, c, len, dir]) => (
+      dir === 'right'
+        ? { row: r, col: c + len, reqRow: r, reqCol: c, len, dir: 'right' }
+        : { row: r + len, col: c, reqRow: r, reqCol: c, len, dir: 'down' }
+    ));
   }
 
   function totalInTree(tIdx) {
@@ -165,9 +175,10 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
             const cells = [];
             for (let r = 0; r < 7; r++) {
               for (let c = 0; c < 4; c++) {
+                const posStyle = `grid-row:${r + 1};grid-column:${c + 1}`;
                 const tal = tree.tal.find(t => t[0] === r && t[1] === c);
                 if (!tal) {
-                  cells.push(`<div class="tal-empty"></div>`);
+                  cells.push(`<div class="tal-empty" style="${posStyle}"></div>`);
                   continue;
                 }
                 const [, , max, name, icon] = tal;
@@ -178,7 +189,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                 const maxed = cur >= max;
                 const cls = maxed ? 'maxed' : cur > 0 ? 'active' : avail ? 'avail' : 'locked';
                 cells.push(`
-                  <button class="tal-node ${cls}" type="button"
+                  <button class="tal-node ${cls}" type="button" style="${posStyle}"
                     data-t="${tIdx}" data-r="${r}" data-c="${c}"
                     data-tt-name="${escAttr(name)}"
                     data-tt-meta="${escAttr(`${tree.nombre} · Rango ${cur}/${max}`)}"
@@ -190,6 +201,16 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                 `);
               }
             }
+            const arrows = getReqs(tree).map(req => {
+              const reqTal = tree.tal.find(t => t[0] === req.reqRow && t[1] === req.reqCol);
+              const reqCur = state[tIdx][`${req.reqRow}-${req.reqCol}`] || 0;
+              const treeReady = totalInTree(tIdx) >= req.row * 5;
+              const unlocked = Boolean(reqTal && reqCur >= reqTal[2] && treeReady);
+              const gridPos = req.dir === 'right'
+                ? `grid-row:${req.reqRow + 1};grid-column:${req.reqCol + 1}/${req.col + 2}`
+                : `grid-row:${req.reqRow + 1}/${req.row + 2};grid-column:${req.reqCol + 1}`;
+              return `<span class="tal-arrow ${req.dir} ${unlocked ? 'unlocked' : ''}" style="${gridPos}" aria-hidden="true"></span>`;
+            });
             return `
               <div class="tal-tree">
                 <div class="tal-tree-head">
@@ -198,6 +219,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                   <strong>${counts[tIdx]}</strong>
                 </div>
                 <div class="tal-grid" style="background-image: linear-gradient(rgba(11,11,14,0.72), rgba(11,11,14,0.82)), url('${tree.fondo}')">
+                  ${arrows.join('')}
                   ${cells.join('')}
                 </div>
               </div>

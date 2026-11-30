@@ -1268,15 +1268,72 @@
             "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\">",
             "Precisión 3/3 (Protección)",
             "+1 % de probabilidad de golpe por rango. Cierra los 51 puntos: 12 Sagrado / 8 Protección / 31 Reprensión."
-          ],
-          [
-            "Variant Al p <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Si ju",
-            "es Comuni principio pu Sentencia uegas con",
-            "dad (Icy Veins) uedes ir por <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Oración en vez d a mejorada y <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Convicción ant mucho poder con hechizos y Se",
-            "de <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Desvío (más maná, menos defensa). tes que <img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia santificada si quieres más daño que maná. ello de rectitud, el punto de Sello de orden puede ir a otro lado (pero Venganza lo pide)."
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins)",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oración en vez de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Oración en vez de <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Desvío (más maná, menos defensa).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Desvío ( más maná, menos defensa ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Al principio puedes ir por",
+        "rich": "Al principio puedes ir por <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia mejorada y",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia mejorada y <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Convicción antes que",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Convicción antes que <img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sentencia santificada si quieres más daño que maná.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia santificada si quieres más daño que maná.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Si juegas con mucho poder con hechizos y Sello de rectitud, el punto de Sello de orden puede ir a otro lado (pero Venganza lo pide).",
+        "rich": "Si juegas con mucho poder con hechizos y Sello de rectitud, el punto de Sello de orden puede ir a otro lado ( pero Venganza lo pide ).",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
@@ -1498,23 +1555,173 @@
         ],
         "rows": [
           [
-            "#showtool /cast Arr /cast Sen",
-            "ltip repentimiento ntencia"
+            "1–10",
+            "Bosque de Elwynn"
           ],
           [
-            "#showtool /startatt /cast Gol",
-            "ltip Golpe Sagrado tack lpe Sagrado"
+            "10–20",
+            "Páramos de Poniente, Loch Modan, Costa Oscura"
           ],
           [
-            "#showtool /cast Mar /cast Sen",
-            "ltip Martillo de justicia rtillo de justicia ntencia"
+            "20–30",
+            "Montañas Crestagrana, Bosque del Ocaso, Vallefresno"
           ],
           [
-            "#showtool /cast [@p",
-            "ltip Bendición de Protección player] Bendición de Protección"
+            "30–40",
+            "Los Humedales, Tierras Altas de Arathi, Vega de Tuercespina, Las Mil Agujas"
+          ],
+          [
+            "35–45",
+            "Riverglades (zona nueva de Forever) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
+          ],
+          [
+            "50–60",
+            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
           ]
         ],
         "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad (Icy Veins). Mazmorras útiles hasta el 30: Salón de los Feudales, Ruinas de Lordaeron, Las Minas de la Muerte, Las Mazmorras, Cavernas de Brazanegra,",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Icy Veins ). Mazmorras útiles hasta el 30: Salón de los Feudales, Ruinas de Lordaeron, Las Minas de la Muerte, Las Mazmorras, Cavernas de Brazanegra,",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Excavación: Los Humedales y Gnomeregan.",
+        "rich": "Excavación: Los Humedales y Gnomeregan.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe los nombres tal como aparecen en TU cliente. Propuesta",
+        "rich": "Escribe los nombres tal como aparecen en TU cliente. <span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Arrepentimiento + Sentencia (doble daño con Sello de orden)",
+        "rich": "Macro 1 — Arrepentimiento + Sentencia ( doble daño con Sello de orden )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Arrepentimiento",
+        "rich": "/cast Arrepentimiento",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sentencia",
+        "rich": "/cast Sentencia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Funciona porque Sentencia no usa el tiempo global y no despierta al enemigo. Comunidad (Icy Veins)",
+        "rich": "Funciona porque Sentencia no usa el tiempo global y no despierta al enemigo. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Golpe Sagrado con ataque automático",
+        "rich": "Macro 2 — Golpe Sagrado con ataque automático",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe Sagrado",
+        "rich": "#showtooltip Golpe Sagrado",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe Sagrado",
+        "rich": "/cast Golpe Sagrado",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Aturdir + Sentencia",
+        "rich": "Macro 3 — Aturdir + Sentencia",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Martillo de justicia",
+        "rich": "#showtooltip Martillo de justicia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Martillo de justicia",
+        "rich": "/cast Martillo de justicia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sentencia",
+        "rich": "/cast Sentencia",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Bendición de Protección a ti (pánico)",
+        "rich": "Macro 4 — Bendición de Protección a ti ( pánico )",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Bendición de Protección",
+        "rich": "#showtooltip Bendición de Protección",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@player] Bendición de Protección",
+        "rich": "/cast [@player] Bendición de Protección",
+        "bold": false,
+        "sz": 7.0425004959106445
       }
     ]
   },

@@ -706,15 +706,30 @@
             "No compres: Arma tótem Viento Furioso, Arma lengua de Fuego, Arma Estigma de Escarcha, Arma comerrocas tras el 16, Nova de Fuego rango 3+, Tótem de magma, Tótem Garra de piedra rango 2+, Tótem centinela, Tótem muro de viento, tótems de resistencia",
             "—",
             "Ahorras ese oro."
-          ],
-          [
-            "",
-            "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vended",
-            "dor ligadas al re",
-            "ecogerlas; depósito mínimo"
           ]
         ],
         "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard : misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: misiones de nivel 48 o más dan oro; monturas raciales de vendedor ligadas al recogerlas; depósito mínimo",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Oro nuevo desde el 10 nov",
+        "rich": "Oro nuevo desde el 10 nov",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "de subasta a 1 cobre.",
+        "rich": "de subasta a 1 cobre.",
+        "bold": false,
+        "sz": 7.649999618530273
       }
     ]
   },
