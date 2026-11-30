@@ -267,7 +267,7 @@ function renderCatalog() {
 }
 
 function openGuide(guide) {
-  state.activeTab = 'resumen';
+  state.activeTab = 'completa';
   location.hash = `guia=${guide.id}`;
   el.catalogView.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -294,8 +294,8 @@ function openGuide(guide) {
 }
 
 function renderTabs(guide) {
-  const tabs = [{ id: 'resumen', label: 'Resumen y Hotfixes' }];
-  if (guide.talentPreset || guide.talents?.length) tabs.push({ id: 'talentos', label: 'Talentos (Ventana N)' });
+  const tabs = [{ id: 'completa', label: 'Guía Completa' }];
+  if (guide.talentClass || guide.talents?.length) tabs.push({ id: 'talentos', label: 'Talentos (Ventana N)' });
   if (guide.rotation?.length || guide.spots?.length || guide.maps?.length) tabs.push({ id: 'rotacion', label: 'Rotación, Spots y Mapas' });
   if (guide.gear?.length || guide.gold?.length || guide.professions?.length) tabs.push({ id: 'equipo', label: 'Equipo, Oro y Profesiones' });
   if (guide.macros?.length) tabs.push({ id: 'macros', label: 'Macros' });
@@ -313,15 +313,74 @@ function renderTabs(guide) {
   });
 }
 
-function renderTabBody(guide) {
+function formatFullItems(items) {
+  const paras = [];
+  let buf = [];
+  const flush = () => {
+    if (!buf.length) return;
+    let txt = buf.join(' ').replace(/\s+/g, ' ').trim();
+    txt = txt
+      .replace(/\bBlizzard\b/g, '<span class="badge-src b">Blizzard</span>')
+      .replace(/\bComunidad\b/g, '<span class="badge-src c">Comunidad</span>')
+      .replace(/\bPropuesta\b/g, '<span class="badge-src n">Propuesta</span>');
+    paras.push(`<p>${enrichSpells(txt)}</p>`);
+    buf = [];
+  };
+  for (const raw of items) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith('#showtooltip') || line.startsWith('/cast') || line.startsWith('/pet') || line.startsWith('/startattack') || line.startsWith('/stop') || line.startsWith('/cancelaura')) {
+      flush();
+      paras.push(`<pre class="macro-box" style="margin:6px 0;font-family:'JetBrains Mono',monospace;font-size:13px">${line}</pre>`);
+    } else if (/^(\d+[\.–-]\d+|\d+\s|Macro\s+\d+|Nivel\s+\d+|Desde el\s+\d+)/.test(line)) {
+      flush();
+      buf.push(line);
+    } else {
+      buf.push(line);
+      if (/[.:!?]$/.test(line) && buf.join(' ').length > 140) flush();
+    }
+  }
+  flush();
+  return paras.join('');
+}
+
+async function renderTabBody(guide) {
   const tab = state.activeTab;
-  if (tab === 'resumen') {
-    const hf = guide.hotfixes?.length
-      ? `<h3>Ajustes recientes de WoW Forever</h3><ul>${guide.hotfixes.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    const rm = guide.roadmap?.length
-      ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
-    const extra = (!hf && !rm) ? `<p>${enrichSpells(guide.summary)}</p>` : '';
-    el.detailBody.innerHTML = hf + rm + extra;
+  if (tab === 'completa') {
+    el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía completa...</p>`;
+    try {
+      const res = await fetch(`data/guides-full/${guide.id}.json`);
+      if (!res.ok) throw new Error('No full JSON');
+      const sections = await res.json();
+      const toc = `
+        <div class="toc-bar">
+          ${sections.map((s, i) => `<button class="toc-pill" data-jump="sec-${i}" type="button">${s.title}</button>`).join('')}
+        </div>
+      `;
+      const body = sections.map((s, i) => `
+        <section class="full-section" id="sec-${i}">
+          <h3>${s.title}</h3>
+          ${formatFullItems(s.items)}
+        </section>
+      `).join('');
+      const mapsExtra = guide.maps?.length
+        ? `<section class="full-section" id="sec-maps"><h3>Mapas marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
+        : '';
+      el.detailBody.innerHTML = toc + body + mapsExtra;
+      el.detailBody.querySelectorAll('[data-jump]').forEach(b => {
+        b.addEventListener('click', () => {
+          document.getElementById(b.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+      el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+    } catch {
+      const hf = guide.hotfixes?.length ? `<h3>Ajustes recientes</h3><ul>${guide.hotfixes.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+      const rm = guide.roadmap?.length ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+      const rot = guide.rotation?.length ? `<h3>Rotación</h3><ul>${guide.rotation.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+      const maps = guide.maps?.length ? `<h3>Mapas marcados</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div>` : '';
+      el.detailBody.innerHTML = hf + rm + rot + maps || `<p>${enrichSpells(guide.summary)}</p>`;
+      el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
+    }
   } else if (tab === 'talentos') {
     el.detailBody.innerHTML = `<div id="guideCalcSlot"></div><div id="guideTalTable"></div>`;
     const entry = guide.talentClass ? TREE_REGISTRY[guide.talentClass] : null;

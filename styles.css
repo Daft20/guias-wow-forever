@@ -434,3 +434,44 @@ img { max-width: 100%; display: block; }
 .report-form input:focus, .report-form select:focus, .report-form textarea:focus { border-color: var(--gold); }
 .report-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 4px; }
 .report-status { font-size: 13px; color: var(--gold); }
+
+/* Guía completa: índice de secciones y lectura */
+.toc-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px 14px;
+  margin-bottom: 22px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.toc-pill {
+  background: #0e0e11;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.toc-pill:hover { color: var(--gold); border-color: var(--gold); }
+.full-section {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.full-section:first-of-type { border-top: 0; padding-top: 0; }
+.full-section p { margin: 8px 0; max-width: 78ch; color: #ddd6c8; font-size: 15px; line-height: 1.65; }
+.badge-src {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin: 0 3px;
+}
+.badge-src.b { background: #1f5fa8; color: #fff; }
+.badge-src.c { background: #4a4a52; color: #fff; }
+.badge-src.n { background: #2e7d32; color: #fff; }
