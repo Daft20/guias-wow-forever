@@ -60,6 +60,7 @@ export const GUIDES = [
       'Opción Trizar (29+): sobre Nova mete Fogonazo + Cono de frío (+50 % crítico) → paso atrás → Ventisca o Deflagración.'
     ],
     spots: [
+      ['1–13', 'Durotar → Los Baldíos', 'Valle de los Retos → Poblado Sen\'jin → Cerrotajo (misiones rápidas)'],
       ['14–19', 'Los Baldíos', 'Leones y zancudas cerca de El Cruce'],
       ['20–23', 'Bosque de Argénteos / Baldíos', 'Isla de Fenris o Excavación Bael\'Dun'],
       ['22–26', 'Laderas de Trabalomas', 'Campos de Trabalomas (granjeros humanos)'],
@@ -73,6 +74,7 @@ export const GUIDES = [
       ['55–60', 'Tierras de la Peste', 'Bosque de la Peste / Campamentos Escarlata']
     ],
     maps: [
+      { title: 'Durotar (Nv. 1–13 · Arranque Trol)', src: 'assets/mapas/durotar_marcado.jpg' },
       { title: 'Los Baldíos (Nv. 14–23)', src: 'assets/mapas/barrens_marcado.jpg' },
       { title: 'Laderas de Trabalomas (Nv. 22–30)', src: 'assets/mapas/hillsbrad_marcado.jpg' },
       { title: 'Tierras Altas de Arathi (Nv. 30–35)', src: 'assets/mapas/arathi_marcado.jpg' },

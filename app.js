@@ -1,6 +1,7 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
 import { ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
 import { renderTalentCalculator } from './talent-calc.js';
+import { enrichSpells } from './data/spell-icons.js';
 
 const state = {
   faction: 'all',
@@ -31,7 +32,15 @@ const el = {
   detailBody: document.getElementById('detailBody'),
   lightbox: document.getElementById('lightbox'),
   modalImg: document.getElementById('modalImg'),
-  closeModal: document.getElementById('closeModal')
+  closeModal: document.getElementById('closeModal'),
+  openReportBtn: document.getElementById('openReportBtn'),
+  footerReportBtn: document.getElementById('footerReportBtn'),
+  reportModal: document.getElementById('reportModal'),
+  closeReportBtn: document.getElementById('closeReportBtn'),
+  reportForm: document.getElementById('reportForm'),
+  reportGuideInput: document.getElementById('reportGuideInput'),
+  reportSubmitBtn: document.getElementById('reportSubmitBtn'),
+  reportStatus: document.getElementById('reportStatus')
 };
 
 function init() {
@@ -93,6 +102,48 @@ function bindEvents() {
   el.closeModal.addEventListener('click', () => el.lightbox.classList.add('hidden'));
   el.lightbox.addEventListener('click', e => {
     if (e.target === el.lightbox) el.lightbox.classList.add('hidden');
+  });
+
+  const openReport = () => {
+    el.reportStatus.textContent = '';
+    const activeTitle = el.detailHeader.querySelector('h2')?.textContent || '';
+    if (!el.detailView.classList.contains('hidden') && activeTitle) {
+      el.reportGuideInput.value = activeTitle;
+    }
+    el.reportModal.classList.remove('hidden');
+  };
+  el.openReportBtn.addEventListener('click', openReport);
+  el.footerReportBtn.addEventListener('click', openReport);
+  el.closeReportBtn.addEventListener('click', () => el.reportModal.classList.add('hidden'));
+  el.reportModal.addEventListener('click', e => {
+    if (e.target === el.reportModal) el.reportModal.classList.add('hidden');
+  });
+
+  el.reportForm.addEventListener('submit', async e => {
+    e.preventDefault();
+    el.reportSubmitBtn.disabled = true;
+    el.reportStatus.textContent = 'Enviando...';
+    const data = Object.fromEntries(new FormData(el.reportForm));
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/fabianenriqueflores20@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          _subject: `[WoW Forever Guías] ${data.tipo}`,
+          Tipo: data.tipo,
+          Guia: data.guia || 'General',
+          Mensaje: data.mensaje,
+          Contacto: data.contacto || 'No indicado'
+        })
+      });
+      if (!res.ok) throw new Error('Error de envío');
+      el.reportStatus.textContent = '¡Enviado! Gracias por ayudar a mejorar las guías.';
+      el.reportForm.reset();
+    } catch {
+      el.reportStatus.textContent = 'No se pudo enviar directo. Escríbeme a fabianenriqueflores20@gmail.com';
+    } finally {
+      el.reportSubmitBtn.disabled = false;
+    }
   });
 }
 
@@ -245,10 +296,10 @@ function renderTabBody(guide) {
   const tab = state.activeTab;
   if (tab === 'resumen') {
     const hf = guide.hotfixes?.length
-      ? `<h3>Ajustes recientes de WoW Forever</h3><ul>${guide.hotfixes.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+      ? `<h3>Ajustes recientes de WoW Forever</h3><ul>${guide.hotfixes.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
     const rm = guide.roadmap?.length
-      ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
-    const extra = (!hf && !rm) ? `<p>${guide.summary}</p>` : '';
+      ? `<h3>Hoja de ruta 1–60</h3><ul>${guide.roadmap.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+    const extra = (!hf && !rm) ? `<p>${enrichSpells(guide.summary)}</p>` : '';
     el.detailBody.innerHTML = hf + rm + extra;
   } else if (tab === 'talentos') {
     el.detailBody.innerHTML = `<div id="guideCalcSlot"></div><div id="guideTalTable"></div>`;
@@ -261,22 +312,22 @@ function renderTabBody(guide) {
         <h3 style="margin-top:26px">Orden recomendado nivel por nivel</h3>
         <table>
           <thead><tr><th style="width:14%">Niveles</th><th style="width:34%">Talento</th><th>Por qué se elige</th></tr></thead>
-          <tbody>${guide.talents.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody>
+          <tbody>${guide.talents.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${enrichSpells(r[1])}</td><td>${enrichSpells(r[2])}</td></tr>`).join('')}</tbody>
         </table>
       `;
     }
   } else if (tab === 'rotacion') {
-    const rot = guide.rotation?.length ? `<h3>Rotación paso a paso</h3><ul>${guide.rotation.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    const rot = guide.rotation?.length ? `<h3>Rotación paso a paso</h3><ul>${guide.rotation.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
     const spots = guide.spots?.length
-      ? `<h3>Spots de farmeo (XP/hora)</h3><table><thead><tr><th>Nivel</th><th>Zona</th><th>Spot exacto</th></tr></thead><tbody>${guide.spots.map(s => `<tr><td><strong>${s[0]}</strong></td><td>${s[1]}</td><td>${s[2]}</td></tr>`).join('')}</tbody></table>` : '';
+      ? `<h3>Spots de farmeo (XP/hora)</h3><table><thead><tr><th>Nivel</th><th>Zona</th><th>Spot exacto</th></tr></thead><tbody>${guide.spots.map(s => `<tr><td><strong>${s[0]}</strong></td><td>${s[1]}</td><td>${enrichSpells(s[2])}</td></tr>`).join('')}</tbody></table>` : '';
     const maps = guide.maps?.length
       ? `<h3>Mapas marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div>` : '';
     el.detailBody.innerHTML = rot + spots + maps;
     el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
   } else if (tab === 'equipo') {
-    const g = guide.gear?.length ? `<h3>Equipo y estadísticas</h3><ul>${guide.gear.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
-    const o = guide.gold?.length ? `<h3>Ahorro de oro en el instructor</h3><ul>${guide.gold.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
-    const p = guide.professions?.length ? `<h3>Profesiones recomendadas</h3><ul>${guide.professions.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
+    const g = guide.gear?.length ? `<h3>Equipo y estadísticas</h3><ul>${guide.gear.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+    const o = guide.gold?.length ? `<h3>Ahorro de oro en el instructor</h3><ul>${guide.gold.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
+    const p = guide.professions?.length ? `<h3>Profesiones recomendadas</h3><ul>${guide.professions.map(x => `<li>${enrichSpells(x)}</li>`).join('')}</ul>` : '';
     el.detailBody.innerHTML = g + o + p;
   } else if (tab === 'macros') {
     el.detailBody.innerHTML = `

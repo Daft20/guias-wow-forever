@@ -16,8 +16,9 @@
       <header class="hero">
         <div class="hero-top">
           <span class="tag">DaftPlay · WoW Forever · Parche 1.60.1</span>
-          <div style="display:flex;gap:14px;align-items:center;">
+          <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;">
             <button id="openCalcBtn" class="link-btn" type="button">Calculadora de Talentos (Mago)</button>
+            <button id="openReportBtn" class="link-btn" type="button">Reportar error / Sugerir</button>
             <a class="yt-link" href="https://www.youtube.com/@daftplaygg" target="_blank" rel="noopener">YouTube @daftplaygg</a>
           </div>
         </div>
@@ -126,12 +127,50 @@
     <footer class="footer">
       <div class="handle">DaftPlay</div>
       <p>Guías creadas para la comunidad de World of Warcraft: Forever · Contenido no oficial de Blizzard.</p>
+      <button id="footerReportBtn" class="link-btn" style="margin-top:8px" type="button">¿Encontraste un error o quieres pedir una guía? Envía un reporte →</button>
     </footer>
   </div>
 
   <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
     <button id="closeModal" class="close" type="button">Cerrar ✕</button>
     <img id="modalImg" src="" alt="Mapa ampliado" />
+  </div>
+
+  <!-- Modal Reportar / Sugerir -->
+  <div id="reportModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="report-card">
+      <div class="report-head">
+        <h3>Enviar reporte o sugerencia</h3>
+        <button id="closeReportBtn" class="link-btn" type="button">Cerrar ✕</button>
+      </div>
+      <p class="report-sub">Llega directo al correo de DaftPlay. Cuéntame si algo falló, si cambió algún talento en un hotfix o qué guía nueva necesitas.</p>
+      <form id="reportForm" class="report-form">
+        <label>
+          Tipo de mensaje
+          <select name="tipo" required>
+            <option value="Error en la página">Error o fallo en la página</option>
+            <option value="Dato desactualizado (Hotfix)">Dato desactualizado / Hotfix</option>
+            <option value="Sugerencia de nueva guía">Sugerencia o petición de guía</option>
+          </select>
+        </label>
+        <label>
+          Guía o sección (opcional)
+          <input id="reportGuideInput" name="guia" type="text" placeholder="Ej: Trol Mago AoE, Calculadora..." />
+        </label>
+        <label>
+          Mensaje
+          <textarea name="mensaje" rows="4" required placeholder="Describe el error, cambio o recomendación..."></textarea>
+        </label>
+        <label>
+          Tu correo o Discord (opcional, por si quieres respuesta)
+          <input name="contacto" type="text" placeholder="Ej: usuario#1234 o tu@correo.com" />
+        </label>
+        <div class="report-actions">
+          <button id="reportSubmitBtn" class="cta" type="submit">Enviar reporte</button>
+          <span id="reportStatus" class="report-status"></span>
+        </div>
+      </form>
+    </div>
   </div>
 
   <script type="module" src="app.js"></script>
