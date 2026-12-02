@@ -1,5 +1,32 @@
 export const FOREVER_HOTFIXES = [
   {
+    date: '1 dic 2026',
+    tag: 'Aguante, Daño & Clases',
+    title: 'Aguante a 15 de salud/punto, +25 % consumibles, +20 % daño mundo abierto y arreglos',
+    items: [
+      {
+        text: 'Sistema global: Aguante pasa de 10 a 15 de salud por punto (sobre 20) — +25 % vida leveando y +35 % al 60 —, vendas/comida/pociones/bebidas restauran +25 %, enemigos de mundo abierto hacen +20 % de daño y mazmorras 50+ hacen +10 %.',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Mago AoE 1–60'
+      },
+      {
+        text: 'Mago: Dedos de Escarcha ahora tira 1 vez por oleada de Ventisca (no por enemigo), Ventisca ya no activa Lanzamiento libre en rangos bajos y corregidos Piroexplosión (Calentamiento) y Descarga de Pirofrío (Explosión Arcana).',
+        guideId: 'gnomo-mago-escarcha',
+        guideLabel: 'Ver Gnomo Mago Escarcha'
+      },
+      {
+        text: 'Brujo, Chamán, Sacerdote, Druida, Pícaro y No-muerto: corregido Tótem Viento Furioso (poder de ataque), Súcubo/Íncubo, Arruinar/Sacrificio demoníaco/Terror de caos, Espíritu de Redención + Piedra de alma, Enfoque de las Sombras en Quemadura de maná, Clamor desmoralizador, Carga feral (Gato), Cortar y rebanar y Toque de la tumba sin romper CC.',
+        guideId: 'orco-brujo-afliccion',
+        guideLabel: 'Ver Orco Brujo Aflicción'
+      },
+      {
+        text: 'Mazmorras e ítems: botín de Jarien y Sothos en Stratholme ahora es grupal, reapariciones corregidas en La Masacre/Scholomance/Stratholme, palanca de Ciudad de Dalaran arreglada, Bastión Faucenegra ajustado y Anillo de Don Rodrigo sin restricción de clase (único con Don Julio).',
+        guideId: 'orco-guerrero-proteccion',
+        guideLabel: 'Ver Orco Guerrero Prot'
+      }
+    ]
+  },
+  {
     date: '25 nov 2026',
     tag: 'Mascotas & Paladín',
     title: 'Hotfix de mascotas (Cazador), Exorcismo crítico y Feralheart 4p',

@@ -442,7 +442,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Excelente botín y XP de rango 24–29 en Alianza antes de dar el salto a Gnomeregan o Dalaran.",
-    "tip": "Revisa bien la reliquia titánica dentro para no salir sin activar su cadena hacia Forjaz."
+    "tip": "Revisa bien la reliquia titánica dentro para no salir sin activar su cadena hacia Forjaz. (Hotfix 1 dic: reducido el efecto de podredumbre Muculet)."
   },
   {
     "id": "09-cavernas-de-brazanegra",
@@ -545,7 +545,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Equipo azul de lanzador de hechizos y gran empuje hacia nivel 33.",
-    "tip": "Coordina la visita con tu paso por Costasur / Trabalomas para recoger la misión del Emisario Jacques al subir a nivel 30."
+    "tip": "Coordina la visita con tu paso por Costasur / Trabalomas para recoger la misión del Emisario Jacques al subir a nivel 30. (Hotfix 1 dic: corregida la palanca de la rejilla de las cloacas que se quedaba bloqueada)."
   },
   {
     "id": "11-monasterio-escarlata-cementerio",
@@ -1434,7 +1434,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Anillo de Ouroboros, Sello de cabeza de águila, Anillo de Malhechor y armas/armaduras azules pre-raid nivel 58–60.",
-    "tip": "Lleva un Chamán con Tótem de Tremor o Resguardo contra el miedo: varios jefes y campeones lanzan miedo en área hacia otros pulls."
+    "tip": "Lleva un Chamán con Tótem de Tremor o Resguardo contra el miedo: varios jefes y campeones lanzan miedo en área hacia otros pulls. (Hotfix 1 dic: criaturas exteriores regresan a distancia normal y enemigos 50+ hacen +10 % daño)."
   },
   {
     "id": "28-cumbre-de-roca-negra-superior",
@@ -1634,7 +1634,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Cadena de Quel'Serrar, Agua de nivel 60 (Mago), abalorios de clase/encantamiento de cabeza y piernas.",
-    "tip": "Los 5 pilones están repartidos arriba y abajo del patio central: limpia alrededor antes de tocar los cristales para no pullear fantasmales extra."
+    "tip": "Los 5 pilones están repartidos arriba y abajo del patio central: limpia alrededor antes de tocar los cristales para no pullear fantasmales extra. (Hotfix 1 dic: Immol'thar y Tsu'zee reaparecen bien al reiniciar; mazmorras 50+ hacen +10 % daño)."
   },
   {
     "id": "32-la-masacre-norte",
@@ -1728,7 +1728,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Pechera / Yelmos de clase Tier 0 (Gandling), Llave esqueleto, Baratija Esencia espectral y abalorio / arma de Kirtonos y Ras.",
-    "tip": "NUNCA tires ni vendas tu baratija Esencia espectral tras matar a Kirtonos: la necesitas equipada para ver a los fantasmas fuera de Scholomance."
+    "tip": "NUNCA tires ni vendas tu baratija Esencia espectral tras matar a Kirtonos: la necesitas equipada para ver a los fantasmas fuera de Scholomance. (Hotfix 1 dic: Traquesangre / Rattlegore reaparece bien al reiniciar; mazmorras 50+ hacen +10 % daño)."
   },
   {
     "id": "34-stratholme",
@@ -1777,7 +1777,7 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Pantalones/Cinturones Tier 0, Riendas del Corcel de la Muerte (Barón Osahendido), Sortija de Tirion / Insignia de Cruzada y Llave de la ciudad.",
-    "tip": "Stratholme limita el grupo a 5 jugadores y las cajas rojas/verdes de suministro explotan con trampa o tratan enfermedades: cura al que la abre."
+    "tip": "Stratholme limita el grupo a 5 jugadores y las cajas rojas/verdes de suministro explotan con trampa o tratan enfermedades: cura al que la abre. Desde el 1 dic 2026, el botín de Jarien y Sothos es para todo el grupo y las mazmorras 50+ hacen +10 % de daño."
   }
 ];
 
