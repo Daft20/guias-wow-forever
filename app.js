@@ -276,30 +276,34 @@ function renderChangelog() {
     ? FOREVER_HOTFIXES
     : [FOREVER_HOTFIXES[Number(state.hotfixTab)] || FOREVER_HOTFIXES[0]];
 
-  const primaryGroup = groupsToShow[0];
+  const renderVideoBar = (group) => {
+    if (!group?.youtubeUrl && !group?.tiktokUrl) return '';
+    return `
+      <div class="chg-media-strip">
+        ${group.youtubeUrl ? `
+          <a class="chg-media-card chg-media-yt" href="${group.youtubeUrl}" target="_blank" rel="noopener">
+            ${group.thumbYoutube ? `<img class="chg-thumb-yt" src="${group.thumbYoutube}" alt="Miniatura YouTube ${group.date}" loading="lazy" />` : ''}
+            <div class="chg-media-info">
+              <span class="chg-media-kicker">YouTube · 16:9</span>
+              <span class="chg-media-cta">▶ Ver video en YouTube</span>
+            </div>
+          </a>
+        ` : ''}
+        ${group.tiktokUrl ? `
+          <a class="chg-media-card chg-media-tt" href="${group.tiktokUrl}" target="_blank" rel="noopener">
+            ${group.thumbTiktok ? `<img class="chg-thumb-tt" src="${group.thumbTiktok}" alt="Miniatura TikTok ${group.date}" loading="lazy" />` : ''}
+            <div class="chg-media-info">
+              <span class="chg-media-kicker">TikTok · 9:16</span>
+              <span class="chg-media-cta">♪ Ver video en TikTok</span>
+            </div>
+          </a>
+        ` : ''}
+      </div>
+    `;
+  };
+
   if (el.changelogVideo) {
-    if (primaryGroup?.videoYoutubeId) {
-      el.changelogVideo.innerHTML = `
-        <div class="chg-video-box">
-          <div class="video-frame">
-            <iframe src="https://www.youtube.com/embed/${primaryGroup.videoYoutubeId}" title="${primaryGroup.videoTitle || primaryGroup.title}" frameborder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-          </div>
-        </div>
-      `;
-    } else if (state.hotfixTab === '0' && primaryGroup?.videoUrlFallback) {
-      el.changelogVideo.innerHTML = `
-        <div class="chg-video-placeholder">
-          <div>
-            <strong>🎬 Video resumen del Update (${primaryGroup.date})</strong>
-            <span>¿Prefieres verlo explicado paso a paso en lugar de leer? Mira el video completo en el canal de YouTube.</span>
-          </div>
-          <a class="cta" href="${primaryGroup.videoUrlFallback}" target="_blank" rel="noopener">Ver video en YouTube →</a>
-        </div>
-      `;
-    } else {
-      el.changelogVideo.innerHTML = '';
-    }
+    el.changelogVideo.innerHTML = '';
   }
 
   el.changelogBody.innerHTML = groupsToShow.map(group => `
@@ -309,6 +313,7 @@ function renderChangelog() {
         <span class="chg-tag">${group.tag}</span>
       </div>
       <h4>${group.title}</h4>
+      ${renderVideoBar(group)}
       <ul class="chg-items">
         ${group.items.map(it => `
           <li>

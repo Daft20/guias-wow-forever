@@ -6,9 +6,13 @@ export const FOREVER_HOTFIXES = [
     tag: 'Aguante, Daño & Clases',
     title: 'Aguante +50 %, Consumibles +25 %, +20 % Daño Afuera, 6 Clases y Cofre Grupal en Stratholme',
     // Pega aquí el ID de YouTube cuando subas el video (ej: 'AbCdEf12345') para que se reproduzca directo aquí:
-    videoYoutubeId: '',
+    videoYoutubeId: '-3sR6edRqqk',
     videoTitle: 'Update 1 Dic 2026 · +50% vida por Aguante, +20% daño afuera, 6 clases y Stratholme',
-    videoUrlFallback: 'https://www.youtube.com/@daftplay-1',
+    youtubeUrl: 'https://youtu.be/-3sR6edRqqk',
+    tiktokUrl: 'https://vt.tiktok.com/ZSsgRBhyA/',
+    thumbYoutube: 'assets/updates/update-2026-12-01-yt.jpg',
+    thumbTiktok: 'assets/updates/update-2026-12-01-tt.jpg',
+    videoUrlFallback: 'https://youtu.be/-3sR6edRqqk',
     items: [
       {
         icon: 'assets/iconos/aguante.jpg',
@@ -193,10 +197,16 @@ export const FOREVER_HOTFIXES = [
   },
   {
     id: '2026-11-10',
-    date: '10–11 nov 2026',
-    shortLabel: '10–11 nov 2026',
+    date: '10–12 nov 2026',
+    shortLabel: '10–12 nov 2026',
     tag: 'Mascotas, Sentencia & Peste',
     title: 'Buffs base de mascotas, Sentencia sin consumir sello y Peste devoradora',
+    videoYoutubeId: '79dF3EC_lJY',
+    videoTitle: 'Update 12 Nov 2026 · Chamán, Brujo y Cazador',
+    youtubeUrl: 'https://youtu.be/79dF3EC_lJY',
+    tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7707358928836906258?is_from_webapp=1&sender_device=pc',
+    thumbYoutube: 'assets/updates/update-2026-11-12-yt.jpg',
+    thumbTiktok: 'assets/updates/update-2026-11-12-tt.jpg',
     items: [
       {
         icon: 'assets/talentos/ability_deathknight_hemorrhagicfever.jpg',
