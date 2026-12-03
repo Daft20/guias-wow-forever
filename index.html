@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261130d" />
-  <link rel="stylesheet" href="mobile.css?v=20261130d" media="(max-width: 720px)" />
+  <link rel="stylesheet" href="styles.css?v=20261203a" />
+  <link rel="stylesheet" href="mobile.css?v=20261203a" media="(max-width: 720px)" />
 </head>
 <body>
   <!-- Barra de progreso de lectura -->
@@ -29,6 +29,7 @@
 
       <div class="nav-actions">
         <button id="openDungeonsBtn" class="btn-glass" type="button">⚔ Mazmorras (34)</button>
+        <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> ⚡ Hotfixes (1 dic)</button>
         <button id="openCalcBtn" class="btn-glass" type="button">
           <span>⊞</span> Calculadora (Ventana N)
         </button>
@@ -46,7 +47,7 @@
         <div class="hero-inner">
           <div class="hero-badge-row">
             <span class="pill-live"><span class="pulse"></span> 22 Guías Completas · Parche 1.60.1</span>
-            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button">Hotfixes al 29 nov 2026 · Ver novedades →</button>
+            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button">🔥 Hotfixes al 1 dic 2026 · Ver cambios y video →</button>
           </div>
 
           <h1>Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
@@ -347,12 +348,14 @@
 
   <!-- Modal Últimos Hotfixes -->
   <div id="changelogModal" class="lightbox hidden" role="dialog" aria-modal="true">
-    <div class="report-card modal-wide">
+    <div class="report-card modal-wide modal-hotfix-wide">
       <div class="report-head">
-        <h3>Últimos Hotfixes de WoW Forever</h3>
+        <h3>🔥 Hotfixes Oficiales de WoW Forever</h3>
         <button id="closeChangelogBtn" class="link-btn" type="button">Cerrar ✕</button>
       </div>
-      <p class="report-sub">Cambios de noviembre 2026 ya aplicados en nuestras guías. Haz clic en cualquier enlace para abrir la guía afectada.</p>
+      <p class="report-sub">Elige la fecha para revisar los cambios nuevos o los anteriores con sus iconos, o mira el video resumen del Update.</p>
+      <div id="changelogTabs" class="chips chg-tabs" role="tablist"></div>
+      <div id="changelogVideo" class="chg-video-wrap"></div>
       <div id="changelogBody" class="changelog-list"></div>
     </div>
   </div>
@@ -377,6 +380,6 @@
     <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261130d"></script>
+  <script type="module" src="app.js?v=20261203a"></script>
 </body>
 </html>

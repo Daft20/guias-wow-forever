@@ -66,6 +66,7 @@ const CLASS_BG = {
 const state = {
   faction: 'all',
   clase: 'all',
+  hotfixTab: '0',
   search: '',
   dungeonFilter: 'all',
   activeTab: 'completa',
@@ -99,8 +100,11 @@ const el = {
   dungeonModal: document.getElementById('dungeonModal'),
   dungeonModalCard: document.getElementById('dungeonModalCard'),
   openHotfixBtn: document.getElementById('openHotfixBtn'),
+  navHotfixBtn: document.getElementById('navHotfixBtn'),
   changelogModal: document.getElementById('changelogModal'),
   closeChangelogBtn: document.getElementById('closeChangelogBtn'),
+  changelogTabs: document.getElementById('changelogTabs'),
+  changelogVideo: document.getElementById('changelogVideo'),
   changelogBody: document.getElementById('changelogBody'),
   openCalcBtn: document.getElementById('openCalcBtn'),
   closeCalcBtn: document.getElementById('closeCalcBtn'),
@@ -255,7 +259,50 @@ function renderClassFilters() {
 }
 
 function renderChangelog() {
-  el.changelogBody.innerHTML = FOREVER_HOTFIXES.map(group => `
+  if (el.changelogTabs) {
+    const tabsHtml = FOREVER_HOTFIXES.map((g, i) => `
+      <button class="chip ${state.hotfixTab === String(i) ? 'active' : ''}" data-hftab="${i}" type="button">${g.shortLabel || g.date}</button>
+    `).join('') + `<button class="chip ${state.hotfixTab === 'all' ? 'active' : ''}" data-hftab="all" type="button">Todos (${FOREVER_HOTFIXES.length})</button>`;
+    el.changelogTabs.innerHTML = tabsHtml;
+    el.changelogTabs.querySelectorAll('[data-hftab]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.hotfixTab = btn.dataset.hftab;
+        renderChangelog();
+      });
+    });
+  }
+
+  const groupsToShow = state.hotfixTab === 'all'
+    ? FOREVER_HOTFIXES
+    : [FOREVER_HOTFIXES[Number(state.hotfixTab)] || FOREVER_HOTFIXES[0]];
+
+  const primaryGroup = groupsToShow[0];
+  if (el.changelogVideo) {
+    if (primaryGroup?.videoYoutubeId) {
+      el.changelogVideo.innerHTML = `
+        <div class="chg-video-box">
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/${primaryGroup.videoYoutubeId}" title="${primaryGroup.videoTitle || primaryGroup.title}" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+      `;
+    } else if (state.hotfixTab === '0' && primaryGroup?.videoUrlFallback) {
+      el.changelogVideo.innerHTML = `
+        <div class="chg-video-placeholder">
+          <div>
+            <strong>🎬 Video resumen del Update (${primaryGroup.date})</strong>
+            <span>¿Prefieres verlo explicado paso a paso en lugar de leer? Mira el video completo en el canal de YouTube.</span>
+          </div>
+          <a class="cta" href="${primaryGroup.videoUrlFallback}" target="_blank" rel="noopener">Ver video en YouTube →</a>
+        </div>
+      `;
+    } else {
+      el.changelogVideo.innerHTML = '';
+    }
+  }
+
+  el.changelogBody.innerHTML = groupsToShow.map(group => `
     <div class="chg-group">
       <div class="chg-head">
         <span class="chg-date">${group.date}</span>
@@ -265,7 +312,13 @@ function renderChangelog() {
       <ul class="chg-items">
         ${group.items.map(it => `
           <li>
-            <span>${it.text}</span>
+            <div class="chg-item-main">
+              ${it.icon ? `<img class="chg-icon" src="${it.icon}" alt="" loading="lazy" />` : ''}
+              <div>
+                ${it.badge ? `<span class="chg-badge ${it.tone || 'gold'}">${it.badge}</span>` : ''}
+                <span class="chg-item-text">${it.text}</span>
+              </div>
+            </div>
             ${it.guideId ? `<button class="btn-glass chg-jump" data-jump-guide="${it.guideId}" type="button">${it.guideLabel} →</button>` : ''}
           </li>
         `).join('')}
@@ -368,7 +421,13 @@ function bindEvents() {
     if (e.target === el.dungeonModal) closeDungeonModal();
   });
 
-  el.openHotfixBtn.addEventListener('click', () => el.changelogModal.classList.remove('hidden'));
+  const openHotfixes = () => {
+    state.hotfixTab = '0';
+    renderChangelog();
+    el.changelogModal.classList.remove('hidden');
+  };
+  el.openHotfixBtn.addEventListener('click', openHotfixes);
+  el.navHotfixBtn?.addEventListener('click', openHotfixes);
   el.closeChangelogBtn.addEventListener('click', () => el.changelogModal.classList.add('hidden'));
   el.changelogModal.addEventListener('click', e => {
     if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
