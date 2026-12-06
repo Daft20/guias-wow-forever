@@ -248,6 +248,26 @@ img { max-width: 100%; display: block; }
 .sub { color: var(--muted); margin: 0; font-size: 14.5px; }
 
 /* Grilla Video 16:9 */
+.new-video-promo {
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; align-items: center;
+  padding: 20px; margin: 0 0 24px;
+  background: linear-gradient(135deg, rgba(230, 184, 76, 0.12), rgba(19, 23, 32, 0.94) 58%);
+  border: 1px solid rgba(230, 184, 76, 0.42); border-radius: 18px;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+}
+.new-video-promo .frame { border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.14); }
+.new-video-copy { display: grid; gap: 10px; align-content: center; }
+.new-video-copy h3 { font-size: clamp(20px, 2.2vw, 25px); font-weight: 800; line-height: 1.2; margin: 0; color: #fff; }
+.new-video-copy p { margin: 0; color: var(--fg-soft); font-size: 14.5px; line-height: 1.55; }
+.new-video-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; align-items: center; }
+.video-new-pill {
+  position: absolute; top: 12px; left: 12px; z-index: 2;
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 11px; border-radius: 999px;
+  background: linear-gradient(135deg, #f5b942, #e07b24); color: #111318;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55); pointer-events: none;
+}
 .video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .work-card {
   background: var(--surface); backdrop-filter: blur(12px);

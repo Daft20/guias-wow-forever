@@ -83,6 +83,7 @@ const el = {
   dungeonsView: document.getElementById('dungeonsView'),
   detailView: document.getElementById('detailView'),
   featuredSection: document.getElementById('featuredSection'),
+  newVideoPromo: document.getElementById('newVideoPromo'),
   videoGrid: document.getElementById('videoGrid'),
   archiveGrid: document.getElementById('archiveGrid'),
   archiveToggleWrap: document.getElementById('archiveToggleWrap'),
@@ -278,11 +279,14 @@ function renderChangelog() {
 
   const renderVideoBar = (group) => {
     if (!group?.youtubeUrl && !group?.tiktokUrl) return '';
+    const ytThumb = group.thumbYoutube
+      ? `<img class="chg-thumb-yt" src="${group.thumbYoutube}" alt="Miniatura YouTube ${group.date}" loading="lazy" />`
+      : (group.videoYoutubeId ? `<img class="chg-thumb-yt" src="https://i.ytimg.com/vi/${group.videoYoutubeId}/maxresdefault.jpg" data-yt-id="${group.videoYoutubeId}" alt="Miniatura YouTube ${group.date}" loading="lazy" />` : '');
     return `
       <div class="chg-media-strip">
         ${group.youtubeUrl ? `
           <a class="chg-media-card chg-media-yt" href="${group.youtubeUrl}" target="_blank" rel="noopener">
-            ${group.thumbYoutube ? `<img class="chg-thumb-yt" src="${group.thumbYoutube}" alt="Miniatura YouTube ${group.date}" loading="lazy" />` : ''}
+            ${ytThumb}
             <div class="chg-media-info">
               <span class="chg-media-kicker">YouTube · 16:9</span>
               <span class="chg-media-cta">▶ Ver video en YouTube</span>
@@ -330,6 +334,8 @@ function renderChangelog() {
       </ul>
     </div>
   `).join('');
+
+  bindYtThumbFallbacks(el.changelogBody);
 
   el.changelogBody.querySelectorAll('[data-jump-guide]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -814,22 +820,99 @@ function matches(g) {
   return true;
 }
 
+function bindYtThumbFallbacks(root) {
+  if (!root) return;
+  const tiers = ['maxresdefault', 'sddefault', 'hqdefault'];
+  root.querySelectorAll('img[data-yt-id]').forEach(img => {
+    const id = img.dataset.ytId;
+    let idx = 0;
+    const tryNext = () => {
+      idx += 1;
+      if (idx < tiers.length) {
+        img.src = `https://i.ytimg.com/vi/${id}/${tiers[idx]}.jpg`;
+      }
+    };
+    img.addEventListener('error', tryNext);
+    img.addEventListener('load', () => {
+      if (img.naturalWidth > 0 && img.naturalWidth <= 120 && idx < tiers.length - 1) {
+        tryNext();
+      }
+    });
+    if (img.complete && img.naturalWidth <= 120) {
+      tryNext();
+    }
+  });
+}
+
+function bindVideoPlayButtons(root) {
+  if (!root) return;
+  root.querySelectorAll('.play').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const frame = btn.closest('.frame');
+      const yt = frame.dataset.yt;
+      frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${yt}?autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+    });
+  });
+}
+
 function renderCatalog() {
   const showFeatured = state.faction !== 'Alianza' && (state.clase === 'all' || state.clase === 'Mago') && !state.search;
   el.featuredSection.classList.toggle('hidden', !showFeatured);
 
   const filtered = GUIDES.filter(matches);
   const videos = filtered.filter(g => g.youtubeId);
+  const latestVideo = GUIDES.find(g => g.youtubeId && g.isNewVideo) || GUIDES.find(g => g.youtubeId);
+  const showPromo = Boolean(latestVideo && videos.some(v => v.id === latestVideo.id));
 
   document.getElementById('videoSection').classList.toggle('hidden', videos.length === 0);
 
+  if (el.newVideoPromo) {
+    if (showPromo) {
+      const color = CLASS_COLORS[latestVideo.clase] || '#e6b84c';
+      el.newVideoPromo.classList.remove('hidden');
+      el.newVideoPromo.innerHTML = `
+        <article class="new-video-promo">
+          <div class="frame" data-yt="${latestVideo.youtubeId}">
+            <span class="video-new-pill">🔥 Nuevo video</span>
+            <img src="https://i.ytimg.com/vi/${latestVideo.youtubeId}/maxresdefault.jpg" data-yt-id="${latestVideo.youtubeId}" alt="${latestVideo.title}" />
+            <button class="play" type="button" aria-label="Reproducir ${latestVideo.title}"><span>▶</span></button>
+          </div>
+          <div class="new-video-copy">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="eyebrow" style="color:var(--gold-bright)">★ Recién subido · ${latestVideo.updated}</span>
+              <span class="fac-pill ${latestVideo.faction}">${latestVideo.faction}</span>
+              <span class="eyebrow" style="color:${color}">${latestVideo.raza} · ${latestVideo.clase}</span>
+            </div>
+            <h3>${latestVideo.title}</h3>
+            <p>${latestVideo.summary}</p>
+            <div class="new-video-actions">
+              <button class="cta" data-open="${latestVideo.id}" type="button">Abrir guía maestra →</button>
+              <a class="link-btn" href="https://www.youtube.com/watch?v=${latestVideo.youtubeId}" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+              ${latestVideo.tiktokUrl ? `<a class="link-btn" href="${latestVideo.tiktokUrl}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
+            </div>
+          </div>
+        </article>
+      `;
+      bindYtThumbFallbacks(el.newVideoPromo);
+      bindVideoPlayButtons(el.newVideoPromo);
+      el.newVideoPromo.querySelectorAll('[data-open]').forEach(btn => {
+        btn.addEventListener('click', () => openDetail(btn.dataset.open));
+      });
+    } else {
+      el.newVideoPromo.classList.add('hidden');
+      el.newVideoPromo.innerHTML = '';
+    }
+  }
+
   el.videoGrid.innerHTML = videos.map(g => {
     const color = CLASS_COLORS[g.clase] || '#e6b84c';
-    const thumb = `https://i.ytimg.com/vi/${g.youtubeId}/hqdefault.jpg`;
+    const isNew = latestVideo && g.id === latestVideo.id;
+    const thumb = `https://i.ytimg.com/vi/${g.youtubeId}/maxresdefault.jpg`;
     return `
       <article class="work-card">
         <div class="frame" data-yt="${g.youtubeId}">
-          <img src="${thumb}" alt="${g.title}" loading="lazy" />
+          ${isNew ? '<span class="video-new-pill">★ Nuevo</span>' : ''}
+          <img src="${thumb}" data-yt-id="${g.youtubeId}" alt="${g.title}" loading="lazy" />
           <button class="play" type="button" aria-label="Reproducir ${g.title}"><span>▶</span></button>
         </div>
         <div class="work-body">
@@ -850,13 +933,8 @@ function renderCatalog() {
     `;
   }).join('');
 
-  el.videoGrid.querySelectorAll('.play').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const frame = btn.closest('.frame');
-      const yt = frame.dataset.yt;
-      frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${yt}?autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-    });
-  });
+  bindYtThumbFallbacks(el.videoGrid);
+  bindVideoPlayButtons(el.videoGrid);
 
   const isFiltered = state.faction !== 'all' || state.clase !== 'all' || Boolean(state.search);
   const PREVIEW_LIMIT = mobileMQ.matches ? 4 : 6;

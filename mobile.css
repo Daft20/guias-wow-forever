@@ -74,7 +74,11 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .sec-title { font-size: 20px; line-height: 1.2; }
 .sub { font-size: 13px; line-height: 1.45; }
 
-/* Videos: carrusel horizontal */
+/* Videos: promo nuevo + carrusel horizontal */
+.new-video-promo { grid-template-columns: 1fr; gap: 14px; padding: 14px; margin-bottom: 16px; border-radius: 15px; }
+.new-video-copy h3 { font-size: 18px; }
+.new-video-copy p { font-size: 13.5px; }
+.new-video-actions .cta { width: 100%; justify-content: center; }
 .video-grid { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 4px; }
 .video-grid::-webkit-scrollbar { display: none; }
 .video-grid .work-card { flex: 0 0 84%; scroll-snap-align: center; }
