@@ -93,29 +93,43 @@ export const MAGE_TREES = {
   ]
 };
 
-// Build AoE validada (16 Arcano / 0 Fuego / 35 Escarcha = 51 pts, con Dedos de Escarcha 2/2)
+// Fase 1 (Niveles 10–25 · Arcano Temprano AoE antes del reset obligatorio al 26)
+export const ORDER_MAGO_ARCANO_EARLY = [
+  [0, 0, 0, 2, 11], // Especialización en varitas 2/2 (+25% daño de varita)
+  [0, 0, 2, 3, 14], // Recuperación Arcana 3/3 (armadura según Intelecto)
+  [0, 1, 2, 5, 19], // Concentración Arcana 5/5 (Conjuro libre / Clearcasting)
+  [0, 2, 1, 3, 22], // Impacto Arcano 3/3 (+6% crítico Deflagración Arcana)
+  [0, 1, 0, 2, 24], // Sutileza Arcana 2/2 (-amenaza y protección a disipaciones)
+  [0, 3, 2, 1, 25]  // Meditación Arcana 1/3 (regeneración de maná en casteo)
+];
+
+// Build definitiva Escarcha AoE Sin Ventisca (19 Arcano / 0 Fuego / 32 Escarcha = 51 pts · Reset al Nv. 26)
 export const ORDER_MAGO_AOE = [
-  [2, 0, 1, 5, 14], // Descarga de Escarcha mejorada 5/5
-  [2, 1, 3, 3, 17], // Escarcha permanente 3/3
-  [2, 1, 2, 2, 19], // Nova de Escarcha mejorada 2/2
-  [2, 2, 1, 3, 22], // Ventisca mejorada 3/3
-  [2, 2, 0, 3, 25], // Canalización de Escarcha 3/3
-  [2, 3, 0, 2, 27], // Alcance ártico 2/2
-  [2, 3, 1, 1, 28], // Bloqueo de hielo 1/1
-  [2, 3, 3, 3, 31], // Trizar 3/3
-  [2, 4, 1, 1, 32], // Mordedura helada 1/1
-  [2, 4, 0, 3, 35], // Cono de frío mejorado 3/3
-  [2, 1, 0, 4, 39], // Fragmentos de hielo 4/5
-  [2, 6, 1, 1, 40], // Barrera de hielo 1/1
-  [0, 0, 2, 3, 43], // Recuperación Arcana 3/3
-  [0, 0, 1, 2, 45], // Canalización mejorada 2/5
-  [0, 1, 2, 5, 50], // Concentración Arcana 5/5
-  [0, 1, 0, 2, 52], // Sutileza Arcana 2/2
-  [0, 2, 1, 3, 55], // Impacto Arcano 3/3 (+6% crítico Deflagración)
-  [0, 3, 2, 1, 56], // Meditación Arcana 1/3 (maná en combate)
-  [2, 1, 0, 1, 57], // Fragmentos de hielo 5/5
-  [2, 2, 2, 1, 58], // Lanza de hielo 1/1
-  [2, 4, 2, 2, 60]  // Dedos de Escarcha 2/2 (activa Trizar y Lanza de hielo)
+  [2, 0, 2, 3, 12], // Precisión 3/3 (reset Nv. 26)
+  [2, 0, 0, 2, 14], // Custodia de Escarcha 2/2 (+30% armadura de hielo, reset Nv. 26)
+  [2, 1, 2, 2, 16], // Nova de Escarcha mejorada 2/2 (reset Nv. 26)
+  [2, 1, 3, 3, 19], // Escarcha permanente 3/3 (PROHIBIDO Mordiescarcha, reset Nv. 26)
+  [2, 2, 2, 1, 20], // Lanza de hielo 1/1 (reset Nv. 26)
+  [2, 1, 0, 4, 24], // Fragmentos de hielo 4/5 (reset Nv. 26)
+  [2, 3, 1, 1, 25], // Bloqueo de hielo 1/1 (reset Nv. 26)
+  [2, 3, 3, 1, 26], // Trizar 1/3 (completa los 17 pts iniciales del reset al Nv. 26)
+  [2, 3, 3, 2, 28], // Trizar 3/3 (+50% crítico vs congelados)
+  [2, 3, 0, 1, 29], // Alcance ártico 1/2
+  [2, 4, 1, 1, 30], // Mordedura helada 1/1 (reinicia Nova, Cono y Bloqueo)
+  [2, 4, 2, 1, 31], // Dedos de Escarcha 1/2
+  [2, 3, 0, 1, 32], // Alcance ártico 2/2 (amplía Sweet Spot de Cono de frío)
+  [2, 1, 0, 1, 33], // Fragmentos de hielo 5/5 (+100% daño crítico = doble daño)
+  [2, 4, 0, 3, 36], // Cono de frío mejorado 3/3 (+35% daño)
+  [2, 2, 0, 3, 39], // Canalización de Escarcha 3/3 (-15% costo maná)
+  [2, 6, 1, 1, 40], // Barrera de hielo 1/1 (escudo + +15% daño + cero corte)
+  [0, 0, 0, 2, 42], // Especialización en varitas 2/2 (0/3 Ventisca del 41 al 60)
+  [0, 0, 2, 3, 45], // Recuperación Arcana 3/3 (más armadura física por Intelecto)
+  [0, 1, 2, 5, 50], // Concentración Arcana 5/5 (10% Conjuro libre)
+  [0, 2, 1, 3, 53], // Impacto Arcano 3/3 (+6% crítico Deflagración Arcana)
+  [0, 1, 0, 2, 55], // Sutileza Arcana 2/2
+  [0, 3, 2, 3, 58], // Meditación Arcana 3/3 (maná activo en combate)
+  [0, 3, 0, 1, 59], // Protección Arcana 1/2
+  [2, 4, 2, 1, 60]  // Dedos de Escarcha 2/2
 ];
 
 // Build Misiones validada (3 Arcano / 0 Fuego / 48 Escarcha = 51 pts)

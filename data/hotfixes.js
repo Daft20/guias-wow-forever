@@ -1,8 +1,45 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-04',
+    date: '3–4 dic 2026',
+    shortLabel: '3–4 dic 2026 (Último)',
+    tag: 'Mago, Cazador, Paladín & Pícaro',
+    title: 'Poder gélido disipable en JcJ, ajustes a Cazador, Paladín, Pícaro y Guía Definitiva Mago AoE',
+    videoYoutubeId: 'To8wDXnnwDs',
+    videoTitle: 'Guía Definitiva Mago Farm AoE (1–60 · Sin Ventisca)',
+    youtubeUrl: 'https://www.youtube.com/watch?v=To8wDXnnwDs',
+    tiktokUrl: 'https://vt.tiktok.com/ZSsvW7Vux/',
+    items: [
+      {
+        icon: 'assets/iconos/dedos_de_escarcha.jpg',
+        badge: 'MAGO · 4 DIC + GUÍA',
+        tone: 'blue',
+        text: 'Mago: Poder gélido pasa a ser disipable en JcJ (4 dic) y la Guía Definitiva de Farm AoE 1–60 ya queda actualizada al 100 % sin Ventisca (Arcano 10–25 + reset al 26, combo Fogonazo + Cono de frío y consumibles de Forever).',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Guía Mago AoE'
+      },
+      {
+        icon: 'assets/iconos/aguante.jpg',
+        badge: 'CAZADOR & PALADÍN · 3–4 DIC',
+        tone: 'gold',
+        text: 'Cazador y Paladín (3–4 dic): ajustes de equilibrio en habilidades y escalado tras la gran actualización de Aguante (+50 % salud) y daño de mundo abierto (+20 %).',
+        guideId: 'orco-cazador-bm',
+        guideLabel: 'Ver Cazador / Paladín'
+      },
+      {
+        icon: 'assets/iconos/mazmorra.jpg',
+        badge: 'PÍCARO · 3–4 DIC',
+        tone: 'green',
+        text: 'Pícaro (3–4 dic): correcciones de combate y consistencia en habilidades de mundo abierto y campos de batalla.',
+        guideId: 'orco-picaro',
+        guideLabel: 'Ver Orco Pícaro'
+      }
+    ]
+  },
+  {
     id: '2026-12-01',
     date: '1 dic 2026',
-    shortLabel: '1 dic 2026 (Último)',
+    shortLabel: '1 dic 2026',
     tag: 'Aguante, Daño & Clases',
     title: 'Aguante +50 %, Consumibles +25 %, +20 % Daño Afuera, 6 Clases y Cofre Grupal en Stratholme',
     // Pega aquí el ID de YouTube cuando subas el video (ej: 'AbCdEf12345') para que se reproduzca directo aquí:

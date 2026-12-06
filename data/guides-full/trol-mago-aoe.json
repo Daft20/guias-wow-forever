@@ -4,91 +4,55 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Trol Mago Escarcha — Farmeo en Área (1–60)",
-        "rich": "Trol Mago Escarcha — Farmeo en Área (1–60)",
+        "plain": "Trol Mago Farm AoE — Guía Definitiva Sin Ventisca (1–60)",
+        "rich": "Trol Mago Farm AoE — Guía Definitiva Sin Ventisca (1–60)",
         "bold": true,
-        "sz": 19.994998931884766
+        "sz": 19.995
       },
       {
         "type": "line",
-        "plain": "Guía especializada para subir de nivel lo más rápido posible en la Horda mediante farmeo en área (AoE):",
-        "rich": "Guía especializada para subir de nivel lo más rápido posible en la Horda mediante farmeo en área (AoE):",
+        "plain": "Guía maestra enfocada 100 % en subir del nivel 1 al 60 en mundo abierto mediante pulls en área (AoE) SIN usar Ventisca. Nota: el farmeo de oro en mazmorras a nivel alto pertenece a otra guía aparte.",
+        "rich": "Guía maestra enfocada 100 % en subir del nivel 1 al 60 en mundo abierto mediante pulls en área (AoE) SIN usar Ventisca. Nota: el farmeo de oro en mazmorras a nivel alto pertenece a otra guía aparte.",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "qué hacer desde nivel 1/3, orden exacto de talentos (ruta Arcano 10–25 + respec a Escarcha, o Escarcha directo), rotación en Forever y",
-        "rich": "qué hacer desde nivel 1/3, orden exacto de talentos (ruta Arcano 10–25 + respec a Escarcha, o Escarcha directo), rotación en Forever y",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "rutas/spots del 1 al 60.",
-        "rich": "rutas/spots del 1 al 60.",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Guía hecha para WoW: Forever (servidor oficial Classic+), parche 1.60.1, con los hotfixes",
-        "rich": "Guía hecha para WoW: Forever (servidor oficial Classic+), parche 1.60.1, con los hotfixes",
+        "plain": "Actualizada al estado vigente de WoW: Forever (parche 1.60.1 · hotfixes verificados hasta el 4–5 de diciembre de 2026): mayor escala de salud por Aguante (15 HP/pto sobre 20), consumibles +25 %, daño enemigo +20 % en mundo abierto, Poder gélido disipable en JcJ (4 dic) y caída definitiva de Ventisca para leveo.",
+        "rich": "<b>Actualizada al estado vigente de WoW: Forever (parche 1.60.1 · hotfixes verificados hasta el 4–5 de diciembre de 2026):</b> mayor escala de salud por Aguante (15 HP/pto sobre 20), consumibles +25 %, daño enemigo +20 % en mundo abierto, Poder gélido disipable en JcJ (4 dic) y caída definitiva de Ventisca para leveo.",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "publicados hasta el 29 de noviembre de 2026. Revisión: 29 de noviembre de 2026.",
-        "rich": "publicados hasta el 29 de noviembre de 2026. Revisión: 29 de noviembre de 2026.",
+        "plain": "Blizzard confirmado en notas oficiales · Comunidad bases de datos · Propuesta recomendación de DaftPlay",
+        "rich": "<span class=\"badge-src b\">Blizzard</span> confirmado en notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos / guías · <span class=\"badge-src n\">Propuesta</span> probado por DaftPlay",
         "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Blizzard confirmado en notas oficiales · Comunidad bases de datos / guías de la comunidad · Propuesta",
-        "rich": "<span class=\"badge-src b\">Blizzard</span> confirmado en notas oficiales · <span class=\"badge-src c\">Comunidad</span> bases de datos / guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente.",
-        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente.",
-        "bold": false,
         "sz": 10.5
       }
     ]
   },
   {
-    "title": "Lo nuevo de los hotfixes (hasta el 29 de noviembre de 2026) para Mago AoE",
+    "title": "Por qué NO usar Ventisca y cómo funciona el AoE real en Forever",
     "blocks": [
       {
         "type": "table",
         "headers": [
-          "Cambio oficial",
-          "Qué haces ahora"
+          "Mecánica verificada",
+          "Qué haces en tu rotación"
         ],
         "rows": [
           [
-            "Nova de Escarcha y Ventisca: Nova de Escarcha se rompe correctamente con el daño de efectos y de Ventisca. Además, en Forever Ventisca ralentiza menos que en Classic 1.12. <span class=\"badge-src b\">Blizzard 13 nov</span> <span class=\"badge-src c\">Comunidad</span>",
-            "Nunca lances Ventisca al instante sobre una Nova. Espera al último segundo de la Nova para empezar Ventisca, o usa el combo corto: Nova → Fogonazo → Cono de frío → Deflagración Arcana."
+            "<b>Ventisca descartada (0/3):</b> en Forever Ventisca ralentiza menos, rompe Nova de Escarcha al instante, Dedos de Escarcha solo tira 1 vez por oleada y ya no activa Lanzamiento libre en rangos bajos. <span class=\"badge-src b\">Blizzard</span>",
+            "No gastes ni un cobre entrenando Ventisca ni un solo punto en Ventisca mejorada (0/3). Tu daño principal viene de Deflagración Arcana + el combo explosivo Fogonazo + Cono de frío."
           ],
           [
-            "Concentración Arcana y Fogonazo: la probabilidad de Conjuro libre se reparte entre el lanzamiento y cada misil; los ticks en el suelo de Fogonazo ya no gastan Conjuro libre. <span class=\"badge-src b\">Blizzard 9 nov</span>",
-            "Positivo para AoE: tu Conjuro libre ya no se desperdicia con el suelo de Fogonazo, úsalo para una Ventisca o Fogonazo completo gratis."
+            "<b>Salud y aguante reforzados:</b> cada punto de Aguante sobre 20 da 15 de salud y las vendas/pociones/comidas curan un +25 % frente a enemigos que pegan +20 % más duro afuera. <span class=\"badge-src b\">Blizzard</span>",
+            "Prioriza SIEMPRE Aguante + Intelecto («del Águila») y parches de armadura para juntar 7–8+ enemigos sin caer."
           ],
           [
-            "Mazmorras (límite de resets y XP): máximo 5 entradas por hora y 0 XP a todo el grupo si algún miembro supera en más de 12 niveles al enemigo. <span class=\"badge-src b\">Blizzard</span> 13–19 nov",
-            "El farmeo AoE en mundo abierto es más fiable que nunca. Si haces Zul&#x27;Farrak al 42–50, controla el reloj para no toparte con el bloqueo de 5/hora."
-          ],
-          [
-            "Nifty Stopwatch: ya no comparte reutilización con Traslación ni otros movimientos. <span class=\"badge-src b\">Blizzard 9 nov</span>",
-            "Puedes combinar ambos seguidos para juntar grupos más grandes o escapar de un pull que salió mal."
-          ],
-          [
-            "Hotfixes recientes (23–25 nov): sin cambios directos al Mago (ajustes centrados en Druida Equilibrio, mascotas de Cazador, Paladín, Guerrero y Alterac). <span class=\"badge-src b\">Blizzard 25 nov</span>",
-            "Tu build de Escarcha AoE sigue intacta y estable."
+            "<b>Mazmorras limitadas:</b> máximo 5 entradas/hora y 0 XP si alguien supera en >12 niveles al enemigo. <span class=\"badge-src b\">Blizzard</span>",
+            "El Farm AoE en mundo abierto es la ruta más rápida y constante del 1 al 60 sin bloqueos horarios."
           ]
         ],
         "hasIconCol": false
@@ -96,919 +60,236 @@
     ]
   },
   {
-    "title": "Hoja de ruta del nivel 1 al 60 (subida rápida AoE)",
+    "title": "Hoja de ruta del nivel 1 al 60 (Arcano 10–25 → Reset 26 → Escarcha AoE)",
     "blocks": [
       {
         "type": "line",
-        "plain": "Nivel 1–9 (Valle de los Retos y Durotar — Misiones rápidas): todavía no tienes hechizos de área. Tu",
-        "rich": "Nivel 1–9 (Valle de los Retos y Durotar — Misiones rápidas): todavía no tienes hechizos de área. Tu",
+        "plain": "1. Niveles 1–13 (Durotar → Los Baldíos · sin AoE):",
+        "rich": "1. Niveles 1–13 (Durotar → Los Baldíos · sin AoE):",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "única meta es llegar al nivel 10–14 lo antes posible. Usa Bola de Fuego (1–3) → Descarga de Escarcha",
-        "rich": "única meta es llegar al nivel 10–14 lo antes posible. Usa Bola de Fuego (1–3) → Descarga de Escarcha",
+        "plain": "Sube con misiones rápidas aprovechando las raciales de Trol (Iracundia +10 % velocidad de casteo 15 s, Matanza de bestias +5 % daño y Regeneración). Consigue Varita mágica menor al nivel 5 y Varita mágica mayor al nivel 13 hasta desbloquear Deflagración Arcana (14) y Fogonazo (16).",
+        "rich": "Sube con misiones rápidas aprovechando las raciales de Trol (Iracundia +10 % velocidad de casteo 15 s, Matanza de bestias +5 % daño y Regeneración). Consigue Varita mágica menor al nivel 5 y Varita mágica mayor al nivel 13 hasta desbloquear Deflagración Arcana (14) y Fogonazo (16).",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "(4) → Explosión de Fuego (6) + varita al nivel 5.",
-        "rich": "(4) → Explosión de Fuego (6) + varita al nivel 5.",
+        "plain": "2. Niveles 10–25 (Fase 1 · Arcano Temprano AoE):",
+        "rich": "2. Niveles 10–25 (Fase 1 · Arcano Temprano AoE):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Empiezas poniendo puntos en Arcano: Especialización en varitas 2/2, Recuperación Arcana 3/3, Concentración Arcana 5/5 (Lanzamiento libre), Impacto Arcano 3/3 (+6 % crítico en Deflagración Arcana), Sutileza Arcana 2/2 y Meditación Arcana 1/3.",
+        "rich": "Empiezas poniendo puntos en Arcano: Especialización en varitas 2/2, Recuperación Arcana 3/3, Concentración Arcana 5/5 (Lanzamiento libre), Impacto Arcano 3/3 (+6 % crítico en Deflagración Arcana), Sutileza Arcana 2/2 y Meditación Arcana 1/3.",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Nivel 10–13 (Durotar norte y Los Baldíos — Transición): aprendes Nova de Escarcha al 10.",
-        "rich": "Nivel 10–13 (Durotar norte y Los Baldíos — Transición): aprendes Nova de Escarcha al 10.",
+        "plain": "3. Nivel 26 (Reset obligatorio a Escarcha AoE · 0/3 Ventisca):",
+        "rich": "3. Nivel 26 (Reset obligatorio a Escarcha AoE · 0/3 Ventisca):",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Opción A (más rápida hasta el 25): sube en Arcano del 10 al 25 (Concentración Arcana + Meditación) y al 25 haces respec a Escarcha. Opción B (sin gastar oro): empiezas directo en Escarcha desde el 10.",
-        "rich": "Opción A (más rápida hasta el 25): sube en Arcano del 10 al 25 (Concentración Arcana + Meditación) y al 25 haces respec a Escarcha. Opción B (sin gastar oro): empiezas directo en Escarcha desde el 10.",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Los Baldíos aprovechando Matanza de bestias (+5 % daño).",
-        "rich": "Los Baldíos aprovechando Matanza de bestias (+5 % daño).",
+        "plain": "En cuanto llegues al nivel 26 entrenas Cono de frío y reseteas talentos al instante para pasar los 17 puntos a Escarcha (hasta Bloqueo de hielo + Trizar 1/3). PROHIBIDO Mordiescarcha (separa el grupo).",
+        "rich": "En cuanto llegues al nivel 26 entrenas Cono de frío y reseteas talentos al instante para pasar los 17 puntos a Escarcha (hasta Bloqueo de hielo + Trizar 1/3). PROHIBIDO Mordiescarcha (separa el grupo).",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Nivel 14–19 (Primer AoE corto, 3–5 enemigos): llegan Deflagración Arcana (14) y Fogonazo (16). Ya",
-        "rich": "Nivel 14–19 (Primer AoE corto, 3–5 enemigos): llegan Deflagración Arcana (14) y Fogonazo (16). Ya",
+        "plain": "4. Niveles 27–40 (Control total y Barrera de hielo):",
+        "rich": "4. Niveles 27–40 (Control total y Barrera de hielo):",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "puedes juntar grupos de 3 a 5 bestias o centauros cuerpo a cuerpo en Los Baldíos.",
-        "rich": "puedes juntar grupos de 3 a 5 bestias o centauros cuerpo a cuerpo en Los Baldíos.",
+        "plain": "Completas Trizar 3/3 (28), Mordedura helada (30), Alcance ártico 2/2 (32), Fragmentos de hielo 5/5 (33), Cono de frío mejorado 3/3 (36), Canalización de Escarcha 3/3 (39) y Barrera de hielo (40).",
+        "rich": "Completas Trizar 3/3 (28), Mordedura helada (30), Alcance ártico 2/2 (32), Fragmentos de hielo 5/5 (33), Cono de frío mejorado 3/3 (36), Canalización de Escarcha 3/3 (39) y Barrera de hielo (40).",
         "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Nivel 20–25 (Despegue AoE real y respec al 25): desbloqueas Ventisca, Traslación y Evocación; al 25 reinicias talentos si venías de Arcano para entrar con Ventisca mejorada 3/3 y haces pulls de 6–8 enemigos en Trabalomas.",
-        "rich": "Nivel 20–25 (Despegue AoE real y respec al 25): desbloqueas Ventisca, Traslación y Evocación; al 25 reinicias talentos si venías de Arcano para entrar con Ventisca mejorada 3/3 y haces pulls de 6–8 enemigos en Trabalomas.",
+        "plain": "5. Niveles 41–60 (Cierre sin tocar Ventisca 0/3):",
+        "rich": "5. Niveles 41–60 (Cierre sin tocar Ventisca 0/3):",
         "bold": true,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Orgrimmar. Con Ventisca mejorada 3/3 (niveles 20–22) pasas a pulls de 6–8 enemigos en Laderas de",
-        "rich": "Orgrimmar. Con Ventisca mejorada 3/3 (niveles 20–22) pasas a pulls de 6–8 enemigos en Laderas de",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Trabalomas.",
-        "rich": "Trabalomas.",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 26–39 (Control total): llegan Cono de frío (26), Bloqueo de hielo (28), Gema de maná (28),",
-        "rich": "Nivel 26–39 (Control total): llegan Cono de frío (26), Bloqueo de hielo (28), Gema de maná (28),",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Armadura de hielo (30) y Mordedura helada (32).",
-        "rich": "Armadura de hielo (30) y Mordedura helada (32).",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 40–60 (Velocidad máxima): Barrera de hielo (40) evita que te corten los lanzamientos y te da",
-        "rich": "Nivel 40–60 (Velocidad máxima): Barrera de hielo (40) evita que te corten los lanzamientos y te da",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "+15 % daño de Escarcha. Del 41 al 50 metes 10 puntos en Arcano para regenerar maná sin parar.",
-        "rich": "+15 % daño de Escarcha. Del 41 al 50 metes 10 puntos en Arcano para regenerar maná sin parar.",
+        "plain": "Del 41 al 60 NO se toca Ventisca: metes 19 puntos en Arcano (Varitas 2/2, Recuperación 3/3, Concentración 5/5, Impacto 3/3, Sutileza 2/2, Meditación 3/3, Protección Arcana 1/2) y cierras Dedos de Escarcha 2/2 al nivel 60.",
+        "rich": "Del 41 al 60 NO se toca Ventisca: metes 19 puntos en Arcano (Varitas 2/2, Recuperación 3/3, Concentración 5/5, Impacto 3/3, Sutileza 2/2, Meditación 3/3, Protección Arcana 1/2) y cierras Dedos de Escarcha 2/2 al nivel 60.",
         "bold": false,
         "sz": 10.5
       }
     ]
   },
   {
-    "title": "1. Qué cambia para el Mago AoE en Forever",
+    "title": "Rotación real, movimiento experto y el Combo Explosivo",
     "blocks": [
       {
         "type": "line",
-        "plain": "Prohibido Mordiescarcha en AoE: si un enemigo se queda congelado al azar mientras juntas el grupo,",
-        "rich": "Prohibido Mordiescarcha en AoE: si un enemigo se queda congelado al azar mientras juntas el grupo,",
+        "plain": "Movimiento al agrupar (Prohibido caminar hacia atrás)",
+        "rich": "Movimiento al agrupar (Prohibido caminar hacia atrás)",
         "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "1. Corre siempre en arco lateral (strafing con A/D), JAMÁS camines hacia atrás con S para no recibir golpes por la espalda ni quedar aturdido (dazed).",
+        "rich": "1. Corre siempre en arco lateral (strafing con A/D), JAMÁS camines hacia atrás con S para no recibir golpes por la espalda ni quedar aturdido (dazed).",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "se separa del resto y arruina el pull. Comunidad",
-        "rich": "se separa del resto y arruina el pull. <span class=\"badge-src c\">Comunidad</span>",
-        "bold": true,
+        "plain": "2. Llama enemigos lejanos con varita o Explosión de Fuego y usa cercas o árboles para apilarlos rápido (4–5 enemigos en pull básico, 7–8+ en pull avanzado). Recuerda que el Desarme no corta tus hechizos.",
+        "rich": "2. Llama enemigos lejanos con varita o Explosión de Fuego y usa cercas o árboles para apilarlos rápido (4–5 enemigos en pull básico, 7–8+ en pull avanzado). Recuerda que el Desarme no corta tus hechizos.",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Ventisca modificada: ralentiza menos que en Classic 1.12 y rompe la Nova de Escarcha al hacer daño.",
-        "rich": "Ventisca modificada: ralentiza menos que en Classic 1.12 y rompe la Nova de Escarcha al hacer daño.",
+        "plain": "Desgaste (100 % → 45–50 % de vida)",
+        "rich": "Desgaste (100 % → 45–50 % de vida)",
         "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Gira alrededor del paquete compacto usando pura Deflagración Arcana, guiándote por el cuadrito verde de alcance (14 yardas) del addon GuideMMO.",
+        "rich": "Gira alrededor del paquete compacto usando pura Deflagración Arcana, guiándote por el cuadrito verde de alcance (14 yardas) del addon GuideMMO.",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Por eso la base de pulls medianos (5–8 enemigos) combina Nova → Fogonazo → Cono de frío →",
-        "rich": "Por eso la base de pulls medianos (5–8 enemigos) combina Nova → Fogonazo → Cono de frío →",
+        "plain": "El Combo Explosivo (Fogonazo + Cono de frío sobre Trizar)",
+        "rich": "El Combo Explosivo (Fogonazo + Cono de frío sobre Trizar)",
         "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Cuando bajen al ~45–50 % de vida: lanza Nova de Escarcha → colócate en el Sweet Spot ampliado por Alcance ártico (dentro del cono, fuera del golpe melé) → lanza Fogonazo y presiona continuamente Cono de frío antes de que termine el casteo. Así Cono de frío impacta primero junto a Fogonazo mientras siguen congelados, aprovechando doble +50 % de crítico con Trizar.",
+        "rich": "Cuando bajen al ~45–50 % de vida: lanza Nova de Escarcha → colócate en el Sweet Spot ampliado por Alcance ártico (dentro del cono, fuera del golpe melé) → lanza Fogonazo y presiona continuamente Cono de frío antes de que termine el casteo. Así Cono de frío impacta primero junto a Fogonazo mientras siguen congelados, aprovechando doble +50 % de crítico con Trizar.",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Deflagración Arcana, reservando Ventisca para abrir distancia tras el último segundo de Nova. Blizzard",
-        "rich": "Deflagración Arcana, reservando Ventisca para abrir distancia tras el último segundo de Nova. <span class=\"badge-src b\">Blizzard</span>",
+        "plain": "Emergencias:",
+        "rich": "Emergencias:",
         "bold": true,
-        "sz": 10.5
+        "sz": 11.5
       },
       {
         "type": "line",
-        "plain": "Comunidad",
-        "rich": "<span class=\"badge-src c\">Comunidad</span>",
-        "bold": true,
-        "sz": 7.994999885559082
-      },
-      {
-        "type": "line",
-        "plain": "Varitas: ya no escalan con poder con hechizos y piden 0,5 s quieto para disparar. Siguen siendo",
-        "rich": "Varitas: ya no escalan con poder con hechizos y piden 0,5 s quieto para disparar. Siguen siendo",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "esenciales del nivel 5 al 13 para no gastar maná. Comunidad",
-        "rich": "esenciales del nivel 5 al 13 para no gastar maná. <span class=\"badge-src c\">Comunidad</span>",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Misiones 48+: dan oro directo al entregarlas; si pasas cerca de una misión rápida en tu zona de farmeo,",
-        "rich": "Misiones 48+: dan oro directo al entregarlas; si pasas cerca de una misión rápida en tu zona de farmeo,",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "entrégala. Blizzard 10 nov",
-        "rich": "entrégala. <span class=\"badge-src b\">Blizzard 10 nov</span>",
-        "bold": true,
+        "plain": "Si resisten la Nova o te rodean, pulsa doble toque de Bloqueo de hielo para juntarlos y salir al instante, seguido de Mordedura helada para reiniciar Nova de Escarcha, Cono de frío y Bloqueo de hielo.",
+        "rich": "Si resisten la Nova o te rodean, pulsa doble toque de Bloqueo de hielo para juntarlos y salir al instante, seguido de Mordedura helada para reiniciar Nova de Escarcha, Cono de frío y Bloqueo de hielo.",
+        "bold": false,
         "sz": 10.5
       }
     ]
   },
   {
-    "title": "2. Tus poderes raciales de Trol (y por qué es top para AoE)",
+    "title": "Árbol de talentos definitivo (Arcano 10–25 → Reset al 26 → 19/0/32)",
     "blocks": [
       {
         "type": "table",
         "headers": [
-          "Poder racial",
-          "Tipo",
-          "Por qué brilla en AoE"
-        ],
-        "rows": [
-          [
-            "Iracundia (Berserking)",
-            "Activa · 15 s · 3 min",
-            "+10 % de velocidad de lanzamiento durante 15 s <span class=\"badge-src c\">Comunidad</span>. Ideal para lanzar Fogonazo + Ventisca más rápido en pulls grandes."
-          ],
-          [
-            "Matanza de bestias",
-            "Pasiva",
-            "+5 % de daño contra bestias. Los primeros spots de Los Baldíos (leones, zancudas, raptores) son bestias."
-          ],
-          [
-            "Regeneración",
-            "Pasiva",
-            "+20 % de regeneración de vida (también en combate según base de datos ⚠)."
-          ]
-        ],
-        "hasIconCol": false
-      },
-      {
-        "type": "line",
-        "plain": "Ventaja oculta del Trol frente al No-muerto en AoE: la racial Toque de la tumba del No-muerto puede saltar al azar y romper tu Nova de Escarcha antes de tiempo. El Trol no sufre ese problema y mantiene el grupo congelado hasta que tú decidas golpear. Comunidad",
-        "rich": "Ventaja oculta del Trol frente al No-muerto en AoE: la racial Toque de la tumba del No-muerto puede saltar al azar y romper tu Nova de Escarcha antes de tiempo. El Trol no sufre ese problema y mantiene el grupo congelado hasta que tú decidas golpear. <span class=\"badge-src c\">Comunidad</span>",
-        "bold": false,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "3. Catálogo de poderes clave para AoE (niveles de compra)",
-    "blocks": [
-      {
-        "type": "table",
-        "headers": [
-          "Hechizo",
-          "Niveles de rango",
-          "Uso en AoE"
-        ],
-        "rows": [
-          [
-            "Nova de Escarcha",
-            "10, 26, 40, 54",
-            "Congela todo el grupo alrededor tuyo para recolocarte y meter combo crítico con Trizar."
-          ],
-          [
-            "Deflagración Arcana",
-            "14, 22, 30, 38, 46, 54",
-            "Daño instantáneo en área alrededor tuyo. Sirve para juntar agro y rematar enemigos a poca vida."
-          ]
-        ],
-        "hasIconCol": false
-      },
-      {
-        "type": "line",
-        "plain": "Fogonazo",
-        "rich": "Fogonazo",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "16, 24, 32, 40, 48,",
-        "rich": "16, 24, 32, 40, 48,",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Explosión de fuego en área sobre el grupo congelado; su daño",
-        "rich": "Explosión de fuego en área sobre el grupo congelado; su daño",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "56",
-        "rich": "56",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "inicial aprovecha Trizar.",
-        "rich": "inicial aprovecha Trizar.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Ventisca",
-        "rich": "Ventisca",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "20, 28, 36, 44, 52,",
-        "rich": "20, 28, 36, 44, 52,",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Canalizado en área. Con Ventisca mejorada 3/3 ralentiza al",
-        "rich": "Canalizado en área. Con Ventisca mejorada 3/3 ralentiza al",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "60",
-        "rich": "60",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "grupo mientras camina hacia ti.",
-        "rich": "grupo mientras camina hacia ti.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Traslación",
-        "rich": "Traslación",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "20",
-        "rich": "20",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Salto de 20 m para ganar distancia tras la Nova o escapar de",
-        "rich": "Salto de 20 m para ganar distancia tras la Nova o escapar de",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "aturdimientos.",
-        "rich": "aturdimientos.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Evocación",
-        "rich": "Evocación",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "20",
-        "rich": "20",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Recupera maná en 8 s (8 min de reutilización).",
-        "rich": "Recupera maná en 8 s (8 min de reutilización).",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cono de frío",
-        "rich": "Cono de frío",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "26, 34, 42, 50, 58",
-        "rich": "26, 34, 42, 50, 58",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cono instantáneo que ralentiza y pega fortísimo si el grupo está",
-        "rich": "Cono instantáneo que ralentiza y pega fortísimo si el grupo está",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "congelado por Nova.",
-        "rich": "congelado por Nova.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Armadura de Escarcha",
-        "rich": "Armadura de Escarcha",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "1, 10, 20 → 30,",
-        "rich": "1, 10, 20 → 30,",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Ralentiza a cualquiera que te golpee cuerpo a cuerpo mientras",
-        "rich": "Ralentiza a cualquiera que te golpee cuerpo a cuerpo mientras",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "/ hielo",
-        "rich": "/ hielo",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "40, 50, 60",
-        "rich": "40, 50, 60",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "juntas el pull.",
-        "rich": "juntas el pull.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Barrera de hielo",
-        "rich": "Barrera de hielo",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "40, 46, 52, 58",
-        "rich": "40, 46, 52, 58",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Escudo obligatorio para pulls grandes: absorbe golpes y evita",
-        "rich": "Escudo obligatorio para pulls grandes: absorbe golpes y evita",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(talento)",
-        "rich": "(talento)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "interrupciones al castear.",
-        "rich": "interrupciones al castear.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Crear agua / comida",
-        "rich": "Crear agua / comida",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Agua 4, 10, 20,",
-        "rich": "Agua 4, 10, 20,",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Conjura pilas antes de ir al spot. En AoE beberás tras cada 1–2",
-        "rich": "Conjura pilas antes de ir al spot. En AoE beberás tras cada 1–2",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "30…",
-        "rich": "30…",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "pulls.",
-        "rich": "pulls.",
-        "bold": false,
-        "sz": 9.795000076293945
-      }
-    ]
-  },
-  {
-    "title": "4. Cómo subir del nivel 3 al 13 (antes del primer AoE)",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "En nivel 3 aún no tienes hechizos de área. Forzar pulls múltiples ahora solo te hará morir o beber cada 2",
-        "rich": "En nivel 3 aún no tienes hechizos de área. Forzar pulls múltiples ahora solo te hará morir o beber cada 2",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "enemigos. Sigue este flujo rápido hasta el 14:",
-        "rich": "enemigos. Sigue este flujo rápido hasta el 14:",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "1. Nivel 3–5 (Valle de los Retos): limpia las misiones iniciales de Sen'jin / Valle de los Retos usando Bola",
-        "rich": "1. Nivel 3–5 (Valle de los Retos): limpia las misiones iniciales de Sen&#x27;jin / Valle de los Retos usando Bola",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "de Fuego hasta el 4, luego cambia a Descarga de Escarcha (rango 1 al nivel 4) y remata cuerpo a",
-        "rich": "de Fuego hasta el 4, luego cambia a Descarga de Escarcha (rango 1 al nivel 4) y remata cuerpo a",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "cuerpo con tu bastón/daga.",
-        "rich": "cuerpo con tu bastón/daga.",
-        "bold": false,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "2. Nivel 5–9 (Sen'jin → Cerrotajo): consigue una Varita mágica menor al nivel 5 (subasta de Orgrimmar",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "o Encantamiento). Rotación: Descarga de Escarcha desde lejos → Descarga de Escarcha → Explosión",
-        "rich": "o Encantamiento). Rotación: Descarga de Escarcha desde lejos → Descarga de Escarcha → Explosión",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "de Fuego (nivel 6) → varita hasta morir.",
-        "rich": "de Fuego (nivel 6) → varita hasta morir.",
-        "bold": false,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "3. Nivel 10–13 (Durotar norte → El Cruce): aprende Nova de Escarcha al 10 y entra en Los Baldíos. Al",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "13 equipa Varita mágica mayor. En cuanto llegues al nivel 14 compras Deflagración Arcana y empieza",
-        "rich": "13 equipa Varita mágica mayor. En cuanto llegues al nivel 14 compras Deflagración Arcana y empieza",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "el AoE.",
-        "rich": "el AoE.",
-        "bold": false,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "5. Rotación AoE paso a paso",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "Fase A: Nivel 14 al 19 (grupos de 3 a 5 enemigos)",
-        "rich": "Fase A: Nivel 14 al 19 (grupos de 3 a 5 enemigos)",
-        "bold": true,
-        "sz": 10.994999885559082
-      },
-      {
-        "type": "line",
-        "plain": "1. Ponte Armadura de Escarcha e Intelecto Arcano.",
-        "rich": "1. Ponte Armadura de Escarcha e Intelecto Arcano.",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "2. Junta 3 a 5 enemigos cuerpo a cuerpo (leones, zancudas o jabaespines) pegándoles un golpe o",
-        "rich": "2. Junta 3 a 5 enemigos cuerpo a cuerpo (leones, zancudas o jabaespines) pegándoles un golpe o",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "corriendo cerca.",
-        "rich": "corriendo cerca.",
-        "bold": false,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "5. Camina en círculos rematando con Deflagración Arcana.",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "Fase B: Nivel 20 al 60 (grupos de 6 a 10 enemigos)",
-        "rich": "Fase B: Nivel 20 al 60 (grupos de 6 a 10 enemigos)",
-        "bold": true,
-        "sz": 10.994999885559082
-      },
-      {
-        "type": "line",
-        "plain": "1. Juntar el pull: desde el 40 activa Barrera de hielo antes de empezar. Corre en arco recogiendo 6–10",
-        "rich": "1. Juntar el pull: desde el 40 activa Barrera de hielo antes de empezar. Corre en arco recogiendo 6–10",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "enemigos cuerpo a cuerpo (evita lanzadores o interrúmpelos con Contrahechizo desde el 24).",
-        "rich": "enemigos cuerpo a cuerpo (evita lanzadores o interrúmpelos con Contrahechizo desde el 24).",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "2. Agrupar y congelar: cuando todos estén juntos detrás de ti, lanza Nova de Escarcha y aléjate con",
-        "rich": "2. Agrupar y congelar: cuando todos estén juntos detrás de ti, lanza Nova de Escarcha y aléjate con",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Traslación o caminando rápido.",
-        "rich": "Traslación o caminando rápido.",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "3. Combo de daño (dos opciones):",
-        "rich": "3. Combo de daño (dos opciones):",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Opción 1 (clásica con Ventisca): espera al último segundo de la Nova y lanza Ventisca (el primer tick",
-        "rich": "Opción 1 (clásica con Ventisca): espera al último segundo de la Nova y lanza Ventisca (el primer tick",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "rompe la Nova y los ralentiza mientras caminan hacia ti). Cuando salgan de Ventisca, Cono de frío",
-        "rich": "rompe la Nova y los ralentiza mientras caminan hacia ti). Cuando salgan de Ventisca, Cono de frío",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "(desde el 26).",
-        "rich": "(desde el 26).",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Opción 2 (explosiva con Trizar, 29+): con los enemigos congelados, lanza Fogonazo + Cono de frío",
-        "rich": "Opción 2 (explosiva con Trizar, 29+): con los enemigos congelados, lanza Fogonazo + Cono de frío",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "al instante (ambos reciben +50 % de crítico por Trizar), da un paso atrás y canaliza Ventisca o",
-        "rich": "al instante (ambos reciben +50 % de crítico por Trizar ), da un paso atrás y canaliza Ventisca o",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "remata con Deflagración Arcana. Propuesta",
-        "rich": "remata con Deflagración Arcana. <span class=\"badge-src n\">Propuesta</span>",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "4. Emergencias: si resisten la Nova o te rodean, usa Bloqueo de hielo (nivel 28) para juntarlos, sal de él,",
-        "rich": "4. Emergencias: si resisten la Nova o te rodean, usa Bloqueo de hielo (nivel 28) para juntarlos, sal de él,",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "lanza Nova (o reiníciala con Mordedura helada al 32) y Traslación.",
-        "rich": "lanza Nova (o reiníciala con Mordedura helada al 32) y Traslación.",
-        "bold": true,
-        "sz": 10.5
-      }
-    ]
-  },
-  {
-    "title": "6. Árbol de talentos nivel por nivel (10–60): ¿Escarcha o Arcano primero?",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "Dos formas de subir del 10 al 25 (tú eliges según tu oro):",
-        "rich": "Dos formas de subir del 10 al 25 (tú eliges según tu oro):",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "• Ruta A — Arcano 10–25 → Respec a Escarcha al nivel 25 (recomendada para farmear más rápido): del 10 al 24 aún no tienes Cono de frío (26) ni todo el kit AoE, y muchas veces haces misiones o pulls cortos con Deflagración Arcana (14). Poner tus primeros 16 puntos en Arcano (10–11 Especialización en varitas 2/2, 12–14 Canalización mejorada 3/5, 15–19 Concentración Arcana 5/5 para Conjuro libre, 20–21 Sutileza Arcana 2/2, 22–24 Impacto Arcano 3/3 y 25 Meditación Arcana 1/3) te da mucho mejor maná y ritmo. Al llegar al nivel 25 vas al instructor, reinicias talentos (~1 oro) y metes los 16 puntos directo en Escarcha.",
-        "rich": "• <b>Ruta A — Arcano 10–25 → Respec a Escarcha al nivel 25 (recomendada para farmear más rápido):</b> del 10 al 24 aún no tienes Cono de frío (26) ni todo el kit AoE, y alternas misiones con pulls cortos de Deflagración Arcana (14). Poner los primeros 16 puntos en Arcano (Especialización en varitas 2/2 → Canalización mejorada 3/5 → <b>Concentración Arcana 5/5</b> → Sutileza 2/2 → Impacto Arcano 3/3 → Meditación Arcana 1/3) te da muchísimo más maná y velocidad. Al llegar al <b>nivel 25</b> reinicias talentos (~1 oro) y pasas tus 16 puntos directo a Escarcha (con Ventisca mejorada 3/3 ya lista). <span class=\"badge-src c\">Comunidad</span>",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "• Ruta B — Escarcha directo desde el nivel 10 (económica, 0 oro de respec): ideal si quieres ahorrar el oro de la montura del 40 y empezar a practicar Descarga y Nova mejorada desde el principio.",
-        "rich": "• <b>Ruta B — Escarcha directo desde el nivel 10 (económica, 0 oro de respec):</b> si no quieres gastar oro reiniciando al 25, sigue esta tabla desde el nivel 10 directamente. <span class=\"badge-src n\">Propuesta</span>",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "¿Por qué incluimos Dedos de Escarcha (Dedos de Hielo) 2/2 en Forever? En WoW Forever 1.60.1, Dedos de Escarcha está en la fila 5 de Escarcha (requiere Lanza de hielo 1/1). Cada vez que ralentizas con Ventisca mejorada o Cono de frío puede saltar y hacer que tus 2 siguientes hechizos (Cono de frío o Lanza de hielo) cuenten el objetivo como congelado (+50 % crítico de Trizar y +300 % daño de Lanza de hielo), incluso después de que Ventisca rompa la Nova.",
-        "rich": "<b>¿Por qué es clave Dedos de Escarcha (Dedos de Hielo) 2/2 en Forever?</b> En WoW Forever 1.60.1 está en la fila 5 de Escarcha (requiere Lanza de hielo 1/1). Con tus ralentizaciones de Ventisca mejorada y Cono de frío salta todo el tiempo y hace que tus <b>2 siguientes hechizos</b> traten al enemigo como congelado (+50 % de crítico con Trizar y +300 % de daño en Lanza de hielo), compensando que Ventisca rompa la Nova. <span class=\"badge-src b\">Forever 1.60.1</span>",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Niveles",
-          "Icono",
+          "Nivel",
           "Talento",
-          "Efecto y motivo en AoE"
+          "Motivo en Farm AoE Sin Ventisca"
         ],
-        "hasIconCol": true,
         "rows": [
           [
-            "10–14",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostbolt02.png\" alt=\"\" loading=\"lazy\">",
-            "Descarga de Escarcha mejorada 5/5",
-            "−0,5 s al casteo de Descarga de Escarcha. Acelera el farmeo inicial y remates."
+            "10–11",
+            "Especialización en varitas 2/2 (Arcano)",
+            "+25 % daño de varita para volar del 10 al 14."
           ],
           [
-            "15–17",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_wisp.png\" alt=\"\" loading=\"lazy\">",
-            "Escarcha permanente 3/3",
-            "+3 s de duración y +10 % de ralentización a tus efectos de frío. No pongas Mordiescarcha (separa el grupo)."
+            "12–14",
+            "Recuperación Arcana 3/3 (Arcano)",
+            "Convierte Intelecto en armadura física extra."
           ],
           [
-            "18–19",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_freezingbreath.png\" alt=\"\" loading=\"lazy\">",
-            "Nova de Escarcha mejorada 2/2",
-            "−4 s de reutilización en Nova de Escarcha: más pulls por minuto y más margen de seguridad."
+            "15–19",
+            "Concentración Arcana 5/5 (Arcano)",
+            "10 % Conjuro libre (Lanzamiento libre) para ahorrar maná."
           ],
           [
             "20–22",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_icestorm.png\" alt=\"\" loading=\"lazy\">",
-            "Ventisca mejorada 3/3",
-            "Justo al aprender Ventisca al 20, la vuelves capaz de ralentizar grupos enteros."
+            "Impacto Arcano 3/3 (Arcano)",
+            "+6 % probabilidad de crítico en Deflagración Arcana."
           ],
           [
             "23–25",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_stun.png\" alt=\"\" loading=\"lazy\">",
-            "Canalización de Escarcha 3/3",
-            "−15 % costo de maná en Escarcha (vital en Ventisca y Cono de frío) y −30 % amenaza. Si subiste Arcano 10–25, aquí haces respec y metes estos 16 puntos de golpe."
+            "Sutileza Arcana 2/2 + Meditación Arcana 1/3",
+            "Cierra la Fase 1 antes del reset obligatorio al 26."
           ],
           [
-            "26–27",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_darkritual.png\" alt=\"\" loading=\"lazy\">",
-            "Alcance ártico 2/2",
-            "+20 % de alcance en Ventisca y más radio en Nova y Cono de frío (te golpean menos veces)."
+            "26 (RESET)",
+            "Escarcha 17 pts: Precisión 3/3 + Custodia 2/2 + Nova 2/2 + Escarcha perm. 3/3 + Lanza 1/1 + Fragmentos 4/5 + Bloqueo 1/1 + Trizar 1/3",
+            "Entrenas Cono de frío y reseteas a Escarcha. PROHIBIDO Mordiescarcha."
           ],
           [
-            "28",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frost.png\" alt=\"\" loading=\"lazy\">",
-            "Bloqueo de hielo 1/1",
-            "10 s de inmunidad total para agrupar enemigos o salvarte si falla una Nova."
-          ],
-          [
-            "29–31",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostshock.png\" alt=\"\" loading=\"lazy\">",
+            "27–28",
             "Trizar 3/3",
-            "+50 % de crítico contra objetivos congelados (o con Dedos de Escarcha activo)."
+            "+50 % crítico contra objetivos congelados."
           ],
           [
-            "32",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_wizardmark.png\" alt=\"\" loading=\"lazy\">",
-            "Mordedura helada 1/1",
-            "Reinicia Nova, Cono de frío y Bloqueo de hielo al instante para pulls dobles o emergencias."
+            "29–30",
+            "Alcance ártico 1/2 → Mordedura helada 1/1",
+            "Reinicia Nova, Cono de frío y Bloqueo de hielo."
           ],
           [
-            "33–35",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_glacier.png\" alt=\"\" loading=\"lazy\">",
+            "31–33",
+            "Dedos de Escarcha 1/2 → Alcance ártico 2/2 → Fragmentos 5/5",
+            "Amplía el Sweet Spot y da +100 % daño crítico (doble daño)."
+          ],
+          [
+            "34–36",
             "Cono de frío mejorado 3/3",
-            "+35 % de daño de Cono de frío, tu remate instantáneo principal."
+            "+35 % daño base en tu remate instantáneo principal."
           ],
           [
-            "36–39",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\">",
-            "Fragmentos de hielo 4/5",
-            "+80 % de daño crítico extra en Escarcha (se completa a 5/5 tras Barrera de hielo)."
+            "37–40",
+            "Canalización de Escarcha 3/3 → Barrera de hielo 1/1",
+            "−15 % maná, escudo absorbente, +15 % daño Escarcha y cero corte."
           ],
           [
-            "40",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_ice_lament.png\" alt=\"\" loading=\"lazy\">",
-            "Barrera de hielo 1/1",
-            "Escudo de absorción + 15 % daño de Escarcha + evita interrupciones al castear Ventisca."
+            "41–59",
+            "Arcano 19 pts: Varitas 2/2, Recuperación 3/3, Concentración 5/5, Impacto 3/3, Sutileza 2/2, Meditación 3/3, Protección Arcana 1/2",
+            "NO se toca Ventisca (0/3). Máxima regeneración y crítico en Deflagración."
           ],
           [
-            "41–43",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_arcane_arcaneresilience.png\" alt=\"\" loading=\"lazy\">",
-            "Recuperación Arcana 3/3 (Arcano)",
-            "Armadura extra igual al 75 % de tu Intelecto para aguantar golpes físicos al juntar el pull."
-          ],
-          [
-            "44–45",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\">",
-            "Canalización mejorada 2/5 (Arcano)",
-            "Abre la fila 2 de Arcano para alcanzar Concentración Arcana."
-          ],
-          [
-            "46–50",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\">",
-            "Concentración Arcana 5/5 (Arcano)",
-            "10 % de probabilidad de entrar en Conjuro libre (siguiente Ventisca o Fogonazo gratis)."
-          ],
-          [
-            "51–52",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\">",
-            "Sutileza Arcana 2/2 (Arcano)",
-            "Reduce resistencias enemigas y abre paso hacia Impacto Arcano."
-          ],
-          [
-            "53–55",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\">",
-            "Impacto Arcano 3/3 (Arcano)",
-            "+6 % de probabilidad de golpe crítico con Deflagración Arcana y hechizos Arcanos."
-          ],
-          [
-            "56",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\">",
-            "Meditación Arcana 1/3 (Arcano)",
-            "Mantiene regeneración de maná activa mientras lanzas hechizos entre pulls."
-          ],
-          [
-            "57",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\">",
-            "Fragmentos de hielo 5/5",
-            "Completa el +100 % de daño crítico en hechizos de Escarcha."
-          ],
-          [
-            "58",
-            "<img class=\"cell-ic\" src=\"assets/talentos/spell_frost_frostblast.png\" alt=\"\" loading=\"lazy\">",
-            "Lanza de hielo 1/1",
-            "Instantánea para rematar objetivos congelados (+300 % daño) y requisito directo de Dedos de Escarcha."
-          ],
-          [
-            "59–60",
-            "<img class=\"cell-ic\" src=\"assets/talentos/ability_mage_wintersgrasp.png\" alt=\"\" loading=\"lazy\">",
+            "60",
             "Dedos de Escarcha 2/2",
-            "Tus ralentizaciones de Ventisca y Cono de frío activan cargas para que tus 2 siguientes hechizos peguen como si el enemigo estuviera congelado."
+            "Cierra la build definitiva 19/0/32."
           ]
-        ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
   {
-    "title": "7. Rutas y Spots exactos de Farmeo AoE (Horda 1–60, máxima XP/hora)",
+    "title": "Rutas y Spots 1–60 (Mundo abierto + cruce de facción)",
     "blocks": [
       {
         "type": "line",
-        "plain": "Todos estos sitios fueron elegidos por tener enemigos cuerpo a cuerpo juntos y con reaparición rápida",
-        "rich": "Todos estos sitios fueron elegidos por tener enemigos cuerpo a cuerpo juntos y con reaparición rápida",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "(evitando zonas llenas de lanzadores o arqueros). Si un sitio está saturado de jugadores, pasa al alternativo",
-        "rich": "(evitando zonas llenas de lanzadores o arqueros). Si un sitio está saturado de jugadores, pasa al alternativo",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "del mismo rango. Comunidad",
-        "rich": "del mismo rango. <span class=\"badge-src c\">Comunidad</span>",
+        "plain": "Nota PvE vs PvP: si juegas en servidor PvE puedes cruzar a spots de la Alianza (como Páramos de Poniente o Granja de Dabyrie); en servidor PvP extrema precauciones o quédate en rutas de Horda. El addon GuideMMO Forever Mage AoE (/guidemmo) incluye los 26 spots con pin directo en tu mapa.",
+        "rich": "Nota PvE vs PvP: si juegas en servidor PvE puedes cruzar a spots de la Alianza (como Páramos de Poniente o Granja de Dabyrie); en servidor PvP extrema precauciones o quédate en rutas de Horda. El addon GuideMMO Forever Mage AoE (/guidemmo) incluye los 26 spots con pin directo en tu mapa.",
         "bold": true,
         "sz": 10.5
       },
@@ -1017,816 +298,350 @@
         "headers": [
           "Nivel",
           "Zona",
-          "Spot exacto y enemigos",
-          "Cómo farmear el spot"
+          "Spot y estrategia exacta"
         ],
         "rows": [
           [
             "1–13",
             "Durotar → Los Baldíos",
-            "Misiones rápidas (Valle de los Retos, Cerrotajo, El Cruce)",
-            "No hay AoE todavía. Haz misiones de bestias y sube rápido al 14."
+            "Valle de los Retos → Sen'jin → Cerrotajo (misiones rápidas + Varita menor al 5 y mayor al 13)."
           ],
           [
-            "14–19",
-            "Los Baldíos",
-            "Alrededores de El Cruce / Colinas Secas (Leones de sabana, zancudas)",
-            "Pulls de 3–5 bestias cuerpo a cuerpo con Nova + Fogonazo + Deflagración Arcana."
+            "14–25",
+            "Los Baldíos / Páramos de Poniente",
+            "Leones y zancudas cerca de El Cruce; o cruzar a Páramos de Poniente para grupos humanos cuerpo a cuerpo."
           ],
           [
-            "20–23",
-            "Bosque de Argénteos / Los Baldíos",
-            "Isla de Fenris (gnolls Putrefactos) o Excavación Bael&#x27;Dun (enanos)",
-            "Ya tienes Ventisca. Cuidado con los místicos lanzadores en Fenris; usa el terreno para juntarlos."
-          ],
-          [
-            "22–26",
+            "22–30",
             "Laderas de Trabalomas",
-            "Campos de Trabalomas (granjeros y peones humanos)",
-            "Uno de los mejores spots de la Horda: muchos enemigos cuerpo a cuerpo en campo abierto. Pulls de 6–8."
+            "Campos de Trabalomas: granjeros humanos melé en campo abierto (pulls de 6–8+)."
+          ],
+          [
+            "30–35",
+            "Tierras Altas de Arathi / Alterac",
+            "Granja de Dabyrie / Go'Shek (terreno abierto limpio) y campamentos de Alterac."
+          ],
+          [
+            "35–40",
+            "Marjal Revolcafango",
+            "Costa Temor: playa abierta y chozas llamando con varita. Bórralos con el combo desde el ~50 % de vida antes de que huyan en pánico al 15 %."
+          ],
+          [
+            "40–46",
+            "Pantano de las Penas / Tanaris",
+            "Campamentos cuerpo a cuerpo con Barrera de hielo (40) y Cala del Aparejo Perdido (piratas)."
+          ],
+          [
+            "43–52",
+            "Tanaris / Cráter de Un'Goro",
+            "Campamentos Wastewander y bestias en mundo abierto (sin límite de 5 entradas/hora)."
+          ],
+          [
+            "50–60",
+            "Tierras de la Peste del Oeste",
+            "Colina del Pesar y campamentos de no-muertos (no huyen a poca vida; pulls limpios hasta el 60)."
           ]
         ],
         "hasIconCol": false
-      },
-      {
-        "type": "line",
-        "plain": "26–30",
-        "rich": "26–30",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Laderas de",
-        "rich": "Laderas de",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Mina Azurita (mineros y",
-        "rich": "Mina Azurita (mineros y",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "En la mina vigila las esquinas para no quedar",
-        "rich": "En la mina vigila las esquinas para no quedar",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Trabalomas",
-        "rich": "Trabalomas",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "guardias) o Campamentos",
-        "rich": "guardias) o Campamentos",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "encerrado; afuera en los campos es más seguro.",
-        "rich": "encerrado; afuera en los campos es más seguro.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Yeti",
-        "rich": "Yeti",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "30–35",
-        "rich": "30–35",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tierras Altas de",
-        "rich": "Tierras Altas de",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Granja de Dabyrie /",
-        "rich": "Granja de Dabyrie /",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Espacio abierto excelente para pulls de 7–9",
-        "rich": "Espacio abierto excelente para pulls de 7–9",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Arathi",
-        "rich": "Arathi",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Go'Shek (humanos) o",
-        "rich": "Go&#x27;Shek (humanos) o",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "enemigos.",
-        "rich": "enemigos.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Ruinas Puño de Roca (ogros)",
-        "rich": "Ruinas Puño de Roca (ogros)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "35–40",
-        "rich": "35–40",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Marjal",
-        "rich": "Marjal",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Múrlocs de la costa norte y",
-        "rich": "Múrlocs de la costa norte y",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Grupos muy densos de múrlocs cuerpo a cuerpo.",
-        "rich": "Grupos muy densos de múrlocs cuerpo a cuerpo.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Revolcafango",
-        "rich": "Revolcafango",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "ruinas pantanosas",
-        "rich": "ruinas pantanosas",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cuidado si huyen a poca vida: remátalos con",
-        "rich": "Cuidado si huyen a poca vida: remátalos con",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cono de frío.",
-        "rich": "Cono de frío.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "40–45",
-        "rich": "40–45",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tierras Inhóspitas",
-        "rich": "Tierras Inhóspitas",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Elementales de roca",
-        "rich": "Elementales de roca",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Con Barrera de hielo (40), los piratas de Tanaris",
-        "rich": "Con Barrera de hielo (40), los piratas de Tanaris",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "/ Tanaris",
-        "rich": "/ Tanaris",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(Inhóspitas) o Cala del",
-        "rich": "(Inhóspitas) o Cala del",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "dan excelente XP y mucha tela de paño mágico.",
-        "rich": "dan excelente XP y mucha tela de paño mágico.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Aparejo Perdido (piratas en",
-        "rich": "Aparejo Perdido (piratas en",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tanaris)",
-        "rich": "Tanaris)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "42–50",
-        "rich": "42–50",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Zul'Farrak",
-        "rich": "Zul&#x27;Farrak",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cementerio de Zul'Farrak",
-        "rich": "Cementerio de Zul&#x27;Farrak",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Pull masivo de tumbas usando las paredes de",
-        "rich": "Pull masivo de tumbas usando las paredes de",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(mazmorra,",
-        "rich": "(mazmorra,",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(zombis en solitario)",
-        "rich": "(zombis en solitario)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "reseteo. Recuerda el límite de 5 entradas/hora",
-        "rich": "reseteo. Recuerda el límite de 5 entradas/hora",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "opcional)",
-        "rich": "opcional)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "en Forever Blizzard .",
-        "rich": "en Forever <span class=\"badge-src b\">Blizzard</span>.",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "45–50",
-        "rich": "45–50",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tanaris / Cráter",
-        "rich": "Tanaris / Cráter",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Campamentos Wastewander",
-        "rich": "Campamentos Wastewander",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Si ZF está bloqueado por límite de hora, los",
-        "rich": "Si ZF está bloqueado por límite de hora, los",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "de Un'Goro",
-        "rich": "de Un&#x27;Goro",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(Tanaris) o",
-        "rich": "(Tanaris) o",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "campamentos de Tanaris o Un'Goro mantienen",
-        "rich": "campamentos de Tanaris o Un&#x27;Goro mantienen",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "bestias/sangrepétalo",
-        "rich": "bestias/sangrepétalo",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "XP constante.",
-        "rich": "XP constante.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(Un'Goro)",
-        "rich": "(Un&#x27;Goro)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "50–55",
-        "rich": "50–55",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tierras de la",
-        "rich": "Tierras de la",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Colina del Pesar",
-        "rich": "Colina del Pesar",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Los no-muertos no huyen a poca vida: pulls",
-        "rich": "Los no-muertos no huyen a poca vida: pulls",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Peste del Oeste",
-        "rich": "Peste del Oeste",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "(necrófagos y no-muertos)",
-        "rich": "(necrófagos y no-muertos)",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "limpios de 8–10 enemigos hasta el 55.",
-        "rich": "limpios de 8–10 enemigos hasta el 55.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "55–60",
-        "rich": "55–60",
-        "bold": true,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Tierras de la",
-        "rich": "Tierras de la",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Bosque de la Peste /",
-        "rich": "Bosque de la Peste /",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Cierra los últimos niveles con pulls controlados;",
-        "rich": "Cierra los últimos niveles con pulls controlados;",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Peste del Oeste /",
-        "rich": "Peste del Oeste /",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Campamentos Escarlata",
-        "rich": "Campamentos Escarlata",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "recuerda entregar misiones de nivel 48+ para",
-        "rich": "recuerda entregar misiones de nivel 48+ para",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Este",
-        "rich": "Este",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "sumar oro extra.",
-        "rich": "sumar oro extra.",
-        "bold": false,
-        "sz": 9.795000076293945
-      },
-      {
-        "type": "line",
-        "plain": "Mapas de Zonas con Spots Marcados (14–60)",
-        "rich": "Mapas de Zonas con Spots Marcados (14–60)",
-        "bold": true,
-        "sz": 10.994999885559082
       }
     ]
   },
   {
-    "title": "8. Equipo, estadísticas y varitas",
+    "title": "Set, armas, parches y por qué NO usar Poder con hechizos",
     "blocks": [
       {
         "type": "line",
-        "plain": "Prioridad de estadísticas para AoE: Intelecto (más maná = pulls más grandes y menos tiempo",
-        "rich": "Prioridad de estadísticas para AoE: Intelecto (más maná = pulls más grandes y menos tiempo",
+        "plain": "SIEMPRE Aguante + Intelecto (equipo y bastón «del Águila»)",
+        "rich": "SIEMPRE Aguante + Intelecto (equipo y bastón «del Águila»)",
         "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Equipa piezas verdes/azules «del Águila» y coloca Parches de armadura gruesa (+24 Armadura y +3 Aguante c/u) en pecho, manos, piernas y botas. Con esto, al nivel 35 superas los 3.010 HP y 3.198 de maná.",
+        "rich": "Equipa piezas verdes/azules «del Águila» y coloca Parches de armadura gruesa (+24 Armadura y +3 Aguante c/u) en pecho, manos, piernas y botas. Con esto, al nivel 35 superas los 3.010 HP y 3.198 de maná.",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "bebiendo) → Aguante (sobrevivir mientras juntas) → Espíritu → Poder con hechizos. Comunidad",
-        "rich": "bebiendo) → Aguante (sobrevivir mientras juntas) → Espíritu → Poder con hechizos. <span class=\"badge-src c\">Comunidad</span>",
+        "plain": "Por qué NO buscar Poder con hechizos (Spell Power) en la ropa:",
+        "rich": "Por qué NO buscar Poder con hechizos (Spell Power) en la ropa:",
         "bold": true,
-        "sz": 10.5
+        "sz": 11.5
       },
       {
         "type": "line",
-        "plain": "Objetos verdes clave: busca piezas «del Águila» (Intelecto + Aguante) en subasta o botín.",
-        "rich": "Objetos verdes clave: busca piezas «del Águila» (Intelecto + Aguante) en subasta o botín.",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Varitas tempranas: Varita mágica menor (nivel 5) y Varita mágica mayor (nivel 13) hechas por",
-        "rich": "Varitas tempranas: Varita mágica menor (nivel 5) y Varita mágica mayor (nivel 13) hechas por",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Encantamiento. Indispensables hasta el nivel 14–19.",
-        "rich": "Encantamiento. Indispensables hasta el nivel 14–19.",
+        "plain": "Ya está probado que no es rentable para AoE de leveo: tus hechizos instantáneos en área escalan bajo, pierdes alrededor de 1.000 de vida, pierdes armadura de Recuperación Arcana y te quedas sin maná a mitad del pull. El daño mágico plano lo sacas barato de Aceite de zahorí menor, Imbuir escarcha y Elixir Arcano sin sacrificar ni un punto de Aguante.",
+        "rich": "Ya está probado que no es rentable para AoE de leveo: tus hechizos instantáneos en área escalan bajo, pierdes alrededor de 1.000 de vida, pierdes armadura de Recuperación Arcana y te quedas sin maná a mitad del pull. El daño mágico plano lo sacas barato de Aceite de zahorí menor, Imbuir escarcha y Elixir Arcano sin sacrificar ni un punto de Aguante.",
         "bold": false,
         "sz": 10.5
       }
     ]
   },
   {
-    "title": "9. Ahorro de oro: qué comprar y qué no",
+    "title": "Profesión obligatoria, juguete de Primeros auxilios, consumibles y Pro Tip Revelación",
     "blocks": [
+      {
+        "type": "line",
+        "plain": "1. Primeros auxilios obligatorio + Hoguera básica (Verificado en cliente):",
+        "rich": "1. Primeros auxilios obligatorio + Hoguera básica (Verificado en cliente):",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Sube Primeros auxilios para curarte el 50 % de la vida en 6 s entre pulls y completa Acampada para novatos: primeros auxilios para desbloquear el juguete Equipo de primeros auxilios (requiere Primeros auxilios 20). Colocado junto al Equipo de hoguera básica (Cocina 1), te da hasta 2 horas de beneficio de campamento con +14 a +20 de Aguante (es mutuamente excluyente con Palabra de poder: entereza de Sacerdote, así que al levear solo es tu bufo fijo gratis).",
+        "rich": "Sube Primeros auxilios para curarte el 50 % de la vida en 6 s entre pulls y completa Acampada para novatos: primeros auxilios para desbloquear el juguete Equipo de primeros auxilios (requiere Primeros auxilios 20). Colocado junto al Equipo de hoguera básica (Cocina 1), te da hasta 2 horas de beneficio de campamento con +14 a +20 de Aguante (es mutuamente excluyente con Palabra de poder: entereza de Sacerdote, así que al levear solo es tu bufo fijo gratis).",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Consumibles exclusivos de WoW: Forever y bufos acumulables:",
+        "rich": "2. Consumibles exclusivos de WoW: Forever y bufos acumulables:",
+        "bold": true,
+        "sz": 11.5
+      },
       {
         "type": "table",
         "headers": [
-          "Hechizo",
-          "¿Comprar cada rango?",
-          "Motivo"
+          "Consumible / Bufo",
+          "Efecto verificado y ventaja en AoE"
         ],
         "rows": [
           [
-            "Nova de Escarcha, Ventisca, Cono de frío, Fogonazo, Deflagración Arcana, Armadura de hielo, Barrera de hielo, Intelecto Arcano, Agua",
-            "Sí, siempre",
-            "Son el núcleo de tu daño y supervivencia en área."
+            "Elixir de defensa (Nv. 29, luego Superior)",
+            "+250 Armadura física durante 1 hora. Se acumula con Pergamino de Protección (+180 armadura), 4 Parches de armadura y Armadura de hielo."
           ],
           [
-            "Descarga de Escarcha",
-            "Solo hasta el 14–20 (luego opcional)",
-            "En AoE puro usas rango 1 solo para pullear desde lejos y ahorrar maná; sube rangos si también haces mazmorras de jefe."
+            "Pergamino de Aguante + Protección",
+            "+12 Aguante y +180 Armadura adicionales para aguantar pulls de 8+ enemigos."
           ],
           [
-            "Bola de Fuego, Misiles Arcanos, Custodias de daño",
-            "No (después del 14)",
-            "Ahorra todo ese oro para la montura al nivel 40."
+            "Pergaminos de Familiar (1 hora)",
+            "Empieza con Familiar rata (Nv. 5) y Familiar rana (Nv. 16); al Nivel 25 usa Pergamino de familiar gato (+12 Intelecto por 1 hora, baratísimos en Subasta)."
+          ],
+          [
+            "Pergamino de imbuir escarcha (Nv. 16 / Sup. 46)",
+            "Imbuye tu bastón 1 hora con +8 de daño de Escarcha y SE ACUMULA ENCIMA del Aceite de zahorí menor sin reemplazarlo."
+          ],
+          [
+            "Elixir Arcano (menor / estándar) + Pociones + Ágata",
+            "Daño mágico extra sin perder Aguante. Desde el Nv. 28 lleva siempre Pociones de vida + Pociones de maná + Ágata de maná (no comparten reutilización)."
           ]
         ],
         "hasIconCol": false
-      }
-    ]
-  },
-  {
-    "title": "10. Profesiones recomendadas",
-    "blocks": [
+      },
       {
         "type": "line",
-        "plain": "Sastrería + Encantamiento (si quieres fabricar tu propio equipo azul de lanzador y varitas tempranas",
-        "rich": "Sastrería + Encantamiento (si quieres fabricar tu propio equipo azul de lanzador y varitas tempranas",
+        "plain": "3. PRO TIP DE ORO — Encantamiento: Encantar arma: Revelación (Solo si sobra oro y tienes buen arma azul):",
+        "rich": "3. PRO TIP DE ORO — Encantamiento: Encantar arma: Revelación (Solo si sobra oro y tienes buen arma azul):",
         "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Encantar arma: Revelación (Encantamiento 140, Fórmula 249481, funciona en bastones de 2 manos y armas de 1 mano) convive en el mismo bastón con Aceite de zahorí + Imbuir escarcha. Efecto exacto: cuando un impacto mágico NO sale crítico, tiene probabilidad de activar crítico 100 % garantizado en tu siguiente hechizo. Al desgastar 8 enemigos con Deflagración Arcana salta constantemente y, combinado con Fragmentos de hielo (+100 % daño crítico = doble daño), hace que tu siguiente Cono de frío o Fogonazo reviente con crítico 100 % asegurado. Cómprale los materiales en Subasta y pide por Comercio (/2) que un encantador te lo aplique.",
+        "rich": "Encantar arma: Revelación (Encantamiento 140, Fórmula 249481, funciona en bastones de 2 manos y armas de 1 mano) convive en el mismo bastón con Aceite de zahorí + Imbuir escarcha. Efecto exacto: cuando un impacto mágico NO sale crítico, tiene probabilidad de activar crítico 100 % garantizado en tu siguiente hechizo. Al desgastar 8 enemigos con Deflagración Arcana salta constantemente y, combinado con Fragmentos de hielo (+100 % daño crítico = doble daño), hace que tu siguiente Cono de frío o Fogonazo reviente con crítico 100 % asegurado. Cómprale los materiales en Subasta y pide por Comercio (/2) que un encantador te lo aplique.",
+        "bold": false,
         "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "con toda la tela que cae en AoE) o Desuello + Herboristería (si prefieres vender materiales para pagar",
-        "rich": "con toda la tela que cae en AoE) o Desuello + Herboristería (si prefieres vender materiales para pagar",
+        "plain": "4. Ahorro de oro en el instructor:",
+        "rich": "4. Ahorro de oro en el instructor:",
         "bold": true,
-        "sz": 10.5
+        "sz": 11.5
       },
       {
         "type": "line",
-        "plain": "tu montura rápido). Comunidad",
-        "rich": "tu montura rápido). <span class=\"badge-src c\">Comunidad</span>",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Primeros auxilios (obligatorio): tras Nova de Escarcha o Polimorfia te vendas gratis sin gastar maná ni",
-        "rich": "Primeros auxilios (obligatorio): tras Nova de Escarcha o Polimorfia te vendas gratis sin gastar maná ni",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "comida.",
-        "rich": "comida.",
+        "plain": "Entrena únicamente hechizos de área, Armadura, Intelecto y Agua. No gastes ni un cobre en Ventisca, Bola de Fuego ni Misiles Arcanos para asegurar tu reset al 26 y tu montura al 40.",
+        "rich": "Entrena únicamente hechizos de área, Armadura, Intelecto y Agua. No gastes ni un cobre en Ventisca, Bola de Fuego ni Misiles Arcanos para asegurar tu reset al 26 y tu montura al 40.",
         "bold": false,
         "sz": 10.5
       }
     ]
   },
   {
-    "title": "11. Macros recomendadas para AoE",
+    "title": "Macros recomendadas para AoE",
     "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Bloqueo de hielo doble toque (emergencias)",
+        "rich": "Macro 1 — Bloqueo de hielo doble toque (emergencias)",
+        "bold": true,
+        "sz": 11.5
+      },
       {
         "type": "line",
         "plain": "#showtooltip Bloqueo de hielo",
         "rich": "#showtooltip Bloqueo de hielo",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
         "plain": "/cancelaura Bloqueo de hielo",
         "rich": "/cancelaura Bloqueo de hielo",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
         "plain": "/cast Bloqueo de hielo",
         "rich": "/cast Bloqueo de hielo",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Primera pulsación te encierra para juntar el grupo; segunda pulsación sales al instante para lanzar Nova de Escarcha.",
-        "rich": "Primera pulsación te encierra para juntar el grupo; segunda pulsación sales al instante para lanzar Nova de Escarcha.",
-        "bold": false,
-        "sz": 8.797499656677246
+        "plain": "Macro 2 — Ráfaga Trol AoE (Iracundia + Fogonazo)",
+        "rich": "Macro 2 — Ráfaga Trol AoE (Iracundia + Fogonazo)",
+        "bold": true,
+        "sz": 11.5
       },
       {
         "type": "line",
         "plain": "#showtooltip Fogonazo",
         "rich": "#showtooltip Fogonazo",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
         "plain": "/cast Iracundia",
         "rich": "/cast Iracundia",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
         "plain": "/cast Fogonazo",
         "rich": "/cast Fogonazo",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
-        "plain": "Activa tu racial de Trol para lanzar Fogonazo y la siguiente Ventisca más rápido en pulls grandes.",
-        "rich": "Activa tu racial de Trol para lanzar Fogonazo y la siguiente Ventisca más rápido en pulls grandes.",
-        "bold": false,
-        "sz": 8.797499656677246
+        "plain": "Macro 3 — Varita sin cancelarse (Nv. 5–13)",
+        "rich": "Macro 3 — Varita sin cancelarse (Nv. 5–13)",
+        "bold": true,
+        "sz": 11.5
       },
       {
         "type": "line",
         "plain": "#showtooltip Disparar",
         "rich": "#showtooltip Disparar",
         "bold": false,
-        "sz": 9.494999885559082
+        "sz": 10.5
       },
       {
         "type": "line",
         "plain": "/cast !Disparar",
-        "rich": "/cast!Disparar",
+        "rich": "/cast !Disparar",
         "bold": false,
-        "sz": 9.494999885559082
-      },
-      {
-        "type": "line",
-        "plain": "Evita cancelar la varita si pulsas la tecla dos veces entre el nivel 5 y el 19.",
-        "rich": "Evita cancelar la varita si pulsas la tecla dos veces entre el nivel 5 y el 19.",
-        "bold": false,
-        "sz": 8.797499656677246
+        "sz": 10.5
       }
     ]
   },
   {
-    "title": "12. Addons recomendados (CurseForge, perfil Classic)",
+    "title": "Paquete oficial de 9 Addons (coronado por GuideMMO Forever Mage AoE)",
     "blocks": [
       {
-        "type": "line",
-        "plain": "Plater Nameplates: fundamental para ver qué enemigos están congelados o ralentizados dentro del",
-        "rich": "Plater Nameplates: fundamental para ver qué enemigos están congelados o ralentizados dentro del",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "grupo.",
-        "rich": "grupo.",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "OmniCC: cuenta atrás exacta en tus botones de Nova de Escarcha, Cono de frío, Traslación y Bloqueo",
-        "rich": "OmniCC: cuenta atrás exacta en tus botones de Nova de Escarcha, Cono de frío, Traslación y Bloqueo",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "de hielo.",
-        "rich": "de hielo.",
-        "bold": false,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "Questie + Leatrix Plus + Baganator: rutas rápidas del 1 al 14, botín automático rápido y orden de",
-        "rich": "Questie + Leatrix Plus + Baganator: rutas rápidas del 1 al 14, botín automático rápido y orden de",
-        "bold": true,
-        "sz": 10.5
-      },
-      {
-        "type": "line",
-        "plain": "bolsas con tanta agua y tela.",
-        "rich": "bolsas con tanta agua y tela.",
-        "bold": false,
-        "sz": 10.5
+        "type": "table",
+        "headers": [
+          "#",
+          "Addon (cliente _forever_)",
+          "Para qué sirve en esta guía"
+        ],
+        "rows": [
+          [
+            "1 ★",
+            "GuideMMO Forever Mage AoE (GuidemmosMageAOEGuide · /guidemmo o /mageaoe)",
+            "OBLIGATORIO: ventana con los 26 spots de Alianza y Horda y pin directo en el mapa, indicador cuadrado de alcance de Deflagración Arcana (~14 yd: verde en rango / rojo fuera) y ruta de talentos (salta los puntos de Ventisca del 40+)."
+          ],
+          [
+            "2",
+            "SpellActivationOverlay",
+            "Muestra arcos luminosos en el centro de la pantalla cuando saltan Dedos de Escarcha o Lanzamiento libre sin apartar la vista del pull."
+          ],
+          [
+            "3",
+            "MiniCE (MinimalistCooldownEdge)",
+            "Cuenta regresiva numérica limpia en Nova de Escarcha, Cono de frío, Mordedura helada y Traslación para medir el combo al segundo."
+          ],
+          [
+            "4",
+            "What's Training?",
+            "Muestra en tu libro de hechizos qué compras por nivel y su costo para viajar al instructor solo en niveles clave (14, 22, 26…)."
+          ],
+          [
+            "5",
+            "Polestar Guides",
+            "Guías paso a paso en juego para volar del 1 al 13 y completar Acampada para novatos: primeros auxilios."
+          ],
+          [
+            "6",
+            "Questie (+ QuestieDB)",
+            "Marca misiones y objetivos en mapa para el arranque 1–13 y entregas rápidas de paso."
+          ],
+          [
+            "7",
+            "Leatrix Plus y Leatrix Maps",
+            "Saqueo automático instantáneo (clave al lotear 8 cuerpos), venta de grises, reparación, mayor distancia de cámara y mapa descubierto con niveles/coordenadas."
+          ],
+          [
+            "8",
+            "Bagnon y BagBrother",
+            "Unifica bolsas para ordenar pilas de agua, vendas, pergaminos y telas, y consulta banco/inventario entre personajes."
+          ],
+          [
+            "9",
+            "Dungeon Journal (ForeverDungeonJournal)",
+            "Diario integrado con mazmorras, jefes y botín de WoW: Forever para ubicar piezas «del Águila» o mejoras sin salir al navegador."
+          ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
   {
-    "title": "13. Nombres en tu cliente (español / inglés)",
+    "title": "Nombres en tu cliente (español / inglés)",
     "blocks": [
       {
         "type": "table",
         "headers": [
           "En esta guía",
-          "En inglés (WoW Forever)"
+          "En inglés (WoW: Forever)"
         ],
         "rows": [
           [
-            "Deflagración Arcana",
-            "Arcane Explosion"
+            "Deflagración Arcana · Fogonazo",
+            "Arcane Explosion · Flamestrike"
           ],
           [
-            "Fogonazo",
-            "Flamestrike"
+            "Cono de frío · Nova de Escarcha",
+            "Cone of Cold · Frost Nova"
           ],
           [
-            "Ventisca · Cono de frío",
-            "<span class=\"badge-src b\">Blizzard</span> · Cone of Cold"
+            "Mordedura helada · Bloqueo de hielo",
+            "Cold Snap · Ice Block"
           ],
           [
-            "Nova de Escarcha · Traslación",
-            "Frost Nova · Blink"
+            "Trizar · Barrera de hielo · Alcance ártico",
+            "Shatter · Ice Barrier · Arctic Reach"
           ],
           [
-            "Mordiescarcha · Mordedura helada",
-            "Frostbite · Cold Snap"
+            "Elixir de defensa · Aceite de zahorí menor",
+            "Elixir of Defense · Lesser Wizard Oil"
           ],
           [
-            "Trizar · Barrera de hielo",
-            "Shatter · Ice Barrier"
-          ],
-          [
-            "Iracundia · Matanza de bestias",
-            "Berserking · Beast Slaying"
+            "Familiar gato · Imbuir escarcha · Revelación",
+            "Cat Familiar · Imbue Frost · Revelation"
           ]
         ],
         "hasIconCol": false
-      },
-      {
-        "type": "line",
-        "plain": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de Blizzard. Fuentes: notas oficiales «WoW: Forever",
-        "rich": "Guía creada por DaftPlay para la comunidad. No es un documento oficial de <span class=\"badge-src b\">Blizzard</span>. Fuentes: notas oficiales «WoW: Forever",
-        "bold": false,
-        "sz": 8.497499465942383
-      },
-      {
-        "type": "line",
-        "plain": "Hotfixes» (hasta el 25 nov 2026), árbol de talentos de WoW Forever, y guías de farmeo AoE de la comunidad. Revisión: 29 nov 2026.",
-        "rich": "Hotfixes» (hasta el 25 nov 2026), árbol de talentos de WoW Forever, y guías de farmeo AoE de la comunidad. Revisión: 29 nov 2026.",
-        "bold": false,
-        "sz": 8.497499465942383
       }
     ]
   }

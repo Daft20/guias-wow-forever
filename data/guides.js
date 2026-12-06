@@ -13,65 +13,52 @@ export const CLASS_COLORS = {
 export const GUIDES = [
   {
     id: 'trol-mago-aoe',
-    title: 'Trol Mago Escarcha — Farmeo en Área (AoE 1–60)',
+    title: 'Trol Mago Farm AoE — Sin Ventisca (1–60)',
     clase: 'Mago',
     raza: 'Trol',
     faction: 'Horda',
-    updated: '2 dic 2026',
-    youtubeId: null,
+    updated: '6 dic 2026',
+    youtubeId: 'To8wDXnnwDs',
+    tiktokUrl: 'https://vt.tiktok.com/ZSsvW7Vux/',
     talentClass: 'Mago',
     talentPreset: 'mago-aoe',
-    summary: 'Guía especializada para subir lo más rápido posible mediante pulls en área desde nivel 1/3: por qué empezar en Escarcha (y no Arcano), rotación en Forever y 7 mapas marcados.',
+    summary: 'Guía definitiva de Farm AoE 1–60 en mundo abierto SIN Ventisca: arranque Arcano 10–25 + reset obligatorio al nivel 26, combo Fogonazo + Cono de frío con Trizar, consumibles exclusivos de Forever, Pro Tip Revelación y 9 addons clave.',
     hotfixes: [
-      'Hotfix 1 dic: Dedos de Escarcha tira 1 vez por oleada de Ventisca (no por enemigo) y Ventisca ya no activa Lanzamiento libre en rangos bajos. Mundo abierto hace +20 % daño, compensado con Aguante a 15 salud/punto y +25 % comida/pociones/bebidas.',
-      'Nova de Escarcha se rompe con Ventisca y en Forever Ventisca ralentiza menos: espera al último segundo de Nova para lanzarla.',
-      'Mazmorras limitadas a 5 entradas por hora y 0 XP si alguien supera en >12 niveles al enemigo (13–19 nov). El AoE en mundo abierto es el rey.'
+      'Estado actual (hasta 4–5 dic 2026): mayor escala de salud por Aguante (15 HP/pto sobre 20), consumibles +25 % y daño en mundo abierto +20 %.',
+      'Ventisca descartada para levear: ralentiza menos, rompe Nova de Escarcha y Dedos de Escarcha solo tira 1 vez por oleada. El rey del 1–60 es Nova → Fogonazo + Cono de frío + Deflagración Arcana.',
+      'Poder gélido disipable en JcJ (4 dic) y límite de 5 mazmorras/hora: esta guía se centra 100 % en Farm AoE en mundo abierto (oro en mazmorras es otra guía aparte).'
     ],
     roadmap: [
-      'Nv 1–9 (Durotar): misiones rápidas con Bola de Fuego → Descarga de Escarcha (4) + Varita mágica menor (5).',
-      'Nv 10–13 (Los Baldíos): Nova de Escarcha (10), misiones de bestias (+5 % Matanza de bestias) y Varita mágica mayor (13).',
-      'Nv 14–19: primer AoE corto (3–5 enemigos) con Deflagración Arcana (14) y Fogonazo (16).',
-      'Nv 20–39: Ventisca (20), Traslación (20), Cono de frío (26), Bloqueo de hielo (28), Mordedura helada (32).',
-      'Nv 40–60: Barrera de hielo (40) + giro a Arcano (41–58) para Concentración Arcana y Meditación Arcana.'
+      'Nv 1–13 (Durotar → Los Baldíos): sin AoE todavía. Misiones rápidas con Bola/Descarga + Varita mágica menor (5) y mayor (13) hasta Deflagración Arcana (14) y Fogonazo (16).',
+      'Nv 10–25 (Arcano Temprano AoE): Especialización en varitas 2/2, Recuperación Arcana 3/3, Concentración Arcana 5/5 (Conjuro libre), Impacto Arcano 3/3 (+6 % crítico Deflagración), Sutileza 2/2 y Meditación 1/3.',
+      'Nv 26 (Reset obligatorio a Escarcha AoE · 0/3 Ventisca): entrenas Cono de frío y pones los 17 pts en Escarcha hasta Bloqueo de hielo + Trizar 1/3 (PROHIBIDO Mordiescarcha).',
+      'Nv 27–40 (Control total y Barrera): completas Trizar 3/3, Mordedura helada (30), Alcance ártico 2/2 (32), Fragmentos de hielo 5/5 (33), Cono de frío mejorado 3/3 (36), Canalización 3/3 (39) y Barrera de hielo (40).',
+      'Nv 41–60 (Cierre sin tocar Ventisca 0/3): 19 puntos en Arcano hasta Meditación 3/3 y Protección Arcana 1/2 + Dedos de Escarcha 2/2 al 60.'
     ],
     talents: [
-      ['10–14', 'Descarga de Escarcha mejorada 5/5', '−0,5 s de casteo para llegar rápido al 20.'],
-      ['15–17', 'Escarcha permanente 3/3', 'Más duración y ralentización. PROHIBIDO Mordiescarcha (separa el grupo).'],
-      ['18–19', 'Nova de Escarcha mejorada 2/2', '−4 s de enfriamiento en Nova.'],
-      ['20–22', 'Ventisca mejorada 3/3', 'Ralentiza grupos enteros justo al aprender Ventisca.'],
-      ['23–25', 'Canalización de Escarcha 3/3', '−15 % costo de maná en Escarcha.'],
-      ['26–27', 'Alcance ártico 2/2', '+20 % alcance en Ventisca y más radio en Nova/Cono.'],
-      ['28', 'Bloqueo de hielo 1/1', '10 s inmune para agrupar o salvar pulls.'],
-      ['29–31', 'Trizar 3/3', '+50 % crítico contra congelados (Nova → Fogonazo + Cono).'],
-      ['32', 'Mordedura helada 1/1', 'Reinicia Nova, Cono de frío y Bloqueo de hielo.'],
-      ['33–35', 'Cono de frío mejorado 3/3', '+15 % daño en Cono de frío.'],
-      ['36–39', 'Fragmentos de hielo 4/5', '+80 % daño crítico de Escarcha.'],
-      ['40', 'Barrera de hielo 1/1', 'Escudo + 15 % daño de Escarcha + sin corte de casteo.'],
-      ['41–45', 'Recuperación Arcana 3/3 + Canalización mejorada 2/5 (Arcano)', 'Base de maná y armadura para aguantar pulls.'],
-      ['46–50', 'Concentración Arcana 5/5 (Arcano)', '10 % Conjuro libre (Ventiscas/Fogonazos gratis).'],
-      ['51–55', 'Sutileza Arcana 2/2 + Impacto Arcano 3/3 (Arcano)', '+6 % crítico en Deflagración Arcana y abre fila 4.'],
-      ['56–58', 'Meditación Arcana 3/3 (Arcano)', 'Regeneración de maná activa mientras lanzas hechizos.'],
-      ['59–60', 'Fragmentos de hielo 5/5 + Lanza de hielo 1/1', 'Cierra la build con remate instantáneo.']
+      ['10–25 (Fase 1)', 'Arcano Temprano (Varitas 2/2 → Concentración 5/5 → Impacto 3/3 → Meditación 1/3)', 'Maná, armadura, Conjuro libre y +6 % crítico en Deflagración Arcana antes del reset.'],
+      ['26 (Reset)', 'Escarcha 17 pts (Precisión 3/3, Custodia 2/2, Nova 2/2, Escarcha perm. 3/3, Lanza 1/1, Fragmentos 4/5, Bloqueo 1/1, Trizar 1/3)', 'Resetea en el instructor al aprender Cono de frío. PROHIBIDO Mordiescarcha (separa el pull).'],
+      ['27–28', 'Trizar 3/3', '+50 % crítico contra congelados para reventar con Fogonazo + Cono de frío.'],
+      ['29–32', 'Alcance ártico 2/2 · Mordedura helada 1/1 · Dedos de Escarcha 1/2', 'Amplía el Sweet Spot de Cono de frío y reinicia Nova, Cono y Bloqueo en emergencias.'],
+      ['33–36', 'Fragmentos de hielo 5/5 · Cono de frío mejorado 3/3', 'Doble daño crítico (+100 %) y +35 % daño base en Cono de frío.'],
+      ['37–40', 'Canalización de Escarcha 3/3 · Barrera de hielo 1/1', 'Escudo obligatorio para pulls de 7–8+ enemigos sin cortes de casteo y +15 % daño Escarcha.'],
+      ['41–60', 'Arcano 19 pts (0/3 Ventisca) + Dedos de Escarcha 2/2 al 60', 'Nunca se toca Ventisca. Recuperación 3/3, Concentración 5/5, Impacto 3/3 y Meditación 3/3.']
     ],
     rotation: [
-      'Nv 14–19 (3–5 enemigos): Armadura de Escarcha → junta bestias → Nova de Escarcha → 4 pasos atrás → Fogonazo → Deflagración Arcana.',
-      'Nv 20–60 (6–10 enemigos): Barrera de hielo (40) → junta enemigos cuerpo a cuerpo → Nova de Escarcha → Traslación / paso atrás.',
-      'Opción Ventisca: espera al último segundo de Nova para canalizar Ventisca → al acercarse, Cono de frío.',
-      'Opción Trizar (29+): sobre Nova mete Fogonazo + Cono de frío (+50 % crítico) → paso atrás → Ventisca o Deflagración.'
+      'Agrupación experta: corre en arco lateral (strafing con A/D), jamás camines hacia atrás con S para evitar ser aturdido; usa cercas/árboles para apilar (4–5 básico, 7–8+ avanzado). El Desarme no corta hechizos.',
+      'Desgaste (100 % → 45–50 % HP): gira alrededor del grupo lanzando Deflagración Arcana mirando el indicador verde de 14 yd de GuideMMO.',
+      'Combo Explosivo (Sweet Spot): Nova de Escarcha → colócate dentro del cono pero fuera del melé → lanza Fogonazo y pulsa continuamente Cono de frío antes de terminar el casteo para que ambos peguen con +50 % crítico de Trizar.',
+      'Emergencia: doble toque de Bloqueo de hielo (/cancelaura + /cast) + Mordedura helada para reiniciar Nova y Cono.'
     ],
     spots: [
-      ['1–13', 'Durotar → Los Baldíos', 'Valle de los Retos → Poblado Sen\'jin → Cerrotajo (misiones rápidas)'],
-      ['14–19', 'Los Baldíos', 'Leones y zancudas cerca de El Cruce'],
-      ['20–23', 'Bosque de Argénteos / Baldíos', 'Isla de Fenris o Excavación Bael\'Dun'],
-      ['22–26', 'Laderas de Trabalomas', 'Campos de Trabalomas (granjeros humanos)'],
-      ['26–30', 'Laderas de Trabalomas', 'Mina Azurita / Campamentos Yeti'],
-      ['30–35', 'Tierras Altas de Arathi', 'Granja de Dabyrie / Go\'Shek / Puño de Roca'],
-      ['35–40', 'Marjal Revolcafango', 'Múrlocs de la costa norte y ruinas'],
-      ['40–45', 'Tanaris / Inhóspitas', 'Cala del Aparejo Perdido (piratas)'],
-      ['42–50', 'Zul\'Farrak (opcional)', 'Cementerio en solitario (máx. 5 resets/hora)'],
-      ['45–50', 'Tanaris / Un\'Goro', 'Campamentos Wastewander / Bestias'],
-      ['50–55', 'Tierras de la Peste del Oeste', 'Colina del Pesar (no-muertos, no huyen)'],
-      ['55–60', 'Tierras de la Peste', 'Bosque de la Peste / Campamentos Escarlata']
+      ['1–13', 'Durotar → Los Baldíos', 'Valle de los Retos → Sen\'jin → Cerrotajo (misiones rápidas + varitas 5 y 13)'],
+      ['14–25', 'Los Baldíos / Páramos de Poniente', 'Leones/zancudas en El Cruce; o cruzar a Páramos de Poniente (PvE o con cuidado en PvP)'],
+      ['22–30', 'Laderas de Trabalomas', 'Campos de Trabalomas (granjeros humanos cuerpo a cuerpo, pulls de 6–8+)'],
+      ['30–35', 'Tierras Altas de Arathi / Alterac', 'Granja de Dabyrie / Go\'Shek (espacio abierto ideal) / Alterac'],
+      ['35–40', 'Marjal Revolcafango', 'Costa Temor: playa abierta y chozas con varita (bórralos desde el 50 % antes de que huyan al 15 %)'],
+      ['40–46', 'Pantano de las Penas / Tanaris', 'Campamentos cuerpo a cuerpo y Cala del Aparejo Perdido (piratas)'],
+      ['43–52', 'Tanaris / Cráter de Un\'Goro', 'Campamentos Wastewander y bestias (sin límite horario de mazmorras)'],
+      ['50–60', 'Tierras de la Peste del Oeste', 'Colina del Pesar y campamentos de no-muertos (no huyen a poca vida)']
     ],
     maps: [
       { title: 'Durotar (Nv. 1–13 · Arranque Trol)', src: 'assets/mapas/durotar_marcado.jpg' },
@@ -83,23 +70,23 @@ export const GUIDES = [
       { title: 'Tierras de la Peste del Oeste (Nv. 50–60)', src: 'assets/mapas/wpl_marcado.jpg' }
     ],
     gear: [
-      'Prioridad AoE: Intelecto (más maná = pulls más grandes) → Aguante (aguantar al juntar) → Espíritu → Poder con hechizos.',
-      'Piezas verdes «del Águila» (Intelecto + Aguante) en subasta o botín.',
-      'Varita mágica menor (nivel 5) y Varita mágica mayor (nivel 13) para subir del 5 al 13 sin gastar maná.'
+      'SIEMPRE Aguante + Intelecto («del Águila») en armadura y bastón + 4 Parches de armadura gruesa (+24 Armadura y +3 Aguante c/u). Al Nv. 35 llegas a ~3.010 HP / 3.198 Maná.',
+      'Por qué NO buscar Poder con hechizos en ropa: escalan bajo los instantáneos en AoE, pierdes ~1.000 HP, armadura de Recuperación Arcana y maná. El daño plano sale de Aceite de zahorí menor + Imbuir escarcha + Elixir Arcano.',
+      'Consumibles de Forever: Elixir de defensa (+250 Armadura 1 h, se acumula), Pergamino de familiar gato (Nv. 25, +12 Intelecto 1 h; antes Rata Nv. 5 / Rana Nv. 16), Pergamino de imbuir escarcha (+8 daño Escarcha 1 h encima del Aceite zahorí), Equipo de primeros auxilios + Hoguera básica (+14–20 Aguante 2 h). Pro Tip si sobra oro y tienes buen arma azul: Encantar arma: Revelación.'
     ],
     gold: [
-      'Compra siempre: Nova de Escarcha, Ventisca, Cono de frío, Fogonazo, Deflagración Arcana, Armadura de hielo, Barrera de hielo, Intelecto Arcano y Agua.',
-      'Descarga de Escarcha: solo hasta el 14–20 (en AoE puro usas rango 1 para pullear).',
-      'No compres después del 14: Bola de Fuego, Misiles Arcanos ni Custodias de daño.'
+      'Entrena SOLO: Nova de Escarcha, Deflagración Arcana, Fogonazo, Cono de frío, Armadura de hielo, Barrera de hielo, Intelecto Arcano, Agua y Traslación.',
+      'Prohibido gastar un cobre en: Ventisca, Bola de Fuego, Misiles Arcanos ni Custodias de daño (asegura tu reset al 26 y montura al 40).',
+      'Desde el Nv. 28 lleva siempre Pociones de vida + Pociones de maná + Ágata de maná (no comparten enfriamiento entre sí).'
     ],
     professions: [
-      'Sastrería + Encantamiento (equipo azul de lanzador + varitas con la tela que cae en AoE) o Desuello + Herboristería (oro rápido para montura al 40).',
-      'Primeros auxilios obligatorio: Nova o Polimorfia y te vendas gratis.'
+      'Primeros auxilios OBLIGATORIO: te curas el 50 % de la vida en 6 s entre pulls y desbloqueas en Acampada para novatos el juguete Equipo de primeros auxilios (junto a Hoguera básica = +14–20 Aguante por 2 h).',
+      'Sastrería + Encantamiento o Desuello + Herboristería para sacar oro rápido en subasta.'
     ],
     macros: [
-      { name: 'Bloqueo de hielo (entrar/salir)', code: '#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo' },
+      { name: 'Bloqueo de hielo (doble toque entrar/salir)', code: '#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo' },
       { name: 'Ráfaga Trol AoE (Iracundia + Fogonazo)', code: '#showtooltip Fogonazo\n/cast Iracundia\n/cast Fogonazo' },
-      { name: 'Varita sin cancelarse (Nv. 5–19)', code: '#showtooltip Disparar\n/cast !Disparar' }
+      { name: 'Varita sin cancelarse (Nv. 5–13)', code: '#showtooltip Disparar\n/cast !Disparar' }
     ]
   },
   {

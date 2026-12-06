@@ -1,7 +1,7 @@
 import { GUIDES, CLASS_COLORS } from './data/guides.js';
 import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js';
 import { FOREVER_HOTFIXES } from './data/hotfixes.js';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
 import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
 import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
@@ -11,8 +11,8 @@ import { enrichSpells } from './data/spell-icons.js';
 
 const PRESETS_BY_CLASS = {
   Mago: {
-    presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-misiones': ORDER_MAGO_MISIONES },
-    labels: { 'mago-aoe': 'Escarcha AoE (16/0/35)', 'mago-misiones': 'Escarcha Misiones (9/0/42)' },
+    presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-arcano-early': ORDER_MAGO_ARCANO_EARLY, 'mago-misiones': ORDER_MAGO_MISIONES },
+    labels: { 'mago-aoe': 'Escarcha AoE Sin Ventisca (19/0/32)', 'mago-arcano-early': 'Arcano Temprano AoE (Nv. 10–25)', 'mago-misiones': 'Escarcha Misiones (3/0/48)' },
     defaultPreset: 'mago-aoe'
   },
   Guerrero: {
@@ -936,9 +936,22 @@ function openGuide(guide, fromPop = false) {
   if (guide.youtubeId) {
     el.detailVideoWrap.classList.remove('hidden');
     el.detailIframe.src = `https://www.youtube.com/embed/${guide.youtubeId}`;
+    let extraBar = document.getElementById('detailVideoLinks');
+    if (!extraBar) {
+      extraBar = document.createElement('div');
+      extraBar.id = 'detailVideoLinks';
+      extraBar.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;align-items:center;';
+      el.detailVideoWrap.appendChild(extraBar);
+    }
+    extraBar.innerHTML = [
+      `<a class="link-btn" href="https://www.youtube.com/watch?v=${guide.youtubeId}" target="_blank" rel="noopener">▶ Abrir en YouTube</a>`,
+      guide.tiktokUrl ? `<a class="link-btn" href="${guide.tiktokUrl}" target="_blank" rel="noopener">♪ Ver en TikTok</a>` : ''
+    ].filter(Boolean).join('');
   } else {
     el.detailVideoWrap.classList.add('hidden');
     el.detailIframe.src = '';
+    const extraBar = document.getElementById('detailVideoLinks');
+    if (extraBar) extraBar.innerHTML = '';
   }
 
   renderTabs(guide);
@@ -1074,7 +1087,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261130d`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261206a`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
