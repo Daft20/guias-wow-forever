@@ -844,12 +844,19 @@ function bindYtThumbFallbacks(root) {
   });
 }
 
+function trackEvent(path, title) {
+  if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+    window.goatcounter.count({ path, title: title || path, event: true });
+  }
+}
+
 function bindVideoPlayButtons(root) {
   if (!root) return;
   root.querySelectorAll('.play').forEach(btn => {
     btn.addEventListener('click', () => {
       const frame = btn.closest('.frame');
       const yt = frame.dataset.yt;
+      trackEvent(`video/${yt}`, btn.getAttribute('aria-label') || `Video ${yt}`);
       frame.innerHTML = `<iframe src="https://www.youtube.com/embed/${yt}?autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
     });
   });
