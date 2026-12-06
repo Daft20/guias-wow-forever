@@ -21,8 +21,8 @@ export const FOREVER_HOTFIXES = [
       {
         icon: 'assets/iconos/aguante.jpg',
         badge: 'CAZADOR & PALADÍN · 3–4 DIC',
-        tone: 'gold',
-        text: 'Cazador y Paladín (3–4 dic): ajustes de equilibrio en habilidades y escalado tras la gran actualización de Aguante (+50 % salud) y daño de mundo abierto (+20 %).',
+        tone: 'red',
+        text: 'Cazador (4 dic): 6 recortes al burst en JcJ — Disparo Arcano −30 % daño, Salva con 30 s de reutilización, menos Poder de Ataque en Marca del cazador y Aura de disparo certero, Lobo solitario baja de 20 % a 15 %, Halcones −25 % y Patada de zancudo comparte CD con Puntería y Multidisparo. En Paladín (3 dic), corregidos Ojo por ojo y Sentencias santificadas.',
         guideId: 'orco-cazador-bm',
         guideLabel: 'Ver Cazador / Paladín'
       },
@@ -30,9 +30,17 @@ export const FOREVER_HOTFIXES = [
         icon: 'assets/iconos/mazmorra.jpg',
         badge: 'PÍCARO · 3–4 DIC',
         tone: 'green',
-        text: 'Pícaro (3–4 dic): correcciones de combate y consistencia en habilidades de mundo abierto y campos de batalla.',
+        text: 'Pícaro (3–4 dic): Ráfaga con espada ya propaga correctamente el daño de Apuñalar a un segundo objetivo; corregidos Golpes implacables y Preparación en Asesinato/Sutileza.',
         guideId: 'orco-picaro',
         guideLabel: 'Ver Orco Pícaro'
+      },
+      {
+        icon: 'assets/iconos/cofre.jpg',
+        badge: 'FASE 1 · BANDAS 9 DIC',
+        tone: 'gold',
+        text: 'Apertura 9 dic (Barrow Deeps 10J, Cima Hyjal 20J, Onyxia 40J): solo Onyxia pide Amuleto Pirodraco; los beneficios de mundo se borran al entrar; Frasco + Elixir sí se acumulan (con 4 Frascos Naturales nuevos en Hyjal); y los Reales de Minahonda deslustrados tienen bloqueo diario por jefe.',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Guías Fase 1'
       }
     ]
   },
