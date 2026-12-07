@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daft20.github.io/guias-wow-forever/sitemap.xml
