@@ -1172,7 +1172,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261206a`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261214b`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 

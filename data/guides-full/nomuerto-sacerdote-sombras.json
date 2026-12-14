@@ -18,15 +18,15 @@
       },
       {
         "type": "line",
-        "plain": "que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
-        "rich": "que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
+        "plain": "que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
-        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -57,6 +57,61 @@
         "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
         "bold": false,
         "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades de Diciembre (1 al 15 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Sacerdote y sistemas globales de WoW Forever:",
+        "rich": "Resumen oficial de todo lo que cambió entre el <b>1 y el 15 de diciembre de 2026</b> para <b>Sacerdote</b> y sistemas globales de WoW Forever:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta ahora"
+        ],
+        "rows": [
+          [
+            "<b>Escudo en rangos bajos y Disciplina (11 y 15 dic):</b> <b>Palabra de poder: escudo</b> (R1–R9) sube entre <b>+7 % y +30 %</b> al levear (11 dic). Desde el 15 dic, <b>Infusión de poder</b> siempre se aplica también al propio Sacerdote y potencia Escudo; <b>Penitencia</b> +100 % sanación base y <b>Amparo del alma</b> −60 % costo de maná.",
+            "<span class=\"badge-src b\">Blizzard 11 y 15 dic</span>",
+            "Subes mucho más seguro con Escudo más grueso y Disciplina pega un salto enorme al 60."
+          ],
+          [
+            "<b>Sombras y No-Muerto (1–7 dic):</b> Piedra de alma funciona tras Espíritu de Redención, Enfoque de las Sombras aplica bien a Quemadura de maná y Toque de la tumba ya no rompe controles rompibles.",
+            "<span class=\"badge-src b\">Blizzard 1 y 7 dic</span>",
+            "Cero riesgos al usar Alarido psíquico o controles en solitario y mazmorras."
+          ],
+          [
+            "<b>Aguante y combate global:</b> cada punto de Aguante sobre 20 da <b>15 de salud</b> (antes 10). En contrapartida, los enemigos de mundo abierto pegan <b>+20 %</b> más duro y en mazmorras 50+ un <b>+10 %</b>.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación."
+          ],
+          [
+            "<b>Consumibles y elixires 1 hora:</b> comida, vendas y pociones restauran <b>+25 %</b> más; los elixires de estadísticas de 30 min ahora duran <b>1 hora completa</b>; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan <b>~33 % menos</b> (20 hierbas y 6 aceites).",
+            "<span class=\"badge-src b\">Blizzard 1 y 11 dic</span>",
+            "Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro."
+          ],
+          [
+            "<b>Beneficios de mundo y Bandas Fase 1:</b> los World Buffs llegan a las <b>6 capitales</b> pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes <b>14 dic</b> llega un rework retroactivo de botín de banda.",
+            "<span class=\"badge-src b\">Blizzard 9–14 dic</span>",
+            "No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia."
+          ]
+        ],
+        "hasIconCol": false
       }
     ]
   },

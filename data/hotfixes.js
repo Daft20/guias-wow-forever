@@ -1,8 +1,114 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-14',
+    date: '12–15 dic 2026',
+    shortLabel: '12–15 dic 2026 (Último)',
+    tag: 'Botín de Bandas, Guerrero, Healers & JcJ',
+    title: 'Rework de botín de Bandas (14 dic) y ajustes a Guerrero, Sacerdote, Paladín y Chamán (15 dic)',
+    items: [
+      {
+        icon: 'assets/iconos/cofre.jpg',
+        badge: 'BANDAS · 14 DIC (HOY)',
+        tone: 'gold',
+        text: 'Rework retroactivo de botín en Fase 1 (lunes 14 dic): mejora de estadísticas y utilidad en la primera mitad de Barrow Deeps y Cima Hyjal (menos Espíritu sobrante, más poder/amenaza/mitigación) y subida de nivel de objeto en la segunda mitad. No vendas ni desencantes tus piezas de semana 1: se actualizan solas.',
+        guideId: 'orco-guerrero-proteccion',
+        guideLabel: 'Ver Tanques / Bandas'
+      },
+      {
+        icon: 'assets/iconos/mazmorra.jpg',
+        badge: 'GUERRERO · 15 DIC',
+        tone: 'green',
+        text: 'Guerrero (mant. 15 dic): Golpe con lanza (Spearing Strike) pasa a GENERAR 15 de ira (en vez de costar 15) y hace daño aumentado contra absorciones físicas (Barrera de hielo, Escudo de maná, Palabra de poder: escudo). Golpe mortal sube a 150 % de daño de arma (antes 100 %) y Enfurecer en Furia se rehace (30 % tras cualquier golpe = +2–10 % daño; 100 % tras crítico = +5–25 %).',
+        guideId: 'orco-guerrero-proteccion',
+        guideLabel: 'Ver Orco Guerrero'
+      },
+      {
+        icon: 'assets/iconos/piedra_de_alma.jpg',
+        badge: 'SACERDOTE · 15 DIC',
+        tone: 'blue',
+        text: 'Sacerdote Disciplina (mant. 15 dic): Infusión de poder ahora siempre se aplica también al propio Sacerdote además del aliado y potencia Palabra de poder: escudo; Penitencia sube +100 % su sanación base; Amparo del alma aumenta la reducción de maná del Escudo al 60 % (antes 15 %).',
+        guideId: 'nomuerto-sacerdote-sombras',
+        guideLabel: 'Ver Sacerdote'
+      },
+      {
+        icon: 'assets/iconos/aguante.jpg',
+        badge: 'PALADÍN SAGRADO · 15 DIC',
+        tone: 'gold',
+        text: 'Paladín Sagrado (mant. 15 dic): Choque Sagrado sube +100 % en sanación base; Juramento de luz deja de costar maná y escala hasta 600 al 60 (antes 345); Destello de luz e Infusión de luz reciben mejoras directas para peleas de banda con movimiento.',
+        guideId: 'enano-paladin',
+        guideLabel: 'Ver Paladín'
+      },
+      {
+        icon: 'assets/iconos/totemviento.jpg',
+        badge: 'CHAMÁN REST. · 15 DIC',
+        tone: 'blue',
+        text: 'Chamán Restauración (mant. 15 dic): Mareas vivas baja su reutilización a 8 s (antes 12 s), mete un tick inicial al instante al lanzarlo, sube al 20 % de poder con hechizos por tick y potencia un +50 % Sanación en cadena; Tótem Marea de maná restaura un 25 % más de maná.',
+        guideId: 'enano-chaman-rest',
+        guideLabel: 'Ver Chamán Rest.'
+      }
+    ]
+  },
+  {
+    id: '2026-12-11',
+    date: '7–11 dic 2026',
+    shortLabel: '7–11 dic 2026',
+    tag: 'Pícaro, Elixires 1 h, Escudos & Fase 1',
+    title: 'Buffs masivos a Pícaro/Paladín/Chamán (7 dic), Elixires de 1 hora, Escudos rangos bajos y Nerfs a Bandas',
+    items: [
+      {
+        icon: 'assets/iconos/mazmorra.jpg',
+        badge: 'PÍCARO · 7 DIC',
+        tone: 'green',
+        text: 'Pícaro (7 dic): Eviscerar +11 %, Garrote y Ruptura +18 %, Veneno mortal +35 %, Veneno instantáneo +20 %, Agresión 10/20/30 %, Mutilar 100 % de daño de arma (+50 % a envenenados) y Hemorragia 145 % / 210 % con daga (+40 % a sangrados).',
+        guideId: 'orco-picaro',
+        guideLabel: 'Ver Orco Pícaro'
+      },
+      {
+        icon: 'assets/iconos/aguante.jpg',
+        badge: 'PALADÍN & DRUIDA · 7 DIC',
+        tone: 'gold',
+        text: 'Tanques (7 dic): Paladín Furia recta sube su amenaza total al 80 % (antes 33 %) y Choque Sagrado +20 %. Druida Feral gana esquiva en Reacción natural (2–10 %), armadura en Piel gruesa (1/2/3 por nivel) y daño en Lacerar (20 % arma), pero bajan sus multiplicadores de amenaza (Magullar 1.2, Lacerar 1.5/2.3, Mordisco primigenio 2.1).',
+        guideId: 'tauren-druida-feral',
+        guideLabel: 'Ver Druida / Paladín'
+      },
+      {
+        icon: 'assets/iconos/totemviento.jpg',
+        badge: 'CHAMÁN · 7 DIC',
+        tone: 'blue',
+        text: 'Chamán (7 dic): Llamada del trueno (Elemental) reduce un 50 % el costo de maná de Descarga y Cadena de relámpagos; Arma vorágine (Mejora) suma hasta +9 % de golpe con hechizos y +15 % de daño en Descarga de relámpagos a 5 cargas.',
+        guideId: 'enano-chaman-mejora',
+        guideLabel: 'Ver Chamán Mejora'
+      },
+      {
+        icon: 'assets/iconos/comida.jpg',
+        badge: 'ELIXIRES 1 H & FRASCOS · 11 DIC',
+        tone: 'green',
+        text: 'Consumibles (11 dic): todos los elixires de estadísticas de 30 min pasan a durar 1 hora completa; Aguardiente de Invernalia sube de 20 a 30 min; y los Frascos de banda (Titanes, Sabiduría destilada, Poder supremo) bajan un ~33 % sus materiales (ej. 20 Gromsblood y 6 Aceite de escamas de piedra).',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Consumibles'
+      },
+      {
+        icon: 'assets/iconos/dedos_de_escarcha.jpg',
+        badge: 'MAGO, SACERDOTE & BRUJO · 11 DIC',
+        tone: 'blue',
+        text: 'Rangos bajos reforzados (11 dic): suben entre +7 % y +30 % los valores base en rangos de leveo para Barrera de hielo (R1–R3), Escudo de maná (R1–R5), Resguardos (R1–R4), Palabra de poder: escudo (R1–R9) y Drenar vida (R1–R5).',
+        guideId: 'gnomo-mago-escarcha',
+        guideLabel: 'Ver Mago / Brujo'
+      },
+      {
+        icon: 'assets/iconos/cofre.jpg',
+        badge: 'WORLD BUFFS & BANDAS · 9–11 DIC',
+        tone: 'gold',
+        text: 'Beneficios de mundo (9 dic): llegan a las 6 capitales (incluidas Cima del Trueno, Entrañas, Forjaz y Darnassus), pero dejan de aplicarse en zonas iniciales (Durotar, Baldíos, Elwynn, Páramos, Crestagrana). En bandas (10–11 dic): rebajas de salud y daño del 10–35 % en Barrow Deeps y Cima Hyjal.',
+        guideId: 'orco-guerrero-proteccion',
+        guideLabel: 'Ver Bandas / Mazmorras'
+      }
+    ]
+  },
+  {
     id: '2026-12-04',
     date: '3–4 dic 2026',
-    shortLabel: '3–4 dic 2026 (Último)',
+    shortLabel: '3–4 dic 2026',
     tag: 'Mago, Cazador, Paladín & Pícaro',
     title: 'Poder gélido disipable en JcJ, ajustes a Cazador, Paladín, Pícaro y Guía Definitiva Mago AoE',
     videoYoutubeId: 'To8wDXnnwDs',

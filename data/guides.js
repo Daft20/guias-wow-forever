@@ -17,16 +17,16 @@ export const GUIDES = [
     clase: 'Mago',
     raza: 'Trol',
     faction: 'Horda',
-    updated: '6 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'To8wDXnnwDs',
     tiktokUrl: 'https://vt.tiktok.com/ZSsvW7Vux/',
     talentClass: 'Mago',
     talentPreset: 'mago-aoe',
-    summary: 'Guía definitiva de Farm AoE 1–60 en mundo abierto SIN Ventisca: arranque Arcano 10–25 + reset obligatorio al nivel 26, combo Fogonazo + Cono de frío con Trizar, consumibles exclusivos de Forever, Pro Tip Revelación y 9 addons clave.',
+    summary: 'Guía definitiva de Farm AoE 1–60 en mundo abierto SIN Ventisca: arranque Arcano 10–25 + reset obligatorio al nivel 26, combo Fogonazo + Cono de frío con Trizar, consumibles de 1 h en Forever, Pro Tip Revelación y 9 addons clave.',
     hotfixes: [
-      'Estado actual (hasta 4–5 dic 2026): mayor escala de salud por Aguante (15 HP/pto sobre 20), consumibles +25 % y daño en mundo abierto +20 %.',
-      'Ventisca descartada para levear: ralentiza menos, rompe Nova de Escarcha y Dedos de Escarcha solo tira 1 vez por oleada. El rey del 1–60 es Nova → Fogonazo + Cono de frío + Deflagración Arcana.',
-      'Poder gélido disipable en JcJ (4 dic) y límite de 5 mazmorras/hora: esta guía se centra 100 % en Farm AoE en mundo abierto (oro en mazmorras es otra guía aparte).'
+      'Estado actual (11–14 dic 2026): Barrera de hielo (R1–R3 +10–20 %), Escudo de maná (R1–R5 +8–20 %) y Resguardos (+15–30 %) mejorados en rangos de leveo (11 dic); elixires de 30 min pasan a durar 1 hora completa y world buffs llegan a las 6 capitales (no a zonas 1–20 desde el 9 dic).',
+      'Base de diciembre (1–4 dic): Aguante da 15 HP/pto sobre 20, consumibles +25 % y daño en mundo abierto +20 %; Poder gélido disipable en JcJ (4 dic).',
+      'Ventisca descartada para levear: ralentiza menos, rompe Nova de Escarcha y Dedos de Escarcha solo tira 1 vez por oleada. El rey del 1–60 es Nova → Fogonazo + Cono de frío + Deflagración Arcana.'
     ],
     roadmap: [
       'Nv 1–13 (Durotar → Los Baldíos): sin AoE todavía. Misiones rápidas con Bola/Descarga + Varita mágica menor (5) y mayor (13) hasta Deflagración Arcana (14) y Fogonazo (16).',
@@ -95,14 +95,14 @@ export const GUIDES = [
     clase: 'Guerrero',
     raza: 'Orco',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: '1MEMQ_xQ7sE',
     talentClass: 'Guerrero',
     talentPreset: 'guerrero-prot',
-    summary: 'Tanque indestructible para mazmorras y misiones en Forever: ira normalizada, Maestría táctica de base al 14, Vanguardia al 28 y Embate con escudo.',
+    summary: 'Tanque indestructible para mazmorras y misiones en Forever: ira normalizada, Maestría táctica de base al 14, Vanguardia al 28, Embate con escudo y mejoras de Armas/Furia del 15 dic.',
     hotfixes: [
-      'Hotfix 1 dic: Aguante sube de 10 a 15 de salud por punto (sobre 20), +25 % vendas/comida/pociones, +20 % daño en mundo abierto y +10 % daño en mazmorras 50+.',
-      'Hotfix 23 nov: corregido un error que permitía usar Golpe Mortal desde el libro de hechizos sin gastar puntos en el talento.',
+      'Mant. 15 dic + 14 dic: Golpe con lanza pasa a GENERAR 15 de ira y pega extra contra absorciones físicas; Golpe mortal sube a 150 % de daño de arma y Enfurecer se rehace (30 % tras cualquier golpe / 100 % tras crítico). Además, el botín de bandas Fase 1 recibe rework retroactivo el 14 dic.',
+      'Hotfix 1–11 dic: Aguante sube a 15 salud/punto (sobre 20), +25 % vendas/comida/pociones, elixires de 30 min pasan a durar 1 hora, Desvío en brazales/collar sube a +5 Defensa (9 dic) y world buffs dejan de cubrir zonas 1–20.',
       'Ira normalizada por velocidad de arma; Maestría táctica de base al 14; Ataque de la victoria cura un 10 % tras cada muerte desde el 20.'
     ],
     roadmap: [
@@ -166,14 +166,14 @@ export const GUIDES = [
     clase: 'Cazador',
     raza: 'Orco',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'PZ137y4aLE8',
     talentPreset: 'cazador-bm',
-    summary: 'La clase más rápida y cómoda para subir en solitario: mascota con Furia sangrienta y Ordenar, Invocar halcón (+80 % daño) y crítico de mascota corregido.',
+    summary: 'La clase más rápida y cómoda para subir en solitario: mascota con Furia sangrienta y Ordenar, Invocar halcón, crítico de mascota corregido y ajustes del 4–10 dic.',
     hotfixes: [
-      'Hotfix 1 dic: Aguante sube a 15 de salud por punto (sobre 20), +25 % comida/vendas/pociones/bebidas y +20 % daño enemigo en mundo abierto (vigila Aliviar mascota en pulls dobles).',
-      'Hotfix 25 nov: corregido el error por el que las mascotas tenían 0 % de crítico cuerpo a cuerpo; ajustados los Halcones invocados.',
-      'Vida de mascotas al 115 % (10 nov) y Tiro Arcano / Invocar halcón al 11 % de maná base.'
+      'Hotfix 4–10 dic: recortes de ráfaga en JcJ (Disparo Arcano −30 %, Salva con 30 s de CD, Lobo solitario 15 %, Halcones −25 %, Patada de zancudo comparte CD con Puntería/Multidisparo) y corrección a Trampa explosiva / Trampa de escarcha (10 dic).',
+      'Hotfix 1–11 dic: Aguante sube a 15 de salud por punto (sobre 20), +25 % comida/vendas/pociones, elixires duran 1 hora (11 dic) y +20 % daño enemigo en mundo abierto (vigila Aliviar mascota en pulls dobles).',
+      'Hotfix 25 nov: corregido el crítico cuerpo a cuerpo de mascotas; vida de mascotas al 115 % (10 nov) y Tiro Arcano / Invocar halcón al 11 % de maná base.'
     ],
     roadmap: [
       'Nv 1–9 (Valle de los Retos): sube rápido hasta el 10 sin mascota.',
@@ -230,14 +230,14 @@ export const GUIDES = [
     clase: 'Paladín',
     raza: 'No-Muerto',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: '1yxXp1mFdrs',
     talentPreset: 'paladin-ret',
-    summary: 'Paladín Retribución en la Horda (exclusivo de Forever): Sentencia sin gastar sello, Sello de orden + Arrepentimiento, Exorcismo con crítico corregido.',
+    summary: 'Paladín Retribución en la Horda (exclusivo de Forever): Sentencia sin gastar sello, Sello de orden + Arrepentimiento, Exorcismo crítico y mejoras de Protección/Sagrado (7–15 dic).',
     hotfixes: [
-      'Hotfix 1 dic: Toque de la tumba (No-muerto) ya no rompe Arrepentimiento ni controles de masas; Aguante sube a 15 salud/punto, +25 % consumibles y +20 % daño en mundo abierto.',
-      'Hotfix 25 nov: corregido el error que impedía que Exorcismo hiciera golpe crítico y fallos al refrescar Juicios.',
-      'Sentencia no consume el sello en Forever y Juicio de orden activa efectos al impacto (13–14 nov).'
+      'Hotfix 3–15 dic: Furia recta sube su amenaza al 80 % en Protección (7 dic); Choque Sagrado +100 %, Juramento de luz sin maná hasta 600 y mejoras a Destello/Infusión de luz en Sagrado (15 dic); La misiva sangrienta recuperable en Theramore (9 dic).',
+      'Hotfix 1–11 dic: Toque de la tumba ya no rompe Arrepentimiento ni CC; Aguante a 15 salud/punto, +25 % consumibles, elixires duran 1 hora (11 dic) y world buffs llegan a Entrañas y las 6 capitales (9 dic).',
+      'Hotfix 25 nov: Exorcismo hace crítico y Sentencia no consume el sello en Forever.'
     ],
     roadmap: [
       'Nv 1–10 (Claros de Tirisfal): Sello de rectitud (1), Sentencia (4), Golpe Sagrado (6). Canibalizar te ahorra comida y bebida.',
@@ -296,14 +296,14 @@ export const GUIDES = [
     clase: 'Chamán',
     raza: 'Enano',
     faction: 'Alianza',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'uk3c1-CjHsk',
     talentPreset: 'chaman-mejora',
-    summary: 'Chamán en la Alianza (nuevo en Forever): sin twisting de tótems, Golpe de tormenta al 25 (8 s CD), Arma Viento Furioso al 30 y Nova de Fuego como hechizo.',
+    summary: 'Chamán en la Alianza (nuevo en Forever): sin twisting de tótems, Golpe de tormenta al 25 (8 s CD), Arma Viento Furioso al 30 y nuevos buffs a Arma vorágine y Restauración (7–15 dic).',
     hotfixes: [
-      'Hotfix 1 dic: corregido Tótem Viento Furioso (ahora otorga bien su poder de ataque en el golpe) + Aguante a 15 salud/punto y +20 % daño en mundo abierto.',
-      'Tótem Viento Furioso es un aura de grupo (sin twisting) y se activa con todas tus habilidades cuerpo a cuerpo de arma principal (13–14 nov).',
-      'Nova de Fuego es un hechizo que estalla a 10 m de tu tótem de Fuego activo.'
+      'Hotfix 7–15 dic: Arma vorágine ahora suma hasta +9 % de golpe con hechizos y +15 % de daño en Descarga de relámpagos a 5 cargas (7 dic); Llamada del trueno −50 % maná en Elemental; y Mareas vivas baja a 8 s CD +50 % Sanación en cadena en Restauración (15 dic).',
+      'Hotfix 1–11 dic: corregido Tótem Viento Furioso (ahora da bien su poder de ataque), Aguante a 15 salud/punto, consumibles +25 % y elixires de 30 min pasan a durar 1 hora (11 dic).',
+      'Tótem Viento Furioso es un aura de grupo (sin twisting) y se activa con habilidades cuerpo a cuerpo de mano principal.'
     ],
     roadmap: [
       'Nv 1–9 (Dun Morogh): Descarga de relámpagos + Choque de tierra (4) + Escudo de relámpagos (8). Misión de Tótem de Tierra al 4 en Yunquemar.',
@@ -356,14 +356,14 @@ export const GUIDES = [
     clase: 'Brujo',
     raza: 'Orco',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'jiblV7RfWNU',
     talentPreset: 'brujo-afliccion',
-    summary: 'Drain-tank inmortal con 3 DoTs (Corrupción, Terror de agonía, Succionar vida) + Arruinar acelerando el daño periódico al doble.',
+    summary: 'Drain-tank inmortal con 3 DoTs (Corrupción, Terror de agonía, Succionar vida), Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos (11 dic).',
     hotfixes: [
+      'Hotfix 11 dic: Drenar vida rangos 1–5 aumenta entre +9 % y +20 % su curación/daño base para subir más cómodo frente al nuevo Aguante; además, los elixires de 30 min pasan a durar 1 hora completa y los Frascos bajan ~33 % su costo.',
       'Hotfix 1 dic: corregido crítico de Súcubo/Íncubo, Arruinar ya no se mete solo en la barra, Sacrificio demoníaco no se pierde al reloguear, Terror de caos arreglado + Aguante a 15 salud/punto y +25 % consumibles.',
-      'Arruinar (10 nov) hace 30 % menos de daño directo pero acelera al doble Corrupción, Succionar vida y Terror de agonía durante 6 s.',
-      'Diablillo, Abisario, Íncubo y Súcubo ganan +15 % de vida base (10 nov). Corregido Intensity en Incinerar (23 nov).'
+      'Arruinar (10 nov) acelera al doble Corrupción, Succionar vida y Terror de agonía durante 6 s; mascotas con +15 % vida base.'
     ],
     roadmap: [
       'Nv 1–9 (Valle de los Retos): Inmolar + varita y cadena del Diablillo al 3–4; Corrupción (4), Transfusión de vida (6), Terror de agonía (8).',
@@ -414,15 +414,15 @@ export const GUIDES = [
     clase: 'Mago',
     raza: 'Gnomo',
     faction: 'Alianza',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'Y0apcjlyS-M',
     talentClass: 'Mago',
     talentPreset: 'mago-misiones',
-    summary: 'Guía maestra para la Alianza con Lanza de hielo (+300 % contra congelados), granjeo en área, talentos validados y rutas 1–60.',
+    summary: 'Guía maestra para la Alianza con Lanza de hielo (+300 % contra congelados), granjeo en área, Barrera/Escudo mejorados en rangos bajos (11 dic) y rutas 1–60.',
     hotfixes: [
-      'Hotfix 1 dic: Dedos de Escarcha tira 1 vez por oleada de Ventisca (no por enemigo), corregidos Piroexplosión (Calentamiento) y Descarga de Pirofrío (Explosión Arcana) + Aguante a 15 salud/punto y +20 % daño en mundo abierto.',
-      'Nova de Escarcha se rompe con Ventisca (13 nov); Dedos de Escarcha y Escalofrío del invierno optimizados.',
-      'Lanza de hielo es talento de nivel 20 (8 s CD, +300 % daño a congelados).'
+      'Hotfix 4–11 dic: Barrera de hielo (R1–R3 +10–20 %), Escudo de maná (R1–R5 +8–20 %) y Resguardos (+15–30 %) suben en rangos bajos (11 dic); elixires pasan a 1 hora; Poder gélido es disipable en JcJ (4 dic); world buffs cubren Forjaz y Darnassus pero no zonas 1–20 (9 dic).',
+      'Hotfix 1 dic: Dedos de Escarcha tira 1 vez por oleada de Ventisca (no por enemigo), corregidos Piroexplosión y Descarga de Pirofrío + Aguante a 15 salud/punto y +20 % daño en mundo abierto.',
+      'Nova de Escarcha se rompe con Ventisca (13 nov); Lanza de hielo es talento de nivel 20 (8 s CD, +300 % daño a congelados).'
     ],
     roadmap: [
       'Nv 1–9 (Dun Morogh): Bola de Fuego → Descarga de Escarcha (4) + varita al 5.',
@@ -477,15 +477,15 @@ export const GUIDES = [
     clase: 'Druida',
     raza: 'Tauren',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'iOIpbCkNRkI',
     talentClass: 'Druida',
     talentPreset: 'druida-feral',
-    summary: 'El rey de la versatilidad en la Horda: el truco del oso para grupos, forma felina sin paradas para curarte, Carga feral y Mordisco primigenio.',
+    summary: 'El rey de la versatilidad en la Horda: el truco del oso para grupos, forma felina sin paradas para curarte, Carga feral, Mordisco primigenio y ajustes de Oso del 7 dic.',
     hotfixes: [
-      'Hotfix 1 dic: Clamor desmoralizador marca objetivos al lanzarlo, Carga feral (Gato) ya no rompe Acechar si no hay camino/visión, Pez armado acorazado ya no multiplica armadura en Oso + Aguante a 15 salud/punto.',
-      'Hotfix 23–25 nov: conjunto Feralheart 4p corregido (4 energía/s durante 5 s) y rework completo de Equilibrio.',
-      'Velotormenta 3p ajustado al 3 % de recuperar 18 energía (20 nov). Augurio de claridad es de base al 20.'
+      'Hotfix 7 dic: Reacción natural sube a 2–10 % esquiva, Piel gruesa sube a 1/2/3 armadura/nivel y Lacerar sube a 20 % arma por carga; en contraparte bajan multiplicadores de amenaza en Magullar (1.2), Lacerar (1.5/2.3) y Mordisco primigenio (2.1).',
+      'Hotfix 1–11 dic: Clamor desmoralizador marca objetivos, Carga feral (Gato) no rompe Acechar sin camino, Aguante a 15 salud/punto, consumibles +25 % y elixires duran 1 hora completa (11 dic).',
+      'Hotfix 23–25 nov: conjunto Feralheart 4p corregido (4 energía/s durante 5 s) y rework completo de Equilibrio.'
     ],
     roadmap: [
       'Nv 1–9 (Mulgore): Cólera, Fuegolunar (4), Rejuvenecimiento (4), Espinas (6), Enredaderas (8).',
@@ -532,15 +532,15 @@ export const GUIDES = [
     clase: 'Sacerdote',
     raza: 'No-Muerto',
     faction: 'Horda',
-    updated: '2 dic 2026',
+    updated: '14 dic 2026',
     youtubeId: 'R1bkzV9P_ns',
     talentClass: 'Sacerdote',
     talentPreset: 'sacerdote-sombras',
-    summary: 'Subida sin downtime con Transfusión de espíritu, Despelleje mental, Peste devoradora (para todos al 20), Forma de las Sombras y varitas tempranas.',
+    summary: 'Subida sin downtime con Transfusión de espíritu, Despelleje mental, Peste devoradora (para todos al 20), Escudo mejorado al subir (11 dic) y buffs a Disciplina (15 dic).',
     hotfixes: [
-      'Hotfix 1 dic: Piedra de alma funciona tras Espíritu de Redención, Enfoque de las Sombras sube acierto de Quemadura de maná, Toque de la tumba (No-muerto) ya no rompe CC + Aguante a 15 salud/punto.',
-      'Peste devoradora la aprenden todos los Sacerdotes al 20; Contagio devorador (50) la abarata y contagia a 2 enemigos.',
-      'Palabra de poder mejorada: escudo bajó a la fila 3 de Disciplina.'
+      'Hotfix 11–15 dic: Palabra de poder: escudo R1–R9 sube +7 % a +30 % en rangos de leveo (11 dic). En mantenimiento del 15 dic, Infusión de poder siempre se aplica también al Sacerdote y potencia Escudo; Penitencia +100 % sanación base y Amparo del alma −60 % costo de maná.',
+      'Hotfix 1–9 dic: Piedra de alma funciona tras Espíritu de Redención, Toque de la tumba ya no rompe CC, Aguante a 15 salud/punto, elixires 1 h (11 dic) y world buffs llegan a las 6 capitales (9 dic).',
+      'Peste devoradora la aprenden todos los Sacerdotes al 20; Palabra de poder mejorada: escudo bajó a la fila 3 de Disciplina.'
     ],
     roadmap: [
       'Nv 1–9 (Claros de Tirisfal): Palabra de las Sombras: Dolor (4), Escudo (6), Renovar (8). Consigue varita al 5.',
@@ -583,18 +583,141 @@ export const GUIDES = [
       { name: 'Silencio al foco', code: '#showtooltip Silencio\n/cast [@focus,harm,nodead][] Silencio' }
     ]
   },
-  // Resto de guías (actualizadas contra hotfixes 1 dic 2026)
-  { id: 'trol-mago-misiones', title: 'Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)', clase: 'Mago', raza: 'Trol', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentClass: 'Mago', talentPreset: 'mago-misiones', summary: 'Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha (1 dic: 1 tirada por oleada de Ventisca + Aguante a 15 salud/punto).' },
-  { id: 'orco-chaman-mejora', title: 'Orco Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Tótem Viento Furioso (corregido el 1 dic su poder de ataque al golpear).' },
-  { id: 'cielonato-chaman-mejora', title: 'Cielonato Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Cielonato', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía de Chamán Mejora para la nueva raza Cielonato en Forever (actualizada al 1 dic: Tótem Viento Furioso corregido y Aguante a 15 salud/punto).' },
-  { id: 'orco-chaman-elem', title: 'Orco Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (1 dic: +25 % maná en bebidas y Aguante a 15 salud/punto).' },
-  { id: 'orco-chaman-rest', title: 'Orco Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanación en mazmorras y subida en grupo para Chamán Horda (1 dic: +25 % maná en bebidas y +10 % daño en mazmorras 50+).' },
-  { id: 'enano-chaman-elem', title: 'Enano Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Guía Elemental para Enano Chamán en la Alianza (1 dic: +25 % maná en bebidas y Aguante a 15 salud/punto).' },
-  { id: 'enano-chaman-rest', title: 'Enano Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanador Alianza con tótems de maná y curación en cadena (1 dic: +25 % maná en bebidas y +10 % daño en mazmorras 50+).' },
-  { id: 'humano-paladin-ret', title: 'Humano Paladín Retribución (1–60)', clase: 'Paladín', raza: 'Humano', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'paladin-ret', summary: 'Paladín Retribución clásico de la Alianza adaptado a Forever (25 nov: Exorcismo crítico; 1 dic: Aguante a 15 salud/punto y +25 % consumibles).' },
-  { id: 'enano-paladin', title: 'Enano Paladín (1–60)', clase: 'Paladín', raza: 'Enano', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Subida de Enano Paladín en Forever con Forma de piedra (1 dic: Aguante a 15 salud/punto y +10 % daño en mazmorras 50+).' },
-  { id: 'nomuerto-paladin', title: 'No-Muerto Paladín General (1–60)', clase: 'Paladín', raza: 'No-Muerto', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Versión general de No-Muerto Paladín en la Horda (1 dic: Toque de la tumba sin romper CC y Aguante a 15 salud/punto).' },
-  { id: 'humano-brujo', title: 'Humano Brujo Aflicción (1–60)', clase: 'Brujo', raza: 'Humano', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'brujo-afliccion', summary: 'Brujo Aflicción para la Alianza con Arruinar y efectos periódicos (1 dic: crítico de Súcubo/Íncubo corregido y Aguante a 15 salud/punto).' },
-  { id: 'elfo-cazador', title: 'Elfo de la Noche Cazador (1–60)', clase: 'Cazador', raza: 'Elfo de la Noche', faction: 'Alianza', updated: '2 dic 2026', youtubeId: null, talentPreset: 'cazador-bm', summary: 'Cazador Dominio de Bestias en la Alianza con Fusión de las sombras (25 nov: crítico de mascotas; 1 dic: Aguante a 15 salud/punto y +25 % consumibles).' },
-  { id: 'orco-picaro', title: 'Orco Pícaro (1–60)', clase: 'Pícaro', raza: 'Orco', faction: 'Horda', updated: '2 dic 2026', youtubeId: null, talentPreset: 'picaro-combate', summary: 'Subida en Combate con espadas/hachas, Furia sangrienta y sigilo (1 dic: Cortar y rebanar corregido al resucitar en BG, Porrazo sin subir arma y +25 % vendas/comida).' }
+  // Resto de guías (actualizadas hasta hotfixes 11–15 dic 2026)
+  { id: 'trol-mago-misiones', title: 'Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)', clase: 'Mago', raza: 'Trol', faction: 'Horda', updated: '14 dic 2026', youtubeId: null, talentClass: 'Mago', talentPreset: 'mago-misiones', summary: 'Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha (11 dic: Barrera de hielo, Escudo de maná y Resguardos reforzados al subir + elixires 1 h).' },
+  { id: 'orco-chaman-mejora', title: 'Orco Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Tótem Viento Furioso (7 dic: Arma vorágine da hasta +9 % golpe con hechizos y +15 % Descarga de relámpagos).' },
+  { id: 'cielonato-chaman-mejora', title: 'Cielonato Chamán Mejora (1–60)', clase: 'Chamán', raza: 'Cielonato', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-mejora', summary: 'Guía de Chamán Mejora para la nueva raza Cielonato en Forever (7 dic: Arma vorágine da hasta +9 % golpe con hechizos y +15 % Descarga de relámpagos; 11 dic: elixires 1 h).' },
+  { id: 'orco-chaman-elem', title: 'Orco Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).' },
+  { id: 'orco-chaman-rest', title: 'Orco Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Orco', faction: 'Horda', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanación en mazmorras y bandas para Chamán Horda (15 dic: Mareas vivas baja a 8 s CD, mete tick inicial, sube 20 % escalado y +50 % Sanación en cadena; Marea de maná +25 %).' },
+  { id: 'enano-chaman-elem', title: 'Enano Chamán Elemental (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-elem', summary: 'Guía Elemental para Enano Chamán en la Alianza (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).' },
+  { id: 'enano-chaman-rest', title: 'Enano Chamán Restauración (1–60)', clase: 'Chamán', raza: 'Enano', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'chaman-rest', summary: 'Sanador Alianza con tótems de maná y curación en cadena (15 dic: Mareas vivas baja a 8 s CD, mete tick inicial y +50 % Sanación en cadena; Marea de maná +25 %).' },
+  { id: 'humano-paladin-ret', title: 'Humano Paladín Retribución (1–60)', clase: 'Paladín', raza: 'Humano', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'paladin-ret', summary: 'Paladín Retribución de la Alianza adaptado a Forever (1–11 dic: Aguante 15 salud/punto, consumibles +25 %, elixires 1 h; 15 dic: buffs a Choque Sagrado y Juramento de luz).' },
+  { id: 'enano-paladin', title: 'Enano Paladín (1–60)', clase: 'Paladín', raza: 'Enano', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Subida de Enano Paladín Protección/Sagrado en Forever (7 dic: Furia recta sube amenaza al 80 %; 15 dic: Choque Sagrado +100 % y Juramento de luz sin maná).' },
+  { id: 'nomuerto-paladin', title: 'No-Muerto Paladín General (1–60)', clase: 'Paladín', raza: 'No-Muerto', faction: 'Horda', updated: '14 dic 2026', youtubeId: null, talentPreset: 'paladin-prot', summary: 'Versión general de No-Muerto Paladín en la Horda (7 dic: Furia recta al 80 % amenaza; 15 dic: Choque Sagrado +100 % y Juramento de luz sin maná).' },
+  { id: 'humano-brujo', title: 'Humano Brujo Aflicción (1–60)', clase: 'Brujo', raza: 'Humano', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'brujo-afliccion', summary: 'Brujo Aflicción para la Alianza con Arruinar y efectos periódicos (11 dic: Drenar vida rangos 1–5 +9–20 % y elixires 1 h; 1 dic: crítico Súcubo/Íncubo corregido).' },
+  { id: 'elfo-cazador', title: 'Elfo de la Noche Cazador (1–60)', clase: 'Cazador', raza: 'Elfo de la Noche', faction: 'Alianza', updated: '14 dic 2026', youtubeId: null, talentPreset: 'cazador-bm', summary: 'Cazador Dominio de Bestias en la Alianza (4–10 dic: ajustes JcJ a Disparo Arcano/Salva/Lobo solitario, arreglo de Trampas explosiva y escarcha, elixires 1 h).' },
+  {
+    id: 'orco-picaro',
+    title: 'No-Muerto / Orco Pícaro Combate (Horda 1–60)',
+    clase: 'Pícaro',
+    raza: 'No-Muerto / Orco',
+    faction: 'Horda',
+    updated: '14 dic 2026',
+    youtubeId: null,
+    talentClass: 'Pícaro',
+    talentPreset: 'picaro-combate',
+    summary: 'Guía maestra Horda 1–60 explicando qué funciona y por qué: comparativa No-Muerto (23.9 % censo, mundo abierto/JcJ y Canibalizar) vs. Orco (top daño jefes con Furia sangrienta), Combate 14/37/0 con hachas/espadas, Apuñalar + Destello de acero, truco 1v2 y cuándo pasar a Sutileza o Asesinato al 60.',
+    hotfixes: [
+      'Hotfix 7 dic (Mega-buff): Agresión se duplica al 10/20/30 %, Eviscerar +11 %, Veneno mortal +35 %, Veneno instantáneo +20 %, Garrote/Ruptura +18 %, Mutilar 100 % (+50 % envenenados) y Hemorragia 145 % / 210 % con daga.',
+      'Hotfix 3–4 dic: Ráfaga con espada ya propaga el daño de Apuñalar al segundo objetivo; corregidos Golpes implacables y Preparación.',
+      'Hotfix 1–11 dic: Toque de la tumba (No-Muerto) ya NO rompe Porrazo, Gubia ni Ceguera; Cortar y rebanar persiste al revivir en BG; vendas/comida +25 % y elixires duran 1 hora.'
+    ],
+    roadmap: [
+      'Por qué NO subir 10–39 en Asesinato o Sutileza: Mutilar y Marca de muerte recién salen al 40, Puñalada exige espalda (imposible solo), venenos rompen Gubia y Sutileza no tiene daño contra 2 enemigos temprano.',
+      'Raza Horda: elige No-Muerto (#1 del servidor, 23.9 %) para mundo abierto/JcJ, inmunidad a miedo y Canibalizar gratis; elige Orco para máximo daño en jefes (Furia sangrienta infla hachas + venenos a la vez).',
+      'Nv 20–29 (El despegue): Veneno instantáneo (20), Estocada (21: 150 % arma + desarma 6 s al parar), Robustez (Evasión cada 2 min) y Apuñalar (24: golpe izquierdo que jamás falla y devuelve 15 energía).',
+      'Nv 30–60 (Rey 1v2 y transición 60): Ráfaga con espada (30) duplica también Apuñalar; Veneno mortal en izquierda (30); Subidón (40); Destello de acero 5/5 (41–45: 30 energía cada 8 s) y cierre 14 Asesinato / 37 Combate.'
+    ],
+    talents: [
+      ['10–14', 'Golpes eficientes 2/2 + Golpe de gracia 3/3 (Combate)', '−5 energía en Golpe siniestro y +20 % daño en Eviscerar.'],
+      ['15–20', 'Precisión 3/3 + Desvío 3/3', '+3 % acierto y +6 % parada para desbloquear Estocada al 21.'],
+      ['21–24', 'Estocada 1/1 + Robustez 2/2 + Reflejos de relámpago 1/5', 'Estocada (150 % arma + desarma 6 s) y Evasión/Sprint cada 2 minutos.'],
+      ['25–30', 'Agresión 3/3 + Experiencia con armas 2/2 + Ráfaga con espada 1/1', '+30 % en Siniestro/Eviscerar (7 dic) y ataques dobles al 30.'],
+      ['31–40', 'Cortar y rebanar 5/5 + Ejecución impecable 1/1 + Doble empuñadura 2/2 + Patada mej. 1/2 + Subidón 1/1', 'Sirve con hacha, espada, maza o daga; Eviscerar cuesta 15 menos.'],
+      ['41–46', 'Destello de acero 5/5 + Patada mejorada 2/2', 'Apuñalar devuelve 30 de energía cada 8 s y Patada silencia 2 s.'],
+      ['47–60', 'Asesinato 14 pts: Maldad 5/5, Crueldad 3/3, Hacer picadillo mej. 2/3, Vigor 2/2, Ataques implacables 2/2', 'Cierre exacto 14 Asesinato / 37 Combate (51 pts).']
+    ],
+    rotation: [
+      'Abre con Sigilo (macro de Robar automático) → Golpe bajo o Golpe siniestro → mantén Hacer picadillo con 1–2 puntos.',
+      'Pulsa Apuñalar cada vez que esté listo (jamás falla y recarga 15–30 energía) y Estocada al instante cuando pares un golpe.',
+      'Contra 2 enemigos (30+): activa Ráfaga con espada + Evasión (2 min CD) para que tus golpes (+30 % Agresión) y Apuñalar borren a los dos.',
+      'Remata con Eviscerar (+11 % el 7 dic) o guarda tus puntos con Redirigir (15 s) para el siguiente enemigo.'
+    ],
+    spots: [
+      ['1–12', 'Claros de Tirisfal (No-Muerto) o Durotar (Orco)', 'Misiones iniciales + Robar desde nv. 4 a humanoides Escarlata / Kultiras'],
+      ['12–22', 'Bosque de Argénteos / Los Baldíos', 'Campamentos humanoides (bolsillos llenos para financiar venenos) + Cuevas de los Lamentos'],
+      ['22–32', 'Laderas de Trabalomas / Sierra Espolón / Mil Agujas', 'Estocada al 21 contra cuerpo a cuerpo + Monasterio Escarlata por armas'],
+      ['32–42', 'Vega de Tuercespina / Desolace / Arathi', 'Ráfaga con espada cada 2 min en campamentos densos'],
+      ['42–52', 'Tanaris / Feralas / Tierras del Interior', 'Piratas y bandidos Wastewander (Robar + cajas cerradas) y Zul\'Farrak'],
+      ['52–60', 'Cráter de Un\'Goro / Tierras de la Peste', 'Misiones 48+ (dan oro extra directo) y pre-equipo hacia nivel 60']
+    ],
+    gear: [
+      'Agilidad → Poder de Ataque (infla golpes y venenos a la vez) → Aguante → Probabilidad de golpe / Crítico.',
+      'Regla de manos innegociable: arma LENTA y pesada en mano derecha (hacha, espada o maza 2.5–2.8 s) y arma RÁPIDA en mano izquierda (1.3–1.6 s con Veneno mortal).'
+    ],
+    gold: [
+      'Usa siempre la macro de Robar al abrir desde sigilo: te paga solo todos los venenos, vendas y mitad de la montura del 40.',
+      'Prohibido comprar mientras subes en Combate: rangos altos de Puñalada, Emboscada, Garrote, Ruptura, Amago ni Exponer armadura.'
+    ],
+    professions: [
+      'Desuello + Minería o Herboristería para oro constante; Primeros auxilios obligatorio (+25 % vendas) + Ganzúa siempre al día.'
+    ],
+    macros: [
+      { name: 'Robar automático + Golpe siniestro', code: '#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/cast Golpe siniestro' },
+      { name: 'Ráfaga con espada (+ Furia sangrienta si eres Orco)', code: '#showtooltip Ráfaga con espada\n/cast Furia sangrienta\n/cast Ráfaga con espada' },
+      { name: 'Apuñalar con ataque automático', code: '#showtooltip Apuñalar\n/startattack\n/cast Apuñalar' }
+    ]
+  },
+  {
+    id: 'humano-picaro',
+    title: 'Humano / Elfo de la Noche Pícaro Combate (Alianza 1–60)',
+    clase: 'Pícaro',
+    raza: 'Humano / Elfo de la Noche',
+    faction: 'Alianza',
+    updated: '14 dic 2026',
+    youtubeId: null,
+    talentClass: 'Pícaro',
+    talentPreset: 'picaro-combate',
+    summary: 'Guía maestra Alianza 1–60: comparativa real Humano (15.6 % censo, Voluntad de sobrevivir + Percepción + 1 % crítico con cualquier arma) vs. Elfo de la Noche (11.9 %, Luz de Elune +10 % crítico 15 s y Fusión de las sombras), Combate 14/37/0, ruta de zonas Alianza y transición a Sutileza/Asesinato al 60.',
+    hotfixes: [
+      'Hotfix 7 dic (Mega-buff): Agresión sube al 10/20/30 %, Eviscerar +11 %, Veneno mortal +35 %, Veneno instantáneo +20 %, Garrote/Ruptura +18 %, Mutilar 100 % y Hemorragia 145 % / 210 % con daga.',
+      'Hotfix 3–4 dic: Ráfaga con espada propaga Apuñalar al segundo enemigo; corregidos Golpes implacables y Preparación.',
+      'Raciales Alianza en Forever: el Humano ya NO te obliga a usar espadas (+1 % crítico universal con Despiadado y quita stuns con Voluntad de sobrevivir); el Elfo gana +10 % crítico activo 15 s con Luz de Elune.'
+    ],
+    roadmap: [
+      'Elige Humano si priorizas JcJ y versatilidad (quita aturdimientos + Percepción + 1 % crítico con hachas, mazas, espadas o dagas); elige Elfo de la Noche para máximo burst PvE (Luz de Elune +10 % crítico 15 s + Fusión de las sombras para reiniciar sigilo); o Gnomo por ¡Eureka! y Artista del escape.',
+      'Nv 1–19 (Elwynn / Teldrassil → Páramos de Poniente): sube en Combate con arma lenta en derecha, Redirigir desde el 1, Robar desde el 4 contra Defias y Minas de la Muerte al 18–20 (Hoja Cruel).',
+      'Nv 20–29: Veneno instantáneo (20), Estocada (21: 150 % arma + desarma 6 s), Robustez (Evasión cada 2 min) y Apuñalar (24: nunca falla y da 15 energía).',
+      'Nv 30–60: Ráfaga con espada (30) + Veneno mortal en izquierda (30) + Subidón (40) + Destello de acero 5/5 (41–45: 30 energía cada 8 s) y cierre 14/37/0.'
+    ],
+    talents: [
+      ['10–14', 'Golpes eficientes 2/2 + Golpe de gracia 3/3 (Combate)', '−5 energía en Golpe siniestro y +20 % daño en Eviscerar.'],
+      ['15–20', 'Precisión 3/3 + Desvío 3/3', '+3 % acierto y +6 % parada para activar Estocada al 21.'],
+      ['21–24', 'Estocada 1/1 + Robustez 2/2 + Reflejos de relámpago 1/5', 'Estocada (150 % arma + desarma 6 s) y Evasión cada 2 minutos.'],
+      ['25–30', 'Agresión 3/3 + Experiencia con armas 2/2 + Ráfaga con espada 1/1', '+30 % en Siniestro/Eviscerar (7 dic) y ataques dobles al 30.'],
+      ['31–40', 'Cortar y rebanar 5/5 + Ejecución impecable 1/1 + Doble empuñadura 2/2 + Patada mej. 1/2 + Subidón 1/1', 'Sirve con cualquier tipo de arma; Eviscerar cuesta 15 menos.'],
+      ['41–46', 'Destello de acero 5/5 + Patada mejorada 2/2', 'Apuñalar devuelve 30 de energía cada 8 s y Patada silencia 2 s.'],
+      ['47–60', 'Asesinato 14 pts: Maldad 5/5, Crueldad 3/3, Hacer picadillo mej. 2/3, Vigor 2/2, Ataques implacables 2/2', 'Cierre oficial 14 Asesinato / 37 Combate (51 pts).']
+    ],
+    rotation: [
+      'Abre con Sigilo (macro de Robar automático contra Defias/humanoides) → Golpe siniestro → Hacer picadillo con 1–2 puntos.',
+      'Usa Apuñalar siempre en enfriamiento (recarga energía gratis) y Estocada cada vez que pares un golpe.',
+      'Contra 2 enemigos (30+): combina Ráfaga con espada + Evasión (+ Luz de Elune si eres Elfo de la Noche) para fundir a ambos en segundos.',
+      'Remata con Eviscerar o transfiere puntos sobrantes con Redirigir.'
+    ],
+    spots: [
+      ['1–12', 'Bosque de Elwynn (Humano) o Teldrassil → Costa Oscura (Elfo)', 'Bandidos Defias y goblins: Robar desde nivel 4 en cada campamento'],
+      ['12–22', 'Páramos de Poniente → Montañas Crestagrana', 'Hermandad Defias + Minas de la Muerte (18–21: busca la espada Hoja Cruel de VanCleef)'],
+      ['22–32', 'Bosque del Ocaso → Los Humedales', 'Huargen, no-muertos y orcos Roca Negra con Estocada activa desde el 21'],
+      ['32–42', 'Laderas de Trabalomas / Vega de Tuercespina / Arathi', 'Campamentos de Kurzen y piratas con Ráfaga con espada al 30'],
+      ['42–52', 'Tanaris / Feralas / Tierras del Interior', 'Bandidos Wastewander, piratas y Zul\'Farrak'],
+      ['52–60', 'Cráter de Un\'Goro / Tierras de la Peste del Oeste y Este', 'Misiones 48+ con oro base directo y pre-equipo de nivel 60']
+    ],
+    gear: [
+      'Agilidad → Poder de Ataque → Aguante → Probabilidad de golpe / Crítico.',
+      'Mano derecha LENTA (Hoja Cruel nv. 19, Espada de Presagista de Ocaso, Trilladora de Maraudon) y mano izquierda RÁPIDA para Veneno mortal.'
+    ],
+    gold: [
+      'Robar automático en cada Defias, pirata y bandido financia todos tus venenos y tu montura del 40.',
+      'No compres rangos altos de Puñalada, Emboscada, Garrote, Ruptura, Amago ni Exponer armadura subiendo en Combate.'
+    ],
+    professions: [
+      'Desuello + Minería o Herboristería; Primeros auxilios obligatorio (+25 % vendas) y Ganzúa entrenada en Crestagrana / Ventormenta.'
+    ],
+    macros: [
+      { name: 'Robar automático + Golpe siniestro', code: '#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/cast Golpe siniestro' },
+      { name: 'Ráfaga con espada (+ Luz de Elune en Elfo)', code: '#showtooltip Ráfaga con espada\n/cast Luz de Elune\n/cast Ráfaga con espada' },
+      { name: 'Apuñalar con ataque automático', code: '#showtooltip Apuñalar\n/startattack\n/cast Apuñalar' }
+    ]
+  }
 ];

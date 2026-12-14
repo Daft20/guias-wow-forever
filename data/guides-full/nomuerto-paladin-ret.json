@@ -18,15 +18,15 @@
       },
       {
         "type": "line",
-        "plain": "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026.",
-        "rich": "farmeo en área, con los hotfixes hasta el 14 de noviembre de 2026.",
+        "plain": "farmeo en área, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "farmeo en área, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
-        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -57,6 +57,61 @@
         "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
         "bold": false,
         "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades de Diciembre (1 al 15 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Paladín y sistemas globales de WoW Forever:",
+        "rich": "Resumen oficial de todo lo que cambió entre el <b>1 y el 15 de diciembre de 2026</b> para <b>Paladín</b> y sistemas globales de WoW Forever:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta ahora"
+        ],
+        "rows": [
+          [
+            "<b>Amenaza y tanqueo (7 dic):</b> <b>Furia recta</b> sube su bono total de amenaza al <b>80 %</b> (antes 33 %), compensado con −18 % daño directo en habilidades de amenaza; corregidos Ojo por ojo y Sentencias santificadas (3 dic).",
+            "<span class=\"badge-src b\">Blizzard 3 y 7 dic</span>",
+            "Paladín Protección consolida el agro en grupos de 5 y bandas sin perder amenaza frente al DPS."
+          ],
+          [
+            "<b>Paladín Sagrado (7 y 15 dic):</b> <b>Choque Sagrado</b> sube +20 % (7 dic) y <b>+100 %</b> en sanación base (15 dic); <b>Juramento de luz</b> deja de costar maná y escala hasta 600 al 60; mejoras directas a Destello de luz e Infusión de luz. Además, <i>La misiva sangrienta</i> ya se recupera en Theramore (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 9 y 15 dic</span>",
+            "Si curas al 60 o cambias a Sagrado en banda, el salto de sanación y maná es enorme."
+          ],
+          [
+            "<b>Aguante y combate global:</b> cada punto de Aguante sobre 20 da <b>15 de salud</b> (antes 10). En contrapartida, los enemigos de mundo abierto pegan <b>+20 %</b> más duro y en mazmorras 50+ un <b>+10 %</b>.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación."
+          ],
+          [
+            "<b>Consumibles y elixires 1 hora:</b> comida, vendas y pociones restauran <b>+25 %</b> más; los elixires de estadísticas de 30 min ahora duran <b>1 hora completa</b>; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan <b>~33 % menos</b> (20 hierbas y 6 aceites).",
+            "<span class=\"badge-src b\">Blizzard 1 y 11 dic</span>",
+            "Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro."
+          ],
+          [
+            "<b>Beneficios de mundo y Bandas Fase 1:</b> los World Buffs llegan a las <b>6 capitales</b> pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes <b>14 dic</b> llega un rework retroactivo de botín de banda.",
+            "<span class=\"badge-src b\">Blizzard 9–14 dic</span>",
+            "No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia."
+          ]
+        ],
+        "hasIconCol": false
       }
     ]
   },

@@ -4,29 +4,29 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Combate (1–60)",
-        "rich": "Combate (1–60)",
+        "plain": "No-Muerto & Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
+        "rich": "No-Muerto & Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
         "bold": false,
         "sz": 15.75
       },
       {
         "type": "line",
-        "plain": "Pícaro de Combate para subir del 1 al 60 en Forever: la build más fuerte desde el primer punto, la mejor raza (Orco), rotación con Estocada y",
-        "rich": "Pícaro de Combate para subir del 1 al 60 en Forever: la build más fuerte desde el primer punto, la mejor raza ( Orco ), rotación con Estocada y",
+        "plain": "Guía maestra Horda del 1 al 60 con todos los porqués mecánicos: No-Muerto (23.9 % del servidor, mundo abierto/JcJ y Canibalizar) vs. Orco (top daño PvE con Furia sangrienta), por qué subir en Combate 14/37/0 y cuándo cambiar a Sutileza o Asesinato.",
+        "rich": "Guía maestra Horda del 1 al 60 con todos los porqués mecánicos: <b>No-Muerto</b> (23.9 % del servidor, mundo abierto/JcJ y Canibalizar) vs. <b>Orco</b> (top daño PvE con Furia sangrienta), por qué subir en <b>Combate 14/37/0</b> y cuándo cambiar a Sutileza o Asesinato.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "plain": "Apuñalar, y lo que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
-        "rich": "Apuñalar, y lo que cambió con los hotfixes hasta el 14 de noviembre de 2026.",
+        "plain": "Apuñalar, y lo que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "Apuñalar, y lo que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
-        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes publicados hasta el 14 de noviembre de 2026.",
+        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -57,6 +57,142 @@
         "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
         "bold": false,
         "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades de Diciembre (1 al 15 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
+        "rich": "Resumen oficial de todo lo que cambió entre el <b>1 y el 15 de diciembre de 2026</b> para <b>Pícaro</b> y sistemas globales de WoW Forever:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta ahora"
+        ],
+        "rows": [
+          [
+            "<b>Buff masivo de daño y venenos (7 dic):</b> <b>Eviscerar</b> +11 %, <b>Garrote</b> y <b>Ruptura</b> +18 %, <b>Veneno mortal</b> +35 %, <b>Veneno instantáneo</b> +20 %, talento <b>Agresión</b> sube a <b>10/20/30 %</b>, <b>Mutilar</b> 100 % arma (+50 % a envenenados) y <b>Hemorragia</b> 145 % / 210 % con daga.",
+            "<span class=\"badge-src b\">Blizzard 7 dic</span>",
+            "Tu Eviscerar, Golpe siniestro y venenos pegan mucho más fuerte subiendo en Combate y al 60."
+          ],
+          [
+            "<b>Ráfaga con espada + Apuñalar (3–4 dic):</b> <b>Ráfaga con espada</b> ahora propaga correctamente el daño de <b>Apuñalar</b> a un segundo objetivo; corregidos <b>Golpes implacables</b> y <b>Preparación</b>; <i>Cortar y rebanar</i> persiste al revivir en BG y <i>Porrazo</i> no rompe sigilo ni sube habilidad de arma.",
+            "<span class=\"badge-src b\">Blizzard 1–4 dic</span>",
+            "Combate al nivel 30+ borra parejas de enemigos aún más rápido con Ráfaga + Apuñalar + Destello de acero."
+          ],
+          [
+            "<b>Aguante y combate global:</b> cada punto de Aguante sobre 20 da <b>15 de salud</b> (antes 10). En contrapartida, los enemigos de mundo abierto pegan <b>+20 %</b> más duro y en mazmorras 50+ un <b>+10 %</b>.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación."
+          ],
+          [
+            "<b>Consumibles y elixires 1 hora:</b> comida, vendas y pociones restauran <b>+25 %</b> más; los elixires de estadísticas de 30 min ahora duran <b>1 hora completa</b>; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan <b>~33 % menos</b> (20 hierbas y 6 aceites).",
+            "<span class=\"badge-src b\">Blizzard 1 y 11 dic</span>",
+            "Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro."
+          ],
+          [
+            "<b>Beneficios de mundo y Bandas Fase 1:</b> los World Buffs llegan a las <b>6 capitales</b> pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes <b>14 dic</b> llega un rework retroactivo de botín de banda.",
+            "<span class=\"badge-src b\">Blizzard 9–14 dic</span>",
+            "No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Qué Build funciona, qué falla y por qué (Combate vs. Sutileza vs. Asesinato)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tras las mejoras del 4 y 7 de diciembre, Sutileza y Asesinato lideran el daño en bandas de nivel 60, pero intentar subir del nivel 10 al 39 con ellas es el error número uno en Forever. Aquí tienes el porqué mecánico real de cada rama (puedes probar las 3 arriba en la Calculadora Ventana N):",
+        "rich": "Tras las mejoras del <b>4 y 7 de diciembre</b>, Sutileza y Asesinato lideran el daño en bandas de nivel 60, pero intentar subir del nivel 10 al 39 con ellas es el error #1 en Forever. Aquí tienes el <b>porqué mecánico real</b> de cada rama (puedes cargar las <b>3 builds</b> arriba en la Calculadora Ventana N):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Especialización",
+          "Cuándo SÍ usarla",
+          "Por qué FUNCIONA o por qué FALLA al subir"
+        ],
+        "rows": [
+          [
+            "<b>Combate (14/37/0)</b><br><span class=\"badge-src n\">REINA 1–60</span>",
+            "<b>Nivel 10 al 60</b> (Misiones en solitario, farmeo y mazmorras)",
+            "<b>Por qué gana:</b> no exige dagas ni buscar la espalda. <b>Cortar y rebanar</b> sirve con hacha, espada, maza o daga; al 21 <b>Estocada</b> mete 150 % y desarma 6 s al parar; <b>Robustez</b> baja Evasión a 2 min; al 24 <b>Apuñalar</b> recarga energía sin fallar jamás (30 con <b>Destello de acero</b>); y al 30 <b>Ráfaga con espada</b> duplica tus golpes (+30 % de <b>Agresión</b>) y tu Apuñalar contra 2 enemigos."
+          ],
+          [
+            "<b>Sutileza Marca de Muerte (15/5/31)</b><br><span class=\"badge-src c\">S-TIER 60 & JCJ</span>",
+            "<b>Nivel 60 (Bandas / JcJ)</b> o desde 40+ si haces puro JcJ con buena daga",
+            "<b>Por qué falla del 10 al 35:</b> cero daño contra 2 enemigos; si fallas el sigilo o juntas 2 mobs en una cueva, sufres.<br><b>Por qué explota al 60:</b> <b>Golpe fantasmal</b> permite lanzar Emboscada/Garrote de frente sin sigilo, <b>Hemorragia</b> subió a 210 % con daga (+40 % a sangrados el 7 dic) y <b>Marca de muerte</b> almacena hasta 60 % del daño (sangrados cuentan doble) y estalla a los 6 s."
+          ],
+          [
+            "<b>Asesinato Mutilar (31/15/5)</b><br><span class=\"badge-src c\">S-TIER JEFES 60</span>",
+            "<b>Nivel 40–60</b> (SOLO cuando ya tengas 2 buenas dagas) y Jefes de Banda",
+            "<b>Por qué falla antes del 40:</b> te obliga a llevar 2 dagas, pero <b>Mutilar</b> recién existe al nivel 40; sin él, Puñalada exige espalda (imposible jugando solo) y tus venenos/sangrados rompen tu propia Gubia al intentar vendarte.<br><b>Por qué brilla al 60:</b> el 7 dic Mutilar subió a 100 % arma (+50 % a envenenados) y Veneno mortal subió +35 % haciendo crítico y escalando con Poder de Ataque."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Censo Real y Qué Raza Elegir (No-Muerto vs. Orco vs. Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "En WoW Forever todas las razas fueron rediseñadas con 2 raciales activas y 2 pasivas (ya ninguna raza te obliga a usar espadas o hachas). Estos son los números reales de población del servidor (50.6 % Horda / 49.4 % Alianza) y qué gana cada una:",
+        "rich": "En <b>WoW Forever</b> todas las razas fueron rediseñadas con 2 raciales activas y 2 pasivas (ya ninguna te ata a un tipo de arma). Estos son los datos reales del censo del servidor (<b>50.6 % Horda / 49.4 % Alianza</b>) y el porqué de cada elección:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza (Censo Pícaros)",
+          "Raciales clave en Forever",
+          "Cuándo elegirla y por qué"
+        ],
+        "rows": [
+          [
+            "<b>No-Muerto · Horda</b><br><span class=\"badge-src c\">#1 JUGADA · 23.9 %</span>",
+            "<b>Voluntad de los Renegados</b> (quita Miedo/Sueño/Embeleso), <b>Canibalizar</b> y <b>Toque de la tumba</b> (drena vida/Sombras; desde el 1 dic NO rompe Porrazo ni Gubia).",
+            "<b>La favorita del servidor (1 de cada 4 Pícaros):</b> la mejor para subir sin gastar en comida, mundo abierto JcJ y sobrevivir contra Brujos, Sacerdotes y Guerreros."
+          ],
+          [
+            "<b>Orco · Horda</b><br><span class=\"badge-src c\">TOP PVE HORDA · 9.5 %</span>",
+            "<b>Furia sangrienta</b> (+Poder de Ataque activo cada 2 min), <b>Firmeza</b> (−20 % duración de aturdimientos) y <b>Trizar maldición</b> (quita maldiciones y reduce daño mágico).",
+            "<b>Máximo daño puro en Mazmorras y Bandas Horda:</b> como en Forever los venenos escalan con Poder de Ataque y hacen crítico, Furia sangrienta infla tus armas y tus venenos a la vez."
+          ],
+          [
+            "<b>Humano · Alianza</b><br><span class=\"badge-src c\">#1 ALIANZA · 15.6 %</span>",
+            "<b>Voluntad de sobrevivir</b> (quita aturdimientos), <b>Percepción</b> (detección de sigilo) y <b>Despiadado</b> (+1 % golpe crítico universal con cualquier arma).",
+            "<b>Rey JcJ de la Alianza y gran PvE:</b> ya no estás atado a espadas; tienes +1 % crítico pasivo permanente con hachas, mazas, espadas o dagas y abalorio anti-stun integrado."
+          ],
+          [
+            "<b>Elfo de la Noche · Alianza</b><br><span class=\"badge-src c\">TOP PVE ALIANZA · 11.9 %</span>",
+            "<b>Luz de Elune</b> (+10 % probabilidad de crítico durante 15 s), <b>Fusión de las sombras</b> (sale de combate y re-entra a sigilo) y <b>Presteza</b>.",
+            "<b>Número 1 en simulaciones de daño Alianza:</b> alinear Luz de Elune (+10 % crítico) con Ráfaga con espada o Marca de muerte derrite élites y jefes. <i>(Alternativa JcJ Alianza: <b>Gnomo</b> con ¡Eureka! y Artista del escape).</i>"
+          ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -363,8 +499,8 @@
       },
       {
         "type": "line",
-        "plain": "Nivel 40–60: Flash of Steel y Asesinato (Maldad, Crueldad). Misiones del 48 en adelante: ahora dan oro (10 nov).",
-        "rich": "Nivel 40–60: Flash of Steel y Asesinato ( Maldad, Crueldad ). Misiones del 48 en adelante: ahora dan oro (10 nov ).",
+        "plain": "Nivel 40–60: Destello de acero y Asesinato (Maldad, Crueldad). Misiones del 48 en adelante: ahora dan oro (10 nov).",
+        "rich": "Nivel 40–60: Destello de acero y Asesinato ( Maldad, Crueldad ). Misiones del 48 en adelante: ahora dan oro (10 nov ).",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -431,8 +567,8 @@
       },
       {
         "type": "line",
-        "plain": "Talentos nuevos: Flash of Steel y Boot Knife (mejoran Apuñalar), Venom, Blood Splatter, Cortar y rebanar. Estocada está en la fila 3 de Combate.",
-        "rich": "Talentos nuevos: Flash of Steel y Boot Knife ( mejoran Apuñalar ), Venom, Blood Splatter, Cortar y rebanar. Estocada está en la fila 3 de Combate.",
+        "plain": "Talentos nuevos: Destello de acero y Boot Knife (mejoran Apuñalar), Venom, Blood Splatter, Cortar y rebanar. Estocada está en la fila 3 de Combate.",
+        "rich": "Talentos nuevos: Destello de acero y Boot Knife ( mejoran Apuñalar ), Venom, Blood Splatter, Cortar y rebanar. Estocada está en la fila 3 de Combate.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -961,7 +1097,7 @@
           [
             "41–45",
             "<img class=\"cell-ic\" src=\"assets/pdf-icons/8249048438f6.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Flash of Steel 5/5",
+            "Destello de acero 5/5",
             "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar da 15 de energía más y su reutilización baja 2,5 s. Talento nuevo ⚠ (sin nombre en español en la base de datos)."
           ],
           [
@@ -1549,9 +1685,9 @@
             "Redirect"
           ],
           [
-            "Cortar y rebanar · Flash of Steel",
+            "Cortar y rebanar · Destello de acero",
             "—",
-            "Hack and Slash · Flash of Steel"
+            "Hack and Slash · Destello de acero"
           ],
           [
             "Incapacitación",
