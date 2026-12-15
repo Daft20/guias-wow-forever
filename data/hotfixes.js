@@ -5,6 +5,9 @@ export const FOREVER_HOTFIXES = [
     shortLabel: '12–15 dic 2026 (Último)',
     tag: 'Botín de Bandas, Guerrero, Healers & JcJ',
     title: 'Rework de botín de Bandas (14 dic) y ajustes a Guerrero, Sacerdote, Paladín y Chamán (15 dic)',
+    videoTitle: '4 Clases EXPLOTAN en WoW Forever y NO vendas tu equipo de banda (15 Dic)',
+    tiktokUrl: 'https://vt.tiktok.com/ZSGUmcKDC/',
+    thumbTiktok: 'assets/updates/update-2026-12-15-tt.jpg',
     items: [
       {
         icon: 'assets/iconos/cofre.jpg',
