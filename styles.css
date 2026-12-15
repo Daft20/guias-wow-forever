@@ -460,9 +460,43 @@ img { max-width: 100%; display: block; }
   background: #080a0e; border: 1px solid var(--line-bright); border-radius: 12px;
   padding: 13px 16px; margin: 10px 0 16px;
 }
-.macro-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; }
+.macro-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 8px; flex-wrap: wrap; }
 .macro-head strong { font-size: 13.5px; color: #fff; }
+.macro-actions { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.macro-lang-switch {
+  display: inline-flex; background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-bright); border-radius: 8px; padding: 2px; gap: 2px;
+}
+.macro-lang-btn {
+  border: 0; background: transparent; color: var(--muted); font: 700 11px/1 'Plus Jakarta Sans', sans-serif;
+  padding: 5px 8px; border-radius: 6px; cursor: pointer; transition: all 0.14s ease;
+}
+.macro-lang-btn:hover { color: #fff; }
+.macro-lang-btn.active { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }
+.macro-copy-btn { padding: 5px 12px !important; font-size: 12px !important; }
+.macro-copy-btn.copied { background: rgba(16, 185, 129, 0.22) !important; border-color: #10b981 !important; color: #6ee7b7 !important; }
 .macro-box pre { margin: 0; font: 400 13px/1.55 'JetBrains Mono', monospace; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; color: #e2e8f0; }
+
+/* Modal 5 Macros Obligatorias */
+.macro-guide-banner {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.12), rgba(34, 211, 238, 0.08));
+  border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 12px;
+  padding: 11px 14px; margin-bottom: 14px; font-size: 13px; color: #e2e8f0; line-height: 1.5;
+}
+.macro-guide-banner code {
+  background: rgba(0, 0, 0, 0.45); padding: 2px 6px; border-radius: 5px;
+  color: #fbbf24; font-family: 'JetBrains Mono', monospace; font-size: 12px;
+}
+.macro-univ-card {
+  background: rgba(15, 23, 42, 0.68); border: 1px solid var(--line-bright);
+  border-radius: 14px; padding: 14px 16px; margin-bottom: 14px;
+}
+.macro-univ-badge {
+  display: inline-block; font: 800 10.5px/1 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.06em; color: #fbbf24; margin-bottom: 4px;
+}
+.macro-univ-card h4 { margin: 0 0 6px; font-size: 15px; color: #fff; }
+.macro-univ-why { margin: 0 0 10px; font-size: 13px; color: var(--muted); line-height: 1.45; }
 
 /* Mapas */
 .maps-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 12px; }

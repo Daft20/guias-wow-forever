@@ -8,6 +8,7 @@ import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.j
 import { EXTRA_PRESETS } from './data/talents-presets.js';
 import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
 import { enrichSpells } from './data/spell-icons.js';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261214d';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -73,7 +74,8 @@ const state = {
   activeGuide: null,
   calcClass: 'Mago',
   archiveExpanded: false,
-  tocObserver: null
+  tocObserver: null,
+  macroLang: 'es'
 };
 
 const el = {
@@ -107,6 +109,11 @@ const el = {
   changelogTabs: document.getElementById('changelogTabs'),
   changelogVideo: document.getElementById('changelogVideo'),
   changelogBody: document.getElementById('changelogBody'),
+  openMacrosBtn: document.getElementById('openMacrosBtn'),
+  macrosModal: document.getElementById('macrosModal'),
+  closeMacrosBtn: document.getElementById('closeMacrosBtn'),
+  macroLangTabs: document.getElementById('macroLangTabs'),
+  macrosModalBody: document.getElementById('macrosModalBody'),
   openCalcBtn: document.getElementById('openCalcBtn'),
   closeCalcBtn: document.getElementById('closeCalcBtn'),
   calcClassSwitch: document.getElementById('calcClassSwitch'),
@@ -368,6 +375,7 @@ function bindEvents() {
     }
     if (!el.dungeonModal.classList.contains('hidden')) closeDungeonModal();
     el.changelogModal.classList.add('hidden');
+    el.macrosModal?.classList.add('hidden');
     el.supportModal.classList.add('hidden');
     el.reportModal.classList.add('hidden');
   });
@@ -442,6 +450,22 @@ function bindEvents() {
   el.closeChangelogBtn.addEventListener('click', () => el.changelogModal.classList.add('hidden'));
   el.changelogModal.addEventListener('click', e => {
     if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
+  });
+
+  el.openMacrosBtn?.addEventListener('click', () => {
+    renderUniversalMacrosModal();
+    el.macrosModal.classList.remove('hidden');
+  });
+  el.closeMacrosBtn?.addEventListener('click', () => el.macrosModal.classList.add('hidden'));
+  el.macrosModal?.addEventListener('click', e => {
+    if (e.target === el.macrosModal) el.macrosModal.classList.add('hidden');
+  });
+  el.macroLangTabs?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-mlang]');
+    if (!btn) return;
+    state.macroLang = btn.dataset.mlang;
+    el.macroLangTabs.querySelectorAll('[data-mlang]').forEach(b => b.classList.toggle('active', b === btn));
+    renderUniversalMacrosModal();
   });
 
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc(state.activeGuide?.clase || 'Mago'));
@@ -1069,6 +1093,101 @@ function maybeEnrich(richHtml) {
   return enrichSpells(richHtml);
 }
 
+function copyMacroText(text, btn, lang = 'es') {
+  const done = () => {
+    btn.classList.add('copied');
+    btn.textContent = lang === 'en' ? '✓ Copied!' : '✓ ¡Copiada!';
+    setTimeout(() => {
+      btn.classList.remove('copied');
+      btn.textContent = lang === 'en' ? '📋 Copy macro' : '📋 Copiar macro';
+    }, 1500);
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(text).then(done).catch(() => {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      done();
+    });
+  } else {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    document.execCommand('copy');
+    ta.remove();
+    done();
+  }
+}
+
+function renderMacroBoxHtml(title, codeEs, codeEnOpt = null, activeLang = 'es') {
+  const codeEn = codeEnOpt || translateMacroToEnglish(codeEs);
+  const encEs = encodeURIComponent(codeEs);
+  const encEn = encodeURIComponent(codeEn);
+  const shown = activeLang === 'en' ? codeEn : codeEs;
+  const copyLabel = activeLang === 'en' ? '📋 Copy macro' : '📋 Copiar macro';
+  return `
+    <div class="macro-box" data-es="${encEs}" data-en="${encEn}" data-lang="${activeLang}">
+      <div class="macro-head">
+        <strong>${title}</strong>
+        <div class="macro-actions">
+          <div class="macro-lang-switch" role="group" aria-label="Idioma del cliente">
+            <button class="macro-lang-btn ${activeLang === 'es' ? 'active' : ''}" data-set-lang="es" type="button">🇪🇸 ES</button>
+            <button class="macro-lang-btn ${activeLang === 'en' ? 'active' : ''}" data-set-lang="en" type="button">🇬🇧 EN</button>
+          </div>
+          <button class="btn-glass macro-copy-btn" type="button">${copyLabel}</button>
+        </div>
+      </div>
+      <pre>${shown}</pre>
+    </div>
+  `;
+}
+
+function bindMacroBoxes(rootEl) {
+  if (!rootEl) return;
+  rootEl.querySelectorAll('.macro-box').forEach(box => {
+    const pre = box.querySelector('pre');
+    const copyBtn = box.querySelector('.macro-copy-btn');
+    box.querySelectorAll('[data-set-lang]').forEach(langBtn => {
+      langBtn.addEventListener('click', () => {
+        const lang = langBtn.dataset.setLang;
+        box.dataset.lang = lang;
+        box.querySelectorAll('[data-set-lang]').forEach(b => b.classList.toggle('active', b === langBtn));
+        pre.textContent = decodeURIComponent(lang === 'en' ? box.dataset.en : box.dataset.es);
+        if (!copyBtn.classList.contains('copied')) {
+          copyBtn.textContent = lang === 'en' ? '📋 Copy macro' : '📋 Copiar macro';
+        }
+      });
+    });
+    copyBtn?.addEventListener('click', () => {
+      const lang = box.dataset.lang || 'es';
+      const code = decodeURIComponent(lang === 'en' ? box.dataset.en : box.dataset.es);
+      copyMacroText(code, copyBtn, lang);
+    });
+  });
+}
+
+function renderUniversalMacrosModal() {
+  if (!el.macrosModalBody) return;
+  const lang = state.macroLang || 'es';
+  el.macrosModalBody.innerHTML = UNIVERSAL_MACROS.map(m => `
+    <div class="macro-univ-card">
+      <span class="macro-univ-badge">${m.badge}</span>
+      <h4>${m.title}</h4>
+      <p class="macro-univ-why">${m.why}</p>
+      ${m.variants.map(v => renderMacroBoxHtml(v.label, v.es, v.en, lang)).join('')}
+    </div>
+  `).join('');
+  bindMacroBoxes(el.macrosModalBody);
+}
+
 function renderSectionBlocks(blocks) {
   const out = [];
   let lineBuf = [];
@@ -1088,16 +1207,7 @@ function renderSectionBlocks(blocks) {
           i++;
         }
         const code = codeLines.join('\n');
-        const encoded = encodeURIComponent(code);
-        out.push(`
-          <div class="macro-box">
-            <div class="macro-head">
-              <strong>Macro lista para copiar</strong>
-              <button class="btn-glass copy-inline" data-code="${encoded}" style="padding:5px 12px;font-size:12px" type="button">Copiar macro</button>
-            </div>
-            <pre>${code}</pre>
-          </div>
-        `);
+        out.push(renderMacroBoxHtml('Macro lista para copiar', code));
         continue;
       }
 
@@ -1199,14 +1309,7 @@ async function renderTabBody(guide) {
 
       el.detailBody.innerHTML = body + mapsExtra;
       markInteractiveChips();
-
-      el.detailBody.querySelectorAll('.copy-inline').forEach(btn => {
-        btn.addEventListener('click', () => {
-          navigator.clipboard.writeText(decodeURIComponent(btn.dataset.code));
-          btn.textContent = '¡Copiado!';
-          setTimeout(() => (btn.textContent = 'Copiar macro'), 1500);
-        });
-      });
+      bindMacroBoxes(el.detailBody);
       el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
       setupTocSpy();
     } catch {
@@ -1238,22 +1341,11 @@ async function renderTabBody(guide) {
     } else if (tab === 'macros') {
       el.detailBody.innerHTML = `
         <section class="full-section" style="padding-top:0">
-          <h3>Macros listas para copiar</h3>
-          ${guide.macros.map((m, idx) => `
-            <div class="macro-box">
-              <div class="macro-head"><strong>${m.name}</strong><button class="btn-glass" style="padding:5px 12px;font-size:12px" data-idx="${idx}" type="button">Copiar macro</button></div>
-              <pre>${m.code}</pre>
-            </div>
-          `).join('')}
+          <h3>Macros listas para copiar (Español / English)</h3>
+          ${guide.macros.map(m => renderMacroBoxHtml(m.name, m.code)).join('')}
         </section>
       `;
-      el.detailBody.querySelectorAll('[data-idx]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          navigator.clipboard.writeText(guide.macros[btn.dataset.idx].code);
-          btn.textContent = '¡Copiado!';
-          setTimeout(() => (btn.textContent = 'Copiar macro'), 1500);
-        });
-      });
+      bindMacroBoxes(el.detailBody);
     }
   }
 }

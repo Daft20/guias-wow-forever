@@ -45,7 +45,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261206b" />
+  <link rel="stylesheet" href="styles.css?v=20261214d" />
   <link rel="stylesheet" href="mobile.css?v=20261206a" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
@@ -78,6 +78,7 @@
         <button id="openCalcBtn" class="btn-glass" type="button">
           <span>⊞</span> Calculadora (Ventana N)
         </button>
+        <button id="openMacrosBtn" class="btn-glass" type="button">⌨ Macros (ES/EN)</button>
         <button id="openReportBtn" class="btn-glass" type="button">Reportar / Sugerir</button>
         <button id="openSupportBtn" class="btn-gold-sm" type="button">♥ Apoyar</button>
       </div>
@@ -410,6 +411,24 @@
     </div>
   </div>
 
+  <!-- Modal 5 Macros Obligatorias (ES / EN) -->
+  <div id="macrosModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="report-card modal-wide modal-hotfix-wide">
+      <div class="report-head">
+        <h3>⌨ Las 5 Macros Obligatorias de WoW Forever (ES / EN)</h3>
+        <button id="closeMacrosBtn" class="link-btn" type="button">Cerrar ✕</button>
+      </div>
+      <div class="macro-guide-banner">
+        <b>Cómo crear una macro en 10 segundos:</b> escribe <code>/macro</code> en el chat → <b>Nuevo</b> → elige el icono del <b>signo de interrogación (?)</b> → copia en 1 clic según el idioma de tu juego y pega con <code>Ctrl+V</code>.
+      </div>
+      <div id="macroLangTabs" class="chips chg-tabs" role="tablist">
+        <button class="chip active" data-mlang="es" type="button">🇪🇸 Cliente en Español</button>
+        <button class="chip" data-mlang="en" type="button">🇬🇧 English Client</button>
+      </div>
+      <div id="macrosModalBody"></div>
+    </div>
+  </div>
+
   <!-- Modal Detalle de Mazmorra -->
   <div id="dungeonModal" class="lightbox hidden" role="dialog" aria-modal="true">
     <div class="report-card modal-wide" id="dungeonModalCard"></div>
@@ -430,6 +449,6 @@
     <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261214c"></script>
+  <script type="module" src="app.js?v=20261214d"></script>
 </body>
 </html>
