@@ -450,3 +450,47 @@ export const SACERDOTE = {
 };
 export const ORDEN_PRINCIPAL = [[2, 0, 2, 5, 14, "Transfusión de espíritu"], [2, 1, 2, 2, 16, "Palabra de las Sombras: dolor mejorada"], [2, 0, 0, 3, 19, "Enfoque de las Sombras"], [2, 2, 2, 1, 20, "Despelleje mental"], [0, 0, 1, 2, 22, "Especialización en varitas"], [2, 2, 3, 2, 24, "Tortura mental mejorada"], [2, 0, 0, 2, 26, "Enfoque de las Sombras"], [2, 3, 2, 3, 29, "Tejido de las Sombras"], [2, 3, 1, 1, 30, "Unirse a vampírica"], [2, 1, 0, 5, 35, "Explosión mental mejorada"], [2, 4, 0, 1, 36, "Silencio"], [2, 5, 2, 5, 41, "Oscuridad"], [2, 6, 1, 1, 42, "Forma de las Sombras"], [2, 3, 0, 5, 47, "Inspiración macabra"], [2, 5, 0, 2, 49, "Muerte prematura"], [2, 4, 2, 2, 51, "Contagio devorador"], [2, 1, 3, 2, 53, "Alcance de las Sombras"], [0, 0, 2, 5, 58, "Disciplinas gemelas"], [0, 1, 2, 2, 60, "Fuerza mental"]];
 export const ORDEN_ALTERNA = [[0, 0, 1, 2, 11, "Especialización en varitas"], [2, 0, 2, 5, 16, "Transfusión de espíritu"], [0, 0, 2, 3, 19, "Disciplinas gemelas"], [0, 1, 2, 5, 24, "Fuerza mental"], [0, 2, 3, 3, 27, "Meditación"], [0, 0, 2, 2, 29, "Disciplinas gemelas"], [0, 2, 2, 3, 32, "Poder de la palabra mejorado: escudo"], [0, 2, 0, 3, 35, "Agilidad mental"], [0, 3, 0, 3, 38, "Fuego interno mejorado"], [0, 2, 1, 1, 39, "Enfoque interno"], [0, 1, 0, 1, 40, "Resolución silenciosa"]];
+
+// Disciplina Subida Inmortal 1-60 + Mazmorras (32/14/5) — validado 1.60.1 post-15 dic
+export const ORDEN_SACERDOTE_DISC_SUBIDA = [
+  [0,0,1,2,11,"Especialización en varitas"],
+  [2,0,2,5,16,"Transfusión de espíritu"],
+  [0,0,0,3,19,"Poder en la Luz"],
+  [0,1,2,5,24,"Fuerza mental"],
+  [0,2,2,3,27,"Poder de la palabra mejorado: escudo"],
+  [0,2,3,3,30,"Meditación"],
+  [0,3,2,1,31,"Amparo de alma"],
+  [0,3,0,3,34,"Fuego interno mejorado"],
+  [0,4,1,1,35,"Penitencia"],
+  [0,4,2,5,40,"Esperanza renovada"],
+  [0,5,2,3,43,"Égida divina"],
+  [0,2,1,1,44,"Enfoque interno"],
+  [0,6,1,1,45,"Infusión de poder"],
+  [0,0,2,1,46,"Disciplinas gemelas"],
+  [1,0,2,5,51,"Especialización Sagrada"],
+  [1,1,2,5,56,"Furia divina"],
+  [1,2,0,1,57,"Nova Sagrada"],
+  [1,2,3,3,60,"Inspiración"]
+];
+
+// Disciplina Bandas 10/20 Nivel 60 (32/19/0) — validado 1.60.1 post-15 dic
+export const ORDEN_SACERDOTE_DISC_BANDAS = [
+  [0,0,2,5,14,"Disciplinas gemelas"],
+  [0,1,2,5,19,"Fuerza mental"],
+  [0,2,2,3,22,"Poder de la palabra mejorado: escudo"],
+  [0,2,3,3,25,"Meditación"],
+  [0,3,2,1,26,"Amparo de alma"],
+  [0,3,0,3,29,"Fuego interno mejorado"],
+  [0,2,1,1,30,"Enfoque interno"],
+  [0,4,1,1,31,"Penitencia"],
+  [0,4,2,5,36,"Esperanza renovada"],
+  [0,5,2,3,39,"Égida divina"],
+  [0,6,1,1,40,"Infusión de poder"],
+  [0,1,0,1,41,"Resolución silenciosa"],
+  [1,0,2,5,46,"Especialización Sagrada"],
+  [1,1,2,5,51,"Furia divina"],
+  [1,2,0,1,52,"Nova Sagrada"],
+  [1,2,3,3,55,"Inspiración"],
+  [1,1,1,3,58,"Sanación mejorada"],
+  [1,0,0,2,60,"Enfoque de sanación"]
+];

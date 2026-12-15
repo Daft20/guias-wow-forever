@@ -2,10 +2,10 @@ import { GUIDES, CLASS_COLORS } from './data/guides.js';
 import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js';
 import { FOREVER_HOTFIXES } from './data/hotfixes.js';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
-import { GUERRERO, ORDEN_GUERRERO_PROT } from './data/talents-guerrero.js';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE } from './data/talents-sacerdote.js';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261214e';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261214e';
 import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
-import { EXTRA_PRESETS } from './data/talents-presets.js';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261214e';
 import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
 import { enrichSpells } from './data/spell-icons.js';
 import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261214e';
@@ -17,14 +17,30 @@ const PRESETS_BY_CLASS = {
     defaultPreset: 'mago-aoe'
   },
   Guerrero: {
-    presets: { 'guerrero-prot': ORDEN_GUERRERO_PROT },
-    labels: { 'guerrero-prot': 'Protección Tanque (0/5/46)' },
-    defaultPreset: 'guerrero-prot'
+    presets: {
+      'guerrero-armas-2h': ORDEN_GUERRERO_ARMAS_2H,
+      'guerrero-furia-dw': ORDEN_GUERRERO_FURIA_DW,
+      'guerrero-prot': ORDEN_GUERRERO_PROT
+    },
+    labels: {
+      'guerrero-armas-2h': 'Armas 2 Manos 1–60 (31/20/0)',
+      'guerrero-furia-dw': 'Furia Doble Arma Nv. 60 (17/34/0)',
+      'guerrero-prot': 'Protección Tanque (0/5/46)'
+    },
+    defaultPreset: 'guerrero-armas-2h'
   },
   Sacerdote: {
-    presets: { 'sacerdote-sombras': ORDEN_SACERDOTE },
-    labels: { 'sacerdote-sombras': 'Sombras (13/0/38)' },
-    defaultPreset: 'sacerdote-sombras'
+    presets: {
+      'sacerdote-disc-subida': ORDEN_SACERDOTE_DISC_SUBIDA,
+      'sacerdote-disc-bandas': ORDEN_SACERDOTE_DISC_BANDAS,
+      'sacerdote-sombras': ORDEN_SACERDOTE
+    },
+    labels: {
+      'sacerdote-disc-subida': 'Disciplina Subida 1–60 (32/14/5)',
+      'sacerdote-disc-bandas': 'Disciplina Bandas Nv. 60 (32/19/0)',
+      'sacerdote-sombras': 'Sombras (13/0/38)'
+    },
+    defaultPreset: 'sacerdote-disc-subida'
   },
   Druida: {
     presets: { 'druida-feral': ORDEN_DRUIDA },

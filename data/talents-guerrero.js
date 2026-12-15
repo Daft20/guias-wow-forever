@@ -61,3 +61,51 @@ export const FICHAS_GUERRERO = {
   "Bastión": { nivel: "39–44", txt: "Hasta +10 % de todo tu daño mientras llevas escudo (5/5)." },
   "Embate con escudo": { nivel: "43", corto: "Escala con tu valor de bloqueo. Úsalo antes que todo.", txt: "Golpe con el escudo que escala con tu valor de bloqueo y disipa 1 efecto mágico (50 %). 6 s de reutilización." },
 };
+
+// Armas 2 Manos Subida 1-60 (31/20/0) — validado 1.60.1 post-15 dic
+export const ORDEN_GUERRERO_ARMAS_2H = [
+  [0,0,2,3,12],  // Desgarrar mejorado 3/3
+  [0,0,1,2,14],  // Desvío 2/5
+  [0,1,0,2,16],  // Embestir mejorado 2/2
+  [0,1,1,3,19],  // Maestría táctica mejorada 3/3
+  [0,2,1,1,20],  // Control de furia 1/1
+  [0,2,2,3,23],  // Heridas profundas 3/3
+  [0,1,3,1,24],  // Abrumar mejorado 1/2
+  [0,3,0,1,25],  // Lanzazo 1/1 (+15 ira)
+  [0,3,2,2,27],  // Clavar 2/2
+  [0,3,1,2,29],  // Esp. armas dos manos 2/3
+  [0,4,1,1,30],  // Golpes de barrido 1/1
+  [0,4,2,5,35],  // Maestro de armas 5/5
+  [0,4,0,2,37],  // Fragor de la sangre 2/2
+  [0,5,0,2,39],  // Embate mejorado 2/2
+  [0,6,1,1,40],  // Golpe mortal 1/1 (150% arma)
+  [1,0,2,5,45],  // Crueldad 5/5
+  [1,1,2,5,50],  // Cólera desbocada 5/5
+  [1,2,1,1,51],  // Aullido penetrante 1/1
+  [1,2,2,3,54],  // Manía sangrienta 3/3
+  [1,2,3,5,59],  // Enfurecer 5/5 (post-15 dic)
+  [1,3,1,1,60],  // Golpes temerarios 1/1
+];
+
+// Furia Doble Arma Nivel 60 (17/34/0) — validado 1.60.1 post-15 dic
+export const ORDEN_GUERRERO_FURIA_DW = [
+  [1,0,2,5,14],  // Crueldad 5/5
+  [1,1,2,5,19],  // Cólera desbocada 5/5
+  [1,2,0,3,22],  // Precisión furiosa 3/3
+  [1,2,2,3,25],  // Manía sangrienta 3/3
+  [1,2,3,5,30],  // Enfurecer 5/5
+  [1,3,0,4,34],  // Esp. doble empuñadura 4/5
+  [1,4,1,1,35],  // Deseo de la Muerte 1/1
+  [1,4,2,2,37],  // Bebedor de entrañas 2/2
+  [1,5,0,2,39],  // Torbellino mejorado 2/2
+  [1,5,2,3,42],  // Aluvión 3/3
+  [1,6,1,1,43],  // Sed de sangre 1/1
+  [0,0,2,3,46],  // Desgarrar mejorado 3/3
+  [0,0,0,3,49],  // Golpe heroico mejorado 3/3
+  [0,1,1,3,52],  // Maestría táctica mejorada 3/3
+  [0,1,3,2,54],  // Abrumar mejorado 2/2
+  [0,2,1,1,55],  // Control de furia 1/1
+  [0,2,2,3,58],  // Heridas profundas 3/3
+  [0,3,0,1,59],  // Lanzazo 1/1
+  [0,3,2,1,60],  // Clavar 1/2
+];
