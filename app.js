@@ -8,7 +8,7 @@ import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.j
 import { EXTRA_PRESETS } from './data/talents-presets.js';
 import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
 import { enrichSpells } from './data/spell-icons.js';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261214d';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261214e';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -1139,8 +1139,8 @@ function renderMacroBoxHtml(title, codeEs, codeEnOpt = null, activeLang = 'es') 
         <strong>${title}</strong>
         <div class="macro-actions">
           <div class="macro-lang-switch" role="group" aria-label="Idioma del cliente">
-            <button class="macro-lang-btn ${activeLang === 'es' ? 'active' : ''}" data-set-lang="es" type="button">🇪🇸 ES</button>
-            <button class="macro-lang-btn ${activeLang === 'en' ? 'active' : ''}" data-set-lang="en" type="button">🇬🇧 EN</button>
+            <button class="macro-lang-btn ${activeLang === 'es' ? 'active' : ''}" data-set-lang="es" type="button">ES</button>
+            <button class="macro-lang-btn ${activeLang === 'en' ? 'active' : ''}" data-set-lang="en" type="button">EN</button>
           </div>
           <button class="btn-glass macro-copy-btn" type="button">${copyLabel}</button>
         </div>
