@@ -8,7 +8,7 @@ import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.j
 import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261214e';
 import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
 import { enrichSpells } from './data/spell-icons.js';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261214e';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261215a';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -126,6 +126,7 @@ const el = {
   changelogVideo: document.getElementById('changelogVideo'),
   changelogBody: document.getElementById('changelogBody'),
   openMacrosBtn: document.getElementById('openMacrosBtn'),
+  heroMacrosBtn: document.getElementById('heroMacrosBtn'),
   macrosModal: document.getElementById('macrosModal'),
   closeMacrosBtn: document.getElementById('closeMacrosBtn'),
   macroLangTabs: document.getElementById('macroLangTabs'),
@@ -250,6 +251,9 @@ function applyRouteFromLocation() {
     openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
   } else if (h === '#mazmorras') {
     openDungeonsView(true);
+  } else if (h === '#macros') {
+    renderUniversalMacrosModal();
+    el.macrosModal?.classList.remove('hidden');
   } else if (h.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
     if (found) openGuide(found, true);
@@ -468,10 +472,12 @@ function bindEvents() {
     if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
   });
 
-  el.openMacrosBtn?.addEventListener('click', () => {
+  const openMacrosModal = () => {
     renderUniversalMacrosModal();
     el.macrosModal.classList.remove('hidden');
-  });
+  };
+  el.openMacrosBtn?.addEventListener('click', openMacrosModal);
+  el.heroMacrosBtn?.addEventListener('click', openMacrosModal);
   el.closeMacrosBtn?.addEventListener('click', () => el.macrosModal.classList.add('hidden'));
   el.macrosModal?.addEventListener('click', e => {
     if (e.target === el.macrosModal) el.macrosModal.classList.add('hidden');
