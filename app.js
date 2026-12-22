@@ -1,6 +1,6 @@
-import { GUIDES, CLASS_COLORS } from './data/guides.js';
+import { GUIDES, CLASS_COLORS } from './data/guides.js?v=20261222a';
 import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261222a';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
 import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261214e';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261214e';
@@ -83,6 +83,7 @@ const CLASS_BG = {
 const state = {
   faction: 'all',
   clase: 'all',
+  spec: 'all',
   hotfixTab: '0',
   search: '',
   dungeonFilter: 'all',
@@ -93,6 +94,9 @@ const state = {
   tocObserver: null,
   macroLang: 'es'
 };
+
+const MACROS_VIDEO_ID = 'Eo1AR3ixMyc';
+const VIDEO_ORDER_PRIORITY = ['blrOiJqU1uo', 'Kn6Q2Wl9XEA', 'Eo1AR3ixMyc', 'izIBlEAZbn4', 'To8wDXnnwDs'];
 
 const el = {
   readProgress: document.getElementById('readProgress'),
@@ -107,6 +111,7 @@ const el = {
   archiveToggleWrap: document.getElementById('archiveToggleWrap'),
   archiveToggleBtn: document.getElementById('archiveToggleBtn'),
   classFilters: document.getElementById('classFilters'),
+  specFilters: document.getElementById('specFilters'),
   factionFilters: document.getElementById('factionFilters'),
   searchInput: document.getElementById('searchInput'),
   openAoeBtn: document.getElementById('openAoeBtn'),
@@ -128,6 +133,7 @@ const el = {
   openMacrosBtn: document.getElementById('openMacrosBtn'),
   heroMacrosBtn: document.getElementById('heroMacrosBtn'),
   macrosModal: document.getElementById('macrosModal'),
+  macrosModalVideoFrame: document.getElementById('macrosModalVideoFrame'),
   closeMacrosBtn: document.getElementById('closeMacrosBtn'),
   macroLangTabs: document.getElementById('macroLangTabs'),
   macrosModalBody: document.getElementById('macrosModalBody'),
@@ -181,6 +187,21 @@ function syncNavActive(mode) {
 
 const mobileMQ = window.matchMedia('(max-width: 720px)');
 mobileMQ.addEventListener?.('change', () => renderCatalog());
+
+function openMacrosModalView() {
+  renderUniversalMacrosModal();
+  if (el.macrosModalVideoFrame) {
+    el.macrosModalVideoFrame.src = `https://www.youtube.com/embed/${MACROS_VIDEO_ID}`;
+  }
+  el.macrosModal?.classList.remove('hidden');
+}
+
+function closeMacrosModalView() {
+  if (el.macrosModalVideoFrame) {
+    el.macrosModalVideoFrame.src = '';
+  }
+  el.macrosModal?.classList.add('hidden');
+}
 
 function closeDungeonModal() {
   el.dungeonModalCard?.querySelectorAll('iframe').forEach(f => { f.src = ''; });
@@ -252,8 +273,7 @@ function applyRouteFromLocation() {
   } else if (h === '#mazmorras') {
     openDungeonsView(true);
   } else if (h === '#macros') {
-    renderUniversalMacrosModal();
-    el.macrosModal?.classList.remove('hidden');
+    openMacrosModalView();
   } else if (h.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
     if (found) openGuide(found, true);
@@ -275,6 +295,32 @@ async function init() {
   window.addEventListener('popstate', applyRouteFromLocation);
 }
 
+function renderSpecFilters() {
+  if (!el.specFilters) return;
+  if (state.clase === 'all') {
+    el.specFilters.classList.add('hidden');
+    el.specFilters.innerHTML = '';
+    return;
+  }
+  const classGuides = GUIDES.filter(g => g.clase === state.clase && (state.faction === 'all' || g.faction === state.faction));
+  const specs = [...new Set(classGuides.map(g => g.spec).filter(Boolean))];
+  const races = [...new Set(classGuides.map(g => g.raza).filter(Boolean))];
+  const mode = specs.length > 1 ? 'spec' : (races.length > 1 ? 'raza' : null);
+  if (!mode) {
+    el.specFilters.classList.add('hidden');
+    el.specFilters.innerHTML = '';
+    return;
+  }
+  const items = mode === 'spec' ? specs : races;
+  el.specFilters.classList.remove('hidden');
+  el.specFilters.innerHTML = `<span class="sub-chips-label">${mode === 'spec' ? 'Subsección / Rama:' : 'Raza:'}</span>`
+    + `<button class="chip ${state.spec === 'all' ? 'active' : ''}" data-subval="all" type="button">Todas (${classGuides.length})</button>`
+    + items.map(val => {
+      const cnt = classGuides.filter(g => g[mode] === val).length;
+      return `<button class="chip ${state.spec === `${mode}:${val}` ? 'active' : ''}" data-subval="${mode}:${val}" type="button">${val} (${cnt})</button>`;
+    }).join('');
+}
+
 function renderClassFilters() {
   const classes = ['all', ...Object.keys(CLASS_COLORS)];
   el.classFilters.innerHTML = classes.map(c => {
@@ -284,6 +330,7 @@ function renderClassFilters() {
     const dot = `<span class="cls-dot" style="background:${CLASS_COLORS[c]}"></span>`;
     return `<button class="chip ${state.clase === c ? 'active' : ''}" data-class="${c}" type="button">${dot}${c}</button>`;
   }).join('');
+  renderSpecFilters();
 }
 
 function renderChangelog() {
@@ -395,7 +442,7 @@ function bindEvents() {
     }
     if (!el.dungeonModal.classList.contains('hidden')) closeDungeonModal();
     el.changelogModal.classList.add('hidden');
-    el.macrosModal?.classList.add('hidden');
+    closeMacrosModalView();
     el.supportModal.classList.add('hidden');
     el.reportModal.classList.add('hidden');
   });
@@ -404,7 +451,9 @@ function bindEvents() {
     const btn = e.target.closest('.chip');
     if (!btn) return;
     state.faction = btn.dataset.faction;
+    state.spec = 'all';
     el.factionFilters.querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+    renderSpecFilters();
     renderCatalog();
   });
 
@@ -412,7 +461,16 @@ function bindEvents() {
     const btn = e.target.closest('.chip');
     if (!btn) return;
     state.clase = btn.dataset.class;
+    state.spec = 'all';
     renderClassFilters();
+    renderCatalog();
+  });
+
+  el.specFilters?.addEventListener('click', e => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    state.spec = btn.dataset.subval || 'all';
+    renderSpecFilters();
     renderCatalog();
   });
 
@@ -472,15 +530,11 @@ function bindEvents() {
     if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
   });
 
-  const openMacrosModal = () => {
-    renderUniversalMacrosModal();
-    el.macrosModal.classList.remove('hidden');
-  };
-  el.openMacrosBtn?.addEventListener('click', openMacrosModal);
-  el.heroMacrosBtn?.addEventListener('click', openMacrosModal);
-  el.closeMacrosBtn?.addEventListener('click', () => el.macrosModal.classList.add('hidden'));
+  el.openMacrosBtn?.addEventListener('click', openMacrosModalView);
+  el.heroMacrosBtn?.addEventListener('click', openMacrosModalView);
+  el.closeMacrosBtn?.addEventListener('click', closeMacrosModalView);
   el.macrosModal?.addEventListener('click', e => {
-    if (e.target === el.macrosModal) el.macrosModal.classList.add('hidden');
+    if (e.target === el.macrosModal) closeMacrosModalView();
   });
   el.macroLangTabs?.addEventListener('click', e => {
     const btn = e.target.closest('[data-mlang]');
@@ -859,8 +913,12 @@ function closeToHome(fromPop = false) {
 function matches(g) {
   if (state.faction !== 'all' && g.faction !== state.faction) return false;
   if (state.clase !== 'all' && g.clase !== state.clase) return false;
+  if (state.spec !== 'all') {
+    const [mode, val] = state.spec.split(':');
+    if (mode && val && g[mode] !== val) return false;
+  }
   if (state.search) {
-    const hay = `${g.title} ${g.clase} ${g.raza} ${g.faction} ${g.summary}`.toLowerCase();
+    const hay = `${g.title} ${g.clase} ${g.raza} ${g.spec || ''} ${g.faction} ${g.summary}`.toLowerCase();
     if (!hay.includes(state.search)) return false;
   }
   return true;
@@ -913,15 +971,52 @@ function renderCatalog() {
   el.featuredSection.classList.toggle('hidden', !showFeatured);
 
   const filtered = GUIDES.filter(matches);
-  const videos = filtered.filter(g => g.youtubeId);
-  const latestVideo = GUIDES.find(g => g.youtubeId && g.isNewVideo) || GUIDES.find(g => g.youtubeId);
-  const showPromo = Boolean(latestVideo && videos.some(v => v.id === latestVideo.id));
+  const rawVideos = filtered.filter(g => g.youtubeId);
 
-  document.getElementById('videoSection').classList.toggle('hidden', videos.length === 0);
+  // Agrupar videos únicos por youtubeId para no repetir tarjetas cuando un video cubre varias razas
+  const videoMap = new Map();
+  for (const g of rawVideos) {
+    if (!videoMap.has(g.youtubeId)) videoMap.set(g.youtubeId, { youtubeId: g.youtubeId, lead: g, guides: [] });
+    videoMap.get(g.youtubeId).guides.push(g);
+  }
+  const macroMatch = state.clase === 'all' && state.faction === 'all' && (!state.search || 'macros obligatorias es en copiar'.includes(state.search));
+  if (macroMatch) {
+    videoMap.set(MACROS_VIDEO_ID, {
+      youtubeId: MACROS_VIDEO_ID,
+      isMacros: true,
+      lead: {
+        id: 'macros-modal',
+        title: 'Las 5 Macros Obligatorias de WoW Forever (ES / EN)',
+        clase: 'Macros',
+        raza: 'Todas las clases',
+        spec: 'Copiar 1-clic ES/EN',
+        faction: 'Universal',
+        updated: '20 dic 2026',
+        youtubeId: MACROS_VIDEO_ID,
+        summary: 'Por qué fallan tus macros al copiarlas en inglés o español: mira el video completo y abre el panel interactivo para copiar las 5 macros listas para tu cliente.'
+      },
+      guides: []
+    });
+  }
+  const videoGroups = [...videoMap.values()].sort((a, b) => {
+    const ia = VIDEO_ORDER_PRIORITY.indexOf(a.youtubeId);
+    const ib = VIDEO_ORDER_PRIORITY.indexOf(b.youtubeId);
+    if (ia !== -1 || ib !== -1) return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+    return 0;
+  });
+
+  const latestGroup = videoGroups.find(v => !v.isMacros && v.lead.isNewVideo) || videoGroups.find(v => !v.isMacros);
+  const latestVideo = latestGroup ? latestGroup.lead : null;
+  const showPromo = Boolean(latestGroup && videoGroups.length > 0 && !state.search);
+
+  document.getElementById('videoSection').classList.toggle('hidden', videoGroups.length === 0);
 
   if (el.newVideoPromo) {
     if (showPromo) {
       const color = CLASS_COLORS[latestVideo.clase] || '#e6b84c';
+      const promoButtons = latestGroup.guides.length > 1
+        ? latestGroup.guides.map(gg => `<button class="cta" data-open="${gg.id}" type="button">${gg.raza} (${gg.faction}) →</button>`).join('')
+        : `<button class="cta" data-open="${latestVideo.id}" type="button">Abrir guía maestra →</button>`;
       el.newVideoPromo.classList.remove('hidden');
       el.newVideoPromo.innerHTML = `
         <article class="new-video-promo">
@@ -933,13 +1028,12 @@ function renderCatalog() {
           <div class="new-video-copy">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
               <span class="eyebrow" style="color:var(--gold-bright)">★ Recién subido · ${latestVideo.updated}</span>
-              <span class="fac-pill ${latestVideo.faction}">${latestVideo.faction}</span>
-              <span class="eyebrow" style="color:${color}">${latestVideo.raza} · ${latestVideo.clase}</span>
+              <span class="eyebrow" style="color:${color}">${latestVideo.clase} · ${latestVideo.spec || ''}</span>
             </div>
             <h3>${latestVideo.title}</h3>
             <p>${latestVideo.summary}</p>
             <div class="new-video-actions">
-              <button class="cta" data-open="${latestVideo.id}" type="button">Abrir guía maestra →</button>
+              ${promoButtons}
               <a class="link-btn" href="https://www.youtube.com/watch?v=${latestVideo.youtubeId}" target="_blank" rel="noopener">▶ Ver en YouTube</a>
               ${latestVideo.tiktokUrl ? `<a class="link-btn" href="${latestVideo.tiktokUrl}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
             </div>
@@ -948,38 +1042,45 @@ function renderCatalog() {
       `;
       bindYtThumbFallbacks(el.newVideoPromo);
       bindVideoPlayButtons(el.newVideoPromo);
-      el.newVideoPromo.querySelectorAll('[data-open]').forEach(btn => {
-        btn.addEventListener('click', () => openDetail(btn.dataset.open));
-      });
     } else {
       el.newVideoPromo.classList.add('hidden');
       el.newVideoPromo.innerHTML = '';
     }
   }
 
-  el.videoGrid.innerHTML = videos.map(g => {
-    const color = CLASS_COLORS[g.clase] || '#e6b84c';
-    const isNew = latestVideo && g.id === latestVideo.id;
-    const thumb = `https://i.ytimg.com/vi/${g.youtubeId}/maxresdefault.jpg`;
+  el.videoGrid.innerHTML = videoGroups.map(vg => {
+    const g = vg.lead;
+    const color = vg.isMacros ? '#f5b942' : (CLASS_COLORS[g.clase] || '#e6b84c');
+    const isNew = latestVideo && vg.youtubeId === latestVideo.youtubeId;
+    const thumb = `https://i.ytimg.com/vi/${vg.youtubeId}/maxresdefault.jpg`;
+    const badgesHtml = vg.isMacros
+      ? `<span class="fac-pill" style="background:rgba(245,185,66,0.18);color:#ffd97d;border:1px solid rgba(245,185,66,0.4)">Universal</span><span class="eyebrow" style="color:${color}">ES / EN · 1-Clic</span>`
+      : vg.guides.length > 1
+        ? `<span class="fac-pill" style="background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.2)">${vg.guides.length} guías</span><span class="eyebrow" style="color:${color}">${g.clase} · ${g.spec || ''}</span>`
+        : `<span class="fac-pill ${g.faction}">${g.faction}</span><span class="eyebrow" style="color:${color}">${g.raza} · ${g.clase}</span>`;
+    const actionHtml = vg.isMacros
+      ? `<button class="btn-glass" data-open-macros="1" type="button">Abrir panel Macros ES/EN →</button>`
+      : vg.guides.length > 1
+        ? `<div class="work-multi-links">${vg.guides.map(gg => `<button class="btn-glass" data-open="${gg.id}" type="button">${gg.raza} →</button>`).join('')}</div>`
+        : `<button class="btn-glass" data-open="${g.id}" type="button">Abrir guía maestra →</button>`;
     return `
       <article class="work-card">
-        <div class="frame" data-yt="${g.youtubeId}">
-          ${isNew ? '<span class="video-new-pill">★ Nuevo</span>' : ''}
-          <img src="${thumb}" data-yt-id="${g.youtubeId}" alt="${g.title}" loading="lazy" />
+        <div class="frame" data-yt="${vg.youtubeId}">
+          ${isNew ? '<span class="video-new-pill">★ Nuevo</span>' : (vg.isMacros ? '<span class="video-new-pill">⌨ Macros</span>' : '')}
+          <img src="${thumb}" data-yt-id="${vg.youtubeId}" alt="${g.title}" loading="lazy" />
           <button class="play" type="button" aria-label="Reproducir ${g.title}"><span>▶</span></button>
         </div>
         <div class="work-body">
           <div>
-            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px">
-              <span class="fac-pill ${g.faction}">${g.faction}</span>
-              <span class="eyebrow" style="color:${color}">${g.raza} · ${g.clase}</span>
+            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap">
+              ${badgesHtml}
             </div>
             <h3>${g.title}</h3>
             <p>${g.summary}</p>
           </div>
           <div class="work-foot">
             <span style="font-size:12px;color:var(--muted)">Rev. ${g.updated}</span>
-            <button class="btn-glass" data-open="${g.id}" type="button">Abrir guía maestra →</button>
+            ${actionHtml}
           </div>
         </div>
       </article>
@@ -988,22 +1089,11 @@ function renderCatalog() {
 
   bindYtThumbFallbacks(el.videoGrid);
   bindVideoPlayButtons(el.videoGrid);
+  el.videoGrid.querySelectorAll('[data-open-macros]').forEach(btn => {
+    btn.addEventListener('click', openMacrosModalView);
+  });
 
-  const isFiltered = state.faction !== 'all' || state.clase !== 'all' || Boolean(state.search);
-  const PREVIEW_LIMIT = mobileMQ.matches ? 4 : 6;
-  const canCollapse = !isFiltered && filtered.length > PREVIEW_LIMIT;
-  const visibleArchive = (canCollapse && !state.archiveExpanded) ? filtered.slice(0, PREVIEW_LIMIT) : filtered;
-
-  if (el.archiveToggleWrap && el.archiveToggleBtn) {
-    el.archiveToggleWrap.classList.toggle('hidden', !canCollapse);
-    if (canCollapse) {
-      el.archiveToggleBtn.textContent = state.archiveExpanded
-        ? 'Mostrar menos guías ↑'
-        : `Ver todas las ${filtered.length} guías de clase (${filtered.length - PREVIEW_LIMIT} más) ↓`;
-    }
-  }
-
-  el.archiveGrid.innerHTML = visibleArchive.map(g => {
+  const renderLibCard = g => {
     const color = CLASS_COLORS[g.clase] || '#e6b84c';
     const hasCalc = Boolean(TREE_REGISTRY[g.clase]);
     return `
@@ -1016,6 +1106,10 @@ function renderCatalog() {
               ${hasCalc ? '<span>⊞ Ventana N</span>' : ''}
             </div>
           </div>
+          <div>
+            <span class="spec-pill" style="--cls-color:${color}">${g.raza}</span>
+            ${g.spec ? `<span class="spec-pill" style="--cls-color:${color}">${g.spec}</span>` : ''}
+          </div>
           <h3 class="lib-title">${g.title}</h3>
           <p class="lib-sub">${g.summary}</p>
         </div>
@@ -1025,7 +1119,44 @@ function renderCatalog() {
         </div>
       </button>
     `;
-  }).join('') || `<p class="sub">No hay guías que coincidan con tu búsqueda.</p>`;
+  };
+
+  const isFiltered = state.faction !== 'all' || state.clase !== 'all' || state.spec !== 'all' || Boolean(state.search);
+  const PREVIEW_LIMIT = mobileMQ.matches ? 4 : 6;
+  const canCollapse = !isFiltered && filtered.length > PREVIEW_LIMIT;
+  const visibleArchive = (canCollapse && !state.archiveExpanded) ? filtered.slice(0, PREVIEW_LIMIT) : filtered;
+
+  if (el.archiveToggleWrap && el.archiveToggleBtn) {
+    el.archiveToggleWrap.classList.toggle('hidden', !canCollapse);
+    if (canCollapse) {
+      el.archiveToggleBtn.textContent = state.archiveExpanded
+        ? 'Mostrar menos guías ↑'
+        : `Ver todas las ${filtered.length} guías (${filtered.length - PREVIEW_LIMIT} más) ↓`;
+    }
+  }
+
+  if (state.clase !== 'all' && filtered.length > 0) {
+    const bySpec = new Map();
+    for (const g of filtered) {
+      const key = g.spec || 'General (1–60)';
+      if (!bySpec.has(key)) bySpec.set(key, []);
+      bySpec.get(key).push(g);
+    }
+    const color = CLASS_COLORS[state.clase] || '#e6b84c';
+    el.archiveGrid.className = 'library-grouped';
+    el.archiveGrid.innerHTML = [...bySpec.entries()].map(([specName, list]) => `
+      <div class="class-subsec-group" style="--cls-color:${color}">
+        <div class="class-subsec-head">
+          <h3>${state.clase} · ${specName}</h3>
+          <span>${list.length} ${list.length === 1 ? 'guía' : 'guías separadas'}</span>
+        </div>
+        <div class="library-grid">${list.map(renderLibCard).join('')}</div>
+      </div>
+    `).join('');
+  } else {
+    el.archiveGrid.className = 'library-grid';
+    el.archiveGrid.innerHTML = visibleArchive.map(renderLibCard).join('') || `<p class="sub">No hay guías que coincidan con tu búsqueda.</p>`;
+  }
 
   document.querySelectorAll('[data-open]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1051,18 +1182,33 @@ function openGuide(guide, fromPop = false) {
   el.detailView.classList.remove('hidden');
 
   const bg = CLASS_BG[guide.clase] || 'assets/arte/masthead.jpg';
+  const siblings = GUIDES.filter(x => x.clase === guide.clase);
+  const siblingBar = siblings.length > 1
+    ? `<div class="hero-sibling-bar">
+        <span class="hero-sibling-label">Ramas y razas de ${guide.clase}:</span>
+        ${siblings.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.raza} · ${s.spec || ''}</button>`).join('')}
+      </div>`
+    : '';
   el.detailHero.innerHTML = `
     <div class="guide-hero-bg" style="background-image:url('${bg}')"></div>
     <div class="guide-hero-inner">
       <div class="guide-meta-pills">
         <span class="fac-pill ${guide.faction}">${guide.faction}</span>
         <span class="cls-badge"><span class="cls-dot" style="background:var(--theme-accent)"></span>${guide.raza} · ${guide.clase}</span>
+        ${guide.spec ? `<span class="pill-subtle">${guide.spec}</span>` : ''}
         <span class="pill-subtle">Actualizada: ${guide.updated}</span>
       </div>
       <h2>${guide.title}</h2>
       <p>${guide.summary}</p>
+      ${siblingBar}
     </div>
   `;
+  el.detailHero.querySelectorAll('[data-sib-open]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const target = GUIDES.find(x => x.id === btn.dataset.sibOpen);
+      if (target && target.id !== guide.id) openGuide(target);
+    });
+  });
 
   if (guide.youtubeId) {
     el.detailVideoWrap.classList.remove('hidden');
@@ -1304,7 +1450,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261214b`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261222a`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 

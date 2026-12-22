@@ -1,0 +1,448 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Enano Sacerdote Disciplina — Subida Inmortal (1–60) y Bandas",
+        "rich": "Enano Sacerdote Disciplina — Subida Inmortal (1–60) y Bandas",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra separada de Sacerdote Disciplina para Enano (Alianza) tras las 4 mejoras acumuladas de diciembre: escudos un 60 % más baratos, Penitencia +100 % sanación e Infusión de poder 2x1 gratis. Sube del 1 al 60 sin parar a beber y cura cualquier mazmorra o banda sin pagar cambio de talentos.",
+        "rich": "Guía maestra separada de <b>Sacerdote Disciplina</b> para <b>Enano (Alianza)</b> tras las 4 mejoras acumuladas de diciembre: escudos un <b>60 % más baratos</b>, <b>Penitencia +100 % sanación</b> e <b>Infusión de poder 2x1 gratis</b>. Sube del 1 al 60 sin parar a beber y cura cualquier mazmorra o banda sin pagar cambio de talentos.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "¿Buscas Sacerdote Sombras DPS? Sigue disponible en su propia ficha separada dentro de la clase Sacerdote.",
+        "rich": "<b>¿Buscas Sacerdote Sombras DPS?</b> Sigue disponible en su propia ficha separada dentro de la clase Sacerdote.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 22 de diciembre de 2026 (incluye hotfixes del 11 al 21 dic 2026).",
+        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (incluye hotfixes del 11 al 21 dic 2026).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades de Diciembre (11 al 21 dic 2026)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio oficial",
+          "Fuente",
+          "Cómo dispara al Disciplina"
+        ],
+        "rows": [
+          [
+            "<b>Infusión de poder 2x1 (15 dic):</b> al lanzársela a un aliado ahora se aplica <b>siempre también a ti gratis</b> al mismo tiempo y potencia Palabra de poder: escudo.",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Tu mejor Mago/Brujo y tú reciben ráfaga doble con un solo botón."
+          ],
+          [
+            "<b>Penitencia +100 % (15 dic):</b> duplica su sanación base sobre aliados (además de sus 3 ráfagas Sagradas ofensivas).",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Botón salvavidas al nivel 35 para subir y levantar tanques en Barrow Deeps/Hyjal."
+          ],
+          [
+            "<b>Amparo de alma −60 % maná (15 dic):</b> sube la reducción de costo de maná del Escudo del 15 % al <b>60 %</b> y recorta 4 s su reutilización.",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Palabra de poder: escudo cuesta menos de la mitad subiendo y en banda."
+          ],
+          [
+            "<b>Escudos R1–R9 reforzados (11 dic):</b> +7 % a +30 % de absorción base en rangos de leveo.",
+            "<span class=\"badge-src b\">Blizzard 11 dic</span>",
+            "Ningún enemigo te rompe el escudo ni te retrasa casteos."
+          ],
+          [
+            "<b>Herboristería x2 y Acampada (17–18 dic):</b> doble hierbas por nodo, enemigos sueltan doble pociones de maná y buffs de campamento ya no se pisan.",
+            "<span class=\"badge-src b\">Blizzard 17–18 dic</span>",
+            "Barato para abastecer frascos/maná y mantener +5 % + 3 % XP."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Los 2 errores que dejan sin maná al Sacerdote (y por qué Disciplina gana)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Error 1 — No conseguir varita al nivel 5: compra o fabrica Varita mágica menor (nv. 5) y Varita mágica mayor (nv. 13). En Forever Especialización en varitas cuesta solo 2 puntos para +25 % de daño (antes 5).",
+        "rich": "<b>Error 1 — No conseguir varita al nivel 5:</b> compra o fabrica <i>Varita mágica menor</i> (nv. 5) y <i>Varita mágica mayor</i> (nv. 13). En Forever <b>Especialización en varitas</b> cuesta solo <b>2 puntos para +25 % de daño</b> (antes 5).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Error 2 — Quemar Punición hasta matar al bicho: eso reinicia la regla de los 5 segundos y apaga tu regeneración por Espíritu. Rematar con varita mantiene tu maná subiendo mientras el enemigo muere.",
+        "rich": "<b>Error 2 — Quemar Punición hasta matar al bicho:</b> eso reinicia la regla de los 5 segundos y apaga tu regeneración por Espíritu. Rematar con varita mantiene tu maná subiendo mientras el enemigo muere.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "2. Poderes raciales de Enano (y Peste devoradora para TODOS al 20)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "En WoW Forever todos los Sacerdotes de cualquier raza aprenden Peste devoradora gratis al nivel 20, así que eliges raza por utilidad real:",
+        "rich": "En WoW Forever <b>todos los Sacerdotes de cualquier raza aprenden Peste devoradora gratis al nivel 20</b>, así que eliges raza por utilidad real:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza Alianza",
+          "Por qué elegirla"
+        ],
+        "rows": [
+          [
+            "<b>Enano (#1 Bandas)</b>",
+            "Protección contra el miedo para salvar al tanque en dragones/Onyxia + <b>Petraforma</b> (−10 % físico 8 s y limpia venenos/sangrados/enfermedades)."
+          ],
+          [
+            "<b>Humano (Regeneración)</b>",
+            "Bono pasivo de Espíritu (multiplica Meditación y Transfusión) + <b>Voluntad de sobrevivir</b> anti-stuns."
+          ],
+          [
+            "<b>Elfo de la Noche (Crítico)</b>",
+            "<b>Luz de Elune</b> (+10 % crítico 15 s) para disparar Égida divina e Inspiración en cadena."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Ciclo Inmortal 1–60 (100 % Vida · 95 % Maná)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1. Ponte Palabra de poder: escudo (−60 % maná con Amparo de alma al 31) para no sufrir retrasos.",
+        "rich": "1. Ponte <b>Palabra de poder: escudo</b> (−60 % maná con Amparo de alma al 31) para no sufrir retrasos.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Abre con Fuego Sagrado → Palabra de las Sombras: Dolor (y Peste devoradora desde el 20 en bichos duros).",
+        "rich": "2. Abre con <b>Fuego Sagrado</b> → <b>Palabra de las Sombras: Dolor</b> (y <b>Peste devoradora</b> desde el 20 en bichos duros).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Al nivel 35+, suelta Penitencia ofensiva potenciada por Poder en la Luz.",
+        "rich": "3. Al nivel 35+, suelta <b>Penitencia</b> ofensiva potenciada por <i>Poder en la Luz</i>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Remata con varita (!Disparar): +25 % daño, cero gasto de maná, barra azul llenándose sola y Transfusión de espíritu 5/5 duplica tu Espíritu al caer el enemigo.",
+        "rich": "4. <b>Remata con varita (!Disparar):</b> +25 % daño, cero gasto de maná, barra azul llenándose sola y <b>Transfusión de espíritu 5/5</b> duplica tu Espíritu al caer el enemigo.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "4. Árbol exacto de Talentos: Subida Inmortal 32/14/5 (+ Bandas 32/19/0)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Talentos (Rama)",
+          "Efecto práctico"
+        ],
+        "rows": [
+          [
+            "10–11",
+            "<b>Especialización en varitas 2/2 (Disc)</b>",
+            "+25 % daño con varitas por solo 2 puntos."
+          ],
+          [
+            "12–16",
+            "<b>Transfusión de espíritu 5/5 (Sombras)</b>",
+            "+100 % Espíritu y 50 % regeneración tras matar."
+          ],
+          [
+            "17–19",
+            "Poder en la Luz 3/5 (Disc)",
+            "Más daño en Punición y Penitencia sobre objetivos con Fuego Sagrado o Dolor."
+          ],
+          [
+            "20–24",
+            "Fuerza mental 5/5 (Disc)",
+            "+10 % Intelecto máximo."
+          ],
+          [
+            "25–27",
+            "Poder de la palabra mej.: escudo 3/3 (Disc)",
+            "+20 % absorción (fila 3 en Forever)."
+          ],
+          [
+            "28–30",
+            "Meditación 3/3 (Disc)",
+            "50 % regeneración de maná mientras lanzas."
+          ],
+          [
+            "31",
+            "<b>Amparo de alma 1/1 (Disc)</b>",
+            "<b>−60 % maná en escudos</b> y −4 s enfriamiento."
+          ],
+          [
+            "32–34",
+            "Fuego interno mejorado 3/3 (Disc)",
+            "+45 % armadura y más cargas."
+          ],
+          [
+            "35",
+            "<b>Penitencia 1/1 (Disc)</b>",
+            "<b>+100 % sanación base</b> o triple ráfaga ofensiva."
+          ],
+          [
+            "36–40",
+            "Esperanza renovada 5/5 (Disc)",
+            "Más crítico sobre aliados con escudo / Alma debilitada."
+          ],
+          [
+            "41–43",
+            "<b>Égida divina 3/3 (Disc)</b>",
+            "Tus críticos crean una burbuja extra gratuita al tanque."
+          ],
+          [
+            "44",
+            "Enfoque interno 1/1 (Disc)",
+            "Siguiente hechizo gratis y +25 % crítico."
+          ],
+          [
+            "45",
+            "<b>Infusión de poder 1/1 (Disc)</b>",
+            "<b>Se aplica al aliado Y a ti gratis a la vez</b> (15 dic)."
+          ],
+          [
+            "46",
+            "Disciplinas gemelas 1/5 (Disc)",
+            "Completa 32 puntos en Disciplina."
+          ],
+          [
+            "47–51",
+            "Especialización Sagrada 5/5 (Sagrado)",
+            "+5 % crítico Sagrado para disparar Égida divina."
+          ],
+          [
+            "52–56",
+            "Furia divina 5/5 (Sagrado)",
+            "−0.5 s en Punición, Fuego Sagrado y Sanación."
+          ],
+          [
+            "57",
+            "Nova Sagrada 1/1 (Sagrado)",
+            "Cura y daña en área sin generar amenaza."
+          ],
+          [
+            "58–60",
+            "<b>Inspiración 3/3 (Sagrado)</b>",
+            "+25 % armadura al tanque tras crítico (14 pts Sagrado)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variante Bandas puras Nv. 60 (32/19/0): cuando ya solo hagas Barrow Deeps, Cima Hyjal y Onyxia, mueve los 5 puntos de Transfusión de espíritu a Sagrado (cargada en el preset Disciplina Bandas 32/19/0 de la Calculadora Ventana N).",
+        "rich": "<b>Variante Bandas puras Nv. 60 (32/19/0):</b> cuando ya solo hagas Barrow Deeps, Cima Hyjal y Onyxia, mueve los 5 puntos de <i>Transfusión de espíritu</i> a Sagrado (cargada en el preset <b>Disciplina Bandas 32/19/0</b> de la Calculadora Ventana N).",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Equipo, Varitas y Ahorro de Oro",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Prioridad de estadísticas: Varita al día → Espíritu / Poder con hechizos → Intelecto → Aguante. Compra en subasta Varita mágica menor (nv. 5) y mayor (nv. 13) por monedas en vez de subir Encantamiento al 10.",
+        "rich": "<b>Prioridad de estadísticas:</b> Varita al día → Espíritu / Poder con hechizos → Intelecto → Aguante. Compra en subasta <i>Varita mágica menor</i> (nv. 5) y <i>mayor</i> (nv. 13) por monedas en vez de subir Encantamiento al 10.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Profesiones: Sastrería + Herboristería (aprovechando +100 % hierbas del 17 dic) y Primeros auxilios obligatorio.",
+        "rich": "<b>Profesiones:</b> Sastrería + Herboristería (aprovechando +100 % hierbas del 17 dic) y Primeros auxilios obligatorio.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Ruta de Zonas 1–60 (Enano · Alianza)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonas Alianza",
+          "Hitos"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Dun Morogh (Kharanos → Forjaz)",
+            "Varita al 5 y Especialización en varitas 2/2 al 11."
+          ],
+          [
+            "12–22",
+            "Páramos de Poniente / Loch Modan / Crestagrana",
+            "Saco de dormir al 14 (+3 % XP) y cura Minas de la Muerte."
+          ],
+          [
+            "22–34",
+            "Bosque del Ocaso / Humedales / Trabalomas / Vallefresno",
+            "Amparo de alma (−60 % maná) al 31."
+          ],
+          [
+            "34–41",
+            "Desolace / Arathi / Tuercespina (37+)",
+            "Penitencia (+100 % cura) al 35 y montura al 40."
+          ],
+          [
+            "41–52",
+            "<b>Clarofluvial (41–45)</b> → Zul'Farrak → <b>Prisión de Alcaz (48–53)</b>",
+            "Infusión de poder 2x1 al 45."
+          ],
+          [
+            "52–60",
+            "Un'Goro / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
+            "Listo para curar Barrow Deeps (10J), Hyjal (20J) y Onyxia (40J)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Macros obligatorias (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Escudo con el ratón encima (o a ti)",
+        "rich": "Macro 1 — Escudo con el ratón encima (o a ti)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Palabra de poder: escudo",
+        "rich": "#showtooltip Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "rich": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Varita antitrabas",
+        "rich": "Macro 2 — Varita antitrabas",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Penitencia inteligente (cura aliado bajo el ratón o daña objetivo)",
+        "rich": "Macro 3 — Penitencia inteligente (cura aliado bajo el ratón o daña objetivo)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Penitencia",
+        "rich": "#showtooltip Penitencia",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][] Penitencia",
+        "rich": "/cast [@mouseover,help,nodead][] Penitencia",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Infusión de poder + Enfoque interno",
+        "rich": "Macro 4 — Infusión de poder + Enfoque interno",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Infusión de poder",
+        "rich": "#showtooltip Infusión de poder",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Enfoque interno",
+        "rich": "/cast Enfoque interno",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Infusión de poder",
+        "rich": "/cast [@mouseover,help,nodead][@player] Infusión de poder",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Addons recomendados",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Polestar, Questie, Lueur, Dungeon Journal, What's Training?, Leatrix Maps/Plus, Auctionator y Bagnon. En bandas de 10 y 20 activa los marcos de banda nativos y tu macro de escudo @mouseover.",
+        "rich": "<b>Polestar</b>, <b>Questie</b>, <b>Lueur</b>, <b>Dungeon Journal</b>, <b>What's Training?</b>, <b>Leatrix Maps/Plus</b>, <b>Auctionator</b> y <b>Bagnon</b>. En bandas de 10 y 20 activa los marcos de banda nativos y tu macro de escudo @mouseover.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

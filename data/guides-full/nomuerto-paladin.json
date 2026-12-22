@@ -4,9 +4,9 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Muerto Protección (1–60)",
-        "rich": "Muerto Protección (1–60)",
-        "bold": false,
+        "plain": "No-Muerto Paladín Protección — Tanque (Horda 1–60 · Build 12/31/8)",
+        "rich": "No-Muerto Paladín Protección — Tanque (Horda 1–60 · Build 12/31/8)",
+        "bold": true,
         "sz": 15.75
       },
       {
@@ -60,8 +60,8 @@
       },
       {
         "type": "line",
-        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
-        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "plain": "Revisión web vigente: 22 de diciembre de 2026 (árbol corregido a 12/31/8 Maná Infinito + hotfixes 15–18 dic con montura gratis en NPC).",
+        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (árbol corregido a <b>12/31/8 Maná Infinito</b> + hotfixes 15–18 dic con montura gratis en NPC).",
         "bold": true,
         "sz": 9.5
       }
@@ -85,6 +85,11 @@
           "Cómo te afecta ahora"
         ],
         "rows": [
+          [
+            "<b>Montura Nv. 40 GRATIS corregida (18 dic):</b> si hiciste tu misión de clase de Paladín y no recibiste Equitación de Aprendiz, habla con <b>Lord Grayson Shadowbreaker</b> (Catedral de Ventormenta, Alianza) o <b>Danitha Morr</b> (Bandarion Keep, Horda).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Ahorro directo de 100 oros para todos los Paladines al nivel 40."
+          ],
           [
             "<b>Amenaza y tanqueo (7 dic):</b> <b>Furia recta</b> sube su bono total de amenaza al <b>80 %</b> (antes 33 %), compensado con −18 % daño directo en habilidades de amenaza; corregidos Ojo por ojo y Sentencias santificadas (3 dic).",
             "<span class=\"badge-src b\">Blizzard 3 y 7 dic</span>",
@@ -904,113 +909,117 @@
     ]
   },
   {
-    "title": "7. Árbol de talentos del 10 al 60 (~36 Protección / ~15 Reprensión)",
+    "title": "7. Árbol de talentos del 10 al 60 (12 Sagrado / 31 Protección / 8 Reprensión)",
     "blocks": [
       {
         "type": "line",
-        "plain": "Orden validado contra el árbol del servidor; nombres corregidos.",
-        "rich": "Orden validado contra el árbol del servidor; nombres corregidos.",
+        "plain": "CORREGIDO AL 100 % (51/51 puntos validados contra el servidor): build Maná Infinito para tanquear pulls de 3 a 5 enemigos y las 34 mazmorras sin parar a beber.",
+        "rich": "<b>CORREGIDO AL 100 % (51/51 puntos validados contra el servidor):</b> build <b>Maná Infinito</b> para tanquear pulls de 3 a 5 enemigos y las 34 mazmorras sin parar a beber.",
         "bold": false,
-        "sz": 7.649999618530273
+        "sz": 9.5
       },
       {
         "type": "table",
         "headers": [
           "Niveles",
-          "Icono",
-          "Talento",
-          "Efecto"
+          "Talento (Rama)",
+          "Efecto práctico en WoW Forever"
         ],
         "rows": [
           [
             "10–14",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Baluarte 5/5",
-            "10 % al recibir golpes de subir tu bloqueo 10 s o 5 bloqueos."
+            "Baluarte 5/5 (Prot)",
+            "+30 % bloqueo al recibir golpes y abre Especialización en escudos."
           ],
           [
             "15–17",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Precisión 3/3",
-            "+3 % de golpe cuerpo a cuerpo (ya no ayuda a Sentencia)."
+            "Precisión 3/3 (Prot)",
+            "+3 % probabilidad de golpe cuerpo a cuerpo."
           ],
           [
             "18–19",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Deber sagrado 2/2",
-            "−60 s a Baluarte de templario, Escudo divino y Protección divina."
+            "Deber sagrado 2/2 (Prot)",
+            "Más Aguante y −60 s en Baluarte de templario / Escudo divino."
           ],
           [
             "20",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Baluarte de templario 1/1",
-            "Absorción del 100 % de tu vida 8 s."
+            "<b>Baluarte de templario 1/1 (Prot)</b>",
+            "Escudo instantáneo del <b>100 % de tu salud máxima</b> durante 8 s."
           ],
           [
             "21–22",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a4eb4009bdd2.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Especialización en escudos 2/2",
-            "+30 % de absorción del escudo y maná al bloquear."
+            "<b>Especialización en escudos 2/2 (Prot)</b>",
+            "+30 % absorción y <b>+4 % de tu maná en CADA bloqueo</b> (motor infinito)."
           ],
           [
             "23–24",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Dureza 2/5",
-            "Más armadura de objetos."
+            "Martillo de justicia mej. 2/3 (Prot)",
+            "Completa 15 puntos en Protección."
           ],
           [
             "25",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Juicio presto 1/1",
-            "Segunda Sentencia de 1 min, independiente."
+            "<b>Juicio presto 1/1 (Prot)</b>",
+            "Segunda Sentencia cada 1 min sin gastar el sello ni compartir espera."
           ],
           [
             "26–28",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Furia justa mejorada 3/3",
-            "−6 % de daño recibido con Furia justa."
+            "<b>Furia justa mejorada 3/3 (Prot)</b>",
+            "<b>−9 % todo el daño recibido</b> con Furia justa al 80 % de amenaza (7 dic)."
           ],
           [
             "29",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Dureza 3/5",
-            "Abre la fila 5."
+            "Dureza 1/5 (Prot)",
+            "Completa 20 puntos en Protección."
           ],
           [
             "30",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Escudo Sagrado 1/1",
-            "+30 % de bloqueo y daño reflejado."
+            "<b>Escudo Sagrado 1/1 (Prot)</b>",
+            "Dispara tus bloqueos y devuelve daño Sagrado al frente."
           ],
           [
             "31–35",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
-            "La hora de la verdad 5/5",
-            "Ataques extra tras bloquear o recibir críticos."
+            "La hora de la verdad 5/5 (Prot)",
+            "100 % probabilidad de cargar ataques extra al bloquear."
           ],
           [
             "36–38",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Credo férreo 3/3",
-            "+30 % de amenaza de Golpe Sagrado y −15 % de daño 6 s."
+            "Credo férreo 3/3 (Prot)",
+            "+30 % amenaza en Golpe Sagrado y −15 % daño 6 s."
           ],
           [
             "39",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f2f6ef14c126.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Anticipación 1/5",
-            "Más Defensa."
+            "Estoicismo 1/2 (Prot)",
+            "Completa 30 puntos en Protección."
           ],
           [
             "40",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Juramento de escudo 1/1",
-            "Ver sección 1."
+            "<b>Juramento de escudo 1/1 (Prot)</b>",
+            "<b>−4 s espera en Golpe Sagrado</b> y golpea con tu escudo (31 pts Prot)."
           ],
           [
-            "41–60",
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Oración 5/5, Sentencia mejorada 2/2, Convicción 3/3, Búsqueda de justicia 2/2 y puntos finales",
-            "Reprensión; ajusta a tu cliente."
+            "41–45",
+            "Fuerza divina 5/5 (Sagrado)",
+            "+10 % Fuerza = más valor de bloqueo y amenaza."
+          ],
+          [
+            "46–50",
+            "Sellos mejorados 5/5 (Sagrado)",
+            "Más daño en sellos y sentencias; abre fila 3."
+          ],
+          [
+            "51–52",
+            "<b>Conducto Sagrado 2/2 (Sagrado)</b>",
+            "<b>−40 % costo de maná</b> en Consagración, Exorcismo, Cólera Sagrada y Martillo de cólera (12 pts Sagrado)."
+          ],
+          [
+            "53–57",
+            "Desvío 5/5 (Reprensión)",
+            "+5 % parada cuerpo a cuerpo."
+          ],
+          [
+            "58–60",
+            "<b>Sentencia santificada 3/3 (Reprensión)</b>",
+            "Devuelve <b>60 % del maná del sello</b> al sentenciar (8 pts Reprensión)."
           ]
         ],
         "hasIconCol": false

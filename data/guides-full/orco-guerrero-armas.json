@@ -1,0 +1,508 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orco Guerrero — Armas 2 Manos (1–60) y Transición a Furia Nv. 60",
+        "rich": "Orco Guerrero — Armas 2 Manos (1–60) y Transición a Furia Nv. 60",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra separada de DPS sin escudo para Orco (Horda) tras el mantenimiento del 15 de diciembre y hotfixes del 16 y 18 dic: cómo aprovechar Lanzazo (+15 ira), Golpe mortal (150 %) y el nuevo Enfurecer para borrar de a dos enemigos con Armas 31/20/0 —y cuándo cambiar a Furia Doble Arma 17/34/0 al 60.",
+        "rich": "Guía maestra separada de <b>DPS sin escudo</b> para <b>Orco (Horda)</b> tras el mantenimiento del 15 de diciembre y hotfixes del 16 y 18 dic: cómo aprovechar <b>Lanzazo (+15 ira)</b>, <b>Golpe mortal (150 %)</b> y el nuevo <b>Enfurecer</b> para borrar de a dos enemigos con <b>Armas 31/20/0</b> —y cuándo cambiar a <b>Furia Doble Arma 17/34/0</b> al 60.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "¿Buscas Guerrero Tanque con escudo? Está separado en su propia ficha Orco Guerrero Protección (1–60) arriba en la clase Guerrero.",
+        "rich": "<b>¿Buscas Guerrero Tanque con escudo?</b> Está separado en su propia ficha <b>Orco Guerrero Protección (1–60)</b> arriba en la clase Guerrero.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 22 de diciembre de 2026 (incluye hotfixes del 15, 16 y 18 dic 2026).",
+        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (incluye hotfixes del 15, 16 y 18 dic 2026).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades de Diciembre (15 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio oficial",
+          "Fuente",
+          "Impacto real en tu Guerrero"
+        ],
+        "rows": [
+          [
+            "<b>Voluntad férrea corregida (18 dic):</b> ahora sí otorga correctamente su reducción de duración contra miedos y aturdimientos (5/10/15 %).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Mejor supervivencia en JcJ y encuentros de banda con miedo."
+          ],
+          [
+            "<b>Enfurecer rehecho y corregido (15–16 dic):</b> 30 % de activarse con CUALQUIER golpe (+10 % daño) y 100 % al recibir crítico (+25 % daño). El 16 dic se corrigió el bono exacto al recibir golpes críticos.",
+            "<span class=\"badge-src b\">Blizzard 15–16 dic</span>",
+            "Motor brutal para el tramo 55–60 de Armas y base absoluta de Furia al 60."
+          ],
+          [
+            "<b>Lanzazo genera +15 ira (15 dic):</b> pasó de costar 15 ira a <b>GENERAR 15 ira</b>, desmonta enemigos montados y hace daño extra contra absorciones físicas (Barrera de hielo, Escudo de maná, Palabra de poder: escudo).",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Desbloqueado al nv. 25 en Armas: cada entrada con Embestir + Lanzazo te llena la barra roja."
+          ],
+          [
+            "<b>Golpe mortal 150 % (15 dic):</b> subió del 100 % al <b>150 % de daño de arma</b> (+85 base).",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Duplicado con Golpes de barrido (30+) derrite parejas en tres segundos."
+          ],
+          [
+            "<b>Aguante 15 HP + Acampada (1–18 dic):</b> más salud por Aguante, consumibles +25 %, elixires 1 h y beneficios de campamento que ya no se pisan (18 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–18 dic</span>",
+            "Ataque de la victoria cura todavía más salud real tras cada muerte."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Qué falla (Furia 10–39) y qué gana (Armas 2H 31/20/0)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Especialización",
+          "Cuándo SÍ usarla",
+          "Por qué funciona o por qué falla"
+        ],
+        "rows": [
+          [
+            "<b>Armas 2 Manos (31/20/0)</b><br><span class=\"badge-src n\">REINA 1–60</span>",
+            "<b>Nivel 10 al 60</b> (Misiones, 1v2, mundo abierto y mazmorras DPS)",
+            "Una sola arma lenta (3.4+) elimina la penalización de doble empuñadura. <b>Maestro de armas 5/5</b> sirve igual con hacha, asta, espada o maza; <b>Embate mejorado</b> es instantáneo sin frenar el golpe blanco; y <b>Golpes de barrido + Torbellino + Golpe mortal 150 %</b> borran de a 2 enemigos."
+          ],
+          [
+            "<b>Furia Doble Arma (17/34/0)</b><br><span class=\"badge-src c\">S-TIER NV. 60</span>",
+            "<b>Solo nivel 55–60</b> con dos buenas armas de una mano y equipo con índice de golpe",
+            "<b>Por qué falla del 10 al 39:</b> sin Precisión furiosa 3/3 ni equipo con golpe, fallas más de <b>24 %</b> de golpes blancos. Golpe fallado = <b>0 ira</b> = cero habilidades y muertes constantes en pulls dobles."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Poderes raciales de Orco (sin atadura de armas)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Poder racial",
+          "Tipo",
+          "Por qué brilla en Orco Guerrero"
+        ],
+        "rows": [
+          [
+            "<b>Furia sangrienta</b>",
+            "Activa · 15 s · 2 min",
+            "Infla tu Poder de Ataque a demanda para encadenar Golpes de barrido + Torbellino + Golpe mortal 150 %."
+          ],
+          [
+            "<b>Firmeza</b>",
+            "Pasiva",
+            "−20 % duración de aturdimientos en JcJ y encuentros duros."
+          ],
+          [
+            "<b>Trizar maldición</b>",
+            "Activa · 3 min",
+            "Limpia maldiciones y terrores reduciendo daño mágico recibido."
+          ],
+          [
+            "<b>Alternativa Horda: Trol</b>",
+            "Iracundia",
+            "Acelera golpes pesados con arma 2H y alimenta Aluvión en Furia al 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Motor de Ira Infinita y Rotación 1v1 / 1v2 (Sin Escudo)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nivel 1–19: Embestir → Desgarrar (escala con Poder de Ataque y hace crítico en Forever) → Golpe heroico con ira sobrante. Al nivel 14 recibes Maestría táctica de base sin gastar talentos.",
+        "rich": "<b>Nivel 1–19:</b> Embestir → Desgarrar (escala con Poder de Ataque y hace crítico en Forever) → Golpe heroico con ira sobrante. Al nivel 14 recibes <b>Maestría táctica de base</b> sin gastar talentos.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 20–29 (Sin parar a comer): Al 20 aprendes Ataque de la victoria (tu siguiente golpe instantáneo tras matar cura 10 % de vida máxima gratis). Al 25 entra Lanzazo: Embestir → Lanzazo (+15 ira, desmonta y destroza escudos) → Desgarrar → Abrumar cuando salte.",
+        "rich": "<b>Nivel 20–29 (Sin parar a comer):</b> Al 20 aprendes <b>Ataque de la victoria</b> (tu siguiente golpe instantáneo tras matar cura <b>10 %</b> de vida máxima gratis). Al 25 entra <b>Lanzazo</b>: Embestir → Lanzazo (+15 ira, desmonta y destroza escudos) → Desgarrar → Abrumar cuando salte.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nivel 30–60 (Combo 1v2): Junta 2 enemigos cuerpo a cuerpo → Embestir + Lanzazo → activa Golpes de barrido (copia tus 5 siguientes ataques al enemigo de al lado) → Torbellino (36+) o Mellar → Golpe mortal 150 % (40+) duplicado en ambos objetivos → remata al segundo con Ataque de la victoria.",
+        "rich": "<b>Nivel 30–60 (Combo 1v2):</b> Junta 2 enemigos cuerpo a cuerpo → Embestir + Lanzazo → activa <b>Golpes de barrido</b> (copia tus 5 siguientes ataques al enemigo de al lado) → <b>Torbellino</b> (36+) o <b>Mellar</b> → <b>Golpe mortal 150 %</b> (40+) duplicado en ambos objetivos → remata al segundo con <b>Ataque de la victoria</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "4. Árbol exacto de Talentos: Armas 2H 31/20/0 (Subida 1–60)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cargado y listo en la pestaña Calculadora Ventana N de esta misma guía (51/51 puntos validados contra el servidor):",
+        "rich": "Cargado y listo en la pestaña <b>Calculadora Ventana N</b> de esta misma guía (51/51 puntos validados contra el servidor):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Talentos (Rama)",
+          "Efecto práctico"
+        ],
+        "rows": [
+          [
+            "10–12",
+            "Desgarrar mejorado 3/3 (Armas)",
+            "Potencia tu sangrado inicial y abre Heridas profundas por flecha."
+          ],
+          [
+            "13–14",
+            "Desvío 2/5 (Armas)",
+            "Más parada para activar Abrumar/supervivencia."
+          ],
+          [
+            "15–16",
+            "Embestir mejorado 2/2 (Armas)",
+            "+6 ira extra en cada Embestir."
+          ],
+          [
+            "17–20",
+            "Maestría táctica mejorada 3/3 + Control de furia 1/1 (Armas)",
+            "Conservas más ira al cambiar de actitud y generas ira en combate."
+          ],
+          [
+            "21–24",
+            "Heridas profundas 3/3 + Abrumar mejorado 1/2 (Armas)",
+            "Sangrado crítico automático y completa 15 puntos para fila 4."
+          ],
+          [
+            "25",
+            "<b>Lanzazo 1/1 (Armas)</b>",
+            "<b>GENERA +15 ira</b>, desmonta y destroza absorciones mágicas."
+          ],
+          [
+            "26–29",
+            "Clavar 2/2 + Esp. armas 2M 2/3 (Armas)",
+            "+20 % daño crítico y completa 20 puntos."
+          ],
+          [
+            "30",
+            "<b>Golpes de barrido 1/1 (Armas)</b>",
+            "Duplica tus siguientes 5 ataques al enemigo cercano."
+          ],
+          [
+            "31–35",
+            "<b>Maestro de armas 5/5 (Armas)</b>",
+            "Bono unificado para Hachas, Astas, Espadas y Mazas (cero resets por arma nueva)."
+          ],
+          [
+            "36–39",
+            "Fragor de la sangre 2/2 + Embate mejorado 2/2 (Armas)",
+            "Desgarrar activa Abrumar y Embate pasa a ser instantáneo sin frenar tu golpe blanco."
+          ],
+          [
+            "40",
+            "<b>Golpe mortal 1/1 (Armas)</b>",
+            "<b>150 % daño de arma</b> desde el 15 dic (31 pts Armas)."
+          ],
+          [
+            "41–50",
+            "Crueldad 5/5 + Cólera desbocada 5/5 (Furia)",
+            "+5 % crítico y mucha más ira por golpe."
+          ],
+          [
+            "51–54",
+            "Aullido penetrante 1/1 + Manía sangrienta 3/3 (Furia)",
+            "Frena grupos y regenera vida tras recibir críticos."
+          ],
+          [
+            "55–60",
+            "<b>Enfurecer 5/5</b> + Golpes temerarios 1/1 (Furia)",
+            "30 % tras cualquier golpe (+10 % daño) y 100 % tras crítico (+25 % daño)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "5. Preset Nivel 60: Furia Doble Arma (17/34/0)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambia a este preset (disponible en la Calculadora Ventana N) recién al 55–60 cuando consigas dos buenas armas de una mano y equipo con probabilidad de golpe:",
+        "rich": "Cambia a este preset (disponible en la Calculadora Ventana N) recién al 55–60 cuando consigas <b>dos buenas armas de una mano</b> y equipo con probabilidad de golpe:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Furia (34 pts): Crueldad 5/5 → Cólera desbocada 5/5 → Precisión furiosa 3/3 (+10 % golpe mano izquierda) → Manía sangrienta 3/3 → Enfurecer 5/5 → Doble empuñadura 4/5 → Deseo de la Muerte 1/1 → Bebedor de entrañas 2/2 → Torbellino mejorado 2/2 → Aluvión 3/3 → Sed de sangre 1/1.",
+        "rich": "<b>Furia (34 pts):</b> Crueldad 5/5 → Cólera desbocada 5/5 → <b>Precisión furiosa 3/3 (+10 % golpe mano izquierda)</b> → Manía sangrienta 3/3 → Enfurecer 5/5 → Doble empuñadura 4/5 → Deseo de la Muerte 1/1 → Bebedor de entrañas 2/2 → Torbellino mejorado 2/2 → Aluvión 3/3 → Sed de sangre 1/1.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Armas (17 pts): Desgarrar mej. 3/3 → Golpe heroico mej. 3/3 → Maestría táctica mej. 3/3 → Abrumar mej. 2/2 → Control de furia 1/1 → Heridas profundas 3/3 → Lanzazo 1/1 (+15 ira) → Clavar 1/2.",
+        "rich": "<b>Armas (17 pts):</b> Desgarrar mej. 3/3 → Golpe heroico mej. 3/3 → Maestría táctica mej. 3/3 → Abrumar mej. 2/2 → Control de furia 1/1 → Heridas profundas 3/3 → <b>Lanzazo 1/1 (+15 ira)</b> → Clavar 1/2.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Equipo, Armas 2H Clave y Ahorro de Oro",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Prioridad de estadísticas 1–60: Daño máximo de arma lenta (3.4+ vel.) → Fuerza → Aguante → Agilidad/Crítico. Lleva siempre Piedra de afilar o Piedra de peso en tu arma.",
+        "rich": "<b>Prioridad de estadísticas 1–60:</b> Daño máximo de arma lenta (<b>3.4+ vel.</b>) → Fuerza → Aguante → Agilidad/Crítico. Lleva siempre Piedra de afilar o Piedra de peso en tu arma.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Armas clave Horda: Hacha de Orgrimmar (Sima Ígnea), Crescent Staff (Cuevas de los Lamentos), Corpsemaker (Horado Rajacieno), Hacha Torbellino (misión 30), Devastador (Monasterio Escarlata).",
+        "rich": "<b>Armas clave Horda:</b> Hacha de Orgrimmar (Sima Ígnea), Crescent Staff (Cuevas de los Lamentos), Corpsemaker (Horado Rajacieno), <b>Hacha Torbellino</b> (misión 30), Devastador (Monasterio Escarlata).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Regla de oro para tu montura del 40: PROHIBIDO pagar rangos altos de Bloquear con escudo, Revancha o Embate con escudo mientras subes en Armas 2H.",
+        "rich": "<b>Regla de oro para tu montura del 40:</b> <b>PROHIBIDO</b> pagar rangos altos de <i>Bloquear con escudo</i>, <i>Revancha</i> o <i>Embate con escudo</i> mientras subes en Armas 2H.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "7. Ruta de Zonas 1–60 (Orco · Horda · Polestar)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonas Horda",
+          "Notas rápidas"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Durotar (Valle de los Retos → Cerrotajo)",
+            "Sima Ígnea (13–18)."
+          ],
+          [
+            "12–23",
+            "Bosque de Argénteos / Los Baldíos (El Cruce)",
+            "Saco de dormir al 14 (+3 % XP). Maestría táctica de base al 14."
+          ],
+          [
+            "23–34",
+            "Sierra Espolón / Vallefresno / Mil Agujas / Trabalomas",
+            "Lanzazo al 25 y Golpes de barrido al 30."
+          ],
+          [
+            "34–40",
+            "Desolace / Tuercespina (37+) / Arathi",
+            "Ahorra 100 oros para montura del 40."
+          ],
+          [
+            "40–45",
+            "<b>Clarofluvial (The Riverglades)</b> — Rog'mar",
+            "Barco desde Tanaris; 76 misiones rápidas y Golpe mortal al 40."
+          ],
+          [
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / Un'Goro",
+            "Zul'Farrak (44–48) y Prisión de Alcaz (48–53)."
+          ],
+          [
+            "52–60",
+            "Frondavil / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
+            "117 misiones en Hyjal; transición a Furia al 55–60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Profesiones y Trucos de Experiencia",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Primeros auxilios + Cocina OBLIGATORIOS: comida nutritiva (+5 % XP al matar), Saco de dormir acogedor al 14 (+3 % XP en todo), y Tienda de Peletería junto a fogata (5 % de experiencia descansada recargable; hotfix 18 dic evita perder buffs de campamento).",
+        "rich": "<b>Primeros auxilios + Cocina OBLIGATORIOS:</b> comida nutritiva (+5 % XP al matar), <b>Saco de dormir acogedor</b> al 14 (+3 % XP en todo), y <b>Tienda de Peletería</b> junto a fogata (5 % de experiencia descansada recargable; hotfix 18 dic evita perder buffs de campamento).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Profesiones de oro: Desuello + Herboristería (con el hotfix del 17 dic Herboristería da el doble de hierbas por nodo) o Minería + Herrería para fabricar tus propias piedras de afilar.",
+        "rich": "<b>Profesiones de oro:</b> <b>Desuello + Herboristería</b> (con el hotfix del 17 dic Herboristería da el doble de hierbas por nodo) o Minería + Herrería para fabricar tus propias piedras de afilar.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "9. Macros obligatorias (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Embestir + Ataque automático",
+        "rich": "Macro 1 — Embestir + Ataque automático",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Embestir",
+        "rich": "#showtooltip Embestir",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Embestir",
+        "rich": "/cast Embestir",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Ráfaga Orca (Furia sangrienta + Golpes de barrido)",
+        "rich": "Macro 2 — Ráfaga Orca (Furia sangrienta + Golpes de barrido)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpes de barrido",
+        "rich": "#showtooltip Golpes de barrido",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpes de barrido",
+        "rich": "/cast Golpes de barrido",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Lanzazo rápido (+15 ira)",
+        "rich": "Macro 3 — Lanzazo rápido (+15 ira)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Lanzazo",
+        "rich": "#showtooltip Lanzazo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Lanzazo",
+        "rich": "/cast Lanzazo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Golpe mortal + Ataque automático",
+        "rich": "Macro 4 — Golpe mortal + Ataque automático",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe mortal",
+        "rich": "#showtooltip Golpe mortal",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe mortal",
+        "rich": "/cast Golpe mortal",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Addons recomendados",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Polestar (ruta y recompensa más cara), DpsOP - Ayudante de rotación, What's Training? (evita pagar habilidades de escudo), Lueur (brillo en objetos de misión), Dungeon Journal (filtra solo tu clase antes de dar Need), Questie, Leatrix Maps/Plus, Auctionator y Bagnon.",
+        "rich": "<b>Polestar</b> (ruta y recompensa más cara), <b>DpsOP - Ayudante de rotación</b>, <b>What's Training?</b> (evita pagar habilidades de escudo), <b>Lueur</b> (brillo en objetos de misión), <b>Dungeon Journal</b> (filtra solo tu clase antes de dar Need), <b>Questie</b>, <b>Leatrix Maps/Plus</b>, <b>Auctionator</b> y <b>Bagnon</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

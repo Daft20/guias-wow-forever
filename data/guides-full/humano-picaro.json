@@ -4,34 +4,41 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Humano & Elfo de la Noche Pícaro — Combate (Alianza 1–60) + Transición Nv. 60",
-        "rich": "Humano & Elfo de la Noche Pícaro — Combate (Alianza 1–60) + Transición Nv. 60",
+        "plain": "Humano Pícaro — Combate (Alianza 1–60) + Transición Nv. 60",
+        "rich": "Humano Pícaro — Combate (Alianza 1–60) + Transición Nv. 60",
         "bold": true,
         "sz": 15.75
       },
       {
         "type": "line",
-        "plain": "Guía maestra completa de Pícaro para la Alianza (49.4 % de los Pícaros del servidor): comparativa exacta entre Humano, Elfo de la Noche, Gnomo y Enano con las nuevas raciales de WoW Forever, por qué subir en Combate 14/37/0, armas clave de Alianza, zonas de Ganzúa y transición a Sutileza/Asesinato.",
-        "rich": "Guía maestra completa de Pícaro para la <b>Alianza</b> (49.4 % de los Pícaros del servidor): comparativa exacta entre <b>Humano, Elfo de la Noche, Gnomo y Enano</b> con las nuevas raciales de WoW Forever, por qué subir en <b>Combate 14/37/0</b>, armas clave de Alianza, entrenamiento de Ganzúa y transición a Sutileza/Asesinato.",
+        "plain": "Guía maestra exclusiva de Humano Pícaro (Alianza): el rey del JcJ y versatilidad en la Alianza (15.6 % del censo). En WoW Forever el Humano ya NO te ata a espadas: Despiadado da +1 % crítico universal con cualquier arma, junto a Voluntad de sobrevivir y Percepción. Ruta directa por Elwynn → Páramos → Minas de la Muerte (Hoja Cruel).",
+        "rich": "Guía maestra exclusiva de <b>Humano Pícaro (Alianza)</b>: el rey del JcJ y versatilidad en la Alianza (<b>15.6 %</b> del censo). En WoW Forever el Humano ya NO te ata a espadas: <b>Despiadado</b> da <b>+1 % crítico universal con cualquier arma</b>, junto a <b>Voluntad de sobrevivir</b> y <b>Percepción</b>. Ruta directa por Elwynn → Páramos → Minas de la Muerte (Hoja Cruel).",
         "bold": false,
         "sz": 9.5
       },
       {
         "type": "line",
-        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
-        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "plain": "¿Buscas Elfo de la Noche? Ahora tiene su propia guía separada dentro de la clase Pícaro.",
+        "rich": "<b>¿Buscas Elfo de la Noche?</b> Ahora tiene su propia guía separada dentro de la clase Pícaro.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Revisión web vigente: 22 de diciembre de 2026 (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
+        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
         "bold": true,
         "sz": 9.5
       }
     ]
   },
   {
-    "title": "Novedades de Diciembre (1 al 15 dic 2026)",
+    "title": "Novedades de Diciembre (1 al 21 dic 2026)",
     "blocks": [
       {
         "type": "line",
-        "plain": "Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
-        "rich": "Resumen oficial de todo lo que cambió entre el <b>1 y el 15 de diciembre de 2026</b> para <b>Pícaro</b> y sistemas globales de WoW Forever:",
+        "plain": "Resumen oficial de los cambios de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
+        "rich": "Resumen oficial de los cambios de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
         "bold": false,
         "sz": 9.5
       },
@@ -44,29 +51,29 @@
         ],
         "rows": [
           [
+            "<b>Acampada y Economía (17–18 dic):</b> los beneficios de campamento ya no se pierden al recibir uno similar (18 dic). Herboristería da <b>+100 % de hierbas por nodo</b> y 1–3 % de Loto negro extra; enemigos sueltan el doble de pociones de maná (17 dic).",
+            "<span class=\"badge-src b\">Blizzard 17–18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Tienda y fogata ya no se pisan entre sí. Subir Herboristería paga rápido tu montura del 40."
+          ],
+          [
             "<b>Buff masivo de daño y venenos (7 dic):</b> <b>Eviscerar</b> +11 %, <b>Garrote</b> y <b>Ruptura</b> +18 %, <b>Veneno mortal</b> +35 %, <b>Veneno instantáneo</b> +20 %, talento <b>Agresión</b> sube a <b>10/20/30 %</b>, <b>Mutilar</b> 100 % arma (+50 % a envenenados) y <b>Hemorragia</b> 145 % / 210 % con daga.",
             "<span class=\"badge-src b\">Blizzard 7 dic</span>",
             "Tu Eviscerar, Golpe siniestro y venenos pegan mucho más fuerte subiendo en Combate y al 60."
           ],
           [
-            "<b>Ráfaga con espada + Apuñalar (3–4 dic):</b> <b>Ráfaga con espada</b> ahora propaga correctamente el daño de <b>Apuñalar</b> a un segundo objetivo; corregidos <b>Golpes implacables</b> y <b>Preparación</b>; <i>Cortar y rebanar</i> persiste al revivir en BG y <i>Porrazo</i> no rompe sigilo ni sube habilidad de arma.",
+            "<b>Ráfaga con espada + Apuñalar (3–4 dic):</b> <b>Ráfaga con espada</b> ahora propaga correctamente el daño de <b>Apuñalar</b> a un segundo objetivo; corregidos <b>Golpes implacables</b> y <b>Preparación</b>; <i>Cortar y rebanar</i> persiste al revivir en BG.",
             "<span class=\"badge-src b\">Blizzard 1–4 dic</span>",
             "Combate al nivel 30+ borra parejas de enemigos aún más rápido con Ráfaga + Apuñalar + Destello de acero."
           ],
           [
-            "<b>Aguante y combate global:</b> cada punto de Aguante sobre 20 da <b>15 de salud</b> (antes 10). En contrapartida, los enemigos de mundo abierto pegan <b>+20 %</b> más duro y en mazmorras 50+ un <b>+10 %</b>.",
-            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
-            "Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación."
+            "<b>Gestión de puntos de combo (auditada 22 dic):</b> en WoW Forever gasta siempre tus puntos de combo antes de que caiga el objetivo.",
+            "<span class=\"badge-src n\">Corregido 22 dic</span>",
+            "Gasta siempre tus puntos de combo en <b>Eviscerar</b> o refrescando <b>Hacer picadillo</b> antes de que caiga el enemigo."
           ],
           [
-            "<b>Consumibles y elixires 1 hora:</b> comida, vendas y pociones restauran <b>+25 %</b> más; los elixires de estadísticas de 30 min ahora duran <b>1 hora completa</b>; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan <b>~33 % menos</b> (20 hierbas y 6 aceites).",
-            "<span class=\"badge-src b\">Blizzard 1 y 11 dic</span>",
-            "Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro."
-          ],
-          [
-            "<b>Beneficios de mundo y Bandas Fase 1:</b> los World Buffs llegan a las <b>6 capitales</b> pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes <b>14 dic</b> llega un rework retroactivo de botín de banda.",
-            "<span class=\"badge-src b\">Blizzard 9–14 dic</span>",
-            "No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia."
+            "<b>Aguante, consumibles y Fase 1 (1–16 dic):</b> Aguante da <b>15 de salud</b> sobre 20; comida, vendas y pociones +25 %; elixires 1 h; enemigos de mundo +20 % daño; nerfs del 10–30 % en Barrow Deeps e Hyjal (16 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–16 dic</span>",
+            "Prioriza Aguante en tu equipo de leveo y lleva siempre vendas y comida al día."
           ]
         ],
         "hasIconCol": false
@@ -112,78 +119,35 @@
     ]
   },
   {
-    "title": "Censo Real y Qué Raza Elegir (No-Muerto vs. Orco vs. Alianza)",
-    "blocks": [
-      {
-        "type": "line",
-        "plain": "En WoW Forever todas las razas fueron rediseñadas con 2 raciales activas y 2 pasivas (ya ninguna raza te obliga a usar espadas o hachas). Estos son los números reales de población del servidor (50.6 % Horda / 49.4 % Alianza) y qué gana cada una:",
-        "rich": "En <b>WoW Forever</b> todas las razas fueron rediseñadas con 2 raciales activas y 2 pasivas (ya ninguna te ata a un tipo de arma). Estos son los datos reales del censo del servidor (<b>50.6 % Horda / 49.4 % Alianza</b>) y el porqué de cada elección:",
-        "bold": false,
-        "sz": 9.5
-      },
-      {
-        "type": "table",
-        "headers": [
-          "Raza (Censo Pícaros)",
-          "Raciales clave en Forever",
-          "Cuándo elegirla y por qué"
-        ],
-        "rows": [
-          [
-            "<b>No-Muerto · Horda</b><br><span class=\"badge-src c\">#1 JUGADA · 23.9 %</span>",
-            "<b>Voluntad de los Renegados</b> (quita Miedo/Sueño/Embeleso), <b>Canibalizar</b> y <b>Toque de la tumba</b> (drena vida/Sombras; desde el 1 dic NO rompe Porrazo ni Gubia).",
-            "<b>La favorita del servidor (1 de cada 4 Pícaros):</b> la mejor para subir sin gastar en comida, mundo abierto JcJ y sobrevivir contra Brujos, Sacerdotes y Guerreros."
-          ],
-          [
-            "<b>Orco · Horda</b><br><span class=\"badge-src c\">TOP PVE HORDA · 9.5 %</span>",
-            "<b>Furia sangrienta</b> (+Poder de Ataque activo cada 2 min), <b>Firmeza</b> (−20 % duración de aturdimientos) y <b>Trizar maldición</b> (quita maldiciones y reduce daño mágico).",
-            "<b>Máximo daño puro en Mazmorras y Bandas Horda:</b> como en Forever los venenos escalan con Poder de Ataque y hacen crítico, Furia sangrienta infla tus armas y tus venenos a la vez."
-          ],
-          [
-            "<b>Humano · Alianza</b><br><span class=\"badge-src c\">#1 ALIANZA · 15.6 %</span>",
-            "<b>Voluntad de sobrevivir</b> (quita aturdimientos), <b>Percepción</b> (detección de sigilo) y <b>Despiadado</b> (+1 % golpe crítico universal con cualquier arma).",
-            "<b>Rey JcJ de la Alianza y gran PvE:</b> ya no estás atado a espadas; tienes +1 % crítico pasivo permanente con hachas, mazas, espadas o dagas y abalorio anti-stun integrado."
-          ],
-          [
-            "<b>Elfo de la Noche · Alianza</b><br><span class=\"badge-src c\">TOP PVE ALIANZA · 11.9 %</span>",
-            "<b>Luz de Elune</b> (+10 % probabilidad de crítico durante 15 s), <b>Fusión de las sombras</b> (sale de combate y re-entra a sigilo) y <b>Presteza</b>.",
-            "<b>Número 1 en simulaciones de daño Alianza:</b> alinear Luz de Elune (+10 % crítico) con Ráfaga con espada o Marca de muerte derrite élites y jefes. <i>(Alternativa JcJ Alianza: <b>Gnomo</b> con ¡Eureka! y Artista del escape).</i>"
-          ]
-        ],
-        "hasIconCol": false
-      }
-    ]
-  },
-  {
-    "title": "Raciales de la Alianza en Forever: Humano vs. Elfo vs. Gnomo vs. Enano",
+    "title": "Tus poderes raciales de Humano (WoW Forever)",
     "blocks": [
       {
         "type": "table",
         "headers": [
-          "Raza Alianza",
-          "Raciales rediseñadas en Forever",
-          "Veredicto práctico 1–60 y Nv. 60"
+          "Poder racial",
+          "Tipo",
+          "Veredicto en Humano Pícaro"
         ],
         "rows": [
           [
-            "<b>Humano</b> (15.6 % censo)",
-            "<b>Voluntad de sobrevivir</b> (quita aturdimientos), <b>Percepción</b> (detecta sigilo), <b>Despiadado</b> (+1 % crítico con todo) y <b>El espíritu humano</b>.",
-            "Ya NO te obliga a llevar espadas: ese +1 % de crítico cuenta igual para hachas, mazas y dagas, y en JcJ empiezas con Ventormenta y Páramos al lado de Minas de la Muerte."
+            "<b>Voluntad de sobrevivir</b>",
+            "Activa · 2 min",
+            "Elimina aturdimientos al instante: equivale a un abalorio JcJ gratis en cualquier duelo o campo de batalla."
           ],
           [
-            "<b>Elfo de la Noche</b> (11.9 % censo)",
-            "<b>Luz de Elune</b> (+10 % crítico durante 15 s), <b>Fusión de las sombras</b> (sale de combate y vuelve a sigilo) y <b>Presteza</b> (esquiva extra).",
-            "Mejor ráfaga de daño PvE de la Alianza (alinear Luz de Elune con Ráfaga con espada + Subidón derrite cualquier élite) y un botón gratis de emergencia para reiniciar peleas."
+            "<b>Percepción</b>",
+            "Activa · 2 min",
+            "Detecta a otros Pícaros y Druidas en sigilo antes de que te abran con Golpe bajo."
           ],
           [
-            "<b>Gnomo</b>",
-            "<b>¡Eureka!</b> (eficiencia de recursos/energía) y <b>Artista del escape</b> (quita raíces y frenados).",
-            "Excelente en JcJ contra Magos, Cazadores y Druidas para que nadie te deje clavado a distancia."
+            "<b>Despiadado</b>",
+            "Pasiva",
+            "<b>+1 % de golpe crítico con CUALQUIER arma</b> (espada, hacha, maza o daga). Ya no dependes solo de espadas."
           ],
           [
-            "<b>Enano</b>",
-            "<b>Forma de piedra</b> (limpia sangrados, venenos y enfermedades + armadura).",
-            "El mejor contra otros Pícaros (limpia Veneno mortal, Garrote, Ruptura y Ceguera de un solo botón)."
+            "<b>El espíritu humano</b>",
+            "Pasiva",
+            "Ligera regeneración extra fuera de combate y bono diplomático para subir reputaciones más rápido."
           ]
         ],
         "hasIconCol": false
@@ -231,12 +195,6 @@
             "Sigilo y Correr",
             "Sigilo: 1, 20, 40, 60 · Correr: 10, 34, 58",
             "Correr: +50 % de velocidad 15 s y no rompe el sigilo."
-          ],
-          [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Redirigir (nuevo en Forever)",
-            "1",
-            "Guarda tus puntos de combo 15 s y los pasa al siguiente enemigo que golpees. Úsalo cuando el enemigo muere con puntos sin gastar."
           ],
           [
             "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
@@ -666,45 +624,50 @@
     ]
   },
   {
-    "title": "Ruta de Zonas 1–60 (Alianza) y Dónde Subir Ganzúa / Venenos",
+    "title": "Ruta de Zonas 1–60 (Humano · Alianza · Polestar)",
     "blocks": [
       {
         "type": "table",
         "headers": [
           "Niveles",
-          "Zonas Alianza",
-          "Notas clave de Pícaro (Robar, Venenos y Ganzúa)"
+          "Zonas Humano (Alianza)",
+          "Notas de Pícaro (Robar, Venenos y Ganzúa)"
         ],
         "rows": [
           [
             "1–12",
-            "Bosque de Elwynn (Humano) / Dun Morogh / Teldrassil → Costa Oscura",
-            "Desde nv. 4 usa la macro de <b>Robar</b> en cada bandido Defias o humanoide."
+            "Bosque de Elwynn (Villadorada)",
+            "Robar desde nv. 4 a bandidos Defias y kobolds. Salón de los Feudales (13–18)."
           ],
           [
-            "12–20",
-            "Páramos de Poniente + Montañas Crestagrana (inicio)",
-            "Al nv. 16 sube <b>Ganzúa (1–100)</b> en el <b>Molino de Alther (Crestagrana)</b>. Al nv. 20 haz la misión de Venenos de Mathias Shaw (SI:7 Ventormenta — lleva vendas/antídoto para quitarte el veneno final)."
+            "12–22",
+            "Páramos de Poniente → Crestagrana + Loch Modan",
+            "<b>Saco de dormir acogedor</b> al 14 (+3 % XP). <b>Minas de la Muerte (16–23)</b> para sacar <b>Hoja Cruel</b>. Entrena Venenos en Ventormenta al 20."
           ],
           [
-            "20–30",
-            "Montañas Crestagrana → Bosque del Ocaso → Los Humedales",
-            "Estocada al 21 destroza huargen, esqueletos y orcos Roca Negra. Sube Ganzúa 100–175 en cofres sumergidos de Humedales / Costa Oscura."
+            "22–32",
+            "Bosque del Ocaso → Los Humedales → Vallefresno",
+            "Estocada (21) y <b>Apuñalar</b> (24). Ganzúa 70–150 en los cofres del lago y campamentos Defias."
           ],
           [
-            "30–40",
-            "Laderas de Trabalomas / Tierras Altas de Arathi / Vega de Tuercespina",
-            "Ráfaga con espada al 30: campamentos de Kurzen y piratas Velasangre (Robar da pociones, oro y cajas para subir Ganzúa 175–225)."
+            "32–41",
+            "Trabalomas → Arathi → Desolace → Tuercespina (37+)",
+            "Ráfaga con espada (30) + Veneno mortal. Ahorra tus 100 oros para la montura del 40."
           ],
           [
-            "40–50",
-            "Tanaris / Feralas / Tierras del Interior",
-            "Bandidos Wastewander y piratas de Cala del Aparejo Perdido (cajas fuertes 175–250) + Zul'Farrak y Maraudon por la Trilladora."
+            "41–45",
+            "<b>Clarofluvial (The Riverglades)</b> — Fuerte Farholde",
+            "Entra por Crestagrana (95 misiones seguidas). Bastión Krol'dok (40–45)."
           ],
           [
-            "50–60",
-            "Cráter de Un'Goro / Frondavil / Tierras de la Peste (Oeste y Este)",
-            "Entrega al momento las <b>misiones 48+</b> (dan oro extra directo en Forever) y sube Ganzúa 250–300 en Estrecho de Roca Negra / Tierras de la Peste."
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / Tierras del Interior",
+            "<b>Zul'Farrak</b> (44–48) y <b>Prisión de Alcaz</b> (48–53). Ganzúa 225–300 en Tanaris."
+          ],
+          [
+            "52–60",
+            "Cráter de Un'Goro / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
+            "117 misiones en Hyjal con piedra en Vista Eterna y oro directo en misiones 48+."
           ]
         ],
         "hasIconCol": false
@@ -712,33 +675,119 @@
     ]
   },
   {
-    "title": "Macros obligatorias de Pícaro (Alianza)",
+    "title": "Macros obligatorias de Humano Pícaro",
     "blocks": [
       {
-        "type": "table",
-        "headers": [
-          "Macro",
-          "Código listo para copiar",
-          "Para qué sirve"
-        ],
-        "rows": [
-          [
-            "<b>Robar automático + Apertura</b>",
-            "<code>#showtooltip Golpe siniestro<br>/cast [stealth] Robar<br>/cast Golpe siniestro</code>",
-            "Vacía los bolsillos sin pulsar botones extra antes de empezar a pegar."
-          ],
-          [
-            "<b>Ráfaga + Luz de Elune (Elfo de la Noche)</b>",
-            "<code>#showtooltip Ráfaga con espada<br>/cast Luz de Elune<br>/cast Ráfaga con espada</code>",
-            "Combina +20 % velocidad y golpe doble con +10 % crítico durante 15 s."
-          ],
-          [
-            "<b>Apuñalar + Auto-ataque</b>",
-            "<code>#showtooltip Apuñalar<br>/startattack<br>/cast Apuñalar</code>",
-            "Asegura que jamás te quedes sin pegar en cambios de objetivo y recarga 15–30 de energía."
-          ]
-        ],
-        "hasIconCol": false
+        "type": "line",
+        "plain": "Macro 1 — Robar automático + Golpe siniestro",
+        "rich": "Macro 1 — Robar automático + Golpe siniestro",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe siniestro",
+        "rich": "#showtooltip Golpe siniestro",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Robar",
+        "rich": "/cast [stealth] Robar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe siniestro",
+        "rich": "/cast Golpe siniestro",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Ráfaga con espada + Subidón",
+        "rich": "Macro 2 — Ráfaga con espada + Subidón",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ráfaga con espada",
+        "rich": "#showtooltip Ráfaga con espada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ráfaga con espada",
+        "rich": "/cast Ráfaga con espada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Subidón",
+        "rich": "/cast Subidón",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Apuñalar con ataque automático",
+        "rich": "Macro 3 — Apuñalar con ataque automático",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Apuñalar",
+        "rich": "#showtooltip Apuñalar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Apuñalar",
+        "rich": "/cast Apuñalar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Anti-stun + Evasión (Voluntad de sobrevivir)",
+        "rich": "Macro 4 — Anti-stun + Evasión (Voluntad de sobrevivir)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Voluntad de sobrevivir",
+        "rich": "#showtooltip Voluntad de sobrevivir",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Voluntad de sobrevivir",
+        "rich": "/cast Voluntad de sobrevivir",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Evasión",
+        "rich": "/cast Evasión",
+        "bold": false,
+        "sz": 9.5
       }
     ]
   },
@@ -823,11 +872,6 @@
             "Apuñalar",
             "—",
             "Shank"
-          ],
-          [
-            "Redirigir",
-            "—",
-            "Redirect"
           ],
           [
             "Cortar y rebanar · Destello de acero",

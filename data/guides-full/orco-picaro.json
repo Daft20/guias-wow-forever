@@ -4,76 +4,41 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "No-Muerto & Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
-        "rich": "No-Muerto & Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
-        "bold": false,
+        "plain": "Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
+        "rich": "Orco Pícaro — Combate (Horda 1–60) + Transición Nv. 60",
+        "bold": true,
         "sz": 15.75
       },
       {
         "type": "line",
-        "plain": "Guía maestra Horda del 1 al 60 con todos los porqués mecánicos: No-Muerto (23.9 % del servidor, mundo abierto/JcJ y Canibalizar) vs. Orco (top daño PvE con Furia sangrienta), por qué subir en Combate 14/37/0 y cuándo cambiar a Sutileza o Asesinato.",
-        "rich": "Guía maestra Horda del 1 al 60 con todos los porqués mecánicos: <b>No-Muerto</b> (23.9 % del servidor, mundo abierto/JcJ y Canibalizar) vs. <b>Orco</b> (top daño PvE con Furia sangrienta), por qué subir en <b>Combate 14/37/0</b> y cuándo cambiar a Sutileza o Asesinato.",
+        "plain": "Guía maestra exclusiva de Orco Pícaro (Horda): cómo aprovechar Furia sangrienta (+10 % Poder de Ataque que infla armas y venenos a la vez), Firmeza y Trizar maldición, por qué subir en Combate 14/37/0 con hachas/espadas, ruta saliendo de Durotar y cuándo cambiar a Sutileza o Asesinato al 60.",
+        "rich": "Guía maestra exclusiva de <b>Orco Pícaro (Horda)</b>: cómo aprovechar <b>Furia sangrienta</b> (+10 % Poder de Ataque que infla armas y venenos a la vez), <b>Firmeza</b> y <b>Trizar maldición</b>, por qué subir en <b>Combate 14/37/0</b> con hachas/espadas, ruta saliendo de Durotar y cuándo cambiar a Sutileza o Asesinato al 60.",
         "bold": false,
-        "sz": 7.649999618530273
+        "sz": 9.5
       },
       {
         "type": "line",
-        "plain": "Apuñalar, y lo que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
-        "rich": "Apuñalar, y lo que cambió con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
+        "plain": "¿Buscas la guía de No-Muerto? Ahora está 100 % separada en su propia ficha dentro de la clase Pícaro para no mezclar raciales ni zonas de inicio.",
+        "rich": "<b>¿Buscas la guía de No-Muerto?</b> Ahora está 100 % separada en su propia ficha dentro de la clase Pícaro para no mezclar raciales ni zonas de inicio.",
         "bold": false,
-        "sz": 7.649999618530273
+        "sz": 9.5
       },
       {
         "type": "line",
-        "plain": "Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
-        "rich": "Guía hecha para WoW: Forever ( el nuevo servidor de <span class=\"badge-src b\">Blizzard</span> ), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
-        "rich": "Guía nueva: 13 de noviembre de 2026, actualizada el 15 de noviembre.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Marcas: Blizzard confirmado en las notas oficiales · Comunidad base de datos del servidor o guías de la comunidad · Propuesta",
-        "rich": "Marcas: <span class=\"badge-src b\">Blizzard</span> confirmado en las notas oficiales · <span class=\"badge-src c\">Comunidad</span> base de datos del servidor o guías de la comunidad · <span class=\"badge-src n\">Propuesta</span>",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español (Wowhead);",
-        "rich": "recomendación de DaftPlay · ⚠ por confirmar en tu cliente. Los nombres son los de la base de datos de WoW Forever en español ( Wowhead );",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "al final hay una tabla con los nombres que puedes ver distintos.",
-        "rich": "al final hay una tabla con los nombres que puedes ver distintos.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
-        "rich": "<b>Revisión web vigente: 14 de diciembre de 2026</b> (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).",
+        "plain": "Revisión web vigente: 22 de diciembre de 2026 (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
+        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
         "bold": true,
         "sz": 9.5
       }
     ]
   },
   {
-    "title": "Novedades de Diciembre (1 al 15 dic 2026)",
+    "title": "Novedades de Diciembre (1 al 21 dic 2026)",
     "blocks": [
       {
         "type": "line",
-        "plain": "Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
-        "rich": "Resumen oficial de todo lo que cambió entre el <b>1 y el 15 de diciembre de 2026</b> para <b>Pícaro</b> y sistemas globales de WoW Forever:",
+        "plain": "Resumen oficial de los cambios de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
+        "rich": "Resumen oficial de los cambios de diciembre de 2026 para Pícaro y sistemas globales de WoW Forever:",
         "bold": false,
         "sz": 9.5
       },
@@ -86,29 +51,29 @@
         ],
         "rows": [
           [
+            "<b>Acampada y Economía (17–18 dic):</b> los beneficios de campamento ya no se pierden al recibir uno similar (18 dic). Herboristería da <b>+100 % de hierbas por nodo</b> y 1–3 % de Loto negro extra; enemigos sueltan el doble de pociones de maná (17 dic).",
+            "<span class=\"badge-src b\">Blizzard 17–18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Tienda y fogata ya no se pisan entre sí. Subir Herboristería paga rápido tu montura del 40."
+          ],
+          [
             "<b>Buff masivo de daño y venenos (7 dic):</b> <b>Eviscerar</b> +11 %, <b>Garrote</b> y <b>Ruptura</b> +18 %, <b>Veneno mortal</b> +35 %, <b>Veneno instantáneo</b> +20 %, talento <b>Agresión</b> sube a <b>10/20/30 %</b>, <b>Mutilar</b> 100 % arma (+50 % a envenenados) y <b>Hemorragia</b> 145 % / 210 % con daga.",
             "<span class=\"badge-src b\">Blizzard 7 dic</span>",
             "Tu Eviscerar, Golpe siniestro y venenos pegan mucho más fuerte subiendo en Combate y al 60."
           ],
           [
-            "<b>Ráfaga con espada + Apuñalar (3–4 dic):</b> <b>Ráfaga con espada</b> ahora propaga correctamente el daño de <b>Apuñalar</b> a un segundo objetivo; corregidos <b>Golpes implacables</b> y <b>Preparación</b>; <i>Cortar y rebanar</i> persiste al revivir en BG y <i>Porrazo</i> no rompe sigilo ni sube habilidad de arma.",
+            "<b>Ráfaga con espada + Apuñalar (3–4 dic):</b> <b>Ráfaga con espada</b> ahora propaga correctamente el daño de <b>Apuñalar</b> a un segundo objetivo; corregidos <b>Golpes implacables</b> y <b>Preparación</b>; <i>Cortar y rebanar</i> persiste al revivir en BG.",
             "<span class=\"badge-src b\">Blizzard 1–4 dic</span>",
             "Combate al nivel 30+ borra parejas de enemigos aún más rápido con Ráfaga + Apuñalar + Destello de acero."
           ],
           [
-            "<b>Aguante y combate global:</b> cada punto de Aguante sobre 20 da <b>15 de salud</b> (antes 10). En contrapartida, los enemigos de mundo abierto pegan <b>+20 %</b> más duro y en mazmorras 50+ un <b>+10 %</b>.",
-            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
-            "Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación."
+            "<b>Gestión de puntos de combo (auditada 22 dic):</b> en WoW Forever gasta siempre tus puntos de combo antes de que caiga el objetivo.",
+            "<span class=\"badge-src n\">Corregido 22 dic</span>",
+            "Gasta siempre tus puntos de combo en <b>Eviscerar</b> o refrescando <b>Hacer picadillo</b> antes de que caiga el enemigo."
           ],
           [
-            "<b>Consumibles y elixires 1 hora:</b> comida, vendas y pociones restauran <b>+25 %</b> más; los elixires de estadísticas de 30 min ahora duran <b>1 hora completa</b>; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan <b>~33 % menos</b> (20 hierbas y 6 aceites).",
-            "<span class=\"badge-src b\">Blizzard 1 y 11 dic</span>",
-            "Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro."
-          ],
-          [
-            "<b>Beneficios de mundo y Bandas Fase 1:</b> los World Buffs llegan a las <b>6 capitales</b> pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes <b>14 dic</b> llega un rework retroactivo de botín de banda.",
-            "<span class=\"badge-src b\">Blizzard 9–14 dic</span>",
-            "No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia."
+            "<b>Aguante, consumibles y Fase 1 (1–16 dic):</b> Aguante da <b>15 de salud</b> sobre 20; comida, vendas y pociones +25 %; elixires 1 h; enemigos de mundo +20 % daño; nerfs del 10–30 % en Barrow Deeps e Hyjal (16 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–16 dic</span>",
+            "Prioriza Aguante en tu equipo de leveo y lleva siempre vendas y comida al día."
           ]
         ],
         "hasIconCol": false
@@ -304,8 +269,8 @@
       },
       {
         "type": "line",
-        "plain": "Redirigir y los venenos escalan con el Poder de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\"> Redirigir y los venenos escalan con el Poder de",
+        "plain": "los venenos escalan con el Poder de",
+        "rich": "los venenos escalan con el Poder de",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -355,154 +320,53 @@
     ]
   },
   {
-    "title": "Hoja de ruta del nivel 1 al 60",
+    "title": "Hoja de ruta del nivel 1 al 60 (Orco · Durotar)",
     "blocks": [
       {
-        "type": "line",
-        "plain": "Eviscerar y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar y <img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Sigilo desde el 1. Robar al 4, Incapacitación al 6,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> Sigilo desde el 1. Robar al 4, Incapacitación al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Evasión al",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Evasión al",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 1–9 (Valle de los Retos, Durotar):",
-        "rich": "Nivel 1–9 ( Valle de los Retos, Durotar ): <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Golpe siniestro,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Golpe siniestro, <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "8.",
-        "rich": "8.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Hacer picadillo y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> Hacer picadillo y <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Correr al 10,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> Correr al 10, <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Patada al 12. Talentos: Golpes eficientes, Golpe de gracia y Precisión.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> Patada al 12. Talentos: Golpes eficientes, Golpe de gracia y Precisión.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 10–19:",
-        "rich": "Nivel 10–19: <img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 20: venenos (en el Classic original eran una misión de clase ⚠): Instantáneo y Entorpecedor. Ruptura.",
-        "rich": "Nivel 20: venenos ( en el Classic original eran una misión de clase ⚠ ): Instantáneo y Entorpecedor. Ruptura.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Estocada al 21,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> Estocada al 21, <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Robustez al 22.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Robustez al 22. <img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Apuñalar al 24,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar al 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Golpe bajo al 26.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> Golpe bajo al 26. <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Ráfaga con espada al 30, con Golpe a los",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada al 30, con Golpe a los",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 20–30:",
-        "rich": "Nivel 20–30: <img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "riñones y Veneno mortal.",
-        "rich": "riñones y Veneno mortal.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 30–40: Cortar y rebanar.",
-        "rich": "Nivel 30–40: Cortar y rebanar. <img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\">",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Subidón de adrenalina al 40.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> Subidón de adrenalina al 40.",
-        "bold": false,
-        "sz": 7.649999618530273
-      },
-      {
-        "type": "line",
-        "plain": "Nivel 40–60: Destello de acero y Asesinato (Maldad, Crueldad). Misiones del 48 en adelante: ahora dan oro (10 nov).",
-        "rich": "Nivel 40–60: Destello de acero y Asesinato ( Maldad, Crueldad ). Misiones del 48 en adelante: ahora dan oro (10 nov ).",
-        "bold": false,
-        "sz": 7.649999618530273
+        "type": "table",
+        "headers": [
+          "Tramo",
+          "Zonas Orco (Horda)",
+          "Hitos clave de Pícaro Combate"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Valle de los Retos → Cerrotajo (Durotar)",
+            "Golpe siniestro, Eviscerar, <b>Robar</b> desde nv. 4 contra cultores y goblins, y Hacer picadillo al 10."
+          ],
+          [
+            "12–23",
+            "Bosque de Argénteos / Los Baldíos",
+            "Campamentos humanoides (bolsillos llenos para financiar venenos). Al 14 inicia cadena del <b>Saco de dormir acogedor (+3 % XP)</b>. Al 20 Venenos y al 21 <b>Estocada</b>."
+          ],
+          [
+            "23–34",
+            "Sierra Espolón / Vallefresno / Mil Agujas / Trabalomas",
+            "Al 24 aprendes <b>Apuñalar</b> (recarga energía gratis) y al 30 <b>Ráfaga con espada</b> + <b>Veneno mortal</b> en izquierda."
+          ],
+          [
+            "34–40",
+            "Desolace / Tuercespina / Arathi",
+            "Entra a Tuercespina recién al 37–38. Ahorra tus 100 oros para la montura del 40 con Robar + subasta."
+          ],
+          [
+            "40–45",
+            "<b>Clarofluvial</b> (barco Puerto Bonvapor → Rog'mar)",
+            "Zona nueva de WoW Forever (76 misiones): entra al 41–42 con Questie y sal 4–5 niveles arriba. Completa con <b>Zul'Farrak</b>."
+          ],
+          [
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / Un'Goro",
+            "Al 41–45 completas <b>Destello de acero 5/5</b> (+30 energía cada 8 s). Haz <b>Prisión de Alcaz</b> (48–52) con prequests rápidas."
+          ],
+          [
+            "52–60",
+            "Frondavil / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
+            "Misiones 48+ dan oro extra directo. Al 60 puedes seguir Combate o pasar a Sutileza/Asesinato en banda."
+          ]
+        ],
+        "hasIconCol": false
       }
     ]
   },
@@ -511,15 +375,15 @@
     "blocks": [
       {
         "type": "line",
-        "plain": "Energía continua y puntos de combo que se mueven entre enemigos con",
-        "rich": "Energía continua y puntos de combo que se mueven entre enemigos con <img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "plain": "Energía continua con Apuñalar y Destello de acero (gastando siempre tus puntos de combo con Eviscerar o Hacer picadillo).",
+        "rich": "Energía continua con <b>Apuñalar</b> y <b>Destello de acero</b> (gasta siempre tus puntos de combo antes de que caiga el enemigo).",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
-        "plain": "Redirigir. Comunidad",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\"> Redirigir. <span class=\"badge-src c\">Comunidad</span>",
+        "plain": "Eviscerar (+11 % el 7 dic) y Hacer picadillo gestionan tus puntos de combo al instante.",
+        "rich": "<b>Eviscerar</b> (+11 % el 7 dic) y <b>Hacer picadillo</b> gestionan tus puntos de combo al instante. <span class=\"badge-src c\">Comunidad</span>",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -539,8 +403,8 @@
       },
       {
         "type": "line",
-        "plain": "Redirigir, Marca de muerte (talento de Sutileza), Veneno oculto, Veneno sebáceo y Veneno atrófico",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\"> Redirigir, Marca de muerte ( talento de Sutileza ), Veneno oculto, Veneno sebáceo y Veneno atrófico",
+        "plain": "Marca de muerte (talento de Sutileza), Veneno oculto, Veneno sebáceo y Veneno atrófico",
+        "rich": "Marca de muerte ( talento de Sutileza ), Veneno oculto, Veneno sebáceo y Veneno atrófico",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -720,12 +584,6 @@
             "Correr: +50 % de velocidad 15 s y no rompe el sigilo."
           ],
           [
-            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\">",
-            "Redirigir (nuevo en Forever)",
-            "1",
-            "Guarda tus puntos de combo 15 s y los pasa al siguiente enemigo que golpees. Úsalo cuando el enemigo muere con puntos sin gastar."
-          ],
-          [
             "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
             "Patada (12, 26, 42, 58) e Incapacitación (6, 18, 32, 46, 60)",
             "—",
@@ -875,8 +733,8 @@
       },
       {
         "type": "line",
-        "plain": "Redirigir y llévalos al siguiente.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\"> Redirigir y llévalos al siguiente.",
+        "plain": "Remata con Eviscerar o refresca Hacer picadillo antes de que caiga el objetivo.",
+        "rich": "Remata con <b>Eviscerar</b> o refresca <b>Hacer picadillo</b> antes de que caiga el objetivo.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1330,73 +1188,60 @@
     ]
   },
   {
-    "title": "11. Ruta de zonas (Horda)",
+    "title": "11. Ruta de zonas Orco (Horda · verificada Polestar)",
     "blocks": [
       {
         "type": "table",
         "headers": [
           "Niveles",
-          "Zonas de misiones (Horda)"
+          "Zonas de misiones (Orco / Horda)",
+          "Notas de Pícaro y mazmorras"
         ],
         "rows": [
           [
-            "1–10",
-            "Durotar (Valle de los Retos), Claros de Tirisfal si empiezas como No-muerto"
+            "1–12",
+            "Durotar (Valle de los Retos → Cerrotajo)",
+            "Sima Ígnea (13–18) con prequests de Orgrimmar."
           ],
           [
-            "10–20",
-            "Los Baldíos, Bosque de Argénteos"
+            "12–23",
+            "Los Baldíos (126 q) y Bosque de Argénteos",
+            "El Cruce como Piedra de Hogar. Cuevas de los Lamentos (19–24) y Venenos al 20."
           ],
           [
-            "20–30",
-            "Sierra Espolón, Vallefresno, Laderas de Trabalomas"
+            "23–31",
+            "Sierra Espolón, Vallefresno, Mil Agujas, Trabalomas",
+            "Brazanegra (25), Monasterio Escarlata (31–37) por armas lentas."
           ],
           [
-            "30–40",
-            "Las Mil Agujas, Desolace, Tierras Altas de Arathi, Vega de Tuercespina"
+            "31–40",
+            "Desolace, Tuercespina (37+), Marjal, Pantano",
+            "Usa <b>Ráfaga con espada + Furia sangrienta</b> cada 2 min en campamentos densos."
           ],
           [
-            "35–45",
-            "Riverglades (zona nueva de Forever) ⚠"
+            "40–44",
+            "<b>Clarofluvial (The Riverglades)</b> — Rog'mar",
+            "Barco desde Puerto Bonvapor en Tanaris. Bastión Krol'dok (40–45)."
           ],
           [
-            "40–50",
-            "Tanaris, Feralas, Tierras del Interior, Tierras Inhóspitas"
+            "45–52",
+            "Shen'dralas (sin vuelo dentro), Tanaris, Feralas, Un'Goro",
+            "<b>Zul'Farrak</b> (44–48) y <b>Prisión de Alcaz</b> (48–53). Misiones 48+ sueltan oro."
           ],
           [
-            "50–60",
-            "Cráter de Un&#x27;Goro, Frondavil, Las Estepas Ardientes, Cuna del Invierno, Tierras de la Peste del Oeste y del Este"
+            "52–60",
+            "Azshara, Frondavil, Tierras de la Peste, <b>Monte Hyjal (57–59)</b>, Silithus",
+            "117 misiones en Hyjal con piedra en Vista Eterna."
           ]
         ],
         "hasIconCol": false
       },
       {
         "type": "line",
-        "plain": "Comunidad (ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
-        "rich": "<span class=\"badge-src c\">Comunidad</span> ( ruta de Conquest Capped, probada hasta el 30 en la beta; del 30 al 60 sigue el flujo del Classic ). Mazmorras que valen la pena hasta el 30: Sima Ígnea (13–",
+        "plain": "Nota de limpieza: las zonas de inicio de Claros de Tirisfal están en la guía separada de No-Muerto Pícaro Combate (1–60).",
+        "rich": "<b>Nota de limpieza:</b> las zonas de inicio de Claros de Tirisfal están en la guía separada de <b>No-Muerto Pícaro Combate (1–60)</b>.",
         "bold": false,
-        "sz": 6.600000381469727
-      },
-      {
-        "type": "line",
-        "plain": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ (nombres en",
-        "rich": "18), las nuevas Ruins of Lordaeron, Cuevas de los Lamentos, Castillo de Colmillo Oscuro (~22), Cavernas de Brazanegra (23–25) y la nueva City of Dalaran ⚠ ( nombres en",
-        "bold": false,
-        "sz": 6.600000381469727
-      },
-      {
-        "type": "line",
-        "plain": "inglés de las mazmorras nuevas). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
-        "rich": "inglés de las mazmorras nuevas ). Haz cada mazmorra una vez por sus misiones y su arma: en Forever las misiones de mazmorra dan la mitad de la experiencia extra de",
-        "bold": false,
-        "sz": 6.600000381469727
-      },
-      {
-        "type": "line",
-        "plain": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
-        "rich": "antes. Cuando una zona se pone verde, cambia de zona: los enemigos de bajo nivel dan menos.",
-        "bold": false,
-        "sz": 6.600000381469727
+        "sz": 9.5
       }
     ]
   },
@@ -1678,11 +1523,6 @@
             "Apuñalar",
             "—",
             "Shank"
-          ],
-          [
-            "Redirigir",
-            "—",
-            "Redirect"
           ],
           [
             "Cortar y rebanar · Destello de acero",

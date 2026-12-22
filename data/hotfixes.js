@@ -1,8 +1,57 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-21',
+    date: '16–21 dic 2026',
+    shortLabel: '16–21 dic 2026 (Último)',
+    tag: 'Acampada, Herboristería x2, Guerrero & Monturas 40',
+    title: 'Hotfixes 16–18 dic: Herboristería +100 %, Loto negro extra, Acampada protegida, Monturas nv. 40 gratis y nerfs Barrow Deeps',
+    items: [
+      {
+        icon: 'assets/iconos/comida.jpg',
+        badge: 'HERBORISTERÍA +100 % · 17 DIC',
+        tone: 'green',
+        text: 'Economía y profesiones (17 dic): se duplica (+100 %) la media de hierbas recogidas por nodo; hierbas de nivel alto tienen 1–3 % de dar 1 Loto negro extra; los enemigos sueltan el doble de pociones de maná; 8 recetas de Cocina y Fórmula: encantar brazales: agilidad dejan de ligarse al recogerlas.',
+        guideId: 'orco-guerrero-armas',
+        guideLabel: 'Ver Guías 1–60'
+      },
+      {
+        icon: 'assets/iconos/aguante.jpg',
+        badge: 'ACAMPADA & SACO · 17–18 DIC',
+        tone: 'gold',
+        text: 'Acampada (17–18 dic): los beneficios de campamento ya NO se pierden al recibir un beneficio similar (18 dic). El Saco de dormir acogedor ya no se puede usar montado y muestra aura de descanso; Líder de la manada y Aura lechúcico lunar ya no se acumulan con la Silla de campamento.',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Mago AoE'
+      },
+      {
+        icon: 'assets/iconos/cofre.jpg',
+        badge: 'MONTURA NV. 40 GRATIS · 18 DIC',
+        tone: 'blue',
+        text: 'Paladín y Brujo (18 dic): si completaste tu misión de clase de nivel 40 sin recibir Equitación de Aprendiz, ya puedes aprenderla GRATIS con Lord Grayson Shadowbreaker (Ventormenta, Paladín Alianza), Danitha Morr (Bandarion Keep, Paladín Horda), Zevrost (Orgrimmar, Brujo Horda) o Ursula Deline (Ventormenta, Brujo Alianza).',
+        guideId: 'enano-paladin',
+        guideLabel: 'Ver Paladín Tanque'
+      },
+      {
+        icon: 'assets/iconos/mazmorra.jpg',
+        badge: 'GUERRERO, MAGO & BRUJO · 16–18 DIC',
+        tone: 'green',
+        text: 'Clases: en Guerrero se corrigió el bono crítico de Enfurecer en Furia (16 dic) y la reducción de miedos/aturdimientos de Voluntad férrea (18 dic). En Mago, Cólera Arcana y Contrahechizo escalan bien con Sutileza Arcana y ¡Eureka! (17 dic). En Brujo, Lluvia de Fuego ya no escala con celeridad (17 dic).',
+        guideId: 'orco-guerrero-armas',
+        guideLabel: 'Ver Guerrero Armas'
+      },
+      {
+        icon: 'assets/iconos/reloj.jpg',
+        badge: 'BANDAS & MAZMORRAS · 16–18 DIC',
+        tone: 'red',
+        text: 'Barrow Deeps e Hyjal (16–18 dic): rebajas del 10–30 % en vida y daño de enemigos y jefes (+60 s de enrage en Well of Sorrow), cofre Cache of the Wardens desbloqueado tras Sonya Darkhallow, y botín de misión grupal para todos en Bastión Faucenegra (El Relicario de Tyr) y Maraudon (Fragmentos de las Sombras).',
+        guideId: 'enano-sacerdote-disciplina',
+        guideLabel: 'Ver Sacerdote Disc.'
+      }
+    ]
+  },
+  {
     id: '2026-12-14',
     date: '12–15 dic 2026',
-    shortLabel: '12–15 dic 2026 (Último)',
+    shortLabel: '12–15 dic 2026',
     tag: 'Botín de Bandas, Guerrero, Healers & JcJ',
     title: 'Rework de botín de Bandas (14 dic) y ajustes a Guerrero, Sacerdote, Paladín y Chamán (15 dic)',
     videoTitle: '4 Clases EXPLOTAN en WoW Forever y NO vendas tu equipo de banda (15 Dic)',
