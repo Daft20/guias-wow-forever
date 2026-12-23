@@ -199,8 +199,10 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .calc-hero p { font-size: 13.5px; }
 .calc-toolbar { padding: 11px; gap: 10px; }
 .calc-actions { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.calc-level { grid-column: 1 / -1; justify-content: space-between; }
-.calc-level input { flex: 1; min-width: 110px; }
+.calc-level { grid-column: 1 / -1; width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 8px 10px; }
+.calc-lvl-step { width: 38px; height: 38px; font-size: 18px; }
+.calc-level-num { width: 64px; height: 38px; font-size: 16px; }
+.calc-level-slider { flex: 1 1 100%; width: 100%; min-width: 0; height: 28px; }
 .calc-btn { width: 100%; justify-content: center; text-align: center; }
 .calc-hint { display: none; }
 .calc-trees { grid-template-columns: 1fr; }

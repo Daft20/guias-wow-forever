@@ -1,16 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223q';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223q';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223q';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223q';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223q';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223q';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223q';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223q';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261223q';
-import { renderTalentCalculator } from './talent-calc.js?v=20261223q';
-import { enrichSpells } from './data/spell-icons.js?v=20261223q';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223q';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223q';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223r';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223r';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223r';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223r';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223r';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223r';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223r';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223r';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261223r';
+import { renderTalentCalculator } from './talent-calc.js?v=20261223r';
+import { enrichSpells } from './data/spell-icons.js?v=20261223r';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223r';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223r';
 import {
   CONSUMABLE_SPECS,
   CLASS_BUFF_OPTIONS,
@@ -21,9 +21,9 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261223q';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223q';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223q';
+} from './data/consumables.js?v=20261223r';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223r';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223r';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -1501,6 +1501,24 @@ function openDungeonsView(fromPop = false) {
 
 function renderDungeons() {
   const isEn = state.lang === 'en';
+  if (el.dungeonFilters) {
+    const recCnt = DUNGEONS.filter(d => d.isRecommended).length;
+    const directCnt = DUNGEONS.filter(d => d.prequestTier === 'directa').length;
+    const hordeCnt = DUNGEONS.filter(d => d.faction === 'Horda').length;
+    const allianceCnt = DUNGEONS.filter(d => d.faction === 'Alianza').length;
+    const newCnt = DUNGEONS.filter(d => d.isNew).length;
+    const labels = {
+      all: isEn ? `All (${DUNGEONS.length})` : `Todas (${DUNGEONS.length})`,
+      rec: isEn ? `★ Recommended · Few prequests (${recCnt})` : `★ Recomendadas · Menos prequests (${recCnt})`,
+      directa: isEn ? `● No key / Direct entry (${directCnt})` : `● Sin llave / Entrada directa (${directCnt})`,
+      Horda: isEn ? `Horde (${hordeCnt})` : `Horda (${hordeCnt})`,
+      Alianza: isEn ? `Alliance (${allianceCnt})` : `Alianza (${allianceCnt})`,
+      new: isEn ? `★ New in Forever (${newCnt})` : `★ Nuevas en Forever (${newCnt})`
+    };
+    el.dungeonFilters.querySelectorAll('[data-df]').forEach(btn => {
+      if (labels[btn.dataset.df]) btn.textContent = labels[btn.dataset.df];
+    });
+  }
   const list = DUNGEONS.filter(d => {
     if (state.dungeonFilter === 'new') return d.isNew;
     if (state.dungeonFilter === 'rec') return d.isRecommended;
@@ -2509,13 +2527,48 @@ function renderConsumesView() {
 
   const range = el.consumesBody.querySelector('#consLevelRange');
   const num = el.consumesBody.querySelector('#consLevelNum');
-  const applyLevel = val => {
-    state.consumes.level = Math.max(1, Math.min(60, Number(val) || 1));
+  const badgeStrong = el.consumesBody.querySelector('.cons-level-badge-big strong');
+  let numDebounce = null;
+  const applyLevel = (val, keepNumFocus = false) => {
+    state.consumes.level = Math.max(1, Math.min(60, Math.round(Number(val) || 1)));
     renderConsumesView();
+    if (keepNumFocus) {
+      const nextNum = el.consumesBody.querySelector('#consLevelNum');
+      if (nextNum) {
+        nextNum.focus();
+        const len = nextNum.value.length;
+        try { nextNum.setSelectionRange(len, len); } catch {}
+      }
+    }
   };
   range?.addEventListener('change', () => applyLevel(range.value));
-  num?.addEventListener('change', () => applyLevel(num.value));
-  range?.addEventListener('input', () => { if (num) num.value = range.value; });
+  range?.addEventListener('input', () => {
+    if (num) num.value = range.value;
+    if (badgeStrong) badgeStrong.textContent = range.value;
+  });
+  num?.addEventListener('focus', () => num.select());
+  num?.addEventListener('input', () => {
+    clearTimeout(numDebounce);
+    const raw = num.value.trim();
+    if (!/^\d+$/.test(raw)) return;
+    const n = Number(raw);
+    if (n >= 1 && n <= 60) {
+      if (range) range.value = String(n);
+      if (badgeStrong) badgeStrong.textContent = String(n);
+      numDebounce = setTimeout(() => applyLevel(n, document.activeElement === num), 400);
+    }
+  });
+  num?.addEventListener('keydown', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      clearTimeout(numDebounce);
+      applyLevel(num.value, false);
+    }
+  });
+  num?.addEventListener('change', () => {
+    clearTimeout(numDebounce);
+    applyLevel(num.value, false);
+  });
 
   el.consumesBody.querySelectorAll('[data-ah-mkt]').forEach(b => b.addEventListener('click', () => {
     state.consumes.ahMarket = b.dataset.ahMkt;
@@ -3304,7 +3357,7 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">${isEn ? 'Loading full master guide...' : 'Cargando guía maestra completa...'}</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223q`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223r`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
