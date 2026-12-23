@@ -8,12 +8,14 @@ html, body { overflow-x: clip; }
 body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-size: 15px; }
 .wrap { padding: 12px 12px 28px; }
 
-/* ---------- Barra superior compacta: solo marca ---------- */
+/* ---------- Barra superior compacta: marca + botón modo oscuro/claro ---------- */
 .glass-nav-inner { padding: 8px 12px; min-height: var(--top-h); flex-wrap: nowrap; }
 .nav-actions { display: none; }
+.nav-right { flex-wrap: nowrap; flex-shrink: 0; }
+.theme-toggle-btn { padding: 7px 10px; min-width: 36px; font-size: 14px; }
 .brand-emblem { width: 30px; height: 30px; }
 .brand-name { font-size: 14px; }
-.brand-tag { font-size: 10.5px; max-width: 62vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-tag { font-size: 10.5px; max-width: 58vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- Barra de navegación inferior (estilo app) ---------- */
 .mobile-nav {
@@ -21,7 +23,7 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
   height: calc(var(--mnav-h) + env(safe-area-inset-bottom));
   padding: 6px 6px env(safe-area-inset-bottom);
   display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px;
-  background: rgba(8, 11, 20, 0.94);
+  background: var(--nav-bg);
   backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   border-top: 1px solid var(--line-bright);
 }
@@ -54,6 +56,7 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 /* Filtros: buscador + filas deslizables */
 .filter-dock { display: grid; gap: 9px; padding: 10px; margin-bottom: 20px; border-radius: 14px; }
 .search-wrap, .search { width: 100%; }
+.clear-filters-btn { justify-content: center; width: 100%; }
 .search { font-size: 16px; padding: 11px 14px 11px 34px; }
 .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
 .chips::-webkit-scrollbar { display: none; }
@@ -108,6 +111,7 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .detail-top > .btn-glass { flex: 1 1 100%; }
 .detail-top-right { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .detail-top-right .btn-glass, .detail-top-right .btn-gold-sm { width: 100%; justify-content: center; padding: 10px 8px; font-size: 12px; }
+.detail-top-right #detailConsumesBtn { grid-column: 1 / -1; }
 .guide-hero { padding: 18px 15px; border-radius: 15px; margin-bottom: 12px; }
 .guide-hero h2 { font-size: clamp(21px, 6vw, 26px); line-height: 1.18; }
 .guide-hero p { font-size: 13.5px; }
@@ -116,7 +120,7 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 
 /* Índice de secciones: tira deslizable fija bajo la barra superior */
 .guide-sidebar { position: sticky; top: var(--top-h); z-index: 30; max-height: none; overflow: visible; margin: 0 -12px; }
-.sidebar-box { border-radius: 0; border-left: 0; border-right: 0; padding: 8px 10px; background: rgba(8, 11, 20, 0.95); }
+.sidebar-box { border-radius: 0; border-left: 0; border-right: 0; padding: 8px 10px; background: var(--nav-bg); }
 .sidebar-label { display: none; }
 .sidebar-toc { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .sidebar-toc::-webkit-scrollbar { display: none; }
@@ -153,7 +157,31 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .calc-hint { display: none; }
 .calc-trees { grid-template-columns: 1fr; }
 .tal-grid { --tal-sz: 46px; padding: 12px 8px; gap: 9px 4px; }
-.calc-info { position: sticky; bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom) + 8px); z-index: 20; background: rgba(8, 11, 20, 0.96); }
+.calc-info { position: sticky; bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom) + 8px); z-index: 20; background: var(--modal-bg); }
+
+/* ---------- Caja de herramientas, clases, Shorts y Consumibles móvil ---------- */
+.toolbox-grid { grid-template-columns: 1fr; gap: 9px; }
+.tool-card { padding: 12px 13px; }
+.class-picker-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+.class-pick-card { padding: 9px 4px; }
+.class-pick-card.skyborne {
+  grid-column: 1 / -1; flex-direction: row; justify-content: center; gap: 12px;
+  padding: 11px 14px; text-align: left;
+}
+.skyborne-racials-grid, .guide-quick-deck, .v-kv-grid, .skyborne-head { grid-template-columns: 1fr; }
+.skyborne-spotlight { padding: 14px; }
+.shorts-nav-btns { display: none; }
+.short-card { flex: 0 0 176px; }
+.cons-controls { padding: 13px; }
+.cons-level-hero { grid-template-columns: 1fr; gap: 10px; }
+.cons-two-col { grid-template-columns: 1fr; }
+.cons-spec-grid { grid-template-columns: 1fr 1fr; }
+.cons-sets-grid, .cons-camp-grid, .cons-mini-grid, .addons-grid { grid-template-columns: 1fr; }
+.cons-set-card { padding: 14px; }
+.cons-set-card.featured { transform: none; }
+.ah-controls-line { flex-direction: column; align-items: stretch; }
+.ah-upload-btn { justify-content: center; }
+.lang-toggle-btn { padding: 7px 9px; min-width: 38px; font-size: 11px; }
 
 /* ---------- Modales como hoja inferior ---------- */
 .lightbox { padding: 0; align-items: end; }

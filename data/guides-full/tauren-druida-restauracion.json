@@ -1,0 +1,879 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Druida Restauración — Sanador (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Druida Restauración — Sanador (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Tauren Druida Restauración (Sanador) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). El sanador más jugado de diciembre en WoW Forever (11/0/40): Floración, Arreglo rápido, Crecimiento salvaje y regeneración sin parar con Refracción.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Tauren Druida Restauración (Sanador) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). El sanador más jugado de diciembre en WoW Forever (11/0/40): Floración, Arreglo rápido, Crecimiento salvaje y regeneración sin parar con Refracción.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Tauren Druida"
+        ],
+        "rows": [
+          [
+            "<b>Campamentos, Herboristería y elixires (11–18 dic):</b> los buffs de campamento ya no se borran con Marca de lo Salvaje, las hierbas rinden x2 y los elixires de Espíritu/Intelecto duran 1 hora.",
+            "<span class=\"badge-src b\">Blizzard 11–18 dic</span>",
+            "Más Espíritu significa más sanación directa de Floración al expirar tus HoTs."
+          ],
+          [
+            "<b>Base de diciembre (1 dic):</b> Aguante sube a 15 HP/pto y el daño en mazmorras 50+ sube un 10 %.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Crecimiento salvaje y Rejuvenecimiento preventivo brillan más que nunca en bandas."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Druida en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Restauración (Sanador) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "rich": "Así rinde Restauración (Sanador) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Restauración (Sanador)</b>",
+            "B (en solitario) / S (en grupo)",
+            "S+",
+            "S+",
+            "El rey actual de la sanación en grupo gracias a Crecimiento salvaje y Floración (Mobalytics <Progress> Devil 22 dic)."
+          ],
+          [
+            "<b>Feral (Oso / Gato)</b>",
+            "S+",
+            "S",
+            "S",
+            "Puedes subir en Feral hasta el 40–50 y pasar a Restauración sin coste elevado, o subir directo curando mazmorras."
+          ],
+          [
+            "<b>Equilibrio (DPS)</b>",
+            "A",
+            "A",
+            "A",
+            "Buen daño con Eclipse y aura de +3 % crítico con hechizos."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Tauren · Mulgore)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Mulgore y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "rich": "Tu punto de partida es <b>Mulgore</b> y tu capital principal es <b>Cima del Trueno</b>. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Cólera, Fuegolunar (4), Rejuvenecimiento (4), Espinas (6), Enredaderas (8)",
+            "En niveles bajos mata con Cólera + Fuegolunar y cúrate con Rejuvenecimiento."
+          ],
+          [
+            "<b>10–19</b>",
+            "Corazón de lo Salvaje 5/5 + Naturalista 5/5",
+            "Naturalista te da +10 % daño en solitario y reduce 0.5 s el casteo de Toque de sanación y Crecimiento salvaje."
+          ],
+          [
+            "<b>20–29</b>",
+            "Floración (20), Regalo de la Naturaleza (25), Arreglo rápido (26), Rejuvenecimiento mejorado (29)",
+            "Al 20 tus HoTs rematan con un estallido curativo igual al 100 % de tu Espíritu. Al 26 tienes cura instantánea masiva."
+          ],
+          [
+            "<b>30–41</b>",
+            "Rapidez de la Naturaleza (30), Espíritu vivo (33), Refracción (36), Recrecimiento mejorado (41)",
+            "Nunca te quedas sin maná lanzando hechizos y Recrecimiento salta crítico más de la mitad de las veces."
+          ],
+          [
+            "<b>42–53</b>",
+            "Crecimiento salvaje (42), Génesis (47), Majestuosidad (49), Brillo lunar (52), Esplendor (53)",
+            "Tu herramienta más rota de Forever: cura a todo el grupo al instante durante 7 s y Esplendor alarga tus HoTs."
+          ],
+          [
+            "<b>54–60</b>",
+            "Enfoque de la naturaleza (58) + Espíritu sosegado (60)",
+            "Cierre exacto 11/0/40 de Mobalytics (<Progress> Devil, 22 dic 2026) listo para Barrow Deeps y Cima Hyjal."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Tauren) y sinergia con Restauración (Sanador)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Tauren (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Tauren (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Restauración (Sanador)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Pisotón de guerra</b>",
+            "Activa (2 min CD): aturde hasta 5 enemigos en 8 m durante 2 s, ideal como corte o respiro para curar.",
+            "Aturde hasta 5 enemigos en 8 m durante 2 s. Úsalo como corte de hechizos o respiro defensivo."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/aguante.jpg\" alt=\"\" loading=\"lazy\"> <b>Aguante</b>",
+            "+5 % de salud total (escala enorme con el cambio a 15 HP por punto de Aguante del 1 dic).",
+            "+5 % salud total, todavía más valioso tras el cambio del 1 dic a 15 HP por punto de Aguante."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_15.png\" alt=\"\" loading=\"lazy\"> <b>Cultivo</b>",
+            "Te permite duplicar una hierba cercana aunque no tengas Herboristería, multiplicando ingresos.",
+            "Duplica una hierba cercana aunque no tengas Herboristería, sumado al x2 del 17 dic."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Correr planicies</b>",
+            "Aumenta un +2 % la velocidad cada 5 s corriendo hasta +60 %, ahorrando horas antes de la montura del 40.",
+            "Sube tu velocidad de carrera hasta +60 % antes de comprar la montura del 40."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Druida:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Druida</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Tauren (tu raza)</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Cielonato Formavientos</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Druida Restauración (Sanador)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Floración añade una sanación final automática igual al 100 % de tu Espíritu cuando termina Rejuvenecimiento o Recrecimiento (50 % si lo disipan).",
+        "rich": "• <b>Floración</b> añade una sanación final automática igual al 100 % de tu Espíritu cuando termina Rejuvenecimiento o Recrecimiento (50 % si lo disipan).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Crecimiento salvaje (talento final de Restauración) cura al grupo entero en 43.5 m durante 7 s con ticks decrecientes.",
+        "rich": "• <b>Crecimiento salvaje</b> (talento final de Restauración) cura al grupo entero en 43.5 m durante 7 s con ticks decrecientes.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Arreglo rápido consume un HoT activo para curar al instante toda su duración restante.",
+        "rich": "• <b>Arreglo rápido</b> consume un HoT activo para curar al instante toda su duración restante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Esplendor de la naturaleza en Equilibrio alarga Rejuvenecimiento (+3 s) y Recrecimiento (+6 s), multiplicando tu eficiencia.",
+        "rich": "• <b>Esplendor de la naturaleza</b> en Equilibrio alarga Rejuvenecimiento (+3 s) y Recrecimiento (+6 s), multiplicando tu eficiencia.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Subida 1–39 (en solitario o mazmorras)",
+        "rich": "<b>Subida 1–39 (en solitario o mazmorras)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "En solitario usa Cólera + Fuegolunar + Espinas (Naturalista suma +10 % daño). En mazmorras mantén Rejuvenecimiento sobre el tanque y cura picos con Recrecimiento.",
+        "rich": "En solitario usa Cólera + Fuegolunar + Espinas (Naturalista suma +10 % daño). En mazmorras mantén Rejuvenecimiento sobre el tanque y cura picos con Recrecimiento.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad de sanación al tanque (Nv. 42–60)",
+        "rich": "<b>Prioridad de sanación al tanque (Nv. 42–60)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Mantén Rejuvenecimiento siempre activo (activa Floración al acabar). Si recibe daño fuerte: Recrecimiento → Arreglo rápido (si baja de 40 %) → Toque de sanación R4–R6 para ahorrar maná.",
+        "rich": "Mantén Rejuvenecimiento siempre activo (activa Floración al acabar). Si recibe daño fuerte: Recrecimiento → Arreglo rápido (si baja de 40 %) → Toque de sanación R4–R6 para ahorrar maná.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Daño a grupo / banda (AoE)",
+        "rich": "<b>Daño a grupo / banda (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Tira Crecimiento salvaje al grupo más tocado en cada enfriamiento, reparte Rejuvenecimiento en 2–3 objetivos y guarda Rapidez de la Naturaleza + Toque de sanación máximo o Tranquilidad para emergencias.",
+        "rich": "Tira Crecimiento salvaje al grupo más tocado en cada enfriamiento, reparte Rejuvenecimiento en 2–3 objetivos y guarda Rapidez de la Naturaleza + Toque de sanación máximo o Tranquilidad para emergencias.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Druida) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Druida)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofagility.png\" alt=\"\" loading=\"lazy\"> <b>Corazón de lo Salvaje</b> (5/5)",
+            "Aumenta un 10% tu intelecto. Además, mientras estás en forma de oso o de oso temible, tu aguante aumenta un 20%, y mientras estás en forma felina, tu fuerza aumenta un 10%."
+          ],
+          [
+            "<b>15–19</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingtouch.png\" alt=\"\" loading=\"lazy\"> <b>Naturalista</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tu hechizo Toque de sanación y Crecimiento salvaje y aumenta un 10% todo el daño que infliges."
+          ],
+          [
+            "<b>20</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_felblossom.png\" alt=\"\" loading=\"lazy\"> <b>Floración</b> (1/1)",
+            "Cuando finaliza la duración de tus hechizos Rejuvenecimiento o Recrecimiento, el objetivo recupera un 100% de salud equivalente de tu Espíritu. Si cualquiera de los dos hechizos se disipa, el objetivo recupera en su lugar un 50% de tu Espíritu."
+          ],
+          [
+            "<b>21–25</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_protectionformnature.png\" alt=\"\" loading=\"lazy\"> <b>Regalo de la Naturaleza</b> (5/5)",
+            "Aumenta un 10% el efecto de todos tus hechizos de sanación."
+          ],
+          [
+            "<b>26</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_relics_idolofrejuvenation.png\" alt=\"\" loading=\"lazy\"> <b>Arreglo rápido</b> (1/1)",
+            "Sana al instante a un objetivo con uno de tus efectos de Rejuvenecimiento o de Recrecimiento activos una cantidad equivalente a la duración total del efecto periódico."
+          ],
+          [
+            "<b>27–29</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_rejuvenation.png\" alt=\"\" loading=\"lazy\"> <b>Rejuvenecimiento mejorado</b> (3/3)",
+            "Aumenta en un 15% el efecto de tu hechizo de Rejuvenecimiento."
+          ],
+          [
+            "<b>30</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\"> <b>Rapidez de la Naturaleza</b> (1/1)",
+            "Tu próximo hechizo de Naturaleza se convertirá en un hechizo de lanzamiento instantáneo."
+          ],
+          [
+            "<b>31–33</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_giftofthewaterspirit.png\" alt=\"\" loading=\"lazy\"> <b>Espíritu vivo</b> (3/3)",
+            "Aumenta un 15% tu espíritu."
+          ],
+          [
+            "<b>34–36</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Refracción</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>37–41</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_resistnature.png\" alt=\"\" loading=\"lazy\"> <b>Recrecimiento mejorado</b> (5/5)",
+            "Aumenta en un 50% la probabilidad de efecto crítico de tus hechizos de Recrecimiento."
+          ],
+          [
+            "<b>42</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_flourish.png\" alt=\"\" loading=\"lazy\"> <b>Crecimiento salvaje</b> (1/1)",
+            "Sana 336 p. al objetivo y a su grupo durante 7 s. Los miembros del grupo deben estar en un radio de 43.5 m del objetivo. La cantidad sanada se aplica con rapidez al principio y va disminuyendo a medida que surte efecto Crecimiento salvaje."
+          ],
+          [
+            "<b>43–47</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_arcane03.png\" alt=\"\" loading=\"lazy\"> <b>Génesis</b> (5/5)",
+            "Aumenta un 10% el daño y la sanación periódicos de tus hechizos y facultades."
+          ],
+          [
+            "<b>48–49</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_staff_01.png\" alt=\"\" loading=\"lazy\"> <b>Majestuosidad de la naturaleza</b> (2/2)",
+            "Aumenta la probabilidad de conseguir un golpe crítico con hechizos y ataques cuerpo a cuerpo en un 4%."
+          ],
+          [
+            "<b>50–52</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sentinal.png\" alt=\"\" loading=\"lazy\"> <b>Brillo lunar</b> (3/3)",
+            "Reduce un 25% el coste de maná de tus hechizos de daño."
+          ],
+          [
+            "<b>53</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_natureresistancetotem.png\" alt=\"\" loading=\"lazy\"> <b>Esplendor de la naturaleza</b> (1/1)",
+            "Aumenta la duración de tu Fuego lunar y Rejuvenecimiento 3 s, tu Recrecimiento 6 s, y tu Enjambre de insectos 2 s."
+          ],
+          [
+            "<b>54–58</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingwavegreater.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque de la naturaleza</b> (5/5)",
+            "Da a tus hechizos Arcanos y de Naturaleza un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño."
+          ],
+          [
+            "<b>59–60</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_elunesgrace.png\" alt=\"\" loading=\"lazy\"> <b>Espíritu sosegado</b> (2/5)",
+            "Reduce el coste de maná de tus hechizos Toque curativo y Tranquilidad en un 10%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad de estadísticas: Poder de sanación → Espíritu (multiplica Floración y Refracción) → Intelecto → Aguante.",
+        "rich": "• Prioridad de estadísticas: Poder de sanación → Espíritu (multiplica Floración y Refracción) → Intelecto → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• En Forever un buen Espíritu vale oro porque se transforma en sanación directa gratis cada vez que acaba Rejuvenecimiento o Recrecimiento.",
+        "rich": "• En Forever un buen Espíritu vale oro porque se transforma en sanación directa gratis cada vez que acaba Rejuvenecimiento o Recrecimiento.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Equipo clave: telas y cueros «del Búho» o «del Invocador» al subir, piezas de Pre-BiS de Stratholme, La Masacre y Profundidades de Roca Negra al 60.",
+        "rich": "• Equipo clave: telas y cueros «del Búho» o «del Invocador» al subir, piezas de Pre-BiS de Stratholme, La Masacre y Profundidades de Roca Negra al 60.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Rejuvenecimiento, Recrecimiento, Toque de sanación (rangos medios para ahorro y máximo para picos), Marca de lo Salvaje, Estimular, Quitar maldición y Curar veneno."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Espinas (si solo curas), Enredaderas y Fuego feérico."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Habilidades de Forma de oso o Forma felina de rango alto si ya decidiste subir curando mazmorras."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Kodo en Mulgore (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Tauren: Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "rich": "• <b>Profesiones recomendadas para Tauren:</b> Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Aceite de maná brillante, pociones de maná (ahora sueltan el doble desde el 17 dic), elixir de Espíritu de 1 h y comida de Espíritu/Aguante..",
+        "rich": "• <b>Consumibles y campamento:</b> Aceite de maná brillante, pociones de maná (ahora sueltan el doble desde el 17 dic), elixir de Espíritu de 1 h y comida de Espíritu/Aguante..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Tauren (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Mulgore hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Mulgore</b> hacia <b>Cima del Trueno</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Mulgore</b>",
+            "Campamento Narache → Poblado Pezuña de Sangre → Cima del Trueno. Aprovecha Correr planicies en los tramos largos."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "El Cruce, Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22) te equipan sin salir de Kalimdor."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Misiones encadenadas y Castillo de Colmillo Oscuro (22–26) / Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas / Arathi</b>",
+            "Salinas de Mil Agujas y alas de Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Desolace / Feralas</b>",
+            "Recoge cada hierba extra con Cultivo para financiar tu equitación sin esfuerzo."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "rich": "<b>Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Pisotón de guerra",
+        "rich": "#showtooltip Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Pisotón de guerra",
+        "rich": "/cast Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Crecimiento salvaje con cursor (@mouseover)",
+        "rich": "<b>Macro 2 — Crecimiento salvaje con cursor (@mouseover)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Crecimiento salvaje",
+        "rich": "#showtooltip Crecimiento salvaje",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Crecimiento salvaje",
+        "rich": "/cast [@mouseover,help,nodead][@player] Crecimiento salvaje",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Rejuvenecimiento con cursor",
+        "rich": "<b>Macro 3 — Rejuvenecimiento con cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Rejuvenecimiento",
+        "rich": "#showtooltip Rejuvenecimiento",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Rejuvenecimiento",
+        "rich": "/cast [@mouseover,help,nodead][@player] Rejuvenecimiento",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Emergencia (Rapidez de la Naturaleza + Toque curativo)",
+        "rich": "<b>Macro 4 — Emergencia (Rapidez de la Naturaleza + Toque curativo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Rapidez de la Naturaleza",
+        "rich": "#showtooltip Rapidez de la Naturaleza",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Rapidez de la Naturaleza",
+        "rich": "/cast Rapidez de la Naturaleza",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Toque de sanación",
+        "rich": "/cast [@mouseover,help,nodead][@player] Toque de sanación",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Arreglo rápido con cursor",
+        "rich": "<b>Macro 5 — Arreglo rápido con cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Arreglo rápido",
+        "rich": "#showtooltip Arreglo rápido",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Arreglo rápido",
+        "rich": "/cast [@mouseover,help,nodead][@player] Arreglo rápido",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Estimular propio o aliado bajo el cursor",
+        "rich": "<b>Macro 6 — Estimular propio o aliado bajo el cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Estimular",
+        "rich": "#showtooltip Estimular",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Estimular",
+        "rich": "/cast [@mouseover,help,nodead][@player] Estimular",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Correr planicies (carrera prolongada sin montura)",
+        "rich": "<b>Macro 7 — Correr planicies (carrera prolongada sin montura)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Correr planicies",
+        "rich": "#showtooltip Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Correr planicies",
+        "rich": "/cast Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Grid2 o VuhDo (imprescindible para ver tus HoTs), Clique (o macros @mouseover), Decursive y ThreatClassic2..",
+        "rich": "• <b>Addons recomendados:</b> Grid2 o VuhDo (imprescindible para ver tus HoTs), Clique (o macros @mouseover), Decursive y ThreatClassic2..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Crecimiento salvaje</b>",
+            "Wild Growth"
+          ],
+          [
+            "<b>Arreglo rápido</b>",
+            "Swiftmend"
+          ],
+          [
+            "<b>Floración</b>",
+            "Bloom"
+          ],
+          [
+            "<b>Rapidez de la Naturaleza</b>",
+            "Nature's Swiftness"
+          ],
+          [
+            "<b>Recrecimiento</b>",
+            "Regrowth"
+          ],
+          [
+            "<b>Rejuvenecimiento</b>",
+            "Rejuvenation"
+          ],
+          [
+            "<b>Estimular</b>",
+            "Innervate"
+          ],
+          [
+            "<b>Pisotón de guerra</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ],
+          [
+            "<b>Aguante</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Restoration Druid (<Progress> Devil, 22 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Restoration Druid (<Progress> Devil, 22 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

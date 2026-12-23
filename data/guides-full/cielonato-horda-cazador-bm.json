@@ -1,0 +1,873 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Formavientos Cazador Dominio de Bestias (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Formavientos Cazador Dominio de Bestias (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Cielonato Formavientos Cazador Dominio de Bestias (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). La clase más cómoda y rápida para subir en solitario (31/20/0): mascota tanque con +15 % vida, Invocar halcón y Cólera de las bestias.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Cielonato Formavientos Cazador Dominio de Bestias (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). La clase más cómoda y rápida para subir en solitario (31/20/0): mascota tanque con +15 % vida, Invocar halcón y Cólera de las bestias.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Cielonato Formavientos Cazador"
+        ],
+        "rows": [
+          [
+            "<b>Ajustes de diciembre (4–18 dic):</b> recortes JcJ a Disparo Arcano (−30 %), Salva (30 s CD) y Halcones (−25 %), más corrección a Trampa explosiva y de escarcha (10 dic).",
+            "<span class=\"badge-src b\">Blizzard 4–10 dic</span>",
+            "En mundo abierto sigues volando gracias a tu mascota con 115 % de vida."
+          ],
+          [
+            "<b>Base de diciembre (1–18 dic):</b> elixires duran 1 h, comida/vendas +25 % y buffs de campamento sin pisarse.",
+            "<span class=\"badge-src b\">Blizzard 1–18 dic</span>",
+            "Vigila Aliviar mascota en pulls dobles por el +20 % daño enemigo."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Cazador en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Dominio de Bestias frente al resto de ramas de Cazador en la versión 1.60.1:",
+        "rich": "Así rinde Dominio de Bestias frente al resto de ramas de Cazador en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Dominio de Bestias</b>",
+            "S+",
+            "S",
+            "A+",
+            "La subida más fácil y segura de WoW Forever del 1 al 60."
+          ],
+          [
+            "<b>Puntería (DPS)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Mayor daño personal y aura de grupo en nivel 60 con Disparo de francotirador."
+          ],
+          [
+            "<b>Supervivencia</b>",
+            "A",
+            "A",
+            "A",
+            "Brilla en control JcJ y combate híbrido."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Cielonato Formavientos · Isla de Zephras)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Isla de Zephras y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos, dagas).",
+        "rich": "Tu punto de partida es <b>Isla de Zephras</b> y tu capital principal es <b>Cima del Trueno</b>. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos, dagas).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Sube rápido hasta el 10 con auto-disparo y Picadura de serpiente",
+            "No pierdas tiempo buscando mascota antes del nivel 10."
+          ],
+          [
+            "<b>10–19</b>",
+            "Cadena de Domar la bestia (10) → doma Jabalí, Felino o Ave rapaz",
+            "Entrena Aspectos letales 5/5 y Fuego enfocado 2/2."
+          ],
+          [
+            "<b>20–29</b>",
+            "Aspecto del guepardo (20), <b>Invocar halcón</b> (28)",
+            "Mantén hasta 2 halcones en peleas largas."
+          ],
+          [
+            "<b>30–40</b>",
+            "Fingir muerte (30), Intimidación (33), <b>Cólera de las bestias</b> (40)",
+            "Tu mascota se vuelve imparable con +50 % daño durante 18 s."
+          ],
+          [
+            "<b>41–60</b>",
+            "Puntería 20 pts: Ataques letales 5/5, Afinar la puntería 5/5, Disparos mortales 5/5",
+            "Cierre 31/20/0 con Intelecto convertido en Poder de Ataque."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Cielonato Formavientos) y sinergia con Dominio de Bestias",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Cielonato Formavientos (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Cielonato Formavientos (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Dominio de Bestias"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> <b>Bendición del viento</b>",
+            "+2 % de celeridad permanente en ataques cuerpo a cuerpo, a distancia y lanzamiento de hechizos.",
+            "+2 % celeridad permanente en ataques y hechizos para lanzar más rápido en cualquier contenido."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/vision.jpg\" alt=\"\" loading=\"lazy\"> <b>Visión cielonata</b>",
+            "Activa (30 s, 2 min CD): +15 % de velocidad a pie y en montura (se duplica cuando estás Cargado).",
+            "+15 % velocidad a pie y montura durante 30 s (doble si estás Cargado), recortando viajes por toda Azeroth."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/caminar.jpg\" alt=\"\" loading=\"lazy\"> <b>Caminar sobre el aire</b>",
+            "Activa (10 s, 90 s CD): planeo controlado sin daño de caída para bajar montañas y escapar de peligro.",
+            "Planeo controlado de 10 s (90 s CD) sin daño de caída para bajar montañas y acortar misiones."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/perspicacia.jpg\" alt=\"\" loading=\"lazy\"> <b>Perspicacia elemental</b>",
+            "+5 % de daño infligido contra Elementales en rutas de farmeo y jefes elementales.",
+            "+5 % daño contra Elementales en rutas de farmeo (Arathi, Tierras Inhóspitas) y jefes elementales."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Cazador:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Cazador</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>Tauren</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Trol</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ],
+          [
+            "<b>Cielonato Formavientos (tu raza)</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Cazador Dominio de Bestias",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Invocar halcón (28) aporta daño continuo brutal y escala con Ferocidad y Furia desatada.",
+        "rich": "• <b>Invocar halcón</b> (28) aporta daño continuo brutal y escala con Ferocidad y Furia desatada.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Flechas y balas ya no se ligan al recogerlas: compra las más veloces en subasta.",
+        "rich": "• <b>Flechas y balas ya no se ligan al recogerlas</b>: compra las más veloces en subasta.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mascotas al 115 % de salud con crítico cuerpo a cuerpo corregido.",
+        "rich": "• <b>Mascotas al 115 % de salud</b> con crítico cuerpo a cuerpo corregido.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Pull estándar (un objetivo)",
+        "rich": "<b>Pull estándar (un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Abre con la macro de mascota + Disparo automático → Picadura de serpiente tras el primer tiro → Invocar halcón en enemigos duros (o Tiro Arcano en enemigos cortos) → muévete siempre justo después de disparar.",
+        "rich": "Abre con la macro de mascota + <b>Disparo automático</b> → <b>Picadura de serpiente</b> tras el primer tiro → <b>Invocar halcón</b> en enemigos duros (o <b>Tiro Arcano</b> en enemigos cortos) → muévete siempre justo después de disparar.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ráfaga y emergencias",
+        "rich": "<b>Ráfaga y emergencias</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Junta Cólera de las bestias + Fuego rápido + racial activa. Usa Aliviar mascota antes de que baje de la mitad de vida y Fingir muerte si te llevas el agro.",
+        "rich": "Junta <b>Cólera de las bestias</b> + <b>Fuego rápido</b> + racial activa. Usa <b>Aliviar mascota</b> antes de que baje de la mitad de vida y <b>Fingir muerte</b> si te llevas el agro.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Cazador) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Cazador)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\"> <b>Aspectos letales</b> (5/5)",
+            "Mientras Aspecto del halcón está activo, Disparo automático tiene un 10% de probabilidad de aumentar la velocidad de ataque a distancia un 30% durante 12 s. Mientras Aspecto de la bestia está activo, todos los ataques automáticos cuerpo a cuerpo tienen un 10% de probabilidad de aumentar la velocidad de ataque cuerpo a cuerpo un 30% durante 12 s."
+          ],
+          [
+            "<b>15–16</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_weapon_crossbow_10.jpg\" alt=\"\" loading=\"lazy\"> <b>Fuego enfocado</b> (2/2)",
+            "Aumenta todo el daño que infligís tú y tu mascota un 2% mientras tu mascota está activa."
+          ],
+          [
+            "<b>17–19</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_reincarnation.jpg\" alt=\"\" loading=\"lazy\"> <b>Entrenamiento en aguante</b> (3/5)",
+            "Aumenta un 15% la salud y la armadura de tus mascotas."
+          ],
+          [
+            "<b>20</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Rapidez de bestias</b> (1/1)",
+            "Aumenta un 30% la velocidad de movimiento de tus mascotas."
+          ],
+          [
+            "<b>21–22</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mount_jungletiger.jpg\" alt=\"\" loading=\"lazy\"> <b>Encontrar camino</b> (2/2)",
+            "Aumenta en un 6% el bonus de velocidad de tu Aspecto del guepardo y de tu Aspecto de la manada."
+          ],
+          [
+            "<b>23–24</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Furia desatada</b> (2/5)",
+            "Aumenta un 15% el daño infligido por tus mascotas y halcones."
+          ],
+          [
+            "<b>25</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_animalhandler.jpg\" alt=\"\" loading=\"lazy\"> <b>Invocar halcón</b> (1/1)",
+            "Ordena a un halcón que se lance contra tu enemigo objetivo, infligiendo [32 / Ferocidad: 48 / Furia desatada: 52 + (Poder de ataque a distancia * (0.05))] p. de daño físico. El ataque continúa durante 18 s. Solo puede haber 2 halcones activos a la vez. Invocar halcón comparte su tiempo de reutilización con Disparo Arcano."
+          ],
+          [
+            "<b>26–28</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Furia desatada</b> (3/5)",
+            "Aumenta un 15% el daño infligido por tus mascotas y halcones."
+          ],
+          [
+            "<b>29</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Ferocidad</b> (1/5)",
+            "Aumenta un 10% la probabilidad de golpe crítico de tus mascotas y halcones."
+          ],
+          [
+            "<b>30–31</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_abolishmagic.png\" alt=\"\" loading=\"lazy\"> <b>Disciplina de bestias</b> (2/2)",
+            "Aumenta un 20% la regeneración de enfoque de tus mascotas y permite que continúe un 50% de tu regeneración de maná mientras lanzas hechizos."
+          ],
+          [
+            "<b>32–35</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Ferocidad</b> (4/5)",
+            "Aumenta un 10% la probabilidad de golpe crítico de tus mascotas y halcones."
+          ],
+          [
+            "<b>36–38</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_03.jpg\" alt=\"\" loading=\"lazy\"> <b>Frenesí</b> (3/5)",
+            "Da a tu mascota un 100% probabilidad de aumentar en 30 p. su velocidad de ataque durante 8 s después de dar un golpe crítico."
+          ],
+          [
+            "<b>39</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_devour.jpg\" alt=\"\" loading=\"lazy\"> <b>Intimidación</b> (1/1)",
+            "Ordena a tu mascota que aturda al objetivo durante 3 s con su siguiente ataque que impacte, lo que también le aumenta un 100% la probabilidad de golpe crítico. Genera una gran cantidad de amenaza."
+          ],
+          [
+            "<b>40</b>",
+            "Dominio de Bestias",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_ferociousbite.jpg\" alt=\"\" loading=\"lazy\"> <b>Ira de bestias</b> (1/1)",
+            "Hace que tu mascota se enfurezca e inflija un 50% más de daño durante 18 s. Mientras está iracunda, la bestia no siente pena ni remordimientos ni miedo y no se la puede detener a menos que la maten."
+          ],
+          [
+            "<b>41–45</b>",
+            "Puntería",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\"> <b>Ataques letales</b> (5/5)",
+            "Aumenta un 5% tu probabilidad de golpe crítico con todos los ataques."
+          ],
+          [
+            "<b>46–50</b>",
+            "Puntería",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_zenarchery.jpg\" alt=\"\" loading=\"lazy\"> <b>Afinar la puntería</b> (5/5)",
+            "Aumenta tu poder de ataque un 100% de tu intelecto."
+          ],
+          [
+            "<b>51–52</b>",
+            "Puntería",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidkilling.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza rápida</b> (2/2)",
+            "Reduce 2 min el tiempo de reutilización de tu facultad Fuego rápido. Además, obtienes Matanza rápida cuando matas a un enemigo no trivial o este muere mientras sufre el efecto de tu Picadura de serpiente, lo que aumenta un 20% el daño de la siguiente facultad de disparo que uses en 20 s."
+          ],
+          [
+            "<b>53–55</b>",
+            "Puntería",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_quickshot.jpg\" alt=\"\" loading=\"lazy\"> <b>Picaduras mejoradas</b> (3/3)",
+            "Aumenta un 20% el daño de tu facultad Picadura de serpiente, reduce 6 s el tiempo de reutilización de tu facultad Picadura de víbora y aumenta 45 s la duración de tu facultad Picadura de escórpido."
+          ],
+          [
+            "<b>56–60</b>",
+            "Puntería",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_piercedamage.jpg\" alt=\"\" loading=\"lazy\"> <b>Disparos mortales</b> (5/5)",
+            "Aumenta un 30% el bonus de daño de golpe crítico de todas tus facultades a distancia."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Agilidad → Poder de Ataque a distancia → Intelecto (da Poder de Ataque con Afinar la puntería) → Aguante.",
+        "rich": "• Prioridad: Agilidad → Poder de Ataque a distancia → Intelecto (da Poder de Ataque con Afinar la puntería) → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Actualiza tu carcaj al 10, 25, 30 y 40 y lleva siempre buena munición.",
+        "rich": "• Actualiza tu carcaj al 10, 25, 30 y 40 y lleva siempre buena munición.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Aspecto del halcón, Picadura de serpiente, Multidisparo, Aliviar mascota, Tiro Arcano, Guepardo, Fuego rápido y Fingir muerte."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Cortar alas y Trampa congelante."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Mordedura de mangosta, Separación, Picadura de escorpión/víbora y Ojo de la bestia."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Montura Cielonato de la Isla de Zephras / capitales de la Horda (Nv. 40, recuerda que requiere el Pack Heroico de Forever)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Cielonato Formavientos: Herboristería (x2 desde el 17 dic) + Alquimia o Desuello/Peletería mientras aprovechas Visión cielonata.",
+        "rich": "• <b>Profesiones recomendadas para Cielonato Formavientos:</b> Herboristería (x2 desde el 17 dic) + Alquimia o Desuello/Peletería mientras aprovechas Visión cielonata.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Agilidad (1 h), comida para tu mascota, vendas y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Agilidad (1 h), comida para tu mascota, vendas y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Cielonato Formavientos (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Isla de Zephras hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Isla de Zephras</b> hacia <b>Cima del Trueno</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "<b>Isla de Zephras (Cielonato Horda)</b>",
+            "Completa la cadena inicial de Zephras y practica Caminar sobre el aire antes de embarcar hacia Mulgore."
+          ],
+          [
+            "<b>13–21</b>",
+            "<b>Mulgore → Los Baldíos (norte)</b>",
+            "El barco celeste te deja rumbo a Cima del Trueno / Mulgore. Entra rápido a Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Rutas cómodas en Kalimdor usando Visión cielonata para recortar traslados largos."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Tierras Altas de Arathi</b>",
+            "Aprovecha Perspicacia elemental contra elementales exiliados de Arathi y Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Tierras Inhóspitas</b>",
+            "Elementales de roca en Tierras Inhóspitas caen un +5 % más rápido y dejan material caro."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "rich": "<b>Macro 1 — Visión cielonata (+15 % velocidad a pie y montura 30 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Visión cielonata",
+        "rich": "#showtooltip Visión cielonata",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Visión cielonata",
+        "rich": "/cast Visión cielonata",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Apertura universal (mascota + auto-disparo)",
+        "rich": "<b>Macro 2 — Apertura universal (mascota + auto-disparo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparo automático",
+        "rich": "#showtooltip Disparo automático",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparo automático",
+        "rich": "/cast !Disparo automático",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Invocar halcón + ataque mascota",
+        "rich": "<b>Macro 3 — Invocar halcón + ataque mascota</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Invocar halcón",
+        "rich": "#showtooltip Invocar halcón",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Invocar halcón",
+        "rich": "/cast Invocar halcón",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "rich": "<b>Macro 4 — Ráfaga (Cólera de las bestias + Fuego rápido)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Cólera de las bestias",
+        "rich": "#showtooltip Cólera de las bestias",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Cólera de las bestias",
+        "rich": "/cast Cólera de las bestias",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fuego rápido",
+        "rich": "/cast Fuego rápido",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Fingir muerte limpio (reinicio real)",
+        "rich": "<b>Macro 5 — Fingir muerte limpio (reinicio real)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fingir muerte",
+        "rich": "#showtooltip Fingir muerte",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fingir muerte",
+        "rich": "/cast Fingir muerte",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Caminar sobre el aire (planeo 10 s)",
+        "rich": "<b>Macro 6 — Caminar sobre el aire (planeo 10 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Caminar sobre el aire",
+        "rich": "#showtooltip Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Caminar sobre el aire",
+        "rich": "/cast Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeaponSwingTimer (para sincronizar auto-disparo sin cortarlo), Questie, ThreatClassic2 y WeakAuras..",
+        "rich": "• <b>Addons recomendados:</b> WeaponSwingTimer (para sincronizar auto-disparo sin cortarlo), Questie, ThreatClassic2 y WeakAuras..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Invocar halcón</b>",
+            "Call Hawk"
+          ],
+          [
+            "<b>Cólera de las bestias</b>",
+            "Bestial Wrath"
+          ],
+          [
+            "<b>Picadura de serpiente</b>",
+            "Serpent Sting"
+          ],
+          [
+            "<b>Aliviar mascota</b>",
+            "Mend Pet"
+          ],
+          [
+            "<b>Fingir muerte</b>",
+            "Feign Death"
+          ],
+          [
+            "<b>Fuego rápido</b>",
+            "Rapid Fire"
+          ],
+          [
+            "<b>Bendición del viento</b>",
+            "Racial de Cielonato Formavientos (traducida en el selector EN)"
+          ],
+          [
+            "<b>Visión cielonata</b>",
+            "Racial de Cielonato Formavientos (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Cazador y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Cazador y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

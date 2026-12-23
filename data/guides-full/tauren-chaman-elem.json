@@ -1,0 +1,848 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Chamán Elemental (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Chamán Elemental (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Tauren Chamán Elemental (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Ráfaga mágica con Descarga y Cadena de relámpagos (33/7/11): Llamada del trueno −50 % costo de maná, Sobrecarga y Maestría de Relámpago.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Tauren Chamán Elemental (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Ráfaga mágica con Descarga y Cadena de relámpagos (33/7/11): Llamada del trueno −50 % costo de maná, Sobrecarga y Maestría de Relámpago.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Tauren Chamán"
+        ],
+        "rows": [
+          [
+            "<b>Buff clave a Elemental (7 dic):</b> Llamada del trueno reduce un <b>50 % el maná</b> de Descarga y Cadena de relámpagos. Maestría de Relámpago baja a 2 min CD.",
+            "<span class=\"badge-src b\">Blizzard 7 dic</span>",
+            "El Elemental deja de quedarse seco cada 2 enemigos."
+          ],
+          [
+            "<b>Pociones y elixires (11–17 dic):</b> elixires duran 1 h y las pociones de maná caen al doble.",
+            "<span class=\"badge-src b\">Blizzard 11–17 dic</span>",
+            "Excelente ritmo en mazmorras y bandas."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Chamán en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Elemental (DPS) frente al resto de ramas de Chamán en la versión 1.60.1:",
+        "rich": "Así rinde Elemental (DPS) frente al resto de ramas de Chamán en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Elemental (DPS)</b>",
+            "A",
+            "S",
+            "S+",
+            "Gran DPS de ráfaga y soporte de tótems a distancia."
+          ],
+          [
+            "<b>Mejora (DPS)</b>",
+            "S",
+            "S",
+            "A+",
+            "Más fluido antes del nivel 30 si subes completamente solo."
+          ],
+          [
+            "<b>Restauración (Sanador)</b>",
+            "B",
+            "S+",
+            "S+",
+            "Soberbio sanador de grupo desde el buff del 15 dic."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Tauren · Mulgore)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Mulgore y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "rich": "Tu punto de partida es <b>Mulgore</b> y tu capital principal es <b>Cima del Trueno</b>. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–19</b>",
+            "Descarga de relámpagos, Choque de llamas (10), Convección 5/5 y Concusión 5/5",
+            "Ahorras maná y subes el daño base desde el nivel 10."
+          ],
+          [
+            "<b>20–34</b>",
+            "Enfoque elemental (20), Prontitud elemental, Ojo de la tormenta, Llamada del trueno (30–34)",
+            "−0.5 s de casteo y sin retroceso al recibir golpes."
+          ],
+          [
+            "<b>35–42</b>",
+            "Sobrecarga de relámpagos (30 % doble casteo gratis), Furia elemental 5/5, Maestría de Relámpago (42)",
+            "Tus críticos pegan el doble y saltan relámpagos gratis."
+          ],
+          [
+            "<b>43–60</b>",
+            "Restauración 11 pts (Enfoque de las mareas) + Mejora 7 pts",
+            "Cierre exacto 33/7/11 con +5 % golpe."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Tauren) y sinergia con Elemental (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Tauren (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Tauren (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Elemental (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Pisotón de guerra</b>",
+            "Activa (2 min CD): aturde hasta 5 enemigos en 8 m durante 2 s, ideal como corte o respiro para curar.",
+            "Aturde hasta 5 enemigos en 8 m durante 2 s. Úsalo como corte de hechizos o respiro defensivo."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/aguante.jpg\" alt=\"\" loading=\"lazy\"> <b>Aguante</b>",
+            "+5 % de salud total (escala enorme con el cambio a 15 HP por punto de Aguante del 1 dic).",
+            "+5 % salud total, todavía más valioso tras el cambio del 1 dic a 15 HP por punto de Aguante."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_15.png\" alt=\"\" loading=\"lazy\"> <b>Cultivo</b>",
+            "Te permite duplicar una hierba cercana aunque no tengas Herboristería, multiplicando ingresos.",
+            "Duplica una hierba cercana aunque no tengas Herboristería, sumado al x2 del 17 dic."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Correr planicies</b>",
+            "Aumenta un +2 % la velocidad cada 5 s corriendo hasta +60 %, ahorrando horas antes de la montura del 40.",
+            "Sube tu velocidad de carrera hasta +60 % antes de comprar la montura del 40."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Chamán:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Chamán</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>Tauren (tu raza)</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Trol</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ],
+          [
+            "<b>Cielonato Formavientos</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Chamán Elemental (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Sobrecarga de relámpagos dispara un segundo hechizo gratis (50 % daño, 0 amenaza).",
+        "rich": "• <b>Sobrecarga de relámpagos</b> dispara un segundo hechizo gratis (50 % daño, 0 amenaza).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Maestría de Relámpago quita el CD de Cadena de relámpagos y acelera tus Descargas durante 15 s.",
+        "rich": "• <b>Maestría de Relámpago</b> quita el CD de Cadena de relámpagos y acelera tus Descargas durante 15 s.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Llamada del trueno recorta el maná de tus relámpagos un 50 % desde el 7 dic.",
+        "rich": "• <b>Llamada del trueno</b> recorta el maná de tus relámpagos un 50 % desde el 7 dic.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Un objetivo / Jefes",
+        "rich": "<b>Un objetivo / Jefes</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Mantén Choque de llamas activo (con Llamada de la llama dura 9 s más) → Cadena de relámpagos en enfriamiento → spam de Descarga de relámpagos → corta casteos peligrosos con Choque de tierra.",
+        "rich": "Mantén <b>Choque de llamas</b> activo (con Llamada de la llama dura 9 s más) → <b>Cadena de relámpagos</b> en enfriamiento → spam de <b>Descarga de relámpagos</b> → corta casteos peligrosos con <b>Choque de tierra</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ventana de ráfaga (AoE y jefes)",
+        "rich": "<b>Ventana de ráfaga (AoE y jefes)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Enciende tu racial activa + Maestría de Relámpago → spamea Cadena de relámpagos sin CD durante 15 s.",
+        "rich": "Enciende tu racial activa + <b>Maestría de Relámpago</b> → spamea <b>Cadena de relámpagos</b> sin CD durante 15 s.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Chamán) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Chamán)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_earthshock.jpg\" alt=\"\" loading=\"lazy\"> <b>Concusión</b> (5/5)",
+            "Aumenta un 5% el daño que infligen tus hechizos Descarga de relámpagos, Cadena de relámpagos y Choque de tierra."
+          ],
+          [
+            "<b>15–17</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_lightning_lightningbolt01.jpg\" alt=\"\" loading=\"lazy\"> <b>Prontitud elemental</b> (3/3)",
+            "Reduce 0.50 s el tiempo de lanzamiento de tus hechizos Descarga de relámpagos y Cadena de relámpagos."
+          ],
+          [
+            "<b>18–19</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\"> <b>Convección</b> (2/5)",
+            "Reduce un 10% el coste de maná de tus hechizos Choque, Descarga de relámpagos y Cadena de relámpagos."
+          ],
+          [
+            "<b>20</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque elemental</b> (1/1)",
+            "Te otorga un 10% de probabilidades de entrar en el estado Lanzamiento libre después de lanzar cualquier hechizo de daño de Naturaleza, Fuego o Escarcha. Lanzamiento libre reduce un 100% el coste de maná de tu siguiente hechizo de daño."
+          ],
+          [
+            "<b>21–23</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\"> <b>Convección</b> (3/5)",
+            "Reduce un 10% el coste de maná de tus hechizos Choque, Descarga de relámpagos y Cadena de relámpagos."
+          ],
+          [
+            "<b>24</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Llamada de la llama</b> (1/3)",
+            "Aumenta un 15% el daño infligido con tus tótems de Fuego y tus hechizos Choque de llamas y Nova de Fuego. Además, aumenta 9 s la duración de tu hechizo Choque de llamas."
+          ],
+          [
+            "<b>25–27</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_eyeofthestorm.jpg\" alt=\"\" loading=\"lazy\"> <b>Ojo de la tormenta</b> (3/3)",
+            "Da a tus hechizos Descarga de relámpagos y Cadena de relámpagos un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño."
+          ],
+          [
+            "<b>28</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stranglevines.png\" alt=\"\" loading=\"lazy\"> <b>Vinculado a la tierra</b> (1/1)",
+            "Al lanzarlo, tu Tótem Nexo Terrestre inmoviliza a los enemigos cercanos durante 5 s."
+          ],
+          [
+            "<b>29</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Llamada de la llama</b> (1/3)",
+            "Aumenta un 15% el daño infligido con tus tótems de Fuego y tus hechizos Choque de llamas y Nova de Fuego. Además, aumenta 9 s la duración de tu hechizo Choque de llamas."
+          ],
+          [
+            "<b>30</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_callstorm.jpg\" alt=\"\" loading=\"lazy\"> <b>Llamada del trueno</b> (1/1)",
+            "Aumenta un 5% la probabilidad de golpe crítico de tus hechizos Descarga de relámpagos y Cadena de relámpagos."
+          ],
+          [
+            "<b>31–33</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_lightningoverload.jpg\" alt=\"\" loading=\"lazy\"> <b>Sobrecarga de relámpagos</b> (3/3)",
+            "Da a tus hechizos Descarga de relámpagos y Cadena de relámpagos un 30% de probabilidad de lanzar un segundo hechizo similar sobre el mismo objetivo sin coste adicional. Este hechizo inflige la mitad de daño y no genera amenaza."
+          ],
+          [
+            "<b>34</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Llamada de la llama</b> (1/3)",
+            "Aumenta un 15% el daño infligido con tus tótems de Fuego y tus hechizos Choque de llamas y Nova de Fuego. Además, aumenta 9 s la duración de tu hechizo Choque de llamas."
+          ],
+          [
+            "<b>35–39</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_volcano.jpg\" alt=\"\" loading=\"lazy\"> <b>Furia elemental</b> (5/5)",
+            "Aumenta un 100% el bonus de daño de golpe crítico de tu tótem de magma y tu tótem abrasador, y también de tus hechizos de Naturaleza, Fuego y Escarcha."
+          ],
+          [
+            "<b>40</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_unrelentingstorm.jpg\" alt=\"\" loading=\"lazy\"> <b>Maestría de Relámpago</b> (1/1)",
+            "Obtienes maestría de Relámpago, lo que reduce en 0.5 s el tiempo de lanzamiento de tu hechizo Descarga de relámpagos y elimina el tiempo de reutilización de tu hechizo Cadena de relámpagos. Dura 15 s."
+          ],
+          [
+            "<b>41–42</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_sealoffire.png\" alt=\"\" loading=\"lazy\"> <b>Prueba de fuego</b> (2/2)",
+            "Aumenta un 20% el daño infligido por tu hechizo Nova de Fuego, reduce 4 s su tiempo de reutilización y aumenta 20 s la duración de tu Tótem de magma."
+          ],
+          [
+            "<b>43–47</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_manarecharge.jpg\" alt=\"\" loading=\"lazy\"> <b>Enfoque de las mareas</b> (5/5)",
+            "Reduce un 5% el coste de maná de tus hechizos de sanación y aumenta un 5% la probabilidad de golpear."
+          ],
+          [
+            "<b>48–50</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Conciencia</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>51–52</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingtouch.png\" alt=\"\" loading=\"lazy\"> <b>Gracia natural</b> (2/3)",
+            "Reduce un 15% la amenaza generada por tus hechizos."
+          ],
+          [
+            "<b>53</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_shaman_watershield.jpg\" alt=\"\" loading=\"lazy\"> <b>Escudo de agua</b> (1/1)",
+            "El taumaturgo queda rodeado por 3 esferas de agua. Cuando un hechizo o ataque cuerpo a cuerpo o a distancia golpea al taumaturgo, o cuando un hechizo del taumaturgo consigue un resultado crítico, restaura un 2% del maná máximo del taumaturgo y consume una de las esferas. Solo se activará una esfera cada varios segundos. Dura 10 min.Un chamán solo puede tener un Escudo elemental activo a la vez."
+          ],
+          [
+            "<b>54–58</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_grimward.jpg\" alt=\"\" loading=\"lazy\"> <b>Conocimiento ancestral</b> (5/5)",
+            "Aumenta un 10% tu intelecto."
+          ],
+          [
+            "<b>59–60</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_lightningshield.jpg\" alt=\"\" loading=\"lazy\"> <b>Escudo de relámpagos mejorado</b> (2/3)",
+            "Aumenta un 15% el daño infligido por tus orbes de Escudo de relámpagos."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Golpe con hechizos (ya tienes +5 % por talento) → Crítico → Poder de Naturaleza / hechizos → Intelecto → Aguante.",
+        "rich": "• Prioridad: Golpe con hechizos (ya tienes +5 % por talento) → Crítico → Poder de Naturaleza / hechizos → Intelecto → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Descarga de relámpagos, Cadena de relámpagos, Choque de llamas, Choque de tierra, Nova de Fuego, Tótem Fuente de maná y Ondas de curación."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Armas imbuidas cuerpo a cuerpo de rango alto si no pegas melé."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Kodo en Mulgore (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Tauren: Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "rich": "• <b>Profesiones recomendadas para Tauren:</b> Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Intelecto/Poder (1 h), pociones de maná (x2 drop), agua conjurada y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Intelecto/Poder (1 h), pociones de maná (x2 drop), agua conjurada y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Tauren (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Mulgore hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Mulgore</b> hacia <b>Cima del Trueno</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Mulgore</b>",
+            "Campamento Narache → Poblado Pezuña de Sangre → Cima del Trueno. Aprovecha Correr planicies en los tramos largos."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "El Cruce, Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22) te equipan sin salir de Kalimdor."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Misiones encadenadas y Castillo de Colmillo Oscuro (22–26) / Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas / Arathi</b>",
+            "Salinas de Mil Agujas y alas de Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Desolace / Feralas</b>",
+            "Recoge cada hierba extra con Cultivo para financiar tu equitación sin esfuerzo."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "rich": "<b>Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Pisotón de guerra",
+        "rich": "#showtooltip Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Pisotón de guerra",
+        "rich": "/cast Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Maestría de Relámpago + Cadena de relámpagos",
+        "rich": "<b>Macro 2 — Maestría de Relámpago + Cadena de relámpagos</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Maestría de Relámpago",
+        "rich": "#showtooltip Maestría de Relámpago",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Maestría de Relámpago",
+        "rich": "/cast Maestría de Relámpago",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Cadena de relámpagos",
+        "rich": "/cast Cadena de relámpagos",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Choque de tierra al cursor (corte)",
+        "rich": "<b>Macro 3 — Choque de tierra al cursor (corte)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de tierra",
+        "rich": "#showtooltip Choque de tierra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Choque de tierra",
+        "rich": "/cast [@mouseover,harm,nodead][] Choque de tierra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Choque de llamas al cursor",
+        "rich": "<b>Macro 4 — Choque de llamas al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de llamas",
+        "rich": "#showtooltip Choque de llamas",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Choque de llamas",
+        "rich": "/cast [@mouseover,harm,nodead][] Choque de llamas",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Onda inferior de curación al cursor",
+        "rich": "<b>Macro 5 — Onda inferior de curación al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Onda inferior de curación",
+        "rich": "#showtooltip Onda inferior de curación",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Onda inferior de curación",
+        "rich": "/cast [@mouseover,help,nodead][@player] Onda inferior de curación",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Correr planicies (carrera prolongada sin montura)",
+        "rich": "<b>Macro 6 — Correr planicies (carrera prolongada sin montura)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Correr planicies",
+        "rich": "#showtooltip Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Correr planicies",
+        "rich": "/cast Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Quartz, ThreatClassic2, TotemTimers y Questie..",
+        "rich": "• <b>Addons recomendados:</b> Quartz, ThreatClassic2, TotemTimers y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Cadena de relámpagos</b>",
+            "Chain Lightning"
+          ],
+          [
+            "<b>Descarga de relámpagos</b>",
+            "Lightning Bolt"
+          ],
+          [
+            "<b>Maestría de Relámpago</b>",
+            "Lightning Mastery"
+          ],
+          [
+            "<b>Choque de llamas</b>",
+            "Flame Shock"
+          ],
+          [
+            "<b>Tótem Fuente de maná</b>",
+            "Mana Spring Totem"
+          ],
+          [
+            "<b>Regreso totémico</b>",
+            "Totemic Recall"
+          ],
+          [
+            "<b>Pisotón de guerra</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ],
+          [
+            "<b>Aguante</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Chamán y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Chamán y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

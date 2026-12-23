@@ -1,0 +1,880 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Sacerdote Sombras (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Sacerdote Sombras (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Trol Sacerdote Sombras (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). DPS incansable en Alianza y Horda con Transfusión de espíritu, Despelleje mental, Peste devoradora para todas las razas y Forma de las Sombras al 42.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Trol Sacerdote Sombras (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). DPS incansable en Alianza y Horda con Transfusión de espíritu, Despelleje mental, Peste devoradora para todas las razas y Forma de las Sombras al 42.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Trol Sacerdote"
+        ],
+        "rows": [
+          [
+            "<b>Hotfixes de diciembre (1–18 dic):</b> Palabra de poder: escudo R1–R9 sube +7–30 % (11 dic). Los elixires duran 1 h y las pociones de maná caen al doble (17 dic).",
+            "<span class=\"badge-src b\">Blizzard 11–18 dic</span>",
+            "Subida todavía más segura y sin tiempos muertos bebiendo."
+          ],
+          [
+            "<b>Peste devoradora universal:</b> ya no es exclusiva de No-Muerto, TODAS las razas de Sacerdote (incluidos Humano, Enano, Elfo, Gnomo y Trol) la aprenden al nivel 20.",
+            "<span class=\"badge-src b\">Blizzard Forever</span>",
+            "La Alianza ahora tiene un Sacerdote Sombras brutal con Contagio devorador."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Sacerdote en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Sombras (DPS) frente al resto de ramas de Sacerdote en la versión 1.60.1:",
+        "rich": "Así rinde Sombras (DPS) frente al resto de ramas de Sacerdote en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Sombras (DPS)</b>",
+            "S+",
+            "A",
+            "S",
+            "Mobalytics (<Progress> Yam, 21 dic) destaca su aguante infinito y su aporte grupal con Unirse a vampírica."
+          ],
+          [
+            "<b>Disciplina (Sanador / Subida)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Ideal si prefieres entrar de sanador a todas las mazmorras sin cambiar de talentos."
+          ],
+          [
+            "<b>Sagrado (Sanador puro)</b>",
+            "B",
+            "S",
+            "S",
+            "Más orientado a sanación en bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Palabra de las Sombras: Dolor (4), Escudo (6), Renovar (8) + Varita (5)",
+            "Dolor + Escudo + varita limpia sin gastar casi maná."
+          ],
+          [
+            "<b>10–19</b>",
+            "Transfusión de espíritu 5/5 (14), Dolor mejorada 2/2, Enfoque de las Sombras 3/5",
+            "Al matar recuperas maná mientras lanzas: cero paradas."
+          ],
+          [
+            "<b>20–29</b>",
+            "Despelleje mental (20), Peste devoradora (20), Tortura mental mejorada y Tejido de las Sombras",
+            "Peste devoradora multiplica tu daño y cura en peleas largas."
+          ],
+          [
+            "<b>30–39</b>",
+            "Unirse a vampírica (30), Palabra de las Sombras: muerte (32), Silencio (36)",
+            "Curas al grupo con un 10 %–20 % de tu daño de Sombras y cortas hechizos cada 45 s."
+          ],
+          [
+            "<b>40–49</b>",
+            "Forma de las Sombras (42) + Contagio devorador (44–45)",
+            "−50 % costo de maná en Sombras, +10 % daño, +100 % crítico y Peste salta a 2 enemigos al morir."
+          ],
+          [
+            "<b>50–60</b>",
+            "Oscuridad, Muerte prematura, Disciplinas gemelas y Fuerza mental",
+            "Cierre 9/0/42 listo para bandas y Pre-BiS de Sombras."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Trol) y sinergia con Sombras (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Trol (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Sombras (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Iracundia</b>",
+            "Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos.",
+            "+10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración rápida</b>",
+            "Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas).",
+            "Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración</b>",
+            "+20 % de regeneración de salud pasiva, con 20 % activo incluso en combate.",
+            "+20 % regeneración de vida pasiva (20 % activa incluso peleando)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza de bestias</b>",
+            "+5 % de daño infligido contra Bestias durante todo el 1–60.",
+            "+5 % daño contra Bestias durante toda tu ruta de leveo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Sacerdote:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Sacerdote</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>No-Muerto</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ],
+          [
+            "<b>Trol (tu raza)</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Sacerdote Sombras (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Peste devoradora ahora pertenece a TODAS las razas de Sacerdote desde el nivel 20.",
+        "rich": "• <b>Peste devoradora</b> ahora pertenece a TODAS las razas de Sacerdote desde el nivel 20.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Contagio devorador reduce un 50 % su maná y hace que la plaga salte a 2 enemigos cercanos cuando muere el objetivo.",
+        "rich": "• <b>Contagio devorador</b> reduce un 50 % su maná y hace que la plaga salte a 2 enemigos cercanos cuando muere el objetivo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Forma de las Sombras reduce un 50 % el costo de maná de todos tus hechizos de Sombras y reduce un 15 % el daño físico recibido.",
+        "rich": "• <b>Forma de las Sombras</b> reduce un 50 % el costo de maná de todos tus hechizos de Sombras y reduce un 15 % el daño físico recibido.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Inspiración macabra aumenta un 15 % el Espíritu de tu grupo durante 10 s.",
+        "rich": "• <b>Inspiración macabra</b> aumenta un 15 % el Espíritu de tu grupo durante 10 s.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 1–19",
+        "rich": "<b>Nv. 1–19</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Escudo (si es duro) → Palabra de las Sombras: Dolor → Explosión mental → remata con varita para activar la regeneración.",
+        "rich": "Escudo (si es duro) → Palabra de las Sombras: Dolor → Explosión mental → remata con varita para activar la regeneración.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 20–41",
+        "rich": "<b>Nv. 20–41</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Escudo → Dolor → Peste devoradora (en élites o enemigos duros) → Explosión mental → Despelleje mental hasta rematar. Usa Palabra de las Sombras: muerte solo si lo mata seguro.",
+        "rich": "Escudo → Dolor → Peste devoradora (en élites o enemigos duros) → Explosión mental → Despelleje mental hasta rematar. Usa Palabra de las Sombras: muerte solo si lo mata seguro.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 42–60 (Forma de las Sombras)",
+        "rich": "<b>Nv. 42–60 (Forma de las Sombras)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Activa Unirse a vampírica en jefes → Dolor → Peste devoradora → Explosión mental en enfriamiento → Despelleje mental (deja terminar el canal para Inspiración macabra) → Muerte en menos de 20 % vida.",
+        "rich": "Activa Unirse a vampírica en jefes → Dolor → Peste devoradora → Explosión mental en enfriamiento → Despelleje mental (deja terminar el canal para Inspiración macabra) → Muerte en menos de 20 % vida.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Sacerdote) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Sacerdote)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_requiem.png\" alt=\"\" loading=\"lazy\"> <b>Transfusión de espíritu</b> (5/5)",
+            "Te da un 100% de probabilidad de aumentar tu espíritu un 100% durante 15 s después de matar a un objetivo no trivial o cuando muera un enemigo afectado por tu Abrazo vampírico. Mientras dure, el 50% de tu regeneración de maná continuará mientras lanzas hechizos."
+          ],
+          [
+            "<b>15–16</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowwordpain.png\" alt=\"\" loading=\"lazy\"> <b>Palabra de las Sombras: dolor mejorada</b> (2/2)",
+            "Aumenta 6 s la duración de tu hechizo Palabra de las Sombras: dolor."
+          ],
+          [
+            "<b>17–19</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque de las Sombras</b> (3/5)",
+            "Aumenta un 5% tu probabilidad de golpear con hechizos de las Sombras."
+          ],
+          [
+            "<b>20</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Despelleje mental</b> (1/1)",
+            "Asalta la mente del objetivo con energía de las Sombras, lo que inflige 63 p. de daño de las Sombras durante 3 s y ralentiza su velocidad de movimiento un 50%."
+          ],
+          [
+            "<b>21–22</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_wand_01.png\" alt=\"\" loading=\"lazy\"> <b>Especialización en varitas</b> (2/2)",
+            "Aumenta el daño con varitas en un 25%."
+          ],
+          [
+            "<b>23–24</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_soulleech_2.png\" alt=\"\" loading=\"lazy\"> <b>Tortura mental mejorada</b> (2/2)",
+            "Cada vez que Tortura mental inflige daño, inflige un 20% más de daño que la vez anterior."
+          ],
+          [
+            "<b>25–26</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque de las Sombras</b> (2/5)",
+            "Aumenta un 5% tu probabilidad de golpear con hechizos de las Sombras."
+          ],
+          [
+            "<b>27–29</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_blackplague.png\" alt=\"\" loading=\"lazy\"> <b>Tejido de las Sombras</b> (3/3)",
+            "Tus hechizos de daño de las Sombras tienen un 100% de probabilidad de aumentar un 2% el daño de las Sombras que recibe el objetivo de tus ataques durante 15 s. Se acumula hasta 5 veces."
+          ],
+          [
+            "<b>30</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unsummonbuilding.png\" alt=\"\" loading=\"lazy\"> <b>Unirse a vampírica</b> (1/1)",
+            "Atacas a tu objetivo con energía de las Sombras, lo que hace que todos los miembros del grupo reciban una sanación equivalente a un 10% del daño que inflijas con hechizos de las Sombras durante 30 s. Recibes un 100% más de sanación sobre ti por este efecto."
+          ],
+          [
+            "<b>31–35</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unholyfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Explosión mental mejorada</b> (5/5)",
+            "Reduce el tiempo de regeneración de tu hechizo Explosión mental en 2.5 s."
+          ],
+          [
+            "<b>36</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_impphaseshift.png\" alt=\"\" loading=\"lazy\"> <b>Silencio</b> (1/1)",
+            "Silencia al objetivo, lo que impide que lance hechizos durante 5 s e interrumpe sus lanzamientos de hechizos durante 3 s."
+          ],
+          [
+            "<b>37–41</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_twilight.png\" alt=\"\" loading=\"lazy\"> <b>Oscuridad</b> (5/5)",
+            "Aumenta un 10% el daño de las Sombras que infliges."
+          ],
+          [
+            "<b>42</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowform.png\" alt=\"\" loading=\"lazy\"> <b>Forma de las Sombras</b> (1/1)",
+            "Adoptas la forma de las Sombras, lo que aumenta un 10% el daño de las Sombras que infliges, reduce un 50% el coste de maná de todos los hechizos de las Sombras, aumenta un 100% el bonus de daño crítico de tus hechizos de las Sombras y reduce un 15% el daño físico que recibes. Sin embargo, no puedes lanzar hechizos de sanación mientras estás en esta forma."
+          ],
+          [
+            "<b>43–47</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_warlock_demonsoul.png\" alt=\"\" loading=\"lazy\"> <b>Inspiración macabra</b> (5/5)",
+            "Tu Explosión mental y tus canalizaciones completas de Tortura mental provocan Inspiración macabra, que aumenta un 15% tu espíritu y el de tu grupo durante 10 s."
+          ],
+          [
+            "<b>48–49</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_demonicfortitude.png\" alt=\"\" loading=\"lazy\"> <b>Muerte prematura</b> (2/2)",
+            "Aumenta un 30% la probabilidad de golpe crítico de Palabra de las Sombras: muerte contra objetivos que tengan un 20% de salud o menos."
+          ],
+          [
+            "<b>50–51</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_devouringplague.png\" alt=\"\" loading=\"lazy\"> <b>Contagio devorador</b> (2/2)",
+            "Reduce un 50% el coste de maná de tu Peste devoradora.Los objetivos que mueran mientras Peste devoradora esté activa la propagan, lo que hace que salte a 2 enemigos cercanos en un radio de 10 m el resto de su duración."
+          ],
+          [
+            "<b>52–53</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_chilltouch.png\" alt=\"\" loading=\"lazy\"> <b>Alcance de las Sombras</b> (2/2)",
+            "Aumenta en un 20% el alcance de tus hechizos ofensivos de las Sombras."
+          ],
+          [
+            "<b>54–58</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_sealofvengeance.png\" alt=\"\" loading=\"lazy\"> <b>Disciplinas gemelas</b> (5/5)",
+            "Aumenta un 5% el daño y la sanación de tus hechizos de lanzamiento instantáneo."
+          ],
+          [
+            "<b>59–60</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Fuerza mental</b> (2/5)",
+            "Aumenta un 10% tu intelecto total."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Golpe de Sombras (tienes +5 % por talento) → Poder de Sombras / hechizos → Espíritu → Intelecto → Aguante.",
+        "rich": "• Prioridad: Golpe de Sombras (tienes +5 % por talento) → Poder de Sombras / hechizos → Espíritu → Intelecto → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Varitas obligatorias al subir: Varita mágica menor (5), superior (13) y Cetro de lápida (18, Brazanegra).",
+        "rich": "• Varitas obligatorias al subir: Varita mágica menor (5), superior (13) y Cetro de lápida (18, Brazanegra).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• En bandas prioriza piezas de Sombras del tejido o drops de Stratholme/Scholomance.",
+        "rich": "• En bandas prioriza piezas de Sombras del tejido o drops de Stratholme/Scholomance.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Dolor, Explosión mental, Despelleje mental, Peste devoradora, Palabra de poder: escudo, Unirse a vampírica y Palabra de las Sombras: muerte."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Alarido psíquico y Disipar magia."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Punición, Fuego Sagrado, Curar y Curación superior si subes puro Sombras."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Raptor en Durotar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "rich": "• <b>Profesiones recomendadas para Trol:</b> Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Poder de las Sombras (1 h), pociones de maná (x2 drop desde 17 dic), vendas al día y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Poder de las Sombras (1 h), pociones de maná (x2 drop desde 17 dic), vendas al día y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Trol (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Islas del Eco / Sen'jin)</b>",
+            "Valle de los Retos → Poblado Sen'jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Cadenas cortas, pocos viajes y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas</b>",
+            "Alterna misiones abiertas con Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "rich": "<b>Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Iracundia",
+        "rich": "#showtooltip Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Dolor al enemigo bajo el cursor",
+        "rich": "<b>Macro 2 — Dolor al enemigo bajo el cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Palabra de las Sombras: Dolor",
+        "rich": "#showtooltip Palabra de las Sombras: Dolor",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor",
+        "rich": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Escudo propio o aliado bajo el cursor",
+        "rich": "<b>Macro 3 — Escudo propio o aliado bajo el cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Palabra de poder: escudo",
+        "rich": "#showtooltip Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "rich": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Silencio al cursor o foco",
+        "rich": "<b>Macro 4 — Silencio al cursor o foco</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Silencio",
+        "rich": "#showtooltip Silencio",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Silencio",
+        "rich": "/cast [@mouseover,harm,nodead][] Silencio",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Muerte de las Sombras sin romper canal innecesario",
+        "rich": "<b>Macro 6 — Muerte de las Sombras sin romper canal innecesario</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Palabra de las Sombras: muerte",
+        "rich": "#showtooltip Palabra de las Sombras: muerte",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte",
+        "rich": "/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Regeneración rápida (curar 50 % HP en 6 s)",
+        "rich": "<b>Macro 7 — Regeneración rápida (curar 50 % HP en 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Regeneración rápida",
+        "rich": "#showtooltip Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Regeneración rápida",
+        "rich": "/cast Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Quartz (para no cortar ticks de Despelleje mental), ThreatClassic2, Questie y WeakAuras..",
+        "rich": "• <b>Addons recomendados:</b> Quartz (para no cortar ticks de Despelleje mental), ThreatClassic2, Questie y WeakAuras..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Despelleje mental</b>",
+            "Mind Flay"
+          ],
+          [
+            "<b>Explosión mental</b>",
+            "Mind Blast"
+          ],
+          [
+            "<b>Peste devoradora</b>",
+            "Devouring Plague"
+          ],
+          [
+            "<b>Forma de las Sombras</b>",
+            "Shadowform"
+          ],
+          [
+            "<b>Unirse a vampírica</b>",
+            "Vampiric Embrace"
+          ],
+          [
+            "<b>Palabra de las Sombras: muerte</b>",
+            "Shadow Word: Death"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Shadow Priest (<Progress> Yam, 21 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Shadow Priest (<Progress> Yam, 21 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

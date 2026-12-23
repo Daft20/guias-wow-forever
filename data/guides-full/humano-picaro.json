@@ -18,15 +18,15 @@
       },
       {
         "type": "line",
-        "plain": "¿Buscas Elfo de la Noche? Ahora tiene su propia guía separada dentro de la clase Pícaro.",
-        "rich": "<b>¿Buscas Elfo de la Noche?</b> Ahora tiene su propia guía separada dentro de la clase Pícaro.",
+        "plain": "¿Buscas Elfo de la Noche o Gnomo? Ambos tienen su propia guía separada dentro de la clase Pícaro.",
+        "rich": "<b>¿Buscas Elfo de la Noche o Gnomo?</b> Ambos tienen su propia guía separada dentro de la clase Pícaro.",
         "bold": false,
         "sz": 9.5
       },
       {
         "type": "line",
-        "plain": "Revisión web vigente: 22 de diciembre de 2026 (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
-        "rich": "<b>Revisión web vigente: 22 de diciembre de 2026</b> (incluye hotfixes hasta el 21 dic y habilidades auditadas en cliente real).",
+        "plain": "Revisión web vigente: 23 de diciembre de 2026 (hotfixes oficiales de Blizzard hasta el 18 dic, rotación pre/post Nv. 42 verificada en Mobalytics y Wowhead Forever).",
+        "rich": "<b>Revisión web vigente: 23 de diciembre de 2026</b> (hotfixes oficiales de <span class=\"badge-src b\">Blizzard</span> hasta el 18 dic, rotación pre/post Nv. 42 verificada en Mobalytics y Wowhead Forever).",
         "bold": true,
         "sz": 9.5
       }
@@ -240,6 +240,111 @@
           ]
         ],
         "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación (paso a paso · antes y después del Nv. 42)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "En WoW Forever la energía regenera de forma continua (1 punto cada 0.1 s, en vez de 20 cada 2 s) y tu rotación cambia al nivel 42 cuando entrenas Hacer picadillo Rango 2 (+30 % de velocidad de ataque, antes +20 %). Fuente cruzada: Mobalytics (17 dic 2026) y Wowhead Forever (2 dic 2026).",
+        "rich": "En <b>WoW Forever</b> la energía regenera de forma continua (<b>1 punto cada 0.1 s</b>, en vez de 20 cada 2 s) y tu rotación cambia al <b>nivel 42</b> cuando entrenas <b>Hacer picadillo Rango 2</b> (<b>+30 %</b> de velocidad de ataque, antes +20 %). <span class=\"badge-src c\">Comunidad</span> Mobalytics (17 dic 2026) · Wowhead Forever (2 dic 2026).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Antes del Nv. 42 (Hacer picadillo Rango 1 = +20 % vel. ataque):",
+        "rich": "<b>Antes del Nv. 42 (Hacer picadillo Rango 1 = +20 % vel. ataque):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prioridad",
+          "Habilidad",
+          "Cuándo usarla y por qué"
+        ],
+        "rows": [
+          [
+            "<b>1. Apertura</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sigilo</b> → <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe bajo</b>",
+            "Desde el nv. 26 abre con <b>Golpe bajo</b> (2 puntos de combo + 4 s aturdido). Antes del 26 abre con <b>Golpe siniestro</b>."
+          ],
+          [
+            "<b>2. Reacción</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b> (Nv. 21+)",
+            "Siempre que se ilumine tras parar: cuesta 10 de energía, mete 150 % de daño de arma y desarma 6 s."
+          ],
+          [
+            "<b>3. Remate</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> <b>Eviscerar</b>",
+            "Lánzalo cuando <b>no te quepa otro Golpe siniestro</b> antes de que muera el enemigo. Usa Hacer picadillo R1 solo si vas a pegar 2 enemigos seguidos."
+          ],
+          [
+            "<b>4. Energía</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar</b> (Nv. 24+)",
+            "Úsalo cuando estés <b>por debajo de 60 de energía</b> para no pasarte del tope y aprovechar la energía gratis."
+          ],
+          [
+            "<b>5. Generador</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe siniestro</b>",
+            "Tu golpe principal para gastar el resto de la energía y generar puntos de combo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Desde el Nv. 42+ (Hacer picadillo Rango 2 = +30 % vel. ataque):",
+        "rich": "<b>Desde el Nv. 42+ (Hacer picadillo Rango 2 = +30 % vel. ataque):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prioridad",
+          "Habilidad",
+          "Cuándo usarla y por qué"
+        ],
+        "rows": [
+          [
+            "<b>1. Reacción</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b>",
+            "Prioridad máxima cada vez que se active tras parar (corta muchísimo daño físico)."
+          ],
+          [
+            "<b>2. Buff clave</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> <b>Hacer picadillo R2</b>",
+            "Manténlo activo con <b>2 o más puntos de combo</b>: +30 % de velocidad de ataque multiplica armas y venenos."
+          ],
+          [
+            "<b>3. Energía</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar</b>",
+            "Siempre que estés <b>por debajo de 60 de energía</b> (nunca falla y propaga con Ráfaga con espada desde el 3 dic)."
+          ],
+          [
+            "<b>4. Generador</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe siniestro</b>",
+            "Tu botón principal. Usa <b>Eviscerar</b> si estás en 5 puntos y Hacer picadillo aún dura bastante, o antes de que caiga el objetivo."
+          ],
+          [
+            "<b>5. Burst Humano</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> <b>Subidón</b>",
+            "Contra 2 enemigos activa <b>Ráfaga con espada</b> (y <b>Subidón de adrenalina</b> al 40). Si te aturden, sal al instante con <b>Voluntad de sobrevivir</b> y sigue con <b>Evasión</b>."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Tip de supervivencia y control (Wowhead Forever): Patada (12) corta curaciones y hechizos pesados. Si te quedas sin energía contra un enemigo cuerpo a cuerpo que no castea, usa Incapacitación (Gubia), aléjate un segundo para recuperar energía o tirar venda, y vuelve a entrar.",
+        "rich": "<b>Tip de supervivencia y control (Wowhead Forever):</b> <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> (12) corta curaciones y hechizos pesados. Si te quedas sin energía contra un enemigo que no castea, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Incapacitación (Gubia)</b>, aléjate un segundo para recuperar energía o vendarte, y vuelve a entrar.",
+        "bold": false,
+        "sz": 9.5
       }
     ]
   },

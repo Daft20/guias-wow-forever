@@ -1,0 +1,928 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Enano Guerrero Protección — Tanque (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Enano Guerrero Protección — Tanque (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Enano Guerrero Protección (Tanque) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Tanque de mazmorras y bandas en Alianza y Horda (3/5/43): Maestría táctica de base, Vanguardia al 28, Revancha +60 % y Embate con escudo al 43.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Enano Guerrero Protección (Tanque) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Tanque de mazmorras y bandas en Alianza y Horda (3/5/43): Maestría táctica de base, Vanguardia al 28, Revancha +60 % y Embate con escudo al 43.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Enano Guerrero"
+        ],
+        "rows": [
+          [
+            "<b>Ira, Aguante y Desvío (1–18 dic):</b> Aguante da 15 HP/pto (1 dic), Desvío en brazales/collar sube a +5 Defensa (9 dic) y los elixires de defensa duran 1 h.",
+            "<span class=\"badge-src b\">Blizzard 1–18 dic</span>",
+            "Muchísima más vida y mitigación en las 34 mazmorras."
+          ],
+          [
+            "<b>Ajustes de armas (15 dic):</b> Lanzazo genera +15 de ira y ayuda si cambias a 2H fuera de mazmorras.",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Alterna escudo en grupo y 2H solo si quieres farmear más rápido."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Guerrero en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Protección (Tanque) frente al resto de ramas de Guerrero en la versión 1.60.1:",
+        "rich": "Así rinde Protección (Tanque) frente al resto de ramas de Guerrero en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Protección (Tanque)</b>",
+            "A+",
+            "S+",
+            "S+",
+            "Armado instantáneo de grupo en todas las mazmorras del 1 al 60 y bandas Fase 1."
+          ],
+          [
+            "<b>Armas / Furia (DPS)</b>",
+            "S",
+            "S",
+            "S+",
+            "Más rápido en misiones en solitario del 10 al 40."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Enano · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Dun Morogh y tu capital principal es Forjaz. Maestros de armas clave: Buliwyf (Forjaz: hachas, mazas, armas de fuego) y Woo Ping (Ventormenta: espadas, bastones, arcos).",
+        "rich": "Tu punto de partida es <b>Dun Morogh</b> y tu capital principal es <b>Forjaz</b>. Maestros de armas clave: Buliwyf (Forjaz: hachas, mazas, armas de fuego) y Woo Ping (Ventormenta: espadas, bastones, arcos).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Golpe heroico, Embestir (4), Desgarrar (4), Trueno (6), Seccionar (8)",
+            "Lleva escudo desde nivel 1 si quieres subir la habilidad de defensa desde el principio."
+          ],
+          [
+            "<b>10–19</b>",
+            "Actitud defensiva (10), Irritar, Hender armadura, Revancha (14) y Maestría táctica (14)",
+            "Con Especialización en escudos 5/5 cada bloqueo te da +5 de ira."
+          ],
+          [
+            "<b>20–29</b>",
+            "Ataque de la victoria (20), Última posición (25) y <b>Vanguardia</b> (28)",
+            "Vanguardia te deja usar Embestir directo en Actitud defensiva."
+          ],
+          [
+            "<b>30–42</b>",
+            "Actitud rabiosa (30), Golpe de concusión (33), Ira enfocada y Bastión",
+            "Habilidades más baratas y +10 % daño llevando escudo."
+          ],
+          [
+            "<b>43–60</b>",
+            "Embate con escudo (43) + Crueldad 5/5 (Furia) + Desgarrar mejorado 3/3 (Armas)",
+            "Cierre 3/5/43 exacto sincronizado con la Calculadora Ventana N."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Enano) y sinergia con Protección (Tanque)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Enano (Alianza):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Enano (Alianza)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Protección (Tanque)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> <b>Petraforma</b>",
+            "Activa: elimina sangrados, venenos y enfermedades y reduce un 10 % el daño físico recibido durante 8 s.",
+            "Limpia sangrados, venenos y enfermedades y baja 10 % el daño físico por 8 s. Enorme en mazmorras como tanque."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/precision.jpg\" alt=\"\" loading=\"lazy\"> <b>Precisión de artesano</b>",
+            "+1 % de probabilidad de golpe con todos los ataques cuerpo a cuerpo, a distancia y hechizos.",
+            "+1 % golpe universal en todos los ataques y hechizos, ahorrándote equipo de índice de golpe al 60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Caza mayor</b>",
+            "+5 % de daño infligido contra Bestias, acelerando muchísimo la subida en Tuercespina, Un'Goro y cuevas.",
+            "+5 % daño contra Bestias durante gran parte de Dun Morogh, Tuercespina, Tanaris y Un'Goro."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/cofre.jpg\" alt=\"\" loading=\"lazy\"> <b>Buscar tesoro</b>",
+            "Muestra cofres en el minimapa para sumar oro, pociones y equipo verde sin desviarte de tu ruta.",
+            "Marca cofres en el minimapa para sumar oro, pociones y equipo verde sin frenar tu ruta."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Alianza que pueden jugar Guerrero:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Alianza</b> que pueden jugar <b>Guerrero</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Humano</b>",
+            "Voluntad de supervivencia",
+            "Despiadado, El espíritu humano, Voluntad de supervivencia",
+            "Bosque de Elwynn"
+          ],
+          [
+            "<b>Enano (tu raza)</b>",
+            "Petraforma",
+            "Petraforma, Precisión de artesano, Caza mayor",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Elfo de la Noche</b>",
+            "Luz de Elune",
+            "Luz de Elune, Fusión de las Sombras, Presteza",
+            "Teldrassil"
+          ],
+          [
+            "<b>Gnomo</b>",
+            "¡Eureka!",
+            "¡Eureka!, Mente expansiva, Artista del escape",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Cielonato Orden Eminente</b>",
+            "Leer línea Ley",
+            "Bendición del viento, Leer línea Ley, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Guerrero Protección (Tanque)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Ira normalizada por velocidad de arma: un arma rápida (1.3–1.7 vel.) genera ira muy fluida y responde al instante.",
+        "rich": "• <b>Ira normalizada por velocidad de arma</b>: un arma rápida (1.3–1.7 vel.) genera ira muy fluida y responde al instante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Vanguardia (28) elimina el molesto cambio de actitud para iniciar cada pull.",
+        "rich": "• <b>Vanguardia</b> (28) elimina el molesto cambio de actitud para iniciar cada pull.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Maestro de defensa (24) y Especialización en escudos (17) te bañan en ira al bloquear, esquivar o parar.",
+        "rich": "• <b>Maestro de defensa</b> (24) y <b>Especialización en escudos</b> (17) te bañan en ira al bloquear, esquivar o parar.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Embate con escudo (43) escala con tu valor de bloqueo y disipa magia.",
+        "rich": "• <b>Embate con escudo</b> (43) escala con tu valor de bloqueo y disipa magia.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 1–15",
+        "rich": "<b>Nv. 1–15</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Embestir (Actitud de batalla) → Desgarrar si vive 9 s+ → Trueno en 2+ enemigos → Golpe heroico con ira sobrante.",
+        "rich": "Embestir (Actitud de batalla) → Desgarrar si vive 9 s+ → Trueno en 2+ enemigos → Golpe heroico con ira sobrante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 16–42 (Tanquear)",
+        "rich": "<b>Nv. 16–42 (Tanquear)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Embestir (desde el 28 en Actitud defensiva) → Bloquear con escudo en cada enfriamiento → Revancha siempre que brille → Trueno y Grito desmoralizador en grupos → Hender armadura en el foco.",
+        "rich": "Embestir (desde el 28 en Actitud defensiva) → <b>Bloquear con escudo</b> en cada enfriamiento → <b>Revancha</b> siempre que brille → <b>Trueno</b> y <b>Grito desmoralizador</b> en grupos → <b>Hender armadura</b> en el foco.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 43–60 (con Embate con escudo)",
+        "rich": "<b>Nv. 43–60 (con Embate con escudo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad: Embate con escudo (6 s CD) → Revancha → Bloquear con escudo → Hender armadura → Golpe heroico si sobra ira (>50) → Ataque de la victoria tras cada muerte.",
+        "rich": "Prioridad: <b>Embate con escudo</b> (6 s CD) → <b>Revancha</b> → <b>Bloquear con escudo</b> → <b>Hender armadura</b> → <b>Golpe heroico</b> si sobra ira (>50) → <b>Ataque de la victoria</b> tras cada muerte.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Guerrero) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Guerrero)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–12</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_gouge.png\" alt=\"\" loading=\"lazy\"> <b>Desgarrar mejorado</b> (3/3)",
+            "Aumenta un 35% el daño de sangrado infligido por tu facultad Desgarrar."
+          ],
+          [
+            "<b>13–17</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_06.png\" alt=\"\" loading=\"lazy\"> <b>Especialización en escudos</b> (5/5)",
+            "Aumenta un 5% la probabilidad de bloquear ataques con un escudo. Te otorga un 100% de probabilidad de generar 5 p. de ira cuando bloqueas."
+          ],
+          [
+            "<b>18–20</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_revenge.png\" alt=\"\" loading=\"lazy\"> <b>Revancha mejorada</b> (3/3)",
+            "Aumenta un 60% el daño infligido por tu facultad Revancha."
+          ],
+          [
+            "<b>21–22</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderclap.png\" alt=\"\" loading=\"lazy\"> <b>Trueno mejorado</b> (2/3)",
+            "Reduce 6 p. el coste de ira de tu facultad Atronar."
+          ],
+          [
+            "<b>23–24</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldguard.png\" alt=\"\" loading=\"lazy\"> <b>Maestro de defensa</b> (2/2)",
+            "Te otorga un 100% de probabilidad de generar 5 p. de ira cuando esquivas o paras mientras llevas un escudo."
+          ],
+          [
+            "<b>25</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderclap.png\" alt=\"\" loading=\"lazy\"> <b>Trueno mejorado</b> (1/3)",
+            "Reduce 6 p. el coste de ira de tu facultad Atronar."
+          ],
+          [
+            "<b>26–27</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_racial_bloodrage.png\" alt=\"\" loading=\"lazy\"> <b>Sanguinario mejorado</b> (2/2)",
+            "Aumenta 50 p. toda la ira generada por tu facultad Ira sangrienta."
+          ],
+          [
+            "<b>28</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldcharge.png\" alt=\"\" loading=\"lazy\"> <b>Vanguardia</b> (1/1)",
+            "Ahora, tu facultad Cargar se puede utilizar mientras estás en actitud defensiva."
+          ],
+          [
+            "<b>29–30</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldbash.png\" alt=\"\" loading=\"lazy\"> <b>Azote de escudo mejorado</b> (2/2)",
+            "Da a tu facultad Azote de escudo un 100% de probabilidad de silenciar al objetivo durante 3 s."
+          ],
+          [
+            "<b>31</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_ashestoashes.png\" alt=\"\" loading=\"lazy\"> <b>Última posición</b> (1/1)",
+            "Cuando se activa, esta facultad te otorga temporalmente un 30% de tu salud máxima durante 20 s. Cuando se agota el efecto, la salud se pierde."
+          ],
+          [
+            "<b>32</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_sunder.png\" alt=\"\" loading=\"lazy\"> <b>Hender armadura mejorado</b> (1/3)",
+            "Reduce 3 p. el coste de ira de tu facultad Hender armadura."
+          ],
+          [
+            "<b>33</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderbolt.png\" alt=\"\" loading=\"lazy\"> <b>Golpe de concusión</b> (1/1)",
+            "Aturde al objetivo durante 5 s."
+          ],
+          [
+            "<b>34–36</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_focusedrage.png\" alt=\"\" loading=\"lazy\"> <b>Ira enfocada</b> (3/3)",
+            "Reduce 3 p. el coste de ira de tus facultades ofensivas."
+          ],
+          [
+            "<b>37–38</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_sunder.png\" alt=\"\" loading=\"lazy\"> <b>Hender armadura mejorado</b> (2/3)",
+            "Reduce 3 p. el coste de ira de tu facultad Hender armadura."
+          ],
+          [
+            "<b>39–42</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_04.png\" alt=\"\" loading=\"lazy\"> <b>Bastión</b> (4/5)",
+            "Aumenta un 10% todo el daño que infliges mientras llevas un escudo."
+          ],
+          [
+            "<b>43</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_05.png\" alt=\"\" loading=\"lazy\"> <b>Embate con escudo</b> (1/1)",
+            "Embistes al objetivo con tu escudo y le infliges 421 al 439 p. de daño. El daño se modifica por tu valor de bloqueo, y tiene un 50% de probabilidad de disipar 1 efecto mágico del objetivo. Genera una gran cantidad de amenaza."
+          ],
+          [
+            "<b>44</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_04.png\" alt=\"\" loading=\"lazy\"> <b>Bastión</b> (1/5)",
+            "Aumenta un 10% todo el daño que infliges mientras llevas un escudo."
+          ],
+          [
+            "<b>45–49</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_mirrorimage.png\" alt=\"\" loading=\"lazy\"> <b>Anticipación</b> (5/5)",
+            "Aumenta 20 p. tu habilidad en defensa."
+          ],
+          [
+            "<b>50–52</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_innerrage.png\" alt=\"\" loading=\"lazy\"> <b>Desafío</b> (3/3)",
+            "Aumenta un 20% más toda la amenaza generada en actitud defensiva mientras llevas un escudo."
+          ],
+          [
+            "<b>53–54</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldwall.png\" alt=\"\" loading=\"lazy\"> <b>Muro de escudo mejorado</b> (2/2)",
+            "Reduce 11.0 min el tiempo de reutilización de tu facultad Muro de escudo."
+          ],
+          [
+            "<b>55–59</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Crueldad</b> (5/5)",
+            "Mejora un 5% tu probabilidad de conseguir un golpe crítico con ataques cuerpo a cuerpo."
+          ],
+          [
+            "<b>60</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_magic_magearmor.png\" alt=\"\" loading=\"lazy\"> <b>Voluntad férrea</b> (1/5)",
+            "Reduce un 15% la duración de los efectos de aturdimiento y miedo sobre ti."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Aguante (15 HP/pto y más curación de Ataque de la victoria) → Defensa / Bloqueo → Fuerza → Agilidad.",
+        "rich": "• Prioridad: Aguante (15 HP/pto y más curación de Ataque de la victoria) → Defensa / Bloqueo → Fuerza → Agilidad.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Usa un arma 1M rápida (1.3–1.7 vel.) con piedra de afilar y actualiza el escudo en cada tramo.",
+        "rich": "• Usa un arma 1M rápida (1.3–1.7 vel.) con piedra de afilar y actualiza el escudo en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Revancha, Trueno, Hender armadura, Embate con escudo, Grito de guerra, Grito desmoralizador, Irritar y Bloquear con escudo."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Abrumar, Ejecutar, Seccionar y Falsa arremetida si vas puro tanque."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Carnero en Dun Morogh (Nv. 40, o montura de clase gratis en Paladín)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Enano: Minería + Herrería o Ingeniería (aprovechando Buscar tesoro en cofres) y Herboristería tras el x2 del 17 dic.",
+        "rich": "• <b>Profesiones recomendadas para Enano:</b> Minería + Herrería o Ingeniería (aprovechando Buscar tesoro en cofres) y Herboristería tras el x2 del 17 dic.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de defensa (+250 armadura 1 h), vendas al máximo, comida de Aguante y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de defensa (+250 armadura 1 h), vendas al máximo, comida de Aguante y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Enano (Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Dun Morogh hacia Forjaz, optimizada para aprovechar tus raciales y mazmorras de la Alianza:",
+        "rich": "Ruta propia saliendo de <b>Dun Morogh</b> hacia <b>Forjaz</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Alianza</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Dun Morogh</b>",
+            "Valle de Crestanevada → Kharanos → Cantera de Gol'Bolar. Usa Buscar tesoro cerca de cuevas trogg."
+          ],
+          [
+            "<b>12–19</b>",
+            "<b>Loch Modan → Páramos de Poniente</b>",
+            "Misiones fáciles en Thelsamar y luego Minas de la Muerte (17–21) usando el tren subterráneo a Ventormenta."
+          ],
+          [
+            "<b>19–26</b>",
+            "<b>Los Humedales → Bosque del Ocaso</b>",
+            "Puerto de Menethil te conecta rápido con Costa Oscura y Villa Oscura para pulls cómodos."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Tierras Altas de Arathi → Gnomeregan</b>",
+            "Gnomeregan queda al lado de Forjaz y rinde equipo excelente, igual que Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Vega de Tuercespina → Tierras Inhóspitas</b>",
+            "Caza mayor (+5 % vs Bestias) brilla en las misiones de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de oro desde nivel 48."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Cuna del Invierno → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Barrow Deeps y Cima Hyjal."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "rich": "<b>Macro 1 — Petraforma defensiva (limpiar sangrados/venenos/enfermedades)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Petraforma",
+        "rich": "#showtooltip Petraforma",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Petraforma",
+        "rich": "/cast Petraforma",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "rich": "<b>Macro 2 — Irritar bajo el cursor (pasa a Actitud defensiva)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Irritar",
+        "rich": "#showtooltip Irritar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack [harm,nodead]",
+        "rich": "/startattack [harm,nodead]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Actitud defensiva",
+        "rich": "/cast Actitud defensiva",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead] Irritar",
+        "rich": "/cast [@mouseover,harm,nodead] Irritar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Embestir con ataque automático",
+        "rich": "<b>Macro 3 — Embestir con ataque automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Embestir",
+        "rich": "#showtooltip Embestir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Embestir",
+        "rich": "/cast Embestir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Bloquear con escudo + Revancha en 1 tecla",
+        "rich": "<b>Macro 4 — Bloquear con escudo + Revancha en 1 tecla</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Revancha",
+        "rich": "#showtooltip Revancha",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Bloquear con escudo",
+        "rich": "/cast Bloquear con escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Revancha",
+        "rich": "/cast Revancha",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Muro de escudo de emergencia",
+        "rich": "<b>Macro 5 — Muro de escudo de emergencia</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Muro de escudo",
+        "rich": "#showtooltip Muro de escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Actitud defensiva",
+        "rich": "/cast Actitud defensiva",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Muro de escudo",
+        "rich": "/cast Muro de escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Azote de escudo (cortar hechizos)",
+        "rich": "<b>Macro 6 — Azote de escudo (cortar hechizos)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Azote de escudo",
+        "rich": "#showtooltip Azote de escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Azote de escudo",
+        "rich": "/cast [@mouseover,harm,nodead][] Azote de escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Buscar tesoro (activar en minimapa)",
+        "rich": "<b>Macro 7 — Buscar tesoro (activar en minimapa)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Buscar tesoro",
+        "rich": "#showtooltip Buscar tesoro",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Buscar tesoro",
+        "rich": "/cast Buscar tesoro",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: ThreatClassic2 (obligatorio), NeatPlates (ver agro por color), Questie y WeakAuras..",
+        "rich": "• <b>Addons recomendados:</b> ThreatClassic2 (obligatorio), NeatPlates (ver agro por color), Questie y WeakAuras..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Embate con escudo</b>",
+            "Shield Slam"
+          ],
+          [
+            "<b>Bloquear con escudo</b>",
+            "Shield Block"
+          ],
+          [
+            "<b>Muro de escudo</b>",
+            "Shield Wall"
+          ],
+          [
+            "<b>Hender armadura</b>",
+            "Sunder Armor"
+          ],
+          [
+            "<b>Revancha</b>",
+            "Revenge"
+          ],
+          [
+            "<b>Irritar</b>",
+            "Taunt"
+          ],
+          [
+            "<b>Petraforma</b>",
+            "Racial de Enano (traducida en el selector EN)"
+          ],
+          [
+            "<b>Precisión de artesano</b>",
+            "Racial de Enano (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Protección y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Protección y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

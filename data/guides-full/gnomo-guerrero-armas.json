@@ -1,0 +1,933 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Gnomo Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Gnomo Guerrero Armas 2H (1–60 y Furia Nv. 60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Gnomo Guerrero Armas / Furia (DPS) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). DPS cuerpo a cuerpo con arma de 2 manos del 1 al 60 (31/20/0): Lanzazo (+15 ira), Golpes de barrido, Golpe mortal al 150 % y transición a Furia al 60.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Guerrero Armas / Furia (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). DPS cuerpo a cuerpo con arma de 2 manos del 1 al 60 (31/20/0): Lanzazo (+15 ira), Golpes de barrido, Golpe mortal al 150 % y transición a Furia al 60.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Gnomo Guerrero"
+        ],
+        "rows": [
+          [
+            "<b>Buff clave a Armas (15 dic):</b> Lanzazo (Golpe con lanza) ahora <b>genera +15 de ira</b> y rompe absorciones físicas. Golpe mortal sube al <b>150 % de daño de arma</b> y Enfurecer se rehace (30 % tras cualquier golpe).",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Armas 2H aplasta a Furia doble arma entre los niveles 10 y 39."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da 15 HP/pto, vendas y comida +25 % y elixires duran 1 hora.",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Mucho menos tiempo vendándote entre combates."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Guerrero en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Armas / Furia (DPS) frente al resto de ramas de Guerrero en la versión 1.60.1:",
+        "rich": "Así rinde Armas / Furia (DPS) frente al resto de ramas de Guerrero en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Armas / Furia (DPS)</b>",
+            "S",
+            "S",
+            "S+",
+            "La mejor subida de Guerrero sin escudo (10–60) con opción de pasar a Furia 17/34/0 al 60."
+          ],
+          [
+            "<b>Protección (Tanque)</b>",
+            "A+",
+            "S+",
+            "S+",
+            "Armado al instante para tanquear las 34 mazmorras con Vanguardia y Embate con escudo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Gnomo · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Dun Morogh y tu capital principal es Forjaz. Maestros de armas clave: Buliwyf (Forjaz: hachas, mazas, armas de fuego) y Woo Ping (Ventormenta: espadas, dagas, bastones).",
+        "rich": "Tu punto de partida es <b>Dun Morogh</b> y tu capital principal es <b>Forjaz</b>. Maestros de armas clave: Buliwyf (Forjaz: hachas, mazas, armas de fuego) y Woo Ping (Ventormenta: espadas, dagas, bastones).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Golpe heroico, Grito de guerra, Embestir (4), Desgarrar (4), Trueno (6), Seccionar (8)",
+            "Lleva siempre comida, vendas y el arma 2M de mayor daño base."
+          ],
+          [
+            "<b>10–19</b>",
+            "Actitud defensiva (10), Abrumar (12), Maestría táctica (14), Desgarrar mejorado y Embestir mejorado",
+            "Desgarrar en Forever escala con Poder de Ataque y pega críticos."
+          ],
+          [
+            "<b>20–29</b>",
+            "Ataque de la victoria (20, cura 10 % tras matar), Lanzazo (25, +15 ira)",
+            "Lanzazo al 25 te regala ira en vez de gastarla."
+          ],
+          [
+            "<b>30–39</b>",
+            "Actitud rabiosa (30), Golpes de barrido (30), Torbellino (36) y misión del Hacha del Torbellino",
+            "En pulls de 2 enemigos, Golpes de barrido + Torbellino los borra al instante."
+          ],
+          [
+            "<b>40–60</b>",
+            "Golpe mortal (40, 150 % daño de arma) + 20 pts en Furia (Crueldad 5/5, Enfurecer)",
+            "Cierre 31/20/0. Al 60 puedes cambiar a Furia 17/34/0 cuando juntes índice de golpe."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Gnomo) y sinergia con Armas / Furia (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Gnomo (Alianza):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Gnomo (Alianza)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Armas / Furia (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
+            "Activa (8 s, 2 min CD): −10 % costo de maná/ira/energía y +10 % de daño o sanación directa no periódica.",
+            "Tu botón estrella en Guerrero Armas / Furia (DPS): reduce 10 % el costo de recurso y suma +10 % daño o sanación directa no periódica durante 8 s (2 min CD)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/mente_expansiva.jpg\" alt=\"\" loading=\"lazy\"> <b>Mente expansiva</b>",
+            "+5 % de recurso máximo (maná, ira hasta 105 o energía hasta 105), clave para encadenar habilidades.",
+            "+5 % de recurso máximo (ira 105), ideal para encadenar combos."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/artista_del_escape.jpg\" alt=\"\" loading=\"lazy\"> <b>Artista del escape</b>",
+            "Elimina inmovilizaciones y frenos y otorga 3 s de inmunidad a efectos de movimiento (2 min CD).",
+            "Elimina raíces y frenos con 3 s de inmunidad extra, ideal para reposicionarte o escapar."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/especializacion_de_ingenieria.jpg\" alt=\"\" loading=\"lazy\"> <b>Especialización de ingeniería</b>",
+            "Reduce un 20 % la probabilidad de fallo en explosivos y artefactos de Ingeniería.",
+            "−20 % fallos en bombas y artilugios de Ingeniería, la profesión más rentable para JcE y JcJ."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Alianza que pueden jugar Guerrero:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Alianza</b> que pueden jugar <b>Guerrero</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Humano</b>",
+            "Voluntad de supervivencia",
+            "Despiadado, El espíritu humano, Voluntad de supervivencia",
+            "Bosque de Elwynn"
+          ],
+          [
+            "<b>Enano</b>",
+            "Petraforma",
+            "Petraforma, Precisión de artesano, Caza mayor",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Elfo de la Noche</b>",
+            "Luz de Elune",
+            "Luz de Elune, Fusión de las Sombras, Presteza",
+            "Teldrassil"
+          ],
+          [
+            "<b>Gnomo (tu raza)</b>",
+            "¡Eureka!",
+            "¡Eureka!, Mente expansiva, Artista del escape",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Cielonato Orden Eminente</b>",
+            "Leer línea Ley",
+            "Bendición del viento, Leer línea Ley, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Guerrero Armas / Furia (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Lanzazo genera +15 de ira y pega extra contra objetivos montados, dragones, gigantes y escudos de absorción.",
+        "rich": "• <b>Lanzazo</b> genera <b>+15 de ira</b> y pega extra contra objetivos montados, dragones, gigantes y escudos de absorción.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Golpe mortal sube al 150 % de daño de arma tras el mantenimiento del 15 dic.",
+        "rich": "• <b>Golpe mortal</b> sube al <b>150 % de daño de arma</b> tras el mantenimiento del 15 dic.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Ataque de la victoria (20) te cura un 10 % tras cada muerte, aliviando el punto débil histórico del Guerrero.",
+        "rich": "• <b>Ataque de la victoria</b> (20) te cura un 10 % tras cada muerte, aliviando el punto débil histórico del Guerrero.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Maestría táctica viene de base desde el nivel 14 para cambiar de actitud sin perder toda la ira.",
+        "rich": "• <b>Maestría táctica</b> viene de base desde el nivel 14 para cambiar de actitud sin perder toda la ira.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 1–24 (un objetivo)",
+        "rich": "<b>Nv. 1–24 (un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Embestir → Desgarrar (si vive 9 s+) → Abrumar siempre que se ilumine → Golpe heroico con ira sobrante. Usa Ataque de la victoria tras cada baja.",
+        "rich": "Embestir → Desgarrar (si vive 9 s+) → Abrumar siempre que se ilumine → Golpe heroico con ira sobrante. Usa Ataque de la victoria tras cada baja.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 25–39 (2+ enemigos)",
+        "rich": "<b>Nv. 25–39 (2+ enemigos)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Embestir → Lanzazo (+15 ira) → Golpes de barrido → Torbellino (desde 36) → Abrumar y Golpe heroico.",
+        "rich": "Embestir → <b>Lanzazo</b> (+15 ira) → <b>Golpes de barrido</b> → <b>Torbellino</b> (desde 36) → Abrumar y Golpe heroico.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 40–60 (un objetivo y jefes)",
+        "rich": "<b>Nv. 40–60 (un objetivo y jefes)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Embestir → Lanzazo → Golpe mortal en cada enfriamiento → Desgarrar para activar Fragor de la sangre → Abrumar → Ejecutar por debajo de 20 % vida.",
+        "rich": "Embestir → <b>Lanzazo</b> → <b>Golpe mortal</b> en cada enfriamiento → <b>Desgarrar</b> para activar Fragor de la sangre → <b>Abrumar</b> → <b>Ejecutar</b> por debajo de 20 % vida.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Guerrero) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Guerrero)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–12</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_gouge.png\" alt=\"\" loading=\"lazy\"> <b>Desgarrar mejorado</b> (3/3)",
+            "Aumenta un 35% el daño de sangrado infligido por tu facultad Desgarrar."
+          ],
+          [
+            "<b>13–14</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_parry.png\" alt=\"\" loading=\"lazy\"> <b>Desvío</b> (2/5)",
+            "Aumenta tu probabilidad de parar en un 5%."
+          ],
+          [
+            "<b>15–16</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_charge.png\" alt=\"\" loading=\"lazy\"> <b>Embestir mejorado</b> (2/2)",
+            "Aumenta 6 p. la ira generada por tu facultad Cargar."
+          ],
+          [
+            "<b>17–19</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Maestría táctica mejorada</b> (3/3)",
+            "Maestría táctica te permite retener hasta 15 p. más de tu ira cuando cambias de actitud."
+          ],
+          [
+            "<b>20</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofstamina.png\" alt=\"\" loading=\"lazy\"> <b>Control de furia</b> (1/1)",
+            "Genera 1 p. de ira cada 3 s durante el combate y reduce un 30% la pérdida de ira mientras no estás en combate."
+          ],
+          [
+            "<b>21–23</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_backstab.png\" alt=\"\" loading=\"lazy\"> <b>Heridas profundas</b> (3/3)",
+            "Tus golpes críticos provocan que tu adversario sangre, lo que inflige un 60% del daño medio de tu arma cuerpo a cuerpo durante 12 s."
+          ],
+          [
+            "<b>24</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_05.png\" alt=\"\" loading=\"lazy\"> <b>Abrumar mejorado</b> (1/2)",
+            "Aumenta en un 50% la probabilidad de golpe crítico de tu facultad Abrumar."
+          ],
+          [
+            "<b>25</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_spear_01.png\" alt=\"\" loading=\"lazy\"> <b>Lanzazo</b> (1/1)",
+            "Un ataque brutal que inflige un 75% de daño con arma. Inflige un 75% de daño con arma adicional contra gigantes, dragonantes y objetivos sobre montura. Estos últimos se ven obligados a desmontar."
+          ],
+          [
+            "<b>26–27</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\"> <b>Clavar</b> (2/2)",
+            "Aumenta un 20% el bonus de daño por golpe crítico de tus facultades."
+          ],
+          [
+            "<b>28–29</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_axe_09.png\" alt=\"\" loading=\"lazy\"> <b>Especialización en armas de dos manos</b> (2/3)",
+            "Aumenta en un 6% el daño infligido con las armas cuerpo a cuerpo de dos manos."
+          ],
+          [
+            "<b>30</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_slicedice.png\" alt=\"\" loading=\"lazy\"> <b>Golpes de barrido</b> (1/1)",
+            "Tus próximos 5 ataques cuerpo a cuerpo golpearán a otro enemigo cercano."
+          ],
+          [
+            "<b>31–35</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/garrison_weaponupgrade.png\" alt=\"\" loading=\"lazy\"> <b>Maestro de armas</b> (5/5)",
+            "Tus ataques con arma cuerpo a cuerpo obtienen un beneficio según el arma en cuestión.    Hacha/arma de asta: aumenta un 5%    tu probabilidad de golpe crítico.    Maza/bastón: tus ataques ignoran    un 15% de la armadura del objetivo.    Espada: tus ataques cuerpo a cuerpo con éxito tienen un 5% de probabilidad    de desencadenar un ataque extra contra    el objetivo."
+          ],
+          [
+            "<b>36–37</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_01.png\" alt=\"\" loading=\"lazy\"> <b>Fragor de la sangre</b> (2/2)",
+            "Tus ataques cuerpo a cuerpo con el arma de mano principal contra enemigos afectados por tu Desgarrar tienen un 20% de probabilidad de permitir la activación de Abrumar."
+          ],
+          [
+            "<b>38–39</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_decisivestrike.png\" alt=\"\" loading=\"lazy\"> <b>Embate mejorado</b> (2/2)",
+            "Reduce 0.50 s el tiempo de reutilización, 5.0 s el tiempo de lanzamiento y tiempo de reutilización global y Embate ya no interrumpe ni retrasa el tiempo de ataque cuerpo a cuerpo."
+          ],
+          [
+            "<b>40</b>",
+            "Armas",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_savageblow.png\" alt=\"\" loading=\"lazy\"> <b>Golpe mortal</b> (1/1)",
+            "Un golpe sanguinario que inflige daño con arma más 85 p. y hiere al objetivo, lo que reduce un 50% la efectividad de cualquier sanación durante 10 s."
+          ],
+          [
+            "<b>41–45</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Crueldad</b> (5/5)",
+            "Mejora un 5% tu probabilidad de conseguir un golpe crítico con ataques cuerpo a cuerpo."
+          ],
+          [
+            "<b>46–50</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneclawtotem.png\" alt=\"\" loading=\"lazy\"> <b>Cólera desbocada</b> (5/5)",
+            "Te da un 60% de probabilidad de generar 1 p. de ira adicionales al infligir daño con un arma en un ataque cuerpo a cuerpo."
+          ],
+          [
+            "<b>51</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_deathscream.png\" alt=\"\" loading=\"lazy\"> <b>Aullido penetrante</b> (1/1)",
+            "Provoca que todos los enemigos situados en un radio de 10 m queden atontados y reduce su velocidad de movimiento un 50% durante 6 s."
+          ],
+          [
+            "<b>52–54</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_summonimp.png\" alt=\"\" loading=\"lazy\"> <b>Manía sangrienta</b> (3/3)",
+            "Regenera un 3% de tu salud total durante 6 s después de ser víctima de un golpe crítico o de sufrir más de un 20% de tu salud máxima en un solo ataque."
+          ],
+          [
+            "<b>55–59</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unholyfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Enfurecer</b> (5/5)",
+            "Te da un 30% de probabilidades de infligir un 10% más de daño físico 12 s después de ser víctima de cualquier ataque dañino."
+          ],
+          [
+            "<b>60</b>",
+            "Furia",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_bloodfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Golpes temerarios</b> (1/1)",
+            "Tus próximos 4 ataques cuerpo a cuerpo generan 5 p. de ira adicional. Dura 8 s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Daño por segundo y velocidad LENTA de arma 2M (3.3–3.8) → Fuerza → Aguante → Agilidad/Crítico.",
+        "rich": "• Prioridad: Daño por segundo y velocidad LENTA de arma 2M (3.3–3.8) → Fuerza → Aguante → Agilidad/Crítico.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Con Maestro de armas (45): Hacha (+5 % crítico), Maza (ignora 15 % armadura), Espada (5 % golpe extra).",
+        "rich": "• Con <b>Maestro de armas</b> (45): Hacha (+5 % crítico), Maza (ignora 15 % armadura), Espada (5 % golpe extra).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Ponte siempre piedra de afilar en el arma para daño plano barato.",
+        "rich": "• Ponte siempre piedra de afilar en el arma para daño plano barato.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Golpe mortal, Lanzazo, Torbellino, Abrumar, Desgarrar, Embestir, Grito de guerra, Ataque de la victoria y Ejecutar."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Seccionar, Trueno (si vas puro DPS) y Falsa arremetida."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Habilidades de escudo de rango alto si no vas a tanquear."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Mecazancudo en Dun Morogh (Nv. 40, o corcel gratis en Brujo)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Gnomo: Ingeniería (aprovecha −20 % fallos de Especialización de ingeniería) + Minería o Sastrería/Herboristería.",
+        "rich": "• <b>Profesiones recomendadas para Gnomo:</b> Ingeniería (aprovecha −20 % fallos de Especialización de ingeniería) + Minería o Sastrería/Herboristería.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Piedras de afilar, vendas de Primeros auxilios al máximo, Elixir de Fuerza/Aguante (1 h) y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Piedras de afilar, vendas de Primeros auxilios al máximo, Elixir de Fuerza/Aguante (1 h) y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Gnomo (Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Dun Morogh hacia Forjaz, optimizada para aprovechar tus raciales y mazmorras de la Alianza:",
+        "rich": "Ruta propia saliendo de <b>Dun Morogh</b> hacia <b>Forjaz</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Alianza</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Dun Morogh</b>",
+            "Valle de Crestanevada → Kharanos → Forjaz. Entrena varitas o armas secundarias apenas llegues a nivel 10."
+          ],
+          [
+            "<b>12–19</b>",
+            "<b>Loch Modan → Páramos de Poniente</b>",
+            "Usa el tren subterráneo de Forjaz a Ventormenta para entrar fácil a Minas de la Muerte (17–21)."
+          ],
+          [
+            "<b>19–26</b>",
+            "<b>Montañas Crestagrana → Bosque del Ocaso</b>",
+            "Villa Oscura te da cadenas con buena experiencia y tela de seda temprana."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Los Humedales → Gnomeregan</b>",
+            "Gnomeregan (29–34) y Monasterio Escarlata (30–40) te equipan entero."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Vega de Tuercespina → Tierras Altas de Arathi</b>",
+            "Zonas ideales para oro con paño de seda/mágica y recetas de Ingeniería."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras Inhóspitas</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ para asegurar oro de montura."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — ¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "rich": "<b>Macro 1 — ¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip ¡Eureka!",
+        "rich": "#showtooltip ¡Eureka!",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast ¡Eureka!",
+        "rich": "/cast ¡Eureka!",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Embestir + ataque automático",
+        "rich": "<b>Macro 2 — Embestir + ataque automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Embestir",
+        "rich": "#showtooltip Embestir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Embestir",
+        "rich": "/cast Embestir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Golpe mortal con ataque automático",
+        "rich": "<b>Macro 3 — Golpe mortal con ataque automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe mortal",
+        "rich": "#showtooltip Golpe mortal",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe mortal",
+        "rich": "/cast Golpe mortal",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Combo 1v2 (Golpes de barrido + Torbellino)",
+        "rich": "<b>Macro 4 — Combo 1v2 (Golpes de barrido + Torbellino)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpes de barrido",
+        "rich": "#showtooltip Golpes de barrido",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Actitud de batalla",
+        "rich": "/cast Actitud de batalla",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpes de barrido",
+        "rich": "/cast Golpes de barrido",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Cambio a Abrumar instantáneo",
+        "rich": "<b>Macro 5 — Cambio a Abrumar instantáneo</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Abrumar",
+        "rich": "#showtooltip Abrumar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Actitud de batalla",
+        "rich": "/cast Actitud de batalla",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Abrumar",
+        "rich": "/cast Abrumar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Ejecutar automático",
+        "rich": "<b>Macro 6 — Ejecutar automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ejecutar",
+        "rich": "#showtooltip Ejecutar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ejecutar",
+        "rich": "/cast Ejecutar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "rich": "<b>Macro 7 — Artista del escape (quitar raíces/frenos + 3 s inmune)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Artista del escape",
+        "rich": "#showtooltip Artista del escape",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Artista del escape",
+        "rich": "/cast Artista del escape",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeaponSwingTimer (obligatorio para no retrasar tu golpe blanco), ThreatClassic2, Questie y WeakAuras..",
+        "rich": "• <b>Addons recomendados:</b> WeaponSwingTimer (obligatorio para no retrasar tu golpe blanco), ThreatClassic2, Questie y WeakAuras..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Golpe mortal</b>",
+            "Mortal Strike"
+          ],
+          [
+            "<b>Lanzazo</b>",
+            "Spear Strike"
+          ],
+          [
+            "<b>Golpes de barrido</b>",
+            "Sweeping Strikes"
+          ],
+          [
+            "<b>Torbellino</b>",
+            "Whirlwind"
+          ],
+          [
+            "<b>Ataque de la victoria</b>",
+            "Victory Rush"
+          ],
+          [
+            "<b>Abrumar</b>",
+            "Overpower"
+          ],
+          [
+            "<b>¡Eureka!</b>",
+            "Racial de Gnomo (traducida en el selector EN)"
+          ],
+          [
+            "<b>Mente expansiva</b>",
+            "Racial de Gnomo (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Armas y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Armas y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

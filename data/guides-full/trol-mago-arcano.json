@@ -1,0 +1,875 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Mago Arcano — DPS (1–60 y Bandas)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Mago Arcano — DPS (1–60 y Bandas)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Trol Mago Arcano (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Ráfaga pura e Intelecto escalando en daño (32/16/3): Explosión Arcana, Cólera Arcana, Tromba de misiles, Presencia mental y Poder Arcano.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Trol Mago Arcano (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Ráfaga pura e Intelecto escalando en daño (32/16/3): Explosión Arcana, Cólera Arcana, Tromba de misiles, Presencia mental y Poder Arcano.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Trol Mago"
+        ],
+        "rows": [
+          [
+            "<b>Economía y maná (11–18 dic):</b> las pociones de maná caen al doble (17 dic), Escudo de maná R1–R5 sube +8–20 % y los elixires de Intelecto/Arcano duran 1 h.",
+            "<span class=\"badge-src b\">Blizzard 11–18 dic</span>",
+            "Arcano depende del maná máximo: estos cambios lo disparan."
+          ],
+          [
+            "<b>Comprender pergaminos y balance:</b> todos los talentos Arcanos validados contra el árbol oficial 1.60.1.",
+            "<span class=\"badge-src b\">Blizzard Forever</span>",
+            "Tu árbol 32/16/3 está sincronizado 1:1 con la Calculadora Ventana N."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Mago en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Arcano (DPS) frente al resto de ramas de Mago en la versión 1.60.1:",
+        "rich": "Así rinde Arcano (DPS) frente al resto de ramas de Mago en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Arcano (DPS)</b>",
+            "A+",
+            "S",
+            "S",
+            "Escala su daño directamente con tu Intelecto y tu maná máximo."
+          ],
+          [
+            "<b>Fuego (DPS)</b>",
+            "A",
+            "A+",
+            "S+",
+            "Ligeramente arriba en daño sostenido de jefes vulnerables al fuego."
+          ],
+          [
+            "<b>Escarcha Misiones</b>",
+            "S",
+            "S",
+            "A",
+            "Mayor control y defensa con Bloqueo/Barrera de hielo."
+          ],
+          [
+            "<b>Farm AoE Sin Ventisca</b>",
+            "S+",
+            "A",
+            "B",
+            "La mejor ruta para pulls gigantes de mundo abierto."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>10–21</b>",
+            "Canalización mejorada 5/5 (14), Concentración Arcana 5/5 (19), Tromba de misiles 2/2 (21)",
+            "Tienes Lanzamiento libre y Misiles Arcanos gratis el doble de rápidos."
+          ],
+          [
+            "<b>22–28</b>",
+            "Sutileza Arcana 2/2, Explosión Arcana (24), Impacto Arcano 3/3, Cólera Arcana (28)",
+            "Ganas tus dos motores nuevos de Forever: Explosión Arcana (acumula daño por Intelecto) y Cólera Arcana (+5 % de tu maná máximo)."
+          ],
+          [
+            "<b>29–41</b>",
+            "Meditación Arcana 3/3, Presencia mental (32), Mente Arcana 5/5, Inestabilidad 3/3, Poder Arcano (41)",
+            "+10 % Intelecto, +100 % bono crítico Arcano y +30 % daño con Poder Arcano."
+          ],
+          [
+            "<b>42–44</b>",
+            "Precisión 3/3 (Escarcha)",
+            "+6 % golpe universal para no fallar Cólera ni Misiles."
+          ],
+          [
+            "<b>45–60</b>",
+            "Incineración 5/5, Acelerante 5/5, Ignición 3/5, Explosión de Fuego mejorada 2/2, Piroexplosión (60)",
+            "Cierre exacto 32/16/3 (Mobalytics Asuna_qt, 17 dic) con combo instantáneo Presencia mental + Piroexplosión."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Trol) y sinergia con Arcano (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Trol (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Arcano (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Iracundia</b>",
+            "Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos.",
+            "+10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración rápida</b>",
+            "Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas).",
+            "Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración</b>",
+            "+20 % de regeneración de salud pasiva, con 20 % activo incluso en combate.",
+            "+20 % regeneración de vida pasiva (20 % activa incluso peleando)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza de bestias</b>",
+            "+5 % de daño infligido contra Bestias durante todo el 1–60.",
+            "+5 % daño contra Bestias durante toda tu ruta de leveo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Mago:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Mago</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>No-Muerto</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ],
+          [
+            "<b>Trol (tu raza)</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Mago Arcano (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Explosión Arcana otorga un 12 % de tu Intelecto como daño con hechizos por carga (hasta 4 cargas, pero cada carga duplica su costo de maná).",
+        "rich": "• <b>Explosión Arcana</b> otorga un 12 % de tu Intelecto como daño con hechizos por carga (hasta 4 cargas, pero cada carga duplica su costo de maná).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Cólera Arcana suma daño con hechizos igual al 5 % de tu maná máximo y acelera su casteo con Acelerante (Fuego).",
+        "rich": "• <b>Cólera Arcana</b> suma daño con hechizos igual al <b>5 % de tu maná máximo</b> y acelera su casteo con Acelerante (Fuego).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Tromba de misiles salta 40 % desde Explosión Arcana y 20 % desde Cólera Arcana, gratis y canalizando al doble de velocidad.",
+        "rich": "• <b>Tromba de misiles</b> salta 40 % desde Explosión Arcana y 20 % desde Cólera Arcana, gratis y canalizando al doble de velocidad.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mente Arcana aumenta tu Intelecto +10 % y añade +100 % daño crítico Arcano.",
+        "rich": "• <b>Mente Arcana</b> aumenta tu Intelecto +10 % y añade +100 % daño crítico Arcano.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ciclo de maná (Nv. 28–60 · un objetivo)",
+        "rich": "<b>Ciclo de maná (Nv. 28–60 · un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Lanza 2–3 Explosión Arcana para subir cargas (sin vaciarte si es pelea larga) → descarga Misiles Arcanos en cada proc de Tromba de misiles para limpiar el gasto y pegar gratis → intercala Cólera Arcana en enfriamiento.",
+        "rich": "Lanza 2–3 <b>Explosión Arcana</b> para subir cargas (sin vaciarte si es pelea larga) → descarga <b>Misiles Arcanos</b> en cada proc de <b>Tromba de misiles</b> para limpiar el gasto y pegar gratis → intercala <b>Cólera Arcana</b> en enfriamiento.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ráfaga de jefe (Presencia mental + Poder Arcano)",
+        "rich": "<b>Ráfaga de jefe (Presencia mental + Poder Arcano)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Con 3–4 cargas y racial activa enciende Poder Arcano + Presencia mental → Piroexplosión instantánea → Cólera Arcana → Misiles Arcanos con Tromba.",
+        "rich": "Con 3–4 cargas y racial activa enciende <b>Poder Arcano</b> + <b>Presencia mental</b> → <b>Piroexplosión</b> instantánea → <b>Cólera Arcana</b> → <b>Misiles Arcanos</b> con Tromba.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "AoE en mazmorras",
+        "rich": "<b>AoE en mazmorras</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Agrupa con el tanque → Fogonazo → spam de Deflagración Arcana vigilando siempre la barra de amenaza y usando Evocación + Ágata de maná.",
+        "rich": "Agrupa con el tanque → <b>Fogonazo</b> → spam de <b>Deflagración Arcana</b> vigilando siempre la barra de amenaza y usando <b>Evocación</b> + Ágata de maná.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Mago) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Mago)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\"> <b>Canalización mejorada</b> (5/5)",
+            "Da a tu hechizo Misiles Arcanos un 100% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño, y un 70% a tus hechizos Explosión Arcana y Cólera Arcana."
+          ],
+          [
+            "<b>15–19</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Concentración Arcana</b> (5/5)",
+            "Te otorga un 10% de probabilidades de entrar en el estado Lanzamiento libre después de que cualquier hechizo de daño golpee al objetivo. Lanzamiento libre reduce un 100% el coste de maná de tu siguiente hechizo de daño."
+          ],
+          [
+            "<b>20–21</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_missilebarrage.png\" alt=\"\" loading=\"lazy\"> <b>Tromba de misiles</b> (2/2)",
+            "Da a tu hechizo Explosión Arcana un 40% y a tus hechizos Cólera Arcana, Bola de Fuego, Descarga de Escarcha y Descarga de Pirofrío un 20% de probabilidad de reducir un 50% la duración de canalización de tu próximo hechizo Misiles Arcanos, de reducir un 100% el coste de maná y de disparar misiles cada 0.5 s."
+          ],
+          [
+            "<b>22–23</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\"> <b>Sutileza Arcana</b> (2/2)",
+            "Reduce la resistencia de tu objetivo a todos tus hechizos en 15 p. y reduce la amenaza causada por tus hechizos Arcanos en un 30%."
+          ],
+          [
+            "<b>24</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_blast.png\" alt=\"\" loading=\"lazy\"> <b>Explosión Arcana</b> (1/1)",
+            "Golpea al objetivo con energía e inflige 34 al 38 p. de daño Arcano. Cada vez que lances el hechizo Explosión Arcana, obtienes un 12% de tu intelecto como daño con hechizos y el coste de maná de Explosión Arcana aumenta un 100%. El efecto se acumula hasta 4 veces y dura 18 s desde el momento de la aplicación inicial."
+          ],
+          [
+            "<b>25–27</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\"> <b>Impacto Arcano</b> (3/3)",
+            "Aumenta un 6% la probabilidad de golpe crítico de tus hechizos Arcanos."
+          ],
+          [
+            "<b>28</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_netherwindpresence.png\" alt=\"\" loading=\"lazy\"> <b>Cólera Arcana</b> (1/1)",
+            "Lanza un proyectil de pura energía Arcana al objetivo enemigo, lo que inflige 122 al 146 p. de daño Arcano. Este hechizo obtiene daño con hechizos adicional equivalente al 5% de tu maná máximo."
+          ],
+          [
+            "<b>29–31</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Meditación Arcana</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>32</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Presencia mental</b> (1/1)",
+            "Tu próximo hechizo de mago con un tiempo de lanzamiento inferior a 10 segundos se convertirá en un hechizo de lanzamiento instantáneo."
+          ],
+          [
+            "<b>33–37</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_charm.png\" alt=\"\" loading=\"lazy\"> <b>Mente Arcana</b> (5/5)",
+            "Aumenta un 10% tu intelecto y un 100% el bonus de daño crítico de tus hechizos Arcanos."
+          ],
+          [
+            "<b>38–40</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_teleport.png\" alt=\"\" loading=\"lazy\"> <b>Inestabilidad Arcana</b> (3/3)",
+            "Aumenta el daño infligido con tus hechizos un 3% y tu probabilidad de golpe crítico un 3%."
+          ],
+          [
+            "<b>41</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_lightning.png\" alt=\"\" loading=\"lazy\"> <b>Poder Arcano</b> (1/1)",
+            "Durante los siguientes 15 s, tus hechizos infligen un 30% más de daño y cuestan un 30% más de maná."
+          ],
+          [
+            "<b>42–44</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_magicdamage.png\" alt=\"\" loading=\"lazy\"> <b>Precisión</b> (3/3)",
+            "Mejora un 6% tu probabilidad de golpear con todos los hechizos."
+          ],
+          [
+            "<b>45–49</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flameshock.png\" alt=\"\" loading=\"lazy\"> <b>Incineración</b> (5/5)",
+            "Aumenta un 10% la probabilidad de golpe crítico de tus hechizos Explosión de Fuego, Lanza de hielo, Explosión Arcana y Chamuscar."
+          ],
+          [
+            "<b>50–54</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flamebolt.png\" alt=\"\" loading=\"lazy\"> <b>Acelerante</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tus hechizos Bola de Fuego, Descarga de Pirofrío y Cólera Arcana."
+          ],
+          [
+            "<b>55–57</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_incinerate.png\" alt=\"\" loading=\"lazy\"> <b>Ignición</b> (3/5)",
+            "Los golpes críticos de tus hechizos de daño de Fuego hacen que el enemigo arda y reciba un 40% del daño de tu hechizo durante 4 s."
+          ],
+          [
+            "<b>58–59</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_lavaspawn.png\" alt=\"\" loading=\"lazy\"> <b>Explosión de Fuego mejorada</b> (2/2)",
+            "Reduce el tiempo de reutilización de tu hechizo Explosión de Fuego en 2 s y su alcance aumenta 15 m."
+          ],
+          [
+            "<b>60</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_fireball02.png\" alt=\"\" loading=\"lazy\"> <b>Piroexplosión</b> (1/1)",
+            "Lanza una inmensa roca abrasadora que causa 101 al 131 p. de daño de Fuego y 44 p. de daño de Fuego extra durante 12 s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Golpe con hechizos (tienes +6 % en Precisión) → Intelecto (multiplica Explosión y Cólera Arcana) → Poder con hechizos → Crítico → Espíritu.",
+        "rich": "• Prioridad: Golpe con hechizos (tienes +6 % en Precisión) → Intelecto (multiplica Explosión y Cólera Arcana) → Poder con hechizos → Crítico → Espíritu.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Para un Mago Arcano cada punto extra de Intelecto rinde doble: más maná máximo, más crítico y más daño con hechizos.",
+        "rich": "• Para un Mago Arcano cada punto extra de Intelecto rinde doble: más maná máximo, más crítico y más daño con hechizos.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Explosión Arcana, Cólera Arcana, Misiles Arcanos, Deflagración Arcana, Intelecto Arcano, Crear agua, Evocación y Armadura de mago."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Nova de Escarcha, Polimorfia y Traslación."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Descarga de Escarcha rango alto y Bola de Fuego después del nivel 28."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Raptor en Durotar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "rich": "• <b>Profesiones recomendadas para Trol:</b> Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Poder Arcano (1 h), Familiar gato (+12 Intelecto 1 h), pociones de maná (x2 drop), Ágata de maná y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Poder Arcano (1 h), Familiar gato (+12 Intelecto 1 h), pociones de maná (x2 drop), Ágata de maná y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Trol (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Islas del Eco / Sen'jin)</b>",
+            "Valle de los Retos → Poblado Sen'jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Cadenas cortas, pocos viajes y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas</b>",
+            "Alterna misiones abiertas con Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "rich": "<b>Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Iracundia",
+        "rich": "#showtooltip Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "rich": "<b>Macro 2 — Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Poder Arcano",
+        "rich": "#showtooltip Poder Arcano",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Poder Arcano",
+        "rich": "/cast Poder Arcano",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Presencia mental",
+        "rich": "/cast Presencia mental",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Piroexplosión",
+        "rich": "/cast Piroexplosión",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Cólera Arcana rápida",
+        "rich": "<b>Macro 3 — Cólera Arcana rápida</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Cólera Arcana",
+        "rich": "#showtooltip Cólera Arcana",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Cólera Arcana",
+        "rich": "/cast [@mouseover,harm,nodead][] Cólera Arcana",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Contrahechizo cortando casteo",
+        "rich": "<b>Macro 4 — Contrahechizo cortando casteo</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Contrahechizo",
+        "rich": "#showtooltip Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "rich": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)",
+        "rich": "<b>Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Regeneración rápida",
+        "rich": "#showtooltip Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Regeneración rápida",
+        "rich": "/cast Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeakAuras (rastrear cargas de Explosión Arcana y Tromba de misiles), Quartz, ThreatClassic2 y Questie..",
+        "rich": "• <b>Addons recomendados:</b> WeakAuras (rastrear cargas de Explosión Arcana y Tromba de misiles), Quartz, ThreatClassic2 y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Explosión Arcana</b>",
+            "Arcane Blast"
+          ],
+          [
+            "<b>Cólera Arcana</b>",
+            "Arcane Wrath"
+          ],
+          [
+            "<b>Misiles Arcanos</b>",
+            "Arcane Missiles"
+          ],
+          [
+            "<b>Presencia mental</b>",
+            "Presence of Mind"
+          ],
+          [
+            "<b>Poder Arcano</b>",
+            "Arcane Power"
+          ],
+          [
+            "<b>Deflagración Arcana</b>",
+            "Arcane Explosion"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Arcane Mage (Asuna_qt, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Arcane Mage (Asuna_qt, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

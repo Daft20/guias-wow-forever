@@ -56,7 +56,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Enemigos ocultos: Puñal hindú de Orgrimmar, Martillo, Hacha o Bastón de Orgrimmar (nv. 18). Cartera perdida: Brazales. Poder destructivo: Pantalones.",
-    "tip": "Lleva un Mago o Sacerdote/Chamán para cortar Onda de curación de los chamanes y alejar a Taragaman de la lava."
+    "tip": "Lleva un Mago o Sacerdote/Chamán para cortar Onda de curación de los chamanes y alejar a Taragaman de la lava.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · 1 paso rápido",
+    "prequestLabelEn": "No key · 1 quick step",
+    "isRecommended": true,
+    "recReason": "Mejor inicio Horda: sin llave, 6 misiones juntas y arma de Thrall al salir",
+    "recReasonEn": "Best Horde opener: no key, 6 stacked quests & Thrall weapon reward"
   },
   {
     "id": "02-salon-de-los-feudales",
@@ -119,7 +125,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Gran martillo de Forjaz, un arcabuz o Llamarada profunda.",
-    "tip": "Limpia los saqueadores alrededor antes de pullear a Durgen Martillo Funesto: lanza miedo en área."
+    "tip": "Limpia los saqueadores alrededor antes de pullear a Durgen Martillo Funesto: lanza miedo en área.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Prequest en Dun Morogh",
+    "prequestLabelEn": "No key · Dun Morogh drop",
+    "isRecommended": true,
+    "recReason": "Nueva en Forever bajo Forjaz: entrada sin llave y equipo temprano fuerte",
+    "recReasonEn": "New Forever dungeon under Ironforge: no key & strong early gear"
   },
   {
     "id": "03-ruinas-de-lordaeron",
@@ -177,7 +189,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Equipo de nivel 18–22 y reputación de los Renegados tras entregar en el campamento, El Sepulcro y El Apothecarium.",
-    "tip": "Si ya hiciste las cadenas del Boticario en Tirisfal y Argénteos, desbloquearás todas las misiones del recorrido en una sola visita."
+    "tip": "Si ya hiciste las cadenas del Boticario en Tirisfal y Argénteos, desbloquearás todas las misiones del recorrido en una sola visita.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Cadenas previas",
+    "prequestLabelEn": "No key · Prior zone chains"
   },
   {
     "id": "04-minas-de-la-muerte",
@@ -231,7 +246,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Armadura de la Hermandad / Túnica de los Defias y armas excelentes para subir al 25.",
-    "tip": "No olvides lootear La carta sin enviar del cuerpo de Edwin VanCleef para desbloquear la misión extra en Ventormenta."
+    "tip": "No olvides lootear La carta sin enviar del cuerpo de Edwin VanCleef para desbloquear la misión extra en Ventormenta.",
+    "prequestTier": "larga",
+    "prequestLabel": "Sin llave · Cadena Defias (6 pasos)",
+    "prequestLabelEn": "No key · Defias chain (6 steps)"
   },
   {
     "id": "05-cuevas-de-los-lamentos",
@@ -285,7 +303,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Bastón / Espada de Crestalluna / Guantes de colmillo y gran carga de XP de 18 a 24.",
-    "tip": "Al terminar los 4 señores, habla con el discípulo en la entrada para que camine hasta Naralex y aparezca Mutanus el Devorador."
+    "tip": "Al terminar los 4 señores, habla con el discípulo en la entrada para que camine hasta Naralex y aparezca Mutanus el Devorador.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Da Hoguera 5 huecos",
+    "prequestLabelEn": "No key · Drops 5-slot Campfire",
+    "isRecommended": true,
+    "recReason": "Obligatoria en Forever: cae el plano de Hoguera de oficial (5 huecos) en Lord Serpentis",
+    "recReasonEn": "Must-run in Forever: drops Journeyman Campfire (5 slots) from Lord Serpentis"
   },
   {
     "id": "06-las-mazmorras",
@@ -339,7 +363,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "XP muy densa en menos de 25 minutos y recompensas azules/verdes entre Ventormenta y los tres pueblos.",
-    "tip": "Muchos entran solo con la del Alcaide: recoge antes las de Villa Oscura, Villa del Lago y Dun Modr para sacar casi un nivel entero."
+    "tip": "Muchos entran solo con la del Alcaide: recoge antes las de Villa Oscura, Villa del Lago y Dun Modr para sacar casi un nivel entero.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · 3 zonas externas",
+    "prequestLabelEn": "No key · 3 outside zones"
   },
   {
     "id": "07-colmillo-oscuro",
@@ -388,7 +415,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Sello de Argénteos / Anillo de Arugal y equipo azul de hechicero/cazador muy duradero.",
-    "tip": "El Libro de Ur suele pasarse de largo: está sobre la mesa en la sala alta antes de salir hacia las murallas exteriores."
+    "tip": "El Libro de Ur suele pasarse de largo: está sobre la mesa en la sala alta antes de salir hacia las murallas exteriores.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Solo Nv. 18",
+    "prequestLabelEn": "No key · Just Lvl 18",
+    "isRecommended": true,
+    "recReason": "Muy rápida sin prequests largas: misiones directas en El Sepulcro y botín brutal",
+    "recReasonEn": "Fast run with minimal setup: direct Sepulcher quests & top loot"
   },
   {
     "id": "08-excavacion-los-humedales",
@@ -442,7 +475,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Excelente botín y XP de rango 24–29 en Alianza antes de dar el salto a Gnomeregan o Dalaran.",
-    "tip": "Revisa bien la reliquia titánica dentro para no salir sin activar su cadena hacia Forjaz. (Hotfix 1 dic: reducido el efecto de podredumbre Muculet)."
+    "tip": "Revisa bien la reliquia titánica dentro para no salir sin activar su cadena hacia Forjaz. (Hotfix 1 dic: reducido el efecto de podredumbre Muculet).",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Misiones dentro",
+    "prequestLabelEn": "No key · In-dungeon quests",
+    "isRecommended": true,
+    "recReason": "Nueva en Forever con cero fricción: 2 misiones arrancan al recoger la reliquia dentro",
+    "recReasonEn": "New Forever dungeon with zero friction: 2 quests start inside"
   },
   {
     "id": "09-cavernas-de-brazanegra",
@@ -487,7 +526,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Anillo / Vara de Brazanegra y muy buena experiencia para subir de 24 a 29.",
-    "tip": "Interactúa con el globo extraño en el agua para invocar al Barón Aquanis y no perder esa misión."
+    "tip": "Interactúa con el globo extraño en el agua para invocar al Barón Aquanis y no perder esa misión.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Inicia en Sierra Espolón",
+    "prequestLabelEn": "No key · Starts in Stonetalon"
   },
   {
     "id": "10-ciudad-de-dalaran",
@@ -545,7 +587,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Equipo azul de lanzador de hechizos y gran empuje hacia nivel 33.",
-    "tip": "Coordina la visita con tu paso por Costasur / Trabalomas para recoger la misión del Emisario Jacques al subir a nivel 30. (Hotfix 1 dic: corregida la palanca de la rejilla de las cloacas que se quedaba bloqueada)."
+    "tip": "Coordina la visita con tu paso por Costasur / Trabalomas para recoger la misión del Emisario Jacques al subir a nivel 30. (Hotfix 1 dic: corregida la palanca de la rejilla de las cloacas que se quedaba bloqueada).",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave cloacas + cadena previa",
+    "prequestLabelEn": "Sewer key + prior chain"
   },
   {
     "id": "11-monasterio-escarlata-cementerio",
@@ -599,7 +644,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Experiencia muy rápida para el salto de nivel 29–34 y piezas azules de los raros del Cementerio.",
-    "tip": "Si vas en grupo de 5, recuerda el límite de 5 resets/hora en Forever para organizar tus pasadas."
+    "tip": "Si vas en grupo de 5, recuerda el límite de 5 resets/hora en Forever para organizar tus pasadas.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Pide Guano del Horado",
+    "prequestLabelEn": "No key · Needs RFK guano"
   },
   {
     "id": "12-gnomeregan",
@@ -653,7 +701,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Pantalones Triprunner (bis hasta nivel 45+ en físicos) y gran cantidad de experiencia.",
-    "tip": "Cuidado con los saltos del túnel central: guarda todas las mascotas antes de saltar de los balcones para no pullear la planta baja."
+    "tip": "Cuidado con los saltos del túnel central: guarda todas las mascotas antes de saltar de los balcones para no pullear la planta baja.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave opcional · Teletransporte Horda",
+    "prequestLabelEn": "Optional key · Horde teleporter"
   },
   {
     "id": "13-monasterio-escarlata-biblioteca",
@@ -711,7 +762,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "La llave Escarlata (abre Armería y Catedral), Vara ilusoria, Escudo hipnótico y misiones Hacia el Monasterio Escarlata.",
-    "tip": "Todos los jugadores de la banda pueden lootear La llave Escarlata del cofre de Doan tras matarlo: asegura que al menos un amigo o tú la guarde."
+    "tip": "Todos los jugadores de la banda pueden lootear La llave Escarlata del cofre de Doan tras matarlo: asegura que al menos un amigo o tú la guarde.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Da Llave Escarlata",
+    "prequestLabelEn": "No key · Gives Scarlet Key",
+    "isRecommended": true,
+    "recReason": "Entrada directa sin llave y abre Armería, Catedral y Stratholme Vivo al sacar la llave",
+    "recReasonEn": "No key needed & unlocks Armory, Cathedral and Live Strat via Scarlet Key"
   },
   {
     "id": "14-la-ciudad-sumergida",
@@ -769,7 +826,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Bolsa vudú antigua (mágica/ranura), Cota de malla de explorador intrépido y gran salto de XP de 35 a 40.",
-    "tip": "Aunque la entrada esté sumergida en la costa de Tuercespina, toda la instancia es en tierra firme: no necesitas pociones de respiración dentro."
+    "tip": "Aunque la entrada esté sumergida en la costa de Tuercespina, toda la instancia es en tierra firme: no necesitas pociones de respiración dentro.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Costasur / Grom'gol",
+    "prequestLabelEn": "No key · Southshore / Grom'gol"
   },
   {
     "id": "15-horado-rajacieno",
@@ -818,7 +878,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Cadena de Charlga hacia Zahúrda Rajacieno, acceso a Corazones de fervor y anillos/varitas de nivel 32–36.",
-    "tip": "No olvides lootearte el Pergamino pequeño del cadáver de Charlga Razorflank: abre la cadena de Alianza profana en Zahúrda."
+    "tip": "No olvides lootearte el Pergamino pequeño del cadáver de Charlga Razorflank: abre la cadena de Alianza profana en Zahúrda.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Acceso directo",
+    "prequestLabelEn": "No key · Direct entry",
+    "isRecommended": true,
+    "recReason": "Excelente XP en ruta de Baldíos: el guano aquí desbloquea la cadena de Monasterio",
+    "recReasonEn": "Great Barrens XP: guano here unlocks the Scarlet Monastery quest chain"
   },
   {
     "id": "16-bastion-kroldok",
@@ -872,7 +938,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Equipo nivel 40–45 de la campaña de Riverglades y cierre de cadena en Farholde / Rom'gar.",
-    "tip": "Limpia primero las patrullas de Farholde para desbloquear las 3 misiones juntas antes de viajar a las colinas del Bastión."
+    "tip": "Limpia primero las patrullas de Farholde para desbloquear las 3 misiones juntas antes de viajar a las colinas del Bastión.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Da Hoguera 10 huecos",
+    "prequestLabelEn": "No key · Drops 10-slot Campfire",
+    "isRecommended": true,
+    "recReason": "Nueva en Forever y clave al 40+: suelta Hoguera experta (10 huecos) en Grox",
+    "recReasonEn": "New Forever highlight at 40+: drops Expert Campfire (10 slots) from Grox"
   },
   {
     "id": "17-monasterio-escarlata-armeria",
@@ -925,7 +997,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Hacia el Monasterio / En el nombre de la Luz (Espada de augurio / Hacha Huesomordedor), Segadora, Yelmo de rabioso y Hombreras de Herod.",
-    "tip": "Herod es inmune a la magia mientras gira con Torbellino: que el tanque y los melees se separen hasta que termine la animación."
+    "tip": "Herod es inmune a la magia mientras gira con Torbellino: que el tanque y los melees se separen hasta que termine la animación.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave Escarlata o Ganzúa 175",
+    "prequestLabelEn": "Scarlet Key or Lockpick 175"
   },
   {
     "id": "18-uldaman",
@@ -979,7 +1054,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Gran volumen de XP, bolsa de 14 casillas (Tesoros/Discos) y acceso a la historia de los titanes en Cima del Trueno/Forjaz.",
-    "tip": "Lleva nivel 44+ si quieres matar cómodo a Archaedas (es nivel 47): los niveles bajos fallan muchos golpes al final."
+    "tip": "Lleva nivel 44+ si quieres matar cómodo a Archaedas (es nivel 47): los niveles bajos fallan muchos golpes al final.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Collar fuera de puerta",
+    "prequestLabelEn": "No key · Drop right outside",
+    "isRecommended": true,
+    "recReason": "Sin llave y con gran densidad de XP: el Collar destrozado cae justo en la entrada",
+    "recReasonEn": "No key and high XP density: Shattered Necklace drops right outside"
   },
   {
     "id": "19-monasterio-escarlata-catedral",
@@ -1028,7 +1109,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Sombrero de Whitemane, Égida del Comandante Escarlata, Fuerza de Mograine y armas azules de recompensa de misión (Huesomordedor / Espada de augurio).",
-    "tip": "Limpia cada rincón lateral del patio antes de tocar a Mograine para evitar pulls gigantes de toda la catedral a la vez."
+    "tip": "Limpia cada rincón lateral del patio antes de tocar a Mograine para evitar pulls gigantes de toda la catedral a la vez.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave Escarlata o Ganzúa 175",
+    "prequestLabelEn": "Scarlet Key or Lockpick 175"
   },
   {
     "id": "20-zulfarrak",
@@ -1082,7 +1166,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Zanahoria en un palo (+3 % velocidad de montura), Masona de Zul'Farrak / Sul'thraze y más de un nivel entero en misiones.",
-    "tip": "Lleva la Marra de Zul'Farrak hecha antes de entrar: te da el trinket permanente de +3 % velocidad en montura al entregar Gahz'rilla."
+    "tip": "Lleva la Marra de Zul'Farrak hecha antes de entrar: te da el trinket permanente de +3 % velocidad en montura al entregar Gahz'rilla.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Marra opcional",
+    "prequestLabelEn": "No key · Optional Mallet",
+    "isRecommended": true,
+    "recReason": "Top XP/hora del 44 al 54 sin llave obligatoria: la Marra solo invoca un jefe extra",
+    "recReasonEn": "Top XP/hour from 44-54 with no required key: Mallet is only for bonus boss"
   },
   {
     "id": "21-zahurda-rajacieno",
@@ -1131,7 +1221,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Alianza profana (gran recompensa de arma/pecho/anillo), Botines de Amnennar y túnicas/espadas épicas de nivel 40+.",
-    "tip": "Nunca aceptes la segunda misión de Belnistrasz hasta que los 5 miembros del grupo hayan terminado la primera dentro de la jaula."
+    "tip": "Nunca aceptes la segunda misión de Belnistrasz hasta que los 5 miembros del grupo hayan terminado la primera dentro de la jaula.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Ojo del Frío Forever",
+    "prequestLabelEn": "No key · Forever Frost eye"
   },
   {
     "id": "22-prision-de-alcaz",
@@ -1180,7 +1273,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Rodela ligada al destino, Broche del mensajero y equipo azul previo al nivel 55.",
-    "tip": "Si buscas completar la misión oculta dentro (Mason Connery), confirma si tu grupo quiere dejar vivo al Interrogador o limpiarlo todo."
+    "tip": "Si buscas completar la misión oculta dentro (Mason Connery), confirma si tu grupo quiere dejar vivo al Interrogador o limpiarlo todo.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Cadena capitales",
+    "prequestLabelEn": "No key · Capital quest chain"
   },
   {
     "id": "23-maraudon",
@@ -1225,7 +1321,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Anillo Blackstone (Princesa Theradras), Espada/Báculo de Marca de Thrall / Resplandor de Verdant y acceso rápido con el Cetro.",
-    "tip": "Dedica la primera vuelta completa a sacar el Cetro de Celebras: todas las futuras visitas para farmeo duran la mitad de tiempo."
+    "tip": "Dedica la primera vuelta completa a sacar el Cetro de Celebras: todas las futuras visitas para farmeo duran la mitad de tiempo.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Cetro opcional",
+    "prequestLabelEn": "No key · Optional Scepter",
+    "isRecommended": true,
+    "recReason": "Mejor ruta 45–57 sin llave obligatoria: el Cetro de Celebras se hace dentro",
+    "recReasonEn": "Best 45-57 run with no required key: Celebras Scepter earned inside"
   },
   {
     "id": "24-templo-de-atalhakkar",
@@ -1274,7 +1376,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Abalorio/Objeto de misión de clase nivel 50, Hombros/Anillos de nivel 52–56 y el inicio de Esencia de Eranikus.",
-    "tip": "Apunta el orden de las 6 estatuas del piso inferior (Sur, Norte, Suroeste, Sureste, Noroeste, Noreste) o los trols te harán perder mucho tiempo."
+    "tip": "Apunta el orden de las 6 estatuas del piso inferior (Sur, Norte, Suroeste, Sureste, Noroeste, Noreste) o los trols te harán perder mucho tiempo.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Pergamino opcional",
+    "prequestLabelEn": "No key · Optional scroll"
   },
   {
     "id": "25-profundidades-de-roca-negra",
@@ -1327,7 +1432,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Acceso al Núcleo de Magma, Llave Sombratiniebla permanente, Mano de Justicia y cadena de acceso a Guarida de Onyxia.",
-    "tip": "En BRD el límite de grupo es 5 jugadores (no 10): consigue antes la Llave Sombratiniebla estando muerto para abrir el atajo de la izquierda."
+    "tip": "En BRD el límite de grupo es 5 jugadores (no 10): consigue antes la Llave Sombratiniebla estando muerto para abrir el atajo de la izquierda.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave Sombratiniebla o Ganzúa 280",
+    "prequestLabelEn": "Shadowforge Key or Lockpick 280"
   },
   {
     "id": "26-cumbre-de-roca-negra-inferior",
@@ -1380,7 +1488,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Las 3 gemas para el Sello de Ascensión (llave de UBRS), mascota Worg/Araña y la misión final para Onyxia.",
-    "tip": "Lleva el Sello de Ascensión sin adornar (cae de orcos fuera o al inicio) antes de matar a Omokk, Voone y Wyrmthalak para que te caigan las gemas."
+    "tip": "Lleva el Sello de Ascensión sin adornar (cae de orcos fuera o al inicio) antes de matar a Omokk, Voone y Wyrmthalak para que te caigan las gemas.",
+    "prequestTier": "media",
+    "prequestLabel": "Sin llave · Farmea sello UBRS",
+    "prequestLabelEn": "No key · Farms UBRS seal"
   },
   {
     "id": "27-bastion-faucenegra",
@@ -1434,7 +1545,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Anillo de Ouroboros, Sello de cabeza de águila, Anillo de Malhechor y armas/armaduras azules pre-raid nivel 58–60.",
-    "tip": "Lleva un Chamán con Tótem de Tremor o Resguardo contra el miedo: varios jefes y campeones lanzan miedo en área hacia otros pulls. (Hotfix 1 dic: criaturas exteriores regresan a distancia normal y enemigos 50+ hacen +10 % daño)."
+    "tip": "Lleva un Chamán con Tótem de Tremor o Resguardo contra el miedo: varios jefes y campeones lanzan miedo en área hacia otros pulls. (Hotfix 1 dic: criaturas exteriores regresan a distancia normal y enemigos 50+ hacen +10 % daño).",
+    "prequestTier": "larga",
+    "prequestLabel": "Requiere Neutral Timbermaw",
+    "prequestLabelEn": "Requires Neutral Timbermaw"
   },
   {
     "id": "28-cumbre-de-roca-negra-superior",
@@ -1487,7 +1601,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Acceso permanente a Guarida de Onyxia y Guarida Alanegra, Espadas gemelas de Dal'Rend y hombros/pecheras BiS pre-raid.",
-    "tip": "Lleva un Cazador para hacer kite a Drakkisath o usa la táctica clásica mientras el grupo limpia los dos guardias Drakonid."
+    "tip": "Lleva un Cazador para hacer kite a Drakkisath o usa la táctica clásica mientras el grupo limpia los dos guardias Drakonid.",
+    "prequestTier": "larga",
+    "prequestLabel": "Sello de Ascensión obligatorio",
+    "prequestLabelEn": "Seal of Ascension required"
   },
   {
     "id": "29-el-bancal-del-creador",
@@ -1540,7 +1657,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Equipo azul/pre-raid de nivel 58–60, reputación y cierre de la trama titánica en Un'Goro.",
-    "tip": "Fija la piedra de hogar en Refugio de Marshal o Silithus: llegar desde Forjaz o Entrañas lleva varios vuelos largos."
+    "tip": "Fija la piedra de hogar en Refugio de Marshal o Silithus: llegar desde Forjaz o Entrañas lleva varios vuelos largos.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Nueva Nv. 58–60",
+    "prequestLabelEn": "No key · New Lvl 58–60",
+    "isRecommended": true,
+    "recReason": "Nueva en Forever al 58–60: entras directo sin llave y con pre-BiS de nivel máximo",
+    "recReasonEn": "New Forever endgame dungeon: no key required & strong pre-BiS drops"
   },
   {
     "id": "30-la-masacre-este",
@@ -1589,7 +1712,13 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Llave creciente (abre Oeste y Norte), agua conjurada Rango 7 (para Magos en biblioteca), mineral de Torio rico y reliquias.",
-    "tip": "Persigue y mata a Pusillín en tu primer paseo: esa única Llave creciente ahorra cientos de vueltas por Feralas."
+    "tip": "Persigue y mata a Pusillín en tu primer paseo: esa única Llave creciente ahorra cientos de vueltas por Feralas.",
+    "prequestTier": "directa",
+    "prequestLabel": "Sin llave · Da Llave creciente",
+    "prequestLabelEn": "No key · Gives Crescent Key",
+    "isRecommended": true,
+    "recReason": "Mejor inicio al 58–60: sin llave y Pusillín suelta la Llave creciente para Oeste y Norte",
+    "recReasonEn": "Best 58-60 opener: no key & Pusillin drops Crescent Key for West/North"
   },
   {
     "id": "31-la-masacre-oeste",
@@ -1634,7 +1763,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Cadena de Quel'Serrar, Agua de nivel 60 (Mago), abalorios de clase/encantamiento de cabeza y piernas.",
-    "tip": "Los 5 pilones están repartidos arriba y abajo del patio central: limpia alrededor antes de tocar los cristales para no pullear fantasmales extra. (Hotfix 1 dic: Immol'thar y Tsu'zee reaparecen bien al reiniciar; mazmorras 50+ hacen +10 % daño)."
+    "tip": "Los 5 pilones están repartidos arriba y abajo del patio central: limpia alrededor antes de tocar los cristales para no pullear fantasmales extra. (Hotfix 1 dic: Immol'thar y Tsu'zee reaparecen bien al reiniciar; mazmorras 50+ hacen +10 % daño).",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave creciente o Ganzúa 300",
+    "prequestLabelEn": "Crescent Key or Lockpick 300"
   },
   {
     "id": "32-la-masacre-norte",
@@ -1679,7 +1811,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Cofre de Tributo Gordok (anillo Tarnished Elven Ring, bastón/maza azul pre-raid), bufos de +crit/+vida/+AP y Libros de Tributo.",
-    "tip": "Lleva los materiales del Traje de ogro desde casa (4 Paño rúnico, 8 Hilo rúnico, 4 Cuero basto, 1 Tanino ogro de dentro): evitarás tener que matar al capitán."
+    "tip": "Lleva los materiales del Traje de ogro desde casa (4 Paño rúnico, 8 Hilo rúnico, 4 Cuero basto, 1 Tanino ogro de dentro): evitarás tener que matar al capitán.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave creciente o Ganzúa 300",
+    "prequestLabelEn": "Crescent Key or Lockpick 300"
   },
   {
     "id": "33-scholomance",
@@ -1728,7 +1863,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Pechera / Yelmos de clase Tier 0 (Gandling), Llave esqueleto, Baratija Esencia espectral y abalorio / arma de Kirtonos y Ras.",
-    "tip": "NUNCA tires ni vendas tu baratija Esencia espectral tras matar a Kirtonos: la necesitas equipada para ver a los fantasmas fuera de Scholomance. (Hotfix 1 dic: Traquesangre / Rattlegore reaparece bien al reiniciar; mazmorras 50+ hacen +10 % daño)."
+    "tip": "NUNCA tires ni vendas tu baratija Esencia espectral tras matar a Kirtonos: la necesitas equipada para ver a los fantasmas fuera de Scholomance. (Hotfix 1 dic: Traquesangre / Rattlegore reaparece bien al reiniciar; mazmorras 50+ hacen +10 % daño).",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave esqueleto o Ganzúa",
+    "prequestLabelEn": "Skeleton Key or Lockpick"
   },
   {
     "id": "34-stratholme",
@@ -1777,7 +1915,10 @@ export const DUNGEONS = [
       }
     ],
     "rewards": "Pantalones/Cinturones Tier 0, Riendas del Corcel de la Muerte (Barón Osahendido), Sortija de Tirion / Insignia de Cruzada y Llave de la ciudad.",
-    "tip": "Stratholme limita el grupo a 5 jugadores y las cajas rojas/verdes de suministro explotan con trampa o tratan enfermedades: cura al que la abre. Desde el 1 dic 2026, el botín de Jarien y Sothos es para todo el grupo y las mazmorras 50+ hacen +10 % de daño."
+    "tip": "Stratholme limita el grupo a 5 jugadores y las cajas rojas/verdes de suministro explotan con trampa o tratan enfermedades: cura al que la abre. Desde el 1 dic 2026, el botín de Jarien y Sothos es para todo el grupo y las mazmorras 50+ hacen +10 % de daño.",
+    "prequestTier": "larga",
+    "prequestLabel": "Llave Escarlata / Ciudad o Ganzúa",
+    "prequestLabelEn": "Scarlet/City Key or Lockpick"
   }
 ];
 

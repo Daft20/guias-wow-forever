@@ -1,0 +1,885 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Orco Mago Escarcha — Misiones (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Orco Mago Escarcha — Misiones (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Orco Mago Escarcha Misiones (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). La rama más segura para subir del 1 al 60 (3/0/48): Lanza de hielo (+300 % vs congelados), Mordiescarcha, Dedos de Escarcha y Barrera de hielo.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/brujo/furia.png\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Orco Mago Escarcha Misiones (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). La rama más segura para subir del 1 al 60 (3/0/48): Lanza de hielo (+300 % vs congelados), Mordiescarcha, Dedos de Escarcha y Barrera de hielo.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Orco Mago"
+        ],
+        "rows": [
+          [
+            "<b>Barrera, Escudo de maná y Resguardos (11 dic):</b> Barrera de hielo R1–R3 +10–20 %, Escudo de maná R1–R5 +8–20 % y Resguardos +15–30 % en rangos bajos. Elixires duran 1 h.",
+            "<span class=\"badge-src b\">Blizzard 11 dic</span>",
+            "Muchísima más supervivencia en pulls dobles o enemigos élites."
+          ],
+          [
+            "<b>Dedos de Escarcha y Nova (1 dic):</b> Dedos de Escarcha salta 1 vez por oleada de Ventisca y Nova se rompe con Ventisca.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Para misiones de un objetivo usa siempre Descarga + Lanza de hielo."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Mago en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Escarcha Misiones frente al resto de ramas de Mago en la versión 1.60.1:",
+        "rich": "Así rinde Escarcha Misiones frente al resto de ramas de Mago en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Escarcha Misiones</b>",
+            "S",
+            "S",
+            "A",
+            "Máxima seguridad, control total y poco gasto de maná del 1 al 60."
+          ],
+          [
+            "<b>Fuego (DPS)</b>",
+            "A",
+            "A+",
+            "S+",
+            "El rey del daño contra jefes al 60 gracias a Ignición, Calentamiento y Combustión."
+          ],
+          [
+            "<b>Arcano (DPS)</b>",
+            "A+",
+            "S",
+            "S",
+            "Muy rápido tras Explosión Arcana (24) y Cólera Arcana (28) con gran manejo de maná."
+          ],
+          [
+            "<b>Farm AoE Sin Ventisca</b>",
+            "S+",
+            "A",
+            "B",
+            "La forma más veloz de subir si encadenas pulls de 6–8 enemigos cuerpo a cuerpo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Orco · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas 1M/2M, arcos, dagas, armas de puño) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas 1M/2M, arcos, dagas, armas de puño) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Bola de Fuego → Descarga de Escarcha (4) + Varita (5)",
+            "Alterna Descarga con varita hasta conseguir Nova de Escarcha."
+          ],
+          [
+            "<b>10–19</b>",
+            "Nova de Escarcha (10), Descarga mejorada 5/5, Mordiescarcha 3/3, Nova mejorada 2/2",
+            "Mordiescarcha congela enemigos en seco y abre combos seguros."
+          ],
+          [
+            "<b>20–28</b>",
+            "Lanza de hielo (20), Canalización 3/3, Trizar 3/3, Bloqueo de hielo (28)",
+            "Lanza de hielo hace +300 % daño a congelados con enfriamiento de 8 s."
+          ],
+          [
+            "<b>29–40</b>",
+            "Dedos de Escarcha 2/2 (31), Mordedura helada (32), Escalofrío del invierno 5/5, Barrera de hielo (40)",
+            "Al 40 te vuelves casi intocable con Barrera + Bloqueo + Mordedura helada."
+          ],
+          [
+            "<b>41–60</b>",
+            "Fragmentos 5/5, Cono mejorado 3/3, Alcance ártico 2/2, Precisión 3/3, Recuperación Arcana 3/3",
+            "Cierre exacto 3/0/48 listo para farmear y hacer mazmorras."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Orco) y sinergia con Escarcha Misiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Orco (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Orco (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Escarcha Misiones"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/furia.png\" alt=\"\" loading=\"lazy\"> <b>Furia sangrienta</b>",
+            "Activa (15 s, 2 min CD): +10 % Poder de Ataque y Poder con hechizos sin penalización de sanación en Forever.",
+            "En Mago Escarcha Misiones te da +10 % Poder de Ataque y Poder con hechizos durante 15 s sin penalización de sanación. Actívala siempre junto a tus enfriamientos ofensivos."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/firmeza.png\" alt=\"\" loading=\"lazy\"> <b>Firmeza</b>",
+            "Reduce un 20 % la duración de todos los efectos de aturdimiento recibidos.",
+            "−20 % duración de aturdimientos recibidos."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/trizar.jpg\" alt=\"\" loading=\"lazy\"> <b>Trizar maldición</b>",
+            "Elimina maldiciones y terrores activos y reduce un 5 % el daño mágico recibido durante 8 s.",
+            "Quita maldiciones/terrores y baja 5 % el daño mágico recibido durante 8 s."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/ordenar.png\" alt=\"\" loading=\"lazy\"> <b>Ordenar</b>",
+            "+5 % de daño de mascotas para Cazador y Brujo.",
+            "+5 % daño de mascotas (si juegas Cazador o Brujo)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Mago:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Mago</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco (tu raza)</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>No-Muerto</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ],
+          [
+            "<b>Trol</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Mago Escarcha Misiones",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Lanza de hielo es talento de nivel 20 (+300 % daño contra objetivos congelados).",
+        "rich": "• <b>Lanza de hielo</b> es talento de nivel 20 (+300 % daño contra objetivos congelados).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Barrera de hielo aumenta también un +15 % tu daño de Escarcha (+5 % extra mientras dura) y evita pérdida de casteo.",
+        "rich": "• <b>Barrera de hielo</b> aumenta también un +15 % tu daño de Escarcha (+5 % extra mientras dura) y evita pérdida de casteo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Escalofrío del invierno ahora potencia brutalmente tu siguiente Cono de frío al acumular 5 cargas.",
+        "rich": "• <b>Escalofrío del invierno</b> ahora potencia brutalmente tu siguiente <b>Cono de frío</b> al acumular 5 cargas.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 1–19",
+        "rich": "<b>Nv. 1–19</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Abre con Descarga de Escarcha desde rango máximo → Nova si se acerca → da 2 pasos atrás → Descarga de Escarcha o varita.",
+        "rich": "Abre con Descarga de Escarcha desde rango máximo → Nova si se acerca → da 2 pasos atrás → Descarga de Escarcha o varita.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 20–60 (un objetivo)",
+        "rich": "<b>Nv. 20–60 (un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Descarga de Escarcha → si Mordiescarcha congela o salta Dedos de Escarcha, lanza Lanza de hielo al instante → vuelve a Descarga. Usa Cono de frío cuando acumules 5 cargas de Escalofrío del invierno.",
+        "rich": "Descarga de Escarcha → si Mordiescarcha congela o salta Dedos de Escarcha, lanza <b>Lanza de hielo</b> al instante → vuelve a Descarga. Usa Cono de frío cuando acumules 5 cargas de Escalofrío del invierno.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Emergencia (2+ enemigos)",
+        "rich": "<b>Emergencia (2+ enemigos)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Escarcha → Traslación o paso lateral → Lanza de hielo al más débil → Bloqueo de hielo + Mordedura helada si te acorralan.",
+        "rich": "Nova de Escarcha → Traslación o paso lateral → Lanza de hielo al más débil → Bloqueo de hielo + Mordedura helada si te acorralan.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Mago) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Mago)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostbolt02.png\" alt=\"\" loading=\"lazy\"> <b>Descarga de Escarcha mejorada</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tu hechizo Descarga de Escarcha."
+          ],
+          [
+            "<b>15–17</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostarmor.png\" alt=\"\" loading=\"lazy\"> <b>Mordiescarcha</b> (3/3)",
+            "Da a tus efectos de escalofrío un 15% de probabilidad de congelar al objetivo durante 5 s."
+          ],
+          [
+            "<b>18–19</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_freezingbreath.png\" alt=\"\" loading=\"lazy\"> <b>Nova de Escarcha mejorada</b> (2/2)",
+            "Reduce el tiempo de regeneración de tu hechizo Nova de Escarcha en 4 s."
+          ],
+          [
+            "<b>20</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostblast.png\" alt=\"\" loading=\"lazy\"> <b>Lanza de hielo</b> (1/1)",
+            "Inflige 28 al 32 p. de daño de Escarcha a un objetivo enemigo. Inflige un 300% más de daño contra objetivos congelados."
+          ],
+          [
+            "<b>21–23</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_stun.png\" alt=\"\" loading=\"lazy\"> <b>Canalización de Escarcha</b> (3/3)",
+            "Reduce el coste de maná de Hechizo de Escarcha en un 15% y reduce la amenaza causada por tu Hechizo de Escarcha en un 30%."
+          ],
+          [
+            "<b>24</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_icestorm.png\" alt=\"\" loading=\"lazy\"> <b>Ventisca mejorada</b> (1/3)",
+            "Añade un efecto de escalofrío al hechizo Ventisca. Este efecto disminuye un 40% la velocidad de movimiento durante 1.5 s."
+          ],
+          [
+            "<b>25–27</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostshock.png\" alt=\"\" loading=\"lazy\"> <b>Trizar</b> (3/3)",
+            "Aumenta un 50% la probabilidad de golpe crítico de todos tus hechizos contra objetivos congelados."
+          ],
+          [
+            "<b>28</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frost.png\" alt=\"\" loading=\"lazy\"> <b>Bloqueo de hielo</b> (1/1)",
+            "Te envuelve un bloque de hielo que te protege de todos los ataques físicos y hechizos durante 10 s, pero durante ese tiempo no puedes atacar, moverte ni usar hechizos."
+          ],
+          [
+            "<b>29</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_wisp.png\" alt=\"\" loading=\"lazy\"> <b>Escarcha permanente</b> (1/3)",
+            "Aumenta un 33% la duración de los efectos de escalofrío y reduce un 10% más la velocidad del objetivo."
+          ],
+          [
+            "<b>30–31</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_wintersgrasp.png\" alt=\"\" loading=\"lazy\"> <b>Dedos de Escarcha</b> (2/2)",
+            "Da a tus efectos de enfriamiento un 15% de probabilidad de otorgarte el efecto de Dedos de Escarcha, que hace que tu(s) siguiente(s) 2 hechizos trate(n) al objetivo como si estuviese congelado. Dura 15 s."
+          ],
+          [
+            "<b>32</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_wizardmark.png\" alt=\"\" loading=\"lazy\"> <b>Mordedura helada</b> (1/1)",
+            "Termina el tiempo de reutilización restante de todos tus otros hechizos de Escarcha."
+          ],
+          [
+            "<b>33–34</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\"> <b>Fragmentos de hielo</b> (2/5)",
+            "Aumenta en un 100% el daño extra de golpe crítico con tus hechizos de Escarcha."
+          ],
+          [
+            "<b>35–39</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_chillingblast.png\" alt=\"\" loading=\"lazy\"> <b>Escalofrío del invierno</b> (5/5)",
+            "Otorga a tus hechizos Lanza de hielo potenciados con Descarga de Escarcha y Dedos de Escarcha un 100% de probabilidad de aplicar Escalofrío invernal, lo que aumenta un 20% el daño recibido por el objetivo de tu siguiente Cono de frío y obtiene un 7% adicional de tu daño con hechizos, acumulándose hasta 5 veces."
+          ],
+          [
+            "<b>40</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_lament.png\" alt=\"\" loading=\"lazy\"> <b>Barrera de hielo</b> (1/1)",
+            "Te protege con un escudo que absorbe [448 + (Poder con hechizos de escarcha * 0.1) * (1)] p. de daño y aumenta un 15% tu daño de Escarcha durante 1 min. Mientras tengas la protección, tu daño de Escarcha aumenta un 5% más y no pierdes tiempo de lanzamiento por recibir daño."
+          ],
+          [
+            "<b>41–43</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\"> <b>Fragmentos de hielo</b> (3/5)",
+            "Aumenta en un 100% el daño extra de golpe crítico con tus hechizos de Escarcha."
+          ],
+          [
+            "<b>44–46</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_glacier.png\" alt=\"\" loading=\"lazy\"> <b>Cono de frío mejorado</b> (3/3)",
+            "Aumenta en un 35% el daño causado con tu hechizo Cono de frío."
+          ],
+          [
+            "<b>47–48</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_darkritual.png\" alt=\"\" loading=\"lazy\"> <b>Alcance ártico</b> (2/2)",
+            "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%."
+          ],
+          [
+            "<b>49–51</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_magicdamage.png\" alt=\"\" loading=\"lazy\"> <b>Precisión</b> (3/3)",
+            "Mejora un 6% tu probabilidad de golpear con todos los hechizos."
+          ],
+          [
+            "<b>52–53</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_icestorm.png\" alt=\"\" loading=\"lazy\"> <b>Ventisca mejorada</b> (2/3)",
+            "Añade un efecto de escalofrío al hechizo Ventisca. Este efecto disminuye un 40% la velocidad de movimiento durante 1.5 s."
+          ],
+          [
+            "<b>54–55</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_wisp.png\" alt=\"\" loading=\"lazy\"> <b>Escarcha permanente</b> (2/3)",
+            "Aumenta un 33% la duración de los efectos de escalofrío y reduce un 10% más la velocidad del objetivo."
+          ],
+          [
+            "<b>56–57</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostward.png\" alt=\"\" loading=\"lazy\"> <b>Custodia de Escarcha</b> (2/2)",
+            "Aumenta un 30% la armadura y las resistencias otorgadas por tus hechizos Armadura de Escarcha y Armadura de hielo. Además, otorga a tu Resguardo contra la Escarcha un 20% de probabilidad de eludir el hechizo de daño resguardado y aumenta un 20% la cantidad absorbida por tu Barrera de hielo y tu Resguardo contra la Escarcha."
+          ],
+          [
+            "<b>58–60</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_arcaneresilience.png\" alt=\"\" loading=\"lazy\"> <b>Recuperación Arcana</b> (3/3)",
+            "Aumenta tu armadura un valor equivalente al 75% de tu intelecto."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Poder de Escarcha / hechizos → Intelecto → Aguante → Espíritu.",
+        "rich": "• Prioridad: Poder de Escarcha / hechizos → Intelecto → Aguante → Espíritu.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Varitas: Varita mágica menor (5), superior (13) y Cetro de lápida (18, Brazanegra).",
+        "rich": "• Varitas: Varita mágica menor (5), superior (13) y Cetro de lápida (18, Brazanegra).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Descarga de Escarcha, Lanza de hielo, Nova de Escarcha, Cono de frío, Barrera de hielo, Intelecto Arcano, Crear agua y Traslación."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Polimorfia (sube a R2/R3 solo para mazmorras 50+) y Contrahechizo."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Bola de Fuego, Piroexplosión y Misiles Arcanos después del nivel 20."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Lobo de batalla en Orgrimmar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Orco: Desuello + Herboristería (x2 hierbas desde el 17 dic) o Minería + Herrería para armas tempranas.",
+        "rich": "• <b>Profesiones recomendadas para Orco:</b> Desuello + Herboristería (x2 hierbas desde el 17 dic) o Minería + Herrería para armas tempranas.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Escarcha (1 h), Pergamino de familiar gato (Nv. 25, +12 Intelecto 1 h), agua conjurada y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Escarcha (1 h), Pergamino de familiar gato (Nv. 25, +12 Intelecto 1 h), agua conjurada y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Orco (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar</b>",
+            "Valle de los Retos → Cerrotajo → Orgrimmar. No olvides entrenar armas y comprar bolsas baratas antes de cruzar a El Cruce."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Misiones encadenadas en El Cruce, Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Vallefresno / Sierra Espolón</b>",
+            "Misiones fluidas y acceso rápido a Castillo de Colmillo Oscuro (22–26) y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas / Arathi</b>",
+            "La Meseta y las alas del Monasterio Escarlata (30–40) entregan mejoras directas."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango / Tierras Inhóspitas</b>",
+            "Hemet Nesingwary (33–38) para armas y granjas de Arathi para oro."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "rich": "<b>Macro 1 — Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Furia sangrienta",
+        "rich": "#showtooltip Furia sangrienta",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Furia sangrienta",
+        "rich": "/cast Furia sangrienta",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Bloqueo de hielo (entrar y salir con 1 tecla)",
+        "rich": "<b>Macro 2 — Bloqueo de hielo (entrar y salir con 1 tecla)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Bloqueo de hielo",
+        "rich": "#showtooltip Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cancelaura Bloqueo de hielo",
+        "rich": "/cancelaura Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Bloqueo de hielo",
+        "rich": "/cast Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Polimorfia al enemigo bajo el cursor",
+        "rich": "<b>Macro 3 — Polimorfia al enemigo bajo el cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Polimorfia",
+        "rich": "#showtooltip Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "rich": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Contrahechizo cortando tu casteo actual",
+        "rich": "<b>Macro 4 — Contrahechizo cortando tu casteo actual</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Contrahechizo",
+        "rich": "#showtooltip Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "rich": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "rich": "<b>Macro 6 — Trizar maldición (limpiar maldición + −5 % daño mágico)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Trizar maldición",
+        "rich": "#showtooltip Trizar maldición",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Trizar maldición",
+        "rich": "/cast Trizar maldición",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Quartz, WeakAuras (para procs de Dedos de Escarcha), ThreatClassic2 y Questie..",
+        "rich": "• <b>Addons recomendados:</b> Quartz, WeakAuras (para procs de Dedos de Escarcha), ThreatClassic2 y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Descarga de Escarcha</b>",
+            "Frostbolt"
+          ],
+          [
+            "<b>Lanza de hielo</b>",
+            "Ice Lance"
+          ],
+          [
+            "<b>Nova de Escarcha</b>",
+            "Frost Nova"
+          ],
+          [
+            "<b>Barrera de hielo</b>",
+            "Ice Barrier"
+          ],
+          [
+            "<b>Mordedura helada</b>",
+            "Cold Snap"
+          ],
+          [
+            "<b>Bloqueo de hielo</b>",
+            "Ice Block"
+          ],
+          [
+            "<b>Furia sangrienta</b>",
+            "Racial de Orco (traducida en el selector EN)"
+          ],
+          [
+            "<b>Firmeza</b>",
+            "Racial de Orco (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Mage Forever y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Mage Forever y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

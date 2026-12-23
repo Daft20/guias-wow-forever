@@ -1,0 +1,874 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Sacerdote Disciplina (1–60 y Bandas)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Sacerdote Disciplina (1–60 y Bandas)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Trol Sacerdote Disciplina (Sanador / Subida) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Sube casi inmortal del 1 al 60 y sana cualquier mazmorra o banda (32/14/5) con Amparo de alma, Penitencia doble e Infusión de poder 2x1.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Trol Sacerdote Disciplina (Sanador / Subida) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Sube casi inmortal del 1 al 60 y sana cualquier mazmorra o banda (32/14/5) con Amparo de alma, Penitencia doble e Infusión de poder 2x1.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Trol Sacerdote"
+        ],
+        "rows": [
+          [
+            "<b>Buff masivo a Disciplina (15 dic):</b> Penitencia +100 % sanación base, Amparo de alma −60 % costo de maná en escudos e Infusión de poder se aplica SIEMPRE también a ti mismo.",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Cambia por completo la comodidad en subida y bandas Fase 1."
+          ],
+          [
+            "<b>Escudo mejorado en rangos bajos (11 dic):</b> Palabra de poder: escudo R1–R9 sube entre +7 % y +30 % su absorción.",
+            "<span class=\"badge-src b\">Blizzard 11 dic</span>",
+            "Recibes poquísimo daño real al subir del 6 al 50."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Sacerdote en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Disciplina (Sanador / Subida) frente al resto de ramas de Sacerdote en la versión 1.60.1:",
+        "rich": "Así rinde Disciplina (Sanador / Subida) frente al resto de ramas de Sacerdote en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Disciplina (Sanador / Subida)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Combina escudos gigantes, Penitencia ofensiva/curativa e Infusión de poder 2x1."
+          ],
+          [
+            "<b>Sombras (DPS)</b>",
+            "S+",
+            "A",
+            "S",
+            "El mejor DPS constante para subir en solitario con Transfusión de espíritu y Forma de las Sombras."
+          ],
+          [
+            "<b>Sagrado (Sanador puro)</b>",
+            "B",
+            "S",
+            "S",
+            "Especializado en Rezo de alivio y curación de banda, aunque menos ágil que Disciplina para subir."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Punición, Palabra de las Sombras: Dolor (4), Escudo (6), Renovar (8) + Varita (5)",
+            "Compra Varita mágica menor al 5 en subasta o con Encantamiento."
+          ],
+          [
+            "<b>10–19</b>",
+            "Especialización en varitas 2/2, Poder en la Luz 5/5, Disciplinas gemelas",
+            "Tu varita hace +25 % de daño y Punición pega más sobre enemigos con Dolor."
+          ],
+          [
+            "<b>20–29</b>",
+            "Peste devoradora (20, gratis para todas las razas), Meditación, Enfoque interno",
+            "Enfoque interno te regala un hechizo gratis y con +25 % crítico."
+          ],
+          [
+            "<b>30–39</b>",
+            "Amparo de alma (escudos baratos), Penitencia (ofensiva o curativa)",
+            "Al aprender Penitencia ya limpias enemigos y curas tanques como un camión."
+          ],
+          [
+            "<b>40–49</b>",
+            "Égida divina y Esperanza renovada",
+            "Los críticos curativos dejan un escudo automático extra sobre el tanque."
+          ],
+          [
+            "<b>50–60</b>",
+            "Infusión de poder (2x1 tras el 15 dic) + cierre 32/14/5",
+            "Listo para sanar Barrow Deeps y Cima Hyjal sin resetear talentos."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Trol) y sinergia con Disciplina (Sanador / Subida)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Trol (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Disciplina (Sanador / Subida)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Iracundia</b>",
+            "Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos.",
+            "+10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración rápida</b>",
+            "Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas).",
+            "Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración</b>",
+            "+20 % de regeneración de salud pasiva, con 20 % activo incluso en combate.",
+            "+20 % regeneración de vida pasiva (20 % activa incluso peleando)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza de bestias</b>",
+            "+5 % de daño infligido contra Bestias durante todo el 1–60.",
+            "+5 % daño contra Bestias durante toda tu ruta de leveo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Sacerdote:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Sacerdote</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>No-Muerto</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ],
+          [
+            "<b>Trol (tu raza)</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Sacerdote Disciplina (Sanador / Subida)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Infusión de poder (15 dic) ahora se duplica sobre el Sacerdote aunque se la lances a un mago o brujo aliado.",
+        "rich": "• <b>Infusión de poder</b> (15 dic) ahora se duplica sobre el Sacerdote aunque se la lances a un mago o brujo aliado.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Penitencia sirve tanto para reventar a un enemigo como para levantar de golpe al tanque.",
+        "rich": "• <b>Penitencia</b> sirve tanto para reventar a un enemigo como para levantar de golpe al tanque.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Peste devoradora la aprenden TODAS las razas de Sacerdote al nivel 20 en WoW Forever.",
+        "rich": "• <b>Peste devoradora</b> la aprenden TODAS las razas de Sacerdote al nivel 20 en WoW Forever.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Amparo de alma y el buff a Palabra de poder: escudo te vuelven una pared casi intocable.",
+        "rich": "• <b>Amparo de alma</b> y el buff a <b>Palabra de poder: escudo</b> te vuelven una pared casi intocable.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Subida 1–60 (en solitario)",
+        "rich": "<b>Subida 1–60 (en solitario)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Palabra de poder: escudo → Fuego Sagrado (si está listo) → Dolor → Penitencia (ofensiva) → Punición y remata con varita para activar la regla de los 5 s.",
+        "rich": "Palabra de poder: escudo → Fuego Sagrado (si está listo) → Dolor → Penitencia (ofensiva) → Punición y remata con varita para activar la regla de los 5 s.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad de sanación en mazmorras",
+        "rich": "<b>Prioridad de sanación en mazmorras</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Mantén Escudo + Renovar sobre el tanque antes del pull → Penitencia en daño medio/alto → Destello curativo solo en urgencia → Sanación superior en picos grandes → Rezo de alivio si tienes acceso.",
+        "rich": "Mantén Escudo + Renovar sobre el tanque antes del pull → Penitencia en daño medio/alto → Destello curativo solo en urgencia → Sanación superior en picos grandes → Rezo de alivio si tienes acceso.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Bandas (soporte Infusión de poder)",
+        "rich": "<b>Bandas (soporte Infusión de poder)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Tira Infusión de poder a tu mejor mago o brujo (también la recibes tú) y aprovecha los 15 s para encadenar escudos y Penitencias críticas creando Égida divina.",
+        "rich": "Tira Infusión de poder a tu mejor mago o brujo (también la recibes tú) y aprovecha los 15 s para encadenar escudos y Penitencias críticas creando Égida divina.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Sacerdote) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Sacerdote)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–11</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_wand_01.png\" alt=\"\" loading=\"lazy\"> <b>Especialización en varitas</b> (2/2)",
+            "Aumenta el daño con varitas en un 25%."
+          ],
+          [
+            "<b>12–16</b>",
+            "Sombras",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_requiem.png\" alt=\"\" loading=\"lazy\"> <b>Transfusión de espíritu</b> (5/5)",
+            "Te da un 100% de probabilidad de aumentar tu espíritu un 100% durante 15 s después de matar a un objetivo no trivial o cuando muera un enemigo afectado por tu Abrazo vampírico. Mientras dure, el 50% de tu regeneración de maná continuará mientras lanzas hechizos."
+          ],
+          [
+            "<b>17–19</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_searinglight.png\" alt=\"\" loading=\"lazy\"> <b>Poder en la Luz</b> (3/5)",
+            "Tus hechizos Punición y Penitencia infligen un 10% más de daño a los objetivos afectados por tu Fuego Sagrado o Palabra de las Sombras: dolor."
+          ],
+          [
+            "<b>20–24</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Fuerza mental</b> (5/5)",
+            "Aumenta un 10% tu intelecto total."
+          ],
+          [
+            "<b>25–27</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_powerwordshield.png\" alt=\"\" loading=\"lazy\"> <b>Poder de la palabra mejorado: escudo</b> (3/3)",
+            "Aumenta la absorción de daño de tu Palabra de poder: escudo en un 20%."
+          ],
+          [
+            "<b>28–30</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Meditación</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>31</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_pureofheart.png\" alt=\"\" loading=\"lazy\"> <b>Amparo de alma</b> (1/1)",
+            "Reduce 4 s el tiempo de reutilización de tu hechizo Palabra de poder: escudo y un 15% su coste de maná."
+          ],
+          [
+            "<b>32–34</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_innerfire.png\" alt=\"\" loading=\"lazy\"> <b>Fuego interno mejorado</b> (3/3)",
+            "Aumenta un 45% el bonus de armadura de tu hechizo Fuego interno y 12 sus cargas totales."
+          ],
+          [
+            "<b>35</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_penance.png\" alt=\"\" loading=\"lazy\"> <b>Penitencia</b> (1/1)",
+            "Lanza una salva de luz Sagrada al objetivo que inflige 45 p. de daño Sagrado a un enemigo o aplica 134 p. de sanación a un aliado de forma instantánea y cada 1 s durante 2 s."
+          ],
+          [
+            "<b>36–40</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_holyprotection.png\" alt=\"\" loading=\"lazy\"> <b>Esperanza renovada</b> (5/5)",
+            "Las sanaciones de Sanación relámpago, Sanación inferior, Sanar, Sanación superior y Penitencia tienen un 10% más de probabilidad de golpe crítico al lanzarlos a objetivos con Alma debilitada, y reducen 5 s la duración restante de Alma debilitada del objetivo."
+          ],
+          [
+            "<b>41–43</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_devineaegis.png\" alt=\"\" loading=\"lazy\"> <b>Égida divina</b> (3/3)",
+            "Las sanaciones críticas no periódicas crean un escudo protector sobre el objetivo que absorbe el 15% de la cantidad sanada. Absorbe (20 * 60) p. de daño y dura 12 s."
+          ],
+          [
+            "<b>44</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque interno</b> (1/1)",
+            "Al activarse, reduce un 100% el coste de maná de tu próximo hechizo y aumenta su probabilidad de efecto crítico un 25% si se trata de un hechizo no periódico capaz de infligir efectos críticos."
+          ],
+          [
+            "<b>45</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_powerinfusion.png\" alt=\"\" loading=\"lazy\"> <b>Infusión de poder</b> (1/1)",
+            "Imbuye de poder al objetivo, lo que aumenta su daño con hechizos y la sanación un 20% durante 15 s."
+          ],
+          [
+            "<b>46</b>",
+            "Disciplina",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_sealofvengeance.png\" alt=\"\" loading=\"lazy\"> <b>Disciplinas gemelas</b> (1/5)",
+            "Aumenta un 5% el daño y la sanación de tus hechizos de lanzamiento instantáneo."
+          ],
+          [
+            "<b>47–51</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_sealofsalvation.png\" alt=\"\" loading=\"lazy\"> <b>Especialización Sagrada</b> (5/5)",
+            "Aumenta un 5% la probabilidad de efecto crítico de tus hechizos Sagrados."
+          ],
+          [
+            "<b>52–56</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_sealofwrath.png\" alt=\"\" loading=\"lazy\"> <b>Furia divina</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tus hechizos Punición, Fuego Sagrado, Sanación y Sanación superior."
+          ],
+          [
+            "<b>57</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_holynova.png\" alt=\"\" loading=\"lazy\"> <b>Nova Sagrada</b> (1/1)",
+            "Provoca una explosión de Luz Sagrada alrededor del taumaturgo que inflige 26 al 30 p. de daño Sagrado a todos los objetivos enemigos en un radio de 10 m y sana 50 al 57 p. a todos los miembros del grupo en un radio de 10 m. Estos efectos no generan amenaza."
+          ],
+          [
+            "<b>58–60</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_layonhands.png\" alt=\"\" loading=\"lazy\"> <b>Inspiración</b> (3/3)",
+            "Tus sanaciones críticas no periódicas aumentan un 25% la armadura de tu objetivo durante 15 s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Poder de sanación/hechizos → Espíritu → Intelecto → Aguante.",
+        "rich": "• Prioridad: Poder de sanación/hechizos → Espíritu → Intelecto → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Varitas clave al subir: Varita mágica menor (5), Varita mágica superior (13) y Cetro de lápida (18, Brazanegra).",
+        "rich": "• Varitas clave al subir: Varita mágica menor (5), Varita mágica superior (13) y Cetro de lápida (18, Brazanegra).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• No descuides el Espíritu porque Meditación + Transfusión de espíritu (5 pts en Sombras) te mantienen sin parar a beber.",
+        "rich": "• No descuides el Espíritu porque Meditación + Transfusión de espíritu (5 pts en Sombras) te mantienen sin parar a beber.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Palabra de poder: escudo, Dolor, Penitencia, Punición, Renovar, Destello curativo, Sanación superior y Palabra de poder: entereza."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Alarido psíquico y Disipar magia ofensiva si solo curas."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Explosión mental y rangos altos de Quemar maná si te mantienes en Disciplina."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Raptor en Durotar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "rich": "• <b>Profesiones recomendadas para Trol:</b> Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Pociones de maná (ahora caen el doble), Aceite de maná menor/brillante, elixir de Espíritu de 1 h y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Pociones de maná (ahora caen el doble), Aceite de maná menor/brillante, elixir de Espíritu de 1 h y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Trol (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Islas del Eco / Sen'jin)</b>",
+            "Valle de los Retos → Poblado Sen'jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Cadenas cortas, pocos viajes y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas</b>",
+            "Alterna misiones abiertas con Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "rich": "<b>Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Iracundia",
+        "rich": "#showtooltip Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Escudo al cursor (o a ti mismo)",
+        "rich": "<b>Macro 2 — Escudo al cursor (o a ti mismo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Palabra de poder: escudo",
+        "rich": "#showtooltip Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "rich": "/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Penitencia inteligente (cura aliado o pega enemigo)",
+        "rich": "<b>Macro 3 — Penitencia inteligente (cura aliado o pega enemigo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Penitencia",
+        "rich": "#showtooltip Penitencia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists,nodead][] Penitencia",
+        "rich": "/cast [@mouseover,exists,nodead][] Penitencia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Infusión de poder al cursor o a ti",
+        "rich": "<b>Macro 4 — Infusión de poder al cursor o a ti</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Infusión de poder",
+        "rich": "#showtooltip Infusión de poder",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Infusión de poder",
+        "rich": "/cast [@mouseover,help,nodead][@player] Infusión de poder",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Renovar al cursor",
+        "rich": "<b>Macro 6 — Renovar al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Renovar",
+        "rich": "#showtooltip Renovar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Renovar",
+        "rich": "/cast [@mouseover,help,nodead][@player] Renovar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Regeneración rápida (curar 50 % HP en 6 s)",
+        "rich": "<b>Macro 7 — Regeneración rápida (curar 50 % HP en 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Regeneración rápida",
+        "rich": "#showtooltip Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Regeneración rápida",
+        "rich": "/cast Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: VuhDo o Grid2 (para rastrear Alma debilitada y escudos), Clique, Questie y WeakAuras..",
+        "rich": "• <b>Addons recomendados:</b> VuhDo o Grid2 (para rastrear Alma debilitada y escudos), Clique, Questie y WeakAuras..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Infusión de poder</b>",
+            "Power Infusion"
+          ],
+          [
+            "<b>Penitencia</b>",
+            "Penance"
+          ],
+          [
+            "<b>Amparo de alma</b>",
+            "Soul Warding"
+          ],
+          [
+            "<b>Égida divina</b>",
+            "Divine Aegis"
+          ],
+          [
+            "<b>Palabra de poder: escudo</b>",
+            "Power Word: Shield"
+          ],
+          [
+            "<b>Peste devoradora</b>",
+            "Devouring Plague"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Wowhead Forever y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Wowhead Forever y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

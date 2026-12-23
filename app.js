@@ -1,19 +1,45 @@
-import { GUIDES, CLASS_COLORS } from './data/guides.js?v=20261222a';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261222a';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES } from './data/talents-mago.js';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261214e';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261214e';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA } from './data/talents-druida.js';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261214e';
-import { renderTalentCalculator } from './talent-calc.js?v=20261130d';
-import { enrichSpells } from './data/spell-icons.js';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261215a';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223j';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223j';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223j';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223j';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223j';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223j';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223j';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223j';
+import { renderTalentCalculator } from './talent-calc.js?v=20261223j';
+import { enrichSpells } from './data/spell-icons.js?v=20261223j';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223j';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223j';
+import {
+  CONSUMABLE_SPECS,
+  CLASS_BUFF_OPTIONS,
+  CAMPFIRE_BLUEPRINTS,
+  FOREVER_ADDONS,
+  DEFAULT_SELF_BUFFS,
+  MIN_AH_STOCK,
+  formatItemEffect,
+  formatDuration,
+  buildConsumablePlan
+} from './data/consumables.js?v=20261223j';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223j';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223j';
 
 const PRESETS_BY_CLASS = {
   Mago: {
-    presets: { 'mago-aoe': ORDER_MAGO_AOE, 'mago-arcano-early': ORDER_MAGO_ARCANO_EARLY, 'mago-misiones': ORDER_MAGO_MISIONES },
-    labels: { 'mago-aoe': 'Escarcha AoE Sin Ventisca (19/0/32)', 'mago-arcano-early': 'Arcano Temprano AoE (Nv. 10–25)', 'mago-misiones': 'Escarcha Misiones (3/0/48)' },
+    presets: {
+      'mago-aoe': ORDER_MAGO_AOE,
+      'mago-arcano-early': ORDER_MAGO_ARCANO_EARLY,
+      'mago-misiones': ORDER_MAGO_MISIONES,
+      'mago-fuego': ORDER_MAGO_FUEGO,
+      'mago-arcano': ORDER_MAGO_ARCANO
+    },
+    labels: {
+      'mago-aoe': 'Escarcha AoE Sin Ventisca (19/0/32)',
+      'mago-arcano-early': 'Arcano Temprano AoE (Nv. 10–25)',
+      'mago-misiones': 'Escarcha Misiones (3/0/48)',
+      'mago-fuego': 'Fuego Piroexplosión y Combustión (17/31/3)',
+      'mago-arcano': 'Arcano Explosión y Cólera (32/16/3)'
+    },
     defaultPreset: 'mago-aoe'
   },
   Guerrero: {
@@ -43,8 +69,16 @@ const PRESETS_BY_CLASS = {
     defaultPreset: 'sacerdote-disc-subida'
   },
   Druida: {
-    presets: { 'druida-feral': ORDEN_DRUIDA },
-    labels: { 'druida-feral': 'Feral (0/38/13)' },
+    presets: {
+      'druida-feral': ORDEN_DRUIDA,
+      'druida-restauracion': ORDEN_DRUIDA_RESTAURACION,
+      'druida-equilibrio': ORDEN_DRUIDA_EQUILIBRIO
+    },
+    labels: {
+      'druida-feral': 'Feral Oso y Gato (0/50/1)',
+      'druida-restauracion': 'Restauración Sanador (11/0/40)',
+      'druida-equilibrio': 'Equilibrio Lechúcico y Eclipse (38/0/13)'
+    },
     defaultPreset: 'druida-feral'
   }
 };
@@ -68,51 +102,349 @@ let TREE_REGISTRY = {
 const TALENT_TOOLTIPS_BY_CLASS = new Map();
 const TALENT_TOOLTIPS_ANY = new Map();
 
-const CLASS_BG = {
-  Mago: 'assets/arte/bg-mago.jpg',
-  Guerrero: 'assets/arte/bg-guerrero.jpg',
-  Cazador: 'assets/arte/bg-cazador.jpg',
-  Paladín: 'assets/arte/bg-paladin.jpg',
-  Brujo: 'assets/arte/bg-brujo.jpg',
-  Chamán: 'assets/arte/bg-chaman.jpg',
-  Druida: 'assets/arte/bg-druida.jpg',
-  Sacerdote: 'assets/arte/bg-sacerdote.jpg',
-  Pícaro: 'assets/arte/bg-picaro.jpg'
+const SKYBORNE_CLASSES_BY_FAC = {
+  A: ['Mago', 'Druida', 'Guerrero', 'Cazador', 'Pícaro'],
+  H: ['Chamán', 'Druida', 'Guerrero', 'Cazador', 'Pícaro']
 };
+
+const SKYBORNE_ALL_CLASSES = ['Druida', 'Mago', 'Chamán', 'Cazador', 'Guerrero', 'Pícaro'];
+
+const SKYBORNE_CLASS_SUB = {
+  Druida: { es: 'Horda y Alianza · Formas únicas', en: 'Horde & Alliance · Unique forms' },
+  Mago: { es: 'Exclusivo Alianza · Orden Eminente', en: 'Alliance only · High Order' },
+  Chamán: { es: 'Exclusivo Horda · Formavientos', en: 'Horde only · Windshapers' },
+  Cazador: { es: 'Horda y Alianza', en: 'Horde & Alliance' },
+  Guerrero: { es: 'Horda y Alianza', en: 'Horde & Alliance' },
+  Pícaro: { es: 'Horda y Alianza', en: 'Horde & Alliance' }
+};
+
+const SKYBORNE_SYNERGY_BY_CLASS = {
+  Mago: {
+    es: 'Bendición del viento (+2 % celeridad de casteo) acelera tus hechizos junto a comida de daño con hechizos y Aceite de zahorí. Leer línea Ley duplica tu regeneración de vida y maná durante 1 h y se apila gratis con tus elixires.',
+    en: 'Wind Blessed (+2% cast haste) speeds up your spells on top of Spell Damage food and Wizard Oil. Read Ley Line doubles HP and mana regen for 1h and stacks freely with your elixirs.'
+  },
+  Chamán: {
+    es: 'Bendición del viento (+2 % celeridad) dispara más golpes de Viento Furioso y hechizos más rápidos. Visión Cielonata (+30 % velocidad) acelera tus rutas con comida de Poder de ataque o hechizos y Aceite de maná.',
+    en: 'Wind Blessed (+2% haste) triggers more Windfury swings and faster casts. Skysight (+30% run speed) speeds up routes alongside Attack Power or Spell Power food and Mana Oil.'
+  },
+  Druida: {
+    es: 'Tus formas únicas conservan el +2 % de celeridad en Gato, Oso, Lechúcico y Restauración. Leer línea Ley (Alianza) multiplica el maná en Equilibrio y Restauración, y Visión Cielonata (Horda) mejora tu velocidad entre pulls.',
+    en: 'Your unique forms keep +2% haste in Cat, Bear, Moonkin and Resto. Read Ley Line (Alliance) multiplies mana sustain for Balance/Resto, and Skysight (Horde) boosts pull-to-pull speed.'
+  },
+  Cazador: {
+    es: 'Bendición del viento (+2 % celeridad a distancia) acelera cada disparo junto a comida de Agilidad o Poder de ataque y Aceite de maná en tu arma cuerpo a cuerpo desde Nv. 20. Visión Cielonata o Leer línea Ley reducen las pausas.',
+    en: 'Wind Blessed (+2% ranged haste) speeds up every shot alongside Agility/AP food and Mana Oil on your melee weapon at Lvl 20+. Skysight or Read Ley Line cuts downtime.'
+  },
+  Guerrero: {
+    es: 'Bendición del viento (+2 % celeridad cuerpo a cuerpo) suaviza las armas lentas de 2 manos y te genera ira antes. Caminar en el aire evita daño por caída entre zonas y se suma a piedras de afilar y elixires de Fuerza.',
+    en: 'Wind Blessed (+2% melee haste) smooths heavy 2H swings and builds rage faster. Walk on Air prevents fall damage and stacks freely with sharpening stones and Strength elixirs.'
+  },
+  Pícaro: {
+    es: 'Bendición del viento (+2 % celeridad cuerpo a cuerpo) suma golpes blancos y más procs de veneno encima de las piedras de afilar. Visión Cielonata (Horda) o Caminar en el aire agilizan cada pull y escape.',
+    en: 'Wind Blessed (+2% melee haste) adds extra white swings and poison procs on top of sharpening stones. Skysight (Horde) or Walk on Air speeds up pulls and escapes.'
+  }
+};
+
+function getGuideHeroBg(guide) {
+  if (!guide) return 'assets/arte/masthead.jpg';
+  if (guide.raza && guide.raza.startsWith('Cielonato')) return 'assets/arte/bg-cielonato.jpg';
+  if (guide.clase === 'Brujo') return 'assets/arte/bg-tirisfal.jpg';
+  if (guide.clase === 'Sacerdote') {
+    return (guide.raza === 'No-Muerto' || String(guide.spec || '').includes('Sombras'))
+      ? 'assets/arte/bg-tirisfal.jpg'
+      : 'assets/arte/bg-paladin.jpg';
+  }
+  if (guide.raza === 'No-Muerto' && guide.clase !== 'Paladín') return 'assets/arte/bg-tirisfal.jpg';
+  switch (guide.clase) {
+    case 'Druida':
+      return guide.raza === 'Tauren' ? 'assets/arte/bg-druida.jpg' : 'assets/arte/masthead.jpg';
+    case 'Chamán':
+      return guide.raza === 'Enano' ? 'assets/arte/bg-chaman.jpg' : 'assets/arte/bg-guerrero.jpg';
+    case 'Paladín':
+      return guide.raza === 'No-Muerto' ? 'assets/arte/bg-cazador.jpg' : 'assets/arte/bg-paladin.jpg';
+    case 'Mago':
+      return 'assets/arte/bg-mago.jpg';
+    case 'Guerrero':
+      return 'assets/arte/bg-guerrero.jpg';
+    case 'Cazador':
+    case 'Pícaro':
+    default:
+      return 'assets/arte/masthead.jpg';
+  }
+}
+
+const CATALOG_FILTER_KEY = 'daft-catalog-filter';
 
 const state = {
   faction: 'all',
+  playMode: 'all',
   clase: 'all',
   spec: 'all',
+  raza: 'all',
   hotfixTab: '0',
   search: '',
   dungeonFilter: 'all',
   activeTab: 'completa',
   activeGuide: null,
   calcClass: 'Mago',
+  calcSkyborne: null,
   archiveExpanded: false,
+  videosExpanded: false,
   tocObserver: null,
-  macroLang: 'es'
+  macroLang: 'es',
+  theme: 'dark',
+  lang: 'es',
+  consumes: {
+    level: 20,
+    clase: 'Pícaro',
+    spec: 'Combate',
+    skyborneMode: 'none',
+    weaponType: null,
+    campSlots: 3,
+    ownedClassBuffs: [],
+    ahMarket: 'us_pvp',
+    ahFaction: 'H',
+    inHyjal: false,
+    customAh: null,
+    customAhRealm: '',
+    customAhUpdated: ''
+  }
 };
 
+function loadSavedCustomAh() {
+  try {
+    const raw = JSON.parse(localStorage.getItem('daft-custom-ah') || 'null');
+    if (raw && raw.prices && typeof raw.prices === 'object') {
+      state.consumes.customAh = raw.prices;
+      state.consumes.customAhRealm = raw.realm || 'Auctionator';
+      state.consumes.customAhUpdated = raw.updated || '';
+    }
+  } catch {}
+}
+
+function getActiveAhSnapshot() {
+  const cs = state.consumes;
+  if (cs.ahMarket === 'custom' && cs.customAh) {
+    return {
+      key: 'custom',
+      label: `Auctionator · ${cs.customAhRealm}`,
+      updated: cs.customAhUpdated,
+      prices: cs.customAh,
+      count: Object.keys(cs.customAh).length
+    };
+  }
+  if (cs.ahMarket === 'daft_local') {
+    const key = cs.ahFaction === 'A' && AH_MARKETS.daft_pvp_a ? 'daft_pvp_a' : 'daft_pve_h';
+    const snap = AH_MARKETS[key] || AH_MARKETS.daft_pve_h || AH_MARKETS.daft_pvp_a || null;
+    if (snap) {
+      return {
+        key,
+        label: snap.label || (cs.ahFaction === 'A' ? 'Auctionator Daft · PvP Alianza' : 'Auctionator Daft · PvE Horda'),
+        updated: snap.updated,
+        prices: snap.prices,
+        count: Object.keys(snap.prices || {}).length
+      };
+    }
+  }
+  const fullKey = `${cs.ahMarket}_${cs.ahFaction.toLowerCase()}`;
+  const snap = AH_MARKETS[fullKey] || AH_MARKETS.us_pvp_h || AH_MARKETS.daft_pve_h || null;
+  if (!snap) return null;
+  const names = {
+    us_pvp_h: 'US · PvP · Horda', us_pvp_a: 'US · PvP · Alianza',
+    us_norm_h: 'US · Normal · Horda', us_norm_a: 'US · Normal · Alianza',
+    eu_pvp_h: 'EU · PvP · Horda', eu_pvp_a: 'EU · PvP · Alianza',
+    eu_norm_h: 'EU · Normal · Horda', eu_norm_a: 'EU · Normal · Alianza'
+  };
+  return {
+    key: fullKey,
+    label: names[fullKey] || snap.label || fullKey,
+    updated: snap.updated,
+    prices: snap.prices,
+    count: Object.keys(snap.prices || {}).length
+  };
+}
+
+function formatCoinsHtml(copper, lang = 'es') {
+  const cTotal = Math.max(0, Math.round(Number(copper) || 0));
+  if (cTotal <= 0) return '<span class="coin-val">—</span>';
+  const g = Math.floor(cTotal / 10000);
+  const s = Math.floor((cTotal % 10000) / 100);
+  const c = cTotal % 100;
+  const gLbl = lang === 'en' ? 'g' : 'o';
+  const sLbl = lang === 'en' ? 's' : 'p';
+  const parts = [];
+  if (g > 0) parts.push(`<span class="coin-part">${g}${gLbl}<span class="coin-dot g"></span></span>`);
+  if (s > 0 || (g > 0 && c > 0)) parts.push(`<span class="coin-part">${s}${sLbl}<span class="coin-dot s"></span></span>`);
+  if (c > 0 && g < 10) parts.push(`<span class="coin-part">${c}c<span class="coin-dot c"></span></span>`);
+  if (!parts.length) parts.push('<span class="coin-part">0c<span class="coin-dot c"></span></span>');
+  return `<span class="coin-val">${parts.join('')}</span>`;
+}
+
+function getClassColor(cls) {
+  if (state.theme === 'light') return CLASS_LIGHT_COLORS[cls] || '#9a6700';
+  return CLASS_COLORS[cls] || '#e6b84c';
+}
+
+function classCrestHtml(cls, extraClass = 'cls-crest') {
+  const src = CLASS_ICONS[cls];
+  if (!src) return `<span class="cls-dot" style="background:${getClassColor(cls)}"></span>`;
+  return `<img class="${extraClass}" src="${src}" alt="" loading="lazy" />`;
+}
+
+function updateThemeToggleUi() {
+  if (!el.themeToggleBtn) return;
+  const isLight = state.theme === 'light';
+  el.themeToggleBtn.textContent = isLight ? '🌙' : '☀';
+  el.themeToggleBtn.title = isLight ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro';
+  el.themeToggleBtn.setAttribute('aria-label', el.themeToggleBtn.title);
+}
+
+function applyLangToDom() {
+  const lang = state.lang;
+  document.documentElement.setAttribute('lang', lang);
+  if (el.langToggleBtn) {
+    el.langToggleBtn.textContent = lang === 'en' ? 'ES' : 'EN';
+    el.langToggleBtn.title = lang === 'en' ? 'Cambiar a Español' : 'Switch to English';
+  }
+  document.querySelectorAll('[data-i18n]').forEach(node => {
+    node.textContent = tr(lang, node.dataset.i18n);
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(node => {
+    node.innerHTML = tr(lang, node.dataset.i18nHtml);
+  });
+  if (el.searchInput) el.searchInput.placeholder = tr(lang, 'searchPh');
+  const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
+  document.querySelectorAll('.mobile-nav [data-mnav]').forEach(btn => {
+    const ic = btn.querySelector('.mn-ic')?.outerHTML || '';
+    const key = mnavMap[btn.dataset.mnav];
+    if (key) btn.innerHTML = `${ic}${tr(lang, key)}`;
+  });
+}
+
+function initLang() {
+  let saved = 'es';
+  try { saved = localStorage.getItem('daft-lang') || 'es'; } catch {}
+  state.lang = saved === 'en' ? 'en' : 'es';
+  state.macroLang = state.lang;
+  applyLangToDom();
+}
+
+function toggleLang() {
+  state.lang = state.lang === 'en' ? 'es' : 'en';
+  state.macroLang = state.lang;
+  try { localStorage.setItem('daft-lang', state.lang); } catch {}
+  applyLangToDom();
+  updateDynamicCounts();
+  renderClassPickerGrid();
+  renderClassFilters();
+  renderRaceFilters();
+  renderCatalog();
+  renderShortsCarousel();
+  renderDungeons();
+  if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
+}
+
+function initTheme() {
+  const attr = document.documentElement.getAttribute('data-theme');
+  state.theme = attr === 'light' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  updateThemeToggleUi();
+}
+
+function toggleTheme() {
+  state.theme = state.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', state.theme);
+  try { localStorage.setItem('daft-theme', state.theme); } catch {}
+  updateThemeToggleUi();
+  renderClassPickerGrid();
+  renderClassFilters();
+  renderCatalog();
+  if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
+}
+
+function matchConsumeSpec(clase, rawSpec = '') {
+  const specs = Object.keys(CONSUMABLE_SPECS[clase] || CONSUMABLE_SPECS.Guerrero);
+  const s = (rawSpec || '').toLowerCase();
+  const rules = [
+    ['aoe', 'Escarcha AoE'],
+    ['prot', 'Protección'],
+    ['tanque', 'Protección'],
+    ['furia', 'Furia'],
+    ['armas', 'Armas'],
+    ['retri', 'Retribución'],
+    ['sagr', 'Sagrado'],
+    ['disc', 'Disciplina'],
+    ['sombr', 'Sombras'],
+    ['rest', 'Restauración'],
+    ['sana', 'Restauración'],
+    ['equil', 'Equilibrio'],
+    ['lech', 'Equilibrio'],
+    ['feral', 'Feral (Gato / DPS)'],
+    ['oso', 'Feral (Oso / Tanque)'],
+    ['gato', 'Feral (Gato / DPS)'],
+    ['mejor', 'Mejora'],
+    ['elem', 'Elemental'],
+    ['fuego', 'Fuego'],
+    ['arcan', 'Arcano'],
+    ['escarch', 'Escarcha'],
+    ['afl', 'Aflicción'],
+    ['demo', 'Demonología'],
+    ['dest', 'Destrucción'],
+    ['punt', 'Puntería'],
+    ['superv', 'Supervivencia'],
+    ['best', 'Dominio de Bestias'],
+    ['comb', 'Combate'],
+    ['ases', 'Asesinato'],
+    ['sutil', 'Sutileza']
+  ];
+  for (const [needle, target] of rules) {
+    if (s.includes(needle) && specs.includes(target)) return target;
+  }
+  return specs[0];
+}
+
 const MACROS_VIDEO_ID = 'Eo1AR3ixMyc';
-const VIDEO_ORDER_PRIORITY = ['blrOiJqU1uo', 'Kn6Q2Wl9XEA', 'Eo1AR3ixMyc', 'izIBlEAZbn4', 'To8wDXnnwDs'];
 
 const el = {
   readProgress: document.getElementById('readProgress'),
   catalogView: document.getElementById('catalogView'),
+  consumesView: document.getElementById('consumesView'),
   calcView: document.getElementById('calcView'),
   dungeonsView: document.getElementById('dungeonsView'),
   detailView: document.getElementById('detailView'),
+  themeToggleBtn: document.getElementById('themeToggleBtn'),
+  langToggleBtn: document.getElementById('langToggleBtn'),
+  navHomeBtn: document.getElementById('navHomeBtn'),
+  openConsumesBtn: document.getElementById('openConsumesBtn'),
+  closeConsumesBtn: document.getElementById('closeConsumesBtn'),
+  consumesBody: document.getElementById('consumesBody'),
+  detailConsumesBtn: document.getElementById('detailConsumesBtn'),
+  toolConsumesBtn: document.getElementById('toolConsumesBtn'),
+  toolCalcBtn: document.getElementById('toolCalcBtn'),
+  toolDungeonsBtn: document.getElementById('toolDungeonsBtn'),
+  toolMacrosBtn: document.getElementById('toolMacrosBtn'),
+  toolHotfixBtn: document.getElementById('toolHotfixBtn'),
+  classPickerGrid: document.getElementById('classPickerGrid'),
   featuredSection: document.getElementById('featuredSection'),
   newVideoPromo: document.getElementById('newVideoPromo'),
   videoGrid: document.getElementById('videoGrid'),
+  videoMoreWrap: document.getElementById('videoMoreWrap'),
+  videoMoreBtn: document.getElementById('videoMoreBtn'),
+  shortsSection: document.getElementById('shortsSection'),
+  shortsTrack: document.getElementById('shortsTrack'),
+  shortsPrevBtn: document.getElementById('shortsPrevBtn'),
+  shortsNextBtn: document.getElementById('shortsNextBtn'),
+  skyborneBanner: document.getElementById('skyborneBanner'),
   archiveGrid: document.getElementById('archiveGrid'),
   archiveToggleWrap: document.getElementById('archiveToggleWrap'),
   archiveToggleBtn: document.getElementById('archiveToggleBtn'),
   classFilters: document.getElementById('classFilters'),
   specFilters: document.getElementById('specFilters'),
+  raceFilters: document.getElementById('raceFilters'),
   factionFilters: document.getElementById('factionFilters'),
+  modeFilters: document.getElementById('modeFilters'),
+  clearFiltersBtn: document.getElementById('clearFiltersBtn'),
+  liveCountPill: document.getElementById('liveCountPill'),
   searchInput: document.getElementById('searchInput'),
   openAoeBtn: document.getElementById('openAoeBtn'),
   openDungeonsBtn: document.getElementById('openDungeonsBtn'),
@@ -141,6 +473,7 @@ const el = {
   closeCalcBtn: document.getElementById('closeCalcBtn'),
   calcClassSwitch: document.getElementById('calcClassSwitch'),
   calcPresetSwitch: document.getElementById('calcPresetSwitch'),
+  calcSkyborneBar: document.getElementById('calcSkyborneBar'),
   standaloneCalcBody: document.getElementById('standaloneCalcBody'),
   backBtn: document.getElementById('backBtn'),
   detailHero: document.getElementById('detailHero'),
@@ -174,15 +507,108 @@ const el = {
 };
 
 function syncNavActive(mode) {
+  el.navHomeBtn?.classList.toggle('active', mode === 'home' && !hasActiveCatalogFilters());
+  el.openConsumesBtn?.classList.toggle('active', mode === 'consumes');
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
   el.openCalcBtn?.classList.toggle('active', mode === 'calc');
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
     const key = b.dataset.mnav;
     const on = (key === 'home' && (mode === 'home' || mode === 'guide'))
+      || (key === 'consumes' && mode === 'consumes')
       || (key === 'dungeons' && mode === 'dungeons')
       || (key === 'calc' && mode === 'calc');
     b.classList.toggle('active', on);
   });
+}
+
+function hasActiveCatalogFilters() {
+  return state.faction !== 'all'
+    || state.playMode !== 'all'
+    || state.clase !== 'all'
+    || state.spec !== 'all'
+    || state.raza !== 'all'
+    || Boolean(state.search);
+}
+
+function buildFilterHash() {
+  const params = new URLSearchParams();
+  if (state.faction !== 'all') params.set('f', state.faction);
+  if (state.playMode !== 'all') params.set('m', state.playMode);
+  if (state.clase !== 'all') params.set('c', state.clase);
+  if (state.spec !== 'all') params.set('s', state.spec);
+  if (state.raza !== 'all') params.set('r', state.raza);
+  if (state.search) params.set('q', state.search);
+  const str = params.toString();
+  return str ? `#filtro?${str}` : '';
+}
+
+function saveCatalogFilterState() {
+  const active = hasActiveCatalogFilters();
+  try {
+    if (active) {
+      sessionStorage.setItem(CATALOG_FILTER_KEY, JSON.stringify({
+        faction: state.faction,
+        playMode: state.playMode,
+        clase: state.clase,
+        spec: state.spec,
+        raza: state.raza,
+        search: state.search
+      }));
+    } else {
+      sessionStorage.removeItem(CATALOG_FILTER_KEY);
+    }
+  } catch {}
+  if (el.clearFiltersBtn) el.clearFiltersBtn.classList.toggle('hidden', !active);
+  const onCatalog = el.catalogView && !el.catalogView.classList.contains('hidden');
+  if (onCatalog) {
+    const nextHash = buildFilterHash();
+    const wantUrl = nextHash || location.pathname;
+    if ((location.hash || '') !== nextHash) {
+      history.replaceState(null, '', wantUrl);
+    }
+    syncNavActive('home');
+  }
+}
+
+function restoreCatalogFilterFromHashOrSession(hashStr = location.hash) {
+  let data = null;
+  if (hashStr && hashStr.startsWith('#filtro')) {
+    const qIdx = hashStr.indexOf('?');
+    if (qIdx !== -1) {
+      const p = new URLSearchParams(hashStr.slice(qIdx + 1));
+      data = {
+        faction: p.get('f') || 'all',
+        playMode: p.get('m') || 'all',
+        clase: p.get('c') || 'all',
+        spec: p.get('s') || 'all',
+        raza: p.get('r') || 'all',
+        search: (p.get('q') || '').trim().toLowerCase()
+      };
+    }
+  } else {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(CATALOG_FILTER_KEY) || 'null');
+      if (saved && typeof saved === 'object') data = saved;
+    } catch {}
+  }
+  if (!data) return false;
+  state.faction = ['all', 'Horda', 'Alianza'].includes(data.faction) ? data.faction : 'all';
+  state.playMode = ['all', 'pve', 'pvp'].includes(data.playMode) ? data.playMode : 'all';
+  state.clase = data.clase && (data.clase === 'all' || CLASS_COLORS[data.clase]) ? data.clase : 'all';
+  state.spec = data.spec || 'all';
+  state.raza = data.raza || 'all';
+  state.search = typeof data.search === 'string' ? data.search : '';
+  if (el.searchInput) el.searchInput.value = state.search;
+  return true;
+}
+
+function renderModeFilters() {
+  if (!el.modeFilters) return;
+  el.modeFilters.innerHTML = `
+    <button class="chip ${state.playMode === 'all' ? 'active' : ''}" data-mode="all" type="button">${tr(state.lang, 'modeAll')}</button>
+    <button class="chip ${state.playMode === 'pve' ? 'active' : ''}" data-mode="pve" type="button">${tr(state.lang, 'modePve')}</button>
+    <button class="chip ${state.playMode === 'pvp' ? 'active' : ''}" data-mode="pvp" type="button">${tr(state.lang, 'modePvp')}</button>
+  `;
 }
 
 const mobileMQ = window.matchMedia('(max-width: 720px)');
@@ -265,9 +691,24 @@ function parseCalcHash(hashStr) {
   return { cls: params.get('c') || 'Mago', build: params.get('b') || null };
 }
 
+function parseConsumesHash(hashStr) {
+  const clean = hashStr.replace(/^#/, '');
+  if (!clean.startsWith('consumibles')) return null;
+  const qIdx = clean.indexOf('?');
+  if (qIdx === -1) return {};
+  const params = new URLSearchParams(clean.slice(qIdx + 1));
+  return {
+    clase: params.get('c') || undefined,
+    spec: params.get('s') || undefined,
+    level: params.get('l') ? Number(params.get('l')) : undefined
+  };
+}
+
 function applyRouteFromLocation() {
   const h = location.hash || '';
-  if (h.startsWith('#calculadora')) {
+  if (h.startsWith('#consumibles')) {
+    openConsumesView(parseConsumesHash(h) || {}, true);
+  } else if (h.startsWith('#calculadora')) {
     const { cls, build } = parseCalcHash(h);
     openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
   } else if (h === '#mazmorras') {
@@ -277,21 +718,53 @@ function applyRouteFromLocation() {
   } else if (h.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
     if (found) openGuide(found, true);
-    else closeToHome(true);
+    else closeToCatalogKeepFilters(true);
+  } else if (h.startsWith('#filtro')) {
+    restoreCatalogFilterFromHashOrSession(h);
+    closeToCatalogKeepFilters(true);
   } else {
-    closeToHome(true);
+    closeToCatalogKeepFilters(true);
   }
 }
 
+function updateDynamicCounts() {
+  const total = GUIDES.length;
+  const hordaCnt = GUIDES.filter(g => g.faction === 'Horda').length;
+  const alianzaCnt = GUIDES.filter(g => g.faction === 'Alianza').length;
+  const isEn = state.lang === 'en';
+  if (el.liveCountPill) {
+    el.liveCountPill.innerHTML = isEn
+      ? `<span class="pulse"></span> ${total} Guides · 10 Races & 9 Classes · Patch 1.60.1`
+      : `<span class="pulse"></span> ${total} Guías · 10 Razas y 9 Clases · Parche 1.60.1`;
+  }
+  if (el.factionFilters) {
+    el.factionFilters.innerHTML = `
+      <button class="chip ${state.faction === 'all' ? 'active' : ''}" data-faction="all" type="button">${trFaction(state.lang, 'all')} (${total})</button>
+      <button class="chip ${state.faction === 'Horda' ? 'active' : ''}" data-faction="Horda" type="button">${trFaction(state.lang, 'Horda')} (${hordaCnt})</button>
+      <button class="chip ${state.faction === 'Alianza' ? 'active' : ''}" data-faction="Alianza" type="button">${trFaction(state.lang, 'Alianza')} (${alianzaCnt})</button>
+    `;
+  }
+  renderModeFilters();
+  if (el.clearFiltersBtn) el.clearFiltersBtn.classList.toggle('hidden', !hasActiveCatalogFilters());
+}
+
 async function init() {
+  initTheme();
+  initLang();
+  restoreCatalogFilterFromHashOrSession(location.hash);
   await loadForeverData();
+  updateDynamicCounts();
+  renderClassPickerGrid();
   renderClassFilters();
+  renderRaceFilters();
   renderChangelog();
   bindEvents();
   bindGlobalTooltips();
   renderCatalog();
+  renderShortsCarousel();
   renderDungeons();
   if (location.hash) applyRouteFromLocation();
+  else saveCatalogFilterState();
   window.addEventListener('popstate', applyRouteFromLocation);
 }
 
@@ -302,33 +775,210 @@ function renderSpecFilters() {
     el.specFilters.innerHTML = '';
     return;
   }
-  const classGuides = GUIDES.filter(g => g.clase === state.clase && (state.faction === 'all' || g.faction === state.faction));
-  const specs = [...new Set(classGuides.map(g => g.spec).filter(Boolean))];
-  const races = [...new Set(classGuides.map(g => g.raza).filter(Boolean))];
-  const mode = specs.length > 1 ? 'spec' : (races.length > 1 ? 'raza' : null);
-  if (!mode) {
+  const subset = GUIDES.filter(g =>
+    g.clase === state.clase
+    && (state.faction === 'all' || g.faction === state.faction)
+    && (state.raza === 'all' || g.raza === state.raza)
+  );
+  const specs = [...new Set(subset.map(g => g.spec).filter(Boolean))];
+  if (specs.length <= 1) {
+    if (state.spec !== 'all' && !specs.includes(state.spec)) state.spec = 'all';
     el.specFilters.classList.add('hidden');
     el.specFilters.innerHTML = '';
     return;
   }
-  const items = mode === 'spec' ? specs : races;
+  if (state.spec !== 'all' && !specs.includes(state.spec)) state.spec = 'all';
   el.specFilters.classList.remove('hidden');
-  el.specFilters.innerHTML = `<span class="sub-chips-label">${mode === 'spec' ? 'Subsección / Rama:' : 'Raza:'}</span>`
-    + `<button class="chip ${state.spec === 'all' ? 'active' : ''}" data-subval="all" type="button">Todas (${classGuides.length})</button>`
-    + items.map(val => {
-      const cnt = classGuides.filter(g => g[mode] === val).length;
-      return `<button class="chip ${state.spec === `${mode}:${val}` ? 'active' : ''}" data-subval="${mode}:${val}" type="button">${val} (${cnt})</button>`;
+  el.specFilters.innerHTML = `<span class="sub-chips-label">${tr(state.lang, 'subSpecLabel')}</span>`
+    + `<button class="chip ${state.spec === 'all' ? 'active' : ''}" data-specval="all" type="button">${tr(state.lang, 'allSpecs')} (${subset.length})</button>`
+    + specs.map(val => {
+      const cnt = subset.filter(g => g.spec === val).length;
+      return `<button class="chip ${state.spec === val ? 'active' : ''}" data-specval="${val}" type="button">${trSpec(state.lang, val)} (${cnt})</button>`;
     }).join('');
+}
+
+function renderRaceFilters() {
+  if (!el.raceFilters) return;
+  const subset = GUIDES.filter(g =>
+    (state.faction === 'all' || g.faction === state.faction)
+    && (state.clase === 'all' || g.clase === state.clase)
+    && (state.spec === 'all' || g.spec === state.spec)
+  );
+  const races = [...new Set(subset.map(g => g.raza).filter(Boolean))];
+  const skyCount = subset.filter(g => g.raza && g.raza.startsWith('Cielonato')).length;
+  if (races.length <= 1) {
+    if (state.raza !== 'all' && !(state.raza === 'Cielonato' && skyCount > 0) && !races.includes(state.raza)) state.raza = 'all';
+    el.raceFilters.classList.add('hidden');
+    el.raceFilters.innerHTML = '';
+    return;
+  }
+  if (state.raza !== 'all' && !(state.raza === 'Cielonato' && skyCount > 0) && !races.includes(state.raza)) state.raza = 'all';
+  el.raceFilters.classList.remove('hidden');
+  const skyChip = skyCount > 0
+    ? `<button class="chip ${state.raza === 'Cielonato' ? 'active' : ''}" data-raceval="Cielonato" type="button">✦ ${state.lang === 'en' ? 'Skyborne · New Race' : 'Cielonatos · Nueva Raza'} (${skyCount})</button>`
+    : '';
+  el.raceFilters.innerHTML = `<span class="sub-chips-label">${tr(state.lang, 'raceLabel')}</span>`
+    + `<button class="chip ${state.raza === 'all' ? 'active' : ''}" data-raceval="all" type="button">${tr(state.lang, 'allRaces')} (${subset.length})</button>`
+    + skyChip
+    + races.map(val => {
+      const cnt = subset.filter(g => g.raza === val).length;
+      return `<button class="chip ${state.raza === val ? 'active' : ''}" data-raceval="${val}" type="button">${trRace(state.lang, val)} (${cnt})</button>`;
+    }).join('');
+}
+
+function renderSkyborneBanner() {
+  if (!el.skyborneBanner) return;
+  const show = state.raza && state.raza.startsWith('Cielonato');
+  el.skyborneBanner.classList.toggle('hidden', !show);
+  if (!show) {
+    el.skyborneBanner.innerHTML = '';
+    return;
+  }
+  const isEn = state.lang === 'en';
+  const classChipHtml = SKYBORNE_ALL_CLASSES.map(cls => {
+    const cnt = GUIDES.filter(g => g.raza.startsWith('Cielonato') && g.clase === cls).length;
+    const facTag = cls === 'Mago' ? (isEn ? ' · Alliance' : ' · Alianza') : cls === 'Chamán' ? (isEn ? ' · Horde' : ' · Horda') : '';
+    return `<button class="chip ${state.clase === cls ? 'active' : ''}" data-sky-cls="${cls}" type="button">${classCrestHtml(cls)}${trClass(state.lang, cls)}${facTag} (${cnt})</button>`;
+  }).join('');
+  el.skyborneBanner.innerHTML = `
+    <div class="skyborne-spotlight">
+      <div class="skyborne-head">
+        <div class="skyborne-head-copy">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <span class="badge-skyborne">✦ ${isEn ? 'Exclusive Race · WoW Forever' : 'Raza Exclusiva · WoW Forever'}</span>
+            <button class="btn-glass" id="skyborneConsumesBtn" type="button" style="padding:5px 11px;font-size:11.5px">🧪 ${isEn ? 'Skyborne Consumables' : 'Ver Consumibles Cielonatos'}</button>
+          </div>
+          <h3>${isEn ? 'Skyborne (Zephras Isle · Levels 1–12)' : 'Cielonatos (Isla de Zephras · Niveles 1–12)'}</h3>
+          <p>${isEn
+            ? 'There is no 10th class in WoW Forever: Skyborne is the new playable race. Pick Horde (Windshapers) or Alliance (High Order) at creation, unlocking 5 classes per side including unique Druid forms.'
+            : 'No hay una décima clase en WoW Forever: Cielonatos es la nueva raza jugable. Al crear tu personaje eliges Horda (Formavientos) o Alianza (Orden Eminente), con 5 clases por lado y formas únicas de Druida.'}</p>
+          <div class="skyborne-factions-pills">
+            <span class="fac-pill Horda">${isEn ? 'Horde · Windshapers (+Shaman)' : 'Horda · Formavientos (+Chamán)'}</span>
+            <span class="fac-pill Alianza">${isEn ? 'Alliance · High Order (+Mage)' : 'Alianza · Orden Eminente (+Mago)'}</span>
+          </div>
+        </div>
+        <img class="skyborne-art-thumb" src="assets/arte/bg-cielonato-grupo.jpg" alt="Cielonatos oficiales de WoW Forever" loading="lazy" />
+      </div>
+      <div class="skyborne-racials-grid">
+        <div class="skyborne-racial-card">
+          <img src="assets/talentos/spell_frost_windwalkon.png" alt="" loading="lazy" />
+          <div>
+            <strong>${isEn ? 'Walk on Air' : 'Caminar en el aire'}</strong>
+            <span>${isEn ? 'Controlled glide for 10 s (90 s CD)' : 'Planeo controlado 10 s (90 s recarga)'}</span>
+          </div>
+        </div>
+        <div class="skyborne-racial-card">
+          <img src="assets/talentos/ability_mage_netherwindpresence.png" alt="" loading="lazy" />
+          <div>
+            <strong>${isEn ? 'Wind Blessed' : 'Bendición del viento'}</strong>
+            <span>${isEn ? '+2% melee, ranged & spell haste' : '+2 % celeridad física y de hechizos'}</span>
+          </div>
+        </div>
+        <div class="skyborne-racial-card">
+          <img src="assets/talentos/spell_fire_windsofwoe.jpg" alt="" loading="lazy" />
+          <div>
+            <strong>${isEn ? 'Elemental Insight' : 'Intuición elemental'}</strong>
+            <span>${isEn ? '+5% damage vs Elementals' : '+5 % daño contra Elementales'}</span>
+          </div>
+        </div>
+        <div class="skyborne-racial-card">
+          <img src="assets/talentos/spell_nature_astralrecalgroup.png" alt="" loading="lazy" />
+          <div>
+            <strong>${isEn ? 'Read Ley Line / Skysight' : 'Leer línea Ley / Visión Cielonata'}</strong>
+            <span>${isEn ? 'Alliance: HP/Mana regen · Horde: +run speed' : 'Alianza: regen vida/maná · Horda: velocidad'}</span>
+          </div>
+        </div>
+      </div>
+      <div class="skyborne-class-chips">
+        <span class="skyborne-class-chips-label">${isEn ? 'Jump to Skyborne class:' : 'Elige clase Cielonato:'}</span>
+        <button class="chip ${state.clase === 'all' ? 'active' : ''}" data-sky-cls="all" type="button">${isEn ? 'All 6 (23)' : 'Todas las 6 (23)'}</button>
+        ${classChipHtml}
+      </div>
+    </div>
+  `;
+  el.skyborneBanner.querySelectorAll('[data-sky-cls]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.clase = btn.dataset.skyCls;
+      state.spec = 'all';
+      renderClassPickerGrid();
+      renderClassFilters();
+      renderRaceFilters();
+      saveCatalogFilterState();
+      renderCatalog();
+    });
+  });
+  el.skyborneBanner.querySelector('#skyborneConsumesBtn')?.addEventListener('click', () => {
+    const mode = state.raza === 'Cielonato Formavientos' ? 'H' : 'A';
+    openConsumesView({
+      skyborneMode: mode,
+      clase: mode === 'H' ? 'Chamán' : 'Mago'
+    });
+  });
+}
+
+function renderClassPickerGrid() {
+  if (!el.classPickerGrid) return;
+  const classes = Object.keys(CLASS_COLORS);
+  const skyTotal = GUIDES.filter(g => g.raza.startsWith('Cielonato')).length;
+  const skyActive = state.raza.startsWith('Cielonato');
+  const isEn = state.lang === 'en';
+  el.classPickerGrid.innerHTML = classes.map(c => {
+    const cnt = GUIDES.filter(g => g.clase === c).length;
+    const color = getClassColor(c);
+    return `
+      <button class="class-pick-card ${state.clase === c ? 'active' : ''}" style="--cls-color:${color}" data-pick-class="${c}" type="button">
+        <img src="${CLASS_ICONS[c]}" alt="" loading="lazy" />
+        <span class="class-pick-name">${trClass(state.lang, c)}</span>
+        <span class="class-pick-cnt">${cnt} ${tr(state.lang, 'guidesWord')}</span>
+      </button>
+    `;
+  }).join('') + `
+    <button class="class-pick-card skyborne ${skyActive ? 'active' : ''}" style="--cls-color:#38bdf8" data-pick-race="Cielonato" type="button">
+      <img src="assets/iconos/clases/cielonato.jpg" alt="Cielonatos" loading="lazy" />
+      <span class="class-pick-name">✦ ${isEn ? 'Skyborne' : 'Cielonatos'}</span>
+      <span class="class-pick-cnt">${skyTotal} ${isEn ? 'guides · New' : 'guías · Nueva'}</span>
+    </button>
+  `;
+  el.classPickerGrid.querySelectorAll('[data-pick-class]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const targetCls = btn.dataset.pickClass;
+      state.clase = state.clase === targetCls ? 'all' : targetCls;
+      state.spec = 'all';
+      renderClassPickerGrid();
+      renderClassFilters();
+      renderRaceFilters();
+      saveCatalogFilterState();
+      renderCatalog();
+      if (state.clase !== 'all') {
+        document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+  el.classPickerGrid.querySelectorAll('[data-pick-race]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const next = state.raza === 'Cielonato' ? 'all' : 'Cielonato';
+      state.raza = next;
+      state.clase = 'all';
+      state.spec = 'all';
+      renderClassPickerGrid();
+      renderClassFilters();
+      renderRaceFilters();
+      saveCatalogFilterState();
+      renderCatalog();
+      if (next !== 'all') {
+        document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
 }
 
 function renderClassFilters() {
   const classes = ['all', ...Object.keys(CLASS_COLORS)];
   el.classFilters.innerHTML = classes.map(c => {
     if (c === 'all') {
-      return `<button class="chip ${state.clase === 'all' ? 'active' : ''}" data-class="all" type="button">Todas las clases</button>`;
+      return `<button class="chip ${state.clase === 'all' ? 'active' : ''}" data-class="all" type="button">${tr(state.lang, 'allClasses')}</button>`;
     }
-    const dot = `<span class="cls-dot" style="background:${CLASS_COLORS[c]}"></span>`;
-    return `<button class="chip ${state.clase === c ? 'active' : ''}" data-class="${c}" type="button">${dot}${c}</button>`;
+    return `<button class="chip ${state.clase === c ? 'active' : ''}" data-class="${c}" type="button">${classCrestHtml(c)}${trClass(state.lang, c)}</button>`;
   }).join('');
   renderSpecFilters();
 }
@@ -451,31 +1101,95 @@ function bindEvents() {
     const btn = e.target.closest('.chip');
     if (!btn) return;
     state.faction = btn.dataset.faction;
-    state.spec = 'all';
     el.factionFilters.querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+    renderRaceFilters();
     renderSpecFilters();
+    saveCatalogFilterState();
     renderCatalog();
   });
+
+  el.modeFilters?.addEventListener('click', e => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    state.playMode = btn.dataset.mode || 'all';
+    renderModeFilters();
+    saveCatalogFilterState();
+    renderCatalog();
+  });
+
+  el.clearFiltersBtn?.addEventListener('click', () => resetToCleanHome());
+  el.navHomeBtn?.addEventListener('click', () => resetToCleanHome());
 
   el.classFilters.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
     state.clase = btn.dataset.class;
     state.spec = 'all';
+    renderClassPickerGrid();
     renderClassFilters();
+    renderRaceFilters();
+    saveCatalogFilterState();
     renderCatalog();
   });
+
+  el.themeToggleBtn?.addEventListener('click', toggleTheme);
+  el.langToggleBtn?.addEventListener('click', toggleLang);
+  el.openConsumesBtn?.addEventListener('click', () => openConsumesView(
+    state.activeGuide ? {
+      clase: state.activeGuide.clase,
+      spec: matchConsumeSpec(state.activeGuide.clase, state.activeGuide.spec),
+      skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
+    } : {}
+  ));
+  el.closeConsumesBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.detailConsumesBtn?.addEventListener('click', () => {
+    const g = state.activeGuide;
+    openConsumesView(g ? {
+      clase: g.clase,
+      spec: matchConsumeSpec(g.clase, g.spec),
+      skyborneMode: g.raza?.startsWith('Cielonato') ? (g.faction === 'Alianza' ? 'A' : 'H') : 'none'
+    } : {});
+  });
+  el.toolConsumesBtn?.addEventListener('click', () => openConsumesView());
+  el.toolCalcBtn?.addEventListener('click', () => openStandaloneCalc(state.clase !== 'all' ? state.clase : 'Mago'));
+  el.toolDungeonsBtn?.addEventListener('click', () => openDungeonsView());
+  el.toolMacrosBtn?.addEventListener('click', openMacrosModalView);
+  el.toolHotfixBtn?.addEventListener('click', () => {
+    state.hotfixTab = '0';
+    renderChangelog();
+    el.changelogModal.classList.remove('hidden');
+  });
+  el.videoMoreBtn?.addEventListener('click', () => {
+    state.videosExpanded = !state.videosExpanded;
+    renderTopAndRecentVideos();
+  });
+  el.shortsPrevBtn?.addEventListener('click', () => el.shortsTrack?.scrollBy({ left: -460, behavior: 'smooth' }));
+  el.shortsNextBtn?.addEventListener('click', () => el.shortsTrack?.scrollBy({ left: 460, behavior: 'smooth' }));
 
   el.specFilters?.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
-    state.spec = btn.dataset.subval || 'all';
+    state.spec = btn.dataset.specval || 'all';
     renderSpecFilters();
+    renderRaceFilters();
+    saveCatalogFilterState();
+    renderCatalog();
+  });
+
+  el.raceFilters?.addEventListener('click', e => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    state.raza = btn.dataset.raceval || 'all';
+    renderClassPickerGrid();
+    renderRaceFilters();
+    renderSpecFilters();
+    saveCatalogFilterState();
     renderCatalog();
   });
 
   el.searchInput.addEventListener('input', e => {
     state.search = e.target.value.trim().toLowerCase();
+    saveCatalogFilterState();
     renderCatalog();
   });
 
@@ -487,7 +1201,7 @@ function bindEvents() {
     }
   });
 
-  el.brandBtn.addEventListener('click', () => closeToHome());
+  el.brandBtn.addEventListener('click', () => resetToCleanHome());
   el.openAoeBtn.addEventListener('click', () => {
     const aoe = GUIDES.find(g => g.id === 'trol-mago-aoe');
     if (aoe) openGuide(aoe);
@@ -498,15 +1212,19 @@ function bindEvents() {
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
     b.addEventListener('click', () => {
       const k = b.dataset.mnav;
-      if (k === 'home') closeToHome();
+      if (k === 'home') resetToCleanHome();
+      else if (k === 'consumes') openConsumesView(state.activeGuide ? {
+        clase: state.activeGuide.clase,
+        spec: matchConsumeSpec(state.activeGuide.clase, state.activeGuide.spec),
+        skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
+      } : {});
       else if (k === 'dungeons') openDungeonsView();
       else if (k === 'calc') openStandaloneCalc(state.activeGuide?.clase || 'Mago');
-      else if (k === 'report') el.openReportBtn.click();
       else if (k === 'support') el.openSupportBtn.click();
     });
   });
   el.teaserDungeonsBtn.addEventListener('click', () => openDungeonsView());
-  el.closeDungeonsBtn.addEventListener('click', () => closeToHome());
+  el.closeDungeonsBtn.addEventListener('click', () => closeToCatalogKeepFilters());
   el.dungeonFilters.addEventListener('click', e => {
     const btn = e.target.closest('.chip');
     if (!btn) return;
@@ -545,7 +1263,7 @@ function bindEvents() {
   });
 
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc(state.activeGuide?.clase || 'Mago'));
-  el.closeCalcBtn.addEventListener('click', () => closeToHome());
+  el.closeCalcBtn.addEventListener('click', () => closeToCatalogKeepFilters());
 
   const openSupport = () => el.supportModal.classList.remove('hidden');
   el.openSupportBtn.addEventListener('click', openSupport);
@@ -566,7 +1284,7 @@ function bindEvents() {
     btn.addEventListener('click', () => openLightbox(btn.dataset.src));
   });
 
-  el.backBtn.addEventListener('click', () => closeToHome());
+  el.backBtn.addEventListener('click', () => closeToCatalogKeepFilters());
   el.closeModal.addEventListener('click', () => el.lightbox.classList.add('hidden'));
   el.lightbox.addEventListener('click', e => {
     if (e.target === el.lightbox) el.lightbox.classList.add('hidden');
@@ -714,6 +1432,7 @@ function openDungeonsView(fromPop = false) {
     history.pushState(null, '', '#mazmorras');
   }
   el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.remove('hidden');
@@ -722,30 +1441,39 @@ function openDungeonsView(fromPop = false) {
 }
 
 function renderDungeons() {
+  const isEn = state.lang === 'en';
   const list = DUNGEONS.filter(d => {
     if (state.dungeonFilter === 'new') return d.isNew;
+    if (state.dungeonFilter === 'rec') return d.isRecommended;
+    if (state.dungeonFilter === 'directa') return d.prequestTier === 'directa';
     if (state.dungeonFilter !== 'all') return d.faction === state.dungeonFilter;
     return true;
   });
 
+  const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
   el.dungeonsGrid.innerHTML = list.map(d => `
-    <button class="lib-card" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
+    <button class="lib-card ${d.isRecommended ? 'best-pick' : ''}" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
       <div>
         <div class="lib-top">
-          <span class="fac-pill ${d.faction}">#${d.num} · ${d.faction}</span>
+          <span class="lib-cls-row">
+            <span class="fac-pill ${d.faction}">#${d.num} · ${trFaction(state.lang, d.faction)}</span>
+            ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick' : 'Mejor opción'}</span>` : ''}
+          </span>
           <div class="lib-badges">
-            <span>Nv. ${d.level}</span>
-            ${d.isNew ? '<span class="badge-new">Nueva Forever</span>' : ''}
-            ${d.maps?.length ? `<span>Mapas (${d.maps.length})</span>` : ''}
+            <span>${isEn ? 'Lvl' : 'Nv.'} ${d.level}</span>
+            ${d.isNew ? `<span class="badge-new">${isEn ? 'New Forever' : 'Nueva Forever'}</span>` : ''}
+            ${d.maps?.length ? `<span>${isEn ? 'Maps' : 'Mapas'} (${d.maps.length})</span>` : ''}
             ${d.youtubeId ? `<span>▶ ${d.isShort ? 'Short' : 'Video'}</span>` : ''}
           </div>
         </div>
+        ${d.prequestLabel ? `<div class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</div>` : ''}
         <h3 class="lib-title">${d.title}</h3>
         <p class="lib-sub">${d.summary}</p>
+        ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
       </div>
       <div class="lib-foot">
-        <span style="color:var(--muted)">${d.steps.length} pasos · ${d.english}</span>
-        <span>Ver prequests →</span>
+        <span style="color:var(--muted)">${d.steps.length} ${isEn ? 'steps' : 'pasos'} · ${d.english}</span>
+        <span>${isEn ? 'View prequests →' : 'Ver prequests →'}</span>
       </div>
     </button>
   `).join('');
@@ -760,7 +1488,7 @@ function renderDungeons() {
   el.upcomingDungeonsTable.innerHTML = `
     <table>
       <thead>
-        <tr><th>Mazmorra</th><th>Llave / Requisito</th><th>Dónde se consigue</th><th>Nivel mín.</th></tr>
+        <tr><th>${isEn ? 'Dungeon' : 'Mazmorra'}</th><th>${isEn ? 'Key / Requirement' : 'Llave / Requisito'}</th><th>${isEn ? 'Where to get it' : 'Dónde se consigue'}</th><th>${isEn ? 'Min lvl' : 'Nivel mín.'}</th></tr>
       </thead>
       <tbody>
         ${DUNGEON_KEYS.map(u => `
@@ -777,21 +1505,26 @@ function renderDungeons() {
 }
 
 function openDungeonModal(d) {
+  const isEn = state.lang === 'en';
   const ytHref = d.youtubeId
     ? (d.isShort ? `https://www.youtube.com/shorts/${d.youtubeId}` : `https://www.youtube.com/watch?v=${d.youtubeId}`)
     : null;
+  const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
   el.dungeonModalCard.innerHTML = `
     <div class="report-head">
       <div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
-          <span class="fac-pill ${d.faction}">Guía ${d.num} · ${d.faction}</span>
-          <span class="pill-subtle">Nivel ${d.level}${d.minLevel ? ` (mín. ${d.minLevel})` : ''}</span>
-          ${d.isNew ? '<span class="badge-new">Exclusiva de WoW Forever</span>' : ''}
+          <span class="fac-pill ${d.faction}">${isEn ? 'Guide' : 'Guía'} ${d.num} · ${trFaction(state.lang, d.faction)}</span>
+          <span class="pill-subtle">${isEn ? 'Level' : 'Nivel'} ${d.level}${d.minLevel ? ` (${isEn ? 'min.' : 'mín.'} ${d.minLevel})` : ''}</span>
+          ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick · Few prequests' : 'Mejor opción · Pocas prequests'}</span>` : ''}
+          ${d.isNew ? `<span class="badge-new">${isEn ? 'WoW Forever Exclusive' : 'Exclusiva de WoW Forever'}</span>` : ''}
         </div>
         <h3>${d.title} <span style="font-weight:500;color:var(--muted);font-size:15px">(${d.english})</span></h3>
+        ${d.prequestLabel ? `<div class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</div>` : ''}
       </div>
-      <button id="closeDungeonModalBtn" class="link-btn" type="button">Cerrar ✕</button>
+      <button id="closeDungeonModalBtn" class="link-btn" type="button">${isEn ? 'Close ✕' : 'Cerrar ✕'}</button>
     </div>
+    ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason" style="margin:10px 0 6px">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
     <p class="report-sub">${d.summary}</p>
     ${d.youtubeId ? `
       <div class="dungeon-video-wrap">
@@ -847,18 +1580,47 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
     history.pushState(null, '', hashBase);
   }
   el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
 
   const classes = Object.keys(TREE_REGISTRY);
+  const skyActive = state.calcSkyborne;
+  const skyAllowed = skyActive === 'Alianza' ? SKYBORNE_CLASSES_BY_FAC.A : skyActive === 'Horda' ? SKYBORNE_CLASSES_BY_FAC.H : null;
+  if (skyAllowed && !skyAllowed.includes(selectedClass)) {
+    selectedClass = skyAllowed[0];
+    state.calcClass = selectedClass;
+  }
+
   el.calcClassSwitch.innerHTML = classes.map(c => {
-    const dot = `<span class="cls-dot" style="background:${CLASS_COLORS[c]}"></span>`;
-    return `<button class="chip ${c === selectedClass ? 'active' : ''}" data-calc-cls="${c}" type="button">${dot}${c}</button>`;
+    const allowed = !skyAllowed || skyAllowed.includes(c);
+    const star = skyAllowed && allowed ? '✦ ' : '';
+    return `<button class="chip ${c === selectedClass ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-calc-cls="${c}" type="button" ${!allowed ? `disabled title="Cielonato ${skyActive} no puede jugar ${c}"` : ''}>${classCrestHtml(c)}${star}${trClass(state.lang, c)}</button>`;
   }).join('');
   el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
     btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls, null, null));
   });
+
+  if (el.calcSkyborneBar) {
+    const isEn = state.lang === 'en';
+    el.calcSkyborneBar.innerHTML = `
+      <span class="sub-chips-label">${isEn ? 'Race bonus:' : 'Raciales Cielonato:'}</span>
+      <button class="chip ${!skyActive ? 'active' : ''}" data-calc-sky="none" type="button">${isEn ? 'Standard (9 classes)' : 'Todas las razas (9 clases)'}</button>
+      <button class="chip ${skyActive === 'Alianza' ? 'active' : ''}" data-calc-sky="Alianza" type="button">✦ ${isEn ? 'Skyborne Alliance (5)' : 'Cielonato Alianza (5)'}</button>
+      <button class="chip ${skyActive === 'Horda' ? 'active' : ''}" data-calc-sky="Horda" type="button">✦ ${isEn ? 'Skyborne Horde (5)' : 'Cielonato Horda (5)'}</button>
+    `;
+    el.calcSkyborneBar.querySelectorAll('[data-calc-sky]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.calcSky;
+        state.calcSkyborne = val === 'none' ? null : val;
+        const nextCls = state.calcSkyborne && !(state.calcSkyborne === 'Alianza' ? SKYBORNE_CLASSES_BY_FAC.A : SKYBORNE_CLASSES_BY_FAC.H).includes(selectedClass)
+          ? (state.calcSkyborne === 'Alianza' ? 'Mago' : 'Chamán')
+          : selectedClass;
+        openStandaloneCalc(nextCls, null, null);
+      });
+    });
+  }
 
   const entry = TREE_REGISTRY[selectedClass] || TREE_REGISTRY.Mago;
   const presetKeys = Object.keys(entry.presets || {});
@@ -881,6 +1643,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   const preset = activePresetKey ? entry.presets[activePresetKey] : null;
   renderTalentCalculator(el.standaloneCalcBody, entry.tree, preset, {
     className: selectedClass,
+    skyborneFaction: skyActive,
     initialCode,
     onChange: code => {
       history.replaceState(null, '', `#calculadora?c=${encodeURIComponent(selectedClass)}&b=${code}`);
@@ -893,29 +1656,805 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function closeToHome(fromPop = false) {
+function closeToCatalogKeepFilters(fromPop = false) {
   state.activeGuide = null;
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
-  syncNavActive('home');
   hideWowTooltip();
   el.detailIframe.src = '';
-  if (!fromPop && location.hash) {
-    history.pushState(null, '', location.pathname);
-  }
   el.detailView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
+  updateDynamicCounts();
+  renderClassPickerGrid();
+  renderClassFilters();
+  renderRaceFilters();
+  renderCatalog();
+  if (!fromPop) {
+    const nextHash = buildFilterHash();
+    history.pushState(null, '', nextHash || location.pathname);
+  }
+  syncNavActive('home');
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function resetToCleanHome(fromPop = false) {
+  state.faction = 'all';
+  state.playMode = 'all';
+  state.clase = 'all';
+  state.spec = 'all';
+  state.raza = 'all';
+  state.search = '';
+  state.archiveExpanded = false;
+  state.activeGuide = null;
+  if (el.searchInput) el.searchInput.value = '';
+  try { sessionStorage.removeItem(CATALOG_FILTER_KEY); } catch {}
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  delete document.body.dataset.themeClass;
+  hideWowTooltip();
+  el.detailIframe.src = '';
+  el.detailView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.catalogView.classList.remove('hidden');
+  if (!fromPop && location.hash) {
+    history.pushState(null, '', location.pathname);
+  }
+  updateDynamicCounts();
+  renderClassPickerGrid();
+  renderClassFilters();
+  renderRaceFilters();
+  renderCatalog();
+  syncNavActive('home');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function closeToHome(fromPop = false) {
+  closeToCatalogKeepFilters(fromPop);
+}
+
+function triggerMediaAction(action) {
+  if (!action) return;
+  if (action.type === 'guide') {
+    const g = GUIDES.find(x => x.id === action.target);
+    if (g) openGuide(g);
+  } else if (action.type === 'consumes') {
+    openConsumesView();
+  } else if (action.type === 'dungeons') {
+    openDungeonsView();
+  } else if (action.type === 'macros') {
+    openMacrosModalView();
+  } else if (action.type === 'hotfixes') {
+    state.hotfixTab = '0';
+    renderChangelog();
+    el.changelogModal.classList.remove('hidden');
+  } else if (action.type === 'video' && action.target) {
+    window.open(`https://www.youtube.com/watch?v=${action.target}`, '_blank', 'noopener');
+  }
+}
+
+function bindMediaActions(root) {
+  if (!root) return;
+  root.querySelectorAll('[data-mact-type]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      triggerMediaAction({ type: btn.dataset.mactType, target: btn.dataset.mactTarget || null });
+    });
+  });
+}
+
+function renderTopAndRecentVideos() {
+  if (el.newVideoPromo) {
+    const showTop = !hasActiveCatalogFilters() && Boolean(TOP_VIDEO);
+    el.newVideoPromo.classList.toggle('hidden', !showTop);
+    if (showTop) {
+      el.newVideoPromo.innerHTML = `
+        <article class="new-video-promo">
+          <div class="frame" data-yt="${TOP_VIDEO.youtubeId}">
+            <span class="video-new-pill">🔥 Video Top · ${TOP_VIDEO.publishedLabel}</span>
+            <img src="https://i.ytimg.com/vi/${TOP_VIDEO.youtubeId}/maxresdefault.jpg" data-yt-id="${TOP_VIDEO.youtubeId}" alt="${TOP_VIDEO.title}" />
+            <button class="play" type="button" aria-label="Reproducir ${TOP_VIDEO.title}"><span>▶</span></button>
+          </div>
+          <div class="new-video-copy">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+              <span class="eyebrow" style="color:var(--gold-bright)">★ #1 Recién subido · ${TOP_VIDEO.category}</span>
+            </div>
+            <h3>${TOP_VIDEO.title}</h3>
+            <p>${TOP_VIDEO.summary}</p>
+            <div class="new-video-actions">
+              ${(TOP_VIDEO.actions || []).map((a, idx) => `<button class="cta ${idx > 0 ? 'ghost' : ''}" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${a.label}</button>`).join('')}
+              <a class="link-btn" href="https://www.youtube.com/watch?v=${TOP_VIDEO.youtubeId}" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+            </div>
+          </div>
+        </article>
+      `;
+      bindYtThumbFallbacks(el.newVideoPromo);
+      bindVideoPlayButtons(el.newVideoPromo);
+      bindMediaActions(el.newVideoPromo);
+    } else {
+      el.newVideoPromo.innerHTML = '';
+    }
+  }
+
+  const list = RECENT_VIDEOS.filter(v => {
+    if (state.clase !== 'all' && v.clase !== state.clase) return false;
+    if (state.search) {
+      const hay = `${v.title} ${v.summary} ${v.category} ${v.clase || ''}`.toLowerCase();
+      if (!hay.includes(state.search)) return false;
+    }
+    return true;
+  });
+
+  const videoSec = document.getElementById('videoSection');
+  if (videoSec) videoSec.classList.toggle('hidden', list.length === 0);
+
+  const nonTopList = (state.clase === 'all' && state.faction === 'all' && !state.search)
+    ? list.filter(v => v.youtubeId !== TOP_VIDEO.youtubeId)
+    : list;
+  const limit = 6;
+  const canExpand = nonTopList.length > limit && state.clase === 'all' && !state.search;
+  const shown = (canExpand && !state.videosExpanded) ? nonTopList.slice(0, limit) : nonTopList;
+
+  if (el.videoMoreWrap && el.videoMoreBtn) {
+    el.videoMoreWrap.classList.toggle('hidden', !canExpand);
+    if (canExpand) {
+      el.videoMoreBtn.textContent = state.videosExpanded
+        ? 'Mostrar solo los 6 más recientes ↑'
+        : `Ver los ${nonTopList.length} videos recientes ↓`;
+    }
+  }
+
+  el.videoGrid.innerHTML = shown.map(v => {
+    const color = v.clase ? getClassColor(v.clase) : 'var(--gold-bright)';
+    const badgeHtml = v.clase
+      ? `<span class="lib-cls-row">${classCrestHtml(v.clase)}<span class="eyebrow" style="color:${color}">${v.clase}</span></span>`
+      : `<span class="eyebrow" style="color:${color}">${v.category}</span>`;
+    const actionsHtml = (v.actions || []).slice(0, 2).map(a =>
+      `<button class="btn-glass" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${a.label}</button>`
+    ).join('');
+    return `
+      <article class="work-card">
+        <div class="frame" data-yt="${v.youtubeId}">
+          <img src="https://i.ytimg.com/vi/${v.youtubeId}/maxresdefault.jpg" data-yt-id="${v.youtubeId}" alt="${v.title}" loading="lazy" />
+          <button class="play" type="button" aria-label="Reproducir ${v.title}"><span>▶</span></button>
+        </div>
+        <div class="work-body">
+          <div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap">
+              ${badgeHtml}
+              <span style="font-size:11.5px;color:var(--muted)">${v.publishedLabel}</span>
+            </div>
+            <h3>${v.title}</h3>
+            <p>${v.summary}</p>
+          </div>
+          <div class="work-foot">
+            <a class="link-btn" href="https://www.youtube.com/watch?v=${v.youtubeId}" target="_blank" rel="noopener">YouTube ↗</a>
+            <div class="work-multi-links">${actionsHtml}</div>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  bindYtThumbFallbacks(el.videoGrid);
+  bindVideoPlayButtons(el.videoGrid);
+  bindMediaActions(el.videoGrid);
+}
+
+function renderShortsCarousel() {
+  if (!el.shortsTrack) return;
+  const filtered = WOW_SHORTS.filter(s => {
+    if (state.clase !== 'all' && s.clase !== state.clase) return false;
+    if (state.search) {
+      const hay = `${s.title} ${s.tag || ''} ${s.clase || ''}`.toLowerCase();
+      if (!hay.includes(state.search)) return false;
+    }
+    return true;
+  });
+  if (el.shortsSection) el.shortsSection.classList.toggle('hidden', filtered.length === 0);
+  if (!filtered.length) {
+    el.shortsTrack.innerHTML = '';
+    return;
+  }
+  el.shortsTrack.innerHTML = filtered.map(s => `
+    <article class="short-card">
+      <div class="short-frame frame" data-yt="${s.youtubeId}">
+        <span class="short-tag-pill">${s.tag}</span>
+        <img src="https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg" data-yt-id="${s.youtubeId}" alt="${s.title}" loading="lazy" />
+        <button class="play" type="button" aria-label="Reproducir Short: ${s.title}"><span>▶</span></button>
+      </div>
+      <div class="short-body">
+        <h3>${s.title}</h3>
+        <div class="short-foot">
+          ${s.action
+            ? `<button class="btn-glass" data-mact-type="${s.action.type}" data-mact-target="${s.action.target || ''}" type="button">${s.action.label}</button>`
+            : `<a class="link-btn" href="https://www.youtube.com/shorts/${s.youtubeId}" target="_blank" rel="noopener">Abrir Short ↗</a>`}
+        </div>
+      </div>
+    </article>
+  `).join('');
+  bindYtThumbFallbacks(el.shortsTrack);
+  bindVideoPlayButtons(el.shortsTrack);
+  bindMediaActions(el.shortsTrack);
+}
+
+function openConsumesView(opts = {}, fromPop = false) {
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  if (!state.consumes.customAh) loadSavedCustomAh();
+  if (opts.skyborneMode === 'A' || opts.skyborneMode === 'H' || opts.skyborneMode === 'none') {
+    state.consumes.skyborneMode = opts.skyborneMode;
+    if (opts.skyborneMode === 'A') state.consumes.ahFaction = 'A';
+    if (opts.skyborneMode === 'H') state.consumes.ahFaction = 'H';
+  }
+  if (opts.clase && CONSUMABLE_SPECS[opts.clase]) {
+    state.consumes.clase = opts.clase;
+    state.consumes.spec = opts.spec && CONSUMABLE_SPECS[opts.clase][opts.spec]
+      ? opts.spec
+      : Object.keys(CONSUMABLE_SPECS[opts.clase])[0];
+    state.consumes.weaponType = null;
+    state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[opts.clase] || [])];
+  }
+  if (state.consumes.skyborneMode === 'A' || state.consumes.skyborneMode === 'H') {
+    const allowed = SKYBORNE_CLASSES_BY_FAC[state.consumes.skyborneMode];
+    if (!allowed.includes(state.consumes.clase)) {
+      state.consumes.clase = allowed[0];
+      state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
+      state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
+    }
+  }
+  if (opts.level && Number.isFinite(opts.level)) {
+    state.consumes.level = Math.max(1, Math.min(60, Math.round(opts.level)));
+  }
+  document.body.dataset.themeClass = state.consumes.clase;
+  syncNavActive('consumes');
+  el.detailIframe.src = '';
+  const hash = `#consumibles?c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}`;
+  if (!fromPop && location.hash !== hash) {
+    history.pushState(null, '', hash);
+  }
+  el.catalogView.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.consumesView?.classList.remove('hidden');
+  renderConsumesView();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderConsumesView() {
+  if (!el.consumesBody) return;
+  const isEn = state.lang === 'en';
+  const cs = state.consumes;
+  const ah = getActiveAhSnapshot();
+  const plan = buildConsumablePlan({
+    level: cs.level,
+    clase: cs.clase,
+    spec: cs.spec,
+    weaponType: cs.weaponType,
+    campSlots: cs.campSlots,
+    ownedClassBuffs: cs.ownedClassBuffs,
+    prices: ah?.prices || null,
+    inHyjal: cs.inHyjal
+  });
+  const classEntry = CONSUMABLE_SPECS[cs.clase] || CONSUMABLE_SPECS.Pícaro;
+  const specs = Object.keys(classEntry);
+  const hash = `#consumibles?c=${encodeURIComponent(cs.clase)}&s=${encodeURIComponent(plan.specName)}&l=${plan.level}`;
+  if (location.hash.startsWith('#consumibles')) {
+    history.replaceState(null, '', hash);
+  }
+  const bracketKey = plan.level < 20 ? 'consBracketEarly' : plan.level < 40 ? 'consBracketMid' : plan.level < 50 ? 'consBracketHigh' : 'consBracketRaid';
+  const slotLabels = isEn
+    ? { food: 'Food', weapon: 'Weapon', elixir: 'Elixir', scroll: 'Scroll', flask: 'Flask', burst: '30s Burst', extra: 'Extra' }
+    : { food: 'Comida', weapon: 'Arma', elixir: 'Elixir', scroll: 'Pergamino', flask: 'Frasco', burst: 'Ráfaga 30 s', extra: 'Extra' };
+
+  const itemLink = it => `<a href="https://${isEn ? 'www' : 'es'}.wowhead.com/forever/item=${it.id}" target="_blank" rel="noopener">${isEn ? it.en : it.n}</a>`;
+  const renderLineRow = (c, showBetter = false) => {
+    const it = c.it;
+    const betterCand = showBetter && plan.better ? plan.better.get(it.id) : null;
+    const usesTxt = it.uses > 1 ? ` · ${it.uses} ${isEn ? 'uses' : 'usos'}` : '';
+    const priceHtml = ah && c.price > 0
+      ? `<div class="cons-item-price">${formatCoinsHtml(c.price, state.lang)} <span>·</span> ${formatCoinsHtml(c.cph, state.lang)}/${isEn ? 'h' : 'h'}</div>`
+      : '';
+    const betterHtml = betterCand
+      ? `<div class="cons-item-better">${tr(state.lang, 'consMissingStock')} ${itemLink(betterCand.it)} (${formatItemEffect(betterCand.it, state.lang)})</div>`
+      : '';
+    return `
+      <div class="cons-item-row">
+        <img src="${it.ic}" alt="" loading="lazy" />
+        <div class="cons-item-copy">
+          <div class="cons-item-top">
+            <strong>${itemLink(it)} <span class="cons-item-en">(${isEn ? it.n : it.en})</span></strong>
+            <span class="cons-dur-pill">${slotLabels[it.slot] || it.slot} · ${formatDuration(it.dur, state.lang)}${usesTxt}</span>
+          </div>
+          <div class="cons-item-eff">${formatItemEffect(it, state.lang)}</div>
+          ${priceHtml}
+          ${betterHtml}
+        </div>
+      </div>
+    `;
+  };
+
+  const ahUpdatedStr = ah?.updated
+    ? new Date(ah.updated).toLocaleString(isEn ? 'en-US' : 'es-ES', { dateStyle: 'medium', timeStyle: 'short' })
+    : '';
+
+  const wpLabels = {
+    filo: tr(state.lang, 'consWpBlade'),
+    contundente: tr(state.lang, 'consWpBlunt'),
+    caster: tr(state.lang, 'consWpCasterAll'),
+    oil_sp: tr(state.lang, 'consWpOilSp'),
+    oil_mana: tr(state.lang, 'consWpOilMana')
+  };
+  const wpRuleNote = (() => {
+    if (plan.clase === 'Cazador') {
+      return isEn
+        ? 'Hunters apply Mana Oil or stones to their melee stat-stick (ranged shots use a scope on the bow/gun).'
+        : 'En Cazador la mejora se aplica a tu arma cuerpo a cuerpo (tu arco o arma de fuego lleva mira de Ingeniería).';
+    }
+    if (plan.clase === 'Druida' && plan.specName.startsWith('Feral')) {
+      return isEn
+        ? 'Apply your weightstone, sharpening stone or Mana Oil before shifting into Cat or Bear Form.'
+        : 'Aplica el contrapeso, piedra o aceite de maná en tu arma antes de transformarte en Gato u Oso.';
+    }
+    if (plan.kinds.includes('oil_sp')) {
+      return isEn
+        ? 'Apply Wizard Oil or Mana Oil to any staff, wand-compatible weapon or dagger/mace.'
+        : 'Los aceites se aplican en cualquier bastón, maza, espada o daga de lanzador.';
+    }
+    return isEn
+      ? 'Pick the weapon type you currently carry (dual-wield needs two stones).'
+      : 'Elige el tipo de arma que llevas equipada (con doble arma necesitas dos piedras o contrapesos).';
+  })();
+  const wpFallbackNote = plan.weaponFallbackOil
+    ? (isEn
+      ? ' Mana Oil unlocks at Lvl 20, showing Minor Wizard Oil meanwhile.'
+      : ' El Aceite de maná se desbloquea en Nv. 20, mientras tanto te muestro Aceite de zahorí menor.')
+    : '';
+  const setTagHtml = c => {
+    const tags = [];
+    if (plan.sets[0]?.lines?.includes(c)) tags.push(`<span class="c-tag eco">${isEn ? 'Budget' : 'Eco'}</span>`);
+    if (plan.sets[1]?.lines?.includes(c)) tags.push(`<span class="c-tag val">${isEn ? 'Best' : 'Mejor'}</span>`);
+    if (plan.sets[2]?.lines?.includes(c)) tags.push(`<span class="c-tag max">${isEn ? 'Max' : 'Máx'}</span>`);
+    if (plan.sets[3]?.add?.includes(c)) tags.push(`<span class="c-tag lux">${isEn ? 'Lux' : 'Lujo'}</span>`);
+    return tags.join('');
+  };
+
+  const compareGroups = [
+    [isEn ? 'Food (+5% kill XP)' : 'Comidas (+5 % XP por muertes)', ['food'], 12],
+    [isEn ? 'Weapon Enhancements' : 'Mejoras de arma', ['weapon'], 8],
+    [isEn ? 'Elixirs & Scrolls' : 'Elixires y pergaminos', ['elixir', 'scroll'], 22],
+    [isEn ? 'Flasks (Lvl 50+)' : 'Frascos (Nv. 50+)', ['flask'], 6]
+  ];
+  const netScore = c => c.value - (c.priced && ah ? c.cph / plan.rate : 1e9);
+  const compareRowsHtml = compareGroups.map(([title, slots, lim]) => {
+    const list = plan.cands
+      .filter(c => slots.includes(c.it.slot) && (c.core > 0 || c.lux > 0))
+      .sort((a, b) => netScore(b) - netScore(a) || b.pts - a.pts)
+      .slice(0, lim);
+    if (!list.length) return '';
+    return `<tr class="compare-group-row"><td colspan="5">${title}</td></tr>` + list.map(c => `
+      <tr>
+        <td><div class="compare-item-cell"><img src="${c.it.ic}" alt="" loading="lazy" /><div>${itemLink(c.it)}${setTagHtml(c)}</div></div></td>
+        <td>${formatItemEffect(c.it, state.lang)} · ${formatDuration(c.it.dur, state.lang)}${c.it.uses > 1 ? ` (${c.it.uses}x)` : ''}</td>
+        <td>${c.it.lvl}</td>
+        <td>${!ah ? '—' : c.price > 0 ? formatCoinsHtml(c.price, state.lang) + (c.stock < MIN_AH_STOCK ? `<div style="font-size:10.5px;color:var(--muted)">${isEn ? `only ${c.stock}` : `solo ${c.stock}`}</div>` : '') : `<span style="color:var(--muted);font-size:12px">${isEn ? 'none' : 'sin stock'}</span>`}</td>
+        <td>${ah && c.price > 0 ? formatCoinsHtml(c.cph, state.lang) : '—'}</td>
+      </tr>
+    `).join('');
+  }).join('');
+
+  el.consumesBody.innerHTML = `
+    <div class="cons-controls">
+      <div class="cons-row">
+        <span class="cons-label"><span class="cons-step-num">AH</span>${tr(state.lang, 'consAhStep')}</span>
+        <div class="ah-bar">
+          <div class="ah-controls-line">
+            <div class="chips">
+              <button class="chip ${cs.ahMarket === 'us_pvp' ? 'active' : ''}" data-ah-mkt="us_pvp" type="button">US · PvP</button>
+              <button class="chip ${cs.ahMarket === 'us_norm' ? 'active' : ''}" data-ah-mkt="us_norm" type="button">US · Normal</button>
+              <button class="chip ${cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-ah-mkt="eu_pvp" type="button">EU · PvP</button>
+              <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-ah-mkt="eu_norm" type="button">EU · Normal</button>
+              <button class="chip ${cs.ahMarket === 'daft_local' ? 'active' : ''}" data-ah-mkt="daft_local" type="button">Auctionator Daft</button>
+              ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${cs.customAhRealm}</button>` : ''}
+            </div>
+            <div class="chips" style="align-items:center">
+              <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${tr(state.lang, 'consAhHorde')}</button>
+              <button class="chip ${cs.ahFaction === 'A' ? 'active' : ''}" data-ah-fac="A" type="button">${tr(state.lang, 'consAhAlliance')}</button>
+              <label class="ah-upload-btn">
+                ${tr(state.lang, 'consAhUploadBtn')}
+                <input id="auctionatorFileInput" type="file" accept=".lua" style="display:none" />
+              </label>
+            </div>
+          </div>
+          ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'item prices loaded' : 'precios cargados'}${ahUpdatedStr ? ` · ${ahUpdatedStr}` : ''}</div>` : ''}
+          <div class="ah-formula-note">${tr(state.lang, 'consAhFormula')}</div>
+        </div>
+      </div>
+
+      <div class="cons-row">
+        <div class="cons-label-line">
+          <span class="cons-label"><span class="cons-step-num">01</span>${tr(state.lang, 'consStep1')}</span>
+          <div class="chips">
+            ${[10, 20, 30, 40, 50, 60].map(lv => `<button class="chip ${plan.level === lv ? 'active' : ''}" data-c-lv="${lv}" type="button">${tr(state.lang, 'consLvlWord')} ${lv}</button>`).join('')}
+          </div>
+        </div>
+        <div class="cons-level-hero">
+          <div class="cons-level-badge-big">
+            <span>${tr(state.lang, 'consLvlWord')}</span>
+            <strong>${plan.level}</strong>
+          </div>
+          <div class="cons-level-wrap">
+            <input id="consLevelRange" type="range" min="1" max="60" value="${plan.level}" />
+            <input id="consLevelNum" class="cons-level-num" type="number" min="1" max="60" value="${plan.level}" />
+          </div>
+          <span class="cons-bracket-pill">${tr(state.lang, bracketKey)}</span>
+        </div>
+      </div>
+
+      <div class="cons-row">
+        <span class="cons-label"><span class="cons-step-num">02</span>${tr(state.lang, 'consStep2')}</span>
+        <div class="cons-race-filter">
+          <span class="cons-race-filter-label">${isEn ? 'Race filter:' : 'Raza / Filtro rápido:'}</span>
+          <button class="chip ${cs.skyborneMode === 'none' ? 'active' : ''}" data-c-sky="none" type="button">${isEn ? 'All races (9 classes)' : 'Todas las razas (9 clases)'}</button>
+          <button class="chip ${cs.skyborneMode === 'A' ? 'active' : ''}" data-c-sky="A" type="button">✦ ${isEn ? 'Skyborne Alliance (5)' : 'Cielonato Alianza · Orden Eminente (5)'}</button>
+          <button class="chip ${cs.skyborneMode === 'H' ? 'active' : ''}" data-c-sky="H" type="button">✦ ${isEn ? 'Skyborne Horde (5)' : 'Cielonato Horda · Formavientos (5)'}</button>
+        </div>
+        <div class="chips">
+          ${Object.keys(CONSUMABLE_SPECS).map(c => {
+            const allowed = cs.skyborneMode === 'none' || (SKYBORNE_CLASSES_BY_FAC[cs.skyborneMode] || []).includes(c);
+            const facLbl = cs.skyborneMode === 'A' ? 'Alianza' : 'Horda';
+            return `<button class="chip ${cs.clase === c ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-c-cls="${c}" type="button" ${!allowed ? `disabled title="${isEn ? `Skyborne ${cs.skyborneMode === 'A' ? 'Alliance' : 'Horde'} cannot play ${trClass('en', c)}` : `Cielonato ${facLbl} no puede jugar ${c}`}"` : ''}>${classCrestHtml(c)}${trClass(state.lang, c)}</button>`;
+          }).join('')}
+        </div>
+      </div>
+
+      <div class="cons-row">
+        <span class="cons-label"><span class="cons-step-num">03</span>${tr(state.lang, 'consStep3')}</span>
+        <div class="cons-spec-grid">
+          ${specs.map(sp => {
+            const meta = classEntry[sp];
+            return `
+              <button class="cons-spec-card ${plan.specName === sp ? 'active' : ''}" data-c-spec="${sp}" type="button">
+                <span class="role-pill ${meta.role}">${isEn ? meta.roleEn : meta.roleEs}</span>
+                <strong>${trSpec(state.lang, sp)}</strong>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      </div>
+
+      <div class="cons-row">
+        <span class="cons-label"><span class="cons-step-num">04</span>${tr(state.lang, 'consStep4')}</span>
+        <div class="cons-two-col">
+          <div class="cons-subbox">
+            <span class="cons-subbox-title">${isEn ? 'Weapon enhancement' : 'Mejora de arma'}</span>
+            <div class="chips">
+              ${plan.kinds.map(k => `<button class="chip ${plan.weaponType === k ? 'active' : ''}" data-c-wp="${k}" type="button">${wpLabels[k] || k}</button>`).join('')}
+            </div>
+            <span class="cons-wp-note">${wpRuleNote}${wpFallbackNote}</span>
+          </div>
+          <div class="cons-subbox">
+            <span class="cons-subbox-title">${isEn ? 'Campfire size' : 'Tamaño de hoguera'}</span>
+            <div class="chips">
+              <button class="chip ${plan.campSlots === 3 ? 'active' : ''}" data-c-camp="3" type="button">${tr(state.lang, 'consCamp3')}</button>
+              <button class="chip ${plan.campSlots === 5 ? 'active' : ''}" data-c-camp="5" type="button">${tr(state.lang, 'consCamp5')}</button>
+              <button class="chip ${plan.campSlots === 10 ? 'active' : ''}" data-c-camp="10" type="button">${tr(state.lang, 'consCamp10')}</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cons-row">
+        <div class="cons-label-line">
+          <span class="cons-label"><span class="cons-step-num">05</span>${tr(state.lang, 'consStep5')}</span>
+          <button id="resetSelfBuffsBtn" class="btn-glass" type="button" style="padding:5px 11px;font-size:11.5px">${tr(state.lang, 'consSelfOnlyBtn')}</button>
+        </div>
+        <p class="cons-buff-help">${tr(state.lang, 'consSelfBuffsHint')}</p>
+        <div class="cons-buffs-grid">
+          ${CLASS_BUFF_OPTIONS.map(b => `
+            <label class="cons-buff-check">
+              <input type="checkbox" data-c-buff="${b.id}" ${cs.ownedClassBuffs.includes(b.id) ? 'checked' : ''} />
+              <span>${isEn ? b.labelEn : b.label} <em style="color:var(--muted);font-style:normal">(${isEn ? b.statHintEn : b.statHint})</em></span>
+            </label>
+          `).join('')}
+        </div>
+        ${plan.level >= 55 ? `
+          <label class="cons-hyjal-check" style="margin-top:4px">
+            <input id="consHyjalToggle" type="checkbox" ${cs.inHyjal ? 'checked' : ''} />
+            <span>${tr(state.lang, 'consHyjalToggle')}</span>
+          </label>
+        ` : ''}
+      </div>
+    </div>
+
+    <div class="cons-note">
+      <strong>${tr(state.lang, 'consNotePrefix')} ${trClass(state.lang, plan.clase)} (${trSpec(state.lang, plan.specName)} · ${tr(state.lang, 'consLvlWord')} ${plan.level}):</strong> ${isEn ? plan.specNoteEn : plan.specNote}
+      ${plan.skippedBuffNotes.length ? `<br /><b>${tr(state.lang, 'consSkippedPrefix')}</b> ${plan.skippedBuffNotes.join(', ')}.` : ''}
+    </div>
+    ${cs.skyborneMode !== 'none' && SKYBORNE_SYNERGY_BY_CLASS[plan.clase] ? `
+      <div class="cons-skyborne-synergy">
+        <div><span class="badge-skyborne">✦ ${isEn ? `Skyborne ${cs.skyborneMode === 'A' ? 'High Order (Alliance)' : 'Windshaper (Horde)'} + ${trClass('en', plan.clase)}` : `Sinergia Cielonato ${cs.skyborneMode === 'A' ? 'Orden Eminente (Alianza)' : 'Formavientos (Horda)'} + ${plan.clase}`}</span></div>
+        <div>${isEn ? SKYBORNE_SYNERGY_BY_CLASS[plan.clase].en : SKYBORNE_SYNERGY_BY_CLASS[plan.clase].es}</div>
+      </div>
+    ` : `<div class="cons-skyborne-note">✦ ${tr(state.lang, 'consSkyborneNote')}</div>`}
+
+    <div class="cons-sets-grid">
+      ${plan.sets.map(set => `
+        <article class="cons-set-card ${set.featured ? 'featured' : ''}">
+          <div class="cons-set-head">
+            <div>
+              <h3>${isEn ? set.titleEn : set.title}</h3>
+              <p class="cons-set-desc">${isEn ? set.descEn : set.desc}</p>
+            </div>
+            <span class="${set.featured ? 'best-pick-pill' : 'badge-new'}">${isEn ? set.badgeEn : set.badge}</span>
+          </div>
+          ${ah ? `
+            <div class="cons-set-price-strip">
+              <div><span>${tr(state.lang, 'consBuyOnce')}</span>${formatCoinsHtml(set.once, state.lang)}</div>
+              <div><span>${tr(state.lang, 'consPerHour')}</span>${formatCoinsHtml(set.hour, state.lang)}</div>
+            </div>
+          ` : ''}
+          <div class="cons-item-list">
+            ${set.lines.map(c => renderLineRow(c, set.id === 'max' || set.id === 'raid')).join('')}
+          </div>
+          ${set.cheapAdds?.length ? `
+            <div class="cons-cheap-adds">
+              <div class="cons-cheap-adds-title">${tr(state.lang, 'consCheapAdds')}</div>
+              ${set.cheapAdds.map(c => renderLineRow(c, false)).join('')}
+            </div>
+          ` : ''}
+        </article>
+      `).join('')}
+    </div>
+
+    ${plan.extras.length ? `
+      <section class="cons-subsec">
+        <h3>${tr(state.lang, 'consExtrasTitle')}</h3>
+        <div class="cons-mini-grid">
+          ${plan.extras.map(it => `
+            <div class="cons-item-row">
+              <img src="${it.ic}" alt="" loading="lazy" />
+              <div class="cons-item-copy">
+                <div class="cons-item-top">
+                  <strong>${itemLink(it)} <span class="cons-item-en">(${isEn ? it.n : it.en})</span></strong>
+                  <span class="cons-dur-pill">${slotLabels[it.slot] || it.slot} · ${formatDuration(it.dur, state.lang)}</span>
+                </div>
+                <div class="cons-item-eff">${formatItemEffect(it, state.lang)}</div>
+                ${ah && it.price > 0 ? `<div class="cons-item-price">${formatCoinsHtml(it.price, state.lang)}</div>` : ''}
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    ` : ''}
+
+    <section class="cons-subsec">
+      <h3>${tr(state.lang, 'consCampTitle')} (${plan.campSlots} ${tr(state.lang, 'consSlotsWord')})</h3>
+      <p class="sub">${tr(state.lang, 'consCampSub')}</p>
+      <div class="cons-rule-callout">${tr(state.lang, 'consCampHotfix')}</div>
+      <div class="cons-camp-grid">
+        ${plan.campfire.map(c => `
+          <article class="camp-card">
+            <img src="${c.ic}" alt="" loading="lazy" />
+            <div>
+              <strong>${isEn ? c.en : c.n}</strong>
+              <span class="camp-prof">${isEn ? c.profEn : c.prof} · ${isEn ? c.exEn : c.ex}</span>
+              <p>${isEn ? c.fxEn : c.fx}</p>
+              ${ah && c.price > 0 ? `<div class="cons-item-price">${formatCoinsHtml(c.price, state.lang)}</div>` : ''}
+            </div>
+          </article>
+        `).join('')}
+      </div>
+    </section>
+
+    <section class="cons-subsec">
+      <h3>${tr(state.lang, 'consPotTitle')}</h3>
+      <p class="sub">${tr(state.lang, 'consPotSub')}</p>
+      <div class="cons-mini-grid">
+        ${plan.situational.map(p => `
+          <div class="cons-item-row">
+            <img src="${p.ic}" alt="" loading="lazy" />
+            <div class="cons-item-copy">
+              <div class="cons-item-top">
+                <strong>${itemLink(p)} <span class="cons-item-en">(${isEn ? p.n : p.en})</span></strong>
+                <span class="cons-dur-pill">${tr(state.lang, 'consLvlWord')} ${p.lvl}+</span>
+              </div>
+              <div class="cons-item-eff">${isEn ? p.fxEn : p.fx}</div>
+              ${ah && p.price > 0 ? `<div class="cons-item-price">${formatCoinsHtml(p.price, state.lang)}</div>` : ''}
+            </div>
+          </div>
+        `).join('')}
+      </div>
+    </section>
+
+    ${plan.upcoming.length ? `
+      <section class="cons-subsec">
+        <h3>${tr(state.lang, 'consUpTitle')} (${tr(state.lang, 'consLvlWord')} ${plan.level + 1}–${Math.min(60, plan.level + 10)})</h3>
+        <p class="sub">${tr(state.lang, 'consUpSub')}</p>
+        <div class="cons-mini-grid">
+          ${plan.upcoming.map(it => `
+            <div class="cons-item-row">
+              <img src="${it.ic}" alt="" loading="lazy" />
+              <div class="cons-item-copy">
+                <div class="cons-item-top">
+                  <strong>${itemLink(it)}</strong>
+                  <span class="cons-dur-pill">${tr(state.lang, 'consLvlWord')} ${it.lvl}</span>
+                </div>
+                <div class="cons-item-eff">${formatItemEffect(it, state.lang)}</div>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+    ` : ''}
+
+    <section class="cons-subsec">
+      <h3>${tr(state.lang, 'consCompareTitle')}</h3>
+      <p class="sub">${tr(state.lang, 'consCompareSub')}</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>${tr(state.lang, 'consColItem')}</th>
+              <th>${tr(state.lang, 'consColEffect')}</th>
+              <th>${tr(state.lang, 'consColLvl')}</th>
+              <th>${tr(state.lang, 'consColPrice')}</th>
+              <th>${tr(state.lang, 'consColCph')}</th>
+            </tr>
+          </thead>
+          <tbody>${compareRowsHtml}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cons-subsec">
+      <h3>${tr(state.lang, 'consBpTitle')}</h3>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>${tr(state.lang, 'consBpCol1')}</th><th>${tr(state.lang, 'consBpCol2')}</th><th>${tr(state.lang, 'consBpCol3')}</th></tr>
+          </thead>
+          <tbody>
+            ${CAMPFIRE_BLUEPRINTS.map(bp => `
+              <tr>
+                <td><strong>${isEn ? bp.nameEn : bp.name}</strong></td>
+                <td>${isEn ? bp.reqEn : bp.req}</td>
+                <td>${isEn ? bp.dropEn : bp.drop}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="cons-subsec">
+      <h3>${tr(state.lang, 'consAddonsTitle')}</h3>
+      <div class="addons-grid">
+        ${FOREVER_ADDONS.map(ad => `
+          <div class="addon-card">
+            <strong>${ad.name}</strong>
+            <p>${isEn ? ad.purposeEn : ad.purpose}</p>
+          </div>
+        `).join('')}
+      </div>
+    </section>
+  `;
+
+  const range = el.consumesBody.querySelector('#consLevelRange');
+  const num = el.consumesBody.querySelector('#consLevelNum');
+  const applyLevel = val => {
+    state.consumes.level = Math.max(1, Math.min(60, Number(val) || 1));
+    renderConsumesView();
+  };
+  range?.addEventListener('change', () => applyLevel(range.value));
+  num?.addEventListener('change', () => applyLevel(num.value));
+  range?.addEventListener('input', () => { if (num) num.value = range.value; });
+
+  el.consumesBody.querySelectorAll('[data-ah-mkt]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.ahMarket = b.dataset.ahMkt;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-ah-fac]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.ahFaction = b.dataset.ahFac;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelector('#auctionatorFileInput')?.addEventListener('change', async e => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const text = await file.text();
+    const realms = parseAuctionatorLua(text);
+    const names = Object.keys(realms);
+    if (!names.length) {
+      alert(isEn ? 'Could not read prices from this Auctionator.lua file.' : 'No encontré precios dentro de ese Auctionator.lua.');
+      return;
+    }
+    const bestRealm = names.sort((a, b) => Object.keys(realms[b]).length - Object.keys(realms[a]).length)[0];
+    const prices = realms[bestRealm];
+    const updated = new Date().toISOString();
+    state.consumes.customAh = prices;
+    state.consumes.customAhRealm = bestRealm;
+    state.consumes.customAhUpdated = updated;
+    state.consumes.ahMarket = 'custom';
+    try {
+      localStorage.setItem('daft-custom-ah', JSON.stringify({ realm: bestRealm, updated, prices }));
+    } catch {}
+    renderConsumesView();
+  });
+  el.consumesBody.querySelector('#resetSelfBuffsBtn')?.addEventListener('click', () => {
+    state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[state.consumes.clase] || [])];
+    renderConsumesView();
+  });
+  el.consumesBody.querySelector('#consHyjalToggle')?.addEventListener('change', e => {
+    state.consumes.inHyjal = Boolean(e.target.checked);
+    renderConsumesView();
+  });
+
+  el.consumesBody.querySelectorAll('[data-c-lv]').forEach(b => b.addEventListener('click', () => applyLevel(b.dataset.cLv)));
+  el.consumesBody.querySelectorAll('[data-c-sky]').forEach(b => b.addEventListener('click', () => {
+    const mode = b.dataset.cSky;
+    state.consumes.skyborneMode = mode;
+    if (mode === 'A' || mode === 'H') {
+      state.consumes.ahFaction = mode;
+      const allowed = SKYBORNE_CLASSES_BY_FAC[mode];
+      if (!allowed.includes(state.consumes.clase)) {
+        state.consumes.clase = allowed[0];
+        state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
+        state.consumes.weaponType = null;
+        state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
+        document.body.dataset.themeClass = allowed[0];
+      }
+    }
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-c-cls]').forEach(b => b.addEventListener('click', () => {
+    if (b.disabled) return;
+    const nextCls = b.dataset.cCls;
+    state.consumes.clase = nextCls;
+    state.consumes.spec = Object.keys(CONSUMABLE_SPECS[nextCls])[0];
+    state.consumes.weaponType = null;
+    state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[nextCls] || [])];
+    document.body.dataset.themeClass = nextCls;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-c-spec]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.spec = b.dataset.cSpec;
+    state.consumes.weaponType = null;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-c-wp]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.weaponType = b.dataset.cWp;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-c-camp]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.campSlots = Number(b.dataset.cCamp);
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-c-buff]').forEach(cb => cb.addEventListener('change', () => {
+    const id = cb.dataset.cBuff;
+    const set = new Set(state.consumes.ownedClassBuffs);
+    if (cb.checked) set.add(id);
+    else set.delete(id);
+    state.consumes.ownedClassBuffs = [...set];
+    renderConsumesView();
+  }));
 }
 
 function matches(g) {
   if (state.faction !== 'all' && g.faction !== state.faction) return false;
   if (state.clase !== 'all' && g.clase !== state.clase) return false;
-  if (state.spec !== 'all') {
-    const [mode, val] = state.spec.split(':');
-    if (mode && val && g[mode] !== val) return false;
+  if (state.spec !== 'all' && g.spec !== state.spec) return false;
+  if (state.raza !== 'all') {
+    if (state.raza === 'Cielonato') {
+      if (!g.raza.startsWith('Cielonato')) return false;
+    } else if (g.raza !== state.raza) {
+      return false;
+    }
+  }
+  if (state.clase === 'all' && state.raza === 'all') {
+    if (state.playMode === 'pve' && !g.isBestPve) return false;
+    if (state.playMode === 'pvp' && !g.isBestPvp) return false;
   }
   if (state.search) {
     const hay = `${g.title} ${g.clase} ${g.raza} ${g.spec || ''} ${g.faction} ${g.summary}`.toLowerCase();
@@ -967,201 +2506,168 @@ function bindVideoPlayButtons(root) {
 }
 
 function renderCatalog() {
-  const showFeatured = state.faction !== 'Alianza' && (state.clase === 'all' || state.clase === 'Mago') && !state.search;
+  const showFeatured = state.faction !== 'Alianza' && state.playMode === 'all' && (state.clase === 'all' || state.clase === 'Mago') && !state.search;
   el.featuredSection.classList.toggle('hidden', !showFeatured);
+  renderTopAndRecentVideos();
+  renderShortsCarousel();
+  renderSkyborneBanner();
 
   const filtered = GUIDES.filter(matches);
-  const rawVideos = filtered.filter(g => g.youtubeId);
-
-  // Agrupar videos únicos por youtubeId para no repetir tarjetas cuando un video cubre varias razas
-  const videoMap = new Map();
-  for (const g of rawVideos) {
-    if (!videoMap.has(g.youtubeId)) videoMap.set(g.youtubeId, { youtubeId: g.youtubeId, lead: g, guides: [] });
-    videoMap.get(g.youtubeId).guides.push(g);
-  }
-  const macroMatch = state.clase === 'all' && state.faction === 'all' && (!state.search || 'macros obligatorias es en copiar'.includes(state.search));
-  if (macroMatch) {
-    videoMap.set(MACROS_VIDEO_ID, {
-      youtubeId: MACROS_VIDEO_ID,
-      isMacros: true,
-      lead: {
-        id: 'macros-modal',
-        title: 'Las 5 Macros Obligatorias de WoW Forever (ES / EN)',
-        clase: 'Macros',
-        raza: 'Todas las clases',
-        spec: 'Copiar 1-clic ES/EN',
-        faction: 'Universal',
-        updated: '20 dic 2026',
-        youtubeId: MACROS_VIDEO_ID,
-        summary: 'Por qué fallan tus macros al copiarlas en inglés o español: mira el video completo y abre el panel interactivo para copiar las 5 macros listas para tu cliente.'
-      },
-      guides: []
-    });
-  }
-  const videoGroups = [...videoMap.values()].sort((a, b) => {
-    const ia = VIDEO_ORDER_PRIORITY.indexOf(a.youtubeId);
-    const ib = VIDEO_ORDER_PRIORITY.indexOf(b.youtubeId);
-    if (ia !== -1 || ib !== -1) return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
-    return 0;
-  });
-
-  const latestGroup = videoGroups.find(v => !v.isMacros && v.lead.isNewVideo) || videoGroups.find(v => !v.isMacros);
-  const latestVideo = latestGroup ? latestGroup.lead : null;
-  const showPromo = Boolean(latestGroup && videoGroups.length > 0 && !state.search);
-
-  document.getElementById('videoSection').classList.toggle('hidden', videoGroups.length === 0);
-
-  if (el.newVideoPromo) {
-    if (showPromo) {
-      const color = CLASS_COLORS[latestVideo.clase] || '#e6b84c';
-      const promoButtons = latestGroup.guides.length > 1
-        ? latestGroup.guides.map(gg => `<button class="cta" data-open="${gg.id}" type="button">${gg.raza} (${gg.faction}) →</button>`).join('')
-        : `<button class="cta" data-open="${latestVideo.id}" type="button">Abrir guía maestra →</button>`;
-      el.newVideoPromo.classList.remove('hidden');
-      el.newVideoPromo.innerHTML = `
-        <article class="new-video-promo">
-          <div class="frame" data-yt="${latestVideo.youtubeId}">
-            <span class="video-new-pill">🔥 Nuevo video</span>
-            <img src="https://i.ytimg.com/vi/${latestVideo.youtubeId}/maxresdefault.jpg" data-yt-id="${latestVideo.youtubeId}" alt="${latestVideo.title}" />
-            <button class="play" type="button" aria-label="Reproducir ${latestVideo.title}"><span>▶</span></button>
-          </div>
-          <div class="new-video-copy">
-            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-              <span class="eyebrow" style="color:var(--gold-bright)">★ Recién subido · ${latestVideo.updated}</span>
-              <span class="eyebrow" style="color:${color}">${latestVideo.clase} · ${latestVideo.spec || ''}</span>
-            </div>
-            <h3>${latestVideo.title}</h3>
-            <p>${latestVideo.summary}</p>
-            <div class="new-video-actions">
-              ${promoButtons}
-              <a class="link-btn" href="https://www.youtube.com/watch?v=${latestVideo.youtubeId}" target="_blank" rel="noopener">▶ Ver en YouTube</a>
-              ${latestVideo.tiktokUrl ? `<a class="link-btn" href="${latestVideo.tiktokUrl}" target="_blank" rel="noopener">♪ TikTok</a>` : ''}
-            </div>
-          </div>
-        </article>
-      `;
-      bindYtThumbFallbacks(el.newVideoPromo);
-      bindVideoPlayButtons(el.newVideoPromo);
-    } else {
-      el.newVideoPromo.classList.add('hidden');
-      el.newVideoPromo.innerHTML = '';
-    }
-  }
-
-  el.videoGrid.innerHTML = videoGroups.map(vg => {
-    const g = vg.lead;
-    const color = vg.isMacros ? '#f5b942' : (CLASS_COLORS[g.clase] || '#e6b84c');
-    const isNew = latestVideo && vg.youtubeId === latestVideo.youtubeId;
-    const thumb = `https://i.ytimg.com/vi/${vg.youtubeId}/maxresdefault.jpg`;
-    const badgesHtml = vg.isMacros
-      ? `<span class="fac-pill" style="background:rgba(245,185,66,0.18);color:#ffd97d;border:1px solid rgba(245,185,66,0.4)">Universal</span><span class="eyebrow" style="color:${color}">ES / EN · 1-Clic</span>`
-      : vg.guides.length > 1
-        ? `<span class="fac-pill" style="background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.2)">${vg.guides.length} guías</span><span class="eyebrow" style="color:${color}">${g.clase} · ${g.spec || ''}</span>`
-        : `<span class="fac-pill ${g.faction}">${g.faction}</span><span class="eyebrow" style="color:${color}">${g.raza} · ${g.clase}</span>`;
-    const actionHtml = vg.isMacros
-      ? `<button class="btn-glass" data-open-macros="1" type="button">Abrir panel Macros ES/EN →</button>`
-      : vg.guides.length > 1
-        ? `<div class="work-multi-links">${vg.guides.map(gg => `<button class="btn-glass" data-open="${gg.id}" type="button">${gg.raza} →</button>`).join('')}</div>`
-        : `<button class="btn-glass" data-open="${g.id}" type="button">Abrir guía maestra →</button>`;
-    return `
-      <article class="work-card">
-        <div class="frame" data-yt="${vg.youtubeId}">
-          ${isNew ? '<span class="video-new-pill">★ Nuevo</span>' : (vg.isMacros ? '<span class="video-new-pill">⌨ Macros</span>' : '')}
-          <img src="${thumb}" data-yt-id="${vg.youtubeId}" alt="${g.title}" loading="lazy" />
-          <button class="play" type="button" aria-label="Reproducir ${g.title}"><span>▶</span></button>
-        </div>
-        <div class="work-body">
-          <div>
-            <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap">
-              ${badgesHtml}
-            </div>
-            <h3>${g.title}</h3>
-            <p>${g.summary}</p>
-          </div>
-          <div class="work-foot">
-            <span style="font-size:12px;color:var(--muted)">Rev. ${g.updated}</span>
-            ${actionHtml}
-          </div>
-        </div>
-      </article>
-    `;
-  }).join('');
-
-  bindYtThumbFallbacks(el.videoGrid);
-  bindVideoPlayButtons(el.videoGrid);
-  el.videoGrid.querySelectorAll('[data-open-macros]').forEach(btn => {
-    btn.addEventListener('click', openMacrosModalView);
-  });
+  const isSkyView = state.raza && state.raza.startsWith('Cielonato');
 
   const renderLibCard = g => {
-    const color = CLASS_COLORS[g.clase] || '#e6b84c';
+    const isEn = state.lang === 'en';
+    const color = getClassColor(g.clase);
     const hasCalc = Boolean(TREE_REGISTRY[g.clase]);
+    const isSky = g.raza.includes('Cielonato');
+    const isPve = Boolean(g.isBestPve);
+    const isPvp = Boolean(g.isBestPvp);
+    const mode = state.playMode;
+    const cardCls = (mode === 'pvp' && isPvp)
+      ? 'best-pvp'
+      : (mode === 'pve' && isPve)
+        ? 'best-pick'
+        : (isPve && isPvp)
+          ? 'best-pick best-both'
+          : isPve
+            ? 'best-pick'
+            : isPvp
+              ? 'best-pvp'
+              : (isSkyView && g.isSkybornePick)
+                ? 'best-pick'
+                : '';
+    const badges = [];
+    if (mode !== 'pvp' && isPve) badges.push(`<span class="best-guide-pill">${tr(state.lang, 'bestPveBadge')}</span>`);
+    if (mode !== 'pve' && isPvp) badges.push(`<span class="best-pvp-pill">${tr(state.lang, 'bestPvpBadge')}</span>`);
+    if (!badges.length && isSkyView && g.isSkybornePick) {
+      badges.push(`<span class="best-guide-pill">★ ${isEn ? 'Best Skyborne' : 'Recomendada Cielonato'}</span>`);
+    }
+    const skyBadge = isSky
+      ? `<span class="badge-skyborne">✦ ${isEn ? 'New Forever' : 'Nueva Forever'}</span>`
+      : '';
+    const reasonLines = [];
+    if (mode !== 'pvp' && isPve && (g.bestPveReason || g.bestPveReasonEn)) {
+      reasonLines.push(`<div class="best-guide-reason">★ <b>PvE:</b> ${isEn ? (g.bestPveReasonEn || g.bestPveReason) : g.bestPveReason}</div>`);
+    }
+    if (mode !== 'pve' && isPvp && (g.bestPvpReason || g.bestPvpReasonEn)) {
+      reasonLines.push(`<div class="best-pvp-reason">⚔ <b>PvP:</b> ${isEn ? (g.bestPvpReasonEn || g.bestPvpReason) : g.bestPvpReason}</div>`);
+    }
+    if (!reasonLines.length && isSkyView && g.isSkybornePick && (g.skyborneReason || g.skyborneReasonEn)) {
+      reasonLines.push(`<div class="best-guide-reason">${isEn ? (g.skyborneReasonEn || g.skyborneReason) : g.skyborneReason}</div>`);
+    }
     return `
-      <button class="lib-card" style="--cls-color:${color}" data-open="${g.id}" type="button">
+      <button class="lib-card ${cardCls}" style="--cls-color:${color}" data-open="${g.id}" type="button">
         <div>
           <div class="lib-top">
-            <span class="fac-pill ${g.faction}">${g.faction}</span>
+            <span class="lib-cls-row">
+              ${classCrestHtml(g.clase)}
+              <span class="fac-pill ${g.faction}">${trFaction(state.lang, g.faction)}</span>
+              ${badges.join('')}
+              ${skyBadge}
+            </span>
             <div class="lib-badges">
               ${g.youtubeId ? '<span>▶ Video</span>' : ''}
-              ${hasCalc ? '<span>⊞ Ventana N</span>' : ''}
+              ${hasCalc ? '<span>⊞ N</span>' : ''}
             </div>
           </div>
           <div>
-            <span class="spec-pill" style="--cls-color:${color}">${g.raza}</span>
-            ${g.spec ? `<span class="spec-pill" style="--cls-color:${color}">${g.spec}</span>` : ''}
+            <span class="spec-pill" style="--cls-color:${color}">${trRace(state.lang, g.raza)}</span>
+            ${g.spec ? `<span class="spec-pill" style="--cls-color:${color}">${trSpec(state.lang, g.spec)}</span>` : ''}
           </div>
           <h3 class="lib-title">${g.title}</h3>
           <p class="lib-sub">${g.summary}</p>
+          ${reasonLines.join('')}
         </div>
         <div class="lib-foot">
           <span style="color:var(--muted)">Rev. ${g.updated}</span>
-          <span>Leer guía completa →</span>
+          <span>${tr(state.lang, 'readGuide')}</span>
         </div>
       </button>
     `;
   };
 
-  const isFiltered = state.faction !== 'all' || state.clase !== 'all' || state.spec !== 'all' || Boolean(state.search);
+  const sortBestFirst = list => [...list].sort((a, b) => {
+    const score = g => {
+      if (state.playMode === 'pvp') return (g.isBestPvp ? 4 : 0) + (g.isBestPve ? 1 : 0);
+      if (state.playMode === 'pve') return (g.isBestPve ? 4 : 0) + (g.isBestPvp ? 1 : 0);
+      return (g.isBestPve ? 2 : 0) + (g.isBestPvp ? 2 : 0) + (isSkyView && g.isSkybornePick ? 1 : 0);
+    };
+    return score(b) - score(a);
+  });
+
+  const isFiltered = hasActiveCatalogFilters();
   const PREVIEW_LIMIT = mobileMQ.matches ? 4 : 6;
-  const canCollapse = !isFiltered && filtered.length > PREVIEW_LIMIT;
-  const visibleArchive = (canCollapse && !state.archiveExpanded) ? filtered.slice(0, PREVIEW_LIMIT) : filtered;
+  const sortedFiltered = sortBestFirst(filtered);
+  const canCollapse = !isFiltered && sortedFiltered.length > PREVIEW_LIMIT;
+  const visibleArchive = (canCollapse && !state.archiveExpanded) ? sortedFiltered.slice(0, PREVIEW_LIMIT) : sortedFiltered;
 
   if (el.archiveToggleWrap && el.archiveToggleBtn) {
     el.archiveToggleWrap.classList.toggle('hidden', !canCollapse);
     if (canCollapse) {
       el.archiveToggleBtn.textContent = state.archiveExpanded
-        ? 'Mostrar menos guías ↑'
-        : `Ver todas las ${filtered.length} guías (${filtered.length - PREVIEW_LIMIT} más) ↓`;
+        ? (state.lang === 'en' ? 'Show fewer guides ↑' : 'Mostrar menos guías ↑')
+        : (state.lang === 'en' ? `Show all ${sortedFiltered.length} guides (${sortedFiltered.length - PREVIEW_LIMIT} more) ↓` : `Ver todas las ${sortedFiltered.length} guías (${sortedFiltered.length - PREVIEW_LIMIT} más) ↓`);
     }
   }
 
-  if (state.clase !== 'all' && filtered.length > 0) {
+  if (isSkyView && state.clase === 'all' && filtered.length > 0) {
+    el.archiveGrid.className = 'library-grouped';
+    el.archiveGrid.innerHTML = SKYBORNE_ALL_CLASSES.map(cls => {
+      const list = sortBestFirst(filtered.filter(g => g.clase === cls));
+      if (!list.length) return '';
+      const color = getClassColor(cls);
+      const subInfo = SKYBORNE_CLASS_SUB[cls] ? (state.lang === 'en' ? SKYBORNE_CLASS_SUB[cls].en : SKYBORNE_CLASS_SUB[cls].es) : '';
+      return `
+        <div class="class-subsec-group" style="--cls-color:${color}">
+          <div class="class-subsec-head">
+            <h3>${classCrestHtml(cls)}✦ ${trClass(state.lang, cls)} · ${subInfo}</h3>
+            <span>${list.length} ${state.lang === 'en' ? (list.length === 1 ? 'guide' : 'guides') : (list.length === 1 ? 'guía' : 'guías Cielonato')}</span>
+          </div>
+          <div class="library-grid">${list.map(renderLibCard).join('')}</div>
+        </div>
+      `;
+    }).join('');
+  } else if (state.clase !== 'all' && filtered.length > 0) {
     const bySpec = new Map();
-    for (const g of filtered) {
+    for (const g of sortBestFirst(filtered)) {
       const key = g.spec || 'General (1–60)';
       if (!bySpec.has(key)) bySpec.set(key, []);
       bySpec.get(key).push(g);
     }
-    const color = CLASS_COLORS[state.clase] || '#e6b84c';
+    const color = getClassColor(state.clase);
     el.archiveGrid.className = 'library-grouped';
     el.archiveGrid.innerHTML = [...bySpec.entries()].map(([specName, list]) => `
       <div class="class-subsec-group" style="--cls-color:${color}">
         <div class="class-subsec-head">
-          <h3>${state.clase} · ${specName}</h3>
-          <span>${list.length} ${list.length === 1 ? 'guía' : 'guías separadas'}</span>
+          <h3>${classCrestHtml(state.clase)}${trClass(state.lang, state.clase)} · ${trSpec(state.lang, specName)}</h3>
+          <span>${list.length} ${state.lang === 'en' ? (list.length === 1 ? 'guide' : 'guides') : (list.length === 1 ? 'guía' : 'guías separadas')}</span>
         </div>
         <div class="library-grid">${list.map(renderLibCard).join('')}</div>
       </div>
     `).join('');
   } else {
     el.archiveGrid.className = 'library-grid';
-    el.archiveGrid.innerHTML = visibleArchive.map(renderLibCard).join('') || `<p class="sub">No hay guías que coincidan con tu búsqueda.</p>`;
+    el.archiveGrid.innerHTML = visibleArchive.map(renderLibCard).join('') || `<p class="sub">${state.lang === 'en' ? 'No guides match your search.' : 'No hay guías que coincidan con tu búsqueda.'}</p>`;
   }
 
   document.querySelectorAll('[data-open]').forEach(btn => {
     btn.addEventListener('click', () => {
       const g = GUIDES.find(x => x.id === btn.dataset.open);
       if (g) openGuide(g);
+    });
+  });
+
+  document.querySelectorAll('[data-filter-class]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.clase = btn.dataset.filterClass;
+      state.spec = 'all';
+      state.raza = 'all';
+      renderClassPickerGrid();
+      renderClassFilters();
+      renderRaceFilters();
+      saveCatalogFilterState();
+      renderCatalog();
+      document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
   });
 }
@@ -1177,24 +2683,33 @@ function openGuide(guide, fromPop = false) {
   }
 
   el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
 
-  const bg = CLASS_BG[guide.clase] || 'assets/arte/masthead.jpg';
-  const siblings = GUIDES.filter(x => x.clase === guide.clase);
-  const siblingBar = siblings.length > 1
+  const bg = getGuideHeroBg(guide);
+  const sameRaceBranches = GUIDES.filter(x => x.clase === guide.clase && x.raza === guide.raza);
+  const sameSpecRaces = GUIDES.filter(x => x.clase === guide.clase && x.spec === guide.spec);
+  const branchBar = sameRaceBranches.length > 1
     ? `<div class="hero-sibling-bar">
-        <span class="hero-sibling-label">Ramas y razas de ${guide.clase}:</span>
-        ${siblings.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.raza} · ${s.spec || ''}</button>`).join('')}
+        <span class="hero-sibling-label">Ramas de ${guide.raza} ${guide.clase}:</span>
+        ${sameRaceBranches.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.spec || ''}</button>`).join('')}
       </div>`
     : '';
+  const raceBar = sameSpecRaces.length > 1
+    ? `<div class="hero-sibling-bar">
+        <span class="hero-sibling-label">Razas para ${guide.spec}:</span>
+        ${sameSpecRaces.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.raza}</button>`).join('')}
+      </div>`
+    : '';
+  const siblingBar = branchBar + raceBar;
   el.detailHero.innerHTML = `
     <div class="guide-hero-bg" style="background-image:url('${bg}')"></div>
     <div class="guide-hero-inner">
       <div class="guide-meta-pills">
         <span class="fac-pill ${guide.faction}">${guide.faction}</span>
-        <span class="cls-badge"><span class="cls-dot" style="background:var(--theme-accent)"></span>${guide.raza} · ${guide.clase}</span>
+        <span class="cls-badge">${classCrestHtml(guide.clase)}${guide.raza} · ${guide.clase}</span>
         ${guide.spec ? `<span class="pill-subtle">${guide.spec}</span>` : ''}
         <span class="pill-subtle">Actualizada: ${guide.updated}</span>
       </div>
@@ -1213,6 +2728,16 @@ function openGuide(guide, fromPop = false) {
   if (guide.youtubeId) {
     el.detailVideoWrap.classList.remove('hidden');
     el.detailIframe.src = `https://www.youtube.com/embed/${guide.youtubeId}`;
+    let kicker = document.getElementById('detailVideoKicker');
+    if (!kicker) {
+      kicker = document.createElement('div');
+      kicker.id = 'detailVideoKicker';
+      kicker.className = 'guide-video-kicker';
+      el.detailVideoWrap.insertBefore(kicker, el.detailVideoWrap.firstChild);
+    }
+    kicker.textContent = guide.isNewVideo
+      ? (state.lang === 'en' ? '▶ Featured video guide on my channel' : '▶ Video guía principal en mi canal')
+      : (state.lang === 'en' ? '▶ Class video guide on my channel' : '▶ Video guía de la clase en mi canal');
     let extraBar = document.getElementById('detailVideoLinks');
     if (!extraBar) {
       extraBar = document.createElement('div');
@@ -1257,8 +2782,100 @@ function renderTabs(guide) {
 }
 
 function maybeEnrich(richHtml) {
-  if (richHtml.includes('inline-ic') || richHtml.includes('cell-ic')) return richHtml;
   return enrichSpells(richHtml);
+}
+
+function getSectionIcon(title = '') {
+  const t = String(title).toLowerCase();
+  if (/hotfix|novedad|nuevo|parche|actualiz/.test(t)) return '⚡';
+  if (/racial|poderes|por qué|ventaja/.test(t)) return '🧬';
+  if (/talento|árbol|arbol|rama/.test(t)) return '🌳';
+  if (/rotaci|combate|pull|varios enemigos|aoe|combo|habilidad/.test(t)) return '⚔';
+  if (/equipo|estadística|estadistica|arma|bis|objeto/.test(t)) return '🛡';
+  if (/ahorro|oro|compr|gast/.test(t)) return '💰';
+  if (/consumible|profes|comida|acampada|elixir|poción/.test(t)) return '🧪';
+  if (/macro|addon|equivalenc|nombre/.test(t)) return '⌨';
+  if (/ruta|zona|mazmorra|grupo|hoja de ruta|spot/.test(t)) return '🗺';
+  return '✦';
+}
+
+function renderGuideQuickDeck(guide, sections) {
+  const isEn = state.lang === 'en';
+  const isSky = guide.raza.includes('Cielonato');
+  const isPve = Boolean(guide.isBestPve);
+  const isPvp = Boolean(guide.isBestPvp);
+  const pvpTwin = GUIDES.find(x => x.clase === guide.clase && x.spec === guide.spec && x.faction === guide.faction && x.isBestPvp);
+  const pveTwin = GUIDES.find(x => x.clase === guide.clase && x.spec === guide.spec && x.faction === guide.faction && x.isBestPve);
+  const verdict = isPve
+    ? (isEn ? (guide.bestPveReasonEn || guide.bestPveReason) : guide.bestPveReason)
+    : isPvp
+      ? (isEn ? (guide.bestPvpReasonEn || guide.bestPvpReason) : guide.bestPvpReason)
+      : (isSky && guide.isSkybornePick
+        ? (isEn ? (guide.skyborneReasonEn || guide.skyborneReason) : guide.skyborneReason)
+        : (isSky
+          ? (isEn ? 'New Skyborne race from Zephras Isle (+2% haste & gliding).' : 'Nueva raza Cielonato desde Isla de Zephras (+2 % celeridad y planeo).')
+          : (isEn ? `${guide.raza} ${guide.clase} build tuned for 1–60 Forever rules.` : `Build de ${guide.raza} ${guide.clase} optimizada para reglas 1–60 de Forever.`)));
+  const crossWarns = [];
+  if (!isPvp && pvpTwin && pvpTwin.id !== guide.id) {
+    crossWarns.push(`<button class="pve-pvp-warn pvp" data-cross-guide="${pvpTwin.id}" type="button"><span>⚔ ${isEn ? `Playing PvP? Best ${trFaction('en', guide.faction)} PvP race is ${trRace('en', pvpTwin.raza)}` : `¿Juegas PvP? En ${guide.faction} la mejor raza PvP es ${pvpTwin.raza}`}</span><span>${isEn ? 'View →' : 'Ver guía →'}</span></button>`);
+  }
+  if (!isPve && pveTwin && pveTwin.id !== guide.id) {
+    crossWarns.push(`<button class="pve-pvp-warn pve" data-cross-guide="${pveTwin.id}" type="button"><span>★ ${isEn ? `Playing PvE? Best ${trFaction('en', guide.faction)} PvE race is ${trRace('en', pveTwin.raza)}` : `¿Juegas PvE? En ${guide.faction} la mejor raza PvE es ${pveTwin.raza}`}</span><span>${isEn ? 'View →' : 'Ver guía →'}</span></button>`);
+  }
+  const jumpHtml = sections
+    .map((s, i) => ({ i, title: s.title, ic: getSectionIcon(s.title) }))
+    .filter(x => /talento|rotaci|racial|oro|macro|consum|ruta|novedad/i.test(x.title))
+    .slice(0, 6)
+    .map(x => {
+      const shortT = x.title.replace(/^\d+\.\s*/, '').split(/[:(—-]/)[0].trim().slice(0, 22);
+      return `<button class="quick-jump-chip" data-deck-jump="sec-${x.i}" type="button">${x.ic} ${shortT}</button>`;
+    }).join('');
+  return `
+    <div class="guide-quick-deck">
+      <div class="quick-deck-card ${(isPve || isPvp || guide.isSkybornePick) ? 'best' : ''}">
+        <span class="quick-deck-label">${isEn ? 'Race & Spec Verdict (PvE / PvP)' : 'Identidad y veredicto (PvE / PvP)'}</span>
+        <div class="quick-deck-head">
+          ${classCrestHtml(guide.clase)}
+          <strong>${trRace(state.lang, guide.raza)} · ${trSpec(state.lang, guide.spec || guide.clase)}</strong>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap">
+          ${isPve ? `<span class="best-guide-pill">${tr(state.lang, 'bestPveBadge')}</span>` : ''}
+          ${isPvp ? `<span class="best-pvp-pill">${tr(state.lang, 'bestPvpBadge')}</span>` : ''}
+          ${(!isPve && !isPvp && guide.isSkybornePick) ? `<span class="best-guide-pill">★ ${isEn ? 'Best Skyborne' : 'Recomendada Cielonato'}</span>` : ''}
+          ${isSky ? `<span class="badge-skyborne">✦ ${isEn ? 'New Forever' : 'Nueva Forever'}</span>` : ''}
+        </div>
+        <p class="quick-deck-text">${verdict}</p>
+        ${(isPve && isPvp && (guide.bestPvpReason || guide.bestPvpReasonEn)) ? `<div class="best-pvp-reason">⚔ <b>PvP:</b> ${isEn ? (guide.bestPvpReasonEn || guide.bestPvpReason) : guide.bestPvpReason}</div>` : ''}
+        ${crossWarns.join('')}
+      </div>
+      <div class="quick-deck-card">
+        <span class="quick-deck-label">${isEn ? 'Direct Build Tools' : 'Herramientas directas'}</span>
+        <div class="quick-deck-actions">
+          ${TREE_REGISTRY[guide.clase] ? `<button class="btn-glass" data-deck-tab="talentos" type="button">⊞ ${isEn ? 'Open Talent Tree (N)' : 'Abrir Árbol Ventana N'}</button>` : ''}
+          ${guide.macros?.length ? `<button class="btn-glass" data-deck-tab="macros" type="button">⌨ ${isEn ? `Macros ES/EN (${guide.macros.length})` : `Ver ${guide.macros.length} Macros ES/EN`}</button>` : ''}
+          <button class="btn-glass" data-deck-consumes="1" type="button">🧪 ${isEn ? `Consumables (${trClass('en', guide.clase)})` : `Consumibles 1–60 (${guide.clase})`}</button>
+        </div>
+      </div>
+      <div class="quick-deck-card">
+        <span class="quick-deck-label">${isEn ? 'Quick Jump Route' : 'Ruta visual de lectura'}</span>
+        <div class="quick-jump-chips">${jumpHtml || `<span class="quick-deck-text">${sections.length} secciones</span>`}</div>
+      </div>
+    </div>
+  `;
+}
+
+function fallbackIconForRow(rowText = '') {
+  const t = String(rowText).toLowerCase();
+  if (/mazmorra|sima|cuevas|colmillo|monasterio|hoguera|acampada|zona|baldío|durotar|elwynn|dun morogh|tirisfal/.test(t)) {
+    return 'assets/iconos/consumibles/hoguera.jpg';
+  }
+  if (/no compres|ahorr|oro|cuesta|precio|subasta/.test(t)) {
+    return 'assets/iconos/consumibles/forever/inv_alchemy_80_potion02yellow.jpg';
+  }
+  if (/jcj|pvp|alterac|guerra|arena|honor/.test(t)) {
+    return 'assets/talentos/ability_mage_netherwindpresence.png';
+  }
+  return 'assets/arte/forever-emblema.png';
 }
 
 function copyMacroText(text, btn, lang = 'es') {
@@ -1385,11 +3002,62 @@ function renderSectionBlocks(blocks) {
         continue;
       }
 
+      // Tira visual de prioridad cuando aparece una cadena con " > "
+      if (p.includes(' > ') && p.length < 220 && p.split(' > ').length >= 3) {
+        const parts = p.split(/\s*>\s*/);
+        const leadMatch = parts[0].match(/^([^:]{2,28}:)\s*(.+)$/);
+        const prefix = leadMatch ? `<strong style="color:var(--gold-bright);margin-right:4px">${maybeEnrich(leadMatch[1])}</strong>` : '';
+        if (leadMatch) parts[0] = leadMatch[2];
+        out.push(`<div class="prio-strip">${prefix}${parts.map(pt => `<span class="prio-chip">${maybeEnrich(pt.replace(/\.$/, ''))}</span>`).join('<span class="prio-sep">›</span>')}</div>`);
+        i++;
+        continue;
+      }
+
+      // Cajas semánticas de aviso / regla / consejo / ahorro
+      if (/^(?:⚠|IMPORTANTE|Importante|Regla|REGLA|PROHIBIDO|Prohibido|Advertencia|Ojo\b|Truco|Consejo|Tip\b|Hotfix|No compres|Ahorro)/.test(p)) {
+        const isWarn = /⚠|PROHIBIDO|Prohibido|Advertencia|Ojo\b|No compres/.test(p);
+        const isTip = /Truco|Consejo|Tip\b/.test(p);
+        const tone = isWarn ? 'warn' : isTip ? 'tip' : 'gold';
+        const ic = isWarn ? '⚠' : isTip ? '💡' : '★';
+        out.push(`<div class="guide-callout ${tone}"><span class="guide-callout-ic">${ic}</span><div class="guide-callout-body">${maybeEnrich(item.rich)}</div></div>`);
+        i++;
+        continue;
+      }
+
+      // Pasos numerados o tramos de nivel agrupados en tarjetas visuales
+      const stepRe = /^(?:(\d{1,2})\.\s+|Paso\s+(\d{1,2})[:.\s—-]+|((?:Nivel|Nv\.?)\s*\d+\s*[–—-]\s*\d+|\b\d{1,2}\s*[–—-]\s*\d{1,2})\s*[:.—-]\s*|Del\s+(\d+\s+al\s+\d+)\s*[:.—-]\s*)/i;
+      if (stepRe.test(p)) {
+        const stepsHtml = [];
+        while (i < lineBuf.length) {
+          const sp = lineBuf[i].plain.trim();
+          const sm = sp.match(stepRe);
+          if (!sm) break;
+          const badge = (sm[1] || sm[2] || sm[3] || sm[4] || '•').replace(/^Nivel\s+/i, 'Nv. ');
+          const cleanRich = lineBuf[i].rich.replace(/^(?:<[^>]+>)*\s*(?:\d{1,2}\.\s+|Paso\s+\d{1,2}[:.\s—-]+|(?:Nivel|Nv\.?)\s*\d+\s*[–—-]\s*\d+\s*[:.—-]\s*|\d{1,2}\s*[–—-]\s*\d{1,2}\s*[:.—-]\s*|Del\s+\d+\s+al\s+\d+\s*[:.—-]\s*)/i, '');
+          stepsHtml.push(`<div class="v-step-card"><span class="v-step-badge">${badge}</span><div class="v-step-content">${maybeEnrich(cleanRich || lineBuf[i].rich)}</div></div>`);
+          i++;
+        }
+        out.push(`<div class="v-steps-list">${stepsHtml.join('')}</div>`);
+        continue;
+      }
+
+      // Viñetas consecutivas convertidas en tarjetas clave-valor
+      if (/^[•\-–]\s+/.test(p)) {
+        const kvHtml = [];
+        while (i < lineBuf.length && /^[•\-–]\s+/.test(lineBuf[i].plain.trim())) {
+          const clean = lineBuf[i].rich.replace(/^[•\-–]\s+/, '');
+          kvHtml.push(`<div class="v-kv-card">${maybeEnrich(clean)}</div>`);
+          i++;
+        }
+        out.push(`<div class="v-kv-grid">${kvHtml.join('')}</div>`);
+        continue;
+      }
+
       const para = [maybeEnrich(item.rich)];
       i++;
       while (i < lineBuf.length) {
         const np = lineBuf[i].plain.trim();
-        if (!np || /^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|Macro\s+\d+|\d+\.\s+|Nivel\s+\d+|Desde el\s+\d+)/.test(np)) break;
+        if (!np || /^(#showtooltip|\/cast|\/pet|\/startattack|\/stop|\/cancelaura|Macro\s+\d+|[•\-–]\s+|⚠|IMPORTANTE|Importante|Regla|PROHIBIDO|Truco|Consejo|No compres)/.test(np) || stepRe.test(np) || (np.includes(' > ') && np.split(' > ').length >= 3)) break;
         if (lineBuf[i].bold && lineBuf[i].sz >= 9.5 && np.length < 75 && !/[.:]$/.test(np)) break;
         para.push(maybeEnrich(lineBuf[i].rich));
         i++;
@@ -1409,7 +3077,14 @@ function renderSectionBlocks(blocks) {
       const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${h}</th>`).join('');
       const trs = blk.rows.map(r => {
         const cells = (hasIc && !anyIconImg) ? r.slice(1) : r;
-        return `<tr>${cells.map((c, idx) => `<td class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${maybeEnrich(c)}</td>`).join('')}</tr>`;
+        const enriched = cells.map((c, idx) => (hasIc && anyIconImg && idx === 0) ? String(c || '') : maybeEnrich(c));
+        if (hasIc && anyIconImg && !enriched[0].includes('<img')) {
+          const restJoined = enriched.slice(1).join(' ');
+          const imgMatch = restJoined.match(/<img[^>]+src="([^"]+)"/);
+          const pickSrc = imgMatch ? imgMatch[1] : fallbackIconForRow(restJoined);
+          enriched[0] = `<img class="cell-ic" src="${pickSrc}" alt="" loading="lazy" />`;
+        }
+        return `<tr>${enriched.map((c, idx) => `<td class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${c}</td>`).join('')}</tr>`;
       }).join('');
       out.push(`<div class="table-scroll"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
     } else {
@@ -1450,13 +3125,13 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261222a`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223j`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
       el.sidebarToc.innerHTML = sections.map((s, i) =>
-        `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${s.title}</button>`
-      ).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">Mapas marcados (${guide.maps.length})</button>` : '');
+        `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${getSectionIcon(s.title)} ${s.title}</button>`
+      ).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">🗺 Mapas marcados (${guide.maps.length})</button>` : '');
 
       el.sidebarToc.querySelectorAll('.toc-link').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -1466,16 +3141,44 @@ async function renderTabBody(guide) {
 
       const body = sections.map((s, i) => `
         <section class="full-section" id="sec-${i}">
-          <h3>${s.title}</h3>
+          <h3><span class="sec-ic-badge">${getSectionIcon(s.title)}</span><span>${s.title}</span></h3>
           ${renderSectionBlocks(s.blocks || [])}
         </section>
       `).join('');
 
       const mapsExtra = guide.maps?.length
-        ? `<section class="full-section" id="sec-maps"><h3>Mapas de Zonas con Spots Marcados (toca para ampliar)</h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
+        ? `<section class="full-section" id="sec-maps"><h3><span class="sec-ic-badge">🗺</span><span>Mapas de Zonas con Spots Marcados (toca para ampliar)</span></h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
         : '';
 
-      el.detailBody.innerHTML = body + mapsExtra;
+      el.detailBody.innerHTML = renderGuideQuickDeck(guide, sections) + body + mapsExtra;
+      el.detailBody.querySelectorAll('[data-deck-jump]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.deckJump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+      el.detailBody.querySelectorAll('[data-deck-tab]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.deckTab;
+          renderTabs(guide);
+          renderTabBody(guide);
+          el.detailTabs?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      });
+      el.detailBody.querySelectorAll('[data-deck-consumes]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openConsumesView({
+            clase: guide.clase,
+            spec: matchConsumeSpec(guide.clase, guide.spec),
+            skyborneMode: guide.raza?.startsWith('Cielonato') ? (guide.faction === 'Alianza' ? 'A' : 'H') : 'none'
+          });
+        });
+      });
+      el.detailBody.querySelectorAll('[data-cross-guide]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = GUIDES.find(x => x.id === btn.dataset.crossGuide);
+          if (target) openGuide(target);
+        });
+      });
       markInteractiveChips();
       bindMacroBoxes(el.detailBody);
       el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
@@ -1493,6 +3196,7 @@ async function renderTabBody(guide) {
         const order = entry.presets[guide.talentPreset] || (entry.defaultPreset ? entry.presets[entry.defaultPreset] : null);
         renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order, {
           className: guide.clase,
+          skyborneFaction: guide.raza?.startsWith('Cielonato') ? guide.faction : null,
           onShare: url => navigator.clipboard.writeText(url)
         });
       }

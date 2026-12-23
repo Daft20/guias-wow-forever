@@ -83,7 +83,7 @@ export const DRUIDA = {
     [
      3,
      2,
-     5,
+     2,
      "Fuego estelar mejorado",
      "spell_arcane_starfire"
     ],
@@ -112,8 +112,8 @@ export const DRUIDA = {
      5,
      1,
      5,
-     "Furia de luna",
-     "spell_nature_moonglow"
+     "Estado onírico",
+     "ability_druid_dreamstate"
     ],
     [
      6,
@@ -462,6 +462,10 @@ export const DRUIDA = {
 };
 // Orden principal de la guía rev. 21 nov (50 Feral / 1 Restauración): [árbol, fila, col, puntos, nivel en que termina el tramo, nombre]
 export const ORDEN_PRINCIPAL = [[1, 0, 1, 5, 14, "Ferocidad"], [1, 1, 0, 2, 16, "Presteza feral"], [1, 1, 1, 3, 19, "Instinto feral"], [1, 0, 2, 5, 24, "Furor"], [1, 2, 3, 2, 26, "Garras afiladas"], [1, 2, 1, 2, 28, "Furia salvaje"], [1, 2, 2, 1, 29, "Carga feral"], [1, 4, 1, 1, 30, "Líder de la manada"], [1, 3, 1, 1, 31, "Lacerar"], [1, 3, 0, 3, 34, "Golpes depredadores"], [1, 5, 0, 5, 39, "Desgarrar y rasgar"], [1, 6, 1, 1, 40, "Mordisco primigenio"], [1, 4, 3, 2, 42, "Instinto natural"], [1, 1, 3, 3, 45, "Pellejo grueso"], [1, 3, 3, 2, 47, "Frenesí sangriento"], [1, 1, 2, 2, 49, "Impacto brutal"], [1, 3, 2, 1, 50, "Disciplina depredadora"], [1, 6, 2, 1, 51, "Poder cambiante"], [1, 2, 0, 3, 54, "Ataques trituradores"], [1, 5, 3, 5, 59, "Reacción natural"], [2, 0, 2, 1, 60, "Corazón de lo Salvaje"]];
+// Restauración Sanador (11 Equilibrio / 0 Feral / 40 Restauración = 51 pts, Mobalytics <Progress> Devil 22 dic 2026)
+export const ORDEN_DRUIDA_RESTAURACION = [[2, 0, 2, 5, 14, "Corazón de lo Salvaje"], [2, 1, 0, 5, 19, "Naturalista"], [2, 2, 3, 1, 20, "Floración"], [2, 2, 2, 5, 25, "Regalo de la Naturaleza"], [2, 3, 3, 1, 26, "Arreglo rápido"], [2, 3, 2, 3, 29, "Rejuvenecimiento mejorado"], [2, 4, 0, 1, 30, "Rapidez de la Naturaleza"], [2, 4, 1, 3, 33, "Espíritu vivo"], [2, 1, 1, 3, 36, "Refracción"], [2, 5, 2, 5, 41, "Recrecimiento mejorado"], [2, 6, 1, 1, 42, "Crecimiento salvaje"], [0, 0, 2, 5, 47, "Génesis"], [0, 1, 2, 2, 49, "Majestuosidad de la naturaleza"], [0, 1, 0, 3, 52, "Brillo lunar"], [0, 2, 2, 1, 53, "Esplendor de la naturaleza"], [2, 0, 1, 5, 58, "Enfoque de la naturaleza"], [2, 3, 1, 2, 60, "Espíritu sosegado"]];
+// Equilibrio Lechúcico y Eclipse (38 Equilibrio / 0 Feral / 13 Restauración = 51 pts, Mobalytics <Progress> Babyhoof 17 dic 2026)
+export const ORDEN_DRUIDA_EQUILIBRIO = [[0, 0, 1, 5, 14, "Cólera mejorada"], [0, 1, 2, 2, 16, "Majestuosidad de la naturaleza"], [0, 1, 1, 2, 18, "Fuegolunar mejorado"], [0, 1, 3, 2, 20, "Alcance de la naturaleza"], [0, 2, 2, 1, 21, "Esplendor de la naturaleza"], [0, 0, 2, 5, 26, "Génesis"], [0, 3, 0, 1, 27, "Enjambre de insectos"], [0, 3, 1, 5, 32, "Venganza"], [0, 4, 1, 1, 33, "Gracia de la naturaleza"], [0, 4, 2, 3, 36, "Eclipse"], [0, 3, 2, 2, 38, "Fuego estelar mejorado"], [0, 5, 1, 5, 43, "Estado onírico"], [0, 6, 1, 1, 44, "Forma de lechúcico lunar"], [0, 1, 0, 3, 47, "Brillo lunar"], [2, 0, 2, 5, 52, "Corazón de lo Salvaje"], [2, 1, 0, 5, 57, "Naturalista"], [2, 1, 1, 3, 60, "Refracción"]];
 // Texto del rango máximo de cada talento (Wowhead Forever ES)
 export const FICHAS_WH = {
  "Cólera mejorada": {
@@ -525,8 +529,8 @@ export const FICHAS_WH = {
   "arbol": "Equilibrio"
  },
  "Fuego estelar mejorado": {
-  "rangos": 5,
-  "txt": "Reduce 0.5 s el tiempo de lanzamiento de Fuego estelar, que obtiene una probabilidad del 15% de aturdir a su objetivo durante 3 s.",
+  "rangos": 2,
+  "txt": "Reduce 0.2 s el tiempo de lanzamiento de Fuego estelar, que obtiene una probabilidad del 6% de aturdir a su objetivo durante 3 s.",
   "icon": "spell_arcane_starfire",
   "arbol": "Equilibrio"
  },
@@ -548,10 +552,10 @@ export const FICHAS_WH = {
   "icon": "ability_druid_eclipse",
   "arbol": "Equilibrio"
  },
- "Furia de luna": {
+ "Estado onírico": {
   "rangos": 5,
   "txt": "Aumenta un 10% el daño que infligen tus hechizos Arcanos y de Naturaleza.",
-  "icon": "spell_nature_moonglow",
+  "icon": "ability_druid_dreamstate",
   "arbol": "Equilibrio"
  },
  "Forma de lechúcico lunar": {

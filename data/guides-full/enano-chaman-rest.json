@@ -61,6 +61,44 @@
     ]
   },
   {
+    "title": "Actualización oficial de Blizzard (16 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Resumen rápido de los últimos hotfixes globales aplicados después de la revisión anterior de esta guía:",
+        "rich": "Resumen rápido de los últimos hotfixes globales aplicados después de la revisión anterior de esta guía:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Fecha",
+          "Cambio verificado",
+          "Impacto en tu subida"
+        ],
+        "rows": [
+          [
+            "<b>18 dic</b>",
+            "Los buffs de campamento (Saco de dormir +3 % XP, Silla +2 % crítico y fogata) ya no se borran si recibes un buff de clase similar.",
+            "Pasan a valor 0 mientras dura el otro y vuelven solos al terminar."
+          ],
+          [
+            "<b>17 dic</b>",
+            "Herboristería entrega +100 % hierbas por nodo (+1–3 % Loto negro) y los enemigos sueltan el doble de pociones de maná.",
+            "Sube muchísimo la rentabilidad de farmear y baja el costo de consumibles."
+          ],
+          [
+            "<b>16–17 dic</b>",
+            "Barrow Deeps y Cima Hyjal reducen vida y daño entre 10 % y 40 % (Wild King bajó 40 %).",
+            "Transición a bandas Fase 1 más limpia al llegar al nivel 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
     "title": "Novedades de Diciembre (1 al 15 dic 2026)",
     "blocks": [
       {
@@ -1187,6 +1225,60 @@
         "rich": "WoW Forever en Wowhead y lista de razas de Conquest Capped (7 nov 2026).",
         "bold": false,
         "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "Prioridad de sanación paso a paso (1–60 y Bandas)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Prioridad oficial tras el mantenimiento del 15 dic (Mareas vivas a 8 s CD y +50 % Sanación en cadena):",
+        "rich": "Prioridad oficial tras el mantenimiento del 15 dic (Mareas vivas a 8 s CD y +50 % Sanación en cadena):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Preparación en grupo / banda",
+        "rich": "<b>Preparación en grupo / banda</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Mantén Escudo de agua activo siempre. Coloca Tótem Fuente de maná (o Marea de maná al 60 % de maná del grupo) + Tótem Viento furioso (en grupos melé) + Regreso totémico al avanzar.",
+        "rich": "Mantén <b>Escudo de agua</b> activo siempre. Coloca <b>Tótem Fuente de maná</b> (o Marea de maná al 60 % de maná del grupo) + Tótem Viento furioso (en grupos melé) + Regreso totémico al avanzar.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad de sanación (Tanque)",
+        "rich": "<b>Prioridad de sanación (Tanque)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Tira Mareas vivas en cada enfriamiento (8 s) → usa Onda inferior de curación en daño rápido o Onda de curación (rango medio) en golpes grandes.",
+        "rich": "Tira <b>Mareas vivas</b> en cada enfriamiento (8 s) → usa <b>Onda inferior de curación</b> en daño rápido o <b>Onda de curación</b> (rango medio) en golpes grandes.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Daño a grupo / banda (AoE)",
+        "rich": "<b>Daño a grupo / banda (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Aplica Mareas vivas al aliado más herido y encadena Sanación en cadena sobre él para aprovechar el +50 % de sanación del hotfix del 15 dic. Emergencia: Rapidez de la Naturaleza + Onda de curación máxima.",
+        "rich": "Aplica <b>Mareas vivas</b> al aliado más herido y encadena <b>Sanación en cadena</b> sobre él para aprovechar el <b>+50 % de sanación</b> del hotfix del 15 dic. Emergencia: <b>Rapidez de la Naturaleza</b> + <b>Onda de curación</b> máxima.",
+        "bold": false,
+        "sz": 9.5
       }
     ]
   }

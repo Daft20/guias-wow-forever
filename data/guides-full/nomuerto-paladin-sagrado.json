@@ -1,0 +1,860 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Sanador principal de tanque en bandas y mazmorras (32/7/12): Juramento de luz gratis, Choque Sagrado +100 %, Infusión de Luz y Vigilia de la Luz.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>No-Muerto Paladín Sagrado (Sanador) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Sanador principal de tanque en bandas y mazmorras (32/7/12): Juramento de luz gratis, Choque Sagrado +100 %, Infusión de Luz y Vigilia de la Luz.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como No-Muerto Paladín"
+        ],
+        "rows": [
+          [
+            "<b>Buff masivo a Sagrado (15 dic):</b> Choque Sagrado +100 % sanación, Juramento de luz cuesta 0 maná hasta +600 sanación y mejoras a Destello e Infusión de Luz.",
+            "<span class=\"badge-src b\">Blizzard 15 dic</span>",
+            "Convierte al Paladín Sagrado en una máquina incansable de curar tanques."
+          ],
+          [
+            "<b>Pociones y campamento (17–18 dic):</b> doble drop de pociones de maná y los buffs de campamento ya no se pierden con tus Bendiciones.",
+            "<span class=\"badge-src b\">Blizzard 17–18 dic</span>",
+            "Más maná barato para peleas largas en Barrow Deeps y Cima Hyjal."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Paladín en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Sagrado (Sanador) frente al resto de ramas de Paladín en la versión 1.60.1:",
+        "rich": "Así rinde Sagrado (Sanador) frente al resto de ramas de Paladín en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Sagrado (Sanador)</b>",
+            "B (solo) / S (grupo)",
+            "S+",
+            "S+",
+            "El mejor sanador de objetivo único del servidor (Mobalytics <Progress> Devil 22 dic)."
+          ],
+          [
+            "<b>Protección (Tanque)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Gran alternativa para tanquear en solitario/mazmorras hasta el 55 y cambiar a Sagrado."
+          ],
+          [
+            "<b>Retribución (DPS)</b>",
+            "S",
+            "A",
+            "A+",
+            "Más cómodo si juegas sin grupo fijo antes del 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (No-Muerto · Claros de Tirisfal)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Claros de Tirisfal y tu capital principal es Entrañas. Maestros de armas clave: Archibald (Entrañas: espadas 1M/2M, dagas, ballestas) y Hanashi (Orgrimmar: hachas, arcos).",
+        "rich": "Tu punto de partida es <b>Claros de Tirisfal</b> y tu capital principal es <b>Entrañas</b>. Maestros de armas clave: Archibald (Entrañas: espadas 1M/2M, dagas, ballestas) y Hanashi (Orgrimmar: hachas, arcos).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>10–20</b>",
+            "Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino (20)",
+            "Tus críticos garantizados con Favor divino salvan cualquier pull."
+          ],
+          [
+            "<b>21–31</b>",
+            "Iluminación 5/5 (devuelve 50 % maná al critear), Juramento de luz (26), Infusión de Luz 2/2, Poder purificador 2/2, Choque Sagrado (31)",
+            "Al 26–31 llega todo el motor de Sagrado Forever."
+          ],
+          [
+            "<b>32–41</b>",
+            "Luz sin límites 2/2, Precisión divina 2/2, Poder Sagrado 5/5, Vigilia de la Luz (41)",
+            "Vigilia de la Luz convierte tu próximo Choque Sagrado en una cura grupal gratis sin CD."
+          ],
+          [
+            "<b>42–60</b>",
+            "Intelecto divino 5/5, Deber sagrado 2/2, Oración 5/5, Convicción 3/3, Sentencia mejorada 2/2, Búsqueda de justicia 2/2",
+            "Cierre exacto 32/7/12 (Mobalytics <Progress> Devil, 22 dic 2026)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (No-Muerto) y sinergia con Sagrado (Sanador)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para No-Muerto (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>No-Muerto (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Sagrado (Sanador)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> <b>Voluntad de los Renegados</b>",
+            "Elimina y da inmunidad temporal a efectos de Miedo, Hechizo y Sueño.",
+            "Quita Miedo, Sueño y Hechizo al instante para no perder tiempo ni control en jefes o JcJ."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/canibalizar.jpg\" alt=\"\" loading=\"lazy\"> <b>Canibalizar</b>",
+            "En Forever restaura un 7 % de vida Y un 7 % de maná cada 2 s durante 10 s sobre humanoides o no-muertos.",
+            "En Forever cura 7 % vida Y 7 % maná cada 2 s durante 10 s. Te ahorra muchísima comida y agua."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/toque_de_la_tumba.jpg\" alt=\"\" loading=\"lazy\"> <b>Toque de la tumba</b>",
+            "20 % de probabilidad al atacar/lanzar de drenar 4–5 % de vida máxima. En Forever ya no rompe CC.",
+            "20 % de proc de drenar 4–5 % vida máxima y ya no rompe efectos de control (CC)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/respiracion_subacuatica.jpg\" alt=\"\" loading=\"lazy\"> <b>Respiración subacuática</b>",
+            "Respiración bajo el agua indefinida, cómoda en Costa Oscura, Pantano, Arathi y cuevas inundadas.",
+            "Comodidad total en misiones bajo el agua en todo Azeroth."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Paladín:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Paladín</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>No-Muerto (tu raza)</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Paladín Sagrado (Sanador)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Juramento de luz (26) potencia tu Luz Sagrada, Destello de Luz y Choque Sagrado sobre tu tanque objetivo durante 5 min.",
+        "rich": "• <b>Juramento de luz</b> (26) potencia tu Luz Sagrada, Destello de Luz y Choque Sagrado sobre tu tanque objetivo durante 5 min.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Infusión de Luz hace que tus críticos de Choque Sagrado y Destello de Luz recorten 1.0 s el casteo de tu siguiente Luz Sagrada.",
+        "rich": "• <b>Infusión de Luz</b> hace que tus críticos de Choque Sagrado y Destello de Luz recorten <b>1.0 s</b> el casteo de tu siguiente Luz Sagrada.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Vigilia de la Luz (41) prepara una sanación en área al grupo entero en el próximo Choque Sagrado sobre ese aliado.",
+        "rich": "• <b>Vigilia de la Luz</b> (41) prepara una sanación en área al grupo entero en el próximo Choque Sagrado sobre ese aliado.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Iluminación devuelve el 50 % del costo base de maná con cada crítico curativo.",
+        "rich": "• <b>Iluminación</b> devuelve el 50 % del costo base de maná con cada crítico curativo.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Preparación en grupo / banda",
+        "rich": "<b>Preparación en grupo / banda</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Pon Juramento de luz sobre el tanque principal (5 min, dura toda la pelea). Reparte Bendición de los Reyes / Sabiduría / Poderío.",
+        "rich": "Pon <b>Juramento de luz</b> sobre el tanque principal (5 min, dura toda la pelea). Reparte Bendición de los Reyes / Sabiduría / Poderío.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad de sanación (Tanque)",
+        "rich": "<b>Prioridad de sanación (Tanque)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Usa Choque Sagrado al enfriamiento (crítico = Infusión de Luz). Sostén daño ligero con Destello de Luz (muy barato y rápido). Con Infusión activa o daño alto usa Luz Sagrada.",
+        "rich": "Usa <b>Choque Sagrado</b> al enfriamiento (crítico = <b>Infusión de Luz</b>). Sostén daño ligero con <b>Destello de Luz</b> (muy barato y rápido). Con Infusión activa o daño alto usa <b>Luz Sagrada</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Daño a grupo / emergencias",
+        "rich": "<b>Daño a grupo / emergencias</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Coloca Vigilia de la Luz sobre un aliado herido y lanza Choque Sagrado sobre él para curar al grupo entero sin consumir CD. En pánico: Favor divino + Choque Sagrado / Luz Sagrada o Imposición de manos.",
+        "rich": "Coloca <b>Vigilia de la Luz</b> sobre un aliado herido y lanza <b>Choque Sagrado</b> sobre él para curar al grupo entero sin consumir CD. En pánico: <b>Favor divino</b> + <b>Choque Sagrado</b> / <b>Luz Sagrada</b> o <b>Imposición de manos</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Paladín) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Paladín)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_blink.jpg\" alt=\"\" loading=\"lazy\"> <b>Enfoque espiritual</b> (5/5)",
+            "Da a tus hechizos Destello de Luz, Luz Sagrada y Vigilia de la Luz un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño."
+          ],
+          [
+            "<b>15–17</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_holybolt.png\" alt=\"\" loading=\"lazy\"> <b>Luz curativa</b> (3/3)",
+            "Aumenta un 12% la cantidad sanada por tus hechizos Luz Sagrada, Destello de Luz y Choque Sagrado."
+          ],
+          [
+            "<b>18–19</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_divineillumination.png\" alt=\"\" loading=\"lazy\"> <b>Reverencia</b> (2/2)",
+            "Permite que un 30% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>20</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_heal.jpg\" alt=\"\" loading=\"lazy\"> <b>Favor divino</b> (1/1)",
+            "Otorga al siguiente Destello de Luz, Luz Sagrada o hechizo de choque Sagrado una probabilidad de efecto crítico del 100%."
+          ],
+          [
+            "<b>21–25</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_greaterheal.jpg\" alt=\"\" loading=\"lazy\"> <b>Iluminación</b> (5/5)",
+            "Tras haber obtenido un efecto crítico con los hechizos de sanación Destello de Luz, Luz Sagrada, Vigilia de la Luz o Choque Sagrado, tienes un 100% de probabilidad de obtener maná igual a un 50% del coste base del hechizo."
+          ],
+          [
+            "<b>26</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_greaterblessingoflight.jpg\" alt=\"\" loading=\"lazy\"> <b>Juramento de luz</b> (1/1)",
+            "Haces un juramento para proteger a un aliado durante 5 min, lo que aumenta hasta 0 p. la sanación de tu Luz Sagrada, hasta 0 p. la de Destello de Luz y hasta 0 p. la de Choque Sagrado. El paladín solo puede hacer un Juramento de luz a la vez."
+          ],
+          [
+            "<b>27–28</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_infusionoflight.jpg\" alt=\"\" loading=\"lazy\"> <b>Infusión de Luz</b> (2/2)",
+            "Los golpes críticos de Choque Sagrado y Destello de Luz reducen 1.0 s el tiempo de lanzamiento de la siguiente Luz Sagrada que lances en 15 s."
+          ],
+          [
+            "<b>29–30</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_purifyingpower.jpg\" alt=\"\" loading=\"lazy\"> <b>Poder purificador</b> (2/2)",
+            "Reduce un 20% el coste de maná de tus hechizos Limpiar y Purificar, así como un 33% el tiempo de reutilización de tus hechizos Exorcismo y Cólera Sagrada."
+          ],
+          [
+            "<b>31</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_searinglight.png\" alt=\"\" loading=\"lazy\"> <b>Choque Sagrado</b> (1/1)",
+            "Golpea al objetivo con energía Sagrada que inflige 129 al 139 p. de daño Sagrado a un enemigo o sana 110 al 118 p. a un aliado."
+          ],
+          [
+            "<b>32–33</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_sacredcleansing.jpg\" alt=\"\" loading=\"lazy\"> <b>Luz sin límites</b> (2/2)",
+            "Aumenta un 30% la probabilidad de golpe crítico de tu hechizo Choque Sagrado cuando lo lanzas sobre aliados a los que no afecte tu Juramento de luz."
+          ],
+          [
+            "<b>34–35</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_mindsooth.jpg\" alt=\"\" loading=\"lazy\"> <b>Precisión divina</b> (2/2)",
+            "Aumenta un 8% tu probabilidad de golpear con hechizos Sagrados y reduce un 20% la duración de los efectos de silencio sobre ti."
+          ],
+          [
+            "<b>36–40</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_power.jpg\" alt=\"\" loading=\"lazy\"> <b>Poder Sagrado</b> (5/5)",
+            "Aumenta un 50% el bonus de sanación crítica de tus hechizos Sagrados."
+          ],
+          [
+            "<b>41</b>",
+            "Sagrado",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_judgementofthepure.jpg\" alt=\"\" loading=\"lazy\"> <b>Vigilia de la Luz</b> (1/1)",
+            "Aplica Vigilia de la Luz a un objetivo amistoso durante 30 s. El siguiente Choque Sagrado que lances sobre el objetivo no activa el tiempo de reutilización y sana 326 al 344 p. al objetivo y su grupo. Solo se puede tener una Vigilia activa por paladín y grupo."
+          ],
+          [
+            "<b>42–46</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Intelecto divino</b> (5/5)",
+            "Aumenta tu intelecto total en un 10%."
+          ],
+          [
+            "<b>47–48</b>",
+            "Protección",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_divineintervention.jpg\" alt=\"\" loading=\"lazy\"> <b>Deber sagrado</b> (2/2)",
+            "Reduce 60 s el tiempo de reutilización de tus hechizos Escudo divino, Protección divina y Baluarte de templario, y reduce 10 s la duración de Abstinencia."
+          ],
+          [
+            "<b>49–53</b>",
+            "Reprensión",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Oración</b> (5/5)",
+            "Reduce un 10% el coste de maná de todos los hechizos y facultades de lanzamiento instantáneo."
+          ],
+          [
+            "<b>54–56</b>",
+            "Reprensión",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_retributionaura.jpg\" alt=\"\" loading=\"lazy\"> <b>Convicción</b> (3/3)",
+            "Mejora un 6% tu probabilidad de conseguir un golpe crítico con todos los hechizos y ataques."
+          ],
+          [
+            "<b>57–58</b>",
+            "Reprensión",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_righteousfury.jpg\" alt=\"\" loading=\"lazy\"> <b>Sentencia mejorada</b> (2/2)",
+            "Reduce 2 s el tiempo de reutilización de tu facultad Sentencia."
+          ],
+          [
+            "<b>59–60</b>",
+            "Reprensión",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_persuitofjustice.jpg\" alt=\"\" loading=\"lazy\"> <b>Búsqueda de justicia</b> (2/2)",
+            "Aumenta un 15% la velocidad de movimiento y la velocidad de movimiento sobre montura. No se acumula con otros efectos de aumento de velocidad de movimiento."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Crítico con hechizos (activa Iluminación e Infusión de Luz) → Poder de sanación → Intelecto → MP5 → Aguante.",
+        "rich": "• Prioridad: Crítico con hechizos (activa Iluminación e Infusión de Luz) → Poder de sanación → Intelecto → MP5 → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• No tengas miedo de equipar tela o cuero con alto crítico y sanación mientras subes, pero al 60 busca malla/placas de sanación cuando sea posible.",
+        "rich": "• No tengas miedo de equipar tela o cuero con alto crítico y sanación mientras subes, pero al 60 busca malla/placas de sanación cuando sea posible.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Luz Sagrada (rangos medios para ahorro y máximo para picos), Destello de Luz, Choque Sagrado, Limpiar, Purificar, Bendiciones y Escudo divino."
+          ],
+          [
+            "<b>Ahorro gigante</b>",
+            "Montura de nivel 40 gratis por misión de clase."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Caballo esquelético en Claros de Tirisfal (Nv. 40, o corcel gratis en Paladín/Brujo)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para No-Muerto: Sastrería + Encantamiento o Herboristería + Alquimia (Canibalizar ya te ahorra la mitad de comida y agua).",
+        "rich": "• <b>Profesiones recomendadas para No-Muerto:</b> Sastrería + Encantamiento o Herboristería + Alquimia (Canibalizar ya te ahorra la mitad de comida y agua).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Intelecto/Sabiduría (1 h), Aceite de maná brillante, pociones de maná (x2 drop) y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Intelecto/Sabiduría (1 h), Aceite de maná brillante, pociones de maná (x2 drop) y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para No-Muerto (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Claros de Tirisfal hacia Entrañas, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Claros de Tirisfal</b> hacia <b>Entrañas</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Claros de Tirisfal</b>",
+            "Camposanto → Rémol → Entrañas. Usa Canibalizar en cada combate contra humanoides para no frenar."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Bosque de Argénteos</b>",
+            "El Sepulcro y Castillo de Colmillo Oscuro (22–26). Si prefieres grupos rápidos, toma zepelín a Orgrimmar para Cuevas de los Lamentos."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Laderas de Trabalomas → Los Baldíos (sur)</b>",
+            "Molino Tarren te ofrece cadenas excelentes y acceso cercano a Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Tierras Altas de Arathi</b>",
+            "Canibalizar rinde brutal contra humanoides de Arathi y granjas de Trabalomas."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Tierras Inhóspitas / Marjal</b>",
+            "Alterna entre Hemet Nesingwary (33–38) y elementales/humanoides para tela."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ que entregan oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Tierras de la Peste del Oeste / Este → Frondavil</b>",
+            "Entrañas queda cerca de las Tierras de la Peste, perfectas para Canibalizar en no-muertos y Pre-BiS."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "rich": "<b>Macro 1 — Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Voluntad de los Renegados",
+        "rich": "#showtooltip Voluntad de los Renegados",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Voluntad de los Renegados",
+        "rich": "/cast Voluntad de los Renegados",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Choque Sagrado inteligente (cura o pega)",
+        "rich": "<b>Macro 2 — Choque Sagrado inteligente (cura o pega)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque Sagrado",
+        "rich": "#showtooltip Choque Sagrado",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists,nodead][] Choque Sagrado",
+        "rich": "/cast [@mouseover,exists,nodead][] Choque Sagrado",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Destello de Luz al cursor",
+        "rich": "<b>Macro 3 — Destello de Luz al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Destello de Luz",
+        "rich": "#showtooltip Destello de Luz",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Destello de Luz",
+        "rich": "/cast [@mouseover,help,nodead][@player] Destello de Luz",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Favor divino + Luz Sagrada (crítico 100 %)",
+        "rich": "<b>Macro 4 — Favor divino + Luz Sagrada (crítico 100 %)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Favor divino",
+        "rich": "#showtooltip Favor divino",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Favor divino",
+        "rich": "/cast Favor divino",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Luz Sagrada",
+        "rich": "/cast [@mouseover,help,nodead][@player] Luz Sagrada",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Juramento de luz al cursor o foco",
+        "rich": "<b>Macro 5 — Juramento de luz al cursor o foco</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Juramento de luz",
+        "rich": "#showtooltip Juramento de luz",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Juramento de luz",
+        "rich": "/cast [@mouseover,help,nodead][@player] Juramento de luz",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Limpiar al cursor",
+        "rich": "<b>Macro 6 — Limpiar al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Limpiar",
+        "rich": "#showtooltip Limpiar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Limpiar",
+        "rich": "/cast [@mouseover,help,nodead][@player] Limpiar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "rich": "<b>Macro 7 — Canibalizar (7 % vida y 7 % maná cada 2 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Canibalizar",
+        "rich": "#showtooltip Canibalizar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Canibalizar",
+        "rich": "/cast Canibalizar",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: VuhDo o Grid2 (imprescindible para ver Juramento y Vigilia), Clique, PallyPower y Decursive..",
+        "rich": "• <b>Addons recomendados:</b> VuhDo o Grid2 (imprescindible para ver Juramento y Vigilia), Clique, PallyPower y Decursive..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Choque Sagrado</b>",
+            "Holy Shock"
+          ],
+          [
+            "<b>Juramento de luz</b>",
+            "Oath of Light"
+          ],
+          [
+            "<b>Vigilia de la Luz</b>",
+            "Light's Vigil"
+          ],
+          [
+            "<b>Destello de Luz</b>",
+            "Flash of Light"
+          ],
+          [
+            "<b>Luz Sagrada</b>",
+            "Holy Light"
+          ],
+          [
+            "<b>Favor divino</b>",
+            "Divine Favor"
+          ],
+          [
+            "<b>Voluntad de los Renegados</b>",
+            "Racial de No-Muerto (traducida en el selector EN)"
+          ],
+          [
+            "<b>Canibalizar</b>",
+            "Racial de No-Muerto (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Holy Paladin (<Progress> Devil, 22 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Holy Paladin (<Progress> Devil, 22 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,849 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Chamán Mejora (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Chamán Mejora (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Trol Chamán Mejora (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). DPS cuerpo a cuerpo veloz (17/26/8): sin twisting de tótems, Golpe de tormenta al 25 (8 s CD), Viento Furioso al 30 y Arma vorágine mejorada.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Trol Chamán Mejora (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). DPS cuerpo a cuerpo veloz (17/26/8): sin twisting de tótems, Golpe de tormenta al 25 (8 s CD), Viento Furioso al 30 y Arma vorágine mejorada.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Trol Chamán"
+        ],
+        "rows": [
+          [
+            "<b>Arma vorágine y Tótem Viento Furioso (1–7 dic):</b> Arma vorágine suma hasta +9 % golpe con hechizos y +15 % daño en Descarga de relámpagos a 5 cargas. Tótem Viento Furioso corregido.",
+            "<span class=\"badge-src b\">Blizzard 1–7 dic</span>",
+            "Tus descargas instantáneas casi no fallan y escalan muchísimo mejor."
+          ],
+          [
+            "<b>Base de diciembre (11–18 dic):</b> elixires duran 1 h, Aguante 15 HP/pto y campamento sin pisar buffs.",
+            "<span class=\"badge-src b\">Blizzard 11–18 dic</span>",
+            "Menos paradas en rutas largas."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Chamán en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Mejora (DPS) frente al resto de ramas de Chamán en la versión 1.60.1:",
+        "rich": "Así rinde Mejora (DPS) frente al resto de ramas de Chamán en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Mejora (DPS)</b>",
+            "S",
+            "S",
+            "A+",
+            "La forma más cómoda de subir Chamán del 1 al 60 sin depender del agua."
+          ],
+          [
+            "<b>Elemental (DPS)</b>",
+            "A",
+            "S",
+            "S+",
+            "Ráfaga mágica brutal tras el recorte del 50 % de maná de Llamada del trueno (7 dic)."
+          ],
+          [
+            "<b>Restauración (Sanador)</b>",
+            "B",
+            "S+",
+            "S+",
+            "Sanador estrella en bandas tras el buff a Mareas vivas y Sanación en cadena (15 dic)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–19</b>",
+            "Descarga de relámpagos, Choque de tierra (4), Tótem de Tierra (4) y Fuego (10), Escudo de relámpagos (8)",
+            "Usa Arma comerrocas o Lengua de Fuego mientras no tienes Viento Furioso."
+          ],
+          [
+            "<b>20–29</b>",
+            "Lobo fantasmal (20), Tótem de Agua (20), <b>Golpe de tormenta</b> (25, 8 s CD)",
+            "Lobo fantasmal instantáneo e interior si pones sus talentos."
+          ],
+          [
+            "<b>30–39</b>",
+            "Arma tótem Viento Furioso (30), Tótem de Aire (30), Arma vorágine",
+            "Tu daño se dispara con cada activación de Viento Furioso."
+          ],
+          [
+            "<b>40–60</b>",
+            "Ira del clarividente + 8 Restauración (Enfoque de las mareas) + 17 Elemental",
+            "Cierre 17/26/8 listo para mazmorras y bandas."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Trol) y sinergia con Mejora (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Trol (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Mejora (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Iracundia</b>",
+            "Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos.",
+            "+10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración rápida</b>",
+            "Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas).",
+            "Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración</b>",
+            "+20 % de regeneración de salud pasiva, con 20 % activo incluso en combate.",
+            "+20 % regeneración de vida pasiva (20 % activa incluso peleando)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza de bestias</b>",
+            "+5 % de daño infligido contra Bestias durante todo el 1–60.",
+            "+5 % daño contra Bestias durante toda tu ruta de leveo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Chamán:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Chamán</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>Tauren</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Trol (tu raza)</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ],
+          [
+            "<b>Cielonato Formavientos</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Chamán Mejora (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Tótem Viento Furioso es un aura pasiva de grupo en Forever (se acabó el twisting).",
+        "rich": "• <b>Tótem Viento Furioso</b> es un aura pasiva de grupo en Forever (se acabó el twisting).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Golpe de tormenta baja a nivel 25 con 8 s de enfriamiento y potencia tu siguiente Descarga o Choque.",
+        "rich": "• <b>Golpe de tormenta</b> baja a nivel 25 con 8 s de enfriamiento y potencia tu siguiente Descarga o Choque.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Maña mental convierte el 100 % de tu Intelecto en Poder de Ataque.",
+        "rich": "• <b>Maña mental</b> convierte el 100 % de tu Intelecto en Poder de Ataque.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Antes del combate",
+        "rich": "<b>Antes del combate</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Arma imbuida (Comerrocas/Lengua de Fuego del 1–29, Viento Furioso desde 30) y Escudo de relámpagos siempre activo.",
+        "rich": "Arma imbuida (Comerrocas/Lengua de Fuego del 1–29, Viento Furioso desde 30) y Escudo de relámpagos siempre activo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 25–60 (un objetivo)",
+        "rich": "<b>Nv. 25–60 (un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Coloca Tótem abrasador → Golpe de tormenta en cada enfriamiento → Descarga de relámpagos al llegar a 5 cargas de Arma vorágine → Choque de tierra/llamas. Usa Regreso totémico al terminar para recuperar maná.",
+        "rich": "Coloca <b>Tótem abrasador</b> → <b>Golpe de tormenta</b> en cada enfriamiento → <b>Descarga de relámpagos</b> al llegar a 5 cargas de <b>Arma vorágine</b> → <b>Choque de tierra/llamas</b>. Usa <b>Regreso totémico</b> al terminar para recuperar maná.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Chamán) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Chamán)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderbolt.png\" alt=\"\" loading=\"lazy\"> <b>Golpes de trueno</b> (5/5)",
+            "Mejora un 5% tus probabilidades de conseguir un golpe crítico con todos los hechizos y ataques."
+          ],
+          [
+            "<b>15–17</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_mentalquickness.jpg\" alt=\"\" loading=\"lazy\"> <b>Maña mental</b> (3/3)",
+            "Aumenta un valor equivalente al 100% de tu intelecto tu poder de ataque."
+          ],
+          [
+            "<b>18–20</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_grimward.jpg\" alt=\"\" loading=\"lazy\"> <b>Conocimiento ancestral</b> (3/5)",
+            "Aumenta un 10% tu intelecto."
+          ],
+          [
+            "<b>21</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_elementalabsorption.jpg\" alt=\"\" loading=\"lazy\"> <b>Enfoque chamanístico</b> (1/1)",
+            "Reduce un 45% el coste de maná de tus hechizos Choque y Escudo de relámpagos."
+          ],
+          [
+            "<b>22–24</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flametounge.jpg\" alt=\"\" loading=\"lazy\"> <b>Armas elementales</b> (3/3)",
+            "Aumenta un 20% el bonus de poder de ataque cuerpo a cuerpo de tu Arma Muerdepiedras, un 40% el efecto de tu Arma Viento Furioso y un 15% el daño infligido por tu Arma Lengua de Fuego y tu Arma Estigma de Escarcha."
+          ],
+          [
+            "<b>25</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_shaman_stormstrike.jpg\" alt=\"\" loading=\"lazy\"> <b>Golpe de tormenta</b> (1/1)",
+            "Asesta un golpe que inflige un 100% de daño con arma y aumenta un 20% el daño que infliges al objetivo con tu siguiente hechizo Descarga de relámpagos, Cadena de relámpagos o Choque de tierra durante 12 s."
+          ],
+          [
+            "<b>26–27</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_spiritwolf.png\" alt=\"\" loading=\"lazy\"> <b>Lobo fantasmal mejorado</b> (2/2)",
+            "Reduce 3.0 s el tiempo de lanzamiento de tu hechizo Lobo fantasmal, que ahora se puede utilizar en lugares cerrados."
+          ],
+          [
+            "<b>28–29</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_ghoulfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Aluvión</b> (2/5)",
+            "Aumenta un 30% la velocidad de ataque de tus siguientes 3 golpes tras infligir un golpe crítico cuerpo a cuerpo."
+          ],
+          [
+            "<b>30–31</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shaman_improvedstormstrike.jpg\" alt=\"\" loading=\"lazy\"> <b>Golpe de tormenta mejorado</b> (2/2)",
+            "Cuando ejecutas Golpe de tormenta, tienes un 100% de probabilidad de obtener un 50% de regeneración de maná mientras lanzas hechizos durante 15 s. Además, el tiempo de reutilización de Golpe de tormenta tiene un 100% de probabilidad de reiniciarse cada vez que esquivas o paras."
+          ],
+          [
+            "<b>32</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_parry.png\" alt=\"\" loading=\"lazy\"> <b>Armas de espíritu</b> (1/1)",
+            "Da la posibilidad de parar los ataques enemigos cuerpo a cuerpo, reduce un 30% toda la amenaza que generan tus ataques mientras no está activa Arma Muerdepiedras y aumenta un 30% toda la amenaza generada mientras Arma Muerdepiedras está activa."
+          ],
+          [
+            "<b>33–37</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_manarecharge.jpg\" alt=\"\" loading=\"lazy\"> <b>Enfoque de las mareas</b> (5/5)",
+            "Reduce un 5% el coste de maná de tus hechizos de sanación y aumenta un 5% la probabilidad de golpear."
+          ],
+          [
+            "<b>38–40</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Conciencia</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>41–42</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Presura mental</b> (2/2)",
+            "Aumenta hasta un 30% de tu intelecto tu daño con hechizos y tu sanación."
+          ],
+          [
+            "<b>43</b>",
+            "Mejora",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shaman_maelstromweapon.jpg\" alt=\"\" loading=\"lazy\"> <b>Arma vorágine</b> (1/5)",
+            "Cuando infliges daño con un ataque cuerpo a cuerpo, tienes un (([Mainhand weapon min base speed] * 10 / 60) * 100)% de probabilidad (en función de la velocidad del arma) de reducir un 20% el tiempo de lanzamiento y el coste de maná de tu siguiente Descarga de relámpagos. Se acumula hasta 5 veces. Dura 30 s."
+          ],
+          [
+            "<b>44–48</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_earthshock.jpg\" alt=\"\" loading=\"lazy\"> <b>Concusión</b> (5/5)",
+            "Aumenta un 5% el daño que infligen tus hechizos Descarga de relámpagos, Cadena de relámpagos y Choque de tierra."
+          ],
+          [
+            "<b>49–51</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Llamada de la llama</b> (3/3)",
+            "Aumenta un 15% el daño infligido con tus tótems de Fuego y tus hechizos Choque de llamas y Nova de Fuego. Además, aumenta 9 s la duración de tu hechizo Choque de llamas."
+          ],
+          [
+            "<b>52–54</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_elementaldevastation.jpg\" alt=\"\" loading=\"lazy\"> <b>Devastación elemental</b> (3/3)",
+            "Tus golpes críticos con hechizos de daño directo aumentan un 9% tu probabilidad de asestar un golpe crítico con ataques cuerpo a cuerpo durante 10 s."
+          ],
+          [
+            "<b>55</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Enfoque elemental</b> (1/1)",
+            "Te otorga un 10% de probabilidades de entrar en el estado Lanzamiento libre después de lanzar cualquier hechizo de daño de Naturaleza, Fuego o Escarcha. Lanzamiento libre reduce un 100% el coste de maná de tu siguiente hechizo de daño."
+          ],
+          [
+            "<b>56–58</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostward.png\" alt=\"\" loading=\"lazy\"> <b>Reverberación</b> (3/5)",
+            "Reduce 1.0 s el tiempo de reutilización de tus hechizos de Choque."
+          ],
+          [
+            "<b>59–60</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_sealoffire.png\" alt=\"\" loading=\"lazy\"> <b>Prueba de fuego</b> (2/2)",
+            "Aumenta un 20% el daño infligido por tu hechizo Nova de Fuego, reduce 4 s su tiempo de reutilización y aumenta 20 s la duración de tu Tótem de magma."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Fuerza → Agilidad → Intelecto (escala a AP con Maña mental) → Aguante.",
+        "rich": "• Prioridad: Fuerza → Agilidad → Intelecto (escala a AP con Maña mental) → Aguante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Busca arma lenta de mano principal para Viento Furioso.",
+        "rich": "• Busca arma lenta de mano principal para Viento Furioso.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Golpe de tormenta, Descarga de relámpagos, Choques de tierra/llamas, Escudo de relámpagos, Armas imbuidas y Onda de curación."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Rangos altos de Cadena de relámpagos o tótems situacionales."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Raptor en Durotar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "rich": "• <b>Profesiones recomendadas para Trol:</b> Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Fuerza/Agilidad (1 h), vendas, agua barata y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Fuerza/Agilidad (1 h), vendas, agua barata y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Trol (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Islas del Eco / Sen'jin)</b>",
+            "Valle de los Retos → Poblado Sen'jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Cadenas cortas, pocos viajes y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas</b>",
+            "Alterna misiones abiertas con Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "rich": "<b>Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Iracundia",
+        "rich": "#showtooltip Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Interrumpir con Choque de tierra al cursor",
+        "rich": "<b>Macro 2 — Interrumpir con Choque de tierra al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de tierra",
+        "rich": "#showtooltip Choque de tierra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Choque de tierra",
+        "rich": "/cast [@mouseover,harm,nodead][] Choque de tierra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Golpe de tormenta + ataque automático",
+        "rich": "<b>Macro 3 — Golpe de tormenta + ataque automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe de tormenta",
+        "rich": "#showtooltip Golpe de tormenta",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe de tormenta",
+        "rich": "/cast Golpe de tormenta",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Onda inferior de curación al cursor",
+        "rich": "<b>Macro 4 — Onda inferior de curación al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Onda inferior de curación",
+        "rich": "#showtooltip Onda inferior de curación",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Onda inferior de curación",
+        "rich": "/cast [@mouseover,help,nodead][@player] Onda inferior de curación",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Choque de llamas al cursor",
+        "rich": "<b>Macro 5 — Choque de llamas al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Choque de llamas",
+        "rich": "#showtooltip Choque de llamas",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Choque de llamas",
+        "rich": "/cast [@mouseover,harm,nodead][] Choque de llamas",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)",
+        "rich": "<b>Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Regeneración rápida",
+        "rich": "#showtooltip Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Regeneración rápida",
+        "rich": "/cast Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeakAuras (para contar las 5 cargas de Arma vorágine), TotemTimers, ThreatClassic2 y Questie..",
+        "rich": "• <b>Addons recomendados:</b> WeakAuras (para contar las 5 cargas de Arma vorágine), TotemTimers, ThreatClassic2 y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Golpe de tormenta</b>",
+            "Stormstrike"
+          ],
+          [
+            "<b>Arma vorágine</b>",
+            "Maelstrom Weapon"
+          ],
+          [
+            "<b>Lobo fantasmal</b>",
+            "Ghost Wolf"
+          ],
+          [
+            "<b>Regreso totémico</b>",
+            "Totemic Recall"
+          ],
+          [
+            "<b>Choque de tierra</b>",
+            "Earth Shock"
+          ],
+          [
+            "<b>Descarga de relámpagos</b>",
+            "Lightning Bolt"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Chamán y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Chamán y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

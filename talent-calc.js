@@ -11,6 +11,12 @@ function resolveIconFile(icon) {
   return icon.includes('.') ? icon : `${icon}.png`;
 }
 
+function resolveAssetPath(val, fallback = 'inv_misc_questionmark.jpg') {
+  if (!val) return `assets/talentos/${fallback}`;
+  if (val.startsWith('assets/')) return val;
+  return `assets/talentos/${resolveIconFile(val)}`;
+}
+
 export function encodeBuild(trees, state) {
   return trees.map((tree, tIdx) => {
     const sorted = [...tree.tal].sort((a, b) => (a[0] - b[0]) || (a[1] - b[1]));
@@ -142,12 +148,31 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     }
   }
 
+  const skyborneFaction = options.skyborneFaction || null; // 'Alianza' | 'Horda' | null
+  const skyborneStripHtml = skyborneFaction ? `
+    <div class="calc-skyborne-strip">
+      <div class="calc-skyborne-head">
+        <span class="badge-skyborne">✦ Cielonato ${skyborneFaction === 'Alianza' ? 'Orden Eminente (Alianza)' : 'Formavientos (Horda)'}</span>
+        <span>Estos 4 bonos raciales se suman gratis encima de tus 51 puntos de ${escAttr(className)}.</span>
+      </div>
+      <div class="calc-skyborne-racials">
+        <span><img src="assets/talentos/spell_frost_windwalkon.png" alt="" /><strong>Caminar en el aire</strong> · planeo 10 s</span>
+        <span><img src="assets/talentos/ability_mage_netherwindpresence.png" alt="" /><strong>Bendición del viento</strong> · +2 % celeridad</span>
+        <span><img src="assets/talentos/spell_fire_windsofwoe.jpg" alt="" /><strong>Intuición elemental</strong> · +5 % vs Elementales</span>
+        ${skyborneFaction === 'Alianza'
+          ? '<span><img src="assets/talentos/spell_nature_astralrecalgroup.png" alt="" /><strong>Leer línea Ley</strong> · +100 % regen vida/maná</span>'
+          : '<span><img src="assets/talentos/ability_eyeoftheowl.png" alt="" /><strong>Visión Cielonata</strong> · +30 % velocidad</span>'}
+      </div>
+    </div>
+  ` : '';
+
   function draw() {
     const pts = totalPoints();
     const counts = trees.map((_, i) => totalInTree(i));
 
     container.innerHTML = `
       <div class="calc-wrap">
+        ${skyborneStripHtml}
         <div class="calc-toolbar">
           <div class="calc-summary">
             <span class="calc-pts">Puntos: <strong>${pts}</strong> / ${MAX_POINTS}</span>
@@ -183,7 +208,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                 }
                 const [, , max, name, icon] = tal;
                 const desc = tal[5] || `Rango máximo: ${max} puntos`;
-                const iconSrc = `assets/talentos/${resolveIconFile(icon)}`;
+                const iconSrc = resolveAssetPath(icon);
                 const cur = state[tIdx][`${r}-${c}`] || 0;
                 const avail = canAdd(tIdx, tal);
                 const maxed = cur >= max;
@@ -214,11 +239,11 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
             return `
               <div class="tal-tree">
                 <div class="tal-tree-head">
-                  <img src="${tree.icono}" alt="${escAttr(tree.nombre)}" />
+                  <img src="${resolveAssetPath(tree.icono)}" alt="${escAttr(tree.nombre)}" />
                   <span>${tree.nombre}</span>
                   <strong>${counts[tIdx]}</strong>
                 </div>
-                <div class="tal-grid" style="background-image: linear-gradient(rgba(11,11,14,0.72), rgba(11,11,14,0.82)), url('${tree.fondo}')">
+                <div class="tal-grid" style="background-image: linear-gradient(rgba(11,11,14,0.72), rgba(11,11,14,0.82)), url('${resolveAssetPath(tree.fondo)}')">
                   ${arrows.join('')}
                   ${cells.join('')}
                 </div>

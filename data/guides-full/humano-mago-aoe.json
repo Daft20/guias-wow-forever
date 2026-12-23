@@ -1,0 +1,899 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Humano Mago Farm AoE — Sin Ventisca (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Humano Mago Farm AoE — Sin Ventisca (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Humano Mago Farm AoE Sin Ventisca (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). La ruta más rápida de mundo abierto sin tocar Ventisca (19/0/32): Arcano 10–25 + reset al 26 a Escarcha, combo Fogonazo + Cono de frío con Trizar.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Humano Mago Farm AoE Sin Ventisca (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). La ruta más rápida de mundo abierto sin tocar Ventisca (19/0/32): Arcano 10–25 + reset al 26 a Escarcha, combo Fogonazo + Cono de frío con Trizar.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Humano Mago"
+        ],
+        "rows": [
+          [
+            "<b>Barrera, Escudo de maná y Resguardos (11 dic):</b> Barrera R1–R3 +10–20 %, Escudo de maná R1–R5 +8–20 % y Resguardos +15–30 %. Elixires duran 1 h.",
+            "<span class=\"badge-src b\">Blizzard 11 dic</span>",
+            "Muchísima más comodidad para pulls grandes de 6–8 enemigos."
+          ],
+          [
+            "<b>Por qué NO usar Ventisca:</b> Ventisca ralentiza menos, rompe Nova de Escarcha y Dedos de Escarcha solo salta 1 vez por oleada (1 dic).",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Tu combo ganador es Nova → Fogonazo + Cono de frío + Deflagración Arcana."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Mago en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Farm AoE Sin Ventisca frente al resto de ramas de Mago en la versión 1.60.1:",
+        "rich": "Así rinde Farm AoE Sin Ventisca frente al resto de ramas de Mago en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Farm AoE Sin Ventisca</b>",
+            "S+",
+            "A",
+            "B",
+            "La velocidad máxima para subir 1–60 en mundo abierto sin depender de grupos."
+          ],
+          [
+            "<b>Escarcha Misiones</b>",
+            "S",
+            "S",
+            "A",
+            "Si prefieres ir de 1 en 1 con Lanza de hielo y cero riesgo."
+          ],
+          [
+            "<b>Fuego (DPS)</b>",
+            "A",
+            "A+",
+            "S+",
+            "Para bandas y jefes de nivel 60."
+          ],
+          [
+            "<b>Arcano (DPS)</b>",
+            "A+",
+            "S",
+            "S",
+            "Ideal en mazmorras y bandas cortas con buen maná."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Humano · Bosque de Elwynn)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Bosque de Elwynn y tu capital principal es Ventormenta. Maestros de armas clave: Woo Ping (Ventormenta: espadas 1M/2M, mazas, bastones, arcos, ballestas) y Buliwyf (Forjaz: hachas, armas de fuego).",
+        "rich": "Tu punto de partida es <b>Bosque de Elwynn</b> y tu capital principal es <b>Ventormenta</b>. Maestros de armas clave: Woo Ping (Ventormenta: espadas 1M/2M, mazas, bastones, arcos, ballestas) y Buliwyf (Forjaz: hachas, armas de fuego).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "Sin AoE todavía: Bola/Descarga + varitas de Encantamiento al 5 y 13",
+            "Sube rápido hasta aprender Deflagración Arcana (14) y Fogonazo (16)."
+          ],
+          [
+            "<b>10–25 (Fase 1)</b>",
+            "Arcano Temprano: Varitas 2/2, Recuperación 3/3, Concentración 5/5, Impacto 3/3, Sutileza 2/2, Meditación 1/3",
+            "Ganas armadura por Intelecto, Conjuro libre y crítico en Deflagración Arcana."
+          ],
+          [
+            "<b>26 (Reset obligatorio)</b>",
+            "Resetea en el instructor a Escarcha (17 pts hasta Bloqueo de hielo + Trizar 1/3)",
+            "PROHIBIDO poner puntos en Mordiescarcha (separa el grupo)."
+          ],
+          [
+            "<b>27–40</b>",
+            "Trizar 3/3, Alcance ártico 2/2, Mordedura helada, Fragmentos 5/5, Cono mejorado 3/3, Barrera de hielo (40)",
+            "Al 40 limpias grupos enteros sin cortes de lanzamiento."
+          ],
+          [
+            "<b>41–60</b>",
+            "Arcano 19 pts (sin Ventisca 0/3) + Dedos de Escarcha 2/2 al 60",
+            "Cierre exacto 19/0/32 con máxima eficiencia de maná y armadura."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Humano) y sinergia con Farm AoE Sin Ventisca",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Humano (Alianza):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Humano (Alianza)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Farm AoE Sin Ventisca"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Despiadado</b>",
+            "+1 % de probabilidad de golpe crítico con todos los ataques y hechizos (incluye sanaciones y DoTs que hacen crítico).",
+            "+1 % crítico universal en ataques y hechizos. Escala directo durante todo el 1–60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/el_espiritu_humano.jpg\" alt=\"\" loading=\"lazy\"> <b>El espíritu humano</b>",
+            "+10 % de Espíritu total, acelerando regeneración de vida fuera de combate y maná en clases lanzadoras.",
+            "+10 % Espíritu total, clave para regeneración de vida fuera de combate y maná en lanzadores."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_unyieldingfaith.jpg\" alt=\"\" loading=\"lazy\"> <b>Voluntad de supervivencia</b>",
+            "Elimina al instante efectos de aturdimiento sin depender de un abalorio defensivo.",
+            "Quita aturdimientos al instante sin gastar abalorio, salvándote en cuevas, JcJ y jefes con stun."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Percepción</b>",
+            "Aumenta muchísimo la detección de sigilo durante 20 s, útil contra emboscadas en mundo abierto y JcJ.",
+            "Detecta enemigos en sigilo antes de que te abran en mundo abierto y JcJ."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Alianza que pueden jugar Mago:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Alianza</b> que pueden jugar <b>Mago</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Humano (tu raza)</b>",
+            "Voluntad de supervivencia",
+            "Despiadado, El espíritu humano, Voluntad de supervivencia",
+            "Bosque de Elwynn"
+          ],
+          [
+            "<b>Gnomo</b>",
+            "¡Eureka!",
+            "¡Eureka!, Mente expansiva, Artista del escape",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Cielonato Orden Eminente</b>",
+            "Leer línea Ley",
+            "Bendición del viento, Leer línea Ley, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Mago Farm AoE Sin Ventisca",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recuperación Arcana convierte tu Intelecto en armadura física (75 %), haciendo que aguantes golpes sin morir.",
+        "rich": "• <b>Recuperación Arcana</b> convierte tu Intelecto en armadura física (75 %), haciendo que aguantes golpes sin morir.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Barrera de hielo sube +15 % daño de Escarcha (+5 % extra mientras absorbe) y evita pérdida de casteo.",
+        "rich": "• <b>Barrera de hielo</b> sube +15 % daño de Escarcha (+5 % extra mientras absorbe) y evita pérdida de casteo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Ventisca descartada en mundo abierto porque rompe Nova de Escarcha.",
+        "rich": "• <b>Ventisca descartada</b> en mundo abierto porque rompe Nova de Escarcha.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Agrupación experta (strafing)",
+        "rich": "<b>Agrupación experta (strafing)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Corre en círculo lateral con A/D, jamás camines hacia atrás con S para evitar aturdimientos. Agrupa 4–5 enemigos (básico) o 7–8 (con Barrera de hielo).",
+        "rich": "Corre en círculo lateral con A/D, jamás camines hacia atrás con S para evitar aturdimientos. Agrupa 4–5 enemigos (básico) o 7–8 (con Barrera de hielo).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Desgaste (100 % → 45 % HP)",
+        "rich": "<b>Desgaste (100 % → 45 % HP)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Gira alrededor del grupo spameando Deflagración Arcana manteniendo distancia justa.",
+        "rich": "Gira alrededor del grupo spameando <b>Deflagración Arcana</b> manteniendo distancia justa.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Combo Explosivo (Trizar)",
+        "rich": "<b>Combo Explosivo (Trizar)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Nova de Escarcha → aléjate a distancia media → lanza Fogonazo y encadena Cono de frío al terminar el casteo para que ambos entren con +50 % crítico de Trizar. Emergencia: Bloqueo de hielo doble toque + Mordedura helada.",
+        "rich": "<b>Nova de Escarcha</b> → aléjate a distancia media → lanza <b>Fogonazo</b> y encadena <b>Cono de frío</b> al terminar el casteo para que ambos entren con +50 % crítico de Trizar. Emergencia: <b>Bloqueo de hielo</b> doble toque + <b>Mordedura helada</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Mago) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Mago)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–12</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_magicdamage.png\" alt=\"\" loading=\"lazy\"> <b>Precisión</b> (3/3)",
+            "Mejora un 6% tu probabilidad de golpear con todos los hechizos."
+          ],
+          [
+            "<b>13–14</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostward.png\" alt=\"\" loading=\"lazy\"> <b>Custodia de Escarcha</b> (2/2)",
+            "Aumenta un 30% la armadura y las resistencias otorgadas por tus hechizos Armadura de Escarcha y Armadura de hielo. Además, otorga a tu Resguardo contra la Escarcha un 20% de probabilidad de eludir el hechizo de daño resguardado y aumenta un 20% la cantidad absorbida por tu Barrera de hielo y tu Resguardo contra la Escarcha."
+          ],
+          [
+            "<b>15–16</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_freezingbreath.png\" alt=\"\" loading=\"lazy\"> <b>Nova de Escarcha mejorada</b> (2/2)",
+            "Reduce el tiempo de regeneración de tu hechizo Nova de Escarcha en 4 s."
+          ],
+          [
+            "<b>17–19</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_wisp.png\" alt=\"\" loading=\"lazy\"> <b>Escarcha permanente</b> (3/3)",
+            "Aumenta un 33% la duración de los efectos de escalofrío y reduce un 10% más la velocidad del objetivo."
+          ],
+          [
+            "<b>20</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostblast.png\" alt=\"\" loading=\"lazy\"> <b>Lanza de hielo</b> (1/1)",
+            "Inflige 28 al 32 p. de daño de Escarcha a un objetivo enemigo. Inflige un 300% más de daño contra objetivos congelados."
+          ],
+          [
+            "<b>21–24</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\"> <b>Fragmentos de hielo</b> (4/5)",
+            "Aumenta en un 100% el daño extra de golpe crítico con tus hechizos de Escarcha."
+          ],
+          [
+            "<b>25</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frost.png\" alt=\"\" loading=\"lazy\"> <b>Bloqueo de hielo</b> (1/1)",
+            "Te envuelve un bloque de hielo que te protege de todos los ataques físicos y hechizos durante 10 s, pero durante ese tiempo no puedes atacar, moverte ni usar hechizos."
+          ],
+          [
+            "<b>26</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostshock.png\" alt=\"\" loading=\"lazy\"> <b>Trizar</b> (1/3)",
+            "Aumenta un 50% la probabilidad de golpe crítico de todos tus hechizos contra objetivos congelados."
+          ],
+          [
+            "<b>27–28</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostshock.png\" alt=\"\" loading=\"lazy\"> <b>Trizar</b> (2/3)",
+            "Aumenta un 50% la probabilidad de golpe crítico de todos tus hechizos contra objetivos congelados."
+          ],
+          [
+            "<b>29</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_darkritual.png\" alt=\"\" loading=\"lazy\"> <b>Alcance ártico</b> (1/2)",
+            "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%."
+          ],
+          [
+            "<b>30</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_wizardmark.png\" alt=\"\" loading=\"lazy\"> <b>Mordedura helada</b> (1/1)",
+            "Termina el tiempo de reutilización restante de todos tus otros hechizos de Escarcha."
+          ],
+          [
+            "<b>31</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_wintersgrasp.png\" alt=\"\" loading=\"lazy\"> <b>Dedos de Escarcha</b> (1/2)",
+            "Da a tus efectos de enfriamiento un 15% de probabilidad de otorgarte el efecto de Dedos de Escarcha, que hace que tu(s) siguiente(s) 2 hechizos trate(n) al objetivo como si estuviese congelado. Dura 15 s."
+          ],
+          [
+            "<b>32</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_darkritual.png\" alt=\"\" loading=\"lazy\"> <b>Alcance ártico</b> (1/2)",
+            "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%."
+          ],
+          [
+            "<b>33</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_iceshard.png\" alt=\"\" loading=\"lazy\"> <b>Fragmentos de hielo</b> (1/5)",
+            "Aumenta en un 100% el daño extra de golpe crítico con tus hechizos de Escarcha."
+          ],
+          [
+            "<b>34–36</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_glacier.png\" alt=\"\" loading=\"lazy\"> <b>Cono de frío mejorado</b> (3/3)",
+            "Aumenta en un 35% el daño causado con tu hechizo Cono de frío."
+          ],
+          [
+            "<b>37–39</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_stun.png\" alt=\"\" loading=\"lazy\"> <b>Canalización de Escarcha</b> (3/3)",
+            "Reduce el coste de maná de Hechizo de Escarcha en un 15% y reduce la amenaza causada por tu Hechizo de Escarcha en un 30%."
+          ],
+          [
+            "<b>40</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_lament.png\" alt=\"\" loading=\"lazy\"> <b>Barrera de hielo</b> (1/1)",
+            "Te protege con un escudo que absorbe [448 + (Poder con hechizos de escarcha * 0.1) * (1)] p. de daño y aumenta un 15% tu daño de Escarcha durante 1 min. Mientras tengas la protección, tu daño de Escarcha aumenta un 5% más y no pierdes tiempo de lanzamiento por recibir daño."
+          ],
+          [
+            "<b>41–42</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_wand_01.png\" alt=\"\" loading=\"lazy\"> <b>Especialización en varitas</b> (2/2)",
+            "Aumenta el daño con varitas en 25%."
+          ],
+          [
+            "<b>43–45</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_arcaneresilience.png\" alt=\"\" loading=\"lazy\"> <b>Recuperación Arcana</b> (3/3)",
+            "Aumenta tu armadura un valor equivalente al 75% de tu intelecto."
+          ],
+          [
+            "<b>46–50</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Concentración Arcana</b> (5/5)",
+            "Te otorga un 10% de probabilidades de entrar en el estado Lanzamiento libre después de que cualquier hechizo de daño golpee al objetivo. Lanzamiento libre reduce un 100% el coste de maná de tu siguiente hechizo de daño."
+          ],
+          [
+            "<b>51–53</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispsplode.png\" alt=\"\" loading=\"lazy\"> <b>Impacto Arcano</b> (3/3)",
+            "Aumenta un 6% la probabilidad de golpe crítico de tus hechizos Arcanos."
+          ],
+          [
+            "<b>54–55</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\"> <b>Sutileza Arcana</b> (2/2)",
+            "Reduce la resistencia de tu objetivo a todos tus hechizos en 15 p. y reduce la amenaza causada por tus hechizos Arcanos en un 30%."
+          ],
+          [
+            "<b>56–58</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Meditación Arcana</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ],
+          [
+            "<b>59</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_detectlesserinvisibility.png\" alt=\"\" loading=\"lazy\"> <b>Protección Arcana</b> (1/2)",
+            "Reduce un 33% la pérdida de maná por punto de daño recibido cuando tu hechizo Escudo de maná está activo y aumenta un 50% las resistencias otorgadas por tu hechizo Armadura de mago."
+          ],
+          [
+            "<b>60</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_wintersgrasp.png\" alt=\"\" loading=\"lazy\"> <b>Dedos de Escarcha</b> (1/2)",
+            "Da a tus efectos de enfriamiento un 15% de probabilidad de otorgarte el efecto de Dedos de Escarcha, que hace que tu(s) siguiente(s) 2 hechizos trate(n) al objetivo como si estuviese congelado. Dura 15 s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• SIEMPRE Aguante + Intelecto («del Águila») + parches de armadura gruesa. En AoE pierdes mucha vida y maná si buscas solo Poder con hechizos.",
+        "rich": "• SIEMPRE Aguante + Intelecto («del Águila») + parches de armadura gruesa. En AoE pierdes mucha vida y maná si buscas solo Poder con hechizos.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• El daño extra plano sale de Aceite de zahorí menor, Elixir de Escarcha/Arcano (1 h) y Familiar gato (+12 Intelecto).",
+        "rich": "• El daño extra plano sale de Aceite de zahorí menor, Elixir de Escarcha/Arcano (1 h) y Familiar gato (+12 Intelecto).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Nova de Escarcha, Deflagración Arcana, Fogonazo, Cono de frío, Armadura de hielo, Barrera de hielo, Intelecto Arcano, Agua y Traslación."
+          ],
+          [
+            "<b>Prohibido comprar</b>",
+            "Ventisca, Bola de Fuego y Misiles Arcanos si haces AoE puro (guarda ese oro para tu reset del 26 y montura del 40)."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Caballo en el Bosque de Elwynn (Nv. 40, o montura de clase gratis en Paladín/Brujo)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Humano: Desuello + Herboristería (doble recogida desde el 17 dic) o Sastrería/Herrería según tu armadura.",
+        "rich": "• <b>Profesiones recomendadas para Humano:</b> Desuello + Herboristería (doble recogida desde el 17 dic) o Sastrería/Herrería según tu armadura.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de defensa (+250 armadura 1 h), Familiar gato (Nv. 25, +12 Intelecto 1 h), pociones de maná + Ágata de maná y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de defensa (+250 armadura 1 h), Familiar gato (Nv. 25, +12 Intelecto 1 h), pociones de maná + Ágata de maná y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Humano (Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Bosque de Elwynn hacia Ventormenta, optimizada para aprovechar tus raciales y mazmorras de la Alianza:",
+        "rich": "Ruta propia saliendo de <b>Bosque de Elwynn</b> hacia <b>Ventormenta</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Alianza</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Bosque de Elwynn</b>",
+            "Abadía de Villanorte → Villadorada → Torre de Azora. Pasa por Ventormenta para bolsa inicial y armas."
+          ],
+          [
+            "<b>12–18</b>",
+            "<b>Páramos de Poniente / Loch Modan</b>",
+            "Misiones de Defias hasta la entrada de Minas de la Muerte (17–21) para equipo azul temprano."
+          ],
+          [
+            "<b>18–26</b>",
+            "<b>Montañas Crestagrana → Bosque del Ocaso</b>",
+            "Villa del Lago, Gnolls y huargen en Villa Oscura. Las Mazmorras de Ventormenta rinden excelente al 22–26."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Los Humedales → Tierras Altas de Arathi / Laderas de Trabalomas</b>",
+            "Alterna entre Arathi, Cráter de Bahía y las alas del Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Campamento de Hemet Nesingwary (33–38) para armas top y Costa Temor para experiencia continua."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ que pagan oro directo para tu equitación."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y las nuevas instancias de Forever."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "rich": "<b>Macro 1 — Voluntad de supervivencia (anti-aturdimiento) + ataque</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Voluntad de supervivencia",
+        "rich": "#showtooltip Voluntad de supervivencia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Voluntad de supervivencia",
+        "rich": "/cast Voluntad de supervivencia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Bloqueo de hielo (doble toque entrar y salir)",
+        "rich": "<b>Macro 2 — Bloqueo de hielo (doble toque entrar y salir)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Bloqueo de hielo",
+        "rich": "#showtooltip Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cancelaura Bloqueo de hielo",
+        "rich": "/cancelaura Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Bloqueo de hielo",
+        "rich": "/cast Bloqueo de hielo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Varita sin cancelarse (Nv. 5–13)",
+        "rich": "<b>Macro 3 — Varita sin cancelarse (Nv. 5–13)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Nova de Escarcha rápida",
+        "rich": "<b>Macro 4 — Nova de Escarcha rápida</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Nova de Escarcha",
+        "rich": "#showtooltip Nova de Escarcha",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Nova de Escarcha",
+        "rich": "/cast Nova de Escarcha",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Polimorfia al cursor (para pulls difíciles)",
+        "rich": "<b>Macro 5 — Polimorfia al cursor (para pulls difíciles)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Polimorfia",
+        "rich": "#showtooltip Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "rich": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Percepción (cazar sigilo)",
+        "rich": "<b>Macro 6 — Percepción (cazar sigilo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Percepción",
+        "rich": "#showtooltip Percepción",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Percepción",
+        "rich": "/cast Percepción",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Questie, ThreatClassic2, OmniCC (para enfriamiento de Nova y Cono) y Quartz..",
+        "rich": "• <b>Addons recomendados:</b> Questie, ThreatClassic2, OmniCC (para enfriamiento de Nova y Cono) y Quartz..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Deflagración Arcana</b>",
+            "Arcane Explosion"
+          ],
+          [
+            "<b>Fogonazo</b>",
+            "Flamestrike"
+          ],
+          [
+            "<b>Cono de frío</b>",
+            "Cone of Cold"
+          ],
+          [
+            "<b>Nova de Escarcha</b>",
+            "Frost Nova"
+          ],
+          [
+            "<b>Bloqueo de hielo</b>",
+            "Ice Block"
+          ],
+          [
+            "<b>Barrera de hielo</b>",
+            "Ice Barrier"
+          ],
+          [
+            "<b>Despiadado</b>",
+            "Racial de Humano (traducida en el selector EN)"
+          ],
+          [
+            "<b>El espíritu humano</b>",
+            "Racial de Humano (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay AoE y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay AoE y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

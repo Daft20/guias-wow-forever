@@ -1,0 +1,882 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Formavientos Druida Feral (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Formavientos Druida Feral (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Cielonato Formavientos Druida Feral (Oso / Gato) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). El rey de la versatilidad en solitario y tanque/DPS de mazmorras con Forma de oso, Forma felina, Carga feral y Mordisco primigenio.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Cielonato Formavientos Druida Feral (Oso / Gato) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). El rey de la versatilidad en solitario y tanque/DPS de mazmorras con Forma de oso, Forma felina, Carga feral y Mordisco primigenio.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Cielonato Formavientos Druida"
+        ],
+        "rows": [
+          [
+            "<b>Reacción natural y Oso (7 dic):</b> Reacción natural sube a 2–10 % esquiva, Pellejo grueso sube a 1/2/3 armadura por nivel y Lacerar escala al 20 % de arma por carga. Baja un poco la amenaza en Magullar (1.2), Lacerar (1.5/2.3) y Mordisco primigenio (2.1).",
+            "<span class=\"badge-src b\">Blizzard 7 dic</span>",
+            "Aguantas más en mazmorras pero vigila tu amenaza cuando un DPS abre fuerte."
+          ],
+          [
+            "<b>Carga feral y Feralheart (23 nov – 1 dic):</b> Clamor desmoralizador marca objetivos, Carga feral (gato) no rompe Acechar si falla la ruta y el bono 4p Feralheart devuelve 4 energía/s durante 5 s.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Mejor apertura desde sigilo y control constante en peleas largas."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Druida en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Feral (Oso / Gato) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "rich": "Así rinde Feral (Oso / Gato) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Feral (Oso / Gato)</b>",
+            "S+",
+            "S",
+            "S",
+            "La mejor opción para subir 1–60 sin parar a beber y tanquear o hacer DPS en cualquier mazmorra."
+          ],
+          [
+            "<b>Restauración (Sanador)</b>",
+            "B",
+            "S+",
+            "S+",
+            "El sanador más buscado en diciembre por Crecimiento salvaje, Floración y Arreglo rápido."
+          ],
+          [
+            "<b>Equilibrio (DPS)</b>",
+            "A",
+            "A",
+            "A",
+            "Divertido tras el rework de Eclipse y Forma de lechúcico lunar, pero pide más agua del 10 al 39."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Cielonato Formavientos · Isla de Zephras)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Isla de Zephras y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos, dagas).",
+        "rich": "Tu punto de partida es <b>Isla de Zephras</b> y tu capital principal es <b>Cima del Trueno</b>. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos, dagas).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Cólera, Fuegolunar (4), Rejuvenecimiento (4), Espinas (6), Enredaderas (8)",
+            "Sube rápido lanzando dos Cóleras y rematando a cuerpo a cuerpo."
+          ],
+          [
+            "<b>10–19</b>",
+            "Misión de Forma de oso (10), Flagelo (16), Fuego feérico (18)",
+            "Cambia a oso en cuanto la aprendas y limpia pulls de 2 enemigos sin parar."
+          ],
+          [
+            "<b>20–29</b>",
+            "Forma felina (20), Acechar, Zarpa, Destripar, Triturar y Carga feral (29)",
+            "Tu velocidad de subida se dispara con +30 % de movimiento de Presteza feral."
+          ],
+          [
+            "<b>30–39</b>",
+            "Líder de la manada (30), Lacerar (31), Forma de viaje (30), Desgarrar y rasgar (35–39)",
+            "Aportas +3 % crítico a todo tu grupo y multiplicas tu daño contra sangrados."
+          ],
+          [
+            "<b>40–49</b>",
+            "Mordisco primigenio (40), Forma de oso nefasto (40), Pellejo grueso (45)",
+            "Tanqueas cualquier mazmorra de nivel medio sin despeinarte."
+          ],
+          [
+            "<b>50–60</b>",
+            "Poder cambiante (51), Ataques trituradores (54), Reacción natural (59)",
+            "Al 51 recargas 40 de energía instantánea y entras a Pre-BiS listo para bandas."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Cielonato Formavientos) y sinergia con Feral (Oso / Gato)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Cielonato Formavientos (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Cielonato Formavientos (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Feral (Oso / Gato)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> <b>Bendición del viento</b>",
+            "+2 % de celeridad permanente en ataques cuerpo a cuerpo, a distancia y lanzamiento de hechizos.",
+            "+2 % celeridad permanente en ataques y hechizos para lanzar más rápido en cualquier contenido."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/vision.jpg\" alt=\"\" loading=\"lazy\"> <b>Visión cielonata</b>",
+            "Activa (30 s, 2 min CD): +15 % de velocidad a pie y en montura (se duplica cuando estás Cargado).",
+            "+15 % velocidad a pie y montura durante 30 s (doble si estás Cargado), recortando viajes por toda Azeroth."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/caminar.jpg\" alt=\"\" loading=\"lazy\"> <b>Caminar sobre el aire</b>",
+            "Activa (10 s, 90 s CD): planeo controlado sin daño de caída para bajar montañas y escapar de peligro.",
+            "Planeo controlado de 10 s (90 s CD) sin daño de caída para bajar montañas y acortar misiones."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/perspicacia.jpg\" alt=\"\" loading=\"lazy\"> <b>Perspicacia elemental</b>",
+            "+5 % de daño infligido contra Elementales en rutas de farmeo y jefes elementales.",
+            "+5 % daño contra Elementales en rutas de farmeo (Arathi, Tierras Inhóspitas) y jefes elementales."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Druida:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Druida</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Tauren</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Cielonato Formavientos (tu raza)</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Druida Feral (Oso / Gato)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Forma felina y de oso escalan muy bien con el DPS del arma y Poder cambiante (51) convierte maná en 40 de energía al instante.",
+        "rich": "• Forma felina y de oso escalan muy bien con el DPS del arma y <b>Poder cambiante</b> (51) convierte maná en 40 de energía al instante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Carga feral sirve tanto en Oso (inmoviliza y corta) como en Felino (salto a la espalda del enemigo).",
+        "rich": "• <b>Carga feral</b> sirve tanto en Oso (inmoviliza y corta) como en Felino (salto a la espalda del enemigo).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Furor devuelve la energía que guardaste al salir de Forma felina más 10 energía por segundo fuera de oso.",
+        "rich": "• <b>Furor</b> devuelve la energía que guardaste al salir de Forma felina más 10 energía por segundo fuera de oso.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mordisco primigenio (40) es tu gran golpe de amenaza en oso, complementado con las 5 cargas de Lacerar.",
+        "rich": "• <b>Mordisco primigenio</b> (40) es tu gran golpe de amenaza en oso, complementado con las 5 cargas de <b>Lacerar</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 10–19 (Forma de oso)",
+        "rich": "<b>Nv. 10–19 (Forma de oso)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Abre con Cólera + Fuegolunar → Forma de oso → Enfurecer + Clamor desmoralizador → Machaque. Con 2–3 enemigos añade Flagelo.",
+        "rich": "Abre con Cólera + Fuegolunar → Forma de oso → Enfurecer + Clamor desmoralizador → Machaque. Con 2–3 enemigos añade Flagelo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 20–60 (Forma felina · un objetivo)",
+        "rich": "<b>Nv. 20–60 (Forma felina · un objetivo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Acechar por la espalda → Arañazo → Fuego feérico → Zarpa o Triturar (si tienes espalda) → Destripar si vive 12 s+ o Mordedura feroz para rematar.",
+        "rich": "Acechar por la espalda → Arañazo → Fuego feérico → Zarpa o Triturar (si tienes espalda) → Destripar si vive 12 s+ o Mordedura feroz para rematar.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Grupos y tanquear (Oso)",
+        "rich": "<b>Grupos y tanquear (Oso)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Ponte Espinas + Rejuvenecimiento antes de entrar → marca 3 enemigos con Fuegolunar → Forma de oso → Flagelo en cada turno → Lacerar y Mordisco primigenio en el foco.",
+        "rich": "Ponte Espinas + Rejuvenecimiento antes de entrar → marca 3 enemigos con Fuegolunar → Forma de oso → Flagelo en cada turno → Lacerar y Mordisco primigenio en el foco.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Druida) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Druida)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_pet_hyena.png\" alt=\"\" loading=\"lazy\"> <b>Ferocidad</b> (5/5)",
+            "Reduce el consumo de tus facultades Magullar, Mordisco primigenio, Flagelo, Zarpa y Arañazo en 5 p. de ira o energía."
+          ],
+          [
+            "<b>15–16</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_spiritwolf.png\" alt=\"\" loading=\"lazy\"> <b>Presteza feral</b> (2/2)",
+            "Aumenta un 30% tu velocidad de movimiento y un 4% tu probabilidad de esquivar mientras estás en forma felina."
+          ],
+          [
+            "<b>17–19</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_ambush.png\" alt=\"\" loading=\"lazy\"> <b>Instinto feral</b> (3/3)",
+            "Aumenta un 30% el daño infligido por tu facultad Flagelo y reduce la probabilidad que tienen los enemigos de detectarte mientras acechas como si tuvieras 3 niveles más."
+          ],
+          [
+            "<b>20–24</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofstamina.png\" alt=\"\" loading=\"lazy\"> <b>Furor</b> (5/5)",
+            "Te da un 100% de probabilidad de obtener 10 p. de ira cuando adoptas la forma de oso o la forma de oso nefasto. Cuando adoptas la forma felina, recuperas un 100% de la energía que tenías la última vez que adoptaste la forma felina, y 10 p. más de energía por cada segundo que hayas pasado fuera de la forma de oso o la forma de oso nefasto, hasta un máximo de 100 p. de energía."
+          ],
+          [
+            "<b>25–26</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Garras afiladas</b> (2/2)",
+            "Aumenta un 6 % tu probabilidad de golpe crítico mientras estás en forma de oso, forma de oso temible o forma felina."
+          ],
+          [
+            "<b>27–28</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_ravage.png\" alt=\"\" loading=\"lazy\"> <b>Furia salvaje</b> (2/2)",
+            "Aumenta un 10% el daño infligido por tus facultades Zarpa, Arañazo, Triturar, Magullar y Flagelo."
+          ],
+          [
+            "<b>29</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_pet_bear.png\" alt=\"\" loading=\"lazy\"> <b>Carga feral</b> (1/1)",
+            "Requiere forma de oso, forma de oso temibleCargas contra un objetivo, lo que lo inmoviliza e interrumpe el lanzamiento de hechizos durante 4 s.Carga feral (felino)Alcance de 8 - 25 mInstantáneoReutilización: 30 sRequires DruidRequires level 1Necesita Forma felinaSaltas y te colocas tras el enemigo."
+          ],
+          [
+            "<b>30</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_unyeildingstamina.png\" alt=\"\" loading=\"lazy\"> <b>Líder de la manada</b> (1/1)",
+            "Cuando estás en forma felina, de oso o de oso temible, Líder de la manada aumenta un 3% la probabilidad de golpe crítico de todos los miembros del grupo o la banda en un radio de 45 m."
+          ],
+          [
+            "<b>31</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_lacerate.png\" alt=\"\" loading=\"lazy\"> <b>Lacerar</b> (1/1)",
+            "Lacera al objetivo enemigo y le inflige 20 p. de daño de sangrado durante 15 s más un 10% de daño de arma por cada aplicación de Lacerar sobre el objetivo. Genera una gran cantidad de amenaza. El efecto se acumula hasta 5 veces en un mismo objetivo."
+          ],
+          [
+            "<b>32–34</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_pet_cat.png\" alt=\"\" loading=\"lazy\"> <b>Golpes depredadores</b> (3/3)",
+            "Aumenta en un 150 % de tu nivel tu poder de ataque cuerpo a cuerpo al estar en forma felina, de oso o de oso temible."
+          ],
+          [
+            "<b>35–39</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_primalagression.png\" alt=\"\" loading=\"lazy\"> <b>Desgarrar y rasgar</b> (5/5)",
+            "Aumenta el daño infligido por tus facultades cuerpo a cuerpo un 15% contra los objetivos que sangran."
+          ],
+          [
+            "<b>40</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_racial_cannibalize.png\" alt=\"\" loading=\"lazy\"> <b>Mordisco primigenio</b> (1/1)",
+            "Muerde al objetivo, lo que le inflige un 100% de daño normal más 42 p. y genera una gran cantidad de amenaza."
+          ],
+          [
+            "<b>41–42</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_predatoryinstincts.png\" alt=\"\" loading=\"lazy\"> <b>Instinto natural</b> (2/2)",
+            "Aumenta un 20% el bonus de daño de golpe crítico de tus facultades cuerpo a cuerpo y aumenta tu sanación con hechizos un 25% de tu intelecto."
+          ],
+          [
+            "<b>43–45</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_pelt_bear_03.png\" alt=\"\" loading=\"lazy\"> <b>Pellejo grueso</b> (3/3)",
+            "Mientras estás en forma de oso, oso temible, felina o de lechúcico lunar, obtienes 180 p. de armadura base adicional por nivel y 2.00 p. de armadura base por cada punto de habilidad de defensa cinco veces superior a tu nivel. Esta cantidad se incrementará aún más en función de los multiplicadores de cada forma."
+          ],
+          [
+            "<b>46–47</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_ghoulfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Frenesí sangriento</b> (2/2)",
+            "Te da un 100% de probabilidad de obtener 5 p. más de ira cada vez que asestas un golpe crítico en forma de oso o de oso temible. Además, los golpes críticos no periódicos de facultades de la forma felina que generan puntos de combo tienen un 100% de probabilidad de otorgar un punto de combo extra."
+          ],
+          [
+            "<b>48–49</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_bash.png\" alt=\"\" loading=\"lazy\"> <b>Impacto brutal</b> (2/2)",
+            "Aumenta 1 s la duración de aturdimiento de tus facultades Azote y Abalanzarse, y reduce 30 s el tiempo de reutilización de Azote."
+          ],
+          [
+            "<b>50</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_druid_savagery.png\" alt=\"\" loading=\"lazy\"> <b>Disciplina depredadora</b> (1/1)",
+            "Tu facultad Mordedura feroz ya no transforma el exceso de energía en daño, pero sigue infligiendo daño adicional en función de dicho exceso."
+          ],
+          [
+            "<b>51</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_druid_displacement.png\" alt=\"\" loading=\"lazy\"> <b>Poder cambiante</b> (1/1)",
+            "Convierte al instante 0 p. de maná en 40 p. de energía. El coste de Poder cambiante se ve reducido por los efectos que reducen el coste de Cambio de forma."
+          ],
+          [
+            "<b>52–54</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_vampiricaura.png\" alt=\"\" loading=\"lazy\"> <b>Ataques trituradores</b> (3/3)",
+            "Reduce 18 p. el coste de energía de tu facultad Triturar y 3 p. el coste de ira de tu facultad Lacerar."
+          ],
+          [
+            "<b>55–59</b>",
+            "Combate feral",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Reacción natural</b> (5/5)",
+            "Aumenta un 5% la probabilidad de esquivar y te da un 100% de probabilidad de obtener 5 p. de ira cada vez que esquivas."
+          ],
+          [
+            "<b>60</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofagility.png\" alt=\"\" loading=\"lazy\"> <b>Corazón de lo Salvaje</b> (1/5)",
+            "Aumenta un 10% tu intelecto. Además, mientras estás en forma de oso o de oso temible, tu aguante aumenta un 20%, y mientras estás en forma felina, tu fuerza aumenta un 10%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad felino: Agilidad → Fuerza → Aguante → Probabilidad de crítico y golpe.",
+        "rich": "• Prioridad felino: Agilidad → Fuerza → Aguante → Probabilidad de crítico y golpe.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Prioridad oso: Aguante (15 HP/pto desde el 1 dic) → Agilidad (esquiva y armadura) → Fuerza → Defensa.",
+        "rich": "• Prioridad oso: Aguante (15 HP/pto desde el 1 dic) → Agilidad (esquiva y armadura) → Fuerza → Defensa.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• El DPS del arma ahora mejora directamente tu daño Feral. Prioriza mazas/bastones con buenas estadísticas en mazmorras.",
+        "rich": "• El DPS del arma ahora mejora directamente tu daño Feral. Prioriza mazas/bastones con buenas estadísticas en mazmorras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Zarpa, Arañazo, Triturar, Destripar, Mordedura feroz, Machaque, Flagelo, Lacerar, Mordisco primigenio, Marca de lo Salvaje y Rejuvenecimiento."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Enredaderas, Fuego feérico (mantén al día al menos cada 2 rangos), Hibernar y Calmar animal."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Cólera, Fuego estelar y Huracán después del nivel 20 si vas puro Feral."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Montura Cielonato de la Isla de Zephras / capitales de la Horda (Nv. 40, recuerda que requiere el Pack Heroico de Forever)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Cielonato Formavientos: Herboristería (x2 desde el 17 dic) + Alquimia o Desuello/Peletería mientras aprovechas Visión cielonata.",
+        "rich": "• <b>Profesiones recomendadas para Cielonato Formavientos:</b> Herboristería (x2 desde el 17 dic) + Alquimia o Desuello/Peletería mientras aprovechas Visión cielonata.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Saco de dormir acogedor (+3 % XP), Hoguera + Equipo de primeros auxilios, Elixir de Agilidad de 1 h y comidas de Agilidad o Aguante..",
+        "rich": "• <b>Consumibles y campamento:</b> Saco de dormir acogedor (+3 % XP), Hoguera + Equipo de primeros auxilios, Elixir de Agilidad de 1 h y comidas de Agilidad o Aguante..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Cielonato Formavientos (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Isla de Zephras hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Isla de Zephras</b> hacia <b>Cima del Trueno</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "<b>Isla de Zephras (Cielonato Horda)</b>",
+            "Completa la cadena inicial de Zephras y practica Caminar sobre el aire antes de embarcar hacia Mulgore."
+          ],
+          [
+            "<b>13–21</b>",
+            "<b>Mulgore → Los Baldíos (norte)</b>",
+            "El barco celeste te deja rumbo a Cima del Trueno / Mulgore. Entra rápido a Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Rutas cómodas en Kalimdor usando Visión cielonata para recortar traslados largos."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Tierras Altas de Arathi</b>",
+            "Aprovecha Perspicacia elemental contra elementales exiliados de Arathi y Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Tierras Inhóspitas</b>",
+            "Elementales de roca en Tierras Inhóspitas caen un +5 % más rápido y dejan material caro."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "rich": "<b>Macro 1 — Visión cielonata (+15 % velocidad a pie y montura 30 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Visión cielonata",
+        "rich": "#showtooltip Visión cielonata",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Visión cielonata",
+        "rich": "/cast Visión cielonata",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Una tecla para viajar según el entorno",
+        "rich": "<b>Macro 2 — Una tecla para viajar según el entorno</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina",
+        "rich": "/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Resucitar en combate o fuera",
+        "rich": "<b>Macro 3 — Resucitar en combate o fuera</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [combat] Renacer; Revivir",
+        "rich": "/cast [combat] Renacer; Revivir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Apertura felina inteligente",
+        "rich": "<b>Macro 4 — Apertura felina inteligente</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Arañazo; Zarpa",
+        "rich": "/cast [stealth] Arañazo; Zarpa",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Fuego feérico + ataque automático",
+        "rich": "<b>Macro 5 — Fuego feérico + ataque automático</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fuego feérico",
+        "rich": "#showtooltip Fuego feérico",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fuego feérico",
+        "rich": "/cast Fuego feérico",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Caminar sobre el aire (planeo 10 s)",
+        "rich": "<b>Macro 6 — Caminar sobre el aire (planeo 10 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Caminar sobre el aire",
+        "rich": "#showtooltip Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Caminar sobre el aire",
+        "rich": "/cast Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Questie, ThreatClassic2 (clave al tanquear tras el ajuste del 7 dic), WeaponSwingTimer y DruidBar (muestra tu maná real en formas)..",
+        "rich": "• <b>Addons recomendados:</b> Questie, ThreatClassic2 (clave al tanquear tras el ajuste del 7 dic), WeaponSwingTimer y DruidBar (muestra tu maná real en formas)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Forma de oso nefasto</b>",
+            "Dire Bear Form"
+          ],
+          [
+            "<b>Forma felina</b>",
+            "Cat Form"
+          ],
+          [
+            "<b>Carga feral</b>",
+            "Feral Charge"
+          ],
+          [
+            "<b>Mordisco primigenio</b>",
+            "Primal Bite"
+          ],
+          [
+            "<b>Poder cambiante</b>",
+            "Shifting Power"
+          ],
+          [
+            "<b>Líder de la manada</b>",
+            "Leader of the Pack"
+          ],
+          [
+            "<b>Lacerar</b>",
+            "Lacerate"
+          ],
+          [
+            "<b>Bendición del viento</b>",
+            "Racial de Cielonato Formavientos (traducida en el selector EN)"
+          ],
+          [
+            "<b>Visión cielonata</b>",
+            "Racial de Cielonato Formavientos (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Druida Forever y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Druida Forever y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

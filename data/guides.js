@@ -10,9 +10,36 @@ export const CLASS_COLORS = {
   "Pícaro": "#FFF468"
 };
 
+export const CLASS_ICONS = {
+  "Mago": "assets/iconos/clases/mago.jpg",
+  "Guerrero": "assets/iconos/clases/guerrero.jpg",
+  "Cazador": "assets/iconos/clases/cazador.jpg",
+  "Paladín": "assets/iconos/clases/paladin.jpg",
+  "Brujo": "assets/iconos/clases/brujo.jpg",
+  "Chamán": "assets/iconos/clases/chaman.jpg",
+  "Druida": "assets/iconos/clases/druida.jpg",
+  "Sacerdote": "assets/iconos/clases/sacerdote.jpg",
+  "Pícaro": "assets/iconos/clases/picaro.jpg"
+};
+
+export const CLASS_LIGHT_COLORS = {
+  "Mago": "#0284c7",
+  "Guerrero": "#854d0e",
+  "Cazador": "#3f6212",
+  "Paladín": "#be185d",
+  "Brujo": "#6d28d9",
+  "Chamán": "#1d4ed8",
+  "Druida": "#c2410c",
+  "Sacerdote": "#475569",
+  "Pícaro": "#b45309"
+};
+
 export const GUIDES = [
   {
     "id": "orco-guerrero-armas",
+    "isBestPick": true,
+    "bestReason": "Furia sangrienta potencia todo tu daño físico en ventanas de Ejecución y jefes.",
+    "bestReasonEn": "Blood Fury surges physical damage during boss bursts and Execute phases.",
     "title": "Orco Guerrero Armas 2H (1–60 y Furia Nv. 60)",
     "clase": "Guerrero",
     "raza": "Orco",
@@ -23,10 +50,37 @@ export const GUIDES = [
     "youtubeId": "blrOiJqU1uo",
     "talentClass": "Guerrero",
     "talentPreset": "guerrero-armas-2h",
-    "summary": "Guía DPS sin escudo tras el 15–18 dic: por qué Furia doble arma falla del 10 al 39, Lanzazo generando +15 ira y rompiendo escudos, Golpe mortal al 150 %, combo 1v2 con Golpes de barrido + Torbellino, árbol Armas 31/20/0 y transición a Furia 17/34/0 al 60."
+    "summary": "Guía DPS sin escudo tras el 15–18 dic: por qué Furia doble arma falla del 10 al 39, Lanzazo generando +15 ira y rompiendo escudos, Golpe mortal al 150 %, combo 1v2 con Golpes de barrido + Torbellino, árbol Armas 31/20/0 y transición a Furia 17/34/0 al 60.",
+    "macros": [
+      {
+        "name": "Embestir + Ataque automático",
+        "code": "#showtooltip Embestir\n/startattack\n/cast Embestir"
+      },
+      {
+        "name": "Ráfaga Orca (Furia sangrienta + Golpes de barrido)",
+        "code": "#showtooltip Golpes de barrido\n/cast Furia sangrienta\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Lanzazo rápido (+15 ira)",
+        "code": "#showtooltip Lanzazo\n/startattack\n/cast Lanzazo"
+      },
+      {
+        "name": "Golpe mortal + Ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Furia sangrienta potencia todo tu daño físico en ventanas de Ejecución y jefes.",
+    "bestPveReasonEn": "Blood Fury surges physical damage during boss bursts and Execute phases.",
+    "bestPvpReason": "Reciedumbre (−20 % duración de aturdimientos) te mantiene pegando sobre Pícaros y Paladines.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) keeps you swinging against Rogues and Paladins."
   },
   {
     "id": "humano-guerrero-armas",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) sube tu daño constante y Voluntad de sobrevivir te limpia aturdimientos.",
+    "bestReasonEn": "Ruthless (+1% crit) boosts sustained DPS while Will to Survive clears stuns.",
     "title": "Humano Guerrero Armas 2H (1–60 y Furia Nv. 60)",
     "clase": "Guerrero",
     "raza": "Humano",
@@ -36,10 +90,35 @@ export const GUIDES = [
     "youtubeId": "blrOiJqU1uo",
     "talentClass": "Guerrero",
     "talentPreset": "guerrero-armas-2h",
-    "summary": "Versión Alianza DPS sin escudo con Despiadado (+1 % crítico universal) y Voluntad de sobrevivir: Lanzazo (+15 ira), Golpe mortal al 150 %, Armas 31/20/0 del 1 al 60, ruta Elwynn → Clarofluvial y transición a Furia 17/34/0."
+    "summary": "Versión Alianza DPS sin escudo con Despiadado (+1 % crítico universal) y Voluntad de sobrevivir: Lanzazo (+15 ira), Golpe mortal al 150 %, Armas 31/20/0 del 1 al 60, ruta Elwynn → Clarofluvial y transición a Furia 17/34/0.",
+    "macros": [
+      {
+        "name": "Embestir + Ataque automático",
+        "code": "#showtooltip Embestir\n/startattack\n/cast Embestir"
+      },
+      {
+        "name": "Golpes de barrido + Ataque automático",
+        "code": "#showtooltip Golpes de barrido\n/startattack\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Lanzazo rápido (+15 ira)",
+        "code": "#showtooltip Lanzazo\n/startattack\n/cast Lanzazo"
+      },
+      {
+        "name": "Golpe mortal + Ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Despiadado (+1 % crítico) sube tu daño constante y Voluntad de sobrevivir te limpia aturdimientos.",
+    "bestPveReasonEn": "Ruthless (+1% crit) boosts sustained DPS while Will to Survive clears stuns."
   },
   {
     "id": "humano-paladin-prot",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) ayuda a sostener amenaza y Voluntad de sobrevivir limpia aturdimientos.",
+    "bestReasonEn": "Ruthless (+1% crit) boosts threat and Will to Survive clears stuns on tanking.",
     "title": "Humano Paladín Protección — Tanque (1–60)",
     "clase": "Paladín",
     "raza": "Humano",
@@ -49,10 +128,35 @@ export const GUIDES = [
     "youtubeId": "Kn6Q2Wl9XEA",
     "talentClass": "Paladín",
     "talentPreset": "paladin-prot",
-    "summary": "Guía separada de Humano Paladín Tanque (12/31/8 Maná Infinito): Voluntad de sobrevivir + Despiadado (+1 % crítico para Exorcismo), Furia justa 80 %, Sentencia como Provocar, Baluarte de templario y ruta Elwynn → Clarofluvial → 34 mazmorras."
+    "summary": "Guía separada de Humano Paladín Tanque (12/31/8 Maná Infinito): Voluntad de sobrevivir + Despiadado (+1 % crítico para Exorcismo), Furia justa 80 %, Sentencia como Provocar, Baluarte de templario y ruta Elwynn → Clarofluvial → 34 mazmorras.",
+    "macros": [
+      {
+        "name": "Golpe Sagrado",
+        "code": "#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado"
+      },
+      {
+        "name": "Sentencia (y Juicio presto aparte)",
+        "code": "#showtooltip Sentencia\n/startattack\n/cast Sentencia"
+      },
+      {
+        "name": "Pánico (Baluarte de templario)",
+        "code": "#showtooltip Baluarte de templario\n/stopcasting\n/cast Baluarte de templario"
+      },
+      {
+        "name": "Bendición de Protección al sanador",
+        "code": "#showtooltip Bendición de Protección\n/cast [@focus,help,nodead][@mouseover,help,nodead] Bendición de Protección"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Despiadado (+1 % crítico) ayuda a sostener amenaza y Voluntad de sobrevivir limpia aturdimientos.",
+    "bestPveReasonEn": "Ruthless (+1% crit) boosts threat and Will to Survive clears stuns on tanking."
   },
   {
     "id": "enano-sacerdote-disciplina",
+    "isBestPick": true,
+    "bestReason": "Resguardo contra el miedo es único e indispensable en bandas y jefes con miedo en área.",
+    "bestReasonEn": "Fear Ward is unique and mandatory in raids and bosses with AoE fears.",
     "title": "Enano Sacerdote Disciplina (1–60 y Bandas)",
     "clase": "Sacerdote",
     "raza": "Enano",
@@ -62,7 +166,35 @@ export const GUIDES = [
     "youtubeId": null,
     "talentClass": "Sacerdote",
     "talentPreset": "sacerdote-disc-subida",
-    "summary": "Sube inmortal 1–60 y cura cualquier banda sin pagar reset: escudos −60 % maná (Amparo de alma), Penitencia +100 %, Infusión de poder 2x1 gratis (15 dic), Varitas 2/2 (+25 %) y árbol 32/14/5 + preset Bandas 32/19/0."
+    "summary": "Sube inmortal 1–60 y cura cualquier banda sin pagar reset: escudos −60 % maná (Amparo de alma), Penitencia +100 %, Infusión de poder 2x1 gratis (15 dic), Varitas 2/2 (+25 %) y árbol 32/14/5 + preset Bandas 32/19/0.",
+    "macros": [
+      {
+        "name": "Escudo con el ratón encima (o a ti)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Varita antitrabas",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado bajo el ratón o daña objetivo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,help,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder + Enfoque interno",
+        "code": "#showtooltip Infusión de poder\n/cast Enfoque interno\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Macro racial — Petraforma defensiva (limpiar sangrados/venenos/en...",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Resguardo contra el miedo es único e indispensable en bandas y jefes con miedo en área.",
+    "bestPveReasonEn": "Fear Ward is unique and mandatory in raids and bosses with AoE fears.",
+    "bestPvpReason": "Forma de piedra quita venenos de Pícaro y sangrados mientras Resguardo contra el miedo anula al rival.",
+    "bestPvpReasonEn": "Stoneform clears Rogue poisons and bleeds while Fear Ward shuts down enemy fears."
   },
   {
     "id": "nomuerto-sacerdote-disciplina",
@@ -75,7 +207,34 @@ export const GUIDES = [
     "youtubeId": null,
     "talentClass": "Sacerdote",
     "talentPreset": "sacerdote-disc-subida",
-    "summary": "Versión Horda de Disciplina Inmortal (32/14/5) con Voluntad de los Renegados, Canibalizar y Peste devoradora al 20: escudos −60 % maná, Penitencia doble, Infusión de poder 2x1 y ruta Tirisfal → Clarofluvial."
+    "summary": "Versión Horda de Disciplina Inmortal (32/14/5) con Voluntad de los Renegados, Canibalizar y Peste devoradora al 20: escudos −60 % maná, Penitencia doble, Infusión de poder 2x1 y ruta Tirisfal → Clarofluvial.",
+    "macros": [
+      {
+        "name": "Escudo con el ratón encima (o a ti)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Varita antitrabas",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado bajo el ratón o daña objetivo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,help,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder + Enfoque interno",
+        "code": "#showtooltip Infusión de poder\n/cast Enfoque interno\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Macro racial — Voluntad de los Renegados (quitar Miedo/Sueño/Hech...",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados te libera del miedo rival y Peste devoradora suma daño y autocuración.",
+    "bestPvpReasonEn": "Will of the Forsaken breaks enemy fears while Devouring Plague adds damage and self-healing.",
+    "isBestPick": false
   },
   {
     "id": "nomuerto-picaro",
@@ -89,10 +248,36 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de No-Muerto (23.9 % censo, #1 del servidor): Tirisfal → Argénteos, Voluntad de los Renegados, Canibalizar, Toque de la tumba sin romper CC y Combate 14/37/0 con Apuñalar + Ráfaga con espada. 100 % separada de Orco."
+    "summary": "Guía 100 % exclusiva de No-Muerto (23.9 % censo, #1 del servidor): Tirisfal → Argénteos, Voluntad de los Renegados, Canibalizar, Toque de la tumba sin romper CC y Combate 14/37/0 con Apuñalar + Ráfaga con espada. 100 % separada de Orco.",
+    "macros": [
+      {
+        "name": "Robar automático + Golpe siniestro",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga con espada + Subidón",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón"
+      },
+      {
+        "name": "Apuñalar con ataque automático",
+        "code": "#showtooltip Apuñalar\n/startattack\n/cast Apuñalar"
+      },
+      {
+        "name": "Supervivencia rápida (Evasión + Voluntad de los Renegados)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados\n/cast Evasión"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados rompe miedo y sueño contra Brujos y Sacerdotes para cerrar la baja.",
+    "bestPvpReasonEn": "Will of the Forsaken breaks Fear and Sleep against Warlocks and Priests to secure kills.",
+    "isBestPick": false
   },
   {
     "id": "orco-picaro",
+    "isBestPick": true,
+    "bestReason": "Furia sangrienta dispara tu Poder de ataque con Subidón de adrenalina y Aluvión de acero.",
+    "bestReasonEn": "Blood Fury spikes Attack Power alongside Adrenaline Rush and Blade Flurry.",
     "title": "Orco Pícaro Combate (1–60)",
     "clase": "Pícaro",
     "raza": "Orco",
@@ -103,21 +288,68 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Orco (top daño jefes Horda): Durotar → Los Baldíos, Furia sangrienta inflando armas y venenos por AP a la vez, Firmeza (−20 % stuns), Trizar maldición y Combate 14/37/0. 100 % separada de No-Muerto."
+    "summary": "Guía 100 % exclusiva de Orco (top daño jefes Horda): Durotar → Los Baldíos, Furia sangrienta inflando armas y venenos por AP a la vez, Firmeza (−20 % stuns), Trizar maldición y Combate 14/37/0. 100 % separada de No-Muerto.",
+    "macros": [
+      {
+        "name": "Estocada o Golpe siniestro",
+        "code": "#showtooltip\n/startattack\n/cast Estocada\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Furia sangrienta + Eviscerar",
+        "code": "#showtooltip Eviscerar\n/cast Furia sangrienta\n/cast Eviscerar"
+      },
+      {
+        "name": "Patada con el ratón encima",
+        "code": "#showtooltip Patada\n/cast [@mouseover,harm,nodead][] Patada"
+      },
+      {
+        "name": "Apertura desde sigilo",
+        "code": "#showtooltip\n/cast [stealth] Golpe bajo; Golpe siniestro"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Furia sangrienta dispara tu Poder de ataque con Subidón de adrenalina y Aluvión de acero.",
+    "bestPveReasonEn": "Blood Fury spikes Attack Power alongside Adrenaline Rush and Blade Flurry."
   },
   {
     "id": "humano-picaro",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) mejora cada remate y Percepción detecta antes a otros sigilosos.",
+    "bestReasonEn": "Ruthless (+1% crit) amplifies every finisher and Perception spots stealth openers early.",
     "title": "Humano Pícaro Combate (1–60)",
     "clase": "Pícaro",
     "raza": "Humano",
     "spec": "Combate (DPS)",
     "faction": "Alianza",
-    "updated": "22 dic 2026",
+    "updated": "23 dic 2026",
     "youtubeId": "izIBlEAZbn4",
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Humano (15.6 % censo Alianza): Elwynn → Páramos → Minas de la Muerte (Hoja Cruel), Despiadado (+1 % crítico universal), Voluntad de sobrevivir, Percepción y Combate 14/37/0. 100 % separada de Elfo de la Noche."
+    "summary": "Guía 100 % exclusiva de Humano (15.6 % censo Alianza): Elwynn → Páramos → Minas de la Muerte (Hoja Cruel), Despiadado (+1 % crítico universal), Voluntad de sobrevivir, Percepción, rotación paso a paso y Combate 14/37/0.",
+    "macros": [
+      {
+        "name": "Robar automático + Golpe siniestro",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga con espada + Subidón",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón"
+      },
+      {
+        "name": "Apuñalar con ataque automático",
+        "code": "#showtooltip Apuñalar\n/startattack\n/cast Apuñalar"
+      },
+      {
+        "name": "Anti-stun + Evasión (Voluntad de sobrevivir)",
+        "code": "#showtooltip Voluntad de sobrevivir\n/cast Voluntad de sobrevivir\n/cast Evasión"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Despiadado (+1 % crítico) mejora cada remate y Percepción detecta antes a otros sigilosos.",
+    "bestPveReasonEn": "Ruthless (+1% crit) amplifies every finisher and Perception spots stealth openers early."
   },
   {
     "id": "elfo-picaro",
@@ -126,15 +358,88 @@ export const GUIDES = [
     "raza": "Elfo de la Noche",
     "spec": "Combate (DPS)",
     "faction": "Alianza",
-    "updated": "22 dic 2026",
+    "updated": "23 dic 2026",
     "youtubeId": "izIBlEAZbn4",
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Elfo de la Noche (11.9 % censo, top ráfaga PvE Alianza): Teldrassil → Costa Oscura, Luz de Elune (+10 % crítico 15 s) + Ráfaga con espada, Fusión de las sombras y Combate 14/37/0. 100 % separada de Humano."
+    "summary": "Guía 100 % exclusiva de Elfo de la Noche (11.9 % censo, top ráfaga PvE Alianza): Teldrassil → Costa Oscura, Luz de Elune (+10 % crítico 15 s) + Ráfaga con espada, Fusión de las sombras, rotación paso a paso y Combate 14/37/0.",
+    "macros": [
+      {
+        "name": "Robar automático + Golpe siniestro",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga Élfica (Luz de Elune + Ráfaga con espada)",
+        "code": "#showtooltip Ráfaga con espada\n/cast Luz de Elune\n/cast Ráfaga con espada"
+      },
+      {
+        "name": "Apuñalar con ataque automático",
+        "code": "#showtooltip Apuñalar\n/startattack\n/cast Apuñalar"
+      },
+      {
+        "name": "Reinicio de emergencia (Fusión de las sombras + Sigilo)",
+        "code": "#showtooltip Fusión de las sombras\n/stopattack\n/cast Fusión de las sombras\n/cast !Sigilo"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-picaro",
+    "title": "Gnomo Pícaro Combate (1–60)",
+    "clase": "Pícaro",
+    "raza": "Gnomo",
+    "spec": "Combate (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "izIBlEAZbn4",
+    "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
+    "talentClass": "Pícaro",
+    "talentPreset": "picaro-combate",
+    "summary": "Guía 100 % exclusiva de Gnomo Pícaro (Alianza, #1 ráfaga Alianza en Mobalytics): Dun Morogh → Forjaz → Minas de la Muerte, ¡Eureka! (−10 % energía y +10 % daño 8 s), Mente expansiva (105 energía), Artista del escape (+3 s inmune), rotación pre/post Nv. 42, 7 macros ES/EN y hotfixes hasta el 18 dic.",
+    "macros": [
+      {
+        "name": "Golpe siniestro + Estocada + Robar en sigilo",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Estocada\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Sigilo sin cancelarse (puedes machacar la tecla)",
+        "code": "#showtooltip Sigilo\n/cast !Sigilo"
+      },
+      {
+        "name": "Apuñalar + Estocada con ataque automático",
+        "code": "#showtooltip Apuñalar\n/startattack\n/cast Estocada\n/cast Apuñalar"
+      },
+      {
+        "name": "Escape inmediato de Gnomo (Artista del escape + Correr)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape\n/cast Correr"
+      },
+      {
+        "name": "Burst total Gnomo (¡Eureka! + Ráfaga + Subidón + Abalorios 13 y 14)",
+        "code": "#showtooltip Ráfaga con espada\n/cast ¡Eureka!\n/cast Ráfaga con espada\n/cast Subidón de adrenalina\n/use 13\n/use 14"
+      },
+      {
+        "name": "#show 16",
+        "code": "/use Veneno instantáneo\n/use 16"
+      },
+      {
+        "name": "#show 17",
+        "code": "/use Veneno instantáneo\n/use 17"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape (3 s inmune a raíces/frenados) y +10 % energía máxima deciden duelos de JcJ.",
+    "bestPvpReasonEn": "Escape Artist (3s root/slow immunity) and +10% max energy swing tight PvP duels.",
+    "isBestPick": false
   },
   {
     "id": "trol-mago-aoe",
+    "isBestPick": true,
+    "bestReason": "Rabiar acelera cada Fogonazo y Cono de frío en pulls grandes y suma daño extra contra bestias.",
+    "bestReasonEn": "Berserking speeds up every Flamestrike and Cone of Cold in big pulls plus bonus Beast damage.",
     "title": "Trol Mago Farm AoE — Sin Ventisca (1–60)",
     "clase": "Mago",
     "raza": "Trol",
@@ -298,9 +603,21 @@ export const GUIDES = [
       {
         "name": "Varita sin cancelarse (Nv. 5–13)",
         "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida (cortar casteo)",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
       }
     ],
-    "spec": "Farm AoE Sin Ventisca"
+    "spec": "Farm AoE Sin Ventisca",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar acelera cada Fogonazo y Cono de frío en pulls grandes y suma daño extra contra bestias.",
+    "bestPveReasonEn": "Berserking speeds up every Flamestrike and Cone of Cold in big pulls plus bonus Beast damage."
   },
   {
     "id": "orco-guerrero-proteccion",
@@ -456,10 +773,18 @@ export const GUIDES = [
         "code": "#showtooltip Revancha\n/cast Furia sangrienta\n/cast Revancha"
       }
     ],
-    "spec": "Protección (Tanque)"
+    "spec": "Protección (Tanque)",
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) evita que te frenen cargando banderas o defendiendo nodos.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) keeps you moving when carrying flags or holding nodes.",
+    "isBestPick": false
   },
   {
     "id": "orco-cazador-bm",
+    "isBestPick": true,
+    "bestReason": "Comandar (+5 % daño de mascota) y Furia sangrienta convierten al Orco en el rey del BM.",
+    "bestReasonEn": "Command (+5% pet damage) and Blood Fury make Orc the clear king of BM Hunters.",
     "title": "Orco Cazador Dominio de Bestias (1–60)",
     "clase": "Cazador",
     "raza": "Orco",
@@ -585,10 +910,20 @@ export const GUIDES = [
         "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
       }
     ],
-    "spec": "Dominio de Bestias"
+    "spec": "Dominio de Bestias",
+    "talentClass": "Cazador",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Comandar (+5 % daño de mascota) y Furia sangrienta convierten al Orco en el rey del BM.",
+    "bestPveReasonEn": "Command (+5% pet damage) and Blood Fury make Orc the clear king of BM Hunters.",
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) impide que te frenen mientras Cólera de las bestias presiona.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) keeps you moving while Bestial Wrath shreds targets."
   },
   {
     "id": "nomuerto-paladin-ret",
+    "isBestPick": true,
+    "bestReason": "Única raza Paladín en Horda: Voluntad de los Renegados evita perder tiempo en miedos.",
+    "bestReasonEn": "Only Horde Paladin race: Will of the Forsaken prevents uptime loss to fears.",
     "title": "No-Muerto Paladín Retribución (1–60)",
     "clase": "Paladín",
     "raza": "No-Muerto",
@@ -720,10 +1055,20 @@ export const GUIDES = [
         "code": "#showtooltip Bendición de Protección\n/cast [@player] Bendición de Protección"
       }
     ],
-    "spec": "Retribución (DPS)"
+    "spec": "Retribución (DPS)",
+    "talentClass": "Paladín",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Paladín en Horda: Voluntad de los Renegados evita perder tiempo en miedos.",
+    "bestPveReasonEn": "Only Horde Paladin race: Will of the Forsaken prevents uptime loss to fears.",
+    "bestPvpReason": "Voluntad de los Renegados te mantiene encima de Brujos y Sacerdotes sin gastar Pompa.",
+    "bestPvpReasonEn": "Will of the Forsaken keeps pressure on Warlocks and Priests without burning Bubble."
   },
   {
     "id": "enano-chaman-mejora",
+    "isBestPick": true,
+    "bestReason": "Única raza Chamán en Alianza: Forma de piedra limpia sangrados y venenos en cada combate.",
+    "bestReasonEn": "Only Alliance Shaman race: Stoneform clears bleeds and poisons in every fight.",
     "title": "Enano Chamán Mejora (1–60)",
     "clase": "Chamán",
     "raza": "Enano",
@@ -833,10 +1178,20 @@ export const GUIDES = [
         "code": "#showtooltip Golpe de tormenta\n/startattack\n/cast Golpe de tormenta"
       }
     ],
-    "spec": "Mejora (DPS)"
+    "spec": "Mejora (DPS)",
+    "talentClass": "Chamán",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Chamán en Alianza: Forma de piedra limpia sangrados y venenos en cada combate.",
+    "bestPveReasonEn": "Only Alliance Shaman race: Stoneform clears bleeds and poisons in every fight.",
+    "bestPvpReason": "Forma de piedra (−10 % daño físico 8 s) neutraliza aperturas de Pícaros y Guerreros.",
+    "bestPvpReasonEn": "Stoneform (-10% physical damage for 8s) blunts Rogue and Warrior openers."
   },
   {
     "id": "orco-brujo-afliccion",
+    "isBestPick": true,
+    "bestReason": "Comandar (+5 % daño de mascota) mejora tu Diablillo, Manáfago y Súcubo durante todo el 1–60.",
+    "bestReasonEn": "Command (+5% pet damage) boosts Imp, Felhunter and Succubus output from 1 to 60.",
     "title": "Orco Brujo Aflicción (1–60)",
     "clase": "Brujo",
     "raza": "Orco",
@@ -943,10 +1298,18 @@ export const GUIDES = [
         "code": "#showtooltip\n/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso\n/petattack [pet]"
       }
     ],
-    "spec": "Aflicción (DPS)"
+    "spec": "Aflicción (DPS)",
+    "talentClass": "Brujo",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Comandar (+5 % daño de mascota) mejora tu Diablillo, Manáfago y Súcubo durante todo el 1–60.",
+    "bestPveReasonEn": "Command (+5% pet damage) boosts Imp, Felhunter and Succubus output from 1 to 60.",
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) y +5 % daño de mascota superan cualquier apertura de Pícaro.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) plus +5% pet damage shut down Rogue openers."
   },
   {
     "id": "gnomo-mago-escarcha",
+    "isBestPick": false,
     "title": "Gnomo Mago Escarcha (Alianza 1–60)",
     "clase": "Mago",
     "raza": "Gnomo",
@@ -1070,12 +1433,27 @@ export const GUIDES = [
       {
         "name": "Varita sin cancelarse",
         "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Ráfaga gnoma (¡Eureka! + Descarga de Escarcha)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!\n/cast Descarga de Escarcha"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
       }
     ],
-    "spec": "Escarcha Misiones"
+    "spec": "Escarcha Misiones",
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape + 3 s inmune a frenados, +10 % maná y ¡Eureka! te vuelven imposible de fijar.",
+    "bestPvpReasonEn": "Escape Artist with 3s slow immunity, +10% mana and Eureka! make you nearly uncatchable."
   },
   {
     "id": "tauren-druida-feral",
+    "isBestPick": true,
+    "bestReason": "Robustez (+5 % vida máxima) y Pisotón de guerra son insuperables para tanquear en Oso y sobrevivir.",
+    "bestReasonEn": "Endurance (+5% max health) and War Stomp remain unmatched for Bear tanking and survival.",
     "title": "Tauren Druida Feral (1–60)",
     "clase": "Druida",
     "raza": "Tauren",
@@ -1172,10 +1550,19 @@ export const GUIDES = [
         "code": "#showtooltip\n/cast [stealth] Lanzarse; Zarpa"
       }
     ],
-    "spec": "Feral (Oso / Gato)"
+    "spec": "Feral (Oso / Gato)",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Robustez (+5 % vida máxima) y Pisotón de guerra son insuperables para tanquear en Oso y sobrevivir.",
+    "bestPveReasonEn": "Endurance (+5% max health) and War Stomp remain unmatched for Bear tanking and survival.",
+    "bestPvpReason": "Pisotón de guerra encadena con tu combo de Gato y +5 % vida aguanta cargas de bandera.",
+    "bestPvpReasonEn": "War Stomp chains into Cat bursts and +5% health strengthens flag-carrying."
   },
   {
     "id": "nomuerto-sacerdote-sombras",
+    "isBestPick": true,
+    "bestReason": "Peste devoradora es la habilidad exclusiva más fuerte del Sacerdote Sombras en Forever.",
+    "bestReasonEn": "Devouring Plague is the strongest exclusive racial dot for Shadow Priests in Forever.",
     "title": "No-Muerto Sacerdote Sombras (1–60)",
     "clase": "Sacerdote",
     "raza": "No-Muerto",
@@ -1278,44 +1665,132 @@ export const GUIDES = [
         "code": "#showtooltip Silencio\n/cast [@focus,harm,nodead][] Silencio"
       }
     ],
-    "spec": "Sombras (DPS)"
+    "spec": "Sombras (DPS)",
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Peste devoradora es la habilidad exclusiva más fuerte del Sacerdote Sombras en Forever.",
+    "bestPveReasonEn": "Devouring Plague is the strongest exclusive racial dot for Shadow Priests in Forever.",
+    "bestPvpReason": "Combina Peste devoradora con Voluntad de los Renegados para ganar cualquier duelo de desgaste.",
+    "bestPvpReasonEn": "Pairs Devouring Plague with Will of the Forsaken to dominate attrition duels."
   },
   {
     "id": "trol-mago-misiones",
+    "isBestPick": true,
+    "bestReason": "Rabiar dispara más Descargas de Escarcha por pull y Matabestias acelera muchas misiones de mundo abierto.",
+    "bestReasonEn": "Berserking fires faster Frostbolts per pull and Beast Slaying speeds up open-world quests.",
     "title": "Trol Mago Escarcha — Misiones y Lanza de hielo (1–60)",
     "clase": "Mago",
     "raza": "Trol",
     "faction": "Horda",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "Y0apcjlyS-M",
     "talentClass": "Mago",
     "talentPreset": "mago-misiones",
     "summary": "Versión enfocada en misiones de un objetivo a la vez con Lanza de hielo, Mordiescarcha y Dedos de Escarcha (11 dic: Barrera de hielo, Escudo de maná y Resguardos reforzados al subir + elixires 1 h).",
-    "spec": "Escarcha Misiones"
+    "spec": "Escarcha Misiones",
+    "macros": [
+      {
+        "name": "Polimorfia al foco",
+        "code": "#showtooltip Polimorfia\n/cast [@focus,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Ráfaga trol (Iracundia + Descarga de Escarcha)",
+        "code": "#showtooltip Descarga de Escarcha\n/cast Iracundia\n/cast Descarga de Escarcha"
+      },
+      {
+        "name": "Contrahechizo con el ratón encima",
+        "code": "#showtooltip Contrahechizo\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Bloqueo de hielo que entra y sale",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar dispara más Descargas de Escarcha por pull y Matabestias acelera muchas misiones de mundo abierto.",
+    "bestPveReasonEn": "Berserking fires faster Frostbolts per pull and Beast Slaying speeds up open-world quests."
   },
   {
     "id": "orco-chaman-mejora",
+    "isBestPick": false,
     "title": "Orco Chamán Mejora (1–60)",
     "clase": "Chamán",
     "raza": "Orco",
     "faction": "Horda",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "uk3c1-CjHsk",
     "talentPreset": "chaman-mejora",
     "summary": "Guía completa de Orco Chamán Mejora para la Horda con Furia sangrienta y Tótem Viento Furioso (7 dic: Arma vorágine da hasta +9 % golpe con hechizos y +15 % Descarga de relámpagos).",
-    "spec": "Mejora (DPS)"
+    "spec": "Mejora (DPS)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Interrumpir con Choque de tierra (cualquier objetivo)",
+        "code": "#showtooltip\n/stopcasting\n/cast [@mouseover,exists] Choque de tierra; Choque de tierra"
+      },
+      {
+        "name": "Choque de llamas en varios objetivos",
+        "code": "#showtooltip\n/cast [@mouseover,exists] Choque de llamas; Choque de llamas"
+      },
+      {
+        "name": "Curar a un aliado con el cursor",
+        "code": "#showtooltip\n/cast [@mouseover,exists] Onda inferior de curación; Onda inferior de curación"
+      },
+      {
+        "name": "Golpe de tormenta con ataque automático",
+        "code": "#showtooltip Golpe de tormenta\n/startattack\n/cast Golpe de tormenta"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) y Furia sangrienta te mantienen imparable frente a Pícaros.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) plus Blood Fury keep you unstoppable against Rogues."
   },
   {
     "id": "cielonato-chaman-mejora",
-    "title": "Cielonato Chamán Mejora (1–60)",
+    "title": "Cielonato Formavientos Chamán Mejora (1–60)",
     "clase": "Chamán",
-    "raza": "Cielonato",
-    "faction": "Alianza",
+    "raza": "Cielonato Formavientos",
+    "faction": "Horda",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "uk3c1-CjHsk",
     "talentPreset": "chaman-mejora",
-    "summary": "Guía de Chamán Mejora para la nueva raza Cielonato en Forever (7 dic: Arma vorágine da hasta +9 % golpe con hechizos y +15 % Descarga de relámpagos; 11 dic: elixires 1 h).",
-    "spec": "Mejora (DPS)"
+    "summary": "Guía de Chamán Mejora para Cielonato Formavientos (Horda, 1–60): Isla de Zephras → Mulgore, Arma vorágine (+9 % golpe hechizos y +15 % Descarga), Visión cielonata y hotfixes hasta el 18 dic 2026.",
+    "spec": "Mejora (DPS)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Interrumpir con Choque de tierra (cualquier objetivo)",
+        "code": "#showtooltip\n/stopcasting\n/cast [@mouseover,exists] Choque de tierra; Choque de tierra"
+      },
+      {
+        "name": "Choque de llamas en varios objetivos",
+        "code": "#showtooltip\n/cast [@mouseover,exists] Choque de llamas; Choque de llamas"
+      },
+      {
+        "name": "Curar a un aliado con el cursor",
+        "code": "#showtooltip\n/cast [@mouseover,exists] Onda inferior de curación; Onda inferior de curación"
+      },
+      {
+        "name": "Golpe de tormenta con ataque automático",
+        "code": "#showtooltip Golpe de tormenta\n/startattack\n/cast Golpe de tormenta"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Chamán: +2 % celeridad activa más golpes de Viento Furioso y Visión Cielonata da +30 % velocidad",
+    "skyborneReasonEn": "Best Skyborne Shaman: +2% haste triggers more Windfury hits & Skysight grants +30% run speed",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad cuerpo a cuerpo) dispara más golpes y procs de Viento Furioso.",
+    "bestPveReasonEn": "Wind Blessed (+2% melee haste) triggers more white swings and Windfury procs.",
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad cuerpo a cuerpo) dispara más golpes y procs de Viento Furioso.",
+    "bestReasonEn": "Wind Blessed (+2% melee haste) triggers more white swings and Windfury procs."
   },
   {
     "id": "orco-chaman-elem",
@@ -1327,7 +1802,31 @@ export const GUIDES = [
     "youtubeId": null,
     "talentPreset": "chaman-elem",
     "summary": "Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).",
-    "spec": "Elemental (DPS)"
+    "spec": "Elemental (DPS)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Ráfaga (Furia sangrienta + Maestría de Relámpago)",
+        "code": "#showtooltip Maestría de Relámpago\n/cast Furia sangrienta\n/cast Maestría de Relámpago"
+      },
+      {
+        "name": "Corte barato",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast Choque de tierra(Rango 1)"
+      },
+      {
+        "name": "Tótem Nexo Terrestre y Nova de Fuego",
+        "code": "#showtooltip Nova de Fuego\n/castsequence reset=10 Tótem Nexo Terrestre, Nova de Fuego"
+      },
+      {
+        "name": "Apertura eficiente",
+        "code": "#showtooltip Choque de llamas\n/castsequence reset=6 Choque de llamas, Tótem abrasador"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) te deja lanzar tus hechizos de ráfaga bajo presión.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) keeps you casting burst spells under melee pressure.",
+    "isBestPick": false
   },
   {
     "id": "orco-chaman-rest",
@@ -1339,10 +1838,37 @@ export const GUIDES = [
     "youtubeId": null,
     "talentPreset": "chaman-rest",
     "summary": "Sanación en mazmorras y bandas para Chamán Horda (15 dic: Mareas vivas baja a 8 s CD, mete tick inicial, sube 20 % escalado y +50 % Sanación en cadena; Marea de maná +25 %).",
-    "spec": "Restauración (Sanador)"
+    "spec": "Restauración (Sanador)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Salvavidas instantáneo",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/stopcasting\n/cast Furia sangrienta\n/cast Rapidez de la Naturaleza\n/cast Onda de curación"
+      },
+      {
+        "name": "Mareas vivas con mouseover",
+        "code": "#showtooltip Mareas vivas\n/cast [@mouseover,help,nodead][help,nodead][@player] Mareas vivas"
+      },
+      {
+        "name": "Curación en cadena con mouseover",
+        "code": "#showtooltip Curación en cadena\n/cast [@mouseover,help,nodead][help,nodead][@player] Curación en cadena"
+      },
+      {
+        "name": "Corte barato",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast Choque de tierra(Rango 1)"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) es la mejor defensa de JcJ para no morir aturdido sin curar.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) prevents getting killed inside a stun before casting.",
+    "isBestPick": false
   },
   {
     "id": "enano-chaman-elem",
+    "isBestPick": true,
+    "bestReason": "Única raza Chamán en Alianza: Forma de piedra protege tu casteo con −10 % daño físico.",
+    "bestReasonEn": "Only Alliance Shaman race: Stoneform protects casts with -10% physical damage.",
     "title": "Enano Chamán Elemental (1–60)",
     "clase": "Chamán",
     "raza": "Enano",
@@ -1351,10 +1877,38 @@ export const GUIDES = [
     "youtubeId": null,
     "talentPreset": "chaman-elem",
     "summary": "Guía Elemental para Enano Chamán en la Alianza (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).",
-    "spec": "Elemental (DPS)"
+    "spec": "Elemental (DPS)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Ráfaga (Maestría de Relámpago + Cadena de relámpagos)",
+        "code": "#showtooltip Maestría de Relámpago\n/cast Maestría de Relámpago"
+      },
+      {
+        "name": "Corte barato",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast Choque de tierra(Rango 1)"
+      },
+      {
+        "name": "Tótem Nexo Terrestre y Nova de Fuego",
+        "code": "#showtooltip Nova de Fuego\n/castsequence reset=10 Tótem Nexo Terrestre, Nova de Fuego"
+      },
+      {
+        "name": "Apertura eficiente",
+        "code": "#showtooltip Choque de llamas\n/castsequence reset=6 Choque de llamas, Tótem abrasador"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Chamán en Alianza: Forma de piedra protege tu casteo con −10 % daño físico.",
+    "bestPveReasonEn": "Only Alliance Shaman race: Stoneform protects casts with -10% physical damage.",
+    "bestPvpReason": "Forma de piedra limpia venenos y ralentizaciones físicas mientras preparas tu ráfaga Elemental.",
+    "bestPvpReasonEn": "Stoneform clears poisons and bleeds while you line up Elemental burst."
   },
   {
     "id": "enano-chaman-rest",
+    "isBestPick": true,
+    "bestReason": "Única raza Chamán en Alianza: Forma de piedra evita cortes por sangrados y venenos.",
+    "bestReasonEn": "Only Alliance Shaman race: Stoneform keeps bleeds and poisons from pressuring you.",
     "title": "Enano Chamán Restauración (1–60)",
     "clase": "Chamán",
     "raza": "Enano",
@@ -1363,19 +1917,72 @@ export const GUIDES = [
     "youtubeId": null,
     "talentPreset": "chaman-rest",
     "summary": "Sanador Alianza con tótems de maná y curación en cadena (15 dic: Mareas vivas baja a 8 s CD, mete tick inicial y +50 % Sanación en cadena; Marea de maná +25 %).",
-    "spec": "Restauración (Sanador)"
+    "spec": "Restauración (Sanador)",
+    "talentClass": "Chamán",
+    "macros": [
+      {
+        "name": "Salvavidas instantáneo",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/stopcasting\n/cast Rapidez de la Naturaleza\n/cast Onda de curación"
+      },
+      {
+        "name": "Mareas vivas con mouseover",
+        "code": "#showtooltip Mareas vivas\n/cast [@mouseover,help,nodead][help,nodead][@player] Mareas vivas"
+      },
+      {
+        "name": "Curación en cadena con mouseover",
+        "code": "#showtooltip Curación en cadena\n/cast [@mouseover,help,nodead][help,nodead][@player] Curación en cadena"
+      },
+      {
+        "name": "Corte barato",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast Choque de tierra(Rango 1)"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Chamán en Alianza: Forma de piedra evita cortes por sangrados y venenos.",
+    "bestPveReasonEn": "Only Alliance Shaman race: Stoneform keeps bleeds and poisons from pressuring you.",
+    "bestPvpReason": "Forma de piedra (−10 % daño físico 8 s) te salva de Pícaros que te buscan en la retaguardia.",
+    "bestPvpReasonEn": "Stoneform (-10% physical damage for 8s) saves you from Rogues diving the backline."
   },
   {
     "id": "humano-paladin-ret",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) y +10 % Espíritu potencian tu DPS constante y la regeneración de maná.",
+    "bestReasonEn": "Ruthless (+1% crit) and +10% Spirit lift sustained DPS and mana regen.",
     "title": "Humano Paladín Retribución (1–60)",
     "clase": "Paladín",
     "raza": "Humano",
     "faction": "Alianza",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "1yxXp1mFdrs",
     "talentPreset": "paladin-ret",
     "summary": "Paladín Retribución de la Alianza adaptado a Forever (1–11 dic: Aguante 15 salud/punto, consumibles +25 %, elixires 1 h; 15 dic: buffs a Choque Sagrado y Juramento de luz).",
-    "spec": "Retribución (DPS)"
+    "spec": "Retribución (DPS)",
+    "talentClass": "Paladín",
+    "macros": [
+      {
+        "name": "Arrepentimiento + Sentencia (doble daño con Sello de orden)",
+        "code": "#showtooltip\n/cast Arrepentimiento\n/cast Sentencia"
+      },
+      {
+        "name": "Golpe Sagrado con ataque automático",
+        "code": "#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado"
+      },
+      {
+        "name": "Aturdir + Sentencia",
+        "code": "#showtooltip Martillo de justicia\n/cast Martillo de justicia\n/cast Sentencia"
+      },
+      {
+        "name": "Bendición de Protección a ti (pánico)",
+        "code": "#showtooltip Bendición de Protección\n/cast [@player] Bendición de Protección"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Despiadado (+1 % crítico) y +10 % Espíritu potencian tu DPS constante y la regeneración de maná.",
+    "bestPveReasonEn": "Ruthless (+1% crit) and +10% Spirit lift sustained DPS and mana regen.",
+    "bestPvpReason": "Voluntad de sobrevivir te limpia aturdimientos gratis para seguir rematando sin gastar Pompa.",
+    "bestPvpReasonEn": "Will to Survive clears stuns freely so you keep bursting without burning Bubble."
   },
   {
     "id": "enano-paladin",
@@ -1389,43 +1996,4496 @@ export const GUIDES = [
     "summary": "El rey de las 34 mazmorras en la Alianza (build 12/31/8 Maná Infinito): Petraforma + Precisión de artesano, Sentencia a distancia como Provocar, Furia justa al 80 % de amenaza, Especialización en escudos (+4 % maná por bloqueo), Baluarte de templario y montura gratis nv. 40.",
     "spec": "Protección (Tanque)",
     "isNewVideo": false,
-    "talentClass": "Paladín"
+    "talentClass": "Paladín",
+    "macros": [
+      {
+        "name": "Golpe Sagrado",
+        "code": "#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado"
+      },
+      {
+        "name": "Sentencia (y Juicio presto aparte)",
+        "code": "#showtooltip Sentencia\n/startattack\n/cast Sentencia"
+      },
+      {
+        "name": "Pánico (Baluarte de templario)",
+        "code": "#showtooltip Baluarte de templario\n/stopcasting\n/cast Baluarte de templario"
+      },
+      {
+        "name": "Bendición de Protección al sanador",
+        "code": "#showtooltip Bendición de Protección\n/cast [@focus,help,nodead][@mouseover,help,nodead] Bendición de Protección"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Forma de piedra (−10 % daño físico 8 s) limpia sangrados y venenos defendiendo banderas.",
+    "bestPvpReasonEn": "Stoneform (-10% physical damage for 8s) clears bleeds and poisons when defending flags.",
+    "isBestPick": false
   },
   {
     "id": "nomuerto-paladin",
+    "isBestPick": true,
+    "bestReason": "Única raza Paladín en Horda: Voluntad de los Renegados te libera de miedos al tanquear.",
+    "bestReasonEn": "Only Horde Paladin race: Will of the Forsaken clears fears while tanking.",
     "title": "No-Muerto Paladín Protección — Tanque (1–60)",
     "clase": "Paladín",
     "raza": "No-Muerto",
     "faction": "Horda",
     "updated": "22 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "Kn6Q2Wl9XEA",
     "talentPreset": "paladin-prot",
     "summary": "Paladín Tanque exclusivo de la Horda (build 12/31/8 Maná Infinito): Furia justa al 80 %, Sentencia a distancia con Sello de furia, Especialización en escudos (+4 % maná), Canibalizar y montura gratis nv. 40 con Danitha Morr (hotfix 18 dic).",
     "spec": "Protección (Tanque)",
-    "talentClass": "Paladín"
+    "talentClass": "Paladín",
+    "macros": [
+      {
+        "name": "Golpe Sagrado",
+        "code": "#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado"
+      },
+      {
+        "name": "Sentencia (y Juicio presto aparte)",
+        "code": "#showtooltip Sentencia\n/startattack\n/cast Sentencia"
+      },
+      {
+        "name": "Pánico (Baluarte de templario)",
+        "code": "#showtooltip Baluarte de templario\n/stopcasting\n/cast Baluarte de templario"
+      },
+      {
+        "name": "Bendición de Protección al sanador",
+        "code": "#showtooltip Bendición de Protección\n/cast [@focus,help,nodead][@mouseover,help,nodead] Bendición de Protección"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Paladín en Horda: Voluntad de los Renegados te libera de miedos al tanquear.",
+    "bestPveReasonEn": "Only Horde Paladin race: Will of the Forsaken clears fears while tanking.",
+    "bestPvpReason": "Voluntad de los Renegados + Escudo divino te hacen muy difícil de controlar en JcJ.",
+    "bestPvpReasonEn": "Will of the Forsaken plus Divine Shield make you very hard to lock down in PvP."
   },
   {
     "id": "humano-brujo",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) y Espíritu humano (+10 %) mejoran tu DPS y la regeneración fuera de casteo.",
+    "bestReasonEn": "Ruthless (+1% crit) and Human Spirit (+10%) lift DPS and out-of-cast sustain.",
     "title": "Humano Brujo Aflicción (1–60)",
     "clase": "Brujo",
     "raza": "Humano",
     "faction": "Alianza",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "jiblV7RfWNU",
     "talentPreset": "brujo-afliccion",
     "summary": "Brujo Aflicción para la Alianza con Arruinar y efectos periódicos (11 dic: Drenar vida rangos 1–5 +9–20 % y elixires 1 h; 1 dic: crítico Súcubo/Íncubo corregido).",
-    "spec": "Aflicción (DPS)"
+    "spec": "Aflicción (DPS)",
+    "talentClass": "Brujo",
+    "macros": [
+      {
+        "name": "Abisario todo en uno",
+        "code": "/cast [pet] Tormento; [nopet] Invocar a abisario\n/petattack [pet]"
+      },
+      {
+        "name": "Tus 3 hechizos + Arruinar en un botón (nueva)",
+        "code": "#showtooltip\n/petattack\n/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Salir del aturdimiento y asustar (JcJ)",
+        "code": "#showtooltip Miedo\n/cast Voluntad de supervivencia\n/cast Miedo"
+      },
+      {
+        "name": "Súcubo todo en uno",
+        "code": "#showtooltip\n/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso\n/petattack [pet]"
+      },
+      {
+        "name": "Seducción con el ratón encima",
+        "code": "#showtooltip Seducción\n/petfollow [pet:Súcubo]\n/cast [pet:Súcubo,@mouseover,harm,nodead][pet:Súcubo] Seducción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Despiadado (+1 % crítico) y Espíritu humano (+10 %) mejoran tu DPS y la regeneración fuera de casteo.",
+    "bestPveReasonEn": "Ruthless (+1% crit) and Human Spirit (+10%) lift DPS and out-of-cast sustain.",
+    "bestPvpReason": "Voluntad de sobrevivir limpia aturdimientos sin gastar tu abalorio defensivo en JcJ.",
+    "bestPvpReasonEn": "Will to Survive clears stuns without spending your defensive trinket in PvP."
   },
   {
     "id": "elfo-cazador",
+    "isBestPick": false,
     "title": "Elfo de la Noche Cazador (1–60)",
     "clase": "Cazador",
     "raza": "Elfo de la Noche",
     "faction": "Alianza",
     "updated": "14 dic 2026",
-    "youtubeId": null,
+    "youtubeId": "PZ137y4aLE8",
     "talentPreset": "cazador-bm",
     "summary": "Cazador Dominio de Bestias en la Alianza (4–10 dic: ajustes JcJ a Disparo Arcano/Salva/Lobo solitario, arreglo de Trampas explosiva y escarcha, elixires 1 h).",
-    "spec": "Dominio de Bestias"
+    "spec": "Dominio de Bestias",
+    "talentClass": "Cazador",
+    "macros": [
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Tiro automático\n/petattack\n/cast !Tiro automático"
+      },
+      {
+        "name": "Halcón y Tiro Arcano en un botón (desde el 25)",
+        "code": "#showtooltip\n/petattack\n/castsequence reset=18 Invocar halcón, Invocar halcón, Tiro Arcano"
+      },
+      {
+        "name": "Ráfaga de poder (Luz de Elune + Ira de bestias + Fuego rápido)",
+        "code": "#showtooltip Ira de bestias\n/cast Luz de Elune\n/cast Ira de bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Reinicio de combate",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Fusión de las sombras corta casteos y abre combates sorpresa, y Luz de Elune (+10 % crítico) remata.",
+    "bestPvpReasonEn": "Shadowmeld breaks casts and sets up surprise openers while Elune's Light (+10% crit) finishes fights."
+  },
+  {
+    "id": "elfo-druida-feral",
+    "isBestPick": true,
+    "bestReason": "Esquiva base alta para Oso y Luz de Elune (+10 % crítico 15 s) para explotar en forma de Gato.",
+    "bestReasonEn": "High base dodge for Bear plus Elune's Light (+10% crit for 15s) for Cat bursts.",
+    "title": "Elfo de la Noche Druida Feral (1–60)",
+    "clase": "Druida",
+    "raza": "Elfo de la Noche",
+    "spec": "Feral (Oso / Gato)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "iOIpbCkNRkI",
+    "talentClass": "Druida",
+    "talentPreset": "druida-feral",
+    "summary": "Guía maestra de Elfo de la Noche Druida Feral (Oso / Gato) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos druida-feral sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Una tecla para viajar según el entorno",
+        "code": "#showtooltip\n/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Apertura felina inteligente",
+        "code": "#showtooltip\n/cast [stealth] Arañazo; Zarpa"
+      },
+      {
+        "name": "Fuego feérico + ataque automático",
+        "code": "#showtooltip Fuego feérico\n/startattack\n/cast Fuego feérico"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Esquiva base alta para Oso y Luz de Elune (+10 % crítico 15 s) para explotar en forma de Gato.",
+    "bestPveReasonEn": "High base dodge for Bear plus Elune's Light (+10% crit for 15s) for Cat bursts.",
+    "bestPvpReason": "Fusión de las sombras permite reabrir desde sigilo y Luz de Elune dispara tu ráfaga en Gato.",
+    "bestPvpReasonEn": "Shadowmeld resets stealth openers while Elune's Light supercharges Cat burst."
+  },
+  {
+    "id": "cielonato-alianza-druida-feral",
+    "title": "Cielonato Orden Eminente Druida Feral (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Feral (Oso / Gato)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "iOIpbCkNRkI",
+    "talentClass": "Druida",
+    "talentPreset": "druida-feral",
+    "summary": "Guía maestra de Cielonato Orden Eminente Druida Feral (Oso / Gato) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos druida-feral sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Una tecla para viajar según el entorno",
+        "code": "#showtooltip\n/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Apertura felina inteligente",
+        "code": "#showtooltip\n/cast [stealth] Arañazo; Zarpa"
+      },
+      {
+        "name": "Fuego feérico + ataque automático",
+        "code": "#showtooltip Fuego feérico\n/startattack\n/cast Fuego feérico"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-druida-feral",
+    "title": "Cielonato Formavientos Druida Feral (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Formavientos",
+    "spec": "Feral (Oso / Gato)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "iOIpbCkNRkI",
+    "talentClass": "Druida",
+    "talentPreset": "druida-feral",
+    "summary": "Guía maestra de Cielonato Formavientos Druida Feral (Oso / Gato) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos druida-feral sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Una tecla para viajar según el entorno",
+        "code": "#showtooltip\n/cast [swimming] Forma acuática; [outdoors] Forma de viaje; Forma felina"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Apertura felina inteligente",
+        "code": "#showtooltip\n/cast [stealth] Arañazo; Zarpa"
+      },
+      {
+        "name": "Fuego feérico + ataque automático",
+        "code": "#showtooltip Fuego feérico\n/startattack\n/cast Fuego feérico"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "elfo-druida-restauracion",
+    "title": "Elfo de la Noche Druida Restauración — Sanador (1–60)",
+    "clase": "Druida",
+    "raza": "Elfo de la Noche",
+    "spec": "Restauración (Sanador)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-restauracion",
+    "summary": "Guía maestra de Elfo de la Noche Druida Restauración (Sanador) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Crecimiento salvaje con cursor (@mouseover)",
+        "code": "#showtooltip Crecimiento salvaje\n/cast [@mouseover,help,nodead][@player] Crecimiento salvaje"
+      },
+      {
+        "name": "Rejuvenecimiento con cursor",
+        "code": "#showtooltip Rejuvenecimiento\n/cast [@mouseover,help,nodead][@player] Rejuvenecimiento"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Toque curativo)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Toque de sanación"
+      },
+      {
+        "name": "Arreglo rápido con cursor",
+        "code": "#showtooltip Arreglo rápido\n/cast [@mouseover,help,nodead][@player] Arreglo rápido"
+      },
+      {
+        "name": "Estimular propio o aliado bajo el cursor",
+        "code": "#showtooltip Estimular\n/cast [@mouseover,help,nodead][@player] Estimular"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Fusión de las sombras corta foco enemigo y te deja beber o curarte a salvo en campos de batalla.",
+    "bestPvpReasonEn": "Shadowmeld drops enemy targeting so you can drink or heal safely in battlegrounds.",
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-druida-restauracion",
+    "title": "Cielonato Orden Eminente Druida Restauración — Sanador (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Restauración (Sanador)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-restauracion",
+    "summary": "Guía maestra de Cielonato Orden Eminente Druida Restauración (Sanador) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Crecimiento salvaje con cursor (@mouseover)",
+        "code": "#showtooltip Crecimiento salvaje\n/cast [@mouseover,help,nodead][@player] Crecimiento salvaje"
+      },
+      {
+        "name": "Rejuvenecimiento con cursor",
+        "code": "#showtooltip Rejuvenecimiento\n/cast [@mouseover,help,nodead][@player] Rejuvenecimiento"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Toque curativo)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Toque de sanación"
+      },
+      {
+        "name": "Arreglo rápido con cursor",
+        "code": "#showtooltip Arreglo rápido\n/cast [@mouseover,help,nodead][@player] Arreglo rápido"
+      },
+      {
+        "name": "Estimular propio o aliado bajo el cursor",
+        "code": "#showtooltip Estimular\n/cast [@mouseover,help,nodead][@player] Estimular"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad) acelera tus curas y Leer línea Ley duplica tu regeneración.",
+    "bestReasonEn": "Wind Blessed (+2% haste) speeds up heals and Read Ley Line doubles mana regen.",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad) acelera tus curas y Leer línea Ley duplica tu regeneración.",
+    "bestPveReasonEn": "Wind Blessed (+2% haste) speeds up heals and Read Ley Line doubles mana regen."
+  },
+  {
+    "id": "tauren-druida-restauracion",
+    "isBestPick": false,
+    "title": "Tauren Druida Restauración — Sanador (1–60)",
+    "clase": "Druida",
+    "raza": "Tauren",
+    "spec": "Restauración (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-restauracion",
+    "summary": "Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Crecimiento salvaje con cursor (@mouseover)",
+        "code": "#showtooltip Crecimiento salvaje\n/cast [@mouseover,help,nodead][@player] Crecimiento salvaje"
+      },
+      {
+        "name": "Rejuvenecimiento con cursor",
+        "code": "#showtooltip Rejuvenecimiento\n/cast [@mouseover,help,nodead][@player] Rejuvenecimiento"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Toque curativo)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Toque de sanación"
+      },
+      {
+        "name": "Arreglo rápido con cursor",
+        "code": "#showtooltip Arreglo rápido\n/cast [@mouseover,help,nodead][@player] Arreglo rápido"
+      },
+      {
+        "name": "Estimular propio o aliado bajo el cursor",
+        "code": "#showtooltip Estimular\n/cast [@mouseover,help,nodead][@player] Estimular"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Pisotón de guerra (2 s en área) te regala el casteo libre para salvarte o escapar con +5 % vida.",
+    "bestPvpReasonEn": "War Stomp (2s AoE stun) buys free casts to survive or escape on +5% max health."
+  },
+  {
+    "id": "cielonato-horda-druida-restauracion",
+    "title": "Cielonato Formavientos Druida Restauración — Sanador (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Formavientos",
+    "spec": "Restauración (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-restauracion",
+    "summary": "Guía maestra de Cielonato Formavientos Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Crecimiento salvaje con cursor (@mouseover)",
+        "code": "#showtooltip Crecimiento salvaje\n/cast [@mouseover,help,nodead][@player] Crecimiento salvaje"
+      },
+      {
+        "name": "Rejuvenecimiento con cursor",
+        "code": "#showtooltip Rejuvenecimiento\n/cast [@mouseover,help,nodead][@player] Rejuvenecimiento"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Toque curativo)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Toque de sanación"
+      },
+      {
+        "name": "Arreglo rápido con cursor",
+        "code": "#showtooltip Arreglo rápido\n/cast [@mouseover,help,nodead][@player] Arreglo rápido"
+      },
+      {
+        "name": "Estimular propio o aliado bajo el cursor",
+        "code": "#showtooltip Estimular\n/cast [@mouseover,help,nodead][@player] Estimular"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad) mejora el ritmo de curas y Visión Cielonata acelera tus rutas.",
+    "bestPveReasonEn": "Wind Blessed (+2% haste) speeds up heals and Skysight speeds up movement between pulls.",
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad) mejora el ritmo de curas y Visión Cielonata acelera tus rutas.",
+    "bestReasonEn": "Wind Blessed (+2% haste) speeds up heals and Skysight speeds up movement between pulls."
+  },
+  {
+    "id": "elfo-druida-equilibrio",
+    "title": "Elfo de la Noche Druida Equilibrio — DPS (1–60)",
+    "clase": "Druida",
+    "raza": "Elfo de la Noche",
+    "spec": "Equilibrio (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-equilibrio",
+    "summary": "Guía maestra de Elfo de la Noche Druida Equilibrio (DPS) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos druida-equilibrio sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Fuego lunar al enemigo bajo el cursor",
+        "code": "#showtooltip Fuego lunar\n/cast [@mouseover,harm,nodead][] Fuego lunar"
+      },
+      {
+        "name": "Enjambre de insectos al cursor",
+        "code": "#showtooltip Enjambre de insectos\n/cast [@mouseover,harm,nodead][] Enjambre de insectos"
+      },
+      {
+        "name": "Emergencia (Forma de oso + Enredaderas)",
+        "code": "#showtooltip Raíces enredadoras\n/cast Raíces enredadoras"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Fusión de las sombras y Luz de Elune (+10 % crítico) preparan combos sorpresa letales.",
+    "bestPvpReasonEn": "Shadowmeld plus Elune's Light (+10% crit) set up lethal surprise combos.",
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-druida-equilibrio",
+    "title": "Cielonato Orden Eminente Druida Equilibrio — DPS (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Equilibrio (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-equilibrio",
+    "summary": "Guía maestra de Cielonato Orden Eminente Druida Equilibrio (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos druida-equilibrio sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Fuego lunar al enemigo bajo el cursor",
+        "code": "#showtooltip Fuego lunar\n/cast [@mouseover,harm,nodead][] Fuego lunar"
+      },
+      {
+        "name": "Enjambre de insectos al cursor",
+        "code": "#showtooltip Enjambre de insectos\n/cast [@mouseover,harm,nodead][] Enjambre de insectos"
+      },
+      {
+        "name": "Emergencia (Forma de oso + Enredaderas)",
+        "code": "#showtooltip Raíces enredadoras\n/cast Raíces enredadoras"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad) y Leer línea Ley resuelven el maná del Lechúcico en bandas.",
+    "bestReasonEn": "Wind Blessed (+2% haste) and Read Ley Line solve Balance Druid mana sustain in raids.",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad) y Leer línea Ley resuelven el maná del Lechúcico en bandas.",
+    "bestPveReasonEn": "Wind Blessed (+2% haste) and Read Ley Line solve Balance Druid mana sustain in raids."
+  },
+  {
+    "id": "tauren-druida-equilibrio",
+    "title": "Tauren Druida Equilibrio — DPS (1–60)",
+    "clase": "Druida",
+    "raza": "Tauren",
+    "spec": "Equilibrio (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-equilibrio",
+    "summary": "Guía maestra de Tauren Druida Equilibrio (DPS) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos druida-equilibrio sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Fuego lunar al enemigo bajo el cursor",
+        "code": "#showtooltip Fuego lunar\n/cast [@mouseover,harm,nodead][] Fuego lunar"
+      },
+      {
+        "name": "Enjambre de insectos al cursor",
+        "code": "#showtooltip Enjambre de insectos\n/cast [@mouseover,harm,nodead][] Enjambre de insectos"
+      },
+      {
+        "name": "Emergencia (Forma de oso + Enredaderas)",
+        "code": "#showtooltip Raíces enredadoras\n/cast Raíces enredadoras"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Pisotón de guerra te deja meter Fuego estelar limpio y +5 % vida evita que te borren en apertura.",
+    "bestPvpReasonEn": "War Stomp opens clean Starfire casts and +5% health stops instant opener kills.",
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-druida-equilibrio",
+    "title": "Cielonato Formavientos Druida Equilibrio — DPS (1–60)",
+    "clase": "Druida",
+    "raza": "Cielonato Formavientos",
+    "spec": "Equilibrio (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Druida",
+    "talentPreset": "druida-equilibrio",
+    "summary": "Guía maestra de Cielonato Formavientos Druida Equilibrio (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos druida-equilibrio sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Fuego lunar al enemigo bajo el cursor",
+        "code": "#showtooltip Fuego lunar\n/cast [@mouseover,harm,nodead][] Fuego lunar"
+      },
+      {
+        "name": "Enjambre de insectos al cursor",
+        "code": "#showtooltip Enjambre de insectos\n/cast [@mouseover,harm,nodead][] Enjambre de insectos"
+      },
+      {
+        "name": "Emergencia (Forma de oso + Enredaderas)",
+        "code": "#showtooltip Raíces enredadoras\n/cast Raíces enredadoras"
+      },
+      {
+        "name": "Resucitar en combate o fuera",
+        "code": "#showtooltip\n/cast [combat] Renacer; Revivir"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad) impulsa tus Cóleras y Fuegos estelares en cada Eclipse.",
+    "bestReasonEn": "Wind Blessed (+2% haste) boosts every Wrath and Starfire inside Eclipse windows.",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad) impulsa tus Cóleras y Fuegos estelares en cada Eclipse.",
+    "bestPveReasonEn": "Wind Blessed (+2% haste) boosts every Wrath and Starfire inside Eclipse windows."
+  },
+  {
+    "id": "humano-sacerdote-disciplina",
+    "title": "Humano Sacerdote Disciplina (1–60 y Bandas)",
+    "clase": "Sacerdote",
+    "raza": "Humano",
+    "spec": "Disciplina (Sanador / Subida)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-disc-subida",
+    "summary": "Guía maestra de Humano Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Escudo al cursor (o a ti mismo)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado o pega enemigo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,exists,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder al cursor o a ti",
+        "code": "#showtooltip Infusión de poder\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Renovar al cursor",
+        "code": "#showtooltip Renovar\n/cast [@mouseover,help,nodead][@player] Renovar"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "elfo-sacerdote-disciplina",
+    "title": "Elfo de la Noche Sacerdote Disciplina (1–60 y Bandas)",
+    "clase": "Sacerdote",
+    "raza": "Elfo de la Noche",
+    "spec": "Disciplina (Sanador / Subida)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-disc-subida",
+    "summary": "Guía maestra de Elfo de la Noche Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Escudo al cursor (o a ti mismo)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado o pega enemigo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,exists,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder al cursor o a ti",
+        "code": "#showtooltip Infusión de poder\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Renovar al cursor",
+        "code": "#showtooltip Renovar\n/cast [@mouseover,help,nodead][@player] Renovar"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-sacerdote-disciplina",
+    "title": "Gnomo Sacerdote Disciplina (1–60 y Bandas)",
+    "clase": "Sacerdote",
+    "raza": "Gnomo",
+    "spec": "Disciplina (Sanador / Subida)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-disc-subida",
+    "summary": "Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Escudo al cursor (o a ti mismo)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado o pega enemigo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,exists,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder al cursor o a ti",
+        "code": "#showtooltip Infusión de poder\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Renovar al cursor",
+        "code": "#showtooltip Renovar\n/cast [@mouseover,help,nodead][@player] Renovar"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-sacerdote-disciplina",
+    "isBestPick": true,
+    "bestReason": "Rabiar acelera curas de emergencia y escudos en picos de daño de jefes.",
+    "bestReasonEn": "Berserking speeds up emergency heals and shields during heavy boss damage spikes.",
+    "title": "Trol Sacerdote Disciplina (1–60 y Bandas)",
+    "clase": "Sacerdote",
+    "raza": "Trol",
+    "spec": "Disciplina (Sanador / Subida)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-disc-subida",
+    "summary": "Guía maestra de Trol Sacerdote Disciplina (Sanador / Subida) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Escudo al cursor (o a ti mismo)",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Penitencia inteligente (cura aliado o pega enemigo)",
+        "code": "#showtooltip Penitencia\n/cast [@mouseover,exists,nodead][] Penitencia"
+      },
+      {
+        "name": "Infusión de poder al cursor o a ti",
+        "code": "#showtooltip Infusión de poder\n/cast [@mouseover,help,nodead][@player] Infusión de poder"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Renovar al cursor",
+        "code": "#showtooltip Renovar\n/cast [@mouseover,help,nodead][@player] Renovar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar acelera curas de emergencia y escudos en picos de daño de jefes.",
+    "bestPveReasonEn": "Berserking speeds up emergency heals and shields during heavy boss damage spikes."
+  },
+  {
+    "id": "humano-sacerdote-sombras",
+    "isBestPick": true,
+    "bestReason": "Espíritu humano (+10 %) alarga tu maná con Conexión espiritual y Despiadado suma +1 % crítico.",
+    "bestReasonEn": "Human Spirit (+10%) boosts Spirit Tap sustain and Ruthless adds +1% crit.",
+    "title": "Humano Sacerdote Sombras (1–60)",
+    "clase": "Sacerdote",
+    "raza": "Humano",
+    "spec": "Sombras (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "R1bkzV9P_ns",
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-sombras",
+    "summary": "Guía maestra de Humano Sacerdote Sombras (DPS) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos sacerdote-sombras sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Dolor al enemigo bajo el cursor",
+        "code": "#showtooltip Palabra de las Sombras: Dolor\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+      },
+      {
+        "name": "Escudo propio o aliado bajo el cursor",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Silencio al cursor o foco",
+        "code": "#showtooltip Silencio\n/cast [@mouseover,harm,nodead][] Silencio"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Muerte de las Sombras sin romper canal innecesario",
+        "code": "#showtooltip Palabra de las Sombras: muerte\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Espíritu humano (+10 %) alarga tu maná con Conexión espiritual y Despiadado suma +1 % crítico.",
+    "bestPveReasonEn": "Human Spirit (+10%) boosts Spirit Tap sustain and Ruthless adds +1% crit."
+  },
+  {
+    "id": "enano-sacerdote-sombras",
+    "title": "Enano Sacerdote Sombras (1–60)",
+    "clase": "Sacerdote",
+    "raza": "Enano",
+    "spec": "Sombras (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "R1bkzV9P_ns",
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-sombras",
+    "summary": "Guía maestra de Enano Sacerdote Sombras (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos sacerdote-sombras sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Dolor al enemigo bajo el cursor",
+        "code": "#showtooltip Palabra de las Sombras: Dolor\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+      },
+      {
+        "name": "Escudo propio o aliado bajo el cursor",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Silencio al cursor o foco",
+        "code": "#showtooltip Silencio\n/cast [@mouseover,harm,nodead][] Silencio"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Muerte de las Sombras sin romper canal innecesario",
+        "code": "#showtooltip Palabra de las Sombras: muerte\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Forma de piedra te quita venenos y sangrados mientras Resguardo contra el miedo frena a Brujos.",
+    "bestPvpReasonEn": "Stoneform strips poisons and bleeds while Fear Ward denies Warlock fears.",
+    "isBestPick": false
+  },
+  {
+    "id": "elfo-sacerdote-sombras",
+    "title": "Elfo de la Noche Sacerdote Sombras (1–60)",
+    "clase": "Sacerdote",
+    "raza": "Elfo de la Noche",
+    "spec": "Sombras (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "R1bkzV9P_ns",
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-sombras",
+    "summary": "Guía maestra de Elfo de la Noche Sacerdote Sombras (DPS) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos sacerdote-sombras sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Dolor al enemigo bajo el cursor",
+        "code": "#showtooltip Palabra de las Sombras: Dolor\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+      },
+      {
+        "name": "Escudo propio o aliado bajo el cursor",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Silencio al cursor o foco",
+        "code": "#showtooltip Silencio\n/cast [@mouseover,harm,nodead][] Silencio"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Muerte de las Sombras sin romper canal innecesario",
+        "code": "#showtooltip Palabra de las Sombras: muerte\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-sacerdote-sombras",
+    "title": "Gnomo Sacerdote Sombras (1–60)",
+    "clase": "Sacerdote",
+    "raza": "Gnomo",
+    "spec": "Sombras (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "R1bkzV9P_ns",
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-sombras",
+    "summary": "Guía maestra de Gnomo Sacerdote Sombras (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos sacerdote-sombras sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Dolor al enemigo bajo el cursor",
+        "code": "#showtooltip Palabra de las Sombras: Dolor\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+      },
+      {
+        "name": "Escudo propio o aliado bajo el cursor",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Silencio al cursor o foco",
+        "code": "#showtooltip Silencio\n/cast [@mouseover,harm,nodead][] Silencio"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Muerte de las Sombras sin romper canal innecesario",
+        "code": "#showtooltip Palabra de las Sombras: muerte\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-sacerdote-sombras",
+    "title": "Trol Sacerdote Sombras (1–60)",
+    "clase": "Sacerdote",
+    "raza": "Trol",
+    "spec": "Sombras (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "R1bkzV9P_ns",
+    "talentClass": "Sacerdote",
+    "talentPreset": "sacerdote-sombras",
+    "summary": "Guía maestra de Trol Sacerdote Sombras (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos sacerdote-sombras sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Dolor al enemigo bajo el cursor",
+        "code": "#showtooltip Palabra de las Sombras: Dolor\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: Dolor"
+      },
+      {
+        "name": "Escudo propio o aliado bajo el cursor",
+        "code": "#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo"
+      },
+      {
+        "name": "Silencio al cursor o foco",
+        "code": "#showtooltip Silencio\n/cast [@mouseover,harm,nodead][] Silencio"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Muerte de las Sombras sin romper canal innecesario",
+        "code": "#showtooltip Palabra de las Sombras: muerte\n/cast [@mouseover,harm,nodead][] Palabra de las Sombras: muerte"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-mago-escarcha",
+    "title": "Humano Mago Escarcha — Misiones (1–60)",
+    "clase": "Mago",
+    "raza": "Humano",
+    "spec": "Escarcha Misiones",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "Y0apcjlyS-M",
+    "talentClass": "Mago",
+    "talentPreset": "mago-misiones",
+    "summary": "Guía maestra de Humano Mago Escarcha Misiones (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos mago-misiones sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Bloqueo de hielo (entrar y salir con 1 tecla)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Polimorfia al enemigo bajo el cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Contrahechizo cortando tu casteo actual",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-mago-escarcha",
+    "title": "Cielonato Orden Eminente Mago Escarcha — Misiones (1–60)",
+    "clase": "Mago",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Escarcha Misiones",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "Y0apcjlyS-M",
+    "talentClass": "Mago",
+    "talentPreset": "mago-misiones",
+    "summary": "Guía maestra de Cielonato Orden Eminente Mago Escarcha Misiones (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos mago-misiones sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Bloqueo de hielo (entrar y salir con 1 tecla)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Polimorfia al enemigo bajo el cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Contrahechizo cortando tu casteo actual",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Mago Misiones: +2 % celeridad en Descarga de Escarcha y maná constante con Leer línea Ley",
+    "skyborneReasonEn": "Best Skyborne Questing Mage: +2% Frostbolt haste & steady mana from Read Ley Line",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Leer línea Ley mantiene tu maná alto sin parar a beber y +2 % celeridad acelera cada casteo.",
+    "bestPveReasonEn": "Read Ley Line keeps mana high with less drinking and +2% haste speeds up every cast.",
+    "isBestPick": true,
+    "bestReason": "Leer línea Ley mantiene tu maná alto sin parar a beber y +2 % celeridad acelera cada casteo.",
+    "bestReasonEn": "Read Ley Line keeps mana high with less drinking and +2% haste speeds up every cast."
+  },
+  {
+    "id": "orco-mago-escarcha",
+    "title": "Orco Mago Escarcha — Misiones (1–60)",
+    "clase": "Mago",
+    "raza": "Orco",
+    "spec": "Escarcha Misiones",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "Y0apcjlyS-M",
+    "talentClass": "Mago",
+    "talentPreset": "mago-misiones",
+    "summary": "Guía maestra de Orco Mago Escarcha Misiones (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos mago-misiones sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Bloqueo de hielo (entrar y salir con 1 tecla)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Polimorfia al enemigo bajo el cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Contrahechizo cortando tu casteo actual",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-mago-escarcha",
+    "title": "No-Muerto Mago Escarcha — Misiones (1–60)",
+    "clase": "Mago",
+    "raza": "No-Muerto",
+    "spec": "Escarcha Misiones",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "Y0apcjlyS-M",
+    "talentClass": "Mago",
+    "talentPreset": "mago-misiones",
+    "summary": "Guía maestra de No-Muerto Mago Escarcha Misiones (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos mago-misiones sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Bloqueo de hielo (entrar y salir con 1 tecla)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Polimorfia al enemigo bajo el cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Contrahechizo cortando tu casteo actual",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados rompe miedos de Brujos y Sacerdotes, clave en duelos y campos de batalla.",
+    "bestPvpReasonEn": "Will of the Forsaken breaks Warlock and Priest fears, decisive in duels and battlegrounds.",
+    "isBestPick": false
+  },
+  {
+    "id": "humano-mago-fuego",
+    "title": "Humano Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Humano",
+    "spec": "Fuego (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de Humano Mago Fuego (DPS) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Despiadado (+1 % crítico) potencia Racha de Fuego y Espíritu humano (+10 %) sostiene tu maná.",
+    "bestPveReasonEn": "Ruthless (+1% crit) fuels Fire crits while Human Spirit (+10%) sustains mana.",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) potencia Racha de Fuego y Espíritu humano (+10 %) sostiene tu maná.",
+    "bestReasonEn": "Ruthless (+1% crit) fuels Fire crits while Human Spirit (+10%) sustains mana."
+  },
+  {
+    "id": "gnomo-mago-fuego",
+    "isBestPick": false,
+    "title": "Gnomo Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Gnomo",
+    "spec": "Fuego (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de Gnomo Mago Fuego (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape rompe raíces/frenados con 3 s de inmunidad y ¡Eureka! da +10 % de daño.",
+    "bestPvpReasonEn": "Escape Artist breaks roots/slows with 3s immunity and Eureka! adds +10% burst damage."
+  },
+  {
+    "id": "cielonato-alianza-mago-fuego",
+    "title": "Cielonato Orden Eminente Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Fuego (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de Cielonato Orden Eminente Mago Fuego (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "orco-mago-fuego",
+    "title": "Orco Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Orco",
+    "spec": "Fuego (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de Orco Mago Fuego (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-mago-fuego",
+    "title": "No-Muerto Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "No-Muerto",
+    "spec": "Fuego (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de No-Muerto Mago Fuego (DPS) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados te saca de miedo y sueño sin quemar tu abalorio de JcJ.",
+    "bestPvpReasonEn": "Will of the Forsaken breaks Fear and Sleep without burning your PvP trinket.",
+    "isBestPick": false
+  },
+  {
+    "id": "trol-mago-fuego",
+    "isBestPick": true,
+    "bestReason": "Rabiar encaja con Combustión para encadenar Piroexplosiones y Bolas de fuego más rápido en jefes.",
+    "bestReasonEn": "Berserking aligns with Combustion for faster Pyroblasts and Fireballs on bosses.",
+    "title": "Trol Mago Fuego — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Trol",
+    "spec": "Fuego (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-fuego",
+    "summary": "Guía maestra de Trol Mago Fuego (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos mago-fuego sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Combustión + Bola de Fuego",
+        "code": "#showtooltip Combustión\n/cast Combustión\n/cast Bola de Fuego"
+      },
+      {
+        "name": "Polimorfia al cursor",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar encaja con Combustión para encadenar Piroexplosiones y Bolas de fuego más rápido en jefes.",
+    "bestPveReasonEn": "Berserking aligns with Combustion for faster Pyroblasts and Fireballs on bosses."
+  },
+  {
+    "id": "humano-mago-arcano",
+    "title": "Humano Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Humano",
+    "spec": "Arcano (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de Humano Mago Arcano (DPS) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-mago-arcano",
+    "isBestPick": true,
+    "bestReason": "Mente expansiva (+10 % maná máximo) y ¡Eureka! (−10 % coste) son perfectos para quemar Explosión Arcana.",
+    "bestReasonEn": "Expansive Mind (+10% max mana) and Eureka! (-10% cost) shine during Arcane Blast burn phases.",
+    "title": "Gnomo Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Gnomo",
+    "spec": "Arcano (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de Gnomo Mago Arcano (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Mente expansiva (+10 % maná máximo) y ¡Eureka! (−10 % coste) son perfectos para quemar Explosión Arcana.",
+    "bestPveReasonEn": "Expansive Mind (+10% max mana) and Eureka! (-10% cost) shine during Arcane Blast burn phases.",
+    "bestPvpReason": "Artista del escape con 3 s de inmunidad te mantiene a rango mientras rematas con +10 % maná.",
+    "bestPvpReasonEn": "Escape Artist with 3s immunity keeps you at range while bursting off a +10% mana pool."
+  },
+  {
+    "id": "cielonato-alianza-mago-arcano",
+    "title": "Cielonato Orden Eminente Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Arcano (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de Cielonato Orden Eminente Mago Arcano (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "orco-mago-arcano",
+    "title": "Orco Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Orco",
+    "spec": "Arcano (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de Orco Mago Arcano (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-mago-arcano",
+    "title": "No-Muerto Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "No-Muerto",
+    "spec": "Arcano (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de No-Muerto Mago Arcano (DPS) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados corta el control mental de Sacerdotes y Brujos en combates rápidos.",
+    "bestPvpReasonEn": "Will of the Forsaken shuts down Priest and Warlock CC in fast skirmishes.",
+    "isBestPick": false
+  },
+  {
+    "id": "trol-mago-arcano",
+    "isBestPick": true,
+    "bestReason": "Rabiar comprime tu ventana de Explosión Arcana y Misiles en el momento de máximo daño.",
+    "bestReasonEn": "Berserking compresses your Arcane Blast and Missiles burst window for peak DPS.",
+    "title": "Trol Mago Arcano — DPS (1–60 y Bandas)",
+    "clase": "Mago",
+    "raza": "Trol",
+    "spec": "Arcano (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Mago",
+    "talentPreset": "mago-arcano",
+    "summary": "Guía maestra de Trol Mago Arcano (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos mago-arcano sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Ráfaga Arcana (Poder Arcano + Presencia mental + Piroexplosión)",
+        "code": "#showtooltip Poder Arcano\n/cast Poder Arcano\n/cast Presencia mental\n/cast Piroexplosión"
+      },
+      {
+        "name": "Cólera Arcana rápida",
+        "code": "#showtooltip Cólera Arcana\n/cast [@mouseover,harm,nodead][] Cólera Arcana"
+      },
+      {
+        "name": "Contrahechizo cortando casteo",
+        "code": "#showtooltip Contrahechizo\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contrahechizo"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar comprime tu ventana de Explosión Arcana y Misiles en el momento de máximo daño.",
+    "bestPveReasonEn": "Berserking compresses your Arcane Blast and Missiles burst window for peak DPS."
+  },
+  {
+    "id": "humano-mago-aoe",
+    "title": "Humano Mago Farm AoE — Sin Ventisca (1–60)",
+    "clase": "Mago",
+    "raza": "Humano",
+    "spec": "Farm AoE Sin Ventisca",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "To8wDXnnwDs",
+    "talentClass": "Mago",
+    "talentPreset": "mago-aoe",
+    "summary": "Guía maestra de Humano Mago Farm AoE Sin Ventisca (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos mago-aoe sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Bloqueo de hielo (doble toque entrar y salir)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Varita sin cancelarse (Nv. 5–13)",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Polimorfia al cursor (para pulls difíciles)",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-mago-aoe",
+    "isBestPick": false,
+    "title": "Gnomo Mago Farm AoE — Sin Ventisca (1–60)",
+    "clase": "Mago",
+    "raza": "Gnomo",
+    "spec": "Farm AoE Sin Ventisca",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "To8wDXnnwDs",
+    "talentClass": "Mago",
+    "talentPreset": "mago-aoe",
+    "summary": "Guía maestra de Gnomo Mago Farm AoE Sin Ventisca (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos mago-aoe sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Bloqueo de hielo (doble toque entrar y salir)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Varita sin cancelarse (Nv. 5–13)",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Polimorfia al cursor (para pulls difíciles)",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape rompe raíces y frenados con 3 s de inmunidad, más +10 % maná máximo.",
+    "bestPvpReasonEn": "Escape Artist breaks roots and slows with 3s immunity plus +10% max mana."
+  },
+  {
+    "id": "cielonato-alianza-mago-aoe",
+    "title": "Cielonato Orden Eminente Mago Farm AoE — Sin Ventisca (1–60)",
+    "clase": "Mago",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Farm AoE Sin Ventisca",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "To8wDXnnwDs",
+    "talentClass": "Mago",
+    "talentPreset": "mago-aoe",
+    "summary": "Guía maestra de Cielonato Orden Eminente Mago Farm AoE Sin Ventisca (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos mago-aoe sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Bloqueo de hielo (doble toque entrar y salir)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Varita sin cancelarse (Nv. 5–13)",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Polimorfia al cursor (para pulls difíciles)",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Mago AoE: Leer línea Ley duplica tu regeneración de maná 1 h, +2 % celeridad y Caminar en el aire para agrupar seguro",
+    "skyborneReasonEn": "Best Skyborne AoE Mage: Read Ley Line doubles mana regen for 1h, +2% haste & Walk on Air gliding",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad) y Leer línea Ley duplican tu regeneración de maná en pulls AoE.",
+    "bestPveReasonEn": "Wind Blessed (+2% haste) and Read Ley Line double mana regen across chained AoE pulls.",
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad) y Leer línea Ley duplican tu regeneración de maná en pulls AoE.",
+    "bestReasonEn": "Wind Blessed (+2% haste) and Read Ley Line double mana regen across chained AoE pulls."
+  },
+  {
+    "id": "orco-mago-aoe",
+    "title": "Orco Mago Farm AoE — Sin Ventisca (1–60)",
+    "clase": "Mago",
+    "raza": "Orco",
+    "spec": "Farm AoE Sin Ventisca",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "To8wDXnnwDs",
+    "talentClass": "Mago",
+    "talentPreset": "mago-aoe",
+    "summary": "Guía maestra de Orco Mago Farm AoE Sin Ventisca (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos mago-aoe sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Bloqueo de hielo (doble toque entrar y salir)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Varita sin cancelarse (Nv. 5–13)",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Polimorfia al cursor (para pulls difíciles)",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-mago-aoe",
+    "title": "No-Muerto Mago Farm AoE — Sin Ventisca (1–60)",
+    "clase": "Mago",
+    "raza": "No-Muerto",
+    "spec": "Farm AoE Sin Ventisca",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "To8wDXnnwDs",
+    "talentClass": "Mago",
+    "talentPreset": "mago-aoe",
+    "summary": "Guía maestra de No-Muerto Mago Farm AoE Sin Ventisca (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos mago-aoe sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Bloqueo de hielo (doble toque entrar y salir)",
+        "code": "#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo"
+      },
+      {
+        "name": "Varita sin cancelarse (Nv. 5–13)",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Nova de Escarcha rápida",
+        "code": "#showtooltip Nova de Escarcha\n/stopcasting\n/cast Nova de Escarcha"
+      },
+      {
+        "name": "Polimorfia al cursor (para pulls difíciles)",
+        "code": "#showtooltip Polimorfia\n/cast [@mouseover,harm,nodead][] Polimorfia"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Voluntad de los Renegados rompe miedo, embeleso y sueño, y Canibalizar te recupera entre peleas.",
+    "bestPvpReasonEn": "Will of the Forsaken breaks Fear, Charm and Sleep while Cannibalize tops you off between fights.",
+    "isBestPick": false
+  },
+  {
+    "id": "enano-guerrero-armas",
+    "title": "Enano Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Enano",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Enano Guerrero Armas / Furia (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "elfo-guerrero-armas",
+    "title": "Elfo de la Noche Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Elfo de la Noche",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Elfo de la Noche Guerrero Armas / Furia (DPS) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-guerrero-armas",
+    "title": "Gnomo Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Gnomo",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Gnomo Guerrero Armas / Furia (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape rompe Nova de escarcha y raíces con 3 s de inmunidad para no quedarte clavado.",
+    "bestPvpReasonEn": "Escape Artist breaks Frost Nova and roots with 3s immunity so casters cannot kite you.",
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-guerrero-armas",
+    "title": "Cielonato Orden Eminente Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Cielonato Orden Eminente Guerrero Armas / Furia (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Guerrero Alianza: +2 % celeridad agiliza armas 2H pesadas y Caminar en el aire evita daño por caída",
+    "skyborneReasonEn": "Best Alliance Skyborne Warrior: +2% haste smooths heavy 2H swings & Walk on Air prevents fall damage",
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-guerrero-armas",
+    "title": "No-Muerto Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "No-Muerto",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de No-Muerto Guerrero Armas / Furia (DPS) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "tauren-guerrero-armas",
+    "title": "Tauren Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Tauren",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Tauren Guerrero Armas / Furia (DPS) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-guerrero-armas",
+    "title": "Trol Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Trol",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Trol Guerrero Armas / Furia (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-guerrero-armas",
+    "title": "Cielonato Formavientos Guerrero Armas 2H (1–60 y Furia Nv. 60)",
+    "clase": "Guerrero",
+    "raza": "Cielonato Formavientos",
+    "spec": "Armas / Furia (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "blrOiJqU1uo",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-armas-2h",
+    "summary": "Guía maestra de Cielonato Formavientos Guerrero Armas / Furia (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos guerrero-armas-2h sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Embestir + ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Golpe mortal con ataque automático",
+        "code": "#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal"
+      },
+      {
+        "name": "Combo 1v2 (Golpes de barrido + Torbellino)",
+        "code": "#showtooltip Golpes de barrido\n/cast Actitud de batalla\n/cast Golpes de barrido"
+      },
+      {
+        "name": "Cambio a Abrumar instantáneo",
+        "code": "#showtooltip Abrumar\n/cast Actitud de batalla\n/cast Abrumar"
+      },
+      {
+        "name": "Ejecutar automático",
+        "code": "#showtooltip Ejecutar\n/startattack\n/cast Ejecutar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Guerrero Horda: +2 % celeridad en armas 2H, +5 % contra Elementales y +30 % velocidad en ruta",
+    "skyborneReasonEn": "Best Horde Skyborne Warrior: +2% 2H haste, +5% vs Elementals & +30% route speed",
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-guerrero-proteccion",
+    "title": "Humano Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Humano",
+    "spec": "Protección (Tanque)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Humano Guerrero Protección (Tanque) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "enano-guerrero-proteccion",
+    "isBestPick": true,
+    "bestReason": "Forma de piedra (−10 % daño físico 8 s) y limpia sangrados, venenos y enfermedades en jefes duros.",
+    "bestReasonEn": "Stoneform (-10% physical damage for 8s) clears bleeds, poisons and diseases on tough bosses.",
+    "title": "Enano Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Enano",
+    "spec": "Protección (Tanque)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Enano Guerrero Protección (Tanque) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Forma de piedra (−10 % daño físico 8 s) y limpia sangrados, venenos y enfermedades en jefes duros.",
+    "bestPveReasonEn": "Stoneform (-10% physical damage for 8s) clears bleeds, poisons and diseases on tough bosses."
+  },
+  {
+    "id": "elfo-guerrero-proteccion",
+    "title": "Elfo de la Noche Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Elfo de la Noche",
+    "spec": "Protección (Tanque)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Elfo de la Noche Guerrero Protección (Tanque) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-guerrero-proteccion",
+    "title": "Gnomo Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Gnomo",
+    "spec": "Protección (Tanque)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Gnomo Guerrero Protección (Tanque) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Artista del escape (+3 s inmunidad) y +10 % ira máxima impiden que te controlen en el centro de la pelea.",
+    "bestPvpReasonEn": "Escape Artist (3s immunity) plus +10% max rage prevent casters from locking you down.",
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-guerrero-proteccion",
+    "title": "Cielonato Orden Eminente Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Protección (Tanque)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Cielonato Orden Eminente Guerrero Protección (Tanque) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-guerrero-proteccion",
+    "title": "No-Muerto Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "No-Muerto",
+    "spec": "Protección (Tanque)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de No-Muerto Guerrero Protección (Tanque) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "tauren-guerrero-proteccion",
+    "isBestPick": true,
+    "bestReason": "Robustez (+5 % vida máxima) y Pisotón de guerra en área dan el mejor margen ante jefes y pulls grandes.",
+    "bestReasonEn": "Endurance (+5% max health) and AoE War Stomp give the safest buffer on bosses and large packs.",
+    "title": "Tauren Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Tauren",
+    "spec": "Protección (Tanque)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Tauren Guerrero Protección (Tanque) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Robustez (+5 % vida máxima) y Pisotón de guerra en área dan el mejor margen ante jefes y pulls grandes.",
+    "bestPveReasonEn": "Endurance (+5% max health) and AoE War Stomp give the safest buffer on bosses and large packs."
+  },
+  {
+    "id": "trol-guerrero-proteccion",
+    "title": "Trol Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Trol",
+    "spec": "Protección (Tanque)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Trol Guerrero Protección (Tanque) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-guerrero-proteccion",
+    "title": "Cielonato Formavientos Guerrero Protección — Tanque (1–60)",
+    "clase": "Guerrero",
+    "raza": "Cielonato Formavientos",
+    "spec": "Protección (Tanque)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "1MEMQ_xQ7sE",
+    "talentClass": "Guerrero",
+    "talentPreset": "guerrero-prot",
+    "summary": "Guía maestra de Cielonato Formavientos Guerrero Protección (Tanque) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos guerrero-prot sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Irritar bajo el cursor (pasa a Actitud defensiva)",
+        "code": "#showtooltip Irritar\n/startattack [harm,nodead]\n/cast Actitud defensiva\n/cast [@mouseover,harm,nodead] Irritar"
+      },
+      {
+        "name": "Embestir con ataque automático",
+        "code": "#showtooltip Embestir\n/cast Embestir\n/startattack"
+      },
+      {
+        "name": "Bloquear con escudo + Revancha en 1 tecla",
+        "code": "#showtooltip Revancha\n/cast Bloquear con escudo\n/cast Revancha"
+      },
+      {
+        "name": "Muro de escudo de emergencia",
+        "code": "#showtooltip Muro de escudo\n/cast Actitud defensiva\n/cast Muro de escudo"
+      },
+      {
+        "name": "Azote de escudo (cortar hechizos)",
+        "code": "#showtooltip Azote de escudo\n/cast [@mouseover,harm,nodead][] Azote de escudo"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "enano-paladin-ret",
+    "title": "Enano Paladín Retribución (1–60)",
+    "clase": "Paladín",
+    "raza": "Enano",
+    "spec": "Retribución (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "1yxXp1mFdrs",
+    "talentClass": "Paladín",
+    "talentPreset": "paladin-ret",
+    "summary": "Guía maestra de Enano Paladín Retribución (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos paladin-ret sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Arrepentimiento + Sentencia (doble daño)",
+        "code": "#showtooltip Arrepentimiento\n/cast Arrepentimiento\n/cast Sentencia"
+      },
+      {
+        "name": "Golpe Sagrado + ataque automático",
+        "code": "#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado"
+      },
+      {
+        "name": "Aturdir + Sentencia",
+        "code": "#showtooltip Martillo de justicia\n/cast Martillo de justicia\n/cast Sentencia"
+      },
+      {
+        "name": "Bendición de Protección propia (pánico)",
+        "code": "#showtooltip Bendición de Protección\n/cast [@player] Bendición de Protección"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-paladin-sagrado",
+    "isBestPick": true,
+    "bestReason": "Espíritu humano (+10 %) y Despiadado (+1 % crítico) alimentan Destello de Luz y tu maná en banda.",
+    "bestReasonEn": "Human Spirit (+10%) and Ruthless (+1% crit) fuel Flash of Light crits and mana.",
+    "title": "Humano Paladín Sagrado — Sanador (1–60 y Bandas)",
+    "clase": "Paladín",
+    "raza": "Humano",
+    "spec": "Sagrado (Sanador)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Paladín",
+    "talentPreset": "paladin-sagrado",
+    "summary": "Guía maestra de Humano Paladín Sagrado (Sanador) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos paladin-sagrado sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Choque Sagrado inteligente (cura o pega)",
+        "code": "#showtooltip Choque Sagrado\n/cast [@mouseover,exists,nodead][] Choque Sagrado"
+      },
+      {
+        "name": "Destello de Luz al cursor",
+        "code": "#showtooltip Destello de Luz\n/cast [@mouseover,help,nodead][@player] Destello de Luz"
+      },
+      {
+        "name": "Favor divino + Luz Sagrada (crítico 100 %)",
+        "code": "#showtooltip Favor divino\n/cast Favor divino\n/cast [@mouseover,help,nodead][@player] Luz Sagrada"
+      },
+      {
+        "name": "Juramento de luz al cursor o foco",
+        "code": "#showtooltip Juramento de luz\n/cast [@mouseover,help,nodead][@player] Juramento de luz"
+      },
+      {
+        "name": "Limpiar al cursor",
+        "code": "#showtooltip Limpiar\n/cast [@mouseover,help,nodead][@player] Limpiar"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Espíritu humano (+10 %) y Despiadado (+1 % crítico) alimentan Destello de Luz y tu maná en banda.",
+    "bestPveReasonEn": "Human Spirit (+10%) and Ruthless (+1% crit) fuel Flash of Light crits and mana."
+  },
+  {
+    "id": "enano-paladin-sagrado",
+    "title": "Enano Paladín Sagrado — Sanador (1–60 y Bandas)",
+    "clase": "Paladín",
+    "raza": "Enano",
+    "spec": "Sagrado (Sanador)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Paladín",
+    "talentPreset": "paladin-sagrado",
+    "summary": "Guía maestra de Enano Paladín Sagrado (Sanador) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos paladin-sagrado sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Choque Sagrado inteligente (cura o pega)",
+        "code": "#showtooltip Choque Sagrado\n/cast [@mouseover,exists,nodead][] Choque Sagrado"
+      },
+      {
+        "name": "Destello de Luz al cursor",
+        "code": "#showtooltip Destello de Luz\n/cast [@mouseover,help,nodead][@player] Destello de Luz"
+      },
+      {
+        "name": "Favor divino + Luz Sagrada (crítico 100 %)",
+        "code": "#showtooltip Favor divino\n/cast Favor divino\n/cast [@mouseover,help,nodead][@player] Luz Sagrada"
+      },
+      {
+        "name": "Juramento de luz al cursor o foco",
+        "code": "#showtooltip Juramento de luz\n/cast [@mouseover,help,nodead][@player] Juramento de luz"
+      },
+      {
+        "name": "Limpiar al cursor",
+        "code": "#showtooltip Limpiar\n/cast [@mouseover,help,nodead][@player] Limpiar"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Forma de piedra limpia venenos y sangrados y reduce el daño físico 10 % durante 8 s.",
+    "bestPvpReasonEn": "Stoneform clears poisons and bleeds while cutting physical damage by 10% for 8s.",
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-paladin-sagrado",
+    "isBestPick": true,
+    "bestReason": "Única raza Paladín en Horda: Voluntad de los Renegados salva curaciones ante miedos de jefes.",
+    "bestReasonEn": "Only Horde Paladin race: Will of the Forsaken saves heals against boss fears.",
+    "title": "No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)",
+    "clase": "Paladín",
+    "raza": "No-Muerto",
+    "spec": "Sagrado (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Paladín",
+    "talentPreset": "paladin-sagrado",
+    "summary": "Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos paladin-sagrado sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Choque Sagrado inteligente (cura o pega)",
+        "code": "#showtooltip Choque Sagrado\n/cast [@mouseover,exists,nodead][] Choque Sagrado"
+      },
+      {
+        "name": "Destello de Luz al cursor",
+        "code": "#showtooltip Destello de Luz\n/cast [@mouseover,help,nodead][@player] Destello de Luz"
+      },
+      {
+        "name": "Favor divino + Luz Sagrada (crítico 100 %)",
+        "code": "#showtooltip Favor divino\n/cast Favor divino\n/cast [@mouseover,help,nodead][@player] Luz Sagrada"
+      },
+      {
+        "name": "Juramento de luz al cursor o foco",
+        "code": "#showtooltip Juramento de luz\n/cast [@mouseover,help,nodead][@player] Juramento de luz"
+      },
+      {
+        "name": "Limpiar al cursor",
+        "code": "#showtooltip Limpiar\n/cast [@mouseover,help,nodead][@player] Limpiar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Única raza Paladín en Horda: Voluntad de los Renegados salva curaciones ante miedos de jefes.",
+    "bestPveReasonEn": "Only Horde Paladin race: Will of the Forsaken saves heals against boss fears.",
+    "bestPvpReason": "Voluntad de los Renegados y Canibalizar te mantienen vivo en peleas largas de JcJ.",
+    "bestPvpReasonEn": "Will of the Forsaken and Cannibalize sustain you through long PvP fights."
+  },
+  {
+    "id": "tauren-chaman-mejora",
+    "title": "Tauren Chamán Mejora (1–60)",
+    "clase": "Chamán",
+    "raza": "Tauren",
+    "spec": "Mejora (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "uk3c1-CjHsk",
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-mejora",
+    "summary": "Guía maestra de Tauren Chamán Mejora (DPS) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos chaman-mejora sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Interrumpir con Choque de tierra al cursor",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra"
+      },
+      {
+        "name": "Golpe de tormenta + ataque automático",
+        "code": "#showtooltip Golpe de tormenta\n/startattack\n/cast Golpe de tormenta"
+      },
+      {
+        "name": "Onda inferior de curación al cursor",
+        "code": "#showtooltip Onda inferior de curación\n/cast [@mouseover,help,nodead][@player] Onda inferior de curación"
+      },
+      {
+        "name": "Choque de llamas al cursor",
+        "code": "#showtooltip Choque de llamas\n/cast [@mouseover,harm,nodead][] Choque de llamas"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-chaman-mejora",
+    "title": "Trol Chamán Mejora (1–60)",
+    "clase": "Chamán",
+    "raza": "Trol",
+    "spec": "Mejora (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "uk3c1-CjHsk",
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-mejora",
+    "summary": "Guía maestra de Trol Chamán Mejora (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos chaman-mejora sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Interrumpir con Choque de tierra al cursor",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra"
+      },
+      {
+        "name": "Golpe de tormenta + ataque automático",
+        "code": "#showtooltip Golpe de tormenta\n/startattack\n/cast Golpe de tormenta"
+      },
+      {
+        "name": "Onda inferior de curación al cursor",
+        "code": "#showtooltip Onda inferior de curación\n/cast [@mouseover,help,nodead][@player] Onda inferior de curación"
+      },
+      {
+        "name": "Choque de llamas al cursor",
+        "code": "#showtooltip Choque de llamas\n/cast [@mouseover,harm,nodead][] Choque de llamas"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "tauren-chaman-elem",
+    "title": "Tauren Chamán Elemental (1–60)",
+    "clase": "Chamán",
+    "raza": "Tauren",
+    "spec": "Elemental (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-elem",
+    "summary": "Guía maestra de Tauren Chamán Elemental (DPS) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos chaman-elem sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Maestría de Relámpago + Cadena de relámpagos",
+        "code": "#showtooltip Maestría de Relámpago\n/cast Maestría de Relámpago\n/cast Cadena de relámpagos"
+      },
+      {
+        "name": "Choque de tierra al cursor (corte)",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra"
+      },
+      {
+        "name": "Choque de llamas al cursor",
+        "code": "#showtooltip Choque de llamas\n/cast [@mouseover,harm,nodead][] Choque de llamas"
+      },
+      {
+        "name": "Onda inferior de curación al cursor",
+        "code": "#showtooltip Onda inferior de curación\n/cast [@mouseover,help,nodead][@player] Onda inferior de curación"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-chaman-elem",
+    "isBestPick": true,
+    "bestReason": "Rabiar acelera tu ráfaga de Descarga de relámpagos y Cadena de relámpagos en cada jefe.",
+    "bestReasonEn": "Berserking speeds up Lightning Bolt and Chain Lightning burst on bosses.",
+    "title": "Trol Chamán Elemental (1–60)",
+    "clase": "Chamán",
+    "raza": "Trol",
+    "spec": "Elemental (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-elem",
+    "summary": "Guía maestra de Trol Chamán Elemental (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos chaman-elem sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Maestría de Relámpago + Cadena de relámpagos",
+        "code": "#showtooltip Maestría de Relámpago\n/cast Maestría de Relámpago\n/cast Cadena de relámpagos"
+      },
+      {
+        "name": "Choque de tierra al cursor (corte)",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra"
+      },
+      {
+        "name": "Choque de llamas al cursor",
+        "code": "#showtooltip Choque de llamas\n/cast [@mouseover,harm,nodead][] Choque de llamas"
+      },
+      {
+        "name": "Onda inferior de curación al cursor",
+        "code": "#showtooltip Onda inferior de curación\n/cast [@mouseover,help,nodead][@player] Onda inferior de curación"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar acelera tu ráfaga de Descarga de relámpagos y Cadena de relámpagos en cada jefe.",
+    "bestPveReasonEn": "Berserking speeds up Lightning Bolt and Chain Lightning burst on bosses."
+  },
+  {
+    "id": "cielonato-horda-chaman-elem",
+    "title": "Cielonato Formavientos Chamán Elemental (1–60)",
+    "clase": "Chamán",
+    "raza": "Cielonato Formavientos",
+    "spec": "Elemental (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-elem",
+    "summary": "Guía maestra de Cielonato Formavientos Chamán Elemental (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos chaman-elem sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Maestría de Relámpago + Cadena de relámpagos",
+        "code": "#showtooltip Maestría de Relámpago\n/cast Maestría de Relámpago\n/cast Cadena de relámpagos"
+      },
+      {
+        "name": "Choque de tierra al cursor (corte)",
+        "code": "#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra"
+      },
+      {
+        "name": "Choque de llamas al cursor",
+        "code": "#showtooltip Choque de llamas\n/cast [@mouseover,harm,nodead][] Choque de llamas"
+      },
+      {
+        "name": "Onda inferior de curación al cursor",
+        "code": "#showtooltip Onda inferior de curación\n/cast [@mouseover,help,nodead][@player] Onda inferior de curación"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "tauren-chaman-rest",
+    "title": "Tauren Chamán Restauración — Sanador (1–60)",
+    "clase": "Chamán",
+    "raza": "Tauren",
+    "spec": "Restauración (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-rest",
+    "summary": "Guía maestra de Tauren Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos chaman-rest sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Mareas vivas al cursor",
+        "code": "#showtooltip Mareas vivas\n/cast [@mouseover,help,nodead][@player] Mareas vivas"
+      },
+      {
+        "name": "Sanación en cadena al cursor",
+        "code": "#showtooltip Sanación en cadena\n/cast [@mouseover,help,nodead][@player] Sanación en cadena"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Onda de curación)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Onda de curación"
+      },
+      {
+        "name": "Purgar enemigo al cursor",
+        "code": "#showtooltip Purgar\n/cast [@mouseover,harm,nodead][] Purgar"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-chaman-rest",
+    "isBestPick": true,
+    "bestReason": "Rabiar dispara curas más rápidas en los momentos críticos de daño de banda.",
+    "bestReasonEn": "Berserking pushes faster heals during critical raid damage spikes.",
+    "title": "Trol Chamán Restauración — Sanador (1–60)",
+    "clase": "Chamán",
+    "raza": "Trol",
+    "spec": "Restauración (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-rest",
+    "summary": "Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos chaman-rest sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Mareas vivas al cursor",
+        "code": "#showtooltip Mareas vivas\n/cast [@mouseover,help,nodead][@player] Mareas vivas"
+      },
+      {
+        "name": "Sanación en cadena al cursor",
+        "code": "#showtooltip Sanación en cadena\n/cast [@mouseover,help,nodead][@player] Sanación en cadena"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Onda de curación)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Onda de curación"
+      },
+      {
+        "name": "Purgar enemigo al cursor",
+        "code": "#showtooltip Purgar\n/cast [@mouseover,harm,nodead][] Purgar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar dispara curas más rápidas en los momentos críticos de daño de banda.",
+    "bestPveReasonEn": "Berserking pushes faster heals during critical raid damage spikes."
+  },
+  {
+    "id": "cielonato-horda-chaman-rest",
+    "title": "Cielonato Formavientos Chamán Restauración — Sanador (1–60)",
+    "clase": "Chamán",
+    "raza": "Cielonato Formavientos",
+    "spec": "Restauración (Sanador)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": null,
+    "talentClass": "Chamán",
+    "talentPreset": "chaman-rest",
+    "summary": "Guía maestra de Cielonato Formavientos Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos chaman-rest sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Mareas vivas al cursor",
+        "code": "#showtooltip Mareas vivas\n/cast [@mouseover,help,nodead][@player] Mareas vivas"
+      },
+      {
+        "name": "Sanación en cadena al cursor",
+        "code": "#showtooltip Sanación en cadena\n/cast [@mouseover,help,nodead][@player] Sanación en cadena"
+      },
+      {
+        "name": "Emergencia (Rapidez de la Naturaleza + Onda de curación)",
+        "code": "#showtooltip Rapidez de la Naturaleza\n/cast Rapidez de la Naturaleza\n/cast [@mouseover,help,nodead][@player] Onda de curación"
+      },
+      {
+        "name": "Purgar enemigo al cursor",
+        "code": "#showtooltip Purgar\n/cast [@mouseover,harm,nodead][] Purgar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "enano-picaro",
+    "title": "Enano Pícaro Combate (1–60)",
+    "clase": "Pícaro",
+    "raza": "Enano",
+    "spec": "Combate (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "izIBlEAZbn4",
+    "talentClass": "Pícaro",
+    "talentPreset": "picaro-combate",
+    "summary": "Guía maestra de Enano Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Robar en sigilo + Golpe siniestro automático",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga doble (Ráfaga con espada + Subidón de adrenalina)",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón de adrenalina"
+      },
+      {
+        "name": "Patada cortando casteo al cursor",
+        "code": "#showtooltip Patada\n/cast [@mouseover,harm,nodead][] Patada"
+      },
+      {
+        "name": "Ceguera rápida al cursor",
+        "code": "#showtooltip Ceguera\n/cast [@mouseover,harm,nodead][] Ceguera"
+      },
+      {
+        "name": "Esfumar de emergencia",
+        "code": "#showtooltip Esfumar\n/stopattack\n/cast Esfumar"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-picaro",
+    "title": "Cielonato Orden Eminente Pícaro Combate (1–60)",
+    "clase": "Pícaro",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Combate (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "izIBlEAZbn4",
+    "talentClass": "Pícaro",
+    "talentPreset": "picaro-combate",
+    "summary": "Guía maestra de Cielonato Orden Eminente Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Robar en sigilo + Golpe siniestro automático",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga doble (Ráfaga con espada + Subidón de adrenalina)",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón de adrenalina"
+      },
+      {
+        "name": "Patada cortando casteo al cursor",
+        "code": "#showtooltip Patada\n/cast [@mouseover,harm,nodead][] Patada"
+      },
+      {
+        "name": "Ceguera rápida al cursor",
+        "code": "#showtooltip Ceguera\n/cast [@mouseover,harm,nodead][] Ceguera"
+      },
+      {
+        "name": "Esfumar de emergencia",
+        "code": "#showtooltip Esfumar\n/stopattack\n/cast Esfumar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Pícaro Alianza: +2 % celeridad en golpes blancos dispara más venenos y energía fluida",
+    "skyborneReasonEn": "Best Alliance Skyborne Rogue: +2% melee haste triggers more poisons & smooth combat flow",
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-picaro",
+    "title": "Trol Pícaro Combate (1–60)",
+    "clase": "Pícaro",
+    "raza": "Trol",
+    "spec": "Combate (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "izIBlEAZbn4",
+    "talentClass": "Pícaro",
+    "talentPreset": "picaro-combate",
+    "summary": "Guía maestra de Trol Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Robar en sigilo + Golpe siniestro automático",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga doble (Ráfaga con espada + Subidón de adrenalina)",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón de adrenalina"
+      },
+      {
+        "name": "Patada cortando casteo al cursor",
+        "code": "#showtooltip Patada\n/cast [@mouseover,harm,nodead][] Patada"
+      },
+      {
+        "name": "Ceguera rápida al cursor",
+        "code": "#showtooltip Ceguera\n/cast [@mouseover,harm,nodead][] Ceguera"
+      },
+      {
+        "name": "Esfumar de emergencia",
+        "code": "#showtooltip Esfumar\n/stopattack\n/cast Esfumar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-picaro",
+    "title": "Cielonato Formavientos Pícaro Combate (1–60)",
+    "clase": "Pícaro",
+    "raza": "Cielonato Formavientos",
+    "spec": "Combate (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "izIBlEAZbn4",
+    "talentClass": "Pícaro",
+    "talentPreset": "picaro-combate",
+    "summary": "Guía maestra de Cielonato Formavientos Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Robar en sigilo + Golpe siniestro automático",
+        "code": "#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Golpe siniestro"
+      },
+      {
+        "name": "Ráfaga doble (Ráfaga con espada + Subidón de adrenalina)",
+        "code": "#showtooltip Ráfaga con espada\n/cast Ráfaga con espada\n/cast Subidón de adrenalina"
+      },
+      {
+        "name": "Patada cortando casteo al cursor",
+        "code": "#showtooltip Patada\n/cast [@mouseover,harm,nodead][] Patada"
+      },
+      {
+        "name": "Ceguera rápida al cursor",
+        "code": "#showtooltip Ceguera\n/cast [@mouseover,harm,nodead][] Ceguera"
+      },
+      {
+        "name": "Esfumar de emergencia",
+        "code": "#showtooltip Esfumar\n/stopattack\n/cast Esfumar"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Pícaro Horda: +2 % celeridad cuerpo a cuerpo, +5 % contra Elementales y +30 % velocidad con Visión Cielonata",
+    "skyborneReasonEn": "Best Horde Skyborne Rogue: +2% melee haste, +5% vs Elementals & +30% Skysight speed",
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-cazador-bm",
+    "title": "Humano Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Humano",
+    "spec": "Dominio de Bestias",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Humano Cazador Dominio de Bestias (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "enano-cazador-bm",
+    "title": "Enano Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Enano",
+    "spec": "Dominio de Bestias",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Enano Cazador Dominio de Bestias (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-cazador-bm",
+    "title": "Cielonato Orden Eminente Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Dominio de Bestias",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Cielonato Orden Eminente Cazador Dominio de Bestias (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Cazador Alianza: +2 % celeridad de disparo y Leer línea Ley para curar mascota y disparar sin parar",
+    "skyborneReasonEn": "Best Alliance Skyborne Hunter: +2% ranged haste & Read Ley Line for nonstop shots",
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Bendición del viento (+2 % celeridad a distancia) y Leer línea Ley eliminan pausas entre pulls.",
+    "bestPveReasonEn": "Wind Blessed (+2% ranged haste) and Read Ley Line cut drinking downtime between pulls.",
+    "isBestPick": true,
+    "bestReason": "Bendición del viento (+2 % celeridad a distancia) y Leer línea Ley eliminan pausas entre pulls.",
+    "bestReasonEn": "Wind Blessed (+2% ranged haste) and Read Ley Line cut drinking downtime between pulls."
+  },
+  {
+    "id": "tauren-cazador-bm",
+    "title": "Tauren Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Tauren",
+    "spec": "Dominio de Bestias",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Tauren Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-cazador-bm",
+    "title": "Trol Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Trol",
+    "spec": "Dominio de Bestias",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-horda-cazador-bm",
+    "title": "Cielonato Formavientos Cazador Dominio de Bestias (1–60)",
+    "clase": "Cazador",
+    "raza": "Cielonato Formavientos",
+    "spec": "Dominio de Bestias",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-bm",
+    "summary": "Guía maestra de Cielonato Formavientos Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Apertura universal (mascota + auto-disparo)",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Invocar halcón + ataque mascota",
+        "code": "#showtooltip Invocar halcón\n/petattack\n/cast Invocar halcón"
+      },
+      {
+        "name": "Ráfaga (Cólera de las bestias + Fuego rápido)",
+        "code": "#showtooltip Cólera de las bestias\n/cast Cólera de las bestias\n/cast Fuego rápido"
+      },
+      {
+        "name": "Fingir muerte limpio (reinicio real)",
+        "code": "#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isSkybornePick": true,
+    "skyborneReason": "Mejor Cielonato Cazador Horda: +2 % celeridad a distancia y +30 % velocidad con Visión Cielonata para kitear",
+    "skyborneReasonEn": "Best Horde Skyborne Hunter: +2% ranged haste & +30% Skysight speed for kiting",
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-cazador-punteria",
+    "title": "Humano Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Humano",
+    "spec": "Puntería (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Humano Cazador Puntería (DPS) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Despiadado (+1 % crítico) potencia cada Disparo de puntería y Espíritu humano sostiene tu maná.",
+    "bestPveReasonEn": "Ruthless (+1% crit) boosts every Aimed Shot and Human Spirit helps sustain mana.",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) potencia cada Disparo de puntería y Espíritu humano sostiene tu maná.",
+    "bestReasonEn": "Ruthless (+1% crit) boosts every Aimed Shot and Human Spirit helps sustain mana."
+  },
+  {
+    "id": "enano-cazador-punteria",
+    "isBestPick": false,
+    "title": "Enano Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Enano",
+    "spec": "Puntería (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Enano Cazador Puntería (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "code": "#showtooltip Petraforma\n/cast Petraforma"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Buscar tesoro (activar en minimapa)",
+        "code": "#showtooltip Buscar tesoro\n/cast Buscar tesoro"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Forma de piedra quita venenos y sangrados para abrir distancia limpia contra Pícaros.",
+    "bestPvpReasonEn": "Stoneform clears poisons and bleeds so you can cleanly reset range against Rogues."
+  },
+  {
+    "id": "elfo-cazador-punteria",
+    "title": "Elfo de la Noche Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Elfo de la Noche",
+    "spec": "Puntería (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Elfo de la Noche Cazador Puntería (DPS) (Alianza) actualizada al 18 dic 2026: Teldrassil → 60, raciales (Luz de Elune, Fusión de las Sombras), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Fusión de las Sombras (salir de combate o reset)",
+        "code": "#showtooltip Fusión de las Sombras\n/stopattack\n/cast Fusión de las Sombras"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Luz de Elune (+10 % crítico 15 s)",
+        "code": "#showtooltip Luz de Elune\n/cast Luz de Elune"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "cielonato-alianza-cazador-punteria",
+    "title": "Cielonato Orden Eminente Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Cielonato Orden Eminente",
+    "spec": "Puntería (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Cielonato Orden Eminente Cazador Puntería (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "code": "#showtooltip Leer línea Ley\n/cast Leer línea Ley"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "orco-cazador-punteria",
+    "title": "Orco Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Orco",
+    "spec": "Puntería (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Orco Cazador Puntería (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": true,
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) salva tu posicionamiento frente a Pícaros y Guerreros.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) protects your kiting against Rogues and Warriors.",
+    "isBestPick": false
+  },
+  {
+    "id": "tauren-cazador-punteria",
+    "title": "Tauren Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Tauren",
+    "spec": "Puntería (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Tauren Cazador Puntería (DPS) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "code": "#showtooltip Pisotón de guerra\n/cast Pisotón de guerra"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Correr planicies (carrera prolongada sin montura)",
+        "code": "#showtooltip Correr planicies\n/cast Correr planicies"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-cazador-punteria",
+    "isBestPick": true,
+    "bestReason": "Rabiar acelera cada Disparo de puntería y Tiro firme y Matabestias suma daño en mundo abierto.",
+    "bestReasonEn": "Berserking speeds up Aimed Shot and Steady Shot while Beast Slaying boosts leveling.",
+    "title": "Trol Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Trol",
+    "spec": "Puntería (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Trol Cazador Puntería (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": false,
+    "bestPveReason": "Rabiar acelera cada Disparo de puntería y Tiro firme y Matabestias suma daño en mundo abierto.",
+    "bestPveReasonEn": "Berserking speeds up Aimed Shot and Steady Shot while Beast Slaying boosts leveling."
+  },
+  {
+    "id": "cielonato-horda-cazador-punteria",
+    "title": "Cielonato Formavientos Cazador Puntería — DPS (1–60)",
+    "clase": "Cazador",
+    "raza": "Cielonato Formavientos",
+    "spec": "Puntería (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "PZ137y4aLE8",
+    "talentClass": "Cazador",
+    "talentPreset": "cazador-punteria",
+    "summary": "Guía maestra de Cielonato Formavientos Cazador Puntería (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos cazador-punteria sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
+        "code": "#showtooltip Visión cielonata\n/cast Visión cielonata"
+      },
+      {
+        "name": "Apertura Francotirador + ataque mascota",
+        "code": "#showtooltip Disparo de francotirador\n/petattack\n/cast Disparo de francotirador"
+      },
+      {
+        "name": "Auto-disparo sin cancelarse",
+        "code": "#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático"
+      },
+      {
+        "name": "Fingir muerte + Trampa congelante",
+        "code": "#showtooltip Trampa congelante\n/stopattack\n/petfollow\n/cast Fingir muerte\n/cast Trampa congelante"
+      },
+      {
+        "name": "Disparo disperso rápido al cursor",
+        "code": "#showtooltip Disparo disperso\n/cast [@mouseover,harm,nodead][] Disparo disperso"
+      },
+      {
+        "name": "Caminar sobre el aire (planeo 10 s)",
+        "code": "#showtooltip Caminar sobre el aire\n/cast Caminar sobre el aire"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "gnomo-brujo-afliccion",
+    "title": "Gnomo Brujo Aflicción (1–60)",
+    "clase": "Brujo",
+    "raza": "Gnomo",
+    "spec": "Aflicción (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-afliccion",
+    "summary": "Guía maestra de Gnomo Brujo Aflicción (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos brujo-afliccion sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Abisario todo en uno (invocar o Tormento)",
+        "code": "/cast [pet] Tormento; [nopet] Invocar a abisario\n/petattack [pet]"
+      },
+      {
+        "name": "3 DoTs + Arruinar en 1 botón",
+        "code": "#showtooltip\n/petattack\n/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar"
+      },
+      {
+        "name": "Súcubo todo en uno",
+        "code": "#showtooltip\n/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso\n/petattack [pet]"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "nomuerto-brujo-afliccion",
+    "title": "No-Muerto Brujo Aflicción (1–60)",
+    "clase": "Brujo",
+    "raza": "No-Muerto",
+    "spec": "Aflicción (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-afliccion",
+    "summary": "Guía maestra de No-Muerto Brujo Aflicción (DPS) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos brujo-afliccion sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Abisario todo en uno (invocar o Tormento)",
+        "code": "/cast [pet] Tormento; [nopet] Invocar a abisario\n/petattack [pet]"
+      },
+      {
+        "name": "3 DoTs + Arruinar en 1 botón",
+        "code": "#showtooltip\n/petattack\n/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar"
+      },
+      {
+        "name": "Súcubo todo en uno",
+        "code": "#showtooltip\n/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso\n/petattack [pet]"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-brujo-afliccion",
+    "title": "Trol Brujo Aflicción (1–60)",
+    "clase": "Brujo",
+    "raza": "Trol",
+    "spec": "Aflicción (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-afliccion",
+    "summary": "Guía maestra de Trol Brujo Aflicción (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos brujo-afliccion sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Abisario todo en uno (invocar o Tormento)",
+        "code": "/cast [pet] Tormento; [nopet] Invocar a abisario\n/petattack [pet]"
+      },
+      {
+        "name": "3 DoTs + Arruinar en 1 botón",
+        "code": "#showtooltip\n/petattack\n/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar"
+      },
+      {
+        "name": "Súcubo todo en uno",
+        "code": "#showtooltip\n/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso\n/petattack [pet]"
+      },
+      {
+        "name": "Varita sin cancelarse",
+        "code": "#showtooltip Disparar\n/cast !Disparar"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "humano-brujo-demonologia",
+    "isBestPick": true,
+    "bestReason": "Despiadado (+1 % crítico) y +10 % Espíritu acompañan bien el daño continuo de tu demonio.",
+    "bestReasonEn": "Ruthless (+1% crit) and +10% Spirit support your demon sustained damage well.",
+    "title": "Humano Brujo Demonología — DPS (1–60)",
+    "clase": "Brujo",
+    "raza": "Humano",
+    "spec": "Demonología (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-demonologia",
+    "summary": "Guía maestra de Humano Brujo Demonología (DPS) (Alianza) actualizada al 18 dic 2026: Bosque de Elwynn → 60, raciales (Despiadado, El espíritu humano), rotación paso a paso, talentos brujo-demonologia sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de supervivencia (anti-aturdimiento) + ataque",
+        "code": "#showtooltip Voluntad de supervivencia\n/cast Voluntad de supervivencia"
+      },
+      {
+        "name": "Dolor abrasador con ataque de mascota (obligatoria Demo)",
+        "code": "#showtooltip Dolor abrasador\n/petattack\n/cast Dolor abrasador"
+      },
+      {
+        "name": "Invocación de emergencia (Dominio de lo maldito + Abisario)",
+        "code": "#showtooltip Dominio de lo maldito\n/cast Dominio de lo maldito\n/cast Invocar a abisario"
+      },
+      {
+        "name": "Diablillo todo en uno",
+        "code": "#showtooltip Invocar a diablillo\n/cast [nopet] Invocar a diablillo\n/petattack [pet]"
+      },
+      {
+        "name": "Quemadura de las Sombras rápida",
+        "code": "#showtooltip Quemadura de las Sombras\n/cast [@mouseover,harm,nodead][] Quemadura de las Sombras"
+      },
+      {
+        "name": "Percepción (cazar sigilo)",
+        "code": "#showtooltip Percepción\n/cast Percepción"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Despiadado (+1 % crítico) y +10 % Espíritu acompañan bien el daño continuo de tu demonio.",
+    "bestPveReasonEn": "Ruthless (+1% crit) and +10% Spirit support your demon sustained damage well.",
+    "bestPvpReason": "Voluntad de sobrevivir te saca del aturdimiento mientras tu mascota controla al rival.",
+    "bestPvpReasonEn": "Will to Survive clears stuns while your pet keeps pressure on the target."
+  },
+  {
+    "id": "gnomo-brujo-demonologia",
+    "title": "Gnomo Brujo Demonología — DPS (1–60)",
+    "clase": "Brujo",
+    "raza": "Gnomo",
+    "spec": "Demonología (DPS)",
+    "faction": "Alianza",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-demonologia",
+    "summary": "Guía maestra de Gnomo Brujo Demonología (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos brujo-demonologia sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)",
+        "code": "#showtooltip ¡Eureka!\n/cast ¡Eureka!"
+      },
+      {
+        "name": "Dolor abrasador con ataque de mascota (obligatoria Demo)",
+        "code": "#showtooltip Dolor abrasador\n/petattack\n/cast Dolor abrasador"
+      },
+      {
+        "name": "Invocación de emergencia (Dominio de lo maldito + Abisario)",
+        "code": "#showtooltip Dominio de lo maldito\n/cast Dominio de lo maldito\n/cast Invocar a abisario"
+      },
+      {
+        "name": "Diablillo todo en uno",
+        "code": "#showtooltip Invocar a diablillo\n/cast [nopet] Invocar a diablillo\n/petattack [pet]"
+      },
+      {
+        "name": "Quemadura de las Sombras rápida",
+        "code": "#showtooltip Quemadura de las Sombras\n/cast [@mouseover,harm,nodead][] Quemadura de las Sombras"
+      },
+      {
+        "name": "Artista del escape (quitar raíces/frenos + 3 s inmune)",
+        "code": "#showtooltip Artista del escape\n/cast Artista del escape"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "orco-brujo-demonologia",
+    "isBestPick": true,
+    "bestReason": "Comandar (+5 % daño de mascota) escala directo con Enlace de alma y tu Guardia vil.",
+    "bestReasonEn": "Command (+5% pet damage) scales directly with Soul Link and your Felguard.",
+    "title": "Orco Brujo Demonología — DPS (1–60)",
+    "clase": "Brujo",
+    "raza": "Orco",
+    "spec": "Demonología (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-demonologia",
+    "summary": "Guía maestra de Orco Brujo Demonología (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Furia sangrienta, Firmeza), rotación paso a paso, talentos brujo-demonologia sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Furia sangrienta (+10 % Poder de Ataque y Poder con hechizos)",
+        "code": "#showtooltip Furia sangrienta\n/cast Furia sangrienta"
+      },
+      {
+        "name": "Dolor abrasador con ataque de mascota (obligatoria Demo)",
+        "code": "#showtooltip Dolor abrasador\n/petattack\n/cast Dolor abrasador"
+      },
+      {
+        "name": "Invocación de emergencia (Dominio de lo maldito + Abisario)",
+        "code": "#showtooltip Dominio de lo maldito\n/cast Dominio de lo maldito\n/cast Invocar a abisario"
+      },
+      {
+        "name": "Diablillo todo en uno",
+        "code": "#showtooltip Invocar a diablillo\n/cast [nopet] Invocar a diablillo\n/petattack [pet]"
+      },
+      {
+        "name": "Quemadura de las Sombras rápida",
+        "code": "#showtooltip Quemadura de las Sombras\n/cast [@mouseover,harm,nodead][] Quemadura de las Sombras"
+      },
+      {
+        "name": "Trizar maldición (limpiar maldición + −5 % daño mágico)",
+        "code": "#showtooltip Trizar maldición\n/cast Trizar maldición"
+      }
+    ],
+    "isBestPve": true,
+    "isBestPvp": true,
+    "bestPveReason": "Comandar (+5 % daño de mascota) escala directo con Enlace de alma y tu Guardia vil.",
+    "bestPveReasonEn": "Command (+5% pet damage) scales directly with Soul Link and your Felguard.",
+    "bestPvpReason": "Reciedumbre (−20 % aturdimiento) sumado a Enlace de alma te vuelve un muro difícil de tumbar.",
+    "bestPvpReasonEn": "Hardiness (-20% stun duration) stacked with Soul Link makes you extremely hard to kill."
+  },
+  {
+    "id": "nomuerto-brujo-demonologia",
+    "title": "No-Muerto Brujo Demonología — DPS (1–60)",
+    "clase": "Brujo",
+    "raza": "No-Muerto",
+    "spec": "Demonología (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-demonologia",
+    "summary": "Guía maestra de No-Muerto Brujo Demonología (DPS) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos brujo-demonologia sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)",
+        "code": "#showtooltip Voluntad de los Renegados\n/cast Voluntad de los Renegados"
+      },
+      {
+        "name": "Dolor abrasador con ataque de mascota (obligatoria Demo)",
+        "code": "#showtooltip Dolor abrasador\n/petattack\n/cast Dolor abrasador"
+      },
+      {
+        "name": "Invocación de emergencia (Dominio de lo maldito + Abisario)",
+        "code": "#showtooltip Dominio de lo maldito\n/cast Dominio de lo maldito\n/cast Invocar a abisario"
+      },
+      {
+        "name": "Diablillo todo en uno",
+        "code": "#showtooltip Invocar a diablillo\n/cast [nopet] Invocar a diablillo\n/petattack [pet]"
+      },
+      {
+        "name": "Quemadura de las Sombras rápida",
+        "code": "#showtooltip Quemadura de las Sombras\n/cast [@mouseover,harm,nodead][] Quemadura de las Sombras"
+      },
+      {
+        "name": "Canibalizar (7 % vida y 7 % maná cada 2 s)",
+        "code": "#showtooltip Canibalizar\n/cast Canibalizar"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
+  },
+  {
+    "id": "trol-brujo-demonologia",
+    "title": "Trol Brujo Demonología — DPS (1–60)",
+    "clase": "Brujo",
+    "raza": "Trol",
+    "spec": "Demonología (DPS)",
+    "faction": "Horda",
+    "updated": "23 dic 2026",
+    "youtubeId": "jiblV7RfWNU",
+    "talentClass": "Brujo",
+    "talentPreset": "brujo-demonologia",
+    "summary": "Guía maestra de Trol Brujo Demonología (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos brujo-demonologia sincronizados con Ventana N y 6 macros ES/EN.",
+    "macros": [
+      {
+        "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "code": "#showtooltip Iracundia\n/cast Iracundia"
+      },
+      {
+        "name": "Dolor abrasador con ataque de mascota (obligatoria Demo)",
+        "code": "#showtooltip Dolor abrasador\n/petattack\n/cast Dolor abrasador"
+      },
+      {
+        "name": "Invocación de emergencia (Dominio de lo maldito + Abisario)",
+        "code": "#showtooltip Dominio de lo maldito\n/cast Dominio de lo maldito\n/cast Invocar a abisario"
+      },
+      {
+        "name": "Diablillo todo en uno",
+        "code": "#showtooltip Invocar a diablillo\n/cast [nopet] Invocar a diablillo\n/petattack [pet]"
+      },
+      {
+        "name": "Quemadura de las Sombras rápida",
+        "code": "#showtooltip Quemadura de las Sombras\n/cast [@mouseover,harm,nodead][] Quemadura de las Sombras"
+      },
+      {
+        "name": "Regeneración rápida (curar 50 % HP en 6 s)",
+        "code": "#showtooltip Regeneración rápida\n/cast Regeneración rápida"
+      }
+    ],
+    "isBestPve": false,
+    "isBestPvp": false,
+    "isBestPick": false
   }
 ];
+

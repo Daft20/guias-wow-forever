@@ -444,5 +444,64 @@
         "sz": 9.5
       }
     ]
+  },
+  {
+    "title": "Addons recomendados y consejos rápidos",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons: VuhDo o Grid2 (para controlar Alma debilitada y escudos), Clique, Questie y WeakAuras.",
+        "rich": "• <b>Addons:</b> VuhDo o Grid2 (para controlar Alma debilitada y escudos), Clique, Questie y WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de instancias: recuerda el límite de 5 reinicios por hora al farmear mazmorras.",
+        "rich": "• <b>Límite de instancias:</b> recuerda el límite de 5 reinicios por hora al farmear mazmorras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Capitales: aprovecha los world buffs de las 6 capitales antes de salir a zonas 20+.",
+        "rich": "• <b>Capitales:</b> aprovecha los world buffs de las 6 capitales antes de salir a zonas 20+.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Fuentes verificadas y macros de raza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Fuentes: Blizzard Hotfixes (1–18 dic 2026), Wowhead Forever y MetaBot 1.60.1.71542.",
+        "rich": "• Fuentes: Blizzard Hotfixes (1–18 dic 2026), Wowhead Forever y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro racial — Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
+        "rich": "<b>Macro racial — Petraforma defensiva (limpiar sangrados/venenos/enfermedades)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Petraforma",
+        "rich": "#showtooltip Petraforma",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Petraforma",
+        "rich": "/cast Petraforma",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
   }
 ]

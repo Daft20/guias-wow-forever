@@ -1,0 +1,848 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Brujo Aflicción (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Brujo Aflicción (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Trol Brujo Aflicción (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Drain-tank inmortal (38/13/0): 3 DoTs simultáneos, Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Trol Brujo Aflicción (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Drain-tank inmortal (38/13/0): 3 DoTs simultáneos, Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Trol Brujo"
+        ],
+        "rows": [
+          [
+            "<b>Buff a Drenar vida y economía (11–18 dic):</b> Drenar vida R1–R5 sube +9–20 % su curación y daño (11 dic). Los elixires duran 1 h y Frascos bajan ~33 %.",
+            "<span class=\"badge-src b\">Blizzard 11–18 dic</span>",
+            "No necesitas beber ni comer en casi toda tu ruta 1–60."
+          ],
+          [
+            "<b>Rework de Arruinar y mascotas (1 dic):</b> Arruinar acelera al doble Corrupción, Succionar vida y Terror de agonía. Críticos de Súcubo/Íncubo corregidos.",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Tu DPS a partir del 40 pega un salto enorme."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Brujo en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Aflicción (DPS) frente al resto de ramas de Brujo en la versión 1.60.1:",
+        "rich": "Así rinde Aflicción (DPS) frente al resto de ramas de Brujo en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Aflicción (DPS)</b>",
+            "S+",
+            "S",
+            "S",
+            "Cero paradas, enorme daño en varios objetivos y súper cómoda del 1 al 60."
+          ],
+          [
+            "<b>Demonología (DPS)</b>",
+            "S+",
+            "S+",
+            "S+",
+            "Gran alternativa tras el rework de Pacto demoníaco y Marca demoníaca (Mobalytics 17 dic)."
+          ],
+          [
+            "<b>Destrucción (DPS)</b>",
+            "B+",
+            "S",
+            "S",
+            "Explosiva con buen equipo al 60, pero gasta demasiado maná antes del 50."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "rich": "Tu punto de partida es <b>Durotar</b> y tu capital principal es <b>Orgrimmar</b>. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Inmolar + varita, Corrupción (4), Transfusión de vida (6), Terror de agonía (8)",
+            "Misión del Diablillo al nivel 3–4."
+          ],
+          [
+            "<b>10–19</b>",
+            "Abisario (10), Corrupción mejorada 5/5 (instantánea), Cosecha de almas 2/2, Drenajes mejorados 3/3",
+            "Matar con Drenar alma duplica tu regeneración de maná 10 s."
+          ],
+          [
+            "<b>20–39</b>",
+            "Súcubo en exteriores (20), Concentración vil 3/3, Ocaso 2/2, Pandemia 3/3, <b>Succionar vida</b> (30), Succión de alma 3/3",
+            "Tus 3 DoTs suben hasta +36 % el daño de Drenar vida y Arruinar."
+          ],
+          [
+            "<b>40–60</b>",
+            "<b>Arruinar</b> (40) + misión del Corcel vil GRATIS (40) + 13 pts en Demonología hasta Sacrificio demoníaco",
+            "Cierre exacto 38/13/0 listo para bandas."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Trol) y sinergia con Aflicción (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Trol (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Aflicción (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Iracundia</b>",
+            "Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos.",
+            "+10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración rápida</b>",
+            "Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas).",
+            "Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneración</b>",
+            "+20 % de regeneración de salud pasiva, con 20 % activo incluso en combate.",
+            "+20 % regeneración de vida pasiva (20 % activa incluso peleando)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Matanza de bestias</b>",
+            "+5 % de daño infligido contra Bestias durante todo el 1–60.",
+            "+5 % daño contra Bestias durante toda tu ruta de leveo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Brujo:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Brujo</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Orco</b>",
+            "Furia sangrienta",
+            "Furia sangrienta, Firmeza, Trizar maldición",
+            "Durotar"
+          ],
+          [
+            "<b>No-Muerto</b>",
+            "Voluntad de los Renegados",
+            "Voluntad de los Renegados, Canibalizar, Toque de la tumba",
+            "Claros de Tirisfal"
+          ],
+          [
+            "<b>Trol (tu raza)</b>",
+            "Iracundia",
+            "Iracundia, Regeneración rápida, Regeneración",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Brujo Aflicción (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Arruinar (40) acelera al doble los ticks de Corrupción, Terror de agonía y Succionar vida durante 6 s.",
+        "rich": "• <b>Arruinar</b> (40) acelera al doble los ticks de Corrupción, Terror de agonía y Succionar vida durante 6 s.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Pandemia permite que todos tus DoTs y drenados den golpes críticos con +100 % bono.",
+        "rich": "• <b>Pandemia</b> permite que todos tus DoTs y drenados den golpes críticos con +100 % bono.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Succión de alma aumenta hasta +36 % el daño de Drenar vida/alma/Arruinar según tus 3 DoTs activos.",
+        "rich": "• <b>Succión de alma</b> aumenta hasta +36 % el daño de Drenar vida/alma/Arruinar según tus 3 DoTs activos.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 10–29",
+        "rich": "<b>Nv. 10–29</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Envía al Abisario → Inmolar → Corrupción → Terror de agonía → varita y remata con Drenar alma R1.",
+        "rich": "Envía al Abisario → Inmolar → Corrupción → Terror de agonía → varita y remata con Drenar alma R1.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 30–39",
+        "rich": "<b>Nv. 30–39</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Corrupción → Terror de agonía → Succionar vida → canaliza Drenar vida.",
+        "rich": "Corrupción → Terror de agonía → Succionar vida → canaliza <b>Drenar vida</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Nv. 40–60 (con Arruinar)",
+        "rich": "<b>Nv. 40–60 (con Arruinar)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Aplica los 3 DoTs (Corrupción + Terror de agonía + Succionar vida) → si estás sano canaliza Arruinar (doble velocidad de ticks), si te baja la vida canaliza Drenar vida. Usa Transfusión de vida y Miedo en pulls dobles.",
+        "rich": "Aplica los 3 DoTs (Corrupción + Terror de agonía + Succionar vida) → si estás sano canaliza <b>Arruinar</b> (doble velocidad de ticks), si te baja la vida canaliza <b>Drenar vida</b>. Usa <b>Transfusión de vida</b> y <b>Miedo</b> en pulls dobles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Brujo) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Brujo)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_abominationexplosion.jpg\" alt=\"\" loading=\"lazy\"> <b>Corrupción mejorado</b> (5/5)",
+            "Reduce 2 s el tiempo de lanzamiento de tu hechizo Corrupción y aumenta un 10% el daño que inflige."
+          ],
+          [
+            "<b>15–16</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_elemental_primal_shadow.jpg\" alt=\"\" loading=\"lazy\"> <b>Cosecha de almas</b> (2/2)",
+            "Matar a un objetivo no trivial afectado por Drenar alma aumenta un 100% tu regeneración de maná durante 10 s y permite que perdure un 100% de la regeneración de maná normal mientras se lanza."
+          ],
+          [
+            "<b>17–19</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_haunting.jpg\" alt=\"\" loading=\"lazy\"> <b>Drenajes mejorados</b> (3/3)",
+            "Aumenta un 20% la salud drenada, el daño infligido o el maná drenado de tus hechizos Drenar vida, Drenar alma y Drenar maná."
+          ],
+          [
+            "<b>20–22</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_fingerofdeath.jpg\" alt=\"\" loading=\"lazy\"> <b>Concentración vil</b> (3/3)",
+            "Da a tus hechizos Drenar vida, Drenar maná, Drenar alma y Arruinar un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño."
+          ],
+          [
+            "<b>23–24</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_callofbone.jpg\" alt=\"\" loading=\"lazy\"> <b>Alcance macabro</b> (2/2)",
+            "Aumenta en un 20% el alcance de tus hechizos de Aflicción."
+          ],
+          [
+            "<b>25–26</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_twilight.png\" alt=\"\" loading=\"lazy\"> <b>Ocaso</b> (2/2)",
+            "Da a los hechizos Corrupción, Drenar alma, Drenar vida y Arruinar un 4% de probabilidad de hacerte entrar en trance de las Sombras después de infligir daño a un oponente. El trance de las Sombras reduce un 100% el tiempo de lanzamiento de tu próximo hechizo de Descarga de las Sombras."
+          ],
+          [
+            "<b>27–29</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unstableaffliction_2.jpg\" alt=\"\" loading=\"lazy\"> <b>Pandemia</b> (3/3)",
+            "Aumenta un 100% el bonus de daño de golpe crítico de tus hechizos Corrupción, Terror de agonía, Terror de fatalidad, Drenar alma, Drenar vida, Succionar vida y Arruinar."
+          ],
+          [
+            "<b>30</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_requiem.png\" alt=\"\" loading=\"lazy\"> <b>Succionar vida</b> (1/1)",
+            "Transfiere 11 p. de salud del objetivo al taumaturgo cada 3 s. Dura 30 s."
+          ],
+          [
+            "<b>31–33</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_lifedrain02.jpg\" alt=\"\" loading=\"lazy\"> <b>Succión de alma</b> (3/3)",
+            "Aumenta un 12% el daño infligido o la salud drenada por tus hechizos Drenar vida, Drenar alma y Arruinar por cada efecto de Corrupción, Succionar vida y Terror de agonía en el objetivo, hasta un máximo de un 36%."
+          ],
+          [
+            "<b>34</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Transfusión de vida mejorada</b> (1/2)",
+            "Aumenta el maná generado por tu hechizo Transfusión de vida en un 20%."
+          ],
+          [
+            "<b>35–39</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadetruesight.jpg\" alt=\"\" loading=\"lazy\"> <b>Maestría de las Sombras</b> (5/5)",
+            "Aumenta en un 10% el daño causado o el drenaje de vida con tus hechizos de Sombras."
+          ],
+          [
+            "<b>40</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_deathknight_hemorrhagicfever.jpg\" alt=\"\" loading=\"lazy\"> <b>Arruinar</b> (1/1)",
+            "Desgarra al objetivo por dentro durante 6 s, lo que inflige 60 p. de daño de las Sombras cada 1 s. Mientras canalizas, los efectos de Succionar vida, Corrupción y Terror de agonía sobre el objetivo infligen un 100% más rápido su daño periódico."
+          ],
+          [
+            "<b>41–45</b>",
+            "Demonología",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowworddominate.jpg\" alt=\"\" loading=\"lazy\"> <b>Poder profano</b> (5/5)",
+            "Aumenta un 10% todo el daño infligido por tus mascotas diablillo, abisario, súcubo, íncubo y manáfago."
+          ],
+          [
+            "<b>46–47</b>",
+            "Demonología",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_felmending.jpg\" alt=\"\" loading=\"lazy\"> <b>Energías demoníacas</b> (2/2)",
+            "Sanas a tu mascota un 15% de todo el daño con hechizos que inflijas. Cuando obtienes maná de Transfusión de vida, tu demonio obtiene un 100% del maná que obtengas."
+          ],
+          [
+            "<b>48–52</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_focusedpower.jpg\" alt=\"\" loading=\"lazy\"> <b>Malevolencia</b> (5/5)",
+            "Aumenta un 5% la probabilidad de efecto crítico de tus hechizos de las Sombras."
+          ],
+          [
+            "<b>53–54</b>",
+            "Aflicción",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unsummonbuilding.png\" alt=\"\" loading=\"lazy\"> <b>Supresión</b> (2/5)",
+            "Aumenta un 5% tu probabilidad de golpear y reduce un 20% toda la amenaza que generas."
+          ],
+          [
+            "<b>55–57</b>",
+            "Demonología",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_demonictactics.jpg\" alt=\"\" loading=\"lazy\"> <b>Vitalidad vil</b> (3/3)",
+            "Aumenta un 15% tu maná máximo y un 15% la salud y el maná máximos de tu diablillo, abisario, súcubo, íncubo y manáfago."
+          ],
+          [
+            "<b>58–59</b>",
+            "Demonología",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_ragingscream.jpg\" alt=\"\" loading=\"lazy\"> <b>Égida demoníaca</b> (2/2)",
+            "Aumenta un 30% la efectividad de tus hechizos Piel de demonio y Armadura demoníaca."
+          ],
+          [
+            "<b>60</b>",
+            "Demonología",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_psychicscream.png\" alt=\"\" loading=\"lazy\"> <b>Sacrificio demoníaco</b> (1/1)",
+            "Cuando se activa, sacrifica a tu demonio invocado para mejorar el aspecto opuesto de tu poder, lo que te otorga un efecto que dura 2 h. El efecto se cancela si se invoca a cualquier demonio.Diablillo: Aumenta un 15% tu daño de las Sombras.Abisario: Restaura un 2% de tu maná total cada 4 s.Súcubo/Íncubo: Aumenta tu daño de Fuego un 15%.Manáfago: Restaura un 3% de tu salud total cada 4 s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Poder de Sombras / hechizos → Aguante → Espíritu (escala con Transfusión de vida) → Intelecto.",
+        "rich": "• Prioridad: Poder de Sombras / hechizos → Aguante → Espíritu (escala con Transfusión de vida) → Intelecto.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Corrupción, Terror de agonía, Succionar vida, Drenar vida, Transfusión de vida y Armadura demoníaca."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Drenar alma, Miedo, Cauce de salud y Maldición de debilidad."
+          ],
+          [
+            "<b>Ahorro gigante</b>",
+            "Tu Corcel vil del nivel 40 sale GRATIS en la misión de clase."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Raptor en Durotar (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "rich": "• <b>Profesiones recomendadas para Trol:</b> Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Poder de las Sombras (1 h), vendas al máximo y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Poder de las Sombras (1 h), vendas al máximo y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Trol (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Durotar</b> hacia <b>Orgrimmar</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Islas del Eco / Sen'jin)</b>",
+            "Valle de los Retos → Poblado Sen'jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Cadenas cortas, pocos viajes y Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas</b>",
+            "Alterna misiones abiertas con Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Marjal Revolcafango</b>",
+            "Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
+        "rich": "<b>Macro 1 — Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Iracundia",
+        "rich": "#showtooltip Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Iracundia",
+        "rich": "/cast Iracundia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Abisario todo en uno (invocar o Tormento)",
+        "rich": "<b>Macro 2 — Abisario todo en uno (invocar o Tormento)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "/cast [pet] Tormento; [nopet] Invocar a abisario",
+        "rich": "/cast [pet] Tormento; [nopet] Invocar a abisario",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — 3 DoTs + Arruinar en 1 botón",
+        "rich": "<b>Macro 3 — 3 DoTs + Arruinar en 1 botón</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar",
+        "rich": "/castsequence reset=target Corrupción, Terror de agonía, Succionar vida, Arruinar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Súcubo todo en uno",
+        "rich": "<b>Macro 4 — Súcubo todo en uno</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso",
+        "rich": "/cast [nopet] Invocar a súcubo; [pet:Súcubo] Látigo doloroso",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)",
+        "rich": "<b>Macro 6 — Regeneración rápida (curar 50 % HP en 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Regeneración rápida",
+        "rich": "#showtooltip Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Regeneración rápida",
+        "rich": "/cast Regeneración rápida",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: Quartz, WeakAuras (tiempos de DoTs), ThreatClassic2 y Questie..",
+        "rich": "• <b>Addons recomendados:</b> Quartz, WeakAuras (tiempos de DoTs), ThreatClassic2 y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Terror de agonía</b>",
+            "Bane of Agony"
+          ],
+          [
+            "<b>Corrupción</b>",
+            "Corruption"
+          ],
+          [
+            "<b>Succionar vida</b>",
+            "Siphon Life"
+          ],
+          [
+            "<b>Arruinar</b>",
+            "Blight"
+          ],
+          [
+            "<b>Drenar vida</b>",
+            "Drain Life"
+          ],
+          [
+            "<b>Transfusión de vida</b>",
+            "Life Tap"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Racial de Trol (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Brujo y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Guía Maestra DaftPlay Brujo y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,1335 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Gnomo Pícaro Combate (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Gnomo Pícaro Combate (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra exclusiva de Gnomo Pícaro (Alianza), investigada desde cero cruzando notas oficiales de Blizzard, Mobalytics (17 dic), Wowhead Forever (2 dic + base de datos de hechizos) y MetaBot (cliente 1.60.1.71542). En Mobalytics figura como la mejor raza de la Alianza para Pícaro por alinear ¡Eureka! con Ráfaga con espada, Subidón de adrenalina y Té de cardo, sumado a Mente expansiva (+5 % energía máxima = 105 en Wowhead Forever) y Artista del escape.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Pícaro (Alianza)</b>, investigada cruzando notas oficiales de <span class=\"badge-src b\">Blizzard</span>, <b>Mobalytics</b> (17 dic), <b>Wowhead Forever</b> (2 dic + DB de hechizos) y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Mobalytics la coloca como <b>#1 de la Alianza</b> en ráfaga gracias a <b>¡Eureka!</b> + <b>Ráfaga con espada</b> + <b>Subidón de adrenalina</b> + <b>Té de cardo</b>, junto a <b>Mente expansiva (105 de energía máxima)</b> y <b>Artista del escape</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Última ronda oficial verificada en worldofwarcraft.blizzard.com/en-us/news/24315281 (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Última ronda oficial verificada (<b>18 dic 2026</b>, sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Gnomo Pícaro"
+        ],
+        "rows": [
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a valor 0 mientras dure el otro y se reactivan solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crit) y Rueda de afilar ya no se desperdician si un Paladín o Druida te bufea."
+          ],
+          [
+            "<b>¡Eureka! y Economía (17 dic):</b> Herboristería da <b>+100 % de hierbas por nodo</b> y 1–3 % de Loto negro extra; enemigos sueltan el doble de pociones de maná; <i>¡Eureka!</i> también corregido para otras clases.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia tu montura del 40 mucho más rápido y los elixires de Agilidad bajan de precio."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps e Hyjal Summit reducen salud/daño 10–40 % (nota del 17 dic: Wild King bajó 40 %, no 60 %).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "Transición a bandas mucho más accesible al llegar a nivel 60."
+          ],
+          [
+            "<b>Buff masivo a Pícaro (7 dic):</b> Eviscerar <b>+11 %</b>, Veneno mortal <b>+35 %</b>, Veneno instantáneo <b>+20 %</b>, Garrote y Ruptura <b>+18 %</b>, Mutilar <b>100 %</b> arma (+50 % a envenenados), Agresión <b>10/20/30 %</b> y Hemorragia <b>145 % / 210 %</b> con daga.",
+            "<span class=\"badge-src b\">Blizzard 7 dic</span>",
+            "En Combate tus Golpe siniestro, Eviscerar y venenos pegan muchísimo más durante todo el 1–60."
+          ],
+          [
+            "<b>Ráfaga con espada + Apuñalar + Preparación (3–4 dic):</b> <i>Ráfaga con espada</i> propaga el daño de <i>Apuñalar</i> a un segundo objetivo; <i>Golpes implacables</i> y <i>Preparación</i> (reseteo de Apuñalar) corregidos.",
+            "<span class=\"badge-src b\">Blizzard 3–4 dic</span>",
+            "En parejas de enemigos, Ráfaga + ¡Eureka! + Apuñalar borra ambos a la vez."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP/pto</b> sobre 20; comida, vendas y pociones +25 %; elixires de 30 min duran <b>1 hora</b> (11 dic); world buffs en las <b>6 capitales</b> y no en zonas 1–20 (9 dic); <i>Porrazo</i> ya no rompe sigilo ni sube habilidad de arma (1 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Prioriza siempre Aguante además de Agilidad, lleva vendas al día y pasa por Forjaz/Ventormenta antes de salir a levear."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hoja de ruta del nivel 1 al 60 (Gnomo · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave del Gnomo Pícaro",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Golpe siniestro + <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar",
+            "Racial activa desde nivel 1. Aprovecha Dun Morogh y aprende hachas/mazas/ballestas en Forjaz (10 platas c/u)."
+          ],
+          [
+            "<b>10</b>",
+            "Misión de clase: <b>Hoja de astucia</b> (<i>Blade of Cunning</i>) + Doble empuñadura",
+            "Daga garantizada (+2 Agilidad) excelente como arma rápida de mano izquierda durante muchos niveles."
+          ],
+          [
+            "<b>12–16</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> (12) + <b>Saco de dormir acogedor</b> (14)",
+            "Empieza a cortar curaciones y mantén el +3 % XP del saco de dormir."
+          ],
+          [
+            "<b>18–22</b>",
+            "<b>Minas de la Muerte</b> (Hoja Cruel) + <b>La torre de Klaven</b> (20) + <img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b> (21)",
+            "La misión de clase del 20 te desbloquea <b>Venenos</b> y <b>Té de cardo</b>. Al 21 llega Estocada (10 energía, 150 % arma, desarma 6 s)."
+          ],
+          [
+            "<b>24–26</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar</b> (24) + <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe bajo</b> (26)",
+            "Energía gratis cada 10 s y apertura aturdida de 4 s desde sigilo."
+          ],
+          [
+            "<b>30</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga con espada</b>",
+            "Desbloqueas tu mayor poder para pulls de 2 enemigos; júntala siempre con <b>¡Eureka!</b>."
+          ],
+          [
+            "<b>40–42</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> <b>Subidón de adrenalina</b> (40) + <img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> <b>Hacer picadillo R2</b> (42)",
+            "Tu pico de poder: +30 % vel. ataque en Hacer picadillo R2 cambia la rotación y +100 % regen energía al 40."
+          ],
+          [
+            "<b>43–60</b>",
+            "Misiones 48+ dan oro · Clarofluvial → Monte Hyjal",
+            "Llegas al 60 listo para bandas Fase 1 o cambiar a Sutileza/Asesinato."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Lo que cambió para el Pícaro en Forever",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Cambio en Forever",
+          "Fuente",
+          "Impacto real"
+        ],
+        "rows": [
+          [
+            "<b>Energía continua (1 cada 0.1 s)</b>",
+            "<span class=\"badge-src c\">Comunidad</span> Mobalytics",
+            "Misma tasa total (10/s), pero sin esperar los tirones de 20 cada 2 s de Classic."
+          ],
+          [
+            "<b>Acceso a hachas + Cortar y rebanar universal</b>",
+            "<span class=\"badge-src c\">Comunidad</span> Mobalytics",
+            "Espadas y hachas dan golpe extra; mazas ignoran armadura; dagas/puño dan crítico. Entrena hachas en <b>Forjaz</b>."
+          ],
+          [
+            "<b>Venenos + Piedra de afilar + Viento furioso juntos</b>",
+            "<span class=\"badge-src c\">Comunidad</span> Mobalytics",
+            "Los venenos ya no te obligan a renunciar a piedras de afilar (y escalan con Poder de Ataque)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar (nuevo, Nv. 24 y 44)</b>",
+            "<span class=\"badge-src b\">Blizzard</span>",
+            "Golpe de mano izquierda que no puede fallar, devuelve energía y se propaga con Ráfaga con espada (3 dic)."
+          ],
+          [
+            "<b>Porrazo no rompe sigilo</b>",
+            "<span class=\"badge-src b\">Blizzard 1 dic</span>",
+            "Control seguro en cuevas y mazmorras (pero ya no sube habilidad de arma)."
+          ],
+          [
+            "<b>Qué build funciona 1–60: Combate</b>",
+            "<span class=\"badge-src n\">Propuesta</span>",
+            "Sutileza y Asesinato destacan al 60 tras el 7 dic, pero del 10 al 39 sufren contra 2 enemigos o sin dagas/espalda."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Tus poderes raciales de Gnomo (WoW Forever)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Poder racial",
+          "Tipo",
+          "Efecto verificado en Gnomo Pícaro"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>¡Eureka!</b> (nuevo en Forever)",
+            "Activa · 8 s · 2 min",
+            "Tus habilidades de daño no periódicas cuestan <b>10 % menos de energía</b> y hacen <b>10 % más de daño</b> durante 8 s. <span class=\"badge-src c\">Comunidad</span> MetaBot (<code>1.60.1.71542</code>) · Mobalytics."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/mente_expansiva.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Mente expansiva</b>",
+            "Pasiva",
+            "<b>+5 % de energía máxima</b> (subes de 100 a <b>105</b>). Verificado en la ficha específica de Pícaro en <span class=\"badge-src c\">Comunidad</span> <b>Wowhead Forever</b> (<code>spell=1259803</code>)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/artista_del_escape.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Artista del escape</b>",
+            "Activa · 2 min",
+            "Elimina al instante <b>raíces y ralentizaciones</b> y te da <b>3 s de inmunidad</b> a ellas. Vital en JcJ y contra mobs que inmovilizan. <span class=\"badge-src c\">Comunidad</span> MetaBot."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/especializacion_de_ingenieria.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Especialización de ingeniería</b>",
+            "Pasiva",
+            "<b>−20 % de fallos / explosiones</b> al usar aparatos de Ingeniería (granadas, abalorios, redes). <span class=\"badge-src c\">Comunidad</span> MetaBot."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. ¿Por qué Gnomo? Comparación de razas de Pícaro (Alianza)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Raza (Alianza)",
+          "Raciales clave en Forever",
+          "Veredicto (Mobalytics · 17 dic 2026)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>Gnomo</b><br><span class=\"badge-src n\">ESTA GUÍA</span>",
+            "<b>¡Eureka!</b>, <b>Mente expansiva</b> (105 energía), <b>Artista del escape</b>, Esp. ingeniería",
+            "<b>#1 Alianza en ráfaga</b> según Mobalytics: combina ¡Eureka! con Ráfaga, Subidón y Té de cardo, más escape gratis cada 2 min."
+          ],
+          [
+            "<b>Cielonato (High Order Skyborne)</b>",
+            "Wind Blessed (celeridad), Elemental Insight (+5 % a elementales), Walk on Air",
+            "Muy fuerte en movilidad y peleas contra elementales."
+          ],
+          [
+            "<b>Enano</b>",
+            "Artisan's Precision (+1 % golpe), Big Game Hunter, Forma de piedra",
+            "Excelente para subir gracias al +1 % golpe y limpieza de venenos/sangrados."
+          ],
+          [
+            "<b>Elfo de la Noche</b>",
+            "Luz de Elune (+10 % crítico 15 s), Fusión de las sombras, Presteza",
+            "Gran alternativa PvE y reinicio gratis de sigilo (tiene su propia guía en la web)."
+          ],
+          [
+            "<b>Humano</b>",
+            "Voluntad de sobrevivir, Percepción, Despiadado (+1 % crit universal)",
+            "Rey JcJ de la Alianza contra otros Pícaros/Druidas (tiene su propia guía en la web)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "En la web tienes guías separadas para Humano, Elfo de la Noche, Gnomo (Alianza) y No-Muerto, Orco (Horda).",
+        "rich": "En la web tienes guías separadas para <b>Humano</b>, <b>Elfo de la Noche</b> y <b>Gnomo</b> (Alianza), y <b>No-Muerto</b> y <b>Orco</b> (Horda).",
+        "bold": false,
+        "sz": 8.5
+      }
+    ]
+  },
+  {
+    "title": "4. Catálogo de habilidades (niveles de compra)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "Niveles de rango",
+          "Cómo funciona en Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe siniestro",
+            "1, 6, 14, 22, 30, 38, 46, 54",
+            "Tu generador de puntos de combo. 45 de energía (40 con Golpes eficientes)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Eviscerar",
+            "1, 8, 16, 24, 32, 40, 48, 56, 60",
+            "Remate de daño. 35 de energía (20 con Ejecución impecable)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hacer picadillo",
+            "10, 42",
+            "+20 % de velocidad de ataque; dura más por punto de combo (9 s con 1 punto, 21 s con 5)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Evasión",
+            "8",
+            "+50 % de esquiva 15 s. Con Robustez, cada ~2 min."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sigilo y Correr",
+            "Sigilo: 1, 20, 40, 60 · Correr: 10, 34, 58",
+            "Correr: +50 % de velocidad 15 s y no rompe el sigilo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Patada (12, 26, 42, 58) e Incapacitación (6, 18, 32, 46, 60)",
+            "—",
+            "Patada interrumpe; Incapacitación deja al enemigo 4 s fuera de combate."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe bajo",
+            "26",
+            "Abre desde sigilo: aturde 4 s y da 2 puntos de combo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Apuñalar (nuevo en Forever)",
+            "24, 44",
+            "Golpe con la mano izquierda (50 % de daño de arma) que no puede fallar, cuesta 5 de energía y te devuelve 15. 10 s de reutilización. Úsalo siempre que esté listo."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/12dd11e65952.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d36ea75909ff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Venenos",
+            "Instantáneo: 20, 28, 36, 44, 52, 60 · Entorpecedor: 20, 50 · Mortal: 30, 38… · Herida: 32, 40…",
+            "En Forever escalan con el Poder de Ataque y usan cargas <span class=\"badge-src c\">Comunidad</span>. Instantáneo en la mano derecha y Mortal en la izquierda."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe a los riñones",
+            "30, 50",
+            "Remate que aturde 1 s por punto de combo (20 s)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/81211a043baa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Esfumar (22, 42) y Ceguera (34)",
+            "—",
+            "Para salir de una pelea perdida."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/cc741932865f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Emboscada (18…) y Puñalada (4…)",
+            "—",
+            "Con dagas. Esta build usa espadas, hachas o mazas: solo el primer rango."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación (paso a paso · antes y después del Nv. 42)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "En WoW Forever la energía regenera de forma continua (1 punto cada 0.1 s, en vez de 20 cada 2 s) y tu rotación cambia al nivel 42 cuando entrenas Hacer picadillo Rango 2 (+30 % de velocidad de ataque, antes +20 %). Fuente cruzada: Mobalytics (17 dic 2026) y Wowhead Forever (2 dic 2026).",
+        "rich": "En <b>WoW Forever</b> la energía regenera de forma continua (<b>1 punto cada 0.1 s</b>, en vez de 20 cada 2 s) y tu rotación cambia al <b>nivel 42</b> cuando entrenas <b>Hacer picadillo Rango 2</b> (<b>+30 %</b> de velocidad de ataque, antes +20 %). <span class=\"badge-src c\">Comunidad</span> Mobalytics (17 dic 2026) · Wowhead Forever (2 dic 2026).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Antes del Nv. 42 (Hacer picadillo Rango 1 = +20 % vel. ataque):",
+        "rich": "<b>Antes del Nv. 42 (Hacer picadillo Rango 1 = +20 % vel. ataque):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prioridad",
+          "Habilidad",
+          "Cuándo usarla y por qué"
+        ],
+        "rows": [
+          [
+            "<b>1. Apertura</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sigilo</b> → <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe bajo</b>",
+            "Desde el nv. 26 abre con <b>Golpe bajo</b> (2 puntos de combo + 4 s aturdido). Antes del 26 abre con <b>Golpe siniestro</b>."
+          ],
+          [
+            "<b>2. Reacción</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b> (Nv. 21+)",
+            "Siempre que se ilumine tras parar: cuesta 10 de energía, mete 150 % de daño de arma y desarma 6 s."
+          ],
+          [
+            "<b>3. Remate</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> <b>Eviscerar</b>",
+            "Lánzalo cuando <b>no te quepa otro Golpe siniestro</b> antes de que muera el enemigo. Usa Hacer picadillo R1 solo si vas a pegar 2 enemigos seguidos."
+          ],
+          [
+            "<b>4. Energía</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar</b> (Nv. 24+)",
+            "Úsalo cuando estés <b>por debajo de 60 de energía</b> para no pasarte del tope y aprovechar la energía gratis."
+          ],
+          [
+            "<b>5. Generador</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe siniestro</b>",
+            "Tu golpe principal para gastar el resto de la energía y generar puntos de combo."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Desde el Nv. 42+ (Hacer picadillo Rango 2 = +30 % vel. ataque):",
+        "rich": "<b>Desde el Nv. 42+ (Hacer picadillo Rango 2 = +30 % vel. ataque):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Prioridad",
+          "Habilidad",
+          "Cuándo usarla y por qué"
+        ],
+        "rows": [
+          [
+            "<b>1. Reacción</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b>",
+            "Prioridad máxima cada vez que se active tras parar (corta muchísimo daño físico)."
+          ],
+          [
+            "<b>2. Buff clave</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> <b>Hacer picadillo R2</b>",
+            "Manténlo activo con <b>2 o más puntos de combo</b>: +30 % de velocidad de ataque multiplica armas y venenos."
+          ],
+          [
+            "<b>3. Energía</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Apuñalar</b>",
+            "Siempre que estés <b>por debajo de 60 de energía</b> (nunca falla y propaga con Ráfaga con espada desde el 3 dic)."
+          ],
+          [
+            "<b>4. Generador</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe siniestro</b>",
+            "Tu botón principal. Usa <b>Eviscerar</b> si estás en 5 puntos y Hacer picadillo aún dura bastante, o antes de que caiga el objetivo."
+          ],
+          [
+            "<b>5. Burst Gnomo</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> <b>Subidón</b>",
+            "Junta <b>¡Eureka!</b> (−10 % costo energía / +10 % daño) con <b>Ráfaga con espada</b> en parejas o con <b>Subidón de adrenalina</b> y <b>Té de cardo</b> en jefes. Usa <b>Artista del escape</b> para soltarte de raíces y ralentizaciones y seguir pegando."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Tip de supervivencia y control (Wowhead Forever): Patada (12) corta curaciones y hechizos pesados. Si te quedas sin energía contra un enemigo cuerpo a cuerpo que no castea, usa Incapacitación (Gubia), aléjate un segundo para recuperar energía o tirar venda, y vuelve a entrar.",
+        "rich": "<b>Tip de supervivencia y control (Wowhead Forever):</b> <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> (12) corta curaciones y hechizos pesados. Si te quedas sin energía contra un enemigo que no castea, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Incapacitación (Gubia)</b>, aléjate un segundo para recuperar energía o vendarte, y vuelve a entrar.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Dos o más enemigos",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ráfaga con espada (30): actívala con 2 enemigos pegados y usa",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada (30): actívala con 2 enemigos pegados y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Evasión si te pegan los dos. Gana el que más vida tenga: tu daño",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Evasión si te pegan los dos. Gana el que más vida tenga: tu daño",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Con",
+        "rich": "Con <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "va a ambos. Con",
+        "rich": "va a ambos. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Robustez, Evasión vuelve cada ~2 min.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Robustez, Evasión vuelve cada ~2 min.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Si viene un tercero:",
+        "rich": "Si viene un tercero: <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Incapacitación o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Incapacitación o <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Golpe a los riñones al más peligroso; si se complica,",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Golpe a los riñones al más peligroso; si se complica, <img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Esfumar o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Esfumar o <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Correr.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> Correr.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Subidón de adrenalina (40) + Ráfaga con espada = la ventana de más daño de todo el Pícaro.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> Subidón de adrenalina (40) + Ráfaga con espada = la ventana de más daño de todo el Pícaro.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Árbol de talentos del 10 al 60 (37 Combate / 14 Asesinato)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Estocada pide Desvío 3/3, Experiencia con armas pide",
+        "rich": "Orden validado contra el árbol del servidor: cada fila pide 5 puntos más que la anterior; Estocada pide Desvío 3/3, Experiencia con armas pide",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Precisión 3/3 y Subidón de adrenalina pide Ráfaga con espada. Propuesta basada en el orden de Conquest Capped (golpes más baratos, Eviscerar",
+        "rich": "Precisión 3/3 y Subidón de adrenalina pide Ráfaga con espada. <span class=\"badge-src n\">Propuesta</span> basada en el orden de Conquest Capped ( golpes más baratos, Eviscerar",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "mejorado, Precisión y Desvío, Estocada, Robustez y Ráfaga con espada al 30), con los nombres del árbol real de Forever.",
+        "rich": "mejorado, Precisión y Desvío, Estocada, Robustez y Ráfaga con espada al 30), con los nombres del árbol real de Forever.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Icono",
+          "Talento",
+          "Efecto en Forever"
+        ],
+        "rows": [
+          [
+            "10–11",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpes eficientes 2/2",
+            "−5 de energía en <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Golpe siniestro: más golpes por pelea desde el primer punto."
+          ],
+          [
+            "12–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe de gracia 3/3",
+            "+20 % de daño de <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar (y de Marca de muerte)."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ea128caef5e3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Precisión 3/3",
+            "Más probabilidad de golpe: menos fallos con las dos armas."
+          ],
+          [
+            "18–20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Desvío 3/3",
+            "Más probabilidad de parar. Requisito de Estocada."
+          ],
+          [
+            "21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Estocada 1/1",
+            "Se activa al parar: 150 % de daño de arma y desarma 6 s por solo 10 de energía (6 s de reutilización). Úsala siempre que se ilumine."
+          ],
+          [
+            "22–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Robustez 2/2",
+            "−60 % a la reutilización de <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> Correr y <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Evasión: Evasión pasa de 5 min a unos 2 min."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9808dcd5505d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reflejos de relámpago 1/5",
+            "Un punto de esquiva para llegar a los 15 puntos de la fila 4."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8f0e3521742c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Agresión 3/3",
+            "+daño de Golpe siniestro y Eviscerar."
+          ],
+          [
+            "28–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Experiencia con armas 2/2",
+            "−2 % de probabilidad de que te esquiven o paren. Requiere Precisión 3/3."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ráfaga con espada 1/1",
+            "+20 % de velocidad de ataque y cada golpe pega a un segundo enemigo durante 15 s (2 min, 25 de energía). Funciona con cualquier arma."
+          ],
+          [
+            "31–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9f16e2a70656.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cortar y rebanar 5/5",
+            "Bono según tu arma: hacha/espada, 5 % de ataque extra; daga/puño, +5 % de crítico; maza, ignora un 15 % de armadura."
+          ],
+          [
+            "36",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c18ae6135da5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ejecución impecable 1/1",
+            "−15 de energía en <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar."
+          ],
+          [
+            "37–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/759b99a44dfa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Especialización en doble empuñadura 2/2",
+            "Más daño de la mano izquierda (y de <img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar, que golpea con ella)."
+          ],
+          [
+            "39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Patada mejorada 1/2",
+            "Completa los 30 puntos para Subidón de adrenalina."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Subidón de adrenalina 1/1",
+            "+100 % de regeneración de energía durante 15 s (5 min). Requiere Ráfaga con espada."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8249048438f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Destello de acero 5/5",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar da 15 de energía más y su reutilización baja 2,5 s. Talento nuevo ⚠ (sin nombre en español en la base de datos)."
+          ],
+          [
+            "46",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Patada mejorada 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> Patada silencia 2 s."
+          ],
+          [
+            "47–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6e7fecf1e844.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maldad 5/5 (Asesinato)",
+            "+5 % de crítico con todos los ataques y venenos."
+          ],
+          [
+            "52–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1646910b301b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Crueldad 3/3 (Asesinato)",
+            "Tus remates tienen un 60 % de probabilidad de dejar 1 punto de combo."
+          ],
+          [
+            "55–56",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hacer picadillo mejorado 2/3 (Asesinato)",
+            "Hacer picadillo dura más."
+          ],
+          [
+            "57–58",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vigor 2/2 (Asesinato)",
+            "+10 de energía máxima."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3e6f82eae801.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ataques implacables 2/2 (Asesinato)",
+            "Tras matar, más crítico en tu siguiente Golpe siniestro. Termina los 51 puntos: 37 Combate / 14 Asesinato."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Algunos textos del cliente muestran \"0 %\" en talentos de varios rangos (error de escalado del texto); el efecto real funciona.",
+        "rich": "Algunos textos del cliente muestran &quot;0 %&quot; en talentos de varios rangos ( error de escalado del texto ); el efecto real funciona.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Variantes",
+        "rich": "Variantes",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Comunidad",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Propuesta",
+        "rich": "<span class=\"badge-src n\">Propuesta</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Con dagas: cambia Cortar y rebanar por Heridas punzantes (Puñalada) y usa Emboscada para abrir. Más lento para subir, mejor en JcJ.",
+        "rich": "Con dagas: cambia Cortar y rebanar por Heridas punzantes ( Puñalada ) y usa Emboscada para abrir. Más lento para subir, mejor en JcJ.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Asesinato (venenos, Mutilar al 40): fuerte al 60. Para subir, Combate es más cómodo.",
+        "rich": "Asesinato ( venenos, Mutilar al 40): fuerte al 60. Para subir, Combate es más cómodo.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Talento de Legado \"Talented\" ⚠: 5 puntos extra pronto; adelanta Estocada y Ráfaga con espada.",
+        "rich": "Talento de Legado &quot; Talented &quot; ⚠: 5 puntos extra pronto; adelanta Estocada y Ráfaga con espada.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Nota de fuentes cruzadas (17 dic 2026): tanto Mobalytics (<Progress> Djexde) como Wowhead Forever (warstry / Simonize) recomiendan la variante 16/35/0 en Combate si prefieres llevar Ataques sin remordimientos 2/2, Hacer picadillo mejorado 3/3, Vigor 2/2, Letalidad 2/2 y Sangre fría 1/1 al 60. En nuestra calculadora Ventana N está cargado el preset base 14/37/0.",
+        "rich": "<b>Nota de fuentes cruzadas (17 dic 2026):</b> tanto <span class=\"badge-src c\">Comunidad</span> Mobalytics (<i>Djexde</i>) como Wowhead Forever (<i>warstry / Simonize</i>) proponen la variante <b>16/35/0</b> si prefieres llevar <i>Ataques sin remordimientos 2/2</i>, <i>Hacer picadillo mejorado 3/3</i>, <i>Vigor 2/2</i>, <i>Letalidad 2/2</i> y <i>Sangre fría 1/1</i> al 60. Nuestra Calculadora Ventana N usa el preset base <b>14/37/0</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Equipo, estadísticas, armas clave y maestros de armas",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Prioridad de estadísticas (Mobalytics): Agilidad > Fuerza > Poder de ataque > Aguante. Secundarias: Golpe (Hit) > Pericia (Experiencia) > Crítico. Regla de dos manos: arma MÁS LENTA y de mayor golpe en la mano derecha; arma RÁPIDA en la izquierda.",
+        "rich": "<b>Prioridad de estadísticas (Mobalytics):</b> <b>Agilidad</b> &gt; <b>Fuerza</b> &gt; <b>Poder de ataque</b> &gt; <b>Aguante</b> (en Forever Aguante da 15 HP/pto sobre 20). Secundarias: <b>Golpe (Hit)</b> &gt; Pericia &gt; Crítico.<br><b>Regla de armas:</b> mano <b>derecha LENTA</b> (2.5–2.8 s) y mano <b>izquierda RÁPIDA</b> (1.3–1.6 s) para aplicar venenos y disparar Apuñalar.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tramo",
+          "Armas y recompensas recomendadas (Alianza)",
+          "Dónde conseguirlas"
+        ],
+        "rows": [
+          [
+            "Nv. 10",
+            "<b>Hoja de astucia</b> (<i>Blade of Cunning</i>, +2 Agi)",
+            "Misión corta de clase de Pícaro (garantizada)."
+          ],
+          [
+            "Nv. 16–22",
+            "<b>Hoja Cruel</b> (<i>Cruel Barb</i>) + <b>Hoja de ladrón</b>",
+            "<b>Minas de la Muerte</b> (Edwin VanCleef)."
+          ],
+          [
+            "Nv. 24–30",
+            "<b>Pronged Reaver</b> / <b>Excavated Dagger</b> / <b>Ruby-Adorned Blade</b>",
+            "Zahúrda Rajacieno, Excavación de Humedales y misión de sigilo <i>The Eye of Bhossca</i> (Monasterio Escarlata)."
+          ],
+          [
+            "Nv. 34–42",
+            "<b>Espada de Serenidad</b> (<i>Vanquisher's Sword</i>) / <i>Sword of Omen</i>",
+            "Misiones de Zahúrda Rajacieno y Monasterio Escarlata."
+          ],
+          [
+            "Nv. 45–52",
+            "<b>Hoja de Thrash</b> (Trilladora)",
+            "Misión de Princesa Theradras en <b>Maraudon</b> (su golpe extra acumula con Cortar y rebanar)."
+          ],
+          [
+            "Nv. 55–60",
+            "<b>Espadas de Dal'Rend</b> / equipo de Reales de Minahonda",
+            "<b>Cumbre de Roca Negra Superior (UBRS)</b> y Pix Xizzix (Bahía del Botín)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Maestros de armas (10 platas c/u) cerca del Gnomo: Forjaz (Hachas 1M, Mazas 1M, Armas de puño, Ballestas, Armas de fuego) · Ventormenta (por el tren subterráneo: Espadas 1M, Ballestas) · Darnassus (Armas de puño, Arcos).",
+        "rich": "<b>Maestros de armas (10 platas c/u) para Gnomo:</b> <b>Forjaz</b> (Hachas 1M, Mazas 1M, Armas de puño, Ballestas, Armas de fuego) · <b>Ventormenta</b> vía tren subterráneo (Espadas 1M, Ballestas) · <b>Darnassus</b> (Armas de puño, Arcos).",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "9. Ahorro de oro, profesiones, campamento y Puntos de Legado",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icono",
+          "Habilidad",
+          "¿Comprar cada rango?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Golpe siniestro, Eviscerar, Apuñalar, Hacer picadillo, venenos",
+            "Sí, siempre."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Patada, Golpe a los riñones, Sigilo, Correr",
+            "Sí, cuando puedas."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cc741932865f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/97669cd90605.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Puñalada, Emboscada, Garrote, Ruptura, Amago, Exponer armadura",
+            "Solo el primer rango si juegas Combate con espadas."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Recomendación para Gnomo Pícaro (Wowhead / Mobalytics)",
+          "Por qué"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/primeros_auxilios.jpg\" alt=\"\" loading=\"lazy\"> <b>Secundarias</b>",
+            "<b>Primeros auxilios</b> + <b>Cocina</b>",
+            "Vendas entre mobs (o tras Incapacitación) y buff <i>Bien alimentado</i> (+XP en Forever)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/especializacion_de_ingenieria.jpg\" alt=\"\" loading=\"lazy\"> <b>Profesiones</b>",
+            "<b>Desuello + Peletería</b> (leveo/Tienda) o <b>Herboristería / Minería</b> (oro, +100 % hierbas 17 dic); <b>Ingeniería</b> al 60",
+            "Aprovechas <b>Especialización de ingeniería</b> (−20 % fallos) con granadas y abalorios."
+          ],
+          [
+            "<b>Campamento</b>",
+            "<b>Silla de campamento</b> (+2 % crit) · <b>Rueda de afilar</b> (Fuerza) · <b>Piedra imán</b> (AP) · <b>Saco de dormir</b> (+3 % XP)",
+            "Recomendación oficial de Wowhead Forever porque Paladín/Druida suelen bufearte Poderío y Marca de lo Salvaje."
+          ],
+          [
+            "<b>Puntos de Legado</b>",
+            "<b>Thrill of Adventure</b> (primer personaje) · <b>Talented</b> (alters)",
+            "<i>Thrill of Adventure</i> te cura 5 % de vida en 10 s tras cada baja; <i>Talented</i> adelanta Ráfaga con espada."
+          ],
+          [
+            "<b>Consumibles</b>",
+            "<b>Té de cardo</b> + piedras de afilar + Elixir de Agilidad menor + Veneno instantáneo",
+            "En Forever las piedras de afilar se suman a tus venenos y Viento furioso."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 (Gnomo · Alianza · Polestar)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Niveles",
+          "Zonas Gnomo (Alianza)",
+          "Notas de Pícaro (Robar, Venenos y Ganzúa)"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "<b>Dun Morogh</b> (Valle de Crestanevada → Kharanos → Forjaz)",
+            "Robar desde nv. 4 a troggs y trols de hielo. Aprende armas en Forjaz y toma el tren subterráneo a Ventormenta al 12."
+          ],
+          [
+            "12–22",
+            "<b>Loch Modan</b> → Páramos de Poniente → Crestagrana",
+            "<b>Saco de dormir</b> al 14 (+3 % XP). <b>Minas de la Muerte (16–23)</b> por Hoja Cruel. Haz <b>La torre de Klaven</b> al 20 (Venenos + Té de cardo)."
+          ],
+          [
+            "22–32",
+            "Bosque del Ocaso → Los Humedales → Vallefresno",
+            "Estocada (21), <b>Apuñalar</b> (24) y Golpe bajo (26). Ganzúa 70–150 en Humedales y campamentos Defias."
+          ],
+          [
+            "32–41",
+            "Trabalomas → Arathi → Desolace → Tuercespina (37+)",
+            "Ráfaga con espada (30) + ¡Eureka!. Ahorra tus 100 oros para la montura del 40."
+          ],
+          [
+            "41–45",
+            "<b>Clarofluvial (The Riverglades)</b> — Fuerte Farholde",
+            "Entra por Crestagrana (95 misiones seguidas). Bastión Krol'dok (40–45). Entrena <b>Hacer picadillo R2</b> al 42."
+          ],
+          [
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / Tierras del Interior",
+            "<b>Zul'Farrak</b> (44–48) y <b>Prisión de Alcaz</b> (48–53). Ganzúa 225–300 en Tanaris."
+          ],
+          [
+            "52–60",
+            "Cráter de Un'Goro / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
+            "117 misiones en Hyjal con piedra en Vista Eterna y oro directo en misiones 48+."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. En grupo y mazmorras",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Como Pícaro no llevas buffs de grupo, así que tu valor en mazmorras está en cortar casteos peligrosos y controlar pulls (Wowhead Forever / Mobalytics): usa Porrazo antes del pull (no rompe sigilo), Correr + Patada para traer magos de atrás, Incapacitación y Golpe a los riñones de respaldo, y Exponer armadura si el grupo es físico. Mantén Hacer picadillo vivo entre pulls y usa Ráfaga con espada + ¡Eureka! siempre que esté disponible.",
+        "rich": "Como Pícaro no aportas buffs de grupo, así que tu valor real está en el control: <img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Porrazo</b> antes del pull (no rompe sigilo), <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> <b>Correr</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> para cortar y traer lanzadores de atrás, <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Incapacitación</b> y <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe a los riñones</b> como segundos cortes, y <b>Ganzúa</b> al día para cofres cerrados. Usa <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga con espada</b> + <img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> cada vez que estén listas.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "12. Macros obligatorias de Gnomo Pícaro (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Golpe siniestro + Estocada + Robar en sigilo",
+        "rich": "<b>Macro 1 — Golpe siniestro + Estocada + Robar en sigilo</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Golpe siniestro",
+        "rich": "#showtooltip Golpe siniestro",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Robar",
+        "rich": "/cast [stealth] Robar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Estocada",
+        "rich": "/cast Estocada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Golpe siniestro",
+        "rich": "/cast Golpe siniestro",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Sigilo sin cancelarse (puedes machacar la tecla)",
+        "rich": "<b>Macro 2 — Sigilo sin cancelarse (puedes machacar la tecla)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sigilo",
+        "rich": "#showtooltip Sigilo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Sigilo",
+        "rich": "/cast !Sigilo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Apuñalar + Estocada con ataque automático",
+        "rich": "<b>Macro 3 — Apuñalar + Estocada con ataque automático</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Apuñalar",
+        "rich": "#showtooltip Apuñalar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Estocada",
+        "rich": "/cast Estocada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Apuñalar",
+        "rich": "/cast Apuñalar",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Escape inmediato de Gnomo (Artista del escape + Correr)",
+        "rich": "<b>Macro 4 — Escape inmediato de Gnomo (Artista del escape + Correr)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Artista del escape",
+        "rich": "#showtooltip Artista del escape",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Artista del escape",
+        "rich": "/cast Artista del escape",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Correr",
+        "rich": "/cast Correr",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Burst total Gnomo (¡Eureka! + Ráfaga + Subidón + Abalorios 13 y 14)",
+        "rich": "<b>Macro 5 — Burst total Gnomo (¡Eureka! + Ráfaga + Subidón + Abalorios 13 y 14)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ráfaga con espada",
+        "rich": "#showtooltip Ráfaga con espada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast ¡Eureka!",
+        "rich": "/cast ¡Eureka!",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ráfaga con espada",
+        "rich": "/cast Ráfaga con espada",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Subidón de adrenalina",
+        "rich": "/cast Subidón de adrenalina",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 13",
+        "rich": "/use 13",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 14",
+        "rich": "/use 14",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Veneno en Mano Derecha (escribe tu rango exacto, ej. II o III)",
+        "rich": "<b>Macro 6 — Veneno en Mano Derecha (escribe tu rango exacto, ej. II o III)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#show 16",
+        "rich": "#show 16",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use Veneno instantáneo",
+        "rich": "/use Veneno instantáneo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 16",
+        "rich": "/use 16",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/click StaticPopup1Button1",
+        "rich": "/click StaticPopup1Button1",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Veneno en Mano Izquierda (escribe tu rango exacto, ej. II o III)",
+        "rich": "<b>Macro 7 — Veneno en Mano Izquierda (escribe tu rango exacto, ej. II o III)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#show 17",
+        "rich": "#show 17",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use Veneno instantáneo",
+        "rich": "/use Veneno instantáneo",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 17",
+        "rich": "/use 17",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/click StaticPopup1Button1",
+        "rich": "/click StaticPopup1Button1",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ojo en las macros de veneno (confirmado por jugadores en Mobalytics): en WoW Forever debes añadir el rango exacto del veneno que lleves en la mochila (por ejemplo: Veneno instantáneo II / Instant Poison II) para que el clic funcione.",
+        "rich": "<b>Ojo en las macros de veneno (confirmado en comentarios de Mobalytics):</b> en WoW Forever debes añadir el <b>rango exacto</b> del veneno que llevas en la mochila (ej.: <code>Veneno instantáneo II</code> / <code>Instant Poison II</code>) para que se aplique al pulsar.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "15. Addons recomendados (CurseForge, perfil Classic)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Para qué sirve al Pícaro"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Estocada lista, Hacer picadillo a punto de terminar, cargas de veneno y puntos de combo grandes."
+          ],
+          [
+            "OmniCC",
+            "Cuenta atrás de Apuñalar, Ráfaga con espada, Evasión y Golpe a los riñones."
+          ],
+          [
+            "Plater Nameplates",
+            "Ves a qué enemigo le quedan venenos o aturdimientos."
+          ],
+          [
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Botín rápido; misiones; precios; inventario; correo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Nombres en tu cliente y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "En esta guía",
+          "Puedes verlo como",
+          "En inglés"
+        ],
+        "rows": [
+          [
+            "Golpe siniestro",
+            "—",
+            "Sinister Strike"
+          ],
+          [
+            "Eviscerar",
+            "Destripar (traducción de México)",
+            "Eviscerate"
+          ],
+          [
+            "Hacer picadillo",
+            "Hacer trizas / Picar y rebanar",
+            "Slice and Dice"
+          ],
+          [
+            "Estocada",
+            "Respuesta (en guías antiguas)",
+            "Riposte"
+          ],
+          [
+            "Ráfaga con espada",
+            "Aluvión de acero",
+            "Blade Flurry"
+          ],
+          [
+            "Subidón de adrenalina",
+            "Subida de adrenalina",
+            "Adrenaline Rush"
+          ],
+          [
+            "Robustez",
+            "Aguante (en algunas guías)",
+            "Endurance"
+          ],
+          [
+            "Apuñalar",
+            "—",
+            "Shank"
+          ],
+          [
+            "Cortar y rebanar · Destello de acero",
+            "—",
+            "Hack and Slash · Destello de acero"
+          ],
+          [
+            "Incapacitación",
+            "Gubia",
+            "Gouge"
+          ],
+          [
+            "Correr",
+            "Sprint",
+            "Sprint"
+          ],
+          [
+            "Esfumar",
+            "Desvanecerse",
+            "Vanish"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Fuentes verificadas (23 dic 2026): notas oficiales WoW: Forever Hotfixes de Blizzard hasta el 18 dic 2026 (news/24315281), Mobalytics Combat Rogue Leveling Guide (<Progress> Djexde, act. 17 dic 2026), Wowhead Forever Combat Rogue Leveling Guide (warstry / Simonize, 2 dic 2026) y spell=1259803 (Expansive Mind Rogue), y MetaBot.gg (cliente 1.60.1.71542). Guía creada por DaftPlay para la comunidad; no es documento oficial de Blizzard.",
+        "rich": "<b>Fuentes verificadas (23 dic 2026):</b> notas oficiales <i>WoW: Forever Hotfixes</i> de <span class=\"badge-src b\">Blizzard</span> hasta el <b>18 dic 2026</b> (<code>news/24315281</code>), <b>Mobalytics</b> (<i>Djexde</i>, act. 17 dic 2026), <b>Wowhead Forever</b> (<i>warstry / Simonize</i>, 2 dic 2026 y <code>spell=1259803</code> <i>Expansive Mind</i> Rogue) y <b>MetaBot.gg</b> (cliente <code>1.60.1.71542</code>). Guía creada por DaftPlay; no es documento oficial de Blizzard.",
+        "bold": false,
+        "sz": 7.2
+      }
+    ]
+  }
+]

@@ -1,0 +1,879 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Orden Eminente Mago Fuego — DPS (1–60 y Bandas)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Cielonato Orden Eminente Mago Fuego — DPS (1–60 y Bandas)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Cielonato Orden Eminente Mago Fuego (DPS) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Máximo daño de un solo objetivo en bandas y mazmorras (17/31/3): Calentamiento, Piroexplosión rápida, Ignición, Chamuscar mejorado y Combustión.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Cielonato Orden Eminente Mago Fuego (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Máximo daño de un solo objetivo en bandas y mazmorras (17/31/3): Calentamiento, Piroexplosión rápida, Ignición, Chamuscar mejorado y Combustión.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Cielonato Orden Eminente Mago"
+        ],
+        "rows": [
+          [
+            "<b>Calentamiento, Piroexplosión y Pirofrío (1–18 dic):</b> corregido escalado de Piroexplosión y Descarga de Pirofrío. Pociones de maná caen al doble (17 dic) y elixires duran 1 h (11 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–18 dic</span>",
+            "El gasto de maná de Fuego en bandas y mazmorras es mucho más llevadero."
+          ],
+          [
+            "<b>Resguardos y Escudo de maná (11 dic):</b> +8–30 % en rangos bajos para compensar no llevar Barrera de hielo.",
+            "<span class=\"badge-src b\">Blizzard 11 dic</span>",
+            "Usa Escudo de maná y Resguardo de Fuego en pulls con daño."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Mago en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Fuego (DPS) frente al resto de ramas de Mago en la versión 1.60.1:",
+        "rich": "Así rinde Fuego (DPS) frente al resto de ramas de Mago en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Fuego (DPS)</b>",
+            "A",
+            "A+",
+            "S+",
+            "La mejor rama de Mago para jefes de banda (Mobalytics Asuna_qt 17 dic)."
+          ],
+          [
+            "<b>Arcano (DPS)</b>",
+            "A+",
+            "S",
+            "S",
+            "Ráfaga explosiva con Poder Arcano y excelente sostén."
+          ],
+          [
+            "<b>Escarcha Misiones</b>",
+            "S",
+            "S",
+            "A",
+            "Más segura en mundo abierto y JcJ por Bloqueo de hielo y Barrera."
+          ],
+          [
+            "<b>Farm AoE Sin Ventisca</b>",
+            "S+",
+            "A",
+            "B",
+            "La más rápida para farmear niveles en mundo abierto."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Cielonato Orden Eminente · Isla de Zephras)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Isla de Zephras y tu capital principal es Ventormenta. Maestros de armas clave: Woo Ping (Ventormenta: espadas, mazas, bastones, arcos) y Buliwyf (Forjaz: hachas y armas de fuego).",
+        "rich": "Tu punto de partida es <b>Isla de Zephras</b> y tu capital principal es <b>Ventormenta</b>. Maestros de armas clave: Woo Ping (Ventormenta: espadas, mazas, bastones, arcos) y Buliwyf (Forjaz: hachas y armas de fuego).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>10–20</b>",
+            "Acelerante 5/5 (14), Ignición 5/5 (19), Piroexplosión (20)",
+            "Bola de Fuego más rápida e Ignición +40 % de daño en 4 s con cada crítico."
+          ],
+          [
+            "<b>21–31</b>",
+            "Explosión de Fuego mejorada 2/2, Incineración 5/5, Calentamiento (28), Chamuscar mejorado 3/3",
+            "Con 3 cargas de Calentamiento tiras Piroexplosión casi instantánea."
+          ],
+          [
+            "<b>32–40</b>",
+            "Masa crítica 3/3, Poder de Fuego 3/3, Maestro de los elementos 2/3, Combustión (40)",
+            "Combustión garantiza 3 críticos seguidos que disparan Ignición masiva."
+          ],
+          [
+            "<b>41–48</b>",
+            "Precisión 3/3 (Escarcha) + Canalización mejorada 5/5 (Arcano)",
+            "Aseguras +6 % de golpe con hechizos y menos retroceso."
+          ],
+          [
+            "<b>49–60</b>",
+            "Concentración Arcana 5/5, Tromba de misiles 2/2, Sutileza 2/2, Explosión Arcana, Meditación 2/3",
+            "Cierre exacto 17/31/3 (Mobalytics Asuna_qt, 17 dic 2026) con maná sostenible."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Cielonato Orden Eminente) y sinergia con Fuego (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Cielonato Orden Eminente (Alianza):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Cielonato Orden Eminente (Alianza)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Fuego (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> <b>Bendición del viento</b>",
+            "+2 % de celeridad permanente en ataques cuerpo a cuerpo, a distancia y lanzamiento de hechizos.",
+            "+2 % celeridad permanente en ataques y hechizos para lanzar más rápido en cualquier contenido."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/leer_linea_ley.jpg\" alt=\"\" loading=\"lazy\"> <b>Leer línea Ley</b>",
+            "Activa (15 s, 2 min CD): +50 % regeneración de vida y maná (+100 % si sintonizaste una línea Ley durante 1 h).",
+            "+50 % regeneración de vida y maná (+100 % si sintonizaste una línea Ley). Reduce casi a cero tus paradas."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/caminar.jpg\" alt=\"\" loading=\"lazy\"> <b>Caminar sobre el aire</b>",
+            "Activa (10 s, 90 s CD): planeo controlado sin daño de caída para atajar terrenos altos y escapar de emboscadas.",
+            "Planeo controlado de 10 s (90 s CD) sin daño de caída para bajar montañas y acortar misiones."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/perspicacia.jpg\" alt=\"\" loading=\"lazy\"> <b>Perspicacia elemental</b>",
+            "+5 % de daño infligido contra Elementales en Tierras Inhóspitas, Arathi, Núcleo de Magma y eventos.",
+            "+5 % daño contra Elementales en rutas de farmeo (Arathi, Tierras Inhóspitas) y jefes elementales."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Alianza que pueden jugar Mago:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Alianza</b> que pueden jugar <b>Mago</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Humano</b>",
+            "Voluntad de supervivencia",
+            "Despiadado, El espíritu humano, Voluntad de supervivencia",
+            "Bosque de Elwynn"
+          ],
+          [
+            "<b>Gnomo</b>",
+            "¡Eureka!",
+            "¡Eureka!, Mente expansiva, Artista del escape",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Cielonato Orden Eminente (tu raza)</b>",
+            "Leer línea Ley",
+            "Bendición del viento, Leer línea Ley, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Mago Fuego (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Calentamiento (nuevo talento en fila 4 de Fuego) acumula hasta 3 cargas con críticos de Bola de Fuego, Pirofrío, Explosión de Fuego o Chamuscar para reducir 25 % el casteo de tu siguiente Piroexplosión.",
+        "rich": "• <b>Calentamiento</b> (nuevo talento en fila 4 de Fuego) acumula hasta 3 cargas con críticos de Bola de Fuego, Pirofrío, Explosión de Fuego o Chamuscar para reducir 25 % el casteo de tu siguiente <b>Piroexplosión</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Explosión de Fuego mejorada baja su CD y suma +15 m de alcance (además regala carga extra de Calentamiento).",
+        "rich": "• <b>Explosión de Fuego mejorada</b> baja su CD y suma +15 m de alcance (además regala carga extra de Calentamiento).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Poder de Fuego escala hasta +12 % según tus propios efectos de Fuego sobre el enemigo.",
+        "rich": "• <b>Poder de Fuego</b> escala hasta +12 % según tus propios efectos de Fuego sobre el enemigo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Tromba de misiles en la rama secundaria de Arcano te regala Misiles Arcanos gratis y al doble de velocidad.",
+        "rich": "• <b>Tromba de misiles</b> en la rama secundaria de Arcano te regala Misiles Arcanos gratis y al doble de velocidad.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Un objetivo / Jefes (Nv. 28–60)",
+        "rich": "<b>Un objetivo / Jefes (Nv. 28–60)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Abre fuera de combate con Piroexplosión → en peleas largas mantén las 5 cargas de Chamuscar mejorado → usa Explosión de Fuego en cada enfriamiento → con 3 cargas de Calentamiento descarga Piroexplosión → tira Misiles Arcanos cuando salte Tromba de misiles → rellena con Bola de Fuego.",
+        "rich": "Abre fuera de combate con <b>Piroexplosión</b> → en peleas largas mantén las 5 cargas de <b>Chamuscar mejorado</b> → usa <b>Explosión de Fuego</b> en cada enfriamiento → con <b>3 cargas de Calentamiento</b> descarga <b>Piroexplosión</b> → tira <b>Misiles Arcanos</b> cuando salte <b>Tromba de misiles</b> → rellena con <b>Bola de Fuego</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Ventana de Combustión",
+        "rich": "<b>Ventana de Combustión</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Cuando ya tengas Chamuscar 5/5 puesto, enciende tu racial activa + Combustión y encadena Bola de Fuego + Explosión de Fuego para levantar una Ignición gigante.",
+        "rich": "Cuando ya tengas Chamuscar 5/5 puesto, enciende tu racial activa + <b>Combustión</b> y encadena Bola de Fuego + Explosión de Fuego para levantar una Ignición gigante.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Grupos (AoE en mazmorras)",
+        "rich": "<b>Grupos (AoE en mazmorras)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Precastea Fogonazo → entra a rango medio y tira Deflagración Arcana (si el tanque aguanta la amenaza). Recuerda usar Ágata de maná, poción de maná o Evocación.",
+        "rich": "Precastea <b>Fogonazo</b> → entra a rango medio y tira <b>Deflagración Arcana</b> (si el tanque aguanta la amenaza). Recuerda usar Ágata de maná, poción de maná o Evocación.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Mago) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Mago)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flamebolt.png\" alt=\"\" loading=\"lazy\"> <b>Acelerante</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tus hechizos Bola de Fuego, Descarga de Pirofrío y Cólera Arcana."
+          ],
+          [
+            "<b>15–19</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_incinerate.png\" alt=\"\" loading=\"lazy\"> <b>Ignición</b> (5/5)",
+            "Los golpes críticos de tus hechizos de daño de Fuego hacen que el enemigo arda y reciba un 40% del daño de tu hechizo durante 4 s."
+          ],
+          [
+            "<b>20</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_fireball02.png\" alt=\"\" loading=\"lazy\"> <b>Piroexplosión</b> (1/1)",
+            "Lanza una inmensa roca abrasadora que causa 101 al 131 p. de daño de Fuego y 44 p. de daño de Fuego extra durante 12 s."
+          ],
+          [
+            "<b>21–22</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_lavaspawn.png\" alt=\"\" loading=\"lazy\"> <b>Explosión de Fuego mejorada</b> (2/2)",
+            "Reduce el tiempo de reutilización de tu hechizo Explosión de Fuego en 2 s y su alcance aumenta 15 m."
+          ],
+          [
+            "<b>23–27</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flameshock.png\" alt=\"\" loading=\"lazy\"> <b>Incineración</b> (5/5)",
+            "Aumenta un 10% la probabilidad de golpe crítico de tus hechizos Explosión de Fuego, Lanza de hielo, Explosión Arcana y Chamuscar."
+          ],
+          [
+            "<b>28</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_firebolt.png\" alt=\"\" loading=\"lazy\"> <b>Calentamiento</b> (1/1)",
+            "Los golpes críticos no periódicos con Bola de Fuego, Descarga de Pirofrío, Explosión de Fuego y Chamuscar reducen el tiempo de lanzamiento de la próxima Piroexplosión que lances en un plazo de 20 s un 25%. Se acumula hasta 3 veces. Explosión de Fuego otorga una acumulación adicional cada vez que inflige daño."
+          ],
+          [
+            "<b>29–31</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_soulburn.png\" alt=\"\" loading=\"lazy\"> <b>Chamuscar mejorado</b> (3/3)",
+            "Tu hechizo Chamuscar tiene un 100% de probabilidad de volver al objetivo vulnerable al daño de Fuego, lo que aumenta un 3% todo el daño de Fuego que infliges al objetivo durante 30 s. Se acumula hasta 5 veces."
+          ],
+          [
+            "<b>32–34</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispheal.png\" alt=\"\" loading=\"lazy\"> <b>Masa crítica</b> (3/3)",
+            "Aumenta en un 6% la probabilidad de golpe crítico de tus hechizos de Fuego."
+          ],
+          [
+            "<b>35–37</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Poder de Fuego</b> (3/3)",
+            "Aumenta el daño causado con tus hechizos de Fuego en un 3% por cada uno de tus efectos de Fuego en el objetivo, hasta un aumento máximo del 12%. Los efectos que combinan varias escuelas de magia no cuentan."
+          ],
+          [
+            "<b>38–39</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_masterofelements.png\" alt=\"\" loading=\"lazy\"> <b>Maestro de los elementos</b> (2/3)",
+            "Tus golpes críticos de Fuego y Escarcha te devolverán un 30% de su coste de maná base."
+          ],
+          [
+            "<b>40</b>",
+            "Fuego",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_sealoffire.png\" alt=\"\" loading=\"lazy\"> <b>Combustión</b> (1/1)",
+            "Cuando se activa, este hechizo provoca que los golpes de tu hechizo de daño de Fuego aumenten un 10% la probabilidad de golpe crítico de los hechizos de daño de Fuego. Este efecto dura hasta que asestes 3 golpes críticos no periódicos con hechizos de Fuego."
+          ],
+          [
+            "<b>41–43</b>",
+            "Escarcha",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_magicdamage.png\" alt=\"\" loading=\"lazy\"> <b>Precisión</b> (3/3)",
+            "Mejora un 6% tu probabilidad de golpear con todos los hechizos."
+          ],
+          [
+            "<b>44–48</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\"> <b>Canalización mejorada</b> (5/5)",
+            "Da a tu hechizo Misiles Arcanos un 100% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño, y un 70% a tus hechizos Explosión Arcana y Cólera Arcana."
+          ],
+          [
+            "<b>49–53</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Concentración Arcana</b> (5/5)",
+            "Te otorga un 10% de probabilidades de entrar en el estado Lanzamiento libre después de que cualquier hechizo de daño golpee al objetivo. Lanzamiento libre reduce un 100% el coste de maná de tu siguiente hechizo de daño."
+          ],
+          [
+            "<b>54–55</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_missilebarrage.png\" alt=\"\" loading=\"lazy\"> <b>Tromba de misiles</b> (2/2)",
+            "Da a tu hechizo Explosión Arcana un 40% y a tus hechizos Cólera Arcana, Bola de Fuego, Descarga de Escarcha y Descarga de Pirofrío un 20% de probabilidad de reducir un 50% la duración de canalización de tu próximo hechizo Misiles Arcanos, de reducir un 100% el coste de maná y de disparar misiles cada 0.5 s."
+          ],
+          [
+            "<b>56–57</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\"> <b>Sutileza Arcana</b> (2/2)",
+            "Reduce la resistencia de tu objetivo a todos tus hechizos en 15 p. y reduce la amenaza causada por tus hechizos Arcanos en un 30%."
+          ],
+          [
+            "<b>58</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_blast.png\" alt=\"\" loading=\"lazy\"> <b>Explosión Arcana</b> (1/1)",
+            "Golpea al objetivo con energía e inflige 34 al 38 p. de daño Arcano. Cada vez que lances el hechizo Explosión Arcana, obtienes un 12% de tu intelecto como daño con hechizos y el coste de maná de Explosión Arcana aumenta un 100%. El efecto se acumula hasta 4 veces y dura 18 s desde el momento de la aplicación inicial."
+          ],
+          [
+            "<b>59–60</b>",
+            "Arcano",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Meditación Arcana</b> (2/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Golpe con hechizos (tienes +6 % con Precisión) → Crítico de hechizos (dispara Ignición y Calentamiento) → Poder de Fuego / hechizos → Intelecto.",
+        "rich": "• Prioridad: Golpe con hechizos (tienes +6 % con Precisión) → Crítico de hechizos (dispara Ignición y Calentamiento) → Poder de Fuego / hechizos → Intelecto.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Cuidado con enemigos inmunes al fuego en bandas clásicas (puedes alternar a Arcano o Escarcha en esos jefes).",
+        "rich": "• Cuidado con enemigos inmunes al fuego en bandas clásicas (puedes alternar a Arcano o Escarcha en esos jefes).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Piezas Pre-BiS de Mobalytics: Corona del Hechicero, Túnica del Archimago, Cinturón del Archimago y Bastón elemental de mago.",
+        "rich": "• Piezas Pre-BiS de Mobalytics: Corona del Hechicero, Túnica del Archimago, Cinturón del Archimago y Bastón elemental de mago.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Bola de Fuego, Explosión de Fuego, Chamuscar, Piroexplosión, Fogonazo, Deflagración Arcana, Misiles Arcanos, Intelecto Arcano y Crear agua."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Nova de Escarcha (solo para sujetar y escapar) y Polimorfia."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Descarga de Escarcha rango alto si vas puro Fuego y no haces PvP."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Montura Cielonato de la Isla de Zephras / capitales de la Alianza (Nv. 40, recuerda que requiere el Pack Heroico de Forever)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Cielonato Orden Eminente: Herboristería (doble hierba por nodo desde el 17 dic) + Alquimia o Sastrería/Peletería según tu armadura.",
+        "rich": "• <b>Profesiones recomendadas para Cielonato Orden Eminente:</b> Herboristería (doble hierba por nodo desde el 17 dic) + Alquimia o Sastrería/Peletería según tu armadura.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Poder de Fuego superior (1 h), Ágata de maná, pociones de maná (x2 drop), Aceite de zahorí brillante y Familiar gato (+12 Intelecto)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Poder de Fuego superior (1 h), Ágata de maná, pociones de maná (x2 drop), Aceite de zahorí brillante y Familiar gato (+12 Intelecto)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Cielonato Orden Eminente (Alianza)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Isla de Zephras hacia Ventormenta, optimizada para aprovechar tus raciales y mazmorras de la Alianza:",
+        "rich": "Ruta propia saliendo de <b>Isla de Zephras</b> hacia <b>Ventormenta</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Alianza</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "<b>Isla de Zephras (Cielonato Alianza)</b>",
+            "Completa toda la cadena exclusiva de la isla y aprende a usar Caminar sobre el aire para moverte entre plataformas."
+          ],
+          [
+            "<b>13–20</b>",
+            "<b>Ventormenta → Páramos de Poniente / Loch Modan</b>",
+            "Toma el barco celeste a Ventormenta, visita instructores y entra a Minas de la Muerte (17–21)."
+          ],
+          [
+            "<b>20–27</b>",
+            "<b>Montañas Crestagrana → Bosque del Ocaso</b>",
+            "Villa Oscura y Mazmorras de Ventormenta (22–26) mantienen el ritmo alto sin viajes largos."
+          ],
+          [
+            "<b>27–35</b>",
+            "<b>Los Humedales → Tierras Altas de Arathi</b>",
+            "Aprovecha Perspicacia elemental contra los exiliados elementales de Arathi (38–39)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Tierras Inhóspitas</b>",
+            "Elementales de roca de Tierras Inhóspitas sueltan materiales caros y reciben +5 % extra."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Barrow Deeps, Cima Hyjal y Stratholme."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
+        "rich": "<b>Macro 1 — Leer línea Ley (+50 %/+100 % regeneración vida y maná)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Leer línea Ley",
+        "rich": "#showtooltip Leer línea Ley",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Leer línea Ley",
+        "rich": "/cast Leer línea Ley",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Contrahechizo cortando casteo",
+        "rich": "<b>Macro 2 — Contrahechizo cortando casteo</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Contrahechizo",
+        "rich": "#showtooltip Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "rich": "/cast [@mouseover,harm,nodead][] Contrahechizo",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Combustión + Bola de Fuego",
+        "rich": "<b>Macro 3 — Combustión + Bola de Fuego</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Combustión",
+        "rich": "#showtooltip Combustión",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Combustión",
+        "rich": "/cast Combustión",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Bola de Fuego",
+        "rich": "/cast Bola de Fuego",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Polimorfia al cursor",
+        "rich": "<b>Macro 4 — Polimorfia al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Polimorfia",
+        "rich": "#showtooltip Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "rich": "/cast [@mouseover,harm,nodead][] Polimorfia",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Varita sin cancelarse",
+        "rich": "<b>Macro 5 — Varita sin cancelarse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Disparar",
+        "rich": "#showtooltip Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Disparar",
+        "rich": "/cast !Disparar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Caminar sobre el aire (planeo 10 s)",
+        "rich": "<b>Macro 6 — Caminar sobre el aire (planeo 10 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Caminar sobre el aire",
+        "rich": "#showtooltip Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Caminar sobre el aire",
+        "rich": "/cast Caminar sobre el aire",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeakAuras (clave para ver cargas de Calentamiento e Ignición), ThreatClassic2 (muy importante en Fuego), Quartz y Questie..",
+        "rich": "• <b>Addons recomendados:</b> WeakAuras (clave para ver cargas de Calentamiento e Ignición), ThreatClassic2 (muy importante en Fuego), Quartz y Questie..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Piroexplosión</b>",
+            "Pyroblast"
+          ],
+          [
+            "<b>Bola de Fuego</b>",
+            "Fireball"
+          ],
+          [
+            "<b>Explosión de Fuego</b>",
+            "Fire Blast"
+          ],
+          [
+            "<b>Chamuscar</b>",
+            "Scorch"
+          ],
+          [
+            "<b>Combustión</b>",
+            "Combustion"
+          ],
+          [
+            "<b>Calentamiento</b>",
+            "Heating Up"
+          ],
+          [
+            "<b>Fogonazo</b>",
+            "Flamestrike"
+          ],
+          [
+            "<b>Bendición del viento</b>",
+            "Racial de Cielonato Orden Eminente (traducida en el selector EN)"
+          ],
+          [
+            "<b>Leer línea Ley</b>",
+            "Racial de Cielonato Orden Eminente (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Fire Mage (Asuna_qt, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Fire Mage (Asuna_qt, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

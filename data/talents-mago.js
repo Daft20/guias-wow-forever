@@ -49,6 +49,7 @@ export const MAGE_TREES = {
         [2, 3, 2, 'Explosión de Fuego mejorada', 'spell_fire_lavaspawn', 'Reduce la reutilización de Explosión de Fuego.'],
         [3, 0, 3, 'Chamuscar mejorado', 'spell_fire_soulburn', 'Chamuscar aplica vulnerabilidad de Fuego hasta un +15 %.'],
         [3, 1, 2, 'Custodia de Fuego mejorada', 'spell_fire_firearmor', 'Refleja hechizos de Fuego mientras Custodia está activa.'],
+        [3, 2, 1, 'Calentamiento', 'spell_fire_firebolt', 'Los críticos con Bola de Fuego, Pirofrío, Explosión de Fuego y Chamuscar reducen 25 % el lanzamiento de Piroexplosión (hasta 3 cargas).'],
         [3, 3, 3, 'Maestro de los elementos', 'spell_fire_masterofelements', 'Los críticos de Fuego y Escarcha devuelven parte del maná base.'],
         [4, 1, 3, 'Masa crítica', 'spell_nature_wispheal', 'Aumenta la probabilidad de crítico de tus hechizos de Fuego hasta +6 %.'],
         [4, 2, 1, 'Ola explosiva', 'spell_holy_excorcism_02', 'Onda de llamas alrededor tuyo que daña y ralentiza 6 s.'],
@@ -56,7 +57,7 @@ export const MAGE_TREES = {
         [6, 1, 1, 'Combustión', 'spell_fire_sealoffire', 'Aumenta el crítico de Fuego en cada lanzamiento hasta conseguir 3 críticos.']
       ],
       reqs: [
-        { row: 4, col: 2, reqRow: 2, reqCol: 2 },
+        { row: 3, col: 2, reqRow: 2, reqCol: 2 },
         { row: 6, col: 1, reqRow: 4, reqCol: 1 }
       ]
     },
@@ -86,7 +87,7 @@ export const MAGE_TREES = {
         [6, 1, 1, 'Barrera de hielo', 'spell_ice_lament', 'Escudo de absorción + 15 % daño de Escarcha 1 min + sin corte al recibir golpes.']
       ],
       reqs: [
-        { row: 4, col: 2, reqRow: 2, reqCol: 2 },
+        { row: 3, col: 2, reqRow: 2, reqCol: 2 },
         { row: 6, col: 1, reqRow: 4, reqCol: 1 }
       ]
     }
@@ -156,4 +157,48 @@ export const ORDER_MAGO_MISIONES = [
   [2, 1, 3, 2, 55], // Escarcha permanente 3/3
   [2, 0, 0, 2, 57], // Custodia de Escarcha 2/2
   [0, 0, 2, 3, 60]  // Recuperación Arcana 3/3
+];
+
+// Build Fuego Piroexplosión y Combustión (17 Arcano / 31 Fuego / 3 Escarcha = 51 pts, Mobalytics Asuna_qt 17 dic 2026)
+export const ORDER_MAGO_FUEGO = [
+  [1, 0, 2, 5, 14], // Acelerante 5/5
+  [1, 1, 0, 5, 19], // Ignición 5/5
+  [1, 2, 2, 1, 20], // Piroexplosión 1/1
+  [1, 2, 3, 2, 22], // Explosión de Fuego mejorada 2/2
+  [1, 0, 1, 5, 27], // Incineración 5/5
+  [1, 3, 2, 1, 28], // Calentamiento 1/1
+  [1, 3, 0, 3, 31], // Chamuscar mejorado 3/3
+  [1, 4, 1, 3, 34], // Masa crítica 3/3
+  [1, 5, 2, 3, 37], // Poder de Fuego 3/3
+  [1, 3, 3, 2, 39], // Maestro de los elementos 2/3
+  [1, 6, 1, 1, 40], // Combustión 1/1
+  [2, 0, 2, 3, 43], // Precisión 3/3
+  [0, 0, 1, 5, 48], // Canalización mejorada 5/5
+  [0, 1, 2, 5, 53], // Concentración Arcana 5/5
+  [0, 1, 3, 2, 55], // Tromba de misiles 2/2
+  [0, 1, 0, 2, 57], // Sutileza Arcana 2/2
+  [0, 2, 3, 1, 58], // Explosión Arcana 1/1
+  [0, 3, 2, 2, 60]  // Meditación Arcana 2/3
+];
+
+// Build Arcano Explosión y Cólera (32 Arcano / 16 Fuego / 3 Escarcha = 51 pts, Mobalytics Asuna_qt 17 dic 2026)
+export const ORDER_MAGO_ARCANO = [
+  [0, 0, 1, 5, 14], // Canalización mejorada 5/5
+  [0, 1, 2, 5, 19], // Concentración Arcana 5/5
+  [0, 1, 3, 2, 21], // Tromba de misiles 2/2
+  [0, 1, 0, 2, 23], // Sutileza Arcana 2/2
+  [0, 2, 3, 1, 24], // Explosión Arcana 1/1
+  [0, 2, 1, 3, 27], // Impacto Arcano 3/3
+  [0, 3, 3, 1, 28], // Cólera Arcana 1/1
+  [0, 3, 2, 3, 31], // Meditación Arcana 3/3
+  [0, 4, 1, 1, 32], // Presencia mental 1/1
+  [0, 4, 2, 5, 37], // Mente Arcana 5/5
+  [0, 5, 2, 3, 40], // Inestabilidad Arcana 3/3
+  [0, 6, 1, 1, 41], // Poder Arcano 1/1
+  [2, 0, 2, 3, 44], // Precisión 3/3
+  [1, 0, 1, 5, 49], // Incineración 5/5
+  [1, 0, 2, 5, 54], // Acelerante 5/5
+  [1, 1, 0, 3, 57], // Ignición 3/5
+  [1, 2, 3, 2, 59], // Explosión de Fuego mejorada 2/2
+  [1, 2, 2, 1, 60]  // Piroexplosión 1/1
 ];

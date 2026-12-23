@@ -1,0 +1,842 @@
+[
+  {
+    "title": "Presentación",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Druida Equilibrio — DPS (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Druida Equilibrio — DPS (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.",
+        "rich": "<b>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Guía maestra de Tauren Druida Equilibrio (DPS) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). El lechúcico lunar renovado de Forever (38/0/13): Eclipse con 4 cargas, Enjambre de insectos, Estado onírico y aura de +3 % crítico mágico.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Tauren Druida Equilibrio (DPS) (Horda)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). El lechúcico lunar renovado de Forever (38/0/13): Eclipse con 4 cargas, Enjambre de insectos, Estado onírico y aura de +3 % crítico mágico.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Novedades oficiales de Blizzard (1 al 18 dic 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "rich": "Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Cambio verificado",
+          "Fuente",
+          "Cómo te afecta como Tauren Druida"
+        ],
+        "rows": [
+          [
+            "<b>Rework de Equilibrio (23 nov – 18 dic):</b> Eclipse y Estado onírico ya funcionan correctamente en el árbol 1.60.1. Las pociones de maná caen al doble (17 dic) y los elixires duran 1 h (11 dic).",
+            "<span class=\"badge-src b\">Blizzard 23 nov – 18 dic</span>",
+            "Mejor sostén de maná para lanzar Fuego estelar y Cólera sin quedarte seco."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pisan con Marca de lo Salvaje.",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Mantén +2 % crítico de campamento y +3 % XP del saco durante toda tu ruta."
+          ],
+          [
+            "<b>Buffs de campamento (18 dic):</b> ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar).",
+            "<span class=\"badge-src b\">Blizzard 18 dic</span>",
+            "Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo."
+          ],
+          [
+            "<b>Economía y Herboristería (17 dic):</b> Herboristería entrega <b>+100 % hierbas por nodo</b> y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná.",
+            "<span class=\"badge-src b\">Blizzard 17 dic</span>",
+            "Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná."
+          ],
+          [
+            "<b>Nerfs Fase 1 (16–17 dic):</b> Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic).",
+            "<span class=\"badge-src b\">Blizzard 16–17 dic</span>",
+            "La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS."
+          ],
+          [
+            "<b>Base de diciembre (1–11 dic):</b> Aguante da <b>15 HP por punto</b> sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran <b>1 hora</b> (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic).",
+            "<span class=\"badge-src b\">Blizzard 1–11 dic</span>",
+            "Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Comparativa de ramas de Druida en Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Así rinde Equilibrio (DPS) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "rich": "Así rinde Equilibrio (DPS) frente al resto de ramas de Druida en la versión 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Rama",
+          "Subida 1–60",
+          "Mazmorras",
+          "Bandas Fase 1",
+          "Resumen práctico"
+        ],
+        "rows": [
+          [
+            "<b>Equilibrio (DPS)</b>",
+            "A",
+            "A",
+            "A+",
+            "Aporta aura de +3 % crítico a todos los magos/brujos y gran ráfaga con Eclipse."
+          ],
+          [
+            "<b>Restauración (Sanador)</b>",
+            "B",
+            "S+",
+            "S+",
+            "La opción más demandada para encontrar grupo al instante."
+          ],
+          [
+            "<b>Feral (Oso / Gato)</b>",
+            "S+",
+            "S",
+            "S",
+            "El camino más rápido sin paradas si subes completamente solo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Hoja de ruta del nivel 1 al 60 (Tauren · Mulgore)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tu punto de partida es Mulgore y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "rich": "Tu punto de partida es <b>Mulgore</b> y tu capital principal es <b>Cima del Trueno</b>. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Hito clave",
+          "Por qué importa"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Cólera, Fuegolunar (4), Espinas (6), Enredaderas (8)",
+            "Matas a distancia desde el primer minuto."
+          ],
+          [
+            "<b>10–20</b>",
+            "Cólera mejorada (14), Majestuosidad (16), Fuegolunar mejorado (18), Alcance de la naturaleza (20)",
+            "Cólera cuesta −50 % de maná y ganas +4 % golpe y +20 % alcance."
+          ],
+          [
+            "<b>21–32</b>",
+            "Esplendor de la naturaleza (21), Génesis (26), Enjambre de insectos (27), Venganza (32)",
+            "Tus críticos Arcanos y de Naturaleza ahora duplican su daño adicional."
+          ],
+          [
+            "<b>33–44</b>",
+            "Gracia de la naturaleza (33), Eclipse (36), Fuego estelar mejorado (38), Estado onírico (43), Forma de lechúcico lunar (44)",
+            "Al 36 Cólera recorta 0.5 s tus siguientes Fuegos estelares. Al 44 ganas +360 % armadura y +3 % crítico grupal."
+          ],
+          [
+            "<b>45–60</b>",
+            "Brillo lunar (47), Corazón de lo Salvaje (52), Naturalista (57), Refracción (60)",
+            "Cierre exacto 38/0/13 (Mobalytics <Progress> Babyhoof, 17 dic) con +10 % daño y 50 % regeneración en casteo."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Tus 4 poderes raciales (Tauren) y sinergia con Equilibrio (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Tauren (Horda):",
+        "rich": "Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para <b>Tauren (Horda)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "Qué hace en Forever",
+          "Sinergia en Equilibrio (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Pisotón de guerra</b>",
+            "Activa (2 min CD): aturde hasta 5 enemigos en 8 m durante 2 s, ideal como corte o respiro para curar.",
+            "Aturde hasta 5 enemigos en 8 m durante 2 s. Úsalo como corte de hechizos o respiro defensivo."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/aguante.jpg\" alt=\"\" loading=\"lazy\"> <b>Aguante</b>",
+            "+5 % de salud total (escala enorme con el cambio a 15 HP por punto de Aguante del 1 dic).",
+            "+5 % salud total, todavía más valioso tras el cambio del 1 dic a 15 HP por punto de Aguante."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_15.png\" alt=\"\" loading=\"lazy\"> <b>Cultivo</b>",
+            "Te permite duplicar una hierba cercana aunque no tengas Herboristería, multiplicando ingresos.",
+            "Duplica una hierba cercana aunque no tengas Herboristería, sumado al x2 del 17 dic."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Correr planicies</b>",
+            "Aumenta un +2 % la velocidad cada 5 s corriendo hasta +60 %, ahorrando horas antes de la montura del 40.",
+            "Sube tu velocidad de carrera hasta +60 % antes de comprar la montura del 40."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Comparativa rápida entre las razas de la Horda que pueden jugar Druida:",
+        "rich": "<b>Comparativa rápida entre las razas de la <b>Horda</b> que pueden jugar <b>Druida</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Raza",
+          "Racial activa",
+          "Otras raciales",
+          "Zona inicial"
+        ],
+        "rows": [
+          [
+            "<b>Tauren (tu raza)</b>",
+            "Pisotón de guerra",
+            "Pisotón de guerra, Aguante, Cultivo",
+            "Mulgore"
+          ],
+          [
+            "<b>Cielonato Formavientos</b>",
+            "Visión cielonata",
+            "Bendición del viento, Visión cielonata, Caminar sobre el aire",
+            "Isla de Zephras"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. Lo que cambió en WoW Forever para Druida Equilibrio (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Eclipse en Forever hace que Cólera reduzca 0.5 s el lanzamiento de tus siguientes 2 Fuego estelar (hasta 4 cargas, dura 15 s).",
+        "rich": "• <b>Eclipse</b> en Forever hace que <b>Cólera</b> reduzca 0.5 s el lanzamiento de tus siguientes 2 <b>Fuego estelar</b> (hasta 4 cargas, dura 15 s).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Forma de lechúcico lunar duplica la activación de Augurio de claridad, te da +360 % armadura y aura de +3 % crítico a 45 m.",
+        "rich": "• <b>Forma de lechúcico lunar</b> duplica la activación de Augurio de claridad, te da +360 % armadura y aura de +3 % crítico a 45 m.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Estado onírico aumenta un +10 % todo el daño Arcano y de Naturaleza.",
+        "rich": "• <b>Estado onírico</b> aumenta un +10 % todo el daño Arcano y de Naturaleza.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Alcance de la naturaleza suma un valioso +4 % golpe con hechizos, facilitando equiparte al 60.",
+        "rich": "• <b>Alcance de la naturaleza</b> suma un valioso <b>+4 % golpe con hechizos</b>, facilitando equiparte al 60.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Rotación paso a paso (1–60, un objetivo y grupos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "rich": "Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Subida 1–35",
+        "rich": "<b>Subida 1–35</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Abre con Cólera → Fuego lunar → Enjambre de insectos (desde el 27) → remata con Cólera (cuesta −50 % maná) o Raíces enredadoras si se acerca.",
+        "rich": "Abre con Cólera → Fuego lunar → Enjambre de insectos (desde el 27) → remata con Cólera (cuesta −50 % maná) o Raíces enredadoras si se acerca.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Prioridad Nv. 36–60 (un objetivo / jefes)",
+        "rich": "<b>Prioridad Nv. 36–60 (un objetivo / jefes)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Entra en Forma de lechúcico lunar → mantén Enjambre de insectos y Fuego lunar activos → lanza Cólera para acumular cargas de Eclipse → descarga tus Fuego estelar rápidos con Eclipse → usa Estimular al 40 % maná.",
+        "rich": "Entra en Forma de lechúcico lunar → mantén Enjambre de insectos y Fuego lunar activos → lanza Cólera para acumular cargas de Eclipse → descarga tus Fuego estelar rápidos con Eclipse → usa Estimular al 40 % maná.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Grupos y control (AoE)",
+        "rich": "<b>Grupos y control (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Agrupa con Enredaderas (Sobrecrecimiento opcional) y usa Huracán en enfriamiento seguido de Fuegos lunares rotativos. Sal de forma si hace falta curar al tanque.",
+        "rich": "Agrupa con Enredaderas (Sobrecrecimiento opcional) y usa Huracán en enfriamiento seguido de Fuegos lunares rotativos. Sal de forma si hace falta curar al tanque.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Druida) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "rich": "Esta tabla coincide <b>1 a 1</b> con la pestaña <b>Calculadora Ventana N (Druida)</b> de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Rama",
+          "Talento (pts)",
+          "Qué desbloquea"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_abolishmagic.png\" alt=\"\" loading=\"lazy\"> <b>Cólera mejorada</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento y un 50% el coste de maná de tu hechizo Cólera."
+          ],
+          [
+            "<b>15–16</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_staff_01.png\" alt=\"\" loading=\"lazy\"> <b>Majestuosidad de la naturaleza</b> (2/2)",
+            "Aumenta la probabilidad de conseguir un golpe crítico con hechizos y ataques cuerpo a cuerpo en un 4%."
+          ],
+          [
+            "<b>17–18</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\"> <b>Fuegolunar mejorado</b> (2/2)",
+            "Aumenta en un 10% la probabilidad de golpe crítico y el daño de tus hechizos de Fuegolunar."
+          ],
+          [
+            "<b>19–20</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_naturetouchgrow.png\" alt=\"\" loading=\"lazy\"> <b>Alcance de la naturaleza</b> (2/2)",
+            "Aumenta un 20% el alcance de tus hechizos de Equilibrio ofensivos y un 4% la probabilidad de golpear."
+          ],
+          [
+            "<b>21</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_natureresistancetotem.png\" alt=\"\" loading=\"lazy\"> <b>Esplendor de la naturaleza</b> (1/1)",
+            "Aumenta la duración de tu Fuego lunar y Rejuvenecimiento 3 s, tu Recrecimiento 6 s, y tu Enjambre de insectos 2 s."
+          ],
+          [
+            "<b>22–26</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_arcane03.png\" alt=\"\" loading=\"lazy\"> <b>Génesis</b> (5/5)",
+            "Aumenta un 10% el daño y la sanación periódicos de tus hechizos y facultades."
+          ],
+          [
+            "<b>27</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_insectswarm.png\" alt=\"\" loading=\"lazy\"> <b>Enjambre de insectos</b> (1/1)",
+            "Rodea al objetivo enemigo de insectos, lo que reduce su probabilidad de golpear con ataques un 2% y causa 48 p. de daño de Naturaleza durante 12 s."
+          ],
+          [
+            "<b>28–32</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_purge.png\" alt=\"\" loading=\"lazy\"> <b>Venganza</b> (5/5)",
+            "Aumenta un 100% el bonus de daño de golpe crítico de tus hechizos de Naturaleza y Arcanos."
+          ],
+          [
+            "<b>33</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_naturesblessing.png\" alt=\"\" loading=\"lazy\"> <b>Gracia de la naturaleza</b> (1/1)",
+            "Todos los golpes críticos con hechizos no periódicos te conceden una bendición de la Naturaleza, que aumenta tu velocidad de lanzamiento de hechizos y reduce tu tiempo de reutilización global un 10% durante 3 s."
+          ],
+          [
+            "<b>34–36</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_eclipse.png\" alt=\"\" loading=\"lazy\"> <b>Eclipse</b> (3/3)",
+            "Tu hechizo Cólera reduce 0.50 s el tiempo de lanzamiento de tus siguientes 2 hechizos Fuego estelar. Acumula hasta 4 cargas. Dura 15 s."
+          ],
+          [
+            "<b>37–38</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_starfire.png\" alt=\"\" loading=\"lazy\"> <b>Fuego estelar mejorado</b> (2/2)",
+            "Reduce 0.2 s el tiempo de lanzamiento de Fuego estelar, que obtiene una probabilidad del 6% de aturdir a su objetivo durante 3 s."
+          ],
+          [
+            "<b>39–43</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dreamstate.jpg\" alt=\"\" loading=\"lazy\"> <b>Estado onírico</b> (5/5)",
+            "Aumenta un 10% el daño que infligen tus hechizos Arcanos y de Naturaleza."
+          ],
+          [
+            "<b>44</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_forceofnature.png\" alt=\"\" loading=\"lazy\"> <b>Forma de lechúcico lunar</b> (1/1)",
+            "Adopta la forma de lechúcico lunar, lo que aumenta la probabilidad de que se active Augurio de claridad un 100%, la contribución a la armadura de los objetos un 360% y todos los miembros del grupo o la banda en un radio de 45 m obtienen un 3% más de probabilidad de golpe crítico. También protege al taumaturgo de los efectos de polimorfia y evita el uso de hechizos de sanación.Al cambiar de forma, el taumaturgo se libera de los efectos de polimorfia y de reducción de movimiento."
+          ],
+          [
+            "<b>45–47</b>",
+            "Equilibrio",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sentinal.png\" alt=\"\" loading=\"lazy\"> <b>Brillo lunar</b> (3/3)",
+            "Reduce un 25% el coste de maná de tus hechizos de daño."
+          ],
+          [
+            "<b>48–52</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofagility.png\" alt=\"\" loading=\"lazy\"> <b>Corazón de lo Salvaje</b> (5/5)",
+            "Aumenta un 10% tu intelecto. Además, mientras estás en forma de oso o de oso temible, tu aguante aumenta un 20%, y mientras estás en forma felina, tu fuerza aumenta un 10%."
+          ],
+          [
+            "<b>53–57</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingtouch.png\" alt=\"\" loading=\"lazy\"> <b>Naturalista</b> (5/5)",
+            "Reduce 0.5 s el tiempo de lanzamiento de tu hechizo Toque de sanación y Crecimiento salvaje y aumenta un 10% todo el daño que infliges."
+          ],
+          [
+            "<b>58–60</b>",
+            "Restauración",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Refracción</b> (3/3)",
+            "Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Estadísticas, equipo recomendado y armas/pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Prioridad: Golpe con hechizos (hasta tope, ya traes +4 % de talento) → Poder con hechizos → Crítico → Intelecto → Espíritu.",
+        "rich": "• Prioridad: Golpe con hechizos (hasta tope, ya traes +4 % de talento) → Poder con hechizos → Crítico → Intelecto → Espíritu.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Al subir prioriza tela/cuero con Intelecto, Espíritu y Poder Arcano/Naturaleza.",
+        "rich": "• Al subir prioriza tela/cuero con Intelecto, Espíritu y Poder Arcano/Naturaleza.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• No ignores piezas de tela si tienen mucho mejor Poder con hechizos que el cuero disponible.",
+        "rich": "• No ignores piezas de tela si tienen mucho mejor Poder con hechizos que el cuero disponible.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "rich": "• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Ahorro de oro en el instructor (qué entrenar y qué saltar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "rich": "No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Categoría",
+          "Qué hacer"
+        ],
+        "rows": [
+          [
+            "<b>Entrenar siempre</b>",
+            "Cólera, Fuego lunar, Fuego estelar, Enjambre de insectos, Raíces enredadoras, Marca de lo Salvaje, Rejuvenecimiento y Estimular."
+          ],
+          [
+            "<b>Solo rango 1</b>",
+            "Hibernar, Calmar animal y Fuego feérico."
+          ],
+          [
+            "<b>Saltar al subir</b>",
+            "Habilidades de Forma felina o Forma de oso si subes puro Equilibrio."
+          ],
+          [
+            "<b>Montura Nv. 40</b>",
+            "Kodo en Mulgore (Nv. 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Profesiones, consumibles de 1 hora y equipo de campamento",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Profesiones recomendadas para Tauren: Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "rich": "• <b>Profesiones recomendadas para Tauren:</b> Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumibles y campamento: Elixir de Poder Arcano (1 h), pociones de maná (x2 drop desde 17 dic), Aceite de zahorí y Saco de dormir (+3 % XP)..",
+        "rich": "• <b>Consumibles y campamento:</b> Elixir de Poder Arcano (1 h), pociones de maná (x2 drop desde 17 dic), Aceite de zahorí y Saco de dormir (+3 % XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "rich": "• <b>Nota del 18 dic:</b> los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Ruta de zonas 1–60 para Tauren (Horda)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ruta propia saliendo de Mulgore hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:",
+        "rich": "Ruta propia saliendo de <b>Mulgore</b> hacia <b>Cima del Trueno</b>, optimizada para aprovechar tus raciales y mazmorras de la <b>Horda</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Nivel",
+          "Zona principal",
+          "Qué hacer y mazmorras cercanas"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Mulgore</b>",
+            "Campamento Narache → Poblado Pezuña de Sangre → Cima del Trueno. Aprovecha Correr planicies en los tramos largos."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Los Baldíos (norte)</b>",
+            "El Cruce, Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22) te equipan sin salir de Kalimdor."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Los Baldíos (sur) → Sierra Espolón / Vallefresno</b>",
+            "Misiones encadenadas y Castillo de Colmillo Oscuro (22–26) / Brazanegra (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Mil Agujas → Laderas de Trabalomas / Arathi</b>",
+            "Salinas de Mil Agujas y alas de Monasterio Escarlata (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Vega de Tuercespina → Desolace / Feralas</b>",
+            "Recoge cada hierba extra con Cultivo para financiar tu equitación sin esfuerzo."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → Tierras del Interior</b>",
+            "Zul'Farrak (42–48) y misiones de nivel 48+ por oro directo."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Cráter de Un'Goro → Frondavil → Tierras de la Peste</b>",
+            "Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Macros listas para copiar (Español / English)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Escribe `/macro` en el chat → Nuevo → elige el icono (?) → cambia entre ES y EN arriba a la derecha de cada caja según el idioma de tu juego y pulsa Copiar.",
+        "rich": "Escribe `/macro` en el chat → <b>Nuevo</b> → elige el icono <b>(?)</b> → cambia entre <b>ES</b> y <b>EN</b> arriba a la derecha de cada caja según el idioma de tu juego y pulsa <b>Copiar</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)",
+        "rich": "<b>Macro 1 — Pisotón de guerra (aturdir 2 s en área 8 m)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Pisotón de guerra",
+        "rich": "#showtooltip Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Pisotón de guerra",
+        "rich": "/cast Pisotón de guerra",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Fuego lunar al enemigo bajo el cursor",
+        "rich": "<b>Macro 2 — Fuego lunar al enemigo bajo el cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fuego lunar",
+        "rich": "#showtooltip Fuego lunar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Fuego lunar",
+        "rich": "/cast [@mouseover,harm,nodead][] Fuego lunar",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Enjambre de insectos al cursor",
+        "rich": "<b>Macro 3 — Enjambre de insectos al cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Enjambre de insectos",
+        "rich": "#showtooltip Enjambre de insectos",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Enjambre de insectos",
+        "rich": "/cast [@mouseover,harm,nodead][] Enjambre de insectos",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Emergencia (Forma de oso + Enredaderas)",
+        "rich": "<b>Macro 4 — Emergencia (Forma de oso + Enredaderas)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Raíces enredadoras",
+        "rich": "#showtooltip Raíces enredadoras",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Raíces enredadoras",
+        "rich": "/cast Raíces enredadoras",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Resucitar en combate o fuera",
+        "rich": "<b>Macro 5 — Resucitar en combate o fuera</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [combat] Renacer; Revivir",
+        "rich": "/cast [combat] Renacer; Revivir",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Correr planicies (carrera prolongada sin montura)",
+        "rich": "<b>Macro 6 — Correr planicies (carrera prolongada sin montura)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Correr planicies",
+        "rich": "#showtooltip Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Correr planicies",
+        "rich": "/cast Correr planicies",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Addons recomendados y consejos de Legado",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons recomendados: WeakAuras (para contar cargas de Eclipse), ThreatClassic2, Questie y Quartz (barra de casteo limpia)..",
+        "rich": "• <b>Addons recomendados:</b> WeakAuras (para contar cargas de Eclipse), ThreatClassic2, Questie y Quartz (barra de casteo limpia)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Límite de mazmorras: WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "rich": "• <b>Límite de mazmorras:</b> WoW Forever aplica límite de 5 reinicios por hora en instancias.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Progreso de Legado y capitales: aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "rich": "• <b>Progreso de Legado y capitales:</b> aprovecha los world buffs disponibles en las 6 capitales desde nivel 20+ y los bonos de experiencia de tu cuenta.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Nombres en el cliente (ES / EN) y fuentes verificadas",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Español (cliente ES)",
+          "English (cliente EN)"
+        ],
+        "rows": [
+          [
+            "<b>Forma de lechúcico lunar</b>",
+            "Moonkin Form"
+          ],
+          [
+            "<b>Enjambre de insectos</b>",
+            "Insect Swarm"
+          ],
+          [
+            "<b>Fuego estelar</b>",
+            "Starfire"
+          ],
+          [
+            "<b>Fuegolunar</b>",
+            "Moonfire"
+          ],
+          [
+            "<b>Cólera</b>",
+            "Wrath"
+          ],
+          [
+            "<b>Estimular</b>",
+            "Innervate"
+          ],
+          [
+            "<b>Pisotón de guerra</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ],
+          [
+            "<b>Aguante</b>",
+            "Racial de Tauren (traducida en el selector EN)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Fuentes verificadas: Blizzard Hotfixes (1–18 dic 2026), Mobalytics Balance Druid (<Progress> Babyhoof, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "rich": "• <b>Fuentes verificadas:</b> Blizzard Hotfixes (1–18 dic 2026), Mobalytics Balance Druid (<Progress> Babyhoof, 17 dic 2026) y MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón Reportar cambio en esta guía en la parte superior.",
+        "rich": "• Si encuentras un cambio tras un nuevo mantenimiento, avísame con el botón <b>Reportar cambio en esta guía</b> en la parte superior.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

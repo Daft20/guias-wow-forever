@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="google-site-verification" content="4hL9d3hDejHYYTanaXTPdh63gn6uc7Gj1UbNj5NQYVo" />
-  <title>Guías WoW Forever en Español (1–60) · Clases, Mazmorras y Talentos | DaftPlay</title>
-  <meta name="description" content="30 guías maestras separadas por raza y rama (1–60) en WoW Forever, 34 mazmorras, mapas de farmeo AoE, calculadora de talentos, macros ES/EN con video y hotfixes al día. 100 % gratis en español." />
+  <title>Guías WoW Forever en Español (1–60) · Consumibles, Clases y Mazmorras | DaftPlay</title>
+  <meta name="description" content="127 guías maestras separadas por clase, especialización y raza (10 razas incluidos Cielonatos) en WoW Forever, calculadora de consumibles 1–60 y acampada, 34 mazmorras, talentos Ventana N, macros ES/EN, videos recientes y Shorts. 100 % gratis en español." />
   <meta name="keywords" content="guias wow forever, wow forever español, guias clases wow forever, wow forever 1 60, mago aoe wow forever, picaro wow forever, barrow deeps, cima hyjal, onyxia wow forever, calculadora talentos wow forever, daftplay" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="author" content="DaftPlay" />
@@ -13,13 +13,13 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
-  <meta property="og:title" content="Guías Maestras WoW: Forever (1–60) · 30 Guías y 34 Mazmorras Gratis" />
+  <meta property="og:title" content="Guías Maestras WoW: Forever (1–60) · 127 Guías y 34 Mazmorras Gratis" />
   <meta property="og:description" content="Todas las guías separadas por clase, especialización y raza, rutas de mazmorras, mapas AoE, calculadora de talentos, macros con video y hotfixes de WoW Forever en español." />
   <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/" />
   <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Guías Maestras WoW: Forever (1–60) | DaftPlay" />
-  <meta name="twitter:description" content="30 guías separadas por clase y raza, 34 mazmorras, calculadora de talentos, macros con video y hotfixes de WoW Forever gratis en español." />
+  <meta name="twitter:description" content="127 guías separadas por clase, rama y raza (10 razas incluidos Cielonatos), 34 mazmorras, calculadora de talentos, macros con video y hotfixes de WoW Forever gratis en español." />
   <meta name="twitter:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
   <script type="application/ld+json">
   {
@@ -29,7 +29,7 @@
     "alternateName": ["DaftPlay Guías WoW Forever", "Guías Maestras WoW Forever"],
     "url": "https://daft20.github.io/guias-wow-forever/",
     "inLanguage": "es",
-    "description": "Archivo maestro gratuito en español con 30 guías separadas por clase, especialización y raza (1–60), 34 mazmorras, mapas marcados, calculadora de talentos y actualizaciones de World of Warcraft: Forever.",
+    "description": "Archivo maestro gratuito en español con 127 guías separadas por clase, especialización y raza (10 razas, incluidos Cielonatos), 34 mazmorras, mapas marcados, calculadora de talentos y actualizaciones de World of Warcraft: Forever.",
     "publisher": {
       "@type": "Organization",
       "name": "DaftPlay",
@@ -45,8 +45,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261222a" />
-  <link rel="stylesheet" href="mobile.css?v=20261206a" media="(max-width: 720px)" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('daft-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+        var l = localStorage.getItem('daft-lang');
+        if (l === 'en' || l === 'es') document.documentElement.setAttribute('lang', l);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css?v=20261223j" />
+  <link rel="stylesheet" href="mobile.css?v=20261223j" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
       c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -68,19 +78,25 @@
         <img src="assets/arte/forever-emblema.png" alt="" class="brand-emblem" />
         <span class="brand-copy">
           <span class="brand-name">DAFTPLAY</span>
-          <span class="brand-tag">Archivo Maestro · WoW Forever 1.60.1</span>
+          <span class="brand-tag" data-i18n="brandTag">Archivo Maestro · WoW Forever 1.60.1</span>
         </span>
       </button>
 
-      <div class="nav-actions">
-        <button id="openDungeonsBtn" class="btn-glass" type="button">⚔ Mazmorras (34)</button>
-        <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> ⚡ Hotfixes (21 dic)</button>
-        <button id="openCalcBtn" class="btn-glass" type="button">
-          <span>⊞</span> Calculadora (Ventana N)
-        </button>
-        <button id="openMacrosBtn" class="btn-glass" type="button">⌨ Macros (ES/EN)</button>
-        <button id="openReportBtn" class="btn-glass" type="button">Reportar / Sugerir</button>
-        <button id="openSupportBtn" class="btn-gold-sm" type="button">♥ Apoyar</button>
+      <div class="nav-right">
+        <div class="nav-actions">
+          <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">⌂ Inicio</button>
+          <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">🧪 Consumibles (1–60)</button>
+          <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">⚔ Mazmorras (34)</button>
+          <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">⚡ Hotfixes (21 dic)</span></button>
+          <button id="openCalcBtn" class="btn-glass" type="button">
+            <span>⊞</span> <span data-i18n="navCalc">Talentos (Ventana N)</span>
+          </button>
+          <button id="openMacrosBtn" class="btn-glass" type="button" data-i18n="navMacros">⌨ Macros (ES/EN)</button>
+          <button id="openReportBtn" class="btn-glass" type="button" data-i18n="navReport">Reportar</button>
+          <button id="openSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">♥ Apoyar</button>
+        </div>
+        <button id="langToggleBtn" class="btn-glass lang-toggle-btn" type="button" aria-label="Switch language ES / EN" title="Cambiar idioma ES / EN">EN</button>
+        <button id="themeToggleBtn" class="btn-glass theme-toggle-btn" type="button" aria-label="Cambiar entre modo oscuro y modo claro" title="Cambiar modo oscuro / claro">☀</button>
       </div>
     </div>
   </nav>
@@ -92,15 +108,15 @@
         <div class="hero-bg" style="background-image:url('assets/arte/masthead.jpg')"></div>
         <div class="hero-inner">
           <div class="hero-badge-row">
-            <span class="pill-live"><span class="pulse"></span> 30 Guías por Raza y Rama · Parche 1.60.1</span>
-            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button">🔥 Hotfixes al 21 dic 2026 · Ver cambios →</button>
-            <button id="heroMacrosBtn" class="pill-subtle pill-btn" type="button">⌨ 5 Macros Obligatorias (ES / EN + Video) →</button>
+            <span id="liveCountPill" class="pill-live"><span class="pulse"></span> 127 Guías · 10 Razas y 9 Clases · Parche 1.60.1</span>
+            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button" data-i18n="heroHotfixBtn">🔥 Hotfixes al 21 dic 2026 · Ver cambios →</button>
+            <button id="heroMacrosBtn" class="pill-subtle pill-btn" type="button" data-i18n="heroMacrosBtn">⌨ 5 Macros Obligatorias (ES / EN + Video) →</button>
           </div>
 
-          <h1>Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
-          <p class="lead">
-            Las 30 guías completas separadas por clase, especialización y raza, con tablas originales,
-            todos sus iconos del servidor, mapas marcados, calculadora de talentos y mis videos en YouTube.
+          <h1 data-i18n-html="heroTitle">Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
+          <p class="lead" data-i18n-html="heroLead">
+            Las 127 guías separadas por clase, especialización y raza (las 10 razas, incluidos los nuevos Cielonatos),
+            con todos sus iconos del servidor, mapas marcados, calculadora de talentos y mis videos en YouTube.
             <b>100 % gratis en un solo lugar.</b>
           </p>
 
@@ -126,28 +142,100 @@
         </div>
       </header>
 
-      <!-- Promoción automática del último video subido -->
+      <!-- Video Top #1 recién subido en YouTube -->
       <div id="newVideoPromo"></div>
 
-      <!-- Barra de búsqueda y filtros pegajosa suave -->
+      <!-- Caja de Herramientas rápidas DaftPlay -->
+      <section class="toolbox-sec" aria-label="Herramientas interactivas de WoW Forever">
+        <div class="toolbox-grid">
+          <button class="tool-card featured" id="toolConsumesBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/consumibles/exact/elx_sp_47.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbConsumesTitle">Consumibles 1–60 y Acampada</strong>
+              <span data-i18n="tbConsumesDesc">Sets sin pisarse, +5 % XP y hoguera 3/5/10 huecos</span>
+            </span>
+          </button>
+          <button class="tool-card" id="toolCalcBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/consumibles/exact/scr_str_1.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbCalcTitle">Calculadora (Ventana N)</strong>
+              <span data-i18n="tbCalcDesc">9 clases, 27 builds listas para compartir</span>
+            </span>
+          </button>
+          <button class="tool-card" id="toolDungeonsBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/consumibles/hoguera.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbDungeonsTitle">Las 34 Mazmorras</strong>
+              <span data-i18n="tbDungeonsDesc">Prequests, mapas, llaves y 9 nuevas</span>
+            </span>
+          </button>
+          <button class="tool-card" id="toolMacrosBtn" type="button">
+            <span class="tool-ic-emoji">⌨</span>
+            <span class="tool-copy">
+              <strong data-i18n="tbMacrosTitle">5 Macros ES / EN</strong>
+              <span data-i18n="tbMacrosDesc">Copia en 1 clic según tu idioma</span>
+            </span>
+          </button>
+          <button class="tool-card" id="toolHotfixBtn" type="button">
+            <span class="tool-ic-emoji">⚡</span>
+            <span class="tool-copy">
+              <strong data-i18n="tbHotfixTitle">Radar de Hotfixes</strong>
+              <span data-i18n="tbHotfixDesc">Cambios oficiales hasta el 21 dic 2026</span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Selector visual rápido por clase con emblemas oficiales -->
+      <section class="class-picker-sec" aria-label="Elegir clase rápidamente">
+        <div class="class-picker-head">
+          <h2 data-i18n="pickClassTitle">Elige tu clase</h2>
+          <span class="sub" data-i18n="pickClassSub">Pulsa un emblema para filtrar guías, videos y ramas</span>
+        </div>
+        <div id="classPickerGrid" class="class-picker-grid"></div>
+      </section>
+
+      <!-- Barra de búsqueda y filtros -->
       <section class="filter-dock" aria-label="Filtrar guías">
         <div class="search-wrap">
           <span class="search-ic">⌕</span>
           <input id="searchInput" class="search" type="search" placeholder="Buscar clase, raza, especialización o AoE..." />
         </div>
         <div class="chips" id="factionFilters">
-          <button class="chip active" data-faction="all" type="button">Todas (30)</button>
+          <button class="chip active" data-faction="all" type="button">Todas (127)</button>
           <button class="chip" data-faction="Horda" type="button">Horda</button>
           <button class="chip" data-faction="Alianza" type="button">Alianza</button>
         </div>
+        <div class="chips" id="modeFilters" aria-label="Modo de juego PvE o PvP">
+          <button class="chip active" data-mode="all" type="button">Todo (PvE + PvP)</button>
+          <button class="chip" data-mode="pve" type="button">★ Mejor Raza PvE</button>
+          <button class="chip" data-mode="pvp" type="button">⚔ Mejor Raza PvP</button>
+        </div>
+        <button id="clearFiltersBtn" class="clear-filters-btn hidden" type="button" data-i18n="clearFilters">↺ Quitar filtros · Ir al inicio</button>
         <div class="chips" id="classFilters"></div>
         <div class="chips sub-chips hidden" id="specFilters" aria-label="Subsecciones de la clase"></div>
+        <div class="chips sub-chips" id="raceFilters" aria-label="Filtrar por raza"></div>
+      </section>
+
+      <!-- Biblioteca Completa de las 127 Guías (siempre primero bajo los filtros) -->
+      <section id="archiveSection" class="block-sec">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" data-i18n="archiveTitle">Biblioteca por Clase, Especialización y Raza (1–60)</h2>
+            <p class="sub" data-i18n="archiveSub">En cada clase, rama y facción verás destacada en dorado la mejor raza para subir y rendir mejor.</p>
+          </div>
+        </div>
+        <div id="skyborneBanner" class="hidden"></div>
+        <div id="archiveGrid" class="library-grid"></div>
+        <div id="archiveToggleWrap" class="archive-toggle-wrap hidden">
+          <button id="archiveToggleBtn" class="cta ghost" type="button">Ver todas las 127 guías ↓</button>
+        </div>
       </section>
 
       <!-- Destacado Nuevo: Trol Mago AoE -->
       <section class="featured-card" id="featuredSection">
         <div class="featured-copy">
-          <div class="eyebrow" style="color:#3FC7EB">★ Guía Definitiva · Horda · 6 dic</div>
+          <div class="eyebrow" style="color:var(--theme-accent)">★ Guía Definitiva · Horda · 6 dic</div>
           <h2>Trol Mago Farm AoE — Sin Ventisca (1–60)</h2>
           <p>
             Ruta probada en cliente real para subir 1–60 en mundo abierto sin Ventisca: Arcano 10–25 + reset al 26 a
@@ -179,29 +267,35 @@
         </div>
       </section>
 
-      <!-- Guías con Video -->
+      <!-- Videos Recientes en YouTube -->
       <section id="videoSection" class="block-sec">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">Guías con Video en YouTube</h2>
-            <p class="sub">Reproduce el video aquí mismo o entra a la guía maestra con todas sus tablas e iconos.</p>
+            <h2 class="sec-title" data-i18n="videosTitle">Videos Recientes en YouTube</h2>
+            <p class="sub" data-i18n="videosSub">Reproduce aquí mismo los videos de mi canal o salta directo a la guía y herramienta de cada uno.</p>
           </div>
+          <a class="link-btn" href="https://www.youtube.com/@daftplay-1/videos" target="_blank" rel="noopener" data-i18n="videosAllLink">Ver canal completo ↗</a>
         </div>
         <div id="videoGrid" class="video-grid"></div>
+        <div id="videoMoreWrap" class="video-more-wrap hidden">
+          <button id="videoMoreBtn" class="cta ghost" type="button">Ver todos los videos ↓</button>
+        </div>
       </section>
 
-      <!-- Biblioteca Completa de las 30 Guías -->
-      <section id="archiveSection" class="block-sec">
+      <!-- YouTube Shorts de WoW Forever (9:16, siempre debajo de guías y videos largos) -->
+      <section id="shortsSection" class="block-sec">
         <div class="sec-head">
           <div>
-            <h2 class="sec-title">Biblioteca por Clase, Especialización y Raza (1–60)</h2>
-            <p class="sub">Elige una clase arriba para ver sus subsecciones separadas sin guías mezcladas (Protección vs Armas, Sombras vs Disciplina, No-Muerto vs Orco).</p>
+            <h2 class="sec-title" data-i18n="shortsTitle">YouTube Shorts · WoW Forever</h2>
+            <p class="sub" data-i18n="shortsSub">Trucos, prequests y resúmenes rápidos en formato vertical listos para ver aquí mismo.</p>
+          </div>
+          <div class="shorts-nav-btns">
+            <button id="shortsPrevBtn" class="shorts-nav-btn" type="button" aria-label="Desplazar Shorts a la izquierda">←</button>
+            <button id="shortsNextBtn" class="shorts-nav-btn" type="button" aria-label="Desplazar Shorts a la derecha">→</button>
+            <a class="link-btn" href="https://www.youtube.com/@daftplay-1/shorts" target="_blank" rel="noopener" style="margin-left:6px" data-i18n="shortsAllLink">Ver Shorts ↗</a>
           </div>
         </div>
-        <div id="archiveGrid" class="library-grid"></div>
-        <div id="archiveToggleWrap" class="archive-toggle-wrap hidden">
-          <button id="archiveToggleBtn" class="cta ghost" type="button">Ver todas las 30 guías ↓</button>
-        </div>
+        <div id="shortsTrack" class="shorts-track"></div>
       </section>
 
       <!-- Acceso rápido a Mazmorras -->
@@ -225,6 +319,21 @@
       </section>
     </div>
 
+    <!-- ================= VISTA CONSUMIBLES 1–60 Y ACAMPADA ================= -->
+    <section id="consumesView" class="hidden view-enter">
+      <div class="detail-top">
+        <button id="closeConsumesBtn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+      </div>
+      <article class="sheet-card">
+        <header class="calc-hero">
+          <div class="eyebrow" style="color:var(--gold-bright)" data-i18n="consumesEyebrow">Herramienta interactiva · Reglas WoW Forever 1.60.1</div>
+          <h2 data-i18n="consumesTitle">Consumibles 1–60 y Planificador de Acampada</h2>
+          <p data-i18n-html="consumesSub">Elige tu nivel, clase, rama, arma y tamaño de hoguera. Te marco la <b>mejor opción</b> con comida <b>+5 % XP</b>, elixires de <b>1 hora</b> (11 dic) y buffs de campamento que ya no se pierden (18 dic).</p>
+        </header>
+        <div id="consumesBody"></div>
+      </article>
+    </section>
+
     <!-- ================= VISTA CALCULADORA LIBRE ================= -->
     <section id="calcView" class="hidden view-enter">
       <div class="detail-top">
@@ -237,6 +346,7 @@
           <p>Selecciona cualquiera de las 9 clases sobre los árboles oficiales en español de Forever y comparte tu build por enlace. Clic izq: +1 · Clic der: −1.</p>
           <div id="calcClassSwitch" class="chips" style="margin-top:14px"></div>
           <div id="calcPresetSwitch" class="chips hidden" style="margin-top:10px"></div>
+          <div id="calcSkyborneBar" class="chips" style="margin-top:10px"></div>
         </header>
         <div class="sheet-pad" id="standaloneCalcBody"></div>
       </article>
@@ -254,6 +364,8 @@
           <p>Ruta completa de prequests del 1 al 60 con orden de recogida, NPCs, mapas marcados por coordenadas, llaves obligatorias y acceso a las 9 instancias nuevas de WoW Forever.</p>
           <div id="dungeonFilters" class="chips" style="margin-top:14px">
             <button class="chip active" data-df="all" type="button">Todas (34)</button>
+            <button class="chip" data-df="rec" type="button">★ Recomendadas · Menos prequests (13)</button>
+            <button class="chip" data-df="directa" type="button">● Sin llave / Entrada directa (13)</button>
             <button class="chip" data-df="Horda" type="button">Horda (17)</button>
             <button class="chip" data-df="Alianza" type="button">Alianza (17)</button>
             <button class="chip" data-df="new" type="button">★ Nuevas en Forever (9)</button>
@@ -275,7 +387,8 @@
       <div class="detail-top">
         <button id="backBtn" class="btn-glass" type="button">← Todas las guías</button>
         <div class="detail-top-right">
-          <button id="detailReportBtn" class="btn-glass" type="button">Reportar cambio en esta guía</button>
+          <button id="detailConsumesBtn" class="btn-glass" type="button" data-i18n="detailConsumesBtn">🧪 Consumibles de esta clase</button>
+          <button id="detailReportBtn" class="btn-glass" type="button" data-i18n="detailReportBtn">Reportar cambio</button>
           <button id="detailSupportBtn" class="btn-gold-sm" type="button">♥ Apoyar</button>
         </div>
       </div>
@@ -455,12 +568,12 @@
   <!-- Navegación inferior (solo teléfono, ver mobile.css) -->
   <nav class="mobile-nav" aria-label="Navegación principal móvil">
     <button type="button" data-mnav="home" class="active"><span class="mn-ic">⌂</span>Inicio</button>
+    <button type="button" data-mnav="consumes"><span class="mn-ic">🧪</span>Consum.</button>
     <button type="button" data-mnav="dungeons"><span class="mn-ic">⚔</span>Mazmorras</button>
     <button type="button" data-mnav="calc"><span class="mn-ic">⊞</span>Talentos</button>
-    <button type="button" data-mnav="report"><span class="mn-ic">✎</span>Reportar</button>
     <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261222a"></script>
+  <script type="module" src="app.js?v=20261223j"></script>
 </body>
 </html>
