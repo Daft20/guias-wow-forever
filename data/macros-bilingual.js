@@ -334,21 +334,27 @@ export const UNIVERSAL_MACROS = [
   {
     id: 'macro-1-startattack',
     badge: 'MACRO #1 · MELEE Y APERTURA',
+    badgeEn: 'MACRO #1 · MELEE & OPENER',
     title: 'Ataque automático integrado (Guerrero, Paladín, Pícaro, Chamán, Druida)',
+    titleEn: 'Built-in Auto Attack (Warrior, Paladin, Rogue, Shaman, Druid)',
     why: 'Evita quedarte mirando al enemigo sin pegar golpes blancos cuando aún te faltan 2 puntos de ira, energía o maná. En Pícaro añade Robar automático al abrir en sigilo.',
+    whyEn: 'Stops you from standing idle without white swings when you are 2 rage, energy, or mana short. On Rogue, it also casts Pick Pocket automatically from Stealth.',
     variants: [
       {
         label: 'Guerrero Armas (Golpe mortal)',
+        labelEn: 'Arms Warrior (Mortal Strike)',
         es: '#showtooltip Golpe mortal\n/startattack\n/cast Golpe mortal',
         en: '#showtooltip Mortal Strike\n/startattack\n/cast Mortal Strike'
       },
       {
         label: 'Pícaro (Robar en sigilo + Golpe siniestro)',
+        labelEn: 'Rogue (Stealth Pick Pocket + Sinister Strike)',
         es: '#showtooltip Golpe siniestro\n/cast [stealth] Robar\n/startattack\n/cast Golpe siniestro',
         en: '#showtooltip Sinister Strike\n/cast [stealth] Pick Pocket\n/startattack\n/cast Sinister Strike'
       },
       {
         label: 'Paladín (Golpe Sagrado) / Chamán (Golpe de tormenta)',
+        labelEn: 'Paladin (Holy Strike) / Shaman (Stormstrike)',
         es: '#showtooltip Golpe Sagrado\n/startattack\n/cast Golpe Sagrado',
         en: '#showtooltip Holy Strike\n/startattack\n/cast Holy Strike'
       }
@@ -357,16 +363,21 @@ export const UNIVERSAL_MACROS = [
   {
     id: 'macro-2-mouseover',
     badge: 'MACRO #2 · CURAR, ESCUDAR O CORTAR SIN SOLTAR AL JEFE',
+    badgeEn: 'MACRO #2 · HEAL, SHIELD, OR KICK WITHOUT DROPPING BOSS TARGET',
     title: 'Mouseover inteligente (@mouseover)',
+    titleEn: 'Smart Mouseover (@mouseover)',
     why: 'Pasa el cursor por encima de la barra de tu aliado (para escudar o curar) o sobre otro enemigo (para cortar o provocar) sin perder jamás tu objetivo principal.',
+    whyEn: 'Hover over an ally frame (to shield or heal) or another enemy (to interrupt or taunt) without ever dropping your primary target.',
     variants: [
       {
         label: 'Sacerdote / Healer (Escudo o cura al pasar el ratón)',
+        labelEn: 'Priest / Healer (Shield or heal on mouseover)',
         es: '#showtooltip Palabra de poder: escudo\n/cast [@mouseover,help,nodead][] Palabra de poder: escudo',
         en: '#showtooltip Power Word: Shield\n/cast [@mouseover,help,nodead][] Power Word: Shield'
       },
       {
         label: 'Cortar o Provocar al cursor (Choque de tierra / Irritar)',
+        labelEn: 'Interrupt or Taunt on mouseover (Earth Shock / Taunt)',
         es: '#showtooltip Choque de tierra\n/stopcasting\n/cast [@mouseover,harm,nodead][] Choque de tierra',
         en: '#showtooltip Earth Shock\n/stopcasting\n/cast [@mouseover,harm,nodead][] Earth Shock'
       }
@@ -375,16 +386,21 @@ export const UNIVERSAL_MACROS = [
   {
     id: 'macro-3-antitrabas',
     badge: 'MACRO #3 · CERO TRABAS EN VARITA E INMUNIDAD',
+    badgeEn: 'MACRO #3 · NO-CANCEL WAND & IMMUNITY TOGGLE',
     title: 'Varita continua (!Disparar) y Doble Toque (/cancelaura)',
+    titleEn: 'Continuous Wand (!Shoot) & Double-Tap (/cancelaura)',
     why: 'El signo ! impide que machacar la tecla apague tu varita o arco. Y /cancelaura te deja entrar y salir de Bloqueo de hielo o Escudo divino con la misma tecla.',
+    whyEn: 'The ! prefix keeps button-mashing from toggling off your wand or bow. /cancelaura lets you enter and cancel Ice Block or Divine Shield with one key.',
     variants: [
       {
         label: 'Mago / Sacerdote / Brujo (Varita sin cancelarse)',
+        labelEn: 'Mage / Priest / Warlock (No-cancel wand)',
         es: '#showtooltip Disparar\n/cast !Disparar',
         en: '#showtooltip Shoot\n/cast !Shoot'
       },
       {
         label: 'Mago (Bloqueo de hielo entrar/salir) · Paladín (Escudo divino)',
+        labelEn: 'Mage (Ice Block in/out) · Paladin (Divine Shield)',
         es: '#showtooltip Bloqueo de hielo\n/cancelaura Bloqueo de hielo\n/cast Bloqueo de hielo',
         en: '#showtooltip Ice Block\n/cancelaura Ice Block\n/cast Ice Block'
       }
@@ -393,16 +409,21 @@ export const UNIVERSAL_MACROS = [
   {
     id: 'macro-4-burst',
     badge: 'MACRO #4 · RÁFAGA EXPLOSIVA EN 1 TECLA (0 GCD)',
+    badgeEn: 'MACRO #4 · 1-BUTTON BURST (0 GCD)',
     title: 'Racial activa + Abalorio (ranura 13) + Golpe principal',
+    titleEn: 'Active Racial + Trinket (slot 13) + Main Attack',
     why: 'Las raciales activas de Forever (Furia sangrienta, Iracundia, Luz de Elune) y el abalorio superior (/use 13) no consumen tiempo global: se encienden todos al instante en un solo toque.',
+    whyEn: 'Forever active racials (Blood Fury, Berserking, Light of Elune) and your top trinket (/use 13) are off the global cooldown: fire them all at once.',
     variants: [
       {
         label: 'Orco Guerrero (Furia sangrienta + Abalorio + Golpe mortal)',
+        labelEn: 'Orc Warrior (Blood Fury + Trinket + Mortal Strike)',
         es: '#showtooltip Golpe mortal\n/cast Furia sangrienta\n/use 13\n/cast Golpe mortal',
         en: '#showtooltip Mortal Strike\n/cast Blood Fury\n/use 13\n/cast Mortal Strike'
       },
       {
         label: 'Trol / Elfo (cambia Furia sangrienta por Iracundia o Luz de Elune)',
+        labelEn: 'Troll / Night Elf (swap Blood Fury for Berserking or Light of Elune)',
         es: '#showtooltip Fogonazo\n/cast Iracundia\n/use 13\n/cast Fogonazo',
         en: '#showtooltip Flamestrike\n/cast Berserking\n/use 13\n/cast Flamestrike'
       }
@@ -411,16 +432,21 @@ export const UNIVERSAL_MACROS = [
   {
     id: 'macro-5-pet',
     badge: 'MACRO #5 · CONTROL DE MASCOTA Y REINICIO REAL',
+    badgeEn: 'MACRO #5 · PET CONTROL & CLEAN RESET',
     title: 'Mascota en segundo 0 y Fingir muerte sin traición',
+    titleEn: 'Instant Pet Attack & Clean Feign Death Reset',
     why: 'Manda a tu mascota al instante con tu primer disparo y frena tanto tu ataque como el de tu mascota cuando tiras Fingir muerte para que el combate se reinicie de verdad.',
+    whyEn: 'Sends your pet immediately on your opener and halts both your attack and pet attack during Feign Death so combat drops cleanly.',
     variants: [
       {
         label: 'Cazador / Brujo (Apertura automática con mascota)',
+        labelEn: 'Hunter / Warlock (Auto pet opener)',
         es: '#showtooltip Disparo automático\n/petattack\n/cast !Disparo automático',
         en: '#showtooltip Auto Shot\n/petattack\n/cast !Auto Shot'
       },
       {
         label: 'Cazador (Fingir muerte limpio)',
+        labelEn: 'Hunter (Clean Feign Death)',
         es: '#showtooltip Fingir muerte\n/stopattack\n/petfollow\n/cast Fingir muerte',
         en: '#showtooltip Feign Death\n/stopattack\n/petfollow\n/cast Feign Death'
       }

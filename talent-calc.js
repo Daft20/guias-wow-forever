@@ -1,3 +1,5 @@
+import { TREE_NAME_EN, TALENT_EN } from './data/talents-en.js?v=20261223q';
+
 function escAttr(str) {
   return String(str || '')
     .replace(/&/g, '&amp;')
@@ -44,10 +46,32 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   const MAX_POINTS = 51;
   const trees = treeData.arboles;
   const className = options.className || treeData.clase || 'Mago';
+  const lang = options.lang === 'en' ? 'en' : 'es';
+  const isEn = lang === 'en';
+  const classLabelMap = {
+    Mago: 'Mage', Guerrero: 'Warrior', Cazador: 'Hunter', Paladín: 'Paladin',
+    Brujo: 'Warlock', Chamán: 'Shaman', Druida: 'Druid', Sacerdote: 'Priest', Pícaro: 'Rogue'
+  };
+  const classDisplay = isEn ? (classLabelMap[className] || className) : className;
+  const getTreeName = (n) => (isEn ? (TREE_NAME_EN[n] || n) : n);
+  const getTalInfo = (tal, treeName) => {
+    const [, , max, esName, , esDesc] = tal;
+    if (!isEn) {
+      return { name: esName, desc: esDesc || `Talento de ${treeName} (rango máx. ${max}).` };
+    }
+    const found = TALENT_EN[`${className}::${esName}`] || TALENT_EN[esName];
+    return {
+      name: found ? found.name : esName,
+      desc: found ? found.desc : (esDesc || `${getTreeName(treeName)} talent (max rank ${max}).`)
+    };
+  };
+  const defaultHint = isEn
+    ? 'Hover or tap any talent to read its WoW Forever description.'
+    : 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
   let state = trees.map(() => ({}));
   let targetLevel = 60;
   let tapMode = 1; // 1 = sumar, -1 = quitar (ideal en teléfono)
-  let lastInfo = 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
+  let lastInfo = defaultHint;
 
   function getReqs(tree) {
     if (tree.reqs) {
@@ -152,16 +176,20 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   const skyborneStripHtml = skyborneFaction ? `
     <div class="calc-skyborne-strip">
       <div class="calc-skyborne-head">
-        <span class="badge-skyborne">✦ Cielonato ${skyborneFaction === 'Alianza' ? 'Orden Eminente (Alianza)' : 'Formavientos (Horda)'}</span>
-        <span>Estos 4 bonos raciales se suman gratis encima de tus 51 puntos de ${escAttr(className)}.</span>
+        <span class="badge-skyborne">✦ ${isEn
+          ? `Skyborne ${skyborneFaction === 'Alianza' ? 'High Order (Alliance)' : 'Windshaper (Horde)'}`
+          : `Cielonato ${skyborneFaction === 'Alianza' ? 'Orden Eminente (Alianza)' : 'Formavientos (Horda)'}`}</span>
+        <span>${isEn
+          ? `These 4 racial bonuses stack free on top of your 51 ${escAttr(classDisplay)} points.`
+          : `Estos 4 bonos raciales se suman gratis encima de tus 51 puntos de ${escAttr(classDisplay)}.`}</span>
       </div>
       <div class="calc-skyborne-racials">
-        <span><img src="assets/talentos/spell_frost_windwalkon.png" alt="" /><strong>Caminar en el aire</strong> · planeo 10 s</span>
-        <span><img src="assets/talentos/ability_mage_netherwindpresence.png" alt="" /><strong>Bendición del viento</strong> · +2 % celeridad</span>
-        <span><img src="assets/talentos/spell_fire_windsofwoe.jpg" alt="" /><strong>Intuición elemental</strong> · +5 % vs Elementales</span>
+        <span><img src="assets/talentos/spell_frost_windwalkon.png" alt="" /><strong>${isEn ? 'Walk on Air' : 'Caminar en el aire'}</strong> · ${isEn ? '10s glide' : 'planeo 10 s'}</span>
+        <span><img src="assets/talentos/ability_mage_netherwindpresence.png" alt="" /><strong>${isEn ? 'Wind Blessed' : 'Bendición del viento'}</strong> · ${isEn ? '+2% haste' : '+2 % celeridad'}</span>
+        <span><img src="assets/talentos/spell_fire_windsofwoe.jpg" alt="" /><strong>${isEn ? 'Elemental Insight' : 'Intuición elemental'}</strong> · ${isEn ? '+5% vs Elementals' : '+5 % vs Elementales'}</span>
         ${skyborneFaction === 'Alianza'
-          ? '<span><img src="assets/talentos/spell_nature_astralrecalgroup.png" alt="" /><strong>Leer línea Ley</strong> · +100 % regen vida/maná</span>'
-          : '<span><img src="assets/talentos/ability_eyeoftheowl.png" alt="" /><strong>Visión Cielonata</strong> · +30 % velocidad</span>'}
+          ? `<span><img src="assets/talentos/spell_nature_astralrecalgroup.png" alt="" /><strong>${isEn ? 'Read Ley Line' : 'Leer línea Ley'}</strong> · ${isEn ? '+100% HP/mana regen' : '+100 % regen vida/maná'}</span>`
+          : `<span><img src="assets/talentos/ability_eyeoftheowl.png" alt="" /><strong>${isEn ? 'Skysight' : 'Visión Cielonata'}</strong> · ${isEn ? '+30% run speed' : '+30 % velocidad'}</span>`}
       </div>
     </div>
   ` : '';
@@ -175,28 +203,31 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
         ${skyborneStripHtml}
         <div class="calc-toolbar">
           <div class="calc-summary">
-            <span class="calc-pts">Puntos: <strong>${pts}</strong> / ${MAX_POINTS}</span>
+            <span class="calc-pts">${isEn ? 'Points' : 'Puntos'}: <strong>${pts}</strong> / ${MAX_POINTS}</span>
             <span class="calc-split">(${counts.join(' / ')})</span>
-            <span class="calc-hint">PC: izq +1 / der −1 · Móvil: usa el modo</span>
+            <span class="calc-hint">${isEn ? 'PC: left +1 / right −1 · Mobile: toggle mode' : 'PC: izq +1 / der −1 · Móvil: usa el modo'}</span>
           </div>
           <div class="calc-actions">
             <button class="cta ${tapMode === -1 ? '' : 'ghost'} calc-btn" id="calcModeBtn" type="button">
-              ${tapMode === 1 ? 'Toque: +1 Sumar' : 'Toque: −1 Quitar'}
+              ${isEn
+                ? (tapMode === 1 ? 'Tap: +1 Add' : 'Tap: −1 Remove')
+                : (tapMode === 1 ? 'Toque: +1 Sumar' : 'Toque: −1 Quitar')}
             </button>
             ${presetOrder ? `
               <label class="calc-level">
-                Nivel: <strong id="calcLvlVal">${targetLevel}</strong>
+                ${isEn ? 'Level' : 'Nivel'}: <strong id="calcLvlVal">${targetLevel}</strong>
                 <input id="calcLvlSlider" type="range" min="10" max="60" value="${targetLevel}" />
               </label>
-              <button class="cta ghost calc-btn" id="calcPresetBtn" type="button">Cargar build de la guía</button>
+              <button class="cta ghost calc-btn" id="calcPresetBtn" type="button">${isEn ? 'Load guide build' : 'Cargar build de la guía'}</button>
             ` : ''}
-            <button class="cta ghost calc-btn" id="calcShareBtn" type="button">Copiar link de mi build</button>
-            <button class="cta ghost calc-btn" id="calcResetBtn" type="button">Reiniciar</button>
+            <button class="cta ghost calc-btn" id="calcShareBtn" type="button">${isEn ? 'Copy build link' : 'Copiar link de mi build'}</button>
+            <button class="cta ghost calc-btn" id="calcResetBtn" type="button">${isEn ? 'Reset' : 'Reiniciar'}</button>
           </div>
         </div>
 
         <div class="calc-trees">
           ${trees.map((tree, tIdx) => {
+            const dispTree = getTreeName(tree.nombre);
             const cells = [];
             for (let r = 0; r < 7; r++) {
               for (let c = 0; c < 4; c++) {
@@ -206,8 +237,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                   cells.push(`<div class="tal-empty" style="${posStyle}"></div>`);
                   continue;
                 }
-                const [, , max, name, icon] = tal;
-                const desc = tal[5] || `Rango máximo: ${max} puntos`;
+                const [, , max, , icon] = tal;
+                const { name: tName, desc: tDesc } = getTalInfo(tal, tree.nombre);
                 const iconSrc = resolveAssetPath(icon);
                 const cur = state[tIdx][`${r}-${c}`] || 0;
                 const avail = canAdd(tIdx, tal);
@@ -216,11 +247,11 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
                 cells.push(`
                   <button class="tal-node ${cls}" type="button" style="${posStyle}"
                     data-t="${tIdx}" data-r="${r}" data-c="${c}"
-                    data-tt-name="${escAttr(name)}"
-                    data-tt-meta="${escAttr(`${tree.nombre} · Rango ${cur}/${max}`)}"
+                    data-tt-name="${escAttr(tName)}"
+                    data-tt-meta="${escAttr(`${dispTree} · ${isEn ? 'Rank' : 'Rango'} ${cur}/${max}`)}"
                     data-tt-icon="${escAttr(iconSrc)}"
-                    data-tt-desc="${escAttr(desc)}">
-                    <img src="${iconSrc}" alt="${escAttr(name)}" loading="lazy" />
+                    data-tt-desc="${escAttr(tDesc)}">
+                    <img src="${iconSrc}" alt="${escAttr(tName)}" loading="lazy" />
                     <span class="tal-rank">${cur}/${max}</span>
                   </button>
                 `);
@@ -239,8 +270,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
             return `
               <div class="tal-tree">
                 <div class="tal-tree-head">
-                  <img src="${resolveAssetPath(tree.icono)}" alt="${escAttr(tree.nombre)}" />
-                  <span>${tree.nombre}</span>
+                  <img src="${resolveAssetPath(tree.icono)}" alt="${escAttr(dispTree)}" />
+                  <span>${dispTree}</span>
                   <strong>${counts[tIdx]}</strong>
                 </div>
                 <div class="tal-grid" style="background-image: linear-gradient(rgba(11,11,14,0.72), rgba(11,11,14,0.82)), url('${resolveAssetPath(tree.fondo)}')">
@@ -261,8 +292,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
       const c = Number(btn.dataset.c);
       const tal = trees[tIdx].tal.find(t => t[0] === r && t[1] === c);
       const formatInfo = (curPts) => {
-        const desc = tal[5] || `Talento de ${trees[tIdx].nombre} (rango ${curPts}/${tal[2]}).`;
-        return `<strong>${tal[3]}</strong> (${curPts}/${tal[2]}): ${desc}`;
+        const { name: tName, desc: tDesc } = getTalInfo(tal, trees[tIdx].nombre);
+        return `<strong>${tName}</strong> (${curPts}/${tal[2]}): ${tDesc}`;
       };
 
       btn.addEventListener('mouseenter', () => {
@@ -309,7 +340,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
 
     container.querySelector('#calcResetBtn').addEventListener('click', () => {
       state = trees.map(() => ({}));
-      lastInfo = 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
+      lastInfo = defaultHint;
       notifyChange();
       draw();
     });
@@ -325,8 +356,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
         } else {
           navigator.clipboard.writeText(url);
         }
-        shareBtn.textContent = '¡Link copiado!';
-        setTimeout(() => (shareBtn.textContent = 'Copiar link de mi build'), 1800);
+        shareBtn.textContent = isEn ? 'Link copied!' : '¡Link copiado!';
+        setTimeout(() => (shareBtn.textContent = isEn ? 'Copy build link' : 'Copiar link de mi build'), 1800);
       });
     }
 

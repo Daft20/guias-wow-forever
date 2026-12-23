@@ -5,202 +5,274 @@ export const RECENT_VIDEOS = [
   {
     youtubeId: 'zThXCgg2URk',
     title: 'Esto es lo que Blizzard DESTRUYÓ en 2009... y WoW Forever lo trae de VUELTA',
+    titleEn: 'What Blizzard DESTROYED in 2009... and WoW Forever Brings BACK',
     publishedLabel: 'Recién subido',
+    publishedLabelEn: 'Just uploaded',
     category: 'Especial WoW Forever',
+    categoryEn: 'WoW Forever Special',
     isTop: true,
     summary: 'Análisis a fondo de la filosofía de diseño clásica que Blizzard eliminó en 2009 y cómo WoW Forever la recupera en su mundo abierto, mazmorras nuevas y progresión del 1 al 60.',
+    summaryEn: 'Deep dive into the classic design philosophy Blizzard removed in 2009 and how WoW Forever brings it back through open-world leveling, new dungeons, and 1–60 progression.',
     actions: [
-      { type: 'consumes', label: '🧪 Probar Consumibles 1–60' },
-      { type: 'dungeons', label: '⚔ Ver las 34 Mazmorras' }
+      { type: 'consumes', label: '🧪 Probar Consumibles 1–60', labelEn: '🧪 Try Consumables 1–60' },
+      { type: 'dungeons', label: '⚔ Ver las 34 Mazmorras', labelEn: '⚔ View All 34 Dungeons' }
     ]
   },
   {
     youtubeId: 'blrOiJqU1uo',
     title: 'Guerrero DPS 1–60 en WoW: Forever (Horda y Alianza)',
+    titleEn: 'Warrior DPS 1–60 in WoW: Forever (Horde & Alliance)',
     publishedLabel: 'Hace 2 días',
+    publishedLabelEn: '2 days ago',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Guerrero',
     summary: 'Por qué Furia doble arma falla del 10 al 39, cómo usar Lanzazo para generar +15 de ira y romper escudos, combo de Golpes de barrido + Torbellino y transición a Furia al 60.',
+    summaryEn: 'Why dual-wield Fury falls short from 10 to 39, how Spear Strike generates +15 rage and breaks shields, the Sweeping Strikes + Whirlwind combo, and the level 60 Fury swap.',
     actions: [
-      { type: 'guide', target: 'orco-guerrero-armas', label: 'Guía Horda (Armas) →' },
-      { type: 'guide', target: 'humano-guerrero-armas', label: 'Guía Alianza (Armas) →' }
+      { type: 'guide', target: 'orco-guerrero-armas', label: 'Guía Horda (Armas) →', labelEn: 'Horde Guide (Arms) →' },
+      { type: 'guide', target: 'humano-guerrero-armas', label: 'Guía Alianza (Armas) →', labelEn: 'Alliance Guide (Arms) →' }
     ]
   },
   {
     youtubeId: 'Eo1AR3ixMyc',
     title: 'Por qué las MACROS FALLAN en WoW Forever',
+    titleEn: 'Why MACROS BREAK in WoW Forever',
     publishedLabel: 'Hace 5 días',
+    publishedLabelEn: '5 days ago',
     category: 'Herramienta ES/EN',
+    categoryEn: 'ES/EN Tool',
     summary: 'Qué rompe las macros cuando las copias en otro idioma y cómo dejar listas las 5 macros universales en español o inglés en un solo clic.',
+    summaryEn: 'What breaks copied macros across client languages and how to grab all 5 universal macros in Spanish or English with one click.',
     actions: [
-      { type: 'macros', label: '⌨ Copiar 5 Macros ES/EN →' }
+      { type: 'macros', label: '⌨ Copiar 5 Macros ES/EN →', labelEn: '⌨ Copy 5 Macros ES/EN →' }
     ]
   },
   {
     youtubeId: 'Kn6Q2Wl9XEA',
     title: 'PALADÍN PROTECCIÓN 1–60 en WoW: Forever (ALIANZA) | Maná Infinito, 80% Amenaza y 0 Cola',
+    titleEn: 'PROTECTION PALADIN 1–60 in WoW: Forever (ALLIANCE) | Infinite Mana, 80% Threat & Instant Queues',
     publishedLabel: 'Hace 6 días',
+    publishedLabelEn: '6 days ago',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Paladín',
     summary: 'Build 12/31/8 de Maná Infinito con Furia justa al 80 %, Sentencia funcionando como Provocar y ruta completa por las 34 mazmorras sin esperar cola.',
+    summaryEn: 'Infinite Mana 12/31/8 build with 80% Righteous Fury threat, Judgement acting as Taunt, and full route across all 34 dungeons with zero queue time.',
     actions: [
-      { type: 'guide', target: 'humano-paladin-prot', label: 'Humano Protección →' },
-      { type: 'guide', target: 'enano-paladin', label: 'Enano Protección →' }
+      { type: 'guide', target: 'humano-paladin-prot', label: 'Humano Protección →', labelEn: 'Human Protection →' },
+      { type: 'guide', target: 'enano-paladin', label: 'Enano Protección →', labelEn: 'Dwarf Protection →' }
     ]
   },
   {
     youtubeId: 'SMzyu6Qf8os',
     title: 'WoW Está Viviendo EXACTAMENTE Lo que Temía BLIZZARD',
+    titleEn: 'WoW Is Experiencing EXACTLY What BLIZZARD Feared',
     publishedLabel: 'Hace 7 días · 9.8K vistas',
+    publishedLabelEn: '7 days ago · 9.8K views',
     category: 'Análisis WoW Forever',
+    categoryEn: 'WoW Forever Analysis',
     summary: 'Qué está pasando con la población real, la economía y el ritmo de juego de WoW Forever frente al WoW moderno.',
+    summaryEn: 'Breakdown of the real player population, economy, and pacing of WoW Forever compared to modern retail WoW.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Ver cambios de Forever →' }
+      { type: 'hotfixes', label: '⚡ Ver cambios de Forever →', labelEn: '⚡ View Forever Changes →' }
     ]
   },
   {
     youtubeId: 'izIBlEAZbn4',
     title: 'Guía PÍCARO 1-60 WoW Forever: La Build que Rompe el Parche, Mejor Raza y Oro',
+    titleEn: 'ROGUE 1–60 Guide WoW Forever: Patch-Breaking Build, Best Race & Gold',
     publishedLabel: 'Hace 7 días · 2.6K vistas',
+    publishedLabelEn: '7 days ago · 2.6K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Pícaro',
     tiktokUrl: 'https://vt.tiktok.com/ZSGfFsEvx/',
     summary: 'Build de Combate 1–60, comparación entre razas (incluidos Gnomo, No-Muerto y Humano), macros bilingües y rutas de oro en mundo abierto.',
+    summaryEn: 'Combat 1–60 build, race comparison (including Gnome, Undead, and Human), bilingual macros, and open-world gold routes.',
     actions: [
-      { type: 'guide', target: 'gnomo-picaro', label: 'Gnomo Combate →' },
-      { type: 'guide', target: 'nomuerto-picaro', label: 'No-Muerto →' },
-      { type: 'guide', target: 'humano-picaro', label: 'Humano →' }
+      { type: 'guide', target: 'gnomo-picaro', label: 'Gnomo Combate →', labelEn: 'Gnome Combat →' },
+      { type: 'guide', target: 'nomuerto-picaro', label: 'No-Muerto →', labelEn: 'Undead →' },
+      { type: 'guide', target: 'humano-picaro', label: 'Humano →', labelEn: 'Human →' }
     ]
   },
   {
     youtubeId: 'TgdjpFztkTQ',
     title: '¡NO TIRES TU ORO! 5 Reglas antes de las Bandas de WoW Forever',
+    titleEn: "DON'T WASTE YOUR GOLD! 5 Rules Before WoW Forever Raids",
     publishedLabel: 'Hace 2 semanas',
+    publishedLabelEn: '2 weeks ago',
     category: 'Economía y Bandas',
+    categoryEn: 'Economy & Raids',
     summary: 'Cómo preparar consumibles, elixires de 1 hora y muebles de acampada sin quemar tu oro antes de entrar a banda.',
+    summaryEn: 'How to prep consumables, 1-hour elixirs, and campfire gear without draining your gold before raid night.',
     actions: [
-      { type: 'consumes', label: '🧪 Calculadora Consumibles →' }
+      { type: 'consumes', label: '🧪 Calculadora Consumibles →', labelEn: '🧪 Consumables Tool →' }
     ]
   },
   {
     youtubeId: 'To8wDXnnwDs',
     title: 'GUÍA DEFINITIVA MAGO FARM AoE (1–60) SIN VENTISCA · WoW: Forever',
+    titleEn: 'ULTIMATE MAGE AoE FARM GUIDE (1–60) NO BLIZZARD · WoW: Forever',
     publishedLabel: 'Hace 2 semanas · 3.8K vistas',
+    publishedLabelEn: '2 weeks ago · 3.8K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Mago',
     tiktokUrl: 'https://vt.tiktok.com/ZSsvW7Vux/',
     summary: 'Ruta probada en cliente real sin Ventisca: Arcano 10–25, reset a Escarcha al 26, combo Fogonazo + Cono de frío y 7 mapas marcados.',
+    summaryEn: 'Live-tested route with zero Blizzard: Arcane 10–25, Frost respec at 26, Flamestrike + Cone of Cold combo, and 7 marked maps.',
     actions: [
-      { type: 'guide', target: 'trol-mago-aoe', label: 'Trol Mago AoE →' },
-      { type: 'guide', target: 'gnomo-mago-aoe', label: 'Gnomo Mago AoE →' }
+      { type: 'guide', target: 'trol-mago-aoe', label: 'Trol Mago AoE →', labelEn: 'Troll Mage AoE →' },
+      { type: 'guide', target: 'gnomo-mago-aoe', label: 'Gnomo Mago AoE →', labelEn: 'Gnome Mage AoE →' }
     ]
   },
   {
     youtubeId: '-3sR6edRqqk',
     title: 'WoW Forever Update 1 Dic 2026: +50% vida, +20% daño afuera, 6 clases y botín grupal en Stratholme',
+    titleEn: 'WoW Forever Dec 1, 2026 Update: +50% HP, +20% World Damage, 6 Classes & Stratholme Group Loot',
     publishedLabel: 'Hace 2 semanas',
+    publishedLabelEn: '2 weeks ago',
     category: 'Update Oficial',
+    categoryEn: 'Official Update',
     summary: 'Resumen completo de los cambios grandes del 1 de diciembre: ajuste de clases, pociones de sanación al +25 % y cambios en mazmorras.',
+    summaryEn: 'Complete recap of the major December 1 changes: class tuning, +25% healing potions, and dungeon loot updates.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Abrir Hotfixes →' }
+      { type: 'hotfixes', label: '⚡ Abrir Hotfixes →', labelEn: '⚡ Open Hotfixes →' }
     ]
   },
   {
     youtubeId: 'R1bkzV9P_ns',
     title: 'Guía No-Muerto Sacerdote Sombras 1-60 | WoW Forever',
+    titleEn: 'Undead Shadow Priest 1–60 Guide | WoW Forever',
     publishedLabel: 'Hace 3 semanas',
+    publishedLabelEn: '3 weeks ago',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Sacerdote',
     summary: 'Subida fluida con varita, Conexión espiritual, talentos de Sombras 13/0/38 y raciales de No-Muerto para sobrevivir en PvE y PvP.',
+    summaryEn: 'Smooth wand leveling, Spirit Tap, 13/0/38 Shadow talents, and Undead racials for PvE and PvP survival.',
     actions: [
-      { type: 'guide', target: 'nomuerto-sacerdote-sombras', label: 'Abrir guía Sombras →' }
+      { type: 'guide', target: 'nomuerto-sacerdote-sombras', label: 'Abrir guía Sombras →', labelEn: 'Open Shadow Guide →' }
     ]
   },
   {
     youtubeId: 'iOIpbCkNRkI',
     title: 'Guía TAUREN DRUIDA FERAL 1-60 | WoW Forever (el truco del oso, talentos y oro)',
+    titleEn: 'TAUREN FERAL DRUID 1–60 Guide | WoW Forever (Bear Trick, Talents & Gold)',
     publishedLabel: 'Hace 4 semanas · 7.8K vistas',
+    publishedLabelEn: '4 weeks ago · 7.8K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Druida',
     summary: 'Cómo encadenar pulls sin beber usando forma de gato y oso, talentos 0/50/1 y trucos reales de farmeo.',
+    summaryEn: 'Chain-pull without drinking using Cat and Bear Form, 0/50/1 talents, and practical farming tips.',
     actions: [
-      { type: 'guide', target: 'tauren-druida-feral', label: 'Abrir guía Feral →' }
+      { type: 'guide', target: 'tauren-druida-feral', label: 'Abrir guía Feral →', labelEn: 'Open Feral Guide →' }
     ]
   },
   {
     youtubeId: 'Y0apcjlyS-M',
     title: 'Guía GNOMO MAGO ESCARCHA 1-60 | WoW Forever',
+    titleEn: 'GNOME FROST MAGE 1–60 Guide | WoW Forever',
     publishedLabel: 'Hace 1 mes · 3.9K vistas',
+    publishedLabelEn: '1 month ago · 3.9K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Mago',
     summary: 'Subida segura a un objetivo y packs pequeños en la Alianza usando Artista del escape y control de Escarcha.',
+    summaryEn: 'Safe Alliance single-target and small-pack leveling using Escape Artist and Frost control.',
     actions: [
-      { type: 'guide', target: 'gnomo-mago-escarcha', label: 'Abrir guía Escarcha →' }
+      { type: 'guide', target: 'gnomo-mago-escarcha', label: 'Abrir guía Escarcha →', labelEn: 'Open Frost Guide →' }
     ]
   },
   {
     youtubeId: '1MEMQ_xQ7sE',
     title: 'Guía ORCO GUERRERO PROTECCIÓN 1-60 | WoW Forever',
+    titleEn: 'ORC PROTECTION WARRIOR 1–60 Guide | WoW Forever',
     publishedLabel: 'Hace 1 mes · 4.8K vistas',
+    publishedLabelEn: '1 month ago · 4.8K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Guerrero',
     summary: 'Talentos de tanque 0/5/46, generación de amenaza en área y macros de cambio de postura para mazmorras.',
+    summaryEn: '0/5/46 tanking talents, AoE threat generation, and stance-dance macros for dungeons.',
     actions: [
-      { type: 'guide', target: 'orco-guerrero-proteccion', label: 'Abrir guía Tanque →' }
+      { type: 'guide', target: 'orco-guerrero-proteccion', label: 'Abrir guía Tanque →', labelEn: 'Open Tank Guide →' }
     ]
   },
   {
     youtubeId: 'jiblV7RfWNU',
     title: 'Guía ORCO BRUJO AFLICCIÓN 1-60 | WoW Forever',
+    titleEn: 'ORC AFFLICTION WARLOCK 1–60 Guide | WoW Forever',
     publishedLabel: 'Hace 1 mes · 9.5K vistas',
+    publishedLabelEn: '1 month ago · 9.5K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Brujo',
     summary: 'Drenaje de vida sin pausas, manejo de mascota y talentos de Aflicción para limpiar zonas enteras sin sentarte a comer.',
+    summaryEn: 'Nonstop Drain Life sustain, pet management, and Affliction talents to clear zones without sitting to drink.',
     actions: [
-      { type: 'guide', target: 'orco-brujo-afliccion', label: 'Abrir guía Aflicción →' }
+      { type: 'guide', target: 'orco-brujo-afliccion', label: 'Abrir guía Aflicción →', labelEn: 'Open Affliction Guide →' }
     ]
   },
   {
     youtubeId: 'uk3c1-CjHsk',
     title: 'Enano Chamán Mejora 1-60 en WoW Forever: Viento Furioso doble y oro fácil',
+    titleEn: 'Dwarf Enhancement Shaman 1–60 in WoW Forever: Double Windfury & Easy Gold',
     publishedLabel: 'Hace 1 mes · 11K vistas',
+    publishedLabelEn: '1 month ago · 11K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Chamán',
     summary: 'Cómo exprimir la nueva combinación de Enano Chamán en la Alianza con Viento Furioso, tótems clave y farmeo rentable.',
+    summaryEn: 'Get the most out of Alliance Dwarf Shaman with Windfury, key totems, and profitable farming.',
     actions: [
-      { type: 'guide', target: 'enano-chaman-mejora', label: 'Abrir guía Mejora →' }
+      { type: 'guide', target: 'enano-chaman-mejora', label: 'Abrir guía Mejora →', labelEn: 'Open Enhancement Guide →' }
     ]
   },
   {
     youtubeId: '1yxXp1mFdrs',
     title: 'Paladín No-Muerto Retribución 1-60 | Guía WoW Forever',
+    titleEn: 'Undead Retribution Paladin 1–60 | WoW Forever Guide',
     publishedLabel: 'Hace 1 mes · 4.3K vistas',
+    publishedLabelEn: '1 month ago · 4.3K views',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Paladín',
     summary: 'Subida en la Horda con Paladín No-Muerto: sellos, sentencias, talentos de Retribución y gestión del maná.',
+    summaryEn: 'Horde Undead Paladin leveling: seals, judgements, Retribution talents, and mana sustain.',
     actions: [
-      { type: 'guide', target: 'nomuerto-paladin-ret', label: 'Abrir guía Retribución →' }
+      { type: 'guide', target: 'nomuerto-paladin-ret', label: 'Abrir guía Retribución →', labelEn: 'Open Retribution Guide →' }
     ]
   },
   {
     youtubeId: '79dF3EC_lJY',
     title: 'Hotfix WoW Forever: Chamán PEOR, Brujo MEJOR, Cazador CAMBIA',
+    titleEn: 'WoW Forever Hotfix: Shaman NERFED, Warlock BUFFED, Hunter CHANGED',
     publishedLabel: 'Hace 1 mes',
+    publishedLabelEn: '1 month ago',
     category: 'Hotfix',
+    categoryEn: 'Hotfix',
     summary: 'Repaso rápido de uno de los primeros ajustes de balance en Chamán, Brujo y Cazador.',
+    summaryEn: 'Quick rundown of one of the first major balance passes for Shaman, Warlock, and Hunter.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Ver historial →' }
+      { type: 'hotfixes', label: '⚡ Ver historial →', labelEn: '⚡ View History →' }
     ]
   },
   {
     youtubeId: 'PZ137y4aLE8',
     title: 'Guía Cazador Dominio de Bestias 1-60 (ORCO) - WoW Forever',
+    titleEn: 'Beast Mastery Hunter 1–60 Guide (ORC) - WoW Forever',
     publishedLabel: 'Hace 1 mes',
+    publishedLabelEn: '1 month ago',
     category: 'Guía de clase',
+    categoryEn: 'Class Guide',
     clase: 'Cazador',
     summary: 'Mascotas recomendadas, rotación fluida de disparo automático y talentos de Dominio de Bestias para subir sin parar.',
+    summaryEn: 'Recommended pets, smooth Auto Shot weaving, and Beast Mastery talents for nonstop leveling.',
     actions: [
-      { type: 'guide', target: 'orco-cazador-bm', label: 'Abrir guía Cazador →' }
+      { type: 'guide', target: 'orco-cazador-bm', label: 'Abrir guía Cazador →', labelEn: 'Open Hunter Guide →' }
     ]
   }
 ];
@@ -211,108 +283,144 @@ export const WOW_SHORTS = [
   {
     youtubeId: 'KhIj44U6FgM',
     title: 'WoW Forever RECORDÓ algo que BLIZZARD había DESTRUIDO en 2009',
+    titleEn: 'WoW Forever REMEMBERED What BLIZZARD Destroyed in 2009',
     tag: 'Nuevo Short',
-    action: { type: 'video', target: 'zThXCgg2URk', label: 'Ver video completo →' }
+    tagEn: 'New Short',
+    action: { type: 'video', target: 'zThXCgg2URk', label: 'Ver video completo →', labelEn: 'Watch Full Video →' }
   },
   {
     youtubeId: 'm5t1TYfIsNQ',
     title: '¡Este build de Guerrero DPS está roto en WoW: Forever!',
+    titleEn: 'This Warrior DPS Build Is Broken in WoW: Forever!',
     tag: 'Guerrero',
+    tagEn: 'Warrior',
     clase: 'Guerrero',
-    action: { type: 'guide', target: 'orco-guerrero-armas', label: 'Guía Guerrero DPS →' }
+    action: { type: 'guide', target: 'orco-guerrero-armas', label: 'Guía Guerrero DPS →', labelEn: 'Warrior DPS Guide →' }
   },
   {
     youtubeId: 'Wfl7pJ8J4T0',
     title: 'El juego VIEJO destruyó al MODERNO… y Blizzard lo vio',
-    tag: 'Análisis'
+    titleEn: 'The OLD Game Destroyed MODERN WoW… and Blizzard Saw It',
+    tag: 'Análisis',
+    tagEn: 'Analysis'
   },
   {
     youtubeId: '1XtjAamtRFA',
     title: '4 de cada 5 MACROS que COPIAS de internet FALLAN',
+    titleEn: '4 Out of 5 MACROS You Copy Online FAIL',
     tag: 'Macros ES/EN',
-    action: { type: 'macros', label: 'Copiar Macros →' }
+    tagEn: 'Macros ES/EN',
+    action: { type: 'macros', label: 'Copiar Macros →', labelEn: 'Copy Macros →' }
   },
   {
     youtubeId: 'CaVvft-md10',
     title: 'El Paladín Tanque en WoW: Forever es una MÁQUINA de maná infinito',
+    titleEn: 'Prot Paladin in WoW: Forever Is an Infinite Mana MACHINE',
     tag: 'Paladín',
+    tagEn: 'Paladin',
     clase: 'Paladín',
-    action: { type: 'guide', target: 'humano-paladin-prot', label: 'Guía Paladín Tanque →' }
+    action: { type: 'guide', target: 'humano-paladin-prot', label: 'Guía Paladín Tanque →', labelEn: 'Prot Paladin Guide →' }
   },
   {
     youtubeId: 'fUJrtMD3OLg',
     title: 'WoW Está Viviendo EXACTAMENTE Lo Que Temía BLIZZARD',
-    tag: 'Viral'
+    titleEn: 'WoW Is Living EXACTLY What BLIZZARD Feared',
+    tag: 'Viral',
+    tagEn: 'Viral'
   },
   {
     youtubeId: 'S49-jtKrBYE',
     title: 'El truco del Pícaro Combate para borrar de a DOS sin perder vida',
+    titleEn: 'Combat Rogue Trick to Delete TWO Mobs Without Losing HP',
     tag: 'Pícaro',
+    tagEn: 'Rogue',
     clase: 'Pícaro',
-    action: { type: 'guide', target: 'gnomo-picaro', label: 'Guía Pícaro →' }
+    action: { type: 'guide', target: 'gnomo-picaro', label: 'Guía Pícaro →', labelEn: 'Rogue Guide →' }
   },
   {
     youtubeId: 'ZjYV-cOXkHw',
     title: '4 Clases EXPLOTAN en WoW Forever y NO vendas tu equipo de banda',
+    titleEn: '4 Classes EXPLODE in WoW Forever & Do NOT Sell Your Raid Gear',
     tag: 'Hotfix',
-    action: { type: 'hotfixes', label: 'Ver Hotfixes →' }
+    tagEn: 'Hotfix',
+    action: { type: 'hotfixes', label: 'Ver Hotfixes →', labelEn: 'View Hotfixes →' }
   },
   {
     youtubeId: '9jRlNmqLnRo',
     title: '0/3 Ventisca: El combo de Mago que borra 8 bichos en WoW Forever',
+    titleEn: '0/3 Blizzard: The Mage Combo That Deletes 8 Mobs in WoW Forever',
     tag: 'Mago AoE',
+    tagEn: 'Mage AoE',
     clase: 'Mago',
-    action: { type: 'guide', target: 'trol-mago-aoe', label: 'Guía Mago AoE →' }
+    action: { type: 'guide', target: 'trol-mago-aoe', label: 'Guía Mago AoE →', labelEn: 'Mage AoE Guide →' }
   },
   {
     youtubeId: 'YTG45gTxB_I',
     title: 'Las Mazmorras de Ventormenta en WoW Forever: PreQuests (Alianza)',
+    titleEn: 'The Stockade in WoW Forever: Prequests (Alliance)',
     tag: 'Mazmorras',
-    action: { type: 'dungeons', label: 'Ver Mazmorras →' }
+    tagEn: 'Dungeons',
+    action: { type: 'dungeons', label: 'Ver Mazmorras →', labelEn: 'View Dungeons →' }
   },
   {
     youtubeId: 'gBEM-YZ47_U',
     title: 'Cuevas de los Lamentos en WoW Forever: Todas las prequests (Horda)',
+    titleEn: 'Wailing Caverns in WoW Forever: All Prequests (Horde)',
     tag: 'Mazmorras',
-    action: { type: 'dungeons', label: 'Ver Prequests →' }
+    tagEn: 'Dungeons',
+    action: { type: 'dungeons', label: 'Ver Prequests →', labelEn: 'View Prequests →' }
   },
   {
     youtubeId: 'BlfB0ZojyXc',
     title: 'Minas de la Muerte en WoW Forever: todas las prequests (Alianza)',
+    titleEn: 'The Deadmines in WoW Forever: All Prequests (Alliance)',
     tag: 'Mazmorras',
-    action: { type: 'dungeons', label: 'Ver Prequests →' }
+    tagEn: 'Dungeons',
+    action: { type: 'dungeons', label: 'Ver Prequests →', labelEn: 'View Prequests →' }
   },
   {
     youtubeId: 'V2fGp_upFhY',
     title: 'Ruinas de Lordaeron en WoW Forever: todas las prequests (Horda)',
+    titleEn: 'Ruins of Lordaeron in WoW Forever: All Prequests (Horde)',
     tag: 'Nueva Forever',
-    action: { type: 'dungeons', label: 'Ver Prequests →' }
+    tagEn: 'New Forever',
+    action: { type: 'dungeons', label: 'Ver Prequests →', labelEn: 'View Prequests →' }
   },
   {
     youtubeId: 'jPTSoPq5xbc',
     title: 'El Salón de los Feudales en WoW Forever: la prequest escondida (Alianza)',
+    titleEn: 'Hall of Thanes in WoW Forever: The Hidden Prequest (Alliance)',
     tag: 'Nueva Forever',
-    action: { type: 'dungeons', label: 'Ver Prequests →' }
+    tagEn: 'New Forever',
+    action: { type: 'dungeons', label: 'Ver Prequests →', labelEn: 'View Prequests →' }
   },
   {
     youtubeId: 'EEbIGV29n2A',
     title: 'Sima Ígnea en WoW Forever: las prequests paso a paso (Horda)',
+    titleEn: 'Ragefire Chasm in WoW Forever: Step-by-Step Prequests (Horde)',
     tag: 'Mazmorras',
-    action: { type: 'dungeons', label: 'Ver Prequests →' }
+    tagEn: 'Dungeons',
+    action: { type: 'dungeons', label: 'Ver Prequests →', labelEn: 'View Prequests →' }
   },
   {
     youtubeId: '2_FmX-TqE88',
     title: 'Cómo acabó la plaga que infectó a todo un mundo (Parte 3)',
-    tag: 'Lore WoW'
+    titleEn: 'How the Plague That Infected an Entire World Ended (Part 3)',
+    tag: 'Lore WoW',
+    tagEn: 'WoW Lore'
   },
   {
     youtubeId: 'rb_pPiRZU9E',
     title: '¿Qué pasaría si una mascota infectara a todo un mundo? (Parte 2)',
-    tag: 'Lore WoW'
+    titleEn: 'What If a Pet Infected an Entire World? (Part 2)',
+    tag: 'Lore WoW',
+    tagEn: 'WoW Lore'
   },
   {
     youtubeId: 'DxD9tKRG0CI',
     title: '¿Qué pasaría si una mascota infectara a todo un mundo? (Parte 1)',
-    tag: 'Lore WoW'
+    titleEn: 'What If a Pet Infected an Entire World? (Part 1)',
+    tag: 'Lore WoW',
+    tagEn: 'WoW Lore'
   }
 ];

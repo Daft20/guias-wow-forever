@@ -9,13 +9,14 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .wrap { padding: 12px 12px 28px; }
 
 /* ---------- Barra superior compacta: marca + botón modo oscuro/claro ---------- */
+.glass-nav { background: var(--surface-solid); backdrop-filter: none; -webkit-backdrop-filter: none; }
 .glass-nav-inner { padding: 8px 12px; min-height: var(--top-h); flex-wrap: nowrap; }
 .nav-actions { display: none; }
 .nav-right { flex-wrap: nowrap; flex-shrink: 0; }
 .theme-toggle-btn { padding: 7px 10px; min-width: 36px; font-size: 14px; }
-.brand-emblem { width: 30px; height: 30px; }
+.brand-emblem { width: 30px; height: 30px; flex-shrink: 0; }
 .brand-name { font-size: 14px; }
-.brand-tag { font-size: 10.5px; max-width: 58vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.brand-tag { font-size: 10.5px; max-width: 45vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 /* ---------- Barra de navegación inferior (estilo app) ---------- */
 .mobile-nav {
@@ -61,6 +62,21 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: 2px; }
 .chips::-webkit-scrollbar { display: none; }
 .chip { flex-shrink: 0; padding: 8px 12px; font-size: 12.5px; white-space: nowrap; }
+.sub-chips-label { flex-shrink: 0; }
+/* En Consumibles, Mazmorras y Banner Cielonato los botones envuelven para que ninguna opción quede oculta fuera de pantalla */
+.cons-controls .chips,
+#dungeonFilters,
+.skyborne-class-chips,
+.cons-race-filter {
+  flex-wrap: wrap;
+  overflow-x: visible;
+}
+.cons-controls .chip,
+#dungeonFilters .chip {
+  white-space: normal;
+  line-height: 1.25;
+  text-align: left;
+}
 
 /* Destacado */
 .featured-card { grid-template-columns: 1fr; gap: 14px; padding: 18px 14px; margin-bottom: 26px; border-radius: 15px; }
@@ -91,14 +107,34 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .work-foot { flex-wrap: wrap; gap: 8px; }
 .work-foot .btn-glass { width: 100%; justify-content: center; }
 
-/* Biblioteca y mazmorras: tarjetas compactas */
-.library-grid { grid-template-columns: 1fr; gap: 10px; }
-.lib-card { padding: 13px 14px; gap: 9px; border-radius: 13px; }
-.lib-title { font-size: 15px; }
-.lib-sub { font-size: 12.5px; }
-.lib-top { flex-wrap: wrap; }
+/* Biblioteca y mazmorras: tarjetas cómodas y aireadas en teléfono */
+.library-grid { grid-template-columns: 1fr; gap: 12px; }
+.lib-card { padding: 14px 15px; gap: 10px; border-radius: 14px; }
+.lib-title { font-size: 15.5px; }
+.lib-sub { font-size: 13px; line-height: 1.5; }
+.lib-top { flex-wrap: wrap; align-items: flex-start; }
+.lib-cls-row { flex-wrap: wrap; gap: 5px 6px; }
 .lib-badges { flex-wrap: wrap; justify-content: flex-end; }
 .archive-toggle-wrap .cta { width: 100%; }
+
+/* Mazmorras en móvil: mapas completos sin recorte y mucho aire */
+.dungeons-hero-head { padding-bottom: 18px; margin-bottom: 20px; }
+.dungeons-grid { grid-template-columns: 1fr; gap: 18px; }
+.dungeon-card { border-radius: 16px; }
+.dungeon-card-media { padding: 10px 10px 0; }
+.dungeon-card-media.is-map .dungeon-card-stage { padding: 0; }
+.dungeon-card-media.is-map img { max-height: 240px; padding: 8px 8px 6px; }
+.dungeon-card-media.is-photo .dungeon-card-stage { aspect-ratio: 16 / 12.5; }
+.dungeon-hero-plate { padding: 11px 13px 13px; }
+.dungeon-card-media.is-photo .dungeon-hero-plate { padding: 20px 12px 11px; }
+.dungeon-plate-kicker { font-size: 10px; margin-bottom: 4px; }
+.dungeon-hero-title { font-size: 16.5px; line-height: 1.16; }
+.dungeon-hero-en { font-size: 11px; }
+.dungeon-card-body { padding: 14px 15px 17px; gap: 10px; }
+.dungeon-card-title { font-size: 17px; }
+.dungeon-card-title span { display: block; font-size: 12.5px; margin-top: 2px; }
+.dungeon-card-sub { font-size: 13.5px; line-height: 1.58; }
+.dungeon-card-foot { padding-top: 12px; }
 
 /* Banners */
 .dungeon-teaser, .support-banner { padding: 18px 15px; border-radius: 15px; gap: 14px; }
@@ -115,12 +151,18 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .guide-hero { padding: 18px 15px; border-radius: 15px; margin-bottom: 12px; }
 .guide-hero h2 { font-size: clamp(21px, 6vw, 26px); line-height: 1.18; }
 .guide-hero p { font-size: 13.5px; }
+.hero-sibling-bar {
+  flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  margin: 6px -15px 0; padding: 10px 15px 2px;
+}
+.hero-sibling-bar::-webkit-scrollbar { display: none; }
+.hero-sibling-label, .sib-pill { flex-shrink: 0; white-space: nowrap; }
 .guide-layout { display: block; }
 .guide-main { margin-top: 12px; }
 
 /* Índice de secciones: tira deslizable fija bajo la barra superior */
-.guide-sidebar { position: sticky; top: var(--top-h); z-index: 30; max-height: none; overflow: visible; margin: 0 -12px; }
-.sidebar-box { border-radius: 0; border-left: 0; border-right: 0; padding: 8px 10px; background: var(--nav-bg); }
+.guide-sidebar { position: sticky; top: var(--top-h); z-index: 42; max-height: none; overflow: visible; margin: 0 -12px; }
+.sidebar-box { border-radius: 0; border-left: 0; border-right: 0; padding: 8px 10px; background: var(--surface-solid); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28); }
 .sidebar-label { display: none; }
 .sidebar-toc { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .sidebar-toc::-webkit-scrollbar { display: none; }
@@ -137,10 +179,16 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .guide-content-card, .sheet-card { padding: 16px 13px; border-radius: 14px; }
 .guide-video-card { padding: 8px; border-radius: 13px; }
 
-.guide-content-card th, .guide-content-card td { padding: 9px 10px; font-size: 13px; }
+.guide-content-card th, .guide-content-card td, .sheet-card th, .sheet-card td { padding: 9px 10px; font-size: 13px; }
+.guide-content-card table, .sheet-card table { min-width: 480px; }
 .td-ic { width: 72px; min-width: 68px; }
 .cell-ic { width: 28px; height: 28px; }
 .table-scroll { margin: 12px -4px 18px; }
+.v-step-card { padding: 11px 12px; gap: 10px; }
+.v-step-content { font-size: 13.8px; }
+.prio-strip { padding: 10px 11px; gap: 6px; }
+.prio-chip { font-size: 12px; padding: 4px 9px; }
+.guide-callout { padding: 11px 12px; font-size: 13.5px; }
 .macro-head { flex-wrap: wrap; }
 .macro-box { padding: 12px; }
 .macro-box pre { font-size: 12.5px; }
@@ -172,28 +220,54 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .skyborne-spotlight { padding: 14px; }
 .shorts-nav-btns { display: none; }
 .short-card { flex: 0 0 176px; }
-.cons-controls { padding: 13px; }
-.cons-level-hero { grid-template-columns: 1fr; gap: 10px; }
-.cons-two-col { grid-template-columns: 1fr; }
-.cons-spec-grid { grid-template-columns: 1fr 1fr; }
-.cons-sets-grid, .cons-camp-grid, .cons-mini-grid, .addons-grid { grid-template-columns: 1fr; }
-.cons-set-card { padding: 14px; }
+.cons-controls { padding: 14px 13px; gap: 15px; }
+.cons-level-hero {
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 12px 13px;
+}
+.cons-level-wrap { grid-column: 1 / -1; order: 2; }
+.cons-level-num { width: 64px; font-size: 16px; min-height: 40px; }
+.cons-two-col { grid-template-columns: 1fr; gap: 10px; }
+.cons-spec-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.cons-buffs-grid { display: grid; grid-template-columns: 1fr; gap: 7px; }
+.cons-buff-check { width: 100%; border-radius: 11px; padding: 9px 12px; line-height: 1.35; }
+.cons-sets-grid, .cons-camp-grid, .cons-mini-grid, .addons-grid { grid-template-columns: 1fr; gap: 14px; }
+.cons-set-card { padding: 16px 14px; }
 .cons-set-card.featured { transform: none; }
+.cons-set-head { flex-wrap: wrap; gap: 8px; }
 .ah-controls-line { flex-direction: column; align-items: stretch; }
-.ah-upload-btn { justify-content: center; }
+.ah-upload-btn { justify-content: center; width: 100%; padding: 9px 13px; }
 .lang-toggle-btn { padding: 7px 9px; min-width: 38px; font-size: 11px; }
 
-/* ---------- Modales como hoja inferior ---------- */
+/* ---------- Modales como hoja inferior con cabecera fija para cerrar siempre en 1 toque ---------- */
 .lightbox { padding: 0; align-items: end; }
 #lightbox { align-items: center; padding: 10px; }
-.report-card, .report-card.modal-wide {
-  width: 100%; max-width: 100%; max-height: 88dvh; overflow-y: auto;
-  padding: 18px 15px calc(18px + env(safe-area-inset-bottom));
+#lightbox .close { top: max(14px, env(safe-area-inset-top)); right: 14px; padding: 9px 15px; }
+#modalImg { touch-action: pinch-zoom; }
+.report-card, .report-card.modal-wide, .report-card.modal-dungeon-wide {
+  width: 100%; max-width: 100%; max-height: 90dvh; overflow-y: auto;
+  padding: 0 15px calc(22px + env(safe-area-inset-bottom));
   border-radius: 20px 20px 0 0; border-bottom: 0;
 }
+.report-card > .report-head {
+  position: sticky; top: 0; z-index: 12;
+  background: var(--modal-bg);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  margin: 0 -15px 12px;
+  padding: 15px 15px 12px;
+  border-bottom: 1px solid var(--line-bright);
+}
 .report-head h3 { font-size: 17.5px; line-height: 1.25; }
-.d-step { padding: 10px 11px; }
-.d-step, .dungeon-meta-box { overflow-wrap: anywhere; }
+.dungeon-modal-body { padding-top: 4px; gap: 18px; }
+.dungeon-info-grid, .dungeon-maps-grid, .dungeon-maps-grid.single { grid-template-columns: 1fr; gap: 12px; }
+.dungeon-info-card { padding: 13px 14px; }
+.dungeon-map-stage { padding: 8px; }
+.dungeon-map-stage img { max-height: 300px; }
+.dungeon-map-caption { padding: 10px 12px; font-size: 12.5px; }
+.dungeon-steps { gap: 11px; }
+.d-step { padding: 13px 14px; gap: 11px; }
+.d-step, .dungeon-info-card { overflow-wrap: anywhere; }
 .video-frame.short { max-width: 230px; }
 .chg-items li { flex-direction: column; align-items: flex-start; gap: 8px; }
 .binance-box { justify-content: center; text-align: center; }
@@ -207,6 +281,8 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .footer-actions { flex-direction: column; gap: 12px; align-items: flex-start; }
 
 @media (max-width: 380px) {
-  .tal-grid { --tal-sz: 40px; }
+  .tal-grid { --tal-sz: 42px; }
   .mobile-nav button { font-size: 10px; }
+  .cons-spec-grid { grid-template-columns: 1fr; }
+  .class-pick-name { font-size: 11px; }
 }

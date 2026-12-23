@@ -1,15 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223j';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223j';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223j';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223j';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223j';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223j';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223j';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223j';
-import { renderTalentCalculator } from './talent-calc.js?v=20261223j';
-import { enrichSpells } from './data/spell-icons.js?v=20261223j';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223j';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223j';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223q';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223q';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223q';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223q';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223q';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223q';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223q';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223q';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261223q';
+import { renderTalentCalculator } from './talent-calc.js?v=20261223q';
+import { enrichSpells } from './data/spell-icons.js?v=20261223q';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223q';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223q';
 import {
   CONSUMABLE_SPECS,
   CLASS_BUFF_OPTIONS,
@@ -20,9 +21,9 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261223j';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223j';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223j';
+} from './data/consumables.js?v=20261223q';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223q';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223q';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -186,7 +187,9 @@ const state = {
   dungeonFilter: 'all',
   activeTab: 'completa',
   activeGuide: null,
+  activeDungeon: null,
   calcClass: 'Mago',
+  calcPreset: null,
   calcSkyborne: null,
   archiveExpanded: false,
   videosExpanded: false,
@@ -249,12 +252,19 @@ function getActiveAhSnapshot() {
   const fullKey = `${cs.ahMarket}_${cs.ahFaction.toLowerCase()}`;
   const snap = AH_MARKETS[fullKey] || AH_MARKETS.us_pvp_h || AH_MARKETS.daft_pve_h || null;
   if (!snap) return null;
-  const names = {
-    us_pvp_h: 'US · PvP · Horda', us_pvp_a: 'US · PvP · Alianza',
-    us_norm_h: 'US · Normal · Horda', us_norm_a: 'US · Normal · Alianza',
-    eu_pvp_h: 'EU · PvP · Horda', eu_pvp_a: 'EU · PvP · Alianza',
-    eu_norm_h: 'EU · Normal · Horda', eu_norm_a: 'EU · Normal · Alianza'
-  };
+  const names = state.lang === 'en'
+    ? {
+      us_pvp_h: 'US · PvP · Horde', us_pvp_a: 'US · PvP · Alliance',
+      us_norm_h: 'US · Normal · Horde', us_norm_a: 'US · Normal · Alliance',
+      eu_pvp_h: 'EU · PvP · Horde', eu_pvp_a: 'EU · PvP · Alliance',
+      eu_norm_h: 'EU · Normal · Horde', eu_norm_a: 'EU · Normal · Alliance'
+    }
+    : {
+      us_pvp_h: 'US · PvP · Horda', us_pvp_a: 'US · PvP · Alianza',
+      us_norm_h: 'US · Normal · Horda', us_norm_a: 'US · Normal · Alianza',
+      eu_pvp_h: 'EU · PvP · Horda', eu_pvp_a: 'EU · PvP · Alianza',
+      eu_norm_h: 'EU · Normal · Horda', eu_norm_a: 'EU · Normal · Alianza'
+    };
   return {
     key: fullKey,
     label: names[fullKey] || snap.label || fullKey,
@@ -288,20 +298,30 @@ function getClassColor(cls) {
 function classCrestHtml(cls, extraClass = 'cls-crest') {
   const src = CLASS_ICONS[cls];
   if (!src) return `<span class="cls-dot" style="background:${getClassColor(cls)}"></span>`;
-  return `<img class="${extraClass}" src="${src}" alt="" loading="lazy" />`;
+  return `<img class="${extraClass}" src="${src}" alt="" />`;
 }
 
 function updateThemeToggleUi() {
   if (!el.themeToggleBtn) return;
   const isLight = state.theme === 'light';
   el.themeToggleBtn.textContent = isLight ? '🌙' : '☀';
-  el.themeToggleBtn.title = isLight ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro';
+  el.themeToggleBtn.title = tr(state.lang, isLight ? 'themeToDark' : 'themeToLight');
   el.themeToggleBtn.setAttribute('aria-label', el.themeToggleBtn.title);
+}
+
+function formatGuideDate(str, lang = 'es') {
+  if (!str || lang !== 'en') return str || '';
+  const map = {
+    ene: 'Jan', feb: 'Feb', mar: 'Mar', abr: 'Apr', may: 'May', jun: 'Jun',
+    jul: 'Jul', ago: 'Aug', sep: 'Sep', sept: 'Sep', oct: 'Oct', nov: 'Nov', dic: 'Dec'
+  };
+  return String(str).replace(/\b(ene|feb|mar|abr|may|jun|jul|ago|sept|sep|oct|nov|dic)\b/gi, m => map[m.toLowerCase()] || m);
 }
 
 function applyLangToDom() {
   const lang = state.lang;
   document.documentElement.setAttribute('lang', lang);
+  document.title = tr(lang, 'pageTitle');
   if (el.langToggleBtn) {
     el.langToggleBtn.textContent = lang === 'en' ? 'ES' : 'EN';
     el.langToggleBtn.title = lang === 'en' ? 'Cambiar a Español' : 'Switch to English';
@@ -312,7 +332,16 @@ function applyLangToDom() {
   document.querySelectorAll('[data-i18n-html]').forEach(node => {
     node.innerHTML = tr(lang, node.dataset.i18nHtml);
   });
+  document.querySelectorAll('[data-i18n-ph]').forEach(node => {
+    node.placeholder = tr(lang, node.dataset.i18nPh);
+  });
   if (el.searchInput) el.searchInput.placeholder = tr(lang, 'searchPh');
+  if (el.scrollTopBtn) {
+    const lbl = tr(lang, 'scrollTopLabel');
+    el.scrollTopBtn.title = lbl;
+    el.scrollTopBtn.setAttribute('aria-label', lbl);
+  }
+  updateThemeToggleUi();
   const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(btn => {
     const ic = btn.querySelector('.mn-ic')?.outerHTML || '';
@@ -341,7 +370,22 @@ function toggleLang() {
   renderCatalog();
   renderShortsCarousel();
   renderDungeons();
+  renderChangelog();
+  if (el.macroLangTabs) {
+    el.macroLangTabs.querySelectorAll('[data-mlang]').forEach(b => b.classList.toggle('active', b.dataset.mlang === state.macroLang));
+  }
+  if (!el.macrosModal?.classList.contains('hidden')) renderUniversalMacrosModal();
+  if (state.activeDungeon && !el.dungeonModal?.classList.contains('hidden')) openDungeonModal(state.activeDungeon);
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
+  if (!el.calcView?.classList.contains('hidden')) {
+    const curHash = location.hash || '';
+    const parsed = curHash.startsWith('#calculadora') ? parseCalcHash(curHash) : null;
+    openStandaloneCalc(state.calcClass || 'Mago', parsed?.build || null, state.calcPreset, true);
+  }
+  if (state.activeGuide && !el.detailView?.classList.contains('hidden')) {
+    const keepTab = state.activeTab || 'completa';
+    openGuide(state.activeGuide, true, keepTab);
+  }
 }
 
 function initTheme() {
@@ -479,6 +523,7 @@ const el = {
   detailHero: document.getElementById('detailHero'),
   sidebarToc: document.getElementById('sidebarToc'),
   detailVideoWrap: document.getElementById('detailVideoWrap'),
+  detailVideoFrame: document.getElementById('detailVideoFrame'),
   detailIframe: document.getElementById('detailIframe'),
   detailTabs: document.getElementById('detailTabs'),
   detailBody: document.getElementById('detailBody'),
@@ -630,6 +675,7 @@ function closeMacrosModalView() {
 }
 
 function closeDungeonModal() {
+  state.activeDungeon = null;
   el.dungeonModalCard?.querySelectorAll('iframe').forEach(f => { f.src = ''; });
   el.dungeonModal.classList.add('hidden');
 }
@@ -984,10 +1030,11 @@ function renderClassFilters() {
 }
 
 function renderChangelog() {
+  const isEn = state.lang === 'en';
   if (el.changelogTabs) {
     const tabsHtml = FOREVER_HOTFIXES.map((g, i) => `
-      <button class="chip ${state.hotfixTab === String(i) ? 'active' : ''}" data-hftab="${i}" type="button">${g.shortLabel || g.date}</button>
-    `).join('') + `<button class="chip ${state.hotfixTab === 'all' ? 'active' : ''}" data-hftab="all" type="button">Todos (${FOREVER_HOTFIXES.length})</button>`;
+      <button class="chip ${state.hotfixTab === String(i) ? 'active' : ''}" data-hftab="${i}" type="button">${isEn ? (g.shortLabelEn || g.dateEn || g.shortLabel || g.date) : (g.shortLabel || g.date)}</button>
+    `).join('') + `<button class="chip ${state.hotfixTab === 'all' ? 'active' : ''}" data-hftab="all" type="button">${isEn ? 'All' : 'Todos'} (${FOREVER_HOTFIXES.length})</button>`;
     el.changelogTabs.innerHTML = tabsHtml;
     el.changelogTabs.querySelectorAll('[data-hftab]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -1003,9 +1050,10 @@ function renderChangelog() {
 
   const renderVideoBar = (group) => {
     if (!group?.youtubeUrl && !group?.tiktokUrl) return '';
+    const gDate = isEn ? (group.dateEn || group.date) : group.date;
     const ytThumb = group.thumbYoutube
-      ? `<img class="chg-thumb-yt" src="${group.thumbYoutube}" alt="Miniatura YouTube ${group.date}" loading="lazy" />`
-      : (group.videoYoutubeId ? `<img class="chg-thumb-yt" src="https://i.ytimg.com/vi/${group.videoYoutubeId}/maxresdefault.jpg" data-yt-id="${group.videoYoutubeId}" alt="Miniatura YouTube ${group.date}" loading="lazy" />` : '');
+      ? `<img class="chg-thumb-yt" src="${group.thumbYoutube}" alt="YouTube ${gDate}" loading="lazy" />`
+      : (group.videoYoutubeId ? `<img class="chg-thumb-yt" src="https://i.ytimg.com/vi/${group.videoYoutubeId}/maxresdefault.jpg" data-yt-id="${group.videoYoutubeId}" alt="YouTube ${gDate}" loading="lazy" />` : '');
     return `
       <div class="chg-media-strip">
         ${group.youtubeUrl ? `
@@ -1013,16 +1061,16 @@ function renderChangelog() {
             ${ytThumb}
             <div class="chg-media-info">
               <span class="chg-media-kicker">YouTube · 16:9</span>
-              <span class="chg-media-cta">▶ Ver video en YouTube</span>
+              <span class="chg-media-cta">▶ ${isEn ? 'Watch on YouTube' : 'Ver video en YouTube'}</span>
             </div>
           </a>
         ` : ''}
         ${group.tiktokUrl ? `
           <a class="chg-media-card chg-media-tt" href="${group.tiktokUrl}" target="_blank" rel="noopener">
-            ${group.thumbTiktok ? `<img class="chg-thumb-tt" src="${group.thumbTiktok}" alt="Miniatura TikTok ${group.date}" loading="lazy" />` : ''}
+            ${group.thumbTiktok ? `<img class="chg-thumb-tt" src="${group.thumbTiktok}" alt="TikTok ${gDate}" loading="lazy" />` : ''}
             <div class="chg-media-info">
               <span class="chg-media-kicker">TikTok · 9:16</span>
-              <span class="chg-media-cta">♪ Ver video en TikTok</span>
+              <span class="chg-media-cta">♪ ${isEn ? 'Watch on TikTok' : 'Ver video en TikTok'}</span>
             </div>
           </a>
         ` : ''}
@@ -1037,10 +1085,10 @@ function renderChangelog() {
   el.changelogBody.innerHTML = groupsToShow.map(group => `
     <div class="chg-group">
       <div class="chg-head">
-        <span class="chg-date">${group.date}</span>
-        <span class="chg-tag">${group.tag}</span>
+        <span class="chg-date">${isEn ? (group.dateEn || group.date) : group.date}</span>
+        <span class="chg-tag">${isEn ? (group.tagEn || group.tag) : group.tag}</span>
       </div>
-      <h4>${group.title}</h4>
+      <h4>${isEn ? (group.titleEn || group.title) : group.title}</h4>
       ${renderVideoBar(group)}
       <ul class="chg-items">
         ${group.items.map(it => `
@@ -1048,11 +1096,11 @@ function renderChangelog() {
             <div class="chg-item-main">
               ${it.icon ? `<img class="chg-icon" src="${it.icon}" alt="" loading="lazy" />` : ''}
               <div>
-                ${it.badge ? `<span class="chg-badge ${it.tone || 'gold'}">${it.badge}</span>` : ''}
-                <span class="chg-item-text">${it.text}</span>
+                ${it.badge ? `<span class="chg-badge ${it.tone || 'gold'}">${isEn ? (it.badgeEn || it.badge) : it.badge}</span>` : ''}
+                <span class="chg-item-text">${isEn ? (it.textEn || it.text) : it.text}</span>
               </div>
             </div>
-            ${it.guideId ? `<button class="btn-glass chg-jump" data-jump-guide="${it.guideId}" type="button">${it.guideLabel} →</button>` : ''}
+            ${it.guideId ? `<button class="btn-glass chg-jump" data-jump-guide="${it.guideId}" type="button">${isEn ? (it.guideLabelEn || it.guideLabel) : it.guideLabel} →</button>` : ''}
           </li>
         `).join('')}
       </ul>
@@ -1276,8 +1324,8 @@ function bindEvents() {
   });
   el.copyBinanceBtn.addEventListener('click', () => {
     navigator.clipboard.writeText('25299180');
-    el.copyBinanceBtn.textContent = '¡ID copiado!';
-    setTimeout(() => (el.copyBinanceBtn.textContent = 'Copiar ID'), 1600);
+    el.copyBinanceBtn.textContent = tr(state.lang, 'copyIdDone');
+    setTimeout(() => (el.copyBinanceBtn.textContent = tr(state.lang, 'copyId')), 1600);
   });
 
   document.querySelectorAll('.mini-map').forEach(btn => {
@@ -1305,8 +1353,9 @@ function bindEvents() {
 
   el.reportForm.addEventListener('submit', async e => {
     e.preventDefault();
+    const isEn = state.lang === 'en';
     el.reportSubmitBtn.disabled = true;
-    el.reportStatus.textContent = 'Enviando...';
+    el.reportStatus.textContent = isEn ? 'Sending...' : 'Enviando...';
     const data = Object.fromEntries(new FormData(el.reportForm));
     try {
       const res = await fetch('https://formsubmit.co/ajax/fabianenriqueflores20@gmail.com', {
@@ -1321,10 +1370,10 @@ function bindEvents() {
         })
       });
       if (!res.ok) throw new Error('Error');
-      el.reportStatus.textContent = '¡Enviado! Gracias por ayudar a mejorar las guías.';
+      el.reportStatus.textContent = isEn ? 'Sent! Thanks for helping improve the guides.' : '¡Enviado! Gracias por ayudar a mejorar las guías.';
       el.reportForm.reset();
     } catch {
-      el.reportStatus.textContent = 'No se pudo enviar directo. Escríbeme a fabianenriqueflores20@gmail.com';
+      el.reportStatus.textContent = isEn ? 'Could not send directly. Email me at fabianenriqueflores20@gmail.com' : 'No se pudo enviar directo. Escríbeme a fabianenriqueflores20@gmail.com';
     } finally {
       el.reportSubmitBtn.disabled = false;
     }
@@ -1364,10 +1413,17 @@ function resolveTooltipData(target) {
   const rawName = chip.textContent.trim().toLowerCase();
   if (!rawName) return null;
   const activeCls = state.activeGuide?.clase;
-  if (activeCls && TALENT_TOOLTIPS_BY_CLASS.has(`${activeCls}::${rawName}`)) {
-    return TALENT_TOOLTIPS_BY_CLASS.get(`${activeCls}::${rawName}`);
-  }
-  return TALENT_TOOLTIPS_ANY.get(rawName) || null;
+  const hit = (activeCls && TALENT_TOOLTIPS_BY_CLASS.has(`${activeCls}::${rawName}`))
+    ? TALENT_TOOLTIPS_BY_CLASS.get(`${activeCls}::${rawName}`)
+    : (TALENT_TOOLTIPS_ANY.get(rawName) || null);
+  if (!hit || state.lang !== 'en') return hit;
+  const talHit = (activeCls && TALENT_EN[`${activeCls}::${hit.name}`]) || TALENT_EN[hit.name];
+  if (!talHit) return hit;
+  const parts = String(hit.meta || '').split(' · ');
+  const enMeta = parts.length >= 2
+    ? `${trClass('en', parts[0])} · ${TREE_NAME_EN[parts[1].split(' (')[0]] || parts[1].split(' (')[0]}${parts[1].includes('(') ? ' (' + parts[1].split('(')[1].replace('máx.', 'max.') : ''}`
+    : hit.meta;
+  return { ...hit, name: talHit.name, meta: enMeta, desc: talHit.desc };
 }
 
 function bindGlobalTooltips() {
@@ -1386,7 +1442,10 @@ function bindGlobalTooltips() {
     positionWowTooltip(clientX, clientY);
   };
 
+  const isCoarsePointer = () => window.matchMedia?.('(pointer: coarse)').matches;
+
   document.addEventListener('mouseover', e => {
+    if (isCoarsePointer() && e.target.closest('.tal-node')) return;
     const info = resolveTooltipData(e.target);
     if (info) showTip(info, e.clientX, e.clientY);
   });
@@ -1427,7 +1486,7 @@ function openDungeonsView(fromPop = false) {
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
   syncNavActive('dungeons');
-  el.detailIframe.src = '';
+  stopDetailVideo();
   if (!fromPop && location.hash !== '#mazmorras') {
     history.pushState(null, '', '#mazmorras');
   }
@@ -1451,32 +1510,50 @@ function renderDungeons() {
   });
 
   const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
-  el.dungeonsGrid.innerHTML = list.map(d => `
-    <button class="lib-card ${d.isRecommended ? 'best-pick' : ''}" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
-      <div>
-        <div class="lib-top">
-          <span class="lib-cls-row">
-            <span class="fac-pill ${d.faction}">#${d.num} · ${trFaction(state.lang, d.faction)}</span>
-            ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick' : 'Mejor opción'}</span>` : ''}
-          </span>
-          <div class="lib-badges">
-            <span>${isEn ? 'Lvl' : 'Nv.'} ${d.level}</span>
-            ${d.isNew ? `<span class="badge-new">${isEn ? 'New Forever' : 'Nueva Forever'}</span>` : ''}
-            ${d.maps?.length ? `<span>${isEn ? 'Maps' : 'Mapas'} (${d.maps.length})</span>` : ''}
-            ${d.youtubeId ? `<span>▶ ${d.isShort ? 'Short' : 'Video'}</span>` : ''}
+  el.dungeonsGrid.innerHTML = list.map(d => {
+    const refImg = (d.maps || []).find(m => m.src.includes('ref_'));
+    const leadMap = refImg || (d.maps && d.maps[0]) || null;
+    const isPhoto = Boolean(refImg);
+    const mapCnt = d.maps?.length || 0;
+    const mainTitle = isEn ? (d.english || d.title) : d.title;
+    const subTitle = isEn ? d.title : d.english;
+    const dZone = isEn ? (d.zoneEn || d.zone) : d.zone;
+    const dSummary = isEn ? (d.summaryEn || d.summary) : d.summary;
+    const leadAlt = leadMap ? (isEn ? (leadMap.titleEn || leadMap.title || mainTitle) : (leadMap.title || mainTitle)) : mainTitle;
+    return `
+    <button class="dungeon-card ${d.isRecommended ? 'best-pick' : ''}" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
+      ${leadMap ? `
+        <div class="dungeon-card-media ${isPhoto ? 'is-photo' : 'is-map'}">
+          <div class="dungeon-card-stage">
+            <img src="${leadMap.src}" alt="${leadAlt}" loading="lazy" />
+            <div class="dungeon-hero-plate">
+              <div class="dungeon-plate-kicker">
+                <span class="dungeon-plate-fac ${d.faction}">#${d.num} · ${trFaction(state.lang, d.faction)}</span>
+                <span class="dungeon-plate-lvl">${isEn ? 'LVL' : 'NV.'} ${d.level}</span>
+              </div>
+              <h3 class="dungeon-hero-title"><span class="dungeon-gem" aria-hidden="true">❖</span>${mainTitle}</h3>
+              <div class="dungeon-hero-en">${subTitle}</div>
+            </div>
           </div>
         </div>
-        ${d.prequestLabel ? `<div class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</div>` : ''}
-        <h3 class="lib-title">${d.title}</h3>
-        <p class="lib-sub">${d.summary}</p>
+      ` : ''}
+      <div class="dungeon-card-body">
+        <div class="dungeon-card-pills">
+          ${d.prequestLabel ? `<span class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</span>` : ''}
+          ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick' : 'Mejor opción'}</span>` : ''}
+          ${d.isNew ? `<span class="badge-new">✦ ${isEn ? 'New Forever' : 'Nueva Forever'}</span>` : ''}
+        </div>
+        <div class="dungeon-card-zone">📍 ${dZone}</div>
+        <p class="dungeon-card-sub">${dSummary}</p>
         ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
-      </div>
-      <div class="lib-foot">
-        <span style="color:var(--muted)">${d.steps.length} ${isEn ? 'steps' : 'pasos'} · ${d.english}</span>
-        <span>${isEn ? 'View prequests →' : 'Ver prequests →'}</span>
+        <div class="dungeon-card-foot">
+          <span class="dungeon-card-meta">🗺 ${mapCnt} ${isEn ? (mapCnt === 1 ? 'map' : 'maps') : (mapCnt === 1 ? 'mapa' : 'mapas')} · ${d.steps.length} ${isEn ? 'steps' : 'pasos'}${d.youtubeId ? ` · ▶ ${d.isShort ? 'Short' : 'Video'}` : ''}</span>
+          <span class="dungeon-card-cta">${isEn ? 'Open route & maps →' : 'Ver ruta y mapas →'}</span>
+        </div>
       </div>
     </button>
-  `).join('');
+  `;
+  }).join('');
 
   el.dungeonsGrid.querySelectorAll('[data-dungeon]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -1493,10 +1570,10 @@ function renderDungeons() {
       <tbody>
         ${DUNGEON_KEYS.map(u => `
           <tr>
-            <td><strong>${u.dungeon}</strong></td>
-            <td>${u.key}</td>
-            <td>${u.how}</td>
-            <td>${u.min}</td>
+            <td><strong>${isEn ? (u.dungeonEn || u.dungeon) : u.dungeon}</strong></td>
+            <td>${isEn ? (u.keyEn || u.key) : u.key}</td>
+            <td>${isEn ? (u.howEn || u.how) : u.how}</td>
+            <td>${isEn ? (u.minEn || u.min) : u.min}</td>
           </tr>
         `).join('')}
       </tbody>
@@ -1505,64 +1582,120 @@ function renderDungeons() {
 }
 
 function openDungeonModal(d) {
+  state.activeDungeon = d;
   const isEn = state.lang === 'en';
+  const mainTitle = isEn ? (d.english || d.title) : d.title;
+  const subTitle = isEn ? d.title : d.english;
+  const dZone = isEn ? (d.zoneEn || d.zone) : d.zone;
+  const dPrereq = isEn ? (d.prereqEn || d.prereq) : d.prereq;
+  const dSummary = isEn ? (d.summaryEn || d.summary) : d.summary;
+  const dRewards = isEn ? (d.rewardsEn || d.rewards) : d.rewards;
+  const dTip = isEn ? (d.tipEn || d.tip) : d.tip;
   const ytHref = d.youtubeId
     ? (d.isShort ? `https://www.youtube.com/shorts/${d.youtubeId}` : `https://www.youtube.com/watch?v=${d.youtubeId}`)
     : null;
   const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
   el.dungeonModalCard.innerHTML = `
-    <div class="report-head">
-      <div>
-        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px">
+    <div class="report-head dungeon-modal-head">
+      <div class="dungeon-modal-title-wrap">
+        <div class="dungeon-modal-pills">
           <span class="fac-pill ${d.faction}">${isEn ? 'Guide' : 'Guía'} ${d.num} · ${trFaction(state.lang, d.faction)}</span>
-          <span class="pill-subtle">${isEn ? 'Level' : 'Nivel'} ${d.level}${d.minLevel ? ` (${isEn ? 'min.' : 'mín.'} ${d.minLevel})` : ''}</span>
+          <span class="dungeon-lvl-pill">${isEn ? 'Level' : 'Nivel'} ${d.level}${d.minLevel ? ` (${isEn ? 'min.' : 'mín.'} ${d.minLevel})` : ''}</span>
           ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick · Few prequests' : 'Mejor opción · Pocas prequests'}</span>` : ''}
-          ${d.isNew ? `<span class="badge-new">${isEn ? 'WoW Forever Exclusive' : 'Exclusiva de WoW Forever'}</span>` : ''}
+          ${d.isNew ? `<span class="badge-new">✦ ${isEn ? 'WoW Forever Exclusive' : 'Exclusiva de WoW Forever'}</span>` : ''}
         </div>
-        <h3>${d.title} <span style="font-weight:500;color:var(--muted);font-size:15px">(${d.english})</span></h3>
-        ${d.prequestLabel ? `<div class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</div>` : ''}
+        <h3 class="dungeon-modal-title"><span class="dungeon-gem" aria-hidden="true">❖</span>${mainTitle} <span class="dungeon-modal-en">(${subTitle})</span></h3>
+        ${d.prequestLabel ? `<div><span class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</span></div>` : ''}
       </div>
-      <button id="closeDungeonModalBtn" class="link-btn" type="button">${isEn ? 'Close ✕' : 'Cerrar ✕'}</button>
+      <button id="closeDungeonModalBtn" class="btn-glass modal-close-pill" type="button">${isEn ? 'Close ✕' : 'Cerrar ✕'}</button>
     </div>
-    ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason" style="margin:10px 0 6px">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
-    <p class="report-sub">${d.summary}</p>
-    ${d.youtubeId ? `
-      <div class="dungeon-video-wrap">
-        <div class="video-frame ${d.isShort ? 'short' : ''}">
-          <iframe src="https://www.youtube.com/embed/${d.youtubeId}" title="${d.title}" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+    <div class="dungeon-modal-body">
+      ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason dungeon-modal-reason">★ ${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
+      <p class="dungeon-modal-lead">${dSummary}</p>
+
+      <div class="dungeon-info-grid">
+        <div class="dungeon-info-card">
+          <span class="dungeon-info-kicker">📍 ${isEn ? 'Zone & Entrance' : 'Zona y entrada'}</span>
+          <p>${dZone}</p>
         </div>
-        <a class="link-btn" href="${ytHref}" target="_blank" rel="noopener">Abrir ${d.isShort ? 'YouTube Short' : 'video'} en YouTube ↗</a>
+        <div class="dungeon-info-card">
+          <span class="dungeon-info-kicker">🔑 ${isEn ? 'Key / Prerequisite' : 'Llave / Prerrequisito'}</span>
+          <p>${dPrereq}</p>
+        </div>
       </div>
-    ` : ''}
-    <div class="dungeon-meta-box">
-      <div><strong>Zona y entrada:</strong> ${d.zone}</div>
-      <div><strong>Llave / Prerrequisito:</strong> ${d.prereq}</div>
-    </div>
-    ${d.maps?.length ? `
-      <div class="dungeon-maps-head">Mapas y ubicaciones de referencia (toca para ampliar)</div>
-      <div class="dungeon-maps-grid">
-        ${d.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}
-      </div>
-    ` : ''}
-    <div class="dungeon-steps">
-      ${d.steps.map((s, idx) => `
-        <div class="d-step">
-          <span class="d-step-num">${idx + 1}</span>
-          <div class="d-step-body">
-            <strong>${s.where} · ${s.npc}</strong>
-            <p>${s.text}</p>
+
+      ${d.maps?.length ? `
+        <section class="dungeon-sec-block">
+          <div class="dungeon-sec-head">
+            <h4>🗺 ${isEn ? 'Marked Maps & Visual References' : 'Mapas marcados y referencias visuales'}</h4>
+            <span>${isEn ? 'Tap any image to zoom full-screen' : 'Toca cualquier imagen para ampliar'}</span>
           </div>
+          <div class="dungeon-maps-grid ${d.maps.length === 1 ? 'single' : ''}">
+            ${d.maps.map(m => {
+              const mTitle = isEn ? (m.titleEn || m.title) : m.title;
+              return `
+              <button class="dungeon-map-card" data-src="${m.src}" type="button">
+                <div class="dungeon-map-stage">
+                  <img src="${m.src}" alt="${mTitle}" />
+                </div>
+                <div class="dungeon-map-caption">
+                  <span>${mTitle}</span>
+                  <em>🔍 ${isEn ? 'Zoom' : 'Ampliar'}</em>
+                </div>
+              </button>
+            `;
+            }).join('')}
+          </div>
+        </section>
+      ` : ''}
+
+      <section class="dungeon-sec-block">
+        <div class="dungeon-sec-head">
+          <h4>🧭 ${isEn ? `Step-by-Step Prequest Route (${d.steps.length} steps)` : `Ruta paso a paso (${d.steps.length} pasos)`}</h4>
         </div>
-      `).join('')}
-    </div>
-    <div class="dungeon-meta-box">
-      <div><strong>Premios destacados:</strong> ${d.rewards}</div>
-      <div><strong>Consejo rápido:</strong> ${d.tip}</div>
+        <div class="dungeon-steps">
+          ${d.steps.map((s, idx) => `
+            <div class="d-step">
+              <span class="d-step-num">${idx + 1}</span>
+              <div class="d-step-body">
+                <strong>${isEn ? (s.whereEn || s.where) : s.where} · <em>${isEn ? (s.npcEn || s.npc) : s.npc}</em></strong>
+                <p>${isEn ? (s.textEn || s.text) : s.text}</p>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+      </section>
+
+      ${d.youtubeId ? `
+        <section class="dungeon-sec-block">
+          <div class="dungeon-sec-head">
+            <h4>▶ ${isEn ? 'Quick Video Guide' : 'Video guía rápida'}</h4>
+            <a class="link-btn" href="${ytHref}" target="_blank" rel="noopener">${isEn ? 'Open on YouTube ↗' : `Abrir ${d.isShort ? 'YouTube Short' : 'video'} en YouTube ↗`}</a>
+          </div>
+          <div class="dungeon-video-wrap">
+            <div class="video-frame ${d.isShort ? 'short' : ''}">
+              <iframe src="https://www.youtube.com/embed/${d.youtubeId}" title="${mainTitle}" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+        </section>
+      ` : ''}
+
+      <div class="dungeon-info-grid">
+        <div class="dungeon-info-card">
+          <span class="dungeon-info-kicker">🏆 ${isEn ? 'Notable Rewards' : 'Premios destacados'}</span>
+          <p>${dRewards}</p>
+        </div>
+        <div class="dungeon-info-card tip">
+          <span class="dungeon-info-kicker">💡 ${isEn ? 'Quick Party Tip' : 'Consejo rápido'}</span>
+          <p>${dTip}</p>
+        </div>
+      </div>
     </div>
   `;
   el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', closeDungeonModal);
-  el.dungeonModalCard.querySelectorAll('.map-card').forEach(c => {
+  el.dungeonModalCard.querySelectorAll('.dungeon-map-card').forEach(c => {
     c.addEventListener('click', () => openLightbox(c.dataset.src));
   });
   el.dungeonModal.classList.remove('hidden');
@@ -1596,7 +1729,10 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.calcClassSwitch.innerHTML = classes.map(c => {
     const allowed = !skyAllowed || skyAllowed.includes(c);
     const star = skyAllowed && allowed ? '✦ ' : '';
-    return `<button class="chip ${c === selectedClass ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-calc-cls="${c}" type="button" ${!allowed ? `disabled title="Cielonato ${skyActive} no puede jugar ${c}"` : ''}>${classCrestHtml(c)}${star}${trClass(state.lang, c)}</button>`;
+    const disTitle = state.lang === 'en'
+      ? `Skyborne ${trFaction('en', skyActive)} cannot play ${trClass('en', c)}`
+      : `Cielonato ${skyActive} no puede jugar ${c}`;
+    return `<button class="chip ${c === selectedClass ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-calc-cls="${c}" type="button" ${!allowed ? `disabled title="${disTitle}"` : ''}>${classCrestHtml(c)}${star}${trClass(state.lang, c)}</button>`;
   }).join('');
   el.calcClassSwitch.querySelectorAll('[data-calc-cls]').forEach(btn => {
     btn.addEventListener('click', () => openStandaloneCalc(btn.dataset.calcCls, null, null));
@@ -1625,11 +1761,15 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   const entry = TREE_REGISTRY[selectedClass] || TREE_REGISTRY.Mago;
   const presetKeys = Object.keys(entry.presets || {});
   const activePresetKey = (selectedPreset && entry.presets[selectedPreset]) ? selectedPreset : entry.defaultPreset;
+  state.calcPreset = activePresetKey;
 
   if (presetKeys.length > 1) {
+    const isEn = state.lang === 'en';
     el.calcPresetSwitch.classList.remove('hidden');
     el.calcPresetSwitch.innerHTML = presetKeys.map(pk => {
-      const lbl = (entry.labels && entry.labels[pk]) || pk;
+      const lbl = isEn
+        ? (PRESET_LABEL_EN[pk] || (entry.labels && entry.labels[pk]) || pk)
+        : ((entry.labels && entry.labels[pk]) || pk);
       return `<button class="chip ${pk === activePresetKey ? 'active' : ''}" data-calc-preset="${pk}" type="button">Build: ${lbl}</button>`;
     }).join('');
     el.calcPresetSwitch.querySelectorAll('[data-calc-preset]').forEach(btn => {
@@ -1643,6 +1783,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   const preset = activePresetKey ? entry.presets[activePresetKey] : null;
   renderTalentCalculator(el.standaloneCalcBody, entry.tree, preset, {
     className: selectedClass,
+    lang: state.lang,
     skyborneFaction: skyActive,
     initialCode,
     onChange: code => {
@@ -1656,12 +1797,21 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function stopDetailVideo() {
+  if (el.detailIframe) el.detailIframe.src = '';
+  if (el.detailVideoFrame) {
+    el.detailVideoFrame.querySelectorAll('iframe').forEach(f => {
+      if (f.id !== 'detailIframe') f.remove();
+    });
+  }
+}
+
 function closeToCatalogKeepFilters(fromPop = false) {
   state.activeGuide = null;
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
   hideWowTooltip();
-  el.detailIframe.src = '';
+  stopDetailVideo();
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -1694,7 +1844,7 @@ function resetToCleanHome(fromPop = false) {
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   delete document.body.dataset.themeClass;
   hideWowTooltip();
-  el.detailIframe.src = '';
+  stopDetailVideo();
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -1746,26 +1896,31 @@ function bindMediaActions(root) {
 }
 
 function renderTopAndRecentVideos() {
+  const isEn = state.lang === 'en';
   if (el.newVideoPromo) {
     const showTop = !hasActiveCatalogFilters() && Boolean(TOP_VIDEO);
     el.newVideoPromo.classList.toggle('hidden', !showTop);
     if (showTop) {
+      const tTitle = isEn ? (TOP_VIDEO.titleEn || TOP_VIDEO.title) : TOP_VIDEO.title;
+      const tPub = isEn ? (TOP_VIDEO.publishedLabelEn || TOP_VIDEO.publishedLabel) : TOP_VIDEO.publishedLabel;
+      const tCat = isEn ? (TOP_VIDEO.categoryEn || TOP_VIDEO.category) : TOP_VIDEO.category;
+      const tSum = isEn ? (TOP_VIDEO.summaryEn || TOP_VIDEO.summary) : TOP_VIDEO.summary;
       el.newVideoPromo.innerHTML = `
         <article class="new-video-promo">
           <div class="frame" data-yt="${TOP_VIDEO.youtubeId}">
-            <span class="video-new-pill">🔥 Video Top · ${TOP_VIDEO.publishedLabel}</span>
-            <img src="https://i.ytimg.com/vi/${TOP_VIDEO.youtubeId}/maxresdefault.jpg" data-yt-id="${TOP_VIDEO.youtubeId}" alt="${TOP_VIDEO.title}" />
-            <button class="play" type="button" aria-label="Reproducir ${TOP_VIDEO.title}"><span>▶</span></button>
+            <span class="video-new-pill">🔥 ${isEn ? 'Top Video' : 'Video Top'} · ${tPub}</span>
+            <img src="https://i.ytimg.com/vi/${TOP_VIDEO.youtubeId}/maxresdefault.jpg" data-yt-id="${TOP_VIDEO.youtubeId}" alt="${tTitle}" />
+            <button class="play" type="button" aria-label="${isEn ? 'Play' : 'Reproducir'} ${tTitle}"><span>▶</span></button>
           </div>
           <div class="new-video-copy">
             <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
-              <span class="eyebrow" style="color:var(--gold-bright)">★ #1 Recién subido · ${TOP_VIDEO.category}</span>
+              <span class="eyebrow" style="color:var(--gold-bright)">★ #1 ${isEn ? 'Latest upload' : 'Recién subido'} · ${tCat}</span>
             </div>
-            <h3>${TOP_VIDEO.title}</h3>
-            <p>${TOP_VIDEO.summary}</p>
+            <h3>${tTitle}</h3>
+            <p>${tSum}</p>
             <div class="new-video-actions">
-              ${(TOP_VIDEO.actions || []).map((a, idx) => `<button class="cta ${idx > 0 ? 'ghost' : ''}" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${a.label}</button>`).join('')}
-              <a class="link-btn" href="https://www.youtube.com/watch?v=${TOP_VIDEO.youtubeId}" target="_blank" rel="noopener">▶ Ver en YouTube</a>
+              ${(TOP_VIDEO.actions || []).map((a, idx) => `<button class="cta ${idx > 0 ? 'ghost' : ''}" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${isEn ? (a.labelEn || a.label) : a.label}</button>`).join('')}
+              <a class="link-btn" href="https://www.youtube.com/watch?v=${TOP_VIDEO.youtubeId}" target="_blank" rel="noopener">▶ ${isEn ? 'Watch on YouTube' : 'Ver en YouTube'}</a>
             </div>
           </div>
         </article>
@@ -1781,7 +1936,7 @@ function renderTopAndRecentVideos() {
   const list = RECENT_VIDEOS.filter(v => {
     if (state.clase !== 'all' && v.clase !== state.clase) return false;
     if (state.search) {
-      const hay = `${v.title} ${v.summary} ${v.category} ${v.clase || ''}`.toLowerCase();
+      const hay = `${v.title} ${v.titleEn || ''} ${v.summary} ${v.summaryEn || ''} ${v.category} ${v.clase || ''}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;
@@ -1801,33 +1956,37 @@ function renderTopAndRecentVideos() {
     el.videoMoreWrap.classList.toggle('hidden', !canExpand);
     if (canExpand) {
       el.videoMoreBtn.textContent = state.videosExpanded
-        ? 'Mostrar solo los 6 más recientes ↑'
-        : `Ver los ${nonTopList.length} videos recientes ↓`;
+        ? (isEn ? 'Show only the 6 latest ↑' : 'Mostrar solo los 6 más recientes ↑')
+        : (isEn ? `Show all ${nonTopList.length} recent videos ↓` : `Ver los ${nonTopList.length} videos recientes ↓`);
     }
   }
 
   el.videoGrid.innerHTML = shown.map(v => {
     const color = v.clase ? getClassColor(v.clase) : 'var(--gold-bright)';
+    const vTitle = isEn ? (v.titleEn || v.title) : v.title;
+    const vPub = isEn ? (v.publishedLabelEn || v.publishedLabel) : v.publishedLabel;
+    const vCat = isEn ? (v.categoryEn || v.category) : v.category;
+    const vSum = isEn ? (v.summaryEn || v.summary) : v.summary;
     const badgeHtml = v.clase
-      ? `<span class="lib-cls-row">${classCrestHtml(v.clase)}<span class="eyebrow" style="color:${color}">${v.clase}</span></span>`
-      : `<span class="eyebrow" style="color:${color}">${v.category}</span>`;
+      ? `<span class="lib-cls-row">${classCrestHtml(v.clase)}<span class="eyebrow" style="color:${color}">${trClass(state.lang, v.clase)}</span></span>`
+      : `<span class="eyebrow" style="color:${color}">${vCat}</span>`;
     const actionsHtml = (v.actions || []).slice(0, 2).map(a =>
-      `<button class="btn-glass" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${a.label}</button>`
+      `<button class="btn-glass" data-mact-type="${a.type}" data-mact-target="${a.target || ''}" type="button">${isEn ? (a.labelEn || a.label) : a.label}</button>`
     ).join('');
     return `
       <article class="work-card">
         <div class="frame" data-yt="${v.youtubeId}">
-          <img src="https://i.ytimg.com/vi/${v.youtubeId}/maxresdefault.jpg" data-yt-id="${v.youtubeId}" alt="${v.title}" loading="lazy" />
-          <button class="play" type="button" aria-label="Reproducir ${v.title}"><span>▶</span></button>
+          <img src="https://i.ytimg.com/vi/${v.youtubeId}/maxresdefault.jpg" data-yt-id="${v.youtubeId}" alt="${vTitle}" loading="lazy" />
+          <button class="play" type="button" aria-label="${isEn ? 'Play' : 'Reproducir'} ${vTitle}"><span>▶</span></button>
         </div>
         <div class="work-body">
           <div>
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;flex-wrap:wrap">
               ${badgeHtml}
-              <span style="font-size:11.5px;color:var(--muted)">${v.publishedLabel}</span>
+              <span style="font-size:11.5px;color:var(--muted)">${vPub}</span>
             </div>
-            <h3>${v.title}</h3>
-            <p>${v.summary}</p>
+            <h3>${vTitle}</h3>
+            <p>${vSum}</p>
           </div>
           <div class="work-foot">
             <a class="link-btn" href="https://www.youtube.com/watch?v=${v.youtubeId}" target="_blank" rel="noopener">YouTube ↗</a>
@@ -1845,10 +2004,11 @@ function renderTopAndRecentVideos() {
 
 function renderShortsCarousel() {
   if (!el.shortsTrack) return;
+  const isEn = state.lang === 'en';
   const filtered = WOW_SHORTS.filter(s => {
     if (state.clase !== 'all' && s.clase !== state.clase) return false;
     if (state.search) {
-      const hay = `${s.title} ${s.tag || ''} ${s.clase || ''}`.toLowerCase();
+      const hay = `${s.title} ${s.titleEn || ''} ${s.tag || ''} ${s.tagEn || ''} ${s.clase || ''}`.toLowerCase();
       if (!hay.includes(state.search)) return false;
     }
     return true;
@@ -1858,23 +2018,28 @@ function renderShortsCarousel() {
     el.shortsTrack.innerHTML = '';
     return;
   }
-  el.shortsTrack.innerHTML = filtered.map(s => `
+  el.shortsTrack.innerHTML = filtered.map(s => {
+    const sTitle = isEn ? (s.titleEn || s.title) : s.title;
+    const sTag = isEn ? (s.tagEn || s.tag) : s.tag;
+    const sActLbl = s.action ? (isEn ? (s.action.labelEn || s.action.label) : s.action.label) : '';
+    return `
     <article class="short-card">
       <div class="short-frame frame" data-yt="${s.youtubeId}">
-        <span class="short-tag-pill">${s.tag}</span>
-        <img src="https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg" data-yt-id="${s.youtubeId}" alt="${s.title}" loading="lazy" />
-        <button class="play" type="button" aria-label="Reproducir Short: ${s.title}"><span>▶</span></button>
+        <span class="short-tag-pill">${sTag}</span>
+        <img src="https://i.ytimg.com/vi/${s.youtubeId}/hqdefault.jpg" data-yt-id="${s.youtubeId}" alt="${sTitle}" loading="lazy" />
+        <button class="play" type="button" aria-label="${isEn ? 'Play Short:' : 'Reproducir Short:'} ${sTitle}"><span>▶</span></button>
       </div>
       <div class="short-body">
-        <h3>${s.title}</h3>
+        <h3>${sTitle}</h3>
         <div class="short-foot">
           ${s.action
-            ? `<button class="btn-glass" data-mact-type="${s.action.type}" data-mact-target="${s.action.target || ''}" type="button">${s.action.label}</button>`
-            : `<a class="link-btn" href="https://www.youtube.com/shorts/${s.youtubeId}" target="_blank" rel="noopener">Abrir Short ↗</a>`}
+            ? `<button class="btn-glass" data-mact-type="${s.action.type}" data-mact-target="${s.action.target || ''}" type="button">${sActLbl}</button>`
+            : `<a class="link-btn" href="https://www.youtube.com/shorts/${s.youtubeId}" target="_blank" rel="noopener">${isEn ? 'Open Short ↗' : 'Abrir Short ↗'}</a>`}
         </div>
       </div>
     </article>
-  `).join('');
+  `;
+  }).join('');
   bindYtThumbFallbacks(el.shortsTrack);
   bindVideoPlayButtons(el.shortsTrack);
   bindMediaActions(el.shortsTrack);
@@ -1909,7 +2074,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   }
   document.body.dataset.themeClass = state.consumes.clase;
   syncNavActive('consumes');
-  el.detailIframe.src = '';
+  stopDetailVideo();
   const hash = `#consumibles?c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}`;
   if (!fromPop && location.hash !== hash) {
     history.pushState(null, '', hash);
@@ -2457,7 +2622,7 @@ function matches(g) {
     if (state.playMode === 'pvp' && !g.isBestPvp) return false;
   }
   if (state.search) {
-    const hay = `${g.title} ${g.clase} ${g.raza} ${g.spec || ''} ${g.faction} ${g.summary}`.toLowerCase();
+    const hay = `${g.title} ${g.titleEn || ''} ${g.clase} ${trClass('en', g.clase)} ${g.raza} ${trRace('en', g.raza)} ${g.spec || ''} ${trSpec('en', g.spec || '')} ${g.faction} ${trFaction('en', g.faction)} ${g.summary} ${g.summaryEn || ''}`.toLowerCase();
     if (!hay.includes(state.search)) return false;
   }
   return true;
@@ -2574,12 +2739,12 @@ function renderCatalog() {
             <span class="spec-pill" style="--cls-color:${color}">${trRace(state.lang, g.raza)}</span>
             ${g.spec ? `<span class="spec-pill" style="--cls-color:${color}">${trSpec(state.lang, g.spec)}</span>` : ''}
           </div>
-          <h3 class="lib-title">${g.title}</h3>
-          <p class="lib-sub">${g.summary}</p>
+          <h3 class="lib-title">${isEn ? (g.titleEn || g.title) : g.title}</h3>
+          <p class="lib-sub">${isEn ? (g.summaryEn || g.summary) : g.summary}</p>
           ${reasonLines.join('')}
         </div>
         <div class="lib-foot">
-          <span style="color:var(--muted)">Rev. ${g.updated}</span>
+          <span style="color:var(--muted)">${isEn ? 'Upd.' : 'Rev.'} ${formatGuideDate(g.updated, state.lang)}</span>
           <span>${tr(state.lang, 'readGuide')}</span>
         </div>
       </button>
@@ -2672,9 +2837,10 @@ function renderCatalog() {
   });
 }
 
-function openGuide(guide, fromPop = false) {
+function openGuide(guide, fromPop = false, initialTab = 'completa') {
   state.activeGuide = guide;
-  state.activeTab = 'completa';
+  state.activeTab = initialTab;
+  const isEn = state.lang === 'en';
   document.body.dataset.themeClass = guide.clase;
   syncNavActive('guide');
   const nextHash = `#guia=${guide.id}`;
@@ -2688,19 +2854,21 @@ function openGuide(guide, fromPop = false) {
   el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
 
+  const gTitle = isEn ? (guide.titleEn || guide.title) : guide.title;
+  const gSummary = isEn ? (guide.summaryEn || guide.summary) : guide.summary;
   const bg = getGuideHeroBg(guide);
   const sameRaceBranches = GUIDES.filter(x => x.clase === guide.clase && x.raza === guide.raza);
   const sameSpecRaces = GUIDES.filter(x => x.clase === guide.clase && x.spec === guide.spec);
   const branchBar = sameRaceBranches.length > 1
     ? `<div class="hero-sibling-bar">
-        <span class="hero-sibling-label">Ramas de ${guide.raza} ${guide.clase}:</span>
-        ${sameRaceBranches.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.spec || ''}</button>`).join('')}
+        <span class="hero-sibling-label">${isEn ? `${trRace('en', guide.raza)} ${trClass('en', guide.clase)} specs:` : `Ramas de ${guide.raza} ${guide.clase}:`}</span>
+        ${sameRaceBranches.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${trSpec(state.lang, s.spec || '')}</button>`).join('')}
       </div>`
     : '';
   const raceBar = sameSpecRaces.length > 1
     ? `<div class="hero-sibling-bar">
-        <span class="hero-sibling-label">Razas para ${guide.spec}:</span>
-        ${sameSpecRaces.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${s.raza}</button>`).join('')}
+        <span class="hero-sibling-label">${isEn ? `Races for ${trSpec('en', guide.spec)}:` : `Razas para ${guide.spec}:`}</span>
+        ${sameSpecRaces.map(s => `<button class="sib-pill ${s.id === guide.id ? 'active' : ''}" data-sib-open="${s.id}" type="button">${trRace(state.lang, s.raza)}</button>`).join('')}
       </div>`
     : '';
   const siblingBar = branchBar + raceBar;
@@ -2708,13 +2876,13 @@ function openGuide(guide, fromPop = false) {
     <div class="guide-hero-bg" style="background-image:url('${bg}')"></div>
     <div class="guide-hero-inner">
       <div class="guide-meta-pills">
-        <span class="fac-pill ${guide.faction}">${guide.faction}</span>
-        <span class="cls-badge">${classCrestHtml(guide.clase)}${guide.raza} · ${guide.clase}</span>
-        ${guide.spec ? `<span class="pill-subtle">${guide.spec}</span>` : ''}
-        <span class="pill-subtle">Actualizada: ${guide.updated}</span>
+        <span class="fac-pill ${guide.faction}">${trFaction(state.lang, guide.faction)}</span>
+        <span class="cls-badge">${classCrestHtml(guide.clase)}${trRace(state.lang, guide.raza)} · ${trClass(state.lang, guide.clase)}</span>
+        ${guide.spec ? `<span class="pill-subtle">${trSpec(state.lang, guide.spec)}</span>` : ''}
+        <span class="pill-subtle">${isEn ? 'Updated:' : 'Actualizada:'} ${formatGuideDate(guide.updated, state.lang)}</span>
       </div>
-      <h2>${guide.title}</h2>
-      <p>${guide.summary}</p>
+      <h2>${gTitle}</h2>
+      <p>${gSummary}</p>
       ${siblingBar}
     </div>
   `;
@@ -2727,7 +2895,15 @@ function openGuide(guide, fromPop = false) {
 
   if (guide.youtubeId) {
     el.detailVideoWrap.classList.remove('hidden');
-    el.detailIframe.src = `https://www.youtube.com/embed/${guide.youtubeId}`;
+    if (el.detailVideoFrame) {
+      el.detailVideoFrame.dataset.yt = guide.youtubeId;
+      el.detailVideoFrame.innerHTML = `
+        <img src="https://i.ytimg.com/vi/${guide.youtubeId}/maxresdefault.jpg" data-yt-id="${guide.youtubeId}" alt="${gTitle}" />
+        <button class="play" type="button" aria-label="${isEn ? 'Play' : 'Reproducir'} ${gTitle}"><span>▶</span></button>
+      `;
+      bindYtThumbFallbacks(el.detailVideoFrame);
+      bindVideoPlayButtons(el.detailVideoFrame);
+    }
     let kicker = document.getElementById('detailVideoKicker');
     if (!kicker) {
       kicker = document.createElement('div');
@@ -2736,8 +2912,8 @@ function openGuide(guide, fromPop = false) {
       el.detailVideoWrap.insertBefore(kicker, el.detailVideoWrap.firstChild);
     }
     kicker.textContent = guide.isNewVideo
-      ? (state.lang === 'en' ? '▶ Featured video guide on my channel' : '▶ Video guía principal en mi canal')
-      : (state.lang === 'en' ? '▶ Class video guide on my channel' : '▶ Video guía de la clase en mi canal');
+      ? (isEn ? '▶ Featured video guide on my channel' : '▶ Video guía principal en mi canal')
+      : (isEn ? '▶ Class video guide on my channel' : '▶ Video guía de la clase en mi canal');
     let extraBar = document.getElementById('detailVideoLinks');
     if (!extraBar) {
       extraBar = document.createElement('div');
@@ -2746,27 +2922,28 @@ function openGuide(guide, fromPop = false) {
       el.detailVideoWrap.appendChild(extraBar);
     }
     extraBar.innerHTML = [
-      `<a class="link-btn" href="https://www.youtube.com/watch?v=${guide.youtubeId}" target="_blank" rel="noopener">▶ Abrir en YouTube</a>`,
-      guide.tiktokUrl ? `<a class="link-btn" href="${guide.tiktokUrl}" target="_blank" rel="noopener">♪ Ver en TikTok</a>` : ''
+      `<a class="link-btn" href="https://www.youtube.com/watch?v=${guide.youtubeId}" target="_blank" rel="noopener">▶ ${isEn ? 'Open on YouTube' : 'Abrir en YouTube'}</a>`,
+      guide.tiktokUrl ? `<a class="link-btn" href="${guide.tiktokUrl}" target="_blank" rel="noopener">♪ ${isEn ? 'Watch on TikTok' : 'Ver en TikTok'}</a>` : ''
     ].filter(Boolean).join('');
   } else {
     el.detailVideoWrap.classList.add('hidden');
-    el.detailIframe.src = '';
+    stopDetailVideo();
     const extraBar = document.getElementById('detailVideoLinks');
     if (extraBar) extraBar.innerHTML = '';
   }
 
   renderTabs(guide);
   renderTabBody(guide);
-  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (!fromPop) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function renderTabs(guide) {
+  const isEn = state.lang === 'en';
   const hasCalc = Boolean(TREE_REGISTRY[guide.clase]);
-  const tabs = [{ id: 'completa', label: 'Guía Maestra Completa' }];
-  if (hasCalc) tabs.push({ id: 'talentos', label: `Calculadora Ventana N (${guide.clase})` });
-  if (guide.maps?.length) tabs.push({ id: 'mapas', label: `Mapas Marcados (${guide.maps.length})` });
-  if (guide.macros?.length) tabs.push({ id: 'macros', label: 'Macros Rápidas' });
+  const tabs = [{ id: 'completa', label: isEn ? 'Full Master Guide' : 'Guía Maestra Completa' }];
+  if (hasCalc) tabs.push({ id: 'talentos', label: isEn ? `Talent Tree (${trClass('en', guide.clase)})` : `Calculadora Ventana N (${guide.clase})` });
+  if (guide.maps?.length) tabs.push({ id: 'mapas', label: isEn ? `Marked Maps (${guide.maps.length})` : `Mapas Marcados (${guide.maps.length})` });
+  if (guide.macros?.length) tabs.push({ id: 'macros', label: isEn ? 'Quick Macros' : 'Macros Rápidas' });
 
   el.detailTabs.innerHTML = tabs.map(t =>
     `<button class="tab-btn ${state.activeTab === t.id ? 'active' : ''}" data-tab="${t.id}" type="button">${t.label}</button>`
@@ -2823,8 +3000,8 @@ function renderGuideQuickDeck(guide, sections) {
     crossWarns.push(`<button class="pve-pvp-warn pve" data-cross-guide="${pveTwin.id}" type="button"><span>★ ${isEn ? `Playing PvE? Best ${trFaction('en', guide.faction)} PvE race is ${trRace('en', pveTwin.raza)}` : `¿Juegas PvE? En ${guide.faction} la mejor raza PvE es ${pveTwin.raza}`}</span><span>${isEn ? 'View →' : 'Ver guía →'}</span></button>`);
   }
   const jumpHtml = sections
-    .map((s, i) => ({ i, title: s.title, ic: getSectionIcon(s.title) }))
-    .filter(x => /talento|rotaci|racial|oro|macro|consum|ruta|novedad/i.test(x.title))
+    .map((s, i) => ({ i, rawTitle: s.title, title: isEn ? translateGuideHeadingEn(s.title) : s.title, ic: getSectionIcon(s.title) }))
+    .filter(x => /talento|rotaci|racial|oro|macro|consum|ruta|novedad/i.test(x.rawTitle))
     .slice(0, 6)
     .map(x => {
       const shortT = x.title.replace(/^\d+\.\s*/, '').split(/[:(—-]/)[0].trim().slice(0, 22);
@@ -2858,7 +3035,7 @@ function renderGuideQuickDeck(guide, sections) {
       </div>
       <div class="quick-deck-card">
         <span class="quick-deck-label">${isEn ? 'Quick Jump Route' : 'Ruta visual de lectura'}</span>
-        <div class="quick-jump-chips">${jumpHtml || `<span class="quick-deck-text">${sections.length} secciones</span>`}</div>
+        <div class="quick-jump-chips">${jumpHtml || `<span class="quick-deck-text">${sections.length} ${isEn ? 'sections' : 'secciones'}</span>`}</div>
       </div>
     </div>
   `;
@@ -2962,12 +3139,13 @@ function bindMacroBoxes(rootEl) {
 function renderUniversalMacrosModal() {
   if (!el.macrosModalBody) return;
   const lang = state.macroLang || 'es';
+  const isEn = lang === 'en';
   el.macrosModalBody.innerHTML = UNIVERSAL_MACROS.map(m => `
     <div class="macro-univ-card">
-      <span class="macro-univ-badge">${m.badge}</span>
-      <h4>${m.title}</h4>
-      <p class="macro-univ-why">${m.why}</p>
-      ${m.variants.map(v => renderMacroBoxHtml(v.label, v.es, v.en, lang)).join('')}
+      <span class="macro-univ-badge">${isEn ? (m.badgeEn || m.badge) : m.badge}</span>
+      <h4>${isEn ? (m.titleEn || m.title) : m.title}</h4>
+      <p class="macro-univ-why">${isEn ? (m.whyEn || m.why) : m.why}</p>
+      ${m.variants.map(v => renderMacroBoxHtml(isEn ? (v.labelEn || v.label) : v.label, v.es, v.en, lang)).join('')}
     </div>
   `).join('');
   bindMacroBoxes(el.macrosModalBody);
@@ -2992,7 +3170,7 @@ function renderSectionBlocks(blocks) {
           i++;
         }
         const code = codeLines.join('\n');
-        out.push(renderMacroBoxHtml('Macro lista para copiar', code));
+        out.push(renderMacroBoxHtml(state.lang === 'en' ? 'Copy-ready macro' : 'Macro lista para copiar', code, null, state.lang));
         continue;
       }
 
@@ -3074,7 +3252,7 @@ function renderSectionBlocks(blocks) {
       const hasIc = blk.hasIconCol;
       const anyIconImg = hasIc && blk.rows.some(r => r[0] && r[0].includes('<img'));
       const headers = (hasIc && !anyIconImg) ? blk.headers.slice(1) : blk.headers;
-      const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${h}</th>`).join('');
+      const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${state.lang === 'en' ? translateTableHeaderEn(h) : h}</th>`).join('');
       const trs = blk.rows.map(r => {
         const cells = (hasIc && !anyIconImg) ? r.slice(1) : r;
         const enriched = cells.map((c, idx) => (hasIc && anyIconImg && idx === 0) ? String(c || '') : maybeEnrich(c));
@@ -3119,19 +3297,21 @@ function markInteractiveChips() {
 
 async function renderTabBody(guide) {
   const tab = state.activeTab;
+  const isEn = state.lang === 'en';
   const sidebarEl = document.querySelector('.guide-sidebar');
 
   if (tab === 'completa') {
     sidebarEl.classList.remove('hidden');
-    el.detailBody.innerHTML = `<p style="color:var(--muted)">Cargando guía maestra completa...</p>`;
+    el.detailBody.innerHTML = `<p style="color:var(--muted)">${isEn ? 'Loading full master guide...' : 'Cargando guía maestra completa...'}</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223j`);
+      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223q`);
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
-      el.sidebarToc.innerHTML = sections.map((s, i) =>
-        `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${getSectionIcon(s.title)} ${s.title}</button>`
-      ).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">🗺 Mapas marcados (${guide.maps.length})</button>` : '');
+      el.sidebarToc.innerHTML = sections.map((s, i) => {
+        const sTitle = isEn ? translateGuideHeadingEn(s.title) : s.title;
+        return `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${getSectionIcon(s.title)} ${sTitle}</button>`;
+      }).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">🗺 ${isEn ? `Marked Maps (${guide.maps.length})` : `Mapas marcados (${guide.maps.length})`}</button>` : '');
 
       el.sidebarToc.querySelectorAll('.toc-link').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -3139,18 +3319,23 @@ async function renderTabBody(guide) {
         });
       });
 
-      const body = sections.map((s, i) => `
+      const body = sections.map((s, i) => {
+        const sTitle = isEn ? translateGuideHeadingEn(s.title) : s.title;
+        return `
         <section class="full-section" id="sec-${i}">
-          <h3><span class="sec-ic-badge">${getSectionIcon(s.title)}</span><span>${s.title}</span></h3>
+          <h3><span class="sec-ic-badge">${getSectionIcon(s.title)}</span><span>${sTitle}</span></h3>
           ${renderSectionBlocks(s.blocks || [])}
         </section>
-      `).join('');
+      `;
+      }).join('');
 
       const mapsExtra = guide.maps?.length
-        ? `<section class="full-section" id="sec-maps"><h3><span class="sec-ic-badge">🗺</span><span>Mapas de Zonas con Spots Marcados (toca para ampliar)</span></h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
+        ? `<section class="full-section" id="sec-maps"><h3><span class="sec-ic-badge">🗺</span><span>${isEn ? 'Marked Zone Maps (tap to zoom)' : 'Mapas de Zonas con Spots Marcados (toca para ampliar)'}</span></h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
         : '';
 
-      el.detailBody.innerHTML = renderGuideQuickDeck(guide, sections) + body + mapsExtra;
+      const enNotice = isEn ? `<div class="guide-callout gold" style="margin:14px 0 6px"><span class="guide-callout-ic">🌐</span><div class="guide-callout-body">${tr('en', 'guideEnNotice')}</div></div>` : '';
+
+      el.detailBody.innerHTML = renderGuideQuickDeck(guide, sections) + enNotice + body + mapsExtra;
       el.detailBody.querySelectorAll('[data-deck-jump]').forEach(btn => {
         btn.addEventListener('click', () => {
           document.getElementById(btn.dataset.deckJump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -3184,7 +3369,7 @@ async function renderTabBody(guide) {
       el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
       setupTocSpy();
     } catch {
-      el.detailBody.innerHTML = `<p>${enrichSpells(guide.summary)}</p>`;
+      el.detailBody.innerHTML = `<p>${enrichSpells(isEn ? (guide.summaryEn || guide.summary) : guide.summary)}</p>`;
       markInteractiveChips();
     }
   } else {
@@ -3196,6 +3381,7 @@ async function renderTabBody(guide) {
         const order = entry.presets[guide.talentPreset] || (entry.defaultPreset ? entry.presets[entry.defaultPreset] : null);
         renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order, {
           className: guide.clase,
+          lang: state.lang,
           skyborneFaction: guide.raza?.startsWith('Cielonato') ? guide.faction : null,
           onShare: url => navigator.clipboard.writeText(url)
         });
@@ -3203,7 +3389,7 @@ async function renderTabBody(guide) {
     } else if (tab === 'mapas') {
       el.detailBody.innerHTML = `
         <section class="full-section" style="padding-top:0">
-          <h3>Mapas de Zonas con Spots Marcados</h3>
+          <h3>${isEn ? 'Marked Zone Maps' : 'Mapas de Zonas con Spots Marcados'}</h3>
           <div class="maps-grid">
             ${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}
           </div>
@@ -3213,8 +3399,8 @@ async function renderTabBody(guide) {
     } else if (tab === 'macros') {
       el.detailBody.innerHTML = `
         <section class="full-section" style="padding-top:0">
-          <h3>Macros listas para copiar (Español / English)</h3>
-          ${guide.macros.map(m => renderMacroBoxHtml(m.name, m.code)).join('')}
+          <h3>${isEn ? 'Copy-Ready Macros (English / Español)' : 'Macros listas para copiar (Español / English)'}</h3>
+          ${guide.macros.map(m => renderMacroBoxHtml(isEn ? (m.nameEn || m.name) : m.name, m.code, null, state.lang)).join('')}
         </section>
       `;
       bindMacroBoxes(el.detailBody);
