@@ -1,0 +1,1288 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Feral (1–60)",
+        "rich": "Feral (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Feral Druid (Bear and Cat) for leveling 1 to 60 in Forever: Feral Combat build, Bear Form group pulls, the best Horde race (Tauren), and what changed with the hotfixes verified through December 14–15, 2026. Includes an alternative build and how to AoE farm in Bear Form.",
+        "rich": "Feral Druid (Bear and Cat) for leveling 1 to 60 in Forever: Feral Combat build, Bear Form group pulls, the best Horde race (Tauren), and what changed with the hotfixes verified through December 14–15, 2026. Includes an alternative build and how to AoE farm in Bear Form.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide written for WoW: Forever (the new Blizzard server), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 13, 2026, updated November 15 and 21.",
+        "rich": "Guide written for WoW: Forever (the new <span class=\"badge-src b\">Blizzard</span> server), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 13, 2026, updated November 15 and 21.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard confirmed in official notes · Community server database or community guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> server database or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Druid and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Druid</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Feral Bear Adjustments (Dec 7):</b> <b>Natural Reaction</b> increases to <b>2–10% dodge</b>, <b>Thick Hide</b> increases to <b>1/2/3 armor per level</b>, and <b>Lacerate</b> increases to 20% weapon damage per stack. In return, threat multipliers are reduced (Maul 1.2, Lacerate 1.5/2.3, Primal Bite 2.1).",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "You survive more hits in Bear while leveling and in raids, but watch initial threat by using Lacerate + Mangle."
+          ],
+          [
+            "<b>Feral and Balance Trees (Dec 1):</b> Demoralizing Roar tags targets, Feral Charge (Cat) no longer breaks Prowl if there is no path, and Armored Fish no longer multiplies armor in Bear.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Follow the normal 1 to 60 route with no changes to the talent order."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (Nov 6, 9, 10 & 11) for Druid",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Feral: <img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"> Rend and Tear now works with the bleed from <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Pounce.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Opening with Pounce from Prowl increases all your subsequent damage by 20% (with the talent at 5/5)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\"> Omen of Clarity now triggers after changing specializations. Restoration: Nature's Swiftness also makes Wild Growth instant.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "If you switch between Feral and another specialization, you no longer lose Omen."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge (Cat) now puts you in combat immediately. <img class=\"inline-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\"> Nurturing Instinct now applies properly to <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerate and Pounce. Pounce's stun is visible on the enemy. The Cooldown Manager no longer shows Berserk and now shows Lacerate. The Idol of Ferocity ⚠ no longer mentions Mangle.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Lacerate and Pounce deal more critical damage than before. Mangle does not exist in Forever."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bloom (Restoration) now heals properly. Fixed tooltips for <img class=\"inline-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\"> Bear Form (health), <img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Ravage (damage), and Swiftmend; the actual effect did not change.",
+            "<span class=\"badge-src b\">Blizzard Nov 6</span>",
+            "Nothing: they were just tooltip fixes."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bdfc3218501d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2a53c642b73d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: +50% experience per enemy (Nov 9). Almost all level 48+ quests now also grant gold (Nov 10). Racial vendor mounts are now bind on pickup (Nov 10).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away: holding onto them is no longer worth it. Dungeons are more rewarding than at launch."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4dcc74d2d2f0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tailoring: wool, silk, and mageweave bags require 1 more bolt and have more slots (Red and Green Woolen Bag: 10; Green and Black Silk Pack: 12; Red Mageweave Bag: 14).",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Bags are worth more: buy them or ask a tailor to craft them."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8e36c09bd9c7.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/33c45c7ef787.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Grenades: vendors pay 1 silver 25 copper for them (previously 5 silver). Enchanting boots and bracers with Lesser Spirit now actually grants Spirit (previously granted resistance). Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing armor.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Do not craft those pieces to vendor them. Grenades are meant to be used, not vendored."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped, Oct 30 guide revised Nov 8):",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped, Oct 30 guide revised Nov 8):",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Analysis: Why Feral Is Best for Leveling",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Feral uses Rage and Energy, not mana: mana is saved for healing yourself and shapeshifting between fights. Balance has to drink much more. Bear Form kills groups of green enemies faster (Conquest Capped mentions 23% faster) and you can tank dungeons immediately.",
+        "rich": "Feral uses Rage and Energy, not mana: mana is saved for healing yourself and shapeshifting between fights. Balance has to drink much more. Bear Form kills groups of green enemies faster (Conquest Capped mentions 23% faster) and you can tank dungeons immediately.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Furor is in the first row: at 5/5, Bear starts with 10 Rage and Cat Form recovers its Energy. Each shapeshift costs 55% of base mana. Primal Bite (31 points, since the Oct 30 hotfix), Shifting Power (replaces Tiger's Fury), and New Talents:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f65c3e0e45d0.jpeg\" alt=\"\" loading=\"lazy\"> Furor is in the first row: at 5/5, Bear starts with 10 Rage and Cat Form recovers its Energy. Each shapeshift costs 55% of base mana. <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite (31 points, since the Oct 30 hotfix), <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Shifting Power (replaces Tiger's Fury), and New Talents:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lacerate in row 4. The Nov 9 and 11 hotfixes buffed Feral: Nurturing Instinct with Lacerate and Pounce, and Rend and Tear with Pounce.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerate in row 4. The Nov 9 and 11 hotfixes buffed Feral: Nurturing Instinct with Lacerate and Pounce, and Rend and Tear with Pounce.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 16–20",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Balance: the Genesis talent now increases the bleed damage of <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Pounce. Restoration: Wild Growth ranks now trigger a cooldown.",
+            "<span class=\"badge-src b\">Blizzard Nov 16</span>",
+            "If you put points into Genesis (hybrid Balance variant), your Pounce opener hits harder. The main build does not change."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tauren: <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\"> Cultivation now works with Mageroyal (Nov 17), with Purple Lotus, and is more reliable with herbs you already know how to gather with Herbalism (Nov 19).",
+            "<span class=\"badge-src b\">Blizzard Nov 17 & 19</span>",
+            "Use it whenever you pass by an herb: it fails less often now."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bdfc3218501d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: each player can reset and enter each dungeon at most 5 times per hour (previously 10). Upper Blackrock Spire returns to its true difficulty (Nov 17).",
+            "<span class=\"badge-src b\">Blizzard Nov 17 & 20</span>",
+            "If you AoE farm dungeons in Bear Form, plan for 5 lockouts per hour, not 10."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3843915a7f90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Items: the 3-piece bonus of the Stormshroud set (Stormshroud Armor) is now a 3% chance (previously 4%) to restore 18 Energy (previously 30) on melee hit.",
+            "<span class=\"badge-src b\">Blizzard Nov 20</span>",
+            "The Leatherworking set still works for Cat, but performs worse: don't overpay for it."
+          ],
+          [
+            "",
+            "Warchief's Blessing is canceled on death and no longer applies to non-players (Nov 17). Group Finder now displays all groups (Nov 20).",
+            "<span class=\"badge-src b\">Blizzard Nov 17 & 20</span>",
+            "Nothing to change in how you play."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Reviewed Blizzard notes from Nov 16, 17, 19, and 20: no talents or numbers in the main Feral build changed.",
+        "rich": "Reviewed <span class=\"badge-src b\">Blizzard</span> notes from Nov 16, 17, 19, and 20: no talents or numbers in the main Feral build changed.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Wrath and Healing Touch from 1, Mark of the Wild. At 4, Moonfire and Rejuvenation; at 6, Level 1–9 (Mulgore): Thorns; at 8, Brambles. Level 10: Bear Form quest in Thunder Bluff.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Wrath and <img class=\"inline-ic\" src=\"assets/pdf-icons/6dd4c7932d7c.jpeg\" alt=\"\" loading=\"lazy\"> Healing Touch from 1, <img class=\"inline-ic\" src=\"assets/pdf-icons/3f447796736b.jpeg\" alt=\"\" loading=\"lazy\"> Mark of the Wild. At 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Moonfire and <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> Rejuvenation; at 6, Level 1–9 (Mulgore): <img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Thorns; at 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\"> Brambles. Level 10: <img class=\"inline-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\"> Bear Form quest in Thunder Bluff.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Maul and Demoralizing Roar. Enrage at 12, Regrowth at 12, Cure Poison at 14 (quest). Swipe and Aquatic Form (quest) at 16, Faerie Fire at 18. At 20: Cat Form quest (Thunder Bluff and",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Maul and <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Roar. Enrage at 12, Regrowth at 12, Cure Poison at 14 (quest). <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Swipe and Aquatic Form (quest) at 16, <img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\"> Faerie Fire at 18. At 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/3843915a7f90.jpeg\" alt=\"\" loading=\"lazy\"> Cat Form quest (Thunder Bluff and",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 16–20:",
+        "rich": "Level 16–20:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Moonglade), Rip, Shred, Rebirth, and Prowl, Claw, Omen of Clarity. Rake and Ferocious Bite at 24, Feral Charge (talent) and Dash. Leader of the Pack at 30 and Travel Form.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Moonglade), <img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Rip, Shred, Rebirth, and <img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Prowl, <img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Claw, <img class=\"inline-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\"> Omen of Clarity. <img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Rake and Ferocious Bite at 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge (talent) and Dash. <img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\"> Leader of the Pack at 30 and Travel Form.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–30:",
+        "rich": "Level 20–30:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lacerate at 31, Ravage at 32, Pounce at 36. At 40: Primal Bite, Dire Bear Form, and Innervate.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerate at 31, <img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Ravage at 32, <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Pounce at 36. At 40: <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite, Dire Bear Form, and Innervate.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 30–40:",
+        "rich": "Level 30–40:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 40–60: rest of Feral and",
+        "rich": "Level 40–60: rest of Feral and",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shifting Power at 51. Quests from 48 onward: now award gold (Nov 10).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Shifting Power at 51. Quests from 48 onward: now award gold (Nov 10).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Druid in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Shapeshifting costs 55% of base mana (Bear or Cat). Community Omen of Clarity is baseline at 20 (not a talent). Community (database) Predatory Discipline and New Talents:",
+        "rich": "Shapeshifting costs 55% of base mana (Bear or Cat). <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\"> Omen of Clarity is baseline at 20 (not a talent). <span class=\"badge-src c\">Community</span> (database) <img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Predatory Discipline and <img class=\"inline-ic\" src=\"assets/pdf-icons/0f0d644690d4.jpeg\" alt=\"\" loading=\"lazy\"> New Talents:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Primal Bite, Shifting Power, Lacerate, Rend and Tear, Natural Reaction (Feral); Bloom, Wild Growth, and Swiftmend (Restoration); Genesis and Eclipse (Balance). Community (server tree) Moonkin Form is the Balance capstone talent (40) and increases Omen of Clarity's proc chance.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite, <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Shifting Power, <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerate, <img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"> Rend and Tear, Natural Reaction (Feral); Bloom, Wild Growth, and Swiftmend (Restoration); Genesis and Eclipse (Balance). <span class=\"badge-src c\">Community</span> (server tree) Moonkin Form is the Balance capstone talent (40) and increases Omen of Clarity's proc chance.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Training cost: 206–207 gold from 1 to 60 for all classes. Community",
+        "rich": "Training cost: 206–207 gold from 1 to 60 for all classes. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Tauren Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\">",
+            "War Stomp",
+            "Active · 1.5 min",
+            "Stuns up to 5 enemies within 8 yd for 2 s. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0ef60e6c3056.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Stamina",
+            "Passive",
+            "+5% total health. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cultivation",
+            "Active · 15 min",
+            "Sprouts a copy of a nearby herb that you can gather without knowing Herbalism. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/30caec108f36.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Plainsrunning ⚠ (name to be confirmed)",
+            "Passive",
+            "More speed between quests, up to 60% according to Conquest Capped ⚠. Icon is for reference."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Why Tauren? Race Comparison for Druid",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Race",
+          "Useful Racials",
+          "What It Gives You"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0ef60e6c3056.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tauren (recommended for Horde)",
+            "War Stomp, Stamina, Plainsrunning ⚠, and Cultivation.",
+            "War Stomp stuns your entire pack of enemies in Bear Form; +5% health; faster movement speed. <span class=\"badge-src c\">Community</span> (RankedBoost, Conquest Capped)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/772ce933107a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Skyborne Windshaper (Horde, new)",
+            "Wind Blessed (+2% haste), Skysight (+15% speed for 15 s), and Walk on Air ⚠.",
+            "New race: limited community experience so far."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9b9ad162a458.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/32347bee44c7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Night Elf (Alliance)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b9ad162a458.jpeg\" alt=\"\" loading=\"lazy\"> Light of Elune (+10% crit for 15 s), Quickness, and <img class=\"inline-ic\" src=\"assets/pdf-icons/32347bee44c7.jpeg\" alt=\"\" loading=\"lazy\"> Shadowmeld.",
+            "Best Alliance option. Same build."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "The difference between races is small: the build and rotation are the same. Only Tauren, Night Elf, and the two Skyborne races can be Druid.",
+        "rich": "The difference between races is small: the build and rotation are the same. Only Tauren, Night Elf, and the two Skyborne races can be Druid.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "4. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wrath (1…) and Moonfire (4…)",
+            "Wrath: 1, 6, 14, 22, 30, 38, 46, 54 · Moonfire: 4, 10, 16…, 58",
+            "Your damage from 1 to 10 and your way to pull fights from range."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bear Form",
+            "10 (class quest)",
+            "Quest in Thunder Bluff for Tauren <span class=\"badge-src c\">Community</span>. With Furor, you shift in with 10 Rage."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maul (10…) and Swipe (16…)",
+            "Maul: 10, 18, 26, 34, 42, 50, 58 · Swipe: 16, 24, 34, 44, 54",
+            "Maul for single target; Swipe hits 3 enemies."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enrage (12) and Demoralizing Roar (10…)",
+            "Roar: 10, 20, 32, 42, 52",
+            "Enrage: instant Rage at the start. Roar in every Bear fight."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3843915a7f90.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/32347bee44c7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cat Form and Prowl",
+            "20 (class quest in Moonglade)",
+            "Shapeshifting into Bear or Cat costs 55% of base mana <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d7d1bbb79f5b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Claw (20…), Rake (24…), and Shred (20…)",
+            "Claw: 20, 28, 38, 48, 58 · Rake: 24, 34, 44, 54 · Shred: 20, 30, 38, 46, 54",
+            "Claw generates combo points; Rake bleeds; Shred from behind."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d0c2ea3d1502.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rip (20…) and Ferocious Bite (24…)",
+            "Rip: 20, 28, 36, 44, 52, 60 · Bite: 24, 32, 40, 48, 56, 60",
+            "Rip only if the enemy will live for 12 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ravage (32…) and Pounce (36…)",
+            "Ravage: 32, 42, 50, 58 · Pounce: 36, 46, 56",
+            "Openers from Prowl from behind. Pounce's bleed counts toward Rend and Tear since Nov 11."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Omen of Clarity",
+            "20",
+            "In Forever it is baseline: occasionally makes your next ability free. Since Nov 10 it triggers properly after switching specializations."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Feral Charge (talent)",
+            "25–29",
+            "Bear charge that immobilizes and interrupts for 4 s. There is a Cat version: since Nov 9 it puts you in combat immediately."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Primal Bite (talent)",
+            "40, 50, 60",
+            "Heavy Bear hit, high threat."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f0938be6e695.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dire Bear Form (40) and Frenzied Regeneration (36)",
+            "—",
+            "More armor and health; Regeneration converts Rage into health."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/30caec108f36.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d0129f5e6b85.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aquatic Form (16) and Travel Form (30)",
+            "—",
+            "Aquatic Form via class quest; Travel Form at the trainer."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f1b0a3c9e817.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rejuvenation (4…), Regrowth (12…), and Healing Touch (1…)",
+            "—",
+            "Heals between fights and for tough pulls."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3f447796736b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Thorns (6…) and Mark of the Wild (1…)",
+            "Thorns: 6, 14, 24, 34, 44, 54",
+            "Always keep up. Thorns hits harder with spell power on gear."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1 to 10 (caster) Wrath from max range, then Moonfire, and keep casting Wrath as the enemy closes in. 1. Brambles if it reaches you and take a step back. Heal between fights with 2.",
+        "rich": "Level 1 to 10 (caster) <img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Wrath from max range, then <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Moonfire, and keep casting Wrath as the enemy closes in. 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\"> Brambles if it reaches you and take a step back. Heal between fights with <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> 2.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Rejuvenation. Level 10 to 20 (Bear)",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> Rejuvenation. Level 10 to 20 (Bear)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Open with 2 Wraths and a Moonfire; shift into",
+        "rich": "1. Open with 2 Wraths and a Moonfire; shift into",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bear Form when the enemy arrives. Enrage (12) and Demoralizing Roar; spend Rage on Maul (or Swipe on 2–3 enemies). 2.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\"> Bear Form when the enemy arrives. <img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"> Enrage (12) and <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Roar; spend Rage on <img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Maul (or <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Swipe on 2–3 enemies). 2.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Before a tough fight: Regrowth and Rejuvenation.",
+        "rich": "3. Before a tough fight: Regrowth and Rejuvenation.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20 onward (Cat) Prowl behind the enemy. From 32, open with Ravage; from 36, with Pounce (stuns and bleeds). 1. 2. Faerie Fire.",
+        "rich": "Level 20 onward (Cat) <img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Prowl behind the enemy. From 32, open with <img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Ravage; from 36, with <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Pounce (stuns and bleeds). 1. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\"> Faerie Fire.",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "3. Puntos de combo con",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Rake from 24; Shred if you are behind. Claw; Rip only if the enemy will live the full bleed; otherwise, Ferocious Bite or more Claw. 4.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Rake from 24; <img class=\"inline-ic\" src=\"assets/pdf-icons/d7d1bbb79f5b.jpeg\" alt=\"\" loading=\"lazy\"> Shred if you are behind. <img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Claw; <img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Rip only if the enemy will live the full bleed; otherwise, <img class=\"inline-ic\" src=\"assets/pdf-icons/d0c2ea3d1502.jpeg\" alt=\"\" loading=\"lazy\"> Ferocious Bite or more Claw. 4.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. From Lvl 51 onward:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Shifting Power when you are low on Energy. Community (Conquest Capped and Maxroll)",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Shifting Power when you are low on Energy. <span class=\"badge-src c\">Community</span> (Conquest Capped and Maxroll)",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Multi-Target Packs in Bear Form",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped): cast Rejuvenation and Regrowth on yourself, tag 3–5 enemies (3 to 5 enemy pull) with Thorns up using Moonfire, shift into Bear Form, and use Swipe. From level 40, use Primal Bite when 2 or fewer remain.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped): cast <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> Rejuvenation and Regrowth on yourself, tag 3–5 enemies (3 to 5 enemy pull) with <img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\"> Thorns up using <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Moonfire, shift into <img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\"> Bear Form, and use <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Swipe. From level 40, use <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite when 2 or fewer remain.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Feral Charge to interrupt casters. War Stomp (Tauren) stuns the entire group for 2 s: use it after grouping them or if your health drops. With more Spell Power on your gear, Thorns and Moonfire hit harder on these pulls.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge to interrupt casters. <img class=\"inline-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\"> War Stomp (Tauren) stuns the entire group for 2 s: use it after grouping them or if your health drops. With more Spell Power on your gear, Thorns and Moonfire hit harder on these pulls.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Frenzied Regeneration (36) converts excess Rage into health. Community (Conquest Capped and Mobalytics) Suggested Is it good for AoE gold farming? Yes, in Bear Form.",
+        "rich": "Frenzied Regeneration (36) converts excess Rage into health. <span class=\"badge-src c\">Community</span> (Conquest Capped and Mobalytics) <span class=\"badge-src n\">Suggested</span> Is it good for AoE gold farming? Yes, in Bear Form.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "In Forever, Bear received three buffs: more Rage from critical strikes, Swipe scales with Attack Power, and Primal Bite from level 40. Thorns deals heavy damage when multiple enemies hit you at once.",
+        "rich": "In Forever, Bear received three buffs: more Rage from critical strikes, <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Swipe scales with Attack Power, and <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite from level 40. <img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\"> Thorns deals heavy damage when multiple enemies hit you at once.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "How many: 3 to 5 same-level or green enemies. Swipe hits 3 targets; with more than 5, health drops too quickly. How: Thorns, Rejuvenation, and Regrowth on yourself, Moonfire each enemy to pull them together, Bear Form, Demoralizing Roar, and spam Swipe.",
+        "rich": "How many: 3 to 5 same-level or green enemies. Swipe hits 3 targets; with more than 5, health drops too quickly. How: Thorns, Rejuvenation, and Regrowth on yourself, <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Moonfire each enemy to pull them together, Bear Form, <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Roar, and spam Swipe.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "War Stomp when they all arrive or if your health drops. Frenzied Regeneration to convert excess Rage into health. Gold comes from drops, leather via Skinning (Leatherworking or vendor/AH), and quests from level 48 onward, which now award gold. If you farm dungeons, since Nov 20 you can only enter each one 5 times per hour.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\"> War Stomp when they all arrive or if your health drops. Frenzied Regeneration to convert excess Rage into health. Gold comes from drops, leather via Skinning (Leatherworking or vendor/AH), and quests from level 48 onward, which now award gold. If you farm dungeons, since Nov 20 you can only enter each one 5 times per hour.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "I am not listing specific farming spots: Forever sources still disagree on which ones are best. If that changes, they will be added here.",
+        "rich": "I am not listing specific farming spots: Forever sources still disagree on which ones are best. If that changes, they will be added here.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (50 Feral Combat / 1 Restoration)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Lacerate requires Savage Fury, Rend and Tear requires Predatory Strikes, Blood Frenzy requires Sharpened Claws, Primal Bite requires Leader of the Pack, and Shifting Power requires Predatory Discipline.",
+        "rich": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Lacerate requires Savage Fury, Rend and Tear requires Predatory Strikes, Blood Frenzy requires Sharpened Claws, Primal Bite requires Leader of the Pack, and Shifting Power requires Predatory Discipline.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Suggested: from 10 to 30 it is the exact Conquest Capped build; from 31 to 60 we completed it ourselves.",
+        "rich": "<span class=\"badge-src n\">Suggested</span>: from 10 to 30 it is the exact Conquest Capped build; from 31 to 60 we completed it ourselves.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/653e834c9855.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ferocity 5/5",
+            "−1 Rage or Energy per point on Maul, Swipe, Claw, Rake, and Primal Bite."
+          ],
+          [
+            "15–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/684b44070591.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/cae9275745b1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Feral Swiftness 2/2 and Feral Instinct 3/3",
+            "Swiftness: +30% speed in Cat Form and more Dodge. Instinct: more Swipe damage and improved Stealth."
+          ],
+          [
+            "20–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f65c3e0e45d0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Furor 5/5",
+            "At 5/5, 10 Rage when entering Bear Form, and Cat Form refunds the Energy you had plus Energy for each second spent out of it <span class=\"badge-src c\">Community</span> (Conquest Capped)."
+          ],
+          [
+            "25–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9396e1711f36.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/d86725932ed4.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sharpened Claws 2/2, Savage Fury 2/2, and Feral Charge 1/1",
+            "More critical strike chance in forms, +20% damage to Claw, Rake, Shred, Maul, and Swipe, and <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge to interrupt."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Leader of the Pack 1/1",
+            "+3% critical strike chance for you and your party in forms."
+          ],
+          [
+            "31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lacerate 1/1",
+            "Stacking bleed in Bear Form that generates high threat. Requires Savage Fury. Next ranks at the trainer: 34, 42, 50, and 58."
+          ],
+          [
+            "32–34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bf71feae18ad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Predatory Strikes 3/3",
+            "More Attack Power in forms based on your level."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rend and Tear 5/5",
+            "+20% melee damage against bleeding targets (Rake, Rip, Lacerate, and, since Nov 11, the bleed from Dash). Requires Predatory Strikes."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Primal Bite 1/1",
+            "High-threat Bear strike; the community says it is used every 6 s. Requires Leader of the Pack."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nurturing Instinct 2/2",
+            "+20% melee critical strike damage and increased healing based on your Intellect. Since Nov 9 it works with Lacerate and Dash."
+          ],
+          [
+            "43–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f7edc5146bb4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Thick Hide 3/3",
+            "More base armor in forms."
+          ],
+          [
+            "46–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8441d701a5d7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blood Frenzy 2/2",
+            "5 extra Rage on every Bear critical strike. Requires Sharpened Claws."
+          ],
+          [
+            "48–49",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e2aede12f326.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Brutal Impact 2/2",
+            "+1 s stun duration on Bash and Dash, and 30 s shorter cooldown on Bash."
+          ],
+          [
+            "50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Predatory Discipline 1/1",
+            "Ferocious Bite no longer spends extra Energy, while still dealing bonus damage for it. Prerequisite for Shifting Power. (In English: Predatory Discipline.)"
+          ],
+          [
+            "51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shifting Power 1/1",
+            "Instantly converts mana into 40 Energy (Cat Form). Replaces the old Tiger's Fury."
+          ],
+          [
+            "52–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd928944bec9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shredding Attacks 3/3",
+            "−6 Energy on Shred and −6 Rage on Lacerate."
+          ],
+          [
+            "55–59",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0f0d644690d4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Natural Reaction 5/5",
+            "More Dodge and Rage gained when dodging in Bear Form."
+          ],
+          [
+            "60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/20ad49c227a4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Heart of the Wild 1/5 (Restoration)",
+            "More Intellect, Stamina in Bear, and Strength in Cat Form. Finishes the 51 points: 50 Feral Combat / 1 Restoration."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Some client tooltips show \"0%\" on multi-rank talents (text scaling bug); the actual effect works. Community (Wowhead Forever, Lexolas Feral leveling guide, updated Nov 19 Alternative build: Feral / Restoration hybrid (34 / 0 / 17)) Who it's for: if you level mostly in Cat Form and want Shifting Power eleven levels earlier (at 40 instead of 51) plus better healing between fights with Swiftmend. You lose the tanking talents (Thick Hide, Natural Reaction), so use the build above to tank dungeons.",
+        "rich": "Some client tooltips show &quot;0%&quot; on multi-rank talents (text scaling bug); the actual effect works. <span class=\"badge-src c\">Community</span> (Wowhead Forever, Lexolas Feral leveling guide, updated Nov 19 Alternative build: Feral / Restoration hybrid (34 / 0 / 17)) Who it's for: if you level mostly in Cat Form and want Shifting Power eleven levels earlier (at 40 instead of 51) plus better healing between fights with <img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\"> Swiftmend. You lose the tanking talents (Thick Hide, Natural Reaction), so use the build above to tank dungeons.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Feral (34): Ferocity 5/5 (10–14), Feral Swiftness 2/2 (15–16), Feral Instinct 3/3 (17–19), Feral Charge (20), Savage Fury 2/2 (21–22), Sharpened Claws 2/2 (23–24), Predatory Discipline (25), Blood Frenzy 2/2 (26–27), Lacerate (28), Predatory Nurturing Instinct 2/2 (31–32), Predatory Strikes 3/3 (33–34), Strikes 1/3 (29), Leader of the Pack (30), Rend and Tear 5/5 (35–39), Shifting Power (40), Primal Bite (41).",
+        "rich": "Feral (34): <img class=\"inline-ic\" src=\"assets/pdf-icons/653e834c9855.jpeg\" alt=\"\" loading=\"lazy\"> Ferocity 5/5 (10–14), <img class=\"inline-ic\" src=\"assets/pdf-icons/684b44070591.jpeg\" alt=\"\" loading=\"lazy\"> Feral Swiftness 2/2 (15–16), <img class=\"inline-ic\" src=\"assets/pdf-icons/cae9275745b1.jpeg\" alt=\"\" loading=\"lazy\"> Feral Instinct 3/3 (17–19), <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge (20), <img class=\"inline-ic\" src=\"assets/pdf-icons/d86725932ed4.jpeg\" alt=\"\" loading=\"lazy\"> Savage Fury 2/2 (21–22), <img class=\"inline-ic\" src=\"assets/pdf-icons/9396e1711f36.jpeg\" alt=\"\" loading=\"lazy\"> Sharpened Claws 2/2 (23–24), <img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Predatory Discipline (25), <img class=\"inline-ic\" src=\"assets/pdf-icons/8441d701a5d7.jpeg\" alt=\"\" loading=\"lazy\"> Blood Frenzy 2/2 (26–27), <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerate (28), <img class=\"inline-ic\" src=\"assets/pdf-icons/bf71feae18ad.jpeg\" alt=\"\" loading=\"lazy\"> Predatory <img class=\"inline-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\"> Nurturing Instinct 2/2 (31–32), Predatory Strikes 3/3 (33–34), Strikes 1/3 (29), <img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\"> Leader of the Pack (30), <img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"> Rend and Tear 5/5 (35–39), <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Shifting Power (40), <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Primal Bite (41).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Restoration (17): Heart of the Wild 5/5 (42–46), Natural Shapeshifter 3/3 (47–49), Reflection 3/3 (50–52), Swiftmend (58). From 59 to 60: Brutal Impact 2/2 (Feral).",
+        "rich": "Restoration (17): <img class=\"inline-ic\" src=\"assets/pdf-icons/20ad49c227a4.jpeg\" alt=\"\" loading=\"lazy\"> Heart of the Wild 5/5 (42–46), <img class=\"inline-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\"> Natural Shapeshifter 3/3 (47–49), <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Reflection 3/3 (50–52), <img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\"> Swiftmend (58). From 59 to 60: <img class=\"inline-ic\" src=\"assets/pdf-icons/e2aede12f326.jpeg\" alt=\"\" loading=\"lazy\"> Brutal Impact 2/2 (Feral).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Naturalist 5/5 (53–57), The main build is stronger for tanking and big Bear pulls; the alternative is smoother if you play mostly in Cat Form and solo. Both orders respect the server tree tiers (5 points per tier). The community doesn't agree on which one is \"the best\": choose based on how you play.",
+        "rich": "Naturalist 5/5 (53–57), The main build is stronger for tanking and big Bear pulls; the alternative is smoother if you play mostly in Cat Form and solo. Both orders respect the server tree tiers (5 points per tier). The community doesn't agree on which one is \"the best\": choose based on how you play.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Variants Community Suggested Balance (Maxroll): Improved Wrath 5/5 (10–14), Nature's Reach, Nature's Majesty, Improved Moonfire, Nature's Splendor, Genesis, Insect Swarm (25), Vengeance, Nature's Grace (30), Eclipse, Moonfury, and Moonkin Form at 40. You drink more, but you hit from range.",
+        "rich": "Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> Balance (Maxroll): Improved Wrath 5/5 (10–14), Nature's Reach, Nature's Majesty, Improved Moonfire, Nature's Splendor, Genesis, <img class=\"inline-ic\" src=\"assets/pdf-icons/3ca54db6349a.jpeg\" alt=\"\" loading=\"lazy\"> Insect Swarm (25), Vengeance, Nature's Grace (30), Eclipse, Moonfury, and <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e700746b8b.jpeg\" alt=\"\" loading=\"lazy\"> Moonkin Form at 40. You drink more, but you hit from range.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Legacy Talent \"Talented\" ⚠: 5 extra points early; Leader of the Pack sooner and Lacerate before 30.",
+        "rich": "Legacy Talent &quot;Talented&quot; ⚠: 5 extra points early; Leader of the Pack sooner and Lacerate before 30.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Gear & Stats",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Priority: Agility → Strength → Stamina. A bit of Spirit and Intellect for healing between fights. Community Stormshroud Set (Leatherworking): since Nov 20 its 3-piece bonus grants 18 Energy (was 30) and procs less often. Still useful, but no longer mandatory. Blizzard Weapon matters: Feral damage depends on your weapon. Upgrade it before armor; run dungeons for weapons.",
+        "rich": "Priority: Agility → Strength → Stamina. A bit of Spirit and Intellect for healing between fights. <span class=\"badge-src c\">Community</span> Stormshroud Set (Leatherworking): since Nov 20 its 3-piece bonus grants 18 Energy (was 30) and procs less often. Still useful, but no longer mandatory. <span class=\"badge-src b\">Blizzard</span> Weapon matters: Feral damage depends on your weapon. Upgrade it before armor; run dungeons for weapons.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Leather with Strength and Spell Power: more Thorns and Moonfire damage on Bear pulls. If you plan to heal dungeons, carry a separate Intellect and Spirit set.",
+        "rich": "Leather with Strength and Spell Power: more Thorns and Moonfire damage on Bear pulls. If you plan to heal dungeons, carry a separate Intellect and Spirit set.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Claw, Rake, Shred, Rip, Ferocious Bite, Maul, Swipe, Lacerate, Primal Bite",
+            "Yes, always."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f1b0a3c9e817.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rejuvenation, Regrowth, Thorns, Mark of the Wild, Moonfire",
+            "Yes, whenever you can."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/13cdf0f1ca48.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/18a58946089e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wrath, Starfire, Hurricane, Brambles",
+            "Not after 20 if you play Feral."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Skinning + Leatherworking: skin what you kill and craft your own Agility leather. Community Herbalism + Alchemy: gold and your own potions; Tauren gather extra herbs with Cultivation.",
+        "rich": "Skinning + Leatherworking: skin what you kill and craft your own Agility leather. <span class=\"badge-src c\">Community</span> Herbalism + Alchemy: gold and your own potions; Tauren gather extra herbs with <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\"> Cultivation.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cooking: food with experience bonus. Recommended Legacy Talents Community: \"Thrill of Adventure\" ⚠ (English name): at 5/5, every kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. \"Talented\" ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it (for example, Blacksmithing at 150 and Alchemy at 225)",
+        "rich": "Cooking: food with experience bonus. Recommended Legacy Talents <span class=\"badge-src c\">Community</span>: &quot;Thrill of Adventure&quot; ⚠ (English name): at 5/5, every kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. &quot;Talented&quot; ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it (for example, Blacksmithing at 150 and Alchemy at 225)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community",
+        "rich": "<span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Horde)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Mulgore (Tauren)"
+          ],
+          [
+            "10–20",
+            "The Barrens, Silverpine Forest"
+          ],
+          [
+            "20–30",
+            "Stonetalon Mountains, Ashenvale, Hillsbrad Foothills"
+          ],
+          [
+            "30–40",
+            "Thousand Needles, Desolace, Arathi Highlands, Stranglethorn Vale"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, The Hinterlands, Badlands"
+          ],
+          [
+            "50–60",
+            "Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Western and Eastern Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Why Tauren Is the Best Horde Druid Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "War Stomp stuns up to 5 enemies: pairs perfectly with Bear Form pack pulls. Endurance +5% health: extra tanking buffer. Plainsrunning ⚠ and Cultivation: you reach quests faster and get free herbs.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\"> War Stomp stuns up to 5 enemies: pairs perfectly with Bear Form pack pulls. <img class=\"inline-ic\" src=\"assets/pdf-icons/0ef60e6c3056.jpeg\" alt=\"\" loading=\"lazy\"> Endurance +5% health: extra tanking buffer. Plainsrunning ⚠ and <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\"> Cultivation: you reach quests faster and get free herbs.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mulgore and Thunder Bluff: trainer and form quests right next to each other.",
+        "rich": "Mulgore and Thunder Bluff: trainer and form quests right next to each other.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. Group & Dungeon Play",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Tank: Bear Form, open with Feral Charge or Moonfire, Swipe to hold everyone, Demoralizing Roar on every pull, and Enrage at the start. From 40 onward, Dire Bear Form.",
+        "rich": "Tank: Bear Form, open with <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Feral Charge or Moonfire, <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Swipe to hold everyone, <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Roar on every pull, and <img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"> Enrage at the start. From 40 onward, Dire Bear Form.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Healer: Rejuvenation, Regrowth, and Healing Touch with Intellect and Spirit gear. Rebirth to resurrect in combat. Feral tanks find groups instantly. Community",
+        "rich": "Healer: Rejuvenation, Regrowth, and Healing Touch with Intellect and Spirit gear. <img class=\"inline-ic\" src=\"assets/pdf-icons/599dd27d0e69.jpeg\" alt=\"\" loading=\"lazy\"> Rebirth to resurrect in combat. Feral tanks find groups instantly. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type the spell names exactly as they appear in YOUR client.",
+        "rich": "Type the spell names exactly as they appear in YOUR client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — One key for travel",
+        "rich": "Macro 1 — One key for travel",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [swimming] Aquatic Form; [outdoors] Travel Form; Cat Form",
+        "rich": "/cast [swimming] Aquatic Form; [outdoors] Travel Form; Cat Form",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Resurrect in or out of combat",
+        "rich": "Macro 2 — Resurrect in or out of combat",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [combat] Rebirth; Revive",
+        "rich": "/cast [combat] Rebirth; Revive",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Both are from Conquest Capped, with the Spanish spell names. Community",
+        "rich": "Both are from Conquest Capped, with the Spanish spell names. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — War Stomp in Bear Form",
+        "rich": "Macro 3 — War Stomp in Bear Form",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip War Stomp",
+        "rich": "#showtooltip War Stomp",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast War Stomp",
+        "rich": "/cast War Stomp",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "War Stomp can be used in Bear Form ⚠ (in original Classic it could). Suggested",
+        "rich": "War Stomp can be used in Bear Form ⚠ (in original Classic it could). <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Cat opener",
+        "rich": "Macro 4 — Cat opener",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Dash; Claw",
+        "rich": "/cast [stealth] Dash; Claw",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "15. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Druid"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Omen of Clarity active, Energy and mana to shapeshift, Lacerate stacks."
+          ],
+          [
+            "OmniCC",
+            "Cooldown countdown for Primal Bite, Feral Charge, War Stomp, and Enrage."
+          ],
+          [
+            "Plater Nameplates",
+            "Which enemies have your Moonfire or your bleed."
+          ],
+          [
+            "Leatrix Plus · Questie · GatherMate2 · Auctionator · Postal",
+            "Fast loot; quests; herbs; prices; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Cat Form",
+            "Cat Form",
+            "Cat Form"
+          ],
+          [
+            "Dire Bear Form",
+            "Dire Bear Form",
+            "Dire Bear Form"
+          ],
+          [
+            "Maul",
+            "Maul (in talent text)",
+            "Maul"
+          ],
+          [
+            "Swipe",
+            "Swipe",
+            "Swipe"
+          ],
+          [
+            "Dash",
+            "Pounce (in Brutal Impact text)",
+            "Pounce"
+          ],
+          [
+            "Shred · Rake · Claw",
+            "Shred / Rake / Claw",
+            "Shred · Rake · Claw"
+          ],
+          [
+            "Rip",
+            "Rend",
+            "Rip"
+          ],
+          [
+            "Prowl",
+            "Prowl",
+            "Prowl"
+          ],
+          [
+            "Moonfire",
+            "Moonfire",
+            "Moonfire"
+          ],
+          [
+            "Primal Bite · Shifting Power",
+            "—",
+            "Primal Bite · Shifting Power"
+          ],
+          [
+            "Rend and Tear",
+            "—",
+            "Rend and Tear"
+          ],
+          [
+            "War Stomp · Endurance · Cultivation",
+            "—",
+            "War Stomp · Endurance · Cultivation"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes by Blizzard (Nov 5 to Nov 20, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and rank levels), talent tree and wowsims / forever simulator data, and community guides (Conquest Capped, Maxroll, RankedBoost). Revised: Nov 21, 2026 (Wowhead Forever alternative build, Lexolas guide from Nov 19; Mobalytics from Nov 15).",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes by <span class=\"badge-src b\">Blizzard</span> (Nov 5 to Nov 20, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and rank levels), talent tree and wowsims / forever simulator data, and community guides (Conquest Capped, Maxroll, RankedBoost). Revised: Nov 21, 2026 (Wowhead Forever alternative build, Lexolas guide from Nov 19; Mobalytics from Nov 15).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

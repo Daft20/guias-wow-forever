@@ -1,0 +1,983 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Restoration (1–60)",
+        "rich": "Restoration (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Updated with the Nov 9, 10, and 11, 2026 hotfixes: Riptide, Water Shield, Mindfulness, Mana Tide Totem, gold saving, and leveling without getting stuck.",
+        "rich": "Updated with the Nov 9, 10, and 11, 2026 hotfixes: Riptide, Water Shield, Mindfulness, Mana Tide Totem, gold saving, and leveling without getting stuck.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever (the new Blizzard server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. The server launched on Nov 4 (build 1.60.1.70790). Previous version: Nov 7. This revision: Nov 15, 2026.",
+        "rich": "Guide made for WoW: Forever (the new <span class=\"badge-src b\">Blizzard</span> server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. The server launched on Nov 4 (build 1.60.1.70790). Previous version: Nov 7. This revision: Nov 15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard official notes · Community community databases or guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Spanish WoW Forever database names (Wowhead); equivalents at the end.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> official notes · <span class=\"badge-src c\">Community</span> community databases or guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Spanish WoW Forever database names (Wowhead); equivalents at the end.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Shaman and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Shaman</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Enhancement and Elemental (Dec 7):</b> <b>Maelstrom Weapon</b> adds up to <b>+9% spell hit</b> and <b>+15% damage</b> on Lightning Bolt at 5 stacks; <b>Call of Thunder</b> (Elemental) reduces the mana cost of Lightning Bolt and Chain Lightning by <b>50%</b>; Lightning Mastery drops to a 2 min CD.",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "In Enhancement your instant bolts miss less, and in Elemental you spend half as much mana."
+          ],
+          [
+            "<b>Restoration (Dec 15 maint.) and Windfury Totem (Dec 1):</b> <b>Riptide</b> drops to an <b>8 s</b> cooldown, applies an initial tick instantly, and increases its Chain Heal bonus to <b>+50%</b>; <b>Mana Tide Totem</b> grants +25% mana. Windfury Totem now properly adds its Attack Power.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 15</span>",
+            "Restoration gains a lot of responsiveness on the move for Barrow Deeps and Hyjal Summit."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "What's New in This Version",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What It Means (Restoration)"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\">",
+            "You can now have a weapon imbue and a weapon totem active at the same time.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Your <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Totem no longer overrides an Enhancement Shaman's weapon imbue in the party: melee players will want you in their group even more."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fixed rank 2 of <img class=\"inline-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\"> Flametongue Totem.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Fire totem option for caster groups."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enhancement tuned down (Stormstrike, Mental Dexterity, Maelstrom Weapon). Rage of the Storm (Shaman quest) changes from Intellect to 16 Strength.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "<span class=\"badge-src b\">Blizzard</span> wants Enhancement in Strength gear: less competition for Intellect and healing gear."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Confirmed data in the server database: Riptide costs 150 mana (not 230), heals 445 over 15 s, 40 yd range, and 12 s cooldown.",
+            "<span class=\"badge-src c\">Community</span>",
+            "Cheaper than the previous guide stated: use it on cooldown on the tank."
+          ],
+          [
+            "",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: grant gold. Alcaz Prison, The Shaper&#x27;s Terrace, and Deathless Marrow exist (Nov 9 hotfixes).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "As a healer you get into dungeons quickly: they now level you 50% faster than at launch."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ],
+          [
+            "",
+            "Fixed items: Channeler&#x27;s Ring grants spell power instead of spirit, and Blessed Band of Light loses its hit. Item names in English ⚠.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "You can trade Blessed Band of Light for a Channeler's Ring with Pix Xizzix; the swap cannot be undone."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Golden rule of totems",
+        "rich": "Golden rule of totems",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "1. Earth Totem (level 4, mandatory): Valley of Trials (Durotar), Canaga Earthcaller (42, 73), and Spirit Rock (44, 76).",
+        "rich": "1. Earth Totem (level 4, mandatory): Valley of Trials (Durotar), Canaga Earthcaller (42, 73), and Spirit Rock (44, 76).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Fire Totem (level 10, optional if leveling in a duo or dungeons): Razor Hill (54, 42) → The Barrens (55, 20) → Durotar (38, 58).",
+        "rich": "2. Fire Totem (level 10, optional if leveling in a duo or dungeons): Razor Hill (54, 42) → The Barrens (55, 20) → Durotar (38, 58).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Water Totem (level 20): for a healer, it's definitely worth it. Swart in Razor Hill → Islen Waterseer on the southern coast of The Barrens (65, 43) → Brine",
+        "rich": "3. Water Totem (level 20): for a healer, it's definitely worth it. Swart in Razor Hill → Islen Waterseer on the southern coast of The Barrens (65, 43) → Brine",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "in southern The Barrens (43, 77). Mana Spring Totem and Mana Tide Totem require it: the talent calls for the \"Water Totem\" tool Community. Coordinates from the original guide; Questie marks them. On Nov 11 Blizzard restored to bags the totems lost in the server crash.",
+        "rich": "in southern The Barrens (43, 77). <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Mana Spring Totem and <img class=\"inline-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\"> Mana Tide Totem require it: the talent calls for the &quot;Water Totem&quot; tool <span class=\"badge-src c\">Community</span>. Coordinates from the original guide; Questie marks them. On Nov 11 <span class=\"badge-src b\">Blizzard</span> restored to bags the totems lost in the server crash.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. Forever Changes for Shaman Restoration",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Riptide (capstone talent, level 40): 445 healing over 15 s, 150 mana, 12 s cooldown; your next Chain Heal on that target heals for +25% Community.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Riptide (capstone talent, level 40): 445 healing over 15 s, 150 mana, 12 s cooldown; your next <img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"> Chain Heal on that target heals for +25% <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Water Shield: 0 mana, 3 orbs, 10 min. Each hit taken or your critical strike consumes an orb and restores 2% of your maximum mana; at most one orb every 3.5 s Community.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\"> Water Shield: 0 mana, 3 orbs, 10 min. Each hit taken or your critical strike consumes an orb and restores 2% of your maximum mana; at most one orb every 3.5 s <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mana Tide Totem: row 4 (around level 25); 88 mana every 3 s to your party within 30 yd for 12 s; 5 min cooldown Community. Healing Way: the server database shows +33% to Healing Wave at 3/3; other community sources listed +8%. ⚠ Check the tooltip in your client.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\"> Mana Tide Totem: row 4 (around level 25); 88 mana every 3 s to your party within 30 yd for 12 s; 5 min cooldown <span class=\"badge-src c\">Community</span>. <img class=\"inline-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\"> Healing Way: the server database shows +33% to Healing Wave at 3/3; other community sources listed +8%. ⚠ Check the tooltip in your client.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mindfulness: 5% of your mana regeneration continues while casting, per point (15% at 3/3). Totemic Call brings your totems to your feet; totems last longer and have greater range. The 25% mana refund when recalling with Totemic Recall:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bf311cf9e6cc.jpeg\" alt=\"\" loading=\"lazy\"> Mindfulness: 5% of your mana regeneration continues while casting, per point (15% at 3/3). <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Call brings your totems to your feet; totems last longer and have greater range. The 25% mana refund when recalling with <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Recall:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Earth Shield does not exist in Forever. Tidal Focus: reduced mana cost on heals and, according to the server database, also +5% spell hit chance (previously ⚠, now Community).",
+        "rich": "Earth Shield does not exist in Forever. <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Tidal Focus: reduced mana cost on heals and, according to the server database, also +5% spell hit chance (previously ⚠, now <span class=\"badge-src c\">Community</span>).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Leveling: Lightning Bolt has higher base damage and a 2.5 s cast time; with Water Shield you kill smoothly in the open world.",
+        "rich": "Leveling: <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt has higher base damage and a 2.5 s cast time; with Water Shield you kill smoothly in the open world.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Orc Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blood Fury",
+            "Active · 15 s · 2 min",
+            "+10% Spell Power (and Attack Power) without reducing healing received <span class=\"badge-src b\">Blizzard</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shatter Curse",
+            "Active · 3 min",
+            "Removes curses and fears; −5% magic damage for 8 s <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hardiness",
+            "Passive",
+            "−20% stun duration."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Ability Catalog",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Talent",
+          "Ranks (Levels)",
+          "How It Works"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Wave",
+            "1, 6, 12, 18, 24, 32, 40, 48, 56, 60",
+            "Your main heal. With Improved Healing Wave 5/5, cast time drops by 0.5 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Riptide",
+            "Level 40",
+            "See section 1."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Chain Heal",
+            "40, 46, 54",
+            "Jumps to 3 allies; cast it on whoever has your Riptide (+25%)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Water Shield",
+            "Talent, level 20",
+            "Mana when taking hits or landing crits."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mana Tide Totem",
+            "Talent, row 4 (~25)",
+            "Mana for the entire party."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nature's Swiftness",
+            "Talent, ~30",
+            "Makes your next Nature spell with a cast time under 10 s instant; 3 min cooldown."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mana Spring Totem",
+            "Requires Water Totem",
+            "Regenerates party mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Totemic Call / Totemic Recall",
+            "22 / 20",
+            "Move and recall your totems."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Leveling 1–60 & Dungeon Healing",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Open world or duo with your Warlock Keep Water Shield up. Kill with Flame Shock + Lightning Bolt; every mob hit returns mana to you. Duo with an Affliction Warlock:",
+        "rich": "Open world or duo with your Warlock Keep Water Shield up. Kill with <img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock + <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt; every mob hit returns mana to you. Duo with an Affliction Warlock:",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "Riptide or Healing Wave on them so they can Life Tap comfortably. Since Nov 6 and Nov 10 their demons have more health (~+15%), making the duo more stable Blizzard.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Riptide or <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Healing Wave on them so they can Life Tap comfortably. Since Nov 6 and Nov 10 their demons have more health (~+15%), making the duo more stable <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Dungeons (now +50% experience)",
+        "rich": "Dungeons (now +50% experience)",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "1. Al empezar cada pull, planta",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mana Spring Totem and move it with Totemic Call. Ancestral Healing increases their armor after your crits (exact value ⚠).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Mana Spring Totem and move it with <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Call. <img class=\"inline-ic\" src=\"assets/pdf-icons/4a8c9c68af25.jpeg\" alt=\"\" loading=\"lazy\"> Ancestral Healing increases their armor after your crits (exact value ⚠).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Al tanque: mantén Mareas vivas y cúralo con Onda de curación.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "3. If the entire party takes damage,",
+        "rich": "3. If the entire party takes damage,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Chain Heal on whoever has your Riptide.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"> Chain Heal on whoever has your Riptide.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Emergencia:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Nature's Swiftness + Healing Wave (macro 1).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\"> Nature's Swiftness + Healing Wave (macro 1).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Key Gear (Original Guide)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dungeons confirmed by Blizzard: Wailing Caverns, Blackfathom Deeps, Scarlet Monastery, Zul&#x27;Farrak, Blackrock Depths, Stratholme, The Drowned City, Blackmaw Hold, Alcaz Prison, The Shaper&#x27;s Terrace, and Deathless Marrow. Krol&#x27;dok Stronghold: ⚠.",
+        "rich": "Dungeons confirmed by <span class=\"badge-src b\">Blizzard</span>: Wailing Caverns, Blackfathom Deeps, Scarlet Monastery, Zul&#x27;Farrak, Blackrock Depths, Stratholme, The Drowned City, Blackmaw Hold, Alcaz Prison, The Shaper&#x27;s Terrace, and Deathless Marrow. Krol&#x27;dok Stronghold: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Weapon / Slot",
+          "Where"
+        ],
+        "rows": [
+          [
+            "18–24",
+            "Crescent Staff / Dreamwalker Staff",
+            "Wailing Caverns and Blackfathom Deeps."
+          ],
+          [
+            "34– 40",
+            "Hand of Righteousness / Hypnotic Blade + shield",
+            "Scarlet Monastery; The Drowned City (since Nov 9 its creatures hit 30% softer, as intended)."
+          ],
+          [
+            "42– 50",
+            "Mail with Intellect/Healing",
+            "Zul&#x27;Farrak. Mail armor is learned at level 40."
+          ],
+          [
+            "55– 60",
+            "Crown of the Penitent, Red Dragonscale Breastplate",
+            "Stratholme, Blackrock Depths, Blackmaw Hold."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "6. Gold-Saving Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Training your entire class from 1 to 60 costs around 206–207 gold. Level 40 mount: exact cost ⚠.",
+        "rich": "Training your entire class from 1 to 60 costs around 206–207 gold. Level 40 mount: exact cost ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Totem",
+          "Up to Rank",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c8329b55337d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Wave, Chain Heal, Riptide, Mana Spring Totem, Ancestral Spirit",
+            "All ranks",
+            "Your core dungeon toolkit. Keep Healing Wave rank 4 and 6 on your bars for light damage."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Bolt and Flame Shock",
+            "All ranks",
+            "Your questing damage."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/eb52373a3ca8.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Utility totems (Tremor, Poison Cleansing, Disease Cleansing, Grounding)",
+            "Single rank",
+            "Cheap and they get you invited to groups."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8dde01cf28ae.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lesser Healing Wave",
+            "Do not buy until 50+",
+            "Riptide and regular Healing Wave are enough."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earth Shock and Frost Shock",
+            "Rank 1 only",
+            "Interrupt or slow with almost no mana."
+          ],
+          [
+            "",
+            "Do not buy: Windfury Weapon, Flametongue Weapon, Frostbrand Weapon, Rockbiter Weapon after 16, Fire Nova rank 3+, Magma Totem, Stoneclaw Totem rank 2+, Sentry Totem, Windwall Totem, resistance totems",
+            "—",
+            "You save that gold."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: level 48+ quests grant gold; vendor racial mounts are Bind on Pickup; minimum auction deposit set to 1 copper (new gold change since Nov 10).",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: level 48+ quests grant gold; vendor racial mounts are Bind on Pickup; minimum auction deposit set to 1 copper (new gold change since Nov 10).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (~38 Restoration / ~13 Elemental)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server talent tree (no point changes in this version).",
+        "rich": "Order validated against the server talent tree (no point changes in this version).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tidal Focus 5/5",
+            "Less mana on heals."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bf311cf9e6cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Awareness 3/3",
+            "15% mana regeneration while casting."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Healing Wave 2/5",
+            "Faster Healing Wave cast time."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Water Shield 1/1",
+            "Mana on hits taken and crits."
+          ],
+          [
+            "21–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Focus 3/3",
+            "70 % chance not to lose cast time when taking hits."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4a8c9c68af25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ancestral Healing 1/3",
+            "Extra armor after your crits."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mana Tide Totem 1/1",
+            "Mana for the party."
+          ],
+          [
+            "26–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tidal Mastery 4/5",
+            "Higher crit chance on heals."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nature's Swiftness 1/1",
+            "Instant spell."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Way 3/3",
+            "More healing from Healing Wave (value ⚠, see section 1)."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tidal Mastery 5/5",
+            "More crit."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Purification 5/5",
+            "+10% to your heals."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Riptide 1/1",
+            "See section 1."
+          ],
+          [
+            "41–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fc234e218e71.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Healing Wave 5/5, Restorative Totems 5/5, and the rest in Elemental (Concussion, Convection)",
+            "Adjust according to your client."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mining + Skinning (or Herbalism + Alchemy): ore and heavy leather go to the Auction House. Alchemy gives you mana potions. First Aid + Cooking. Blizzard: Lesser Spirit boot and bracer enchants now grant actual Spirit (previously they gave resistance).",
+        "rich": "Mining + Skinning (or Herbalism + Alchemy): ore and heavy leather go to the Auction House. Alchemy gives you mana potions. First Aid + Cooking. <span class=\"badge-src b\">Blizzard</span>: Lesser Spirit boot and bracer enchants now grant actual Spirit (previously they gave resistance).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Enchanting Blizzard: Journeyman Campfire Kit at Cooking 90; Legacy talents exist. Unconfirmed ⚠: Expert at 10, Artisan at 25, and Confirmed Legacy points per profession.",
+        "rich": "Enchanting <span class=\"badge-src b\">Blizzard</span>: Journeyman Campfire Kit at Cooking 90; Legacy talents exist. Unconfirmed ⚠: Expert at 10, Artisan at 25, and Confirmed Legacy points per profession.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Why Restoration Shaman Is So In-Demand",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Raids need multiple Shamans for their totems, Mana Tide, Riptide, and Chain Heal. Raids open on Dec 9 Community. You get into any dungeon quickly as a healer and, since Nov 9, dungeons grant 50% more experience.",
+        "rich": "Raids need multiple Shamans for their totems, Mana Tide, Riptide, and Chain Heal. Raids open on Dec 9 <span class=\"badge-src c\">Community</span>. You get into any dungeon quickly as a healer and, since Nov 9, dungeons grant 50% more experience.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Instant lifesaver",
+        "rich": "Macro 1 — Instant lifesaver",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Nature's Swiftness",
+        "rich": "#showtooltip Nature's Swiftness",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Nature's Swiftness",
+        "rich": "/cast Nature's Swiftness",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Healing Wave",
+        "rich": "/cast Healing Wave",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Mouseover Riptide",
+        "rich": "Macro 2 — Mouseover Riptide",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Riptide",
+        "rich": "#showtooltip Riptide",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][help,nodead][@player] Riptide",
+        "rich": "/cast [@mouseover,help,nodead][help,nodead][@player] Riptide",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mouseover Chain Heal",
+        "rich": "Macro 3 — Mouseover Chain Heal",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Chain Heal",
+        "rich": "#showtooltip Chain Heal",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][help,nodead][@player] Chain Heal",
+        "rich": "/cast [@mouseover,help,nodead][help,nodead][@player] Chain Heal",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Cheap interrupt",
+        "rich": "Macro 4 — Cheap interrupt",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Earth Shock",
+        "rich": "#showtooltip Earth Shock",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Earth Shock(Rango 1)",
+        "rich": "/cast Earth Shock(Rango 1)",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Healers"
+        ],
+        "rows": [
+          [
+            "Clique (or Grid2 / VuhDo)",
+            "Heal by clicking on party/raid frames."
+          ],
+          [
+            "WeakAuras",
+            "Water Shield orbs, Riptide, and Nature's Swiftness."
+          ],
+          [
+            "Plater · OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Postal",
+            "Interrupts with Earth Shock; totem timers; loot; quests; nodes; prices; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Healing Wave · Lesser Healing Wave",
+            "Healing Wave · Lesser Healing Wave",
+            "Healing Wave · Lesser Healing Wave"
+          ],
+          [
+            "Chain Heal",
+            "Chain Heal",
+            "Chain Heal"
+          ],
+          [
+            "Healing Way",
+            "Healing Way",
+            "Healing Way"
+          ],
+          [
+            "Mindfulness",
+            "Mindfulness",
+            "Mindfulness"
+          ],
+          [
+            "Nature's Swiftness",
+            "Nature's Swiftness",
+            "Nature&#x27;s Swiftness"
+          ],
+          [
+            "Tidal Mastery · Healing Focus",
+            "Tidal Mastery · Healing Focus",
+            "Tidal Mastery · Healing Focus"
+          ],
+          [
+            "Mana Tide Totem",
+            "Mana Tide Totem",
+            "Mana Tide Totem"
+          ],
+          [
+            "Totemic Recall",
+            "Totemic Recall",
+            "Totemic Recall"
+          ],
+          [
+            "Shatter Curse",
+            "Break Curse",
+            "Shatter Curse"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. It is not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 2 to 14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and talent tree), and community guides. Revision: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. It is not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 2 to 14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and talent tree), and community guides. Revision: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "Healing Priority Step by Step (1–60 & Raids)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official priority after the Dec 15 maintenance (Riptide on 8 s CD and +50% Chain Heal):",
+        "rich": "Official priority after the Dec 15 maintenance (Riptide on 8 s CD and +50% Chain Heal):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Party / raid preparation",
+        "rich": "<b>Party / raid preparation</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Keep Water Shield active at all times. Drop Mana Spring Totem (or Mana Tide at 60% party mana) + Windfury Totem (in melee groups) + Totemic Recall when moving forward.",
+        "rich": "Keep <b>Water Shield</b> active at all times. Drop <b>Mana Spring Totem</b> (or Mana Tide at 60% party mana) + Windfury Totem (in melee groups) + Totemic Recall when moving forward.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Healing priority (Tank)",
+        "rich": "<b>Healing priority (Tank)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Cast Riptide on cooldown (8 s) → use Lesser Healing Wave for quick damage or Healing Wave (mid rank) for big hits.",
+        "rich": "Cast <b>Riptide</b> on cooldown (8 s) → use <b>Lesser Healing Wave</b> for quick damage or <b>Healing Wave</b> (mid rank) for big hits.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Party / raid damage (AoE)",
+        "rich": "<b>Party / raid damage (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Apply Riptide to the most injured ally and follow up with Chain Heal on them to benefit from the +50% healing from the Dec 15 hotfix. Emergency: Nature's Swiftness + max rank Healing Wave.",
+        "rich": "Apply <b>Riptide</b> to the most injured ally and follow up with <b>Chain Heal</b> on them to benefit from the <b>+50% healing</b> from the Dec 15 hotfix. Emergency: <b>Nature's Swiftness</b> + max rank <b>Healing Wave</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

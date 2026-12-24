@@ -1,0 +1,1148 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Shadow Priest (1–60)",
+        "rich": "Shadow Priest (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Shadow Priest for leveling 1 to 60 in Forever: build with Spirit Tap and Shadowform, best race (Undead), and what changed with hotfixes verified through Dec 14–15, 2026.",
+        "rich": "Shadow Priest for leveling 1 to 60 in Forever: build with Spirit Tap and Shadowform, best race (Undead), and what changed with hotfixes verified through Dec 14–15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever (Blizzard's new server), patch 1.60.1, with verified hotfixes through December 14–15, 2026. New guide: November 13, 2026, updated November 15.",
+        "rich": "Guide made for WoW: Forever (<span class=\"badge-src b\">Blizzard</span>'s new server), patch 1.60.1, with verified hotfixes through December 14–15, 2026. New guide: November 13, 2026, updated November 15.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard confirmed in official notes · Community server database or community guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> server database or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Priest and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Priest</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Low-rank Shield and Discipline (Dec 11 & 15):</b> <b>Power Word: Shield</b> (R1–R9) increases by <b>+7% to +30%</b> while leveling (Dec 11). Since Dec 15, <b>Power Infusion</b> also always applies to the Priest themselves and empowers Shield; <b>Penance</b> +100% base healing and <b>Soul Warding</b> −60% mana cost.",
+            "<span class=\"badge-src b\">Blizzard Dec 11 & 15</span>",
+            "You level much more safely with a thicker Shield, and Discipline gets a huge spike at 60."
+          ],
+          [
+            "<b>Shadow and Undead (Dec 1–7):</b> Soulstone works after Spirit of Redemption, Shadow Focus properly applies to Mana Burn, and Touch of the Grave no longer breaks breakable crowd control.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 7</span>",
+            "Zero risk when using Psychic Scream or crowd control solo and in dungeons."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (Nov 6, 9, 10 & 11) for Priest",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Shadowform no longer breaks when casting <img class=\"inline-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\"> Fear Ward. <img class=\"inline-ic\" src=\"assets/pdf-icons/3f6c52512aee.jpeg\" alt=\"\" loading=\"lazy\"> Power Infusion now stays on allies.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "You can cast Fear Ward without leaving Shadowform."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1ed6809b2fb0.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"> Baffling Flash (Gnome) and the Holy talent <img class=\"inline-ic\" src=\"assets/pdf-icons/1ed6809b2fb0.jpeg\" alt=\"\" loading=\"lazy\"> Twilight Focus now work in Shadowform.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Does not affect Undead or this build; useful if you play Gnome on Alliance."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c8336e2ff380.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The Revelation enchant ⚠ no longer triggers from <img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Vampiric Embrace heals. <img class=\"inline-ic\" src=\"assets/pdf-icons/c8336e2ff380.jpeg\" alt=\"\" loading=\"lazy\"> Holy Nova unlearns properly when removing the talent.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Nothing to do."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sparklance Wand ⚠ now deals Arcane damage (previously Nature).",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Wand is more useful against enemies resistant to Nature."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/52f8e97343c6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: +50% experience per enemy (Nov 9). Almost all level 48+ quests now also grant gold (Nov 10). Racial vendor mounts are now bind on pickup (Nov 10).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away: holding onto them is no longer worth it. Dungeons are more rewarding than at launch."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05e5cca09c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tailoring: wool, silk, and mageweave bags require 1 more bolt and have more slots (Red and Green Woolen Bag: 10; Green and Black Silk Pack: 12; Red Mageweave Bag: 14).",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Bags are worth more: buy them or ask a tailor to craft them."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/604ff0866439.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Grenades: vendors pay 1 silver 25 copper for them (previously 5 silver). Enchanting boots and bracers with Lesser Spirit now actually grants Spirit (previously granted resistance). Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing armor.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Do not craft those pieces to vendor them. Grenades are meant to be used, not vendored."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Analysis: how to level a Priest right now. The hotfixes only fixed Shadow bugs, so the analysis is based on how Forever has worked since launch Community:",
+        "rich": "Analysis: how to level a Priest right now. The hotfixes only fixed Shadow bugs, so the analysis is based on how Forever has worked since launch <span class=\"badge-src c\">Community</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shadow is the leveling spec: Shadow Word: Pain, Mind Blast, and Mind Flay kill quickly, and Spirit Tap restores your mana after every kill. Shadowform is in row 7 (you need 30 points in Shadow). Conquest Capped takes it at 40; in this build it comes at 42 because we put points into Wand Specialization first (see variants).",
+        "rich": "Shadow is the leveling spec: Shadow Word: Pain, Mind Blast, and Mind Flay kill quickly, and <img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\"> Spirit Tap restores your mana after every kill. Shadowform is in row 7 (you need 30 points in Shadow). Conquest Capped takes it at 40; in this build it comes at 42 because we put points into Wand Specialization first (see variants).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Wands changed: they do not scale with spell power and require standing still for 0.5 s. They are still your cheap finisher, but no longer your main damage. Shadow Word: Death (32) is a strong execute, though if it doesn't kill the target it deals backlash damage to you ⚠ (see catalog).",
+        "rich": "Wands changed: they do not scale with spell power and require standing still for 0.5 s. They are still your cheap finisher, but no longer your main damage. Shadow Word: Death (32) is a strong execute, though if it doesn't kill the target it deals backlash damage to you ⚠ (see catalog).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Penance is a Discipline talent at 30 and Improved Power Word: Shield is in row 3: options for a Priest who wants to heal in dungeons.",
+        "rich": "Penance is a Discipline talent at 30 and Improved Power Word: Shield is in row 3: options for a Priest who wants to heal in dungeons.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/402e4a8281db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The &quot;The Quick and the Dead&quot; Legacy (English name ⚠) now properly reduces the mana cost of <img class=\"inline-ic\" src=\"assets/pdf-icons/402e4a8281db.jpeg\" alt=\"\" loading=\"lazy\"> Divine Spirit.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "If you have that Legacy perk, Divine Spirit costs less mana."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ],
+          [
+            "",
+            "Fixed items: Channeler&#x27;s Ring grants spell power instead of spirit, and Blessed Band of Light loses its hit. Item names in English ⚠.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "You can trade Blessed Band of Light for a Channeler's Ring with Pix Xizzix; the swap cannot be undone."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Lesser Heal and Power Word: Fortitude from level 1. At 4, Level 1–9 (Tirisfal Glades): Smite, Shadow Word: Pain; at 6, Power Word: Shield; at 8, Renew and Fade. Get a wand as soon as possible.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5960ca4c5289.jpeg\" alt=\"\" loading=\"lazy\"> Lesser Heal and <img class=\"inline-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"> Power Word: Fortitude from level 1. At 4, Level 1–9 (Tirisfal Glades): <img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Smite, <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Pain; at 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Power Word: Shield; at 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\"> Renew and <img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\"> Fade. Get a wand as soon as possible.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mind Blast and Touch of Weakness at 10, Inner Fire at 12, Psychic Scream at 14. Talents: Spirit",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Mind Blast and <img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Touch of Weakness at 10, <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Inner Fire at 12, <img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"> Psychic Scream at 14. Talents: Spirit",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 10–19:",
+        "rich": "Level 10–19:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tap. Flash Heal and Level 20: Mind Flay, Devouring Plague, Dark Sacrifice.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Tap. <img class=\"inline-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\"> Flash Heal and Level 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\"> Mind Flay, <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Plague, <img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Dark Sacrifice.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–30: Improved Mind Flay and Shadow Weaving.",
+        "rich": "Level 20–30: Improved Mind Flay and Shadow Weaving.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Vampiric Embrace at 30. Shadow Word: Death at 32, Silence at 36. Shadowform at 42.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Vampiric Embrace at 30. <img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Death at 32, <img class=\"inline-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\"> Silence at 36. <img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Shadowform at 42.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 30–42:",
+        "rich": "Level 30–42:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 43–60: Macabre Inspiration, Premature Death, and Devouring Contagion. Quests from level 48 onward: now reward gold (Nov 10).",
+        "rich": "Level 43–60: Macabre Inspiration, Premature Death, and Devouring Contagion. Quests from level 48 onward: now reward gold (Nov 10).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Priest in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Devouring Plague is available to all Priests at level 20; the Devouring Contagion talent reduces its cost and spreads it. Community (database and simulator) Racial spells by race: Undead, Touch of Weakness and Dark Sacrifice; Troll, Hex of Weakness and Shadowguard; Night Elf, Starshards and Elune's Grace; Dwarf, Chastise and Desperate Prayer; Gnome, Confounding Flash. Community (simulator) Penance, Divine Aegis, Renewed Hope, and Twin Disciplines (Discipline); New talents:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Plague is available to all Priests at level 20; the <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Contagion talent reduces its cost and spreads it. <span class=\"badge-src c\">Community</span> (database and simulator) Racial spells by race: Undead, Touch of Weakness and Dark Sacrifice; Troll, Hex of Weakness and Shadowguard; Night Elf, Starshards and Elune's Grace; Dwarf, Chastise and Desperate Prayer; Gnome, Confounding Flash. <span class=\"badge-src c\">Community</span> (simulator) <img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\"> Penance, Divine Aegis, Renewed Hope, and Twin Disciplines (Discipline); New talents:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Macabre Inspiration, Devouring Contagion, and Premature Death (Shadow); Prayer of Mending and Litany of Light (Holy). Improved Power Word: Shield moved down to row 3. Community Wands: do not scale with spell power and require standing still for 0.5 s before shooting. Community Training cost: 206-207 gold from 1 to 60 for all classes. Community",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5bed2f347ebb.jpeg\" alt=\"\" loading=\"lazy\"> Macabre Inspiration, <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Contagion, and <img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Premature Death (Shadow); Prayer of Mending and Litany of Light (Holy). Improved Power Word: Shield moved down to row 3. <span class=\"badge-src c\">Community</span> Wands: do not scale with spell power and require standing still for 0.5 s before shooting. <span class=\"badge-src c\">Community</span> Training cost: 206-207 gold from 1 to 60 for all classes. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Undead Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Touch of the Grave",
+            "Passive · 15 s",
+            "Your spells and attacks have a 30% chance to drain health from the target, up to 5% of your maximum health (at most once every 15 s). <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cannibalize",
+            "Active · 2 min · 10 s",
+            "7% health and 7% mana every 2 s for 10 s near a humanoid or undead corpse (5 yd); moving cancels it. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Will of the Forsaken",
+            "Active · 2 min",
+            "Instantly removes charm, fear, and sleep effects. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/96a693f89f2e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Underwater Breathing",
+            "Passive",
+            "+300% underwater breath duration."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Touch of Weakness and Dark Sacrifice",
+            "Priest Spells",
+            "Only learned by Undead Priests (see catalog). <span class=\"badge-src c\">Community</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Why Undead? Race Comparison for Priest",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Race",
+          "Useful Racials",
+          "What It Gives You"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Undead (recommended)",
+            "Cannibalize, Touch of the Grave, Will of the Forsaken, Touch of Weakness, and Dark Sacrifice.",
+            "The top Priest race on community tier lists (PvE and PvP). For leveling: extra mana from Dark Sacrifice and Cannibalize, plus Will against fears. <span class=\"badge-src c\">Community</span> (RankedBoost)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Troll",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/f799edff66c5.jpeg\" alt=\"\" loading=\"lazy\"> Berserking (+10% casting speed for 15 s), <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Shadowguard, and <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\"> Hex of Weakness.",
+            "The Conquest Capped leveling guide prefers Troll for leveling and Undead for PvP. Equally solid option."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Gnome / Human (Alliance)",
+            "Gnome: <img class=\"inline-ic\" src=\"assets/pdf-icons/b10ca8d9c6da.jpeg\" alt=\"\" loading=\"lazy\"> Confounding Flash (works in Shadowform since Nov 11). Human: The Human Spirit.",
+            "Best Alliance races. Same build."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "The difference between races is small: the build and rotation are the same. Community",
+        "rich": "The difference between races is small: the build and rotation are the same. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "4. Spell Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Word: Pain",
+            "4, 10, 18, 26, 34, 42, 50, 58",
+            "Your opening spell on every enemy."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Power Word: Shield",
+            "6, 12, 18, 24, 30, 36, 42, 48, 54, 60",
+            "Absorbs damage and prevents spell interruption. Weakened Soul 15 s. 4 s cooldown."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mind Blast",
+            "10, 16, 22, 28, 34, 40, 46, 52, 58",
+            "Hard hit with an 8 s cooldown. Generates high threat."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mind Flay (talent)",
+            "20 (talent), 28, 36, 44, 52, 60",
+            "Channeled spell that slows by 50%."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Devouring Plague",
+            "20, 28, 36, 44, 52, 60",
+            "In Forever all Priests get it (not just Undead): 24 s of damage that heals you."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Word: Death",
+            "32, 40, 48, 56",
+            "Instant execute, 18 s cooldown. If it doesn't kill the target, you take backlash damage: the database says 30% of your max health; Conquest Capped says 10% ⚠. Use it only as a finisher."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Penance (Discipline talent)",
+            "30 (talent), 40, 50, 60",
+            "Damage or healing over 2 s. Not included in this build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Renew (8…) and Flash Heal (20…)",
+            "Renew: 8, 14, 20…, 60 · Flash: 20, 26…, 56",
+            "Heals between fights (outside Shadowform)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Inner Fire (12…) and Power Word: Fortitude (1…)",
+            "Inner Fire: 12, 20, 30, 40, 50, 60 · Fortitude: 1, 12, 24, 36, 48, 60",
+            "Always active."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Psychic Scream (14…) and Fade (8…)",
+            "Scream: 14, 28, 42, 56",
+            "Scream causes 2 nearby enemies to flee for 8 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Touch of Weakness and Dark Sacrifice (Undead only)",
+            "Touch: 10, 20, 30, 40, 50, 60 · Sacrifice: 20, 30, 40, 50, 60",
+            "Touch: the next melee hit you take deals damage and lowers the enemy's Attack Power for 2 min. Dark Sacrifice: converts health into mana over 15 s (10 min cooldown; rank 1: 440 health for 440 + your Spirit). <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wand (Shoot)",
+            "—",
+            "Does not scale with spell power and requires standing still for 0.5 s before shooting. <span class=\"badge-src c\">Community</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation (Single Target)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1 to 19 Shadow Word: Pain from range. 1. Mind Blast (from level 10) while the enemy walks toward you. 2. Power Word: Shield when it reaches you: prevents pushback.",
+        "rich": "Level 1 to 19 <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Pain from range. 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Mind Blast (from level 10) while the enemy walks toward you. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Power Word: Shield when it reaches you: prevents pushback.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Finish with your wand (",
+        "rich": "4. Finish with your wand (",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shoot). Level 20 onward",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8e60d1da62c9.jpeg\" alt=\"\" loading=\"lazy\"> Shoot). Level 20 onward",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Before pulling:",
+        "rich": "1. Before pulling:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Power Word: Shield if the enemy is tough. Mind Flay until it dies (slows by 50%). 2. Shadow Word: Pain → Mind Blast → Devouring Plague on high-health enemies (heals you).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cf826ae49dd.jpeg\" alt=\"\" loading=\"lazy\"> Power Word: Shield if the enemy is tough. <img class=\"inline-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\"> Mind Flay until it dies (slows by 50%). 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Pain → <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Mind Blast → <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Plague on high-health enemies (heals you).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3.",
+        "rich": "3.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Finisher: Wand, or from Lvl 32",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Shadow Word: Death only if it is guaranteed to kill.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Death only if it is guaranteed to kill.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. From Lvl 42, in",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Shadowform: same rotation, spending half the mana. Drop form only to heal. With Spirit Tap active (after each kill), pull the next enemy right away: you regenerate mana while casting. Community (Conquest Capped) With",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\"> Shadowform: same rotation, spending half the mana. Drop form only to heal. With <img class=\"inline-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\"> Spirit Tap active (after each kill), pull the next enemy right away: you regenerate mana while casting. <span class=\"badge-src c\">Community</span> (Conquest Capped) With",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Two or More Enemies",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Two enemies: Pain both, Shield, Mind Flay the first one, and Psychic Scream if both reach melee range. With Devouring Contagion (50), if the first dies with Plague on it, it jumps to 2 nearby enemies.",
+        "rich": "Two enemies: Pain both, Shield, Mind Flay the first one, and <img class=\"inline-ic\" src=\"assets/pdf-icons/78aa25430e34.jpeg\" alt=\"\" loading=\"lazy\"> Psychic Scream if both reach melee range. With <img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Contagion (50), if the first dies with Plague on it, it jumps to 2 nearby enemies.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Silence for casters or healers. Touch of Weakness always up: lowers the Attack Power of whoever hits you. If you run out of mana: Cannibalize near a humanoid corpse or Dark Sacrifice.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\"> Silence for casters or healers. <img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Touch of Weakness always up: lowers the Attack Power of whoever hits you. If you run out of mana: <img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Cannibalize near a humanoid corpse or <img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Dark Sacrifice.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (42 Shadow / 9 Discipline)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Improved Mind Flay requires Mind Flay and Shadowform requires Vampiric Embrace. Suggested based on Conquest Capped (early Spirit Tap and Wand Specialization, full Shadow with Shadowform).",
+        "rich": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Improved Mind Flay requires Mind Flay and Shadowform requires Vampiric Embrace. <span class=\"badge-src n\">Suggested</span> based on Conquest Capped (early Spirit Tap and Wand Specialization, full Shadow with Shadowform).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aedf019d4794.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Spirit Tap 5/5",
+            "After killing a non-trivial enemy: +100% Spirit for 15 s and 50% of your mana regeneration continues while casting. This is what lets you chain pulls without drinking."
+          ],
+          [
+            "15–16",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Shadow Word: Pain 2/2",
+            "+6 s duration on <img class=\"inline-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Word: Pain: more damage for the same mana."
+          ],
+          [
+            "17–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c98a4870bcc6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Focus 3/5",
+            "Higher Shadow hit chance. Completes the 10 points needed for Mind Flay."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mind Flay 1/1",
+            "3 s channeled spell that slows by 50%: your filler spell and your way of keeping enemies at range."
+          ],
+          [
+            "21–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/578cb73fffa3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wand Specialization 2/2 (Discipline)",
+            "+25% wand damage. In Forever, wands do not scale with spell power: this talent is how you upgrade them."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9b9018a98174.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Mind Flay 2/2",
+            "Each tick of Mind Flay deals 20% more damage than the previous one. Requires Mind Flay."
+          ],
+          [
+            "25–26",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c98a4870bcc6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Focus 5/5",
+            "Full Shadow spell hit."
+          ],
+          [
+            "27–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/25c58acca1f8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Weaving 3/3",
+            "Each Shadow spell adds +2% Shadow damage taken to the target (stacks up to 5 times, 15 s)."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vampiric Embrace 1/1",
+            "Your Shadow damage heals the party for 20% for 30 s. With Spirit Tap, it also triggers Spirit when the enemy dies. Prerequisite for Shadowform."
+          ],
+          [
+            "31–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Mind Blast 5/5",
+            "Lower cooldown on <img class=\"inline-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"> Mind Blast: more burst casts per fight."
+          ],
+          [
+            "36",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/48df82a99477.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Silence 1/1",
+            "Silences for 5 s: shuts down healers and casters."
+          ],
+          [
+            "37–41",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f73882fb5456.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Darkness 5/5",
+            "+10% Shadow damage."
+          ],
+          [
+            "42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86025fcadc44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadowform 1/1",
+            "+10% Shadow damage, −50% mana cost on all your Shadow spells, +100% Shadow critical strike damage, and −15% physical damage taken. You cannot heal while in this form."
+          ],
+          [
+            "43–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5bed2f347ebb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Macabre Inspiration 5/5",
+            "Mind Blast and a full Mind Flay channel grant +15% Spirit to you and your party for 10 s."
+          ],
+          [
+            "48–49",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9afe3fbc28c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Premature Death 2/2",
+            "+30% critical strike chance for Shadow Word: Death against enemies at 20% health or below."
+          ],
+          [
+            "50–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Devouring Contagion 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/23eb75e33156.jpeg\" alt=\"\" loading=\"lazy\"> Devouring Plague costs 50% less and jumps to 2 nearby enemies if the target dies with it."
+          ],
+          [
+            "52–53",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e11e6b4d80dc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Reach 2/2",
+            "+20% range on your Shadow spells."
+          ],
+          [
+            "54–58",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c713322ccb2a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Twin Disciplines 5/5 (Discipline)",
+            "+5% damage on your instant-cast spells (Pain, Death, Plague)."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d77cfd9a217.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mental Strength 2/5 (Discipline)",
+            "More Intellect. Finishes the 51 points: 42 Shadow / 9 Discipline."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Some client tooltips show \"0%\" on multi-rank talents (tooltip scaling bug); the actual effect works. Variants Community Suggested Shadowform right at 40: save Wand Specialization for 41–42.",
+        "rich": "Some client tooltips show &quot;0%&quot; on multi-rank talents (tooltip scaling bug); the actual effect works. Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> Shadowform right at 40: save Wand Specialization for 41–42.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Discipline / Shadow hybrid from 10 to 40 (Conquest Capped): Wand Specialization, Spirit Tap, and Meditation; respec to full Shadow at 40. Dungeon healer: Discipline with Penance (30) and Improved Power Word: Shield.",
+        "rich": "Discipline / Shadow hybrid from 10 to 40 (Conquest Capped): Wand Specialization, Spirit Tap, and Meditation; respec to full Shadow at 40. Dungeon healer: Discipline with <img class=\"inline-ic\" src=\"assets/pdf-icons/bd5e328d7d1b.jpeg\" alt=\"\" loading=\"lazy\"> Penance (30) and Improved Power Word: Shield.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "\"Talented\" Legacy talent ⚠: 5 extra points early; unlocks Mind Flay and Shadowform earlier.",
+        "rich": "&quot;Talented&quot; Legacy talent ⚠: 5 extra points early; unlocks Mind Flay and Shadowform earlier.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Gear, Stats & Wands",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Priority: Spell Power → Spirit (once you have 40–50 spell power, Spirit is worth just as much or more) → Intellect → Stamina. Community Community-recommended wands: Lesser Magic Wand ⚠ (5) and Greater Magic Wand ⚠ (13) from Enchanting; Gravestone Scepter ⚠ (18–25, Blackfathom Deeps).",
+        "rich": "Priority: Spell Power → Spirit (once you have 40–50 spell power, Spirit is worth just as much or more) → Intellect → Stamina. <span class=\"badge-src c\">Community</span> Community-recommended wands: Lesser Magic Wand ⚠ (5) and Greater Magic Wand ⚠ (13) from Enchanting; Gravestone Scepter ⚠ (18–25, Blackfathom Deeps).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Green gear \"of the Owl\" and \"of the Sorcerer\" ⚠ are the best for leveling. Since Nov 10, Enchant Boots and Bracers - Lesser Spirit properly grant Spirit.",
+        "rich": "Green gear &quot;of the Owl&quot; and &quot;of the Sorcerer&quot; ⚠ are the best for leveling. Since Nov 10, Enchant Boots and Bracers - Lesser Spirit properly grant Spirit.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49702719fb9a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/341a1b7d2b25.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ba0e8a290d22.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pain, Mind Blast, Mind Flay, Power Word: Shield, Devouring Plague, Shadow Word: Death",
+            "Yes, always."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/076111175638.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Inner Fire, Fortitude, Renew, Flash Heal",
+            "Yes, whenever you can."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f171725e0282.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0a78a7752447.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Smite, Holy Fire, Heal, Greater Heal, Prayer of Healing",
+            "Skip if you are only leveling as Shadow. Buy them if you plan to heal dungeons."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Enchanting: cloth gear with Spirit and spell power, plus your own wands. Community Tailoring + Tailoring bags after Nov 11 Blizzard: more slots, though 1 extra bolt of cloth.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\"> Enchanting: cloth gear with Spirit and spell power, plus your own wands. <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/23ccf13a487c.jpeg\" alt=\"\" loading=\"lazy\"> Tailoring + <img class=\"inline-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\"> Tailoring bags after Nov 11 <span class=\"badge-src b\">Blizzard</span>: more slots, though 1 extra bolt of cloth.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "First Aid: bandages to save mana. Recommended Legacy talents Community: \"Thrill of Adventure\" ⚠ (English name): at 5/5, each non-trivial enemy kill outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. \"Talented\" ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it up (for example, Blacksmithing at 150 and Alchemy at 225).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c46a5a902d3.jpeg\" alt=\"\" loading=\"lazy\"> First Aid: bandages to save mana. Recommended Legacy talents <span class=\"badge-src c\">Community</span>: &quot;Thrill of Adventure&quot; ⚠ (English name): at 5/5, each non-trivial enemy kill outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. &quot;Talented&quot; ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it up (for example, Blacksmithing at 150 and Alchemy at 225).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community",
+        "rich": "<span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Horde)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Tirisfal Glades (Undead); Durotar if you are a Troll"
+          ],
+          [
+            "10–20",
+            "The Barrens, Silverpine Forest"
+          ],
+          [
+            "20–30",
+            "Stonetalon Mountains, Ashenvale, Hillsbrad Foothills"
+          ],
+          [
+            "30–40",
+            "Thousand Needles, Desolace, Arathi Highlands, Stranglethorn Vale"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, The Hinterlands, Badlands"
+          ],
+          [
+            "50–60",
+            "Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Western and Eastern Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Why Undead Is the Best Priest Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dark Sacrifice and Cannibalize: two extra mana sources that no other race has together. Will of the Forsaken against fears and Touch of the Grave to recover health.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47afb797ae31.jpeg\" alt=\"\" loading=\"lazy\"> Dark Sacrifice and <img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Cannibalize: two extra mana sources that no other race has together. <img class=\"inline-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\"> Will of the Forsaken against fears and <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\"> Touch of the Grave to recover health.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Touch of Weakness: less damage taken from melee enemies. If you prefer Troll, the build and rotation are the same.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/88bad1f034f9.jpeg\" alt=\"\" loading=\"lazy\"> Touch of Weakness: less damage taken from melee enemies. If you prefer Troll, the build and rotation are the same.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. Group & Dungeon Play",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Power Word: Fortitude on the whole party and Vampiric Embrace on the boss: your damage heals the party. Wait for the tank to build threat: Mind Blast generates a lot.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/62264e38f051.jpeg\" alt=\"\" loading=\"lazy\"> Power Word: Fortitude on the whole party and <img class=\"inline-ic\" src=\"assets/pdf-icons/475b0cb6cecd.jpeg\" alt=\"\" loading=\"lazy\"> Vampiric Embrace on the boss: your damage heals the party. Wait for the tank to build threat: Mind Blast generates a lot.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "If the healer goes down, drop Shadowform and heal with Renew and Flash Heal. Fade if an enemy targets you.",
+        "rich": "If the healer goes down, drop Shadowform and heal with Renew and Flash Heal. <img class=\"inline-ic\" src=\"assets/pdf-icons/92f830306665.jpeg\" alt=\"\" loading=\"lazy\"> Fade if an enemy targets you.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type the spell names exactly as they appear in YOUR client.",
+        "rich": "Type the spell names exactly as they appear in YOUR client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Mouseover Shield (or self)",
+        "rich": "Macro 1 — Mouseover Shield (or self)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Power Word: Shield",
+        "rich": "#showtooltip Power Word: Shield",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "rich": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Non-canceling Wand",
+        "rich": "Macro 2 — Non-canceling Wand",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mouseover Pain on enemy",
+        "rich": "Macro 3 — Mouseover Pain on enemy",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shadow Word: Pain",
+        "rich": "#showtooltip Shadow Word: Pain",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Shadow Word: Pain",
+        "rich": "/cast [@mouseover,harm,nodead][] Shadow Word: Pain",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Silence focus target",
+        "rich": "Macro 4 — Silence focus target",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Silence",
+        "rich": "#showtooltip Silence",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@focus,harm,nodead][] Silence",
+        "rich": "/cast [@focus,harm,nodead][] Silence",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Suggested",
+        "rich": "<span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "15. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Priest"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Spirit Tap active, Weakened Soul, Pain, and Plague on the target."
+          ],
+          [
+            "OmniCC",
+            "Cooldown countdown for Mind Blast, Death, Psychic Scream, and Silence."
+          ],
+          [
+            "Plater Nameplates",
+            "Shows which enemies have your Pain on them."
+          ],
+          [
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Fast loot; quests; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Mind Flay",
+            "Mind Flay (in the Improved Mind Flay tooltip)",
+            "Mind Flay"
+          ],
+          [
+            "Shadow Word: Pain",
+            "Shadow Word: Pain",
+            "Shadow Word: Pain"
+          ],
+          [
+            "Power Word: Shield",
+            "Power Word: Shield",
+            "Power Word: Shield"
+          ],
+          [
+            "Vampiric Embrace",
+            "Vampiric Embrace",
+            "Vampiric Embrace"
+          ],
+          [
+            "Shadowform",
+            "Shadowform",
+            "Shadowform"
+          ],
+          [
+            "Spirit Tap",
+            "Spirit Tap",
+            "Spirit Tap"
+          ],
+          [
+            "Smite",
+            "Smite",
+            "Smite"
+          ],
+          [
+            "Touch of Weakness · Dark Sacrifice",
+            "—",
+            "Touch of Weakness · Dark Sacrifice"
+          ],
+          [
+            "Confounding Flash · Twilight Focus",
+            "—",
+            "Confounding Flash · Twilight Focus"
+          ],
+          [
+            "Will of the Forsaken · Cannibalize · Touch of the Grave",
+            "—",
+            "Will of the Forsaken · Cannibalize · Touch of the Grave"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 5–14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels for each rank), talent tree and data from the wowsims / forever simulator, and community guides (Conquest Capped, Maxroll, RankedBoost). Revision: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 5–14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels for each rank), talent tree and data from the wowsims / forever simulator, and community guides (Conquest Capped, Maxroll, RankedBoost). Revision: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

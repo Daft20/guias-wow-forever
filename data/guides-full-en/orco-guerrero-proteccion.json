@@ -1,0 +1,1336 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Protection (1–60)",
+        "rich": "Protection (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Shield Warrior is the safest and fastest way to level a Warrior in Forever: Protection questing build, best race (Orc), and what changed with hotfixes verified through Dec 14–15, 2026.",
+        "rich": "Shield Warrior is the safest and fastest way to level a Warrior in Forever: Protection questing build, best race (Orc), and what changed with hotfixes verified through Dec 14–15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide built for WoW: Forever (Blizzard's new server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. New guide: Nov 13, 2026, updated Nov 17.",
+        "rich": "Guide built for WoW: Forever (<span class=\"badge-src b\">Blizzard</span>'s new server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. New guide: Nov 13, 2026, updated Nov 17.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard confirmed in official notes · Community server database or community guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> server database or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between Dec 1 and Dec 15, 2026 for Warrior and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>Dec 1 and Dec 15, 2026</b> for <b>Warrior</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Arms and Fury (Dec 15 maint.):</b> <b>Spear Strike</b> now <b>generates 15 rage</b> (instead of costing 15) and hits extra hard against physical absorbs; <b>Mortal Strike</b> increases to <b>150%</b> weapon damage; <b>Enrage</b> is reworked (30% chance after any hit = +2–10%; 100% after a crit = +5–25%).",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Huge buff for Fury/Arms at 60 and against Mage/Priest shields; Protection keeps its 1–60 route intact."
+          ],
+          [
+            "<b>Defense Enchants:</b> Enchanting bracers and neck with Minor Deflection increases to <b>+5 Defense</b> (was +2).",
+            "<span class=\"badge-src b\">Blizzard Dec 9</span>",
+            "Good budget option if you are tanking 50+ dungeons and prepping for raids."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (Nov 6, 9, 10 & 11) for Warrior",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arms: <img class=\"inline-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\"> Sweeping Strikes no longer consumes charges if it doesn't hit a second target.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Only affects the Arms variant: you can now activate it before grouping two enemies without wasting it."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap no longer displays its duration on the enemy in the Cooldown Manager; only its cooldown.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "To see if the effect is still active, look at the enemy (or use WeakAuras)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The tooltip for <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Reckless Strikes now states that it triggers <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Gore Drinker (it already did).",
+            "<span class=\"badge-src b\">Blizzard Nov 6</span>",
+            "Nothing: it was just a tooltip update."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The Cooldown Manager now accurately displays crowd control duration even with diminishing returns or reductions like the Orc racial.",
+            "<span class=\"badge-src b\">Blizzard Nov 6</span>",
+            "You now see the actual remaining stun duration with <img class=\"inline-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\"> Hardiness."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ce4a98d003c2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Coarse Grinding Stone ⚠ now levels Blacksmithing up to 90 (was 75). Bloody Claws of Attack ⚠ now properly grant +1 Fist Weapon skill.",
+            "<span class=\"badge-src b\">Blizzard Nov 10 & 11</span>",
+            "Blacksmithing is cheaper to level early on."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/99a8cbe0db97.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/974fde96a46e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: +50% experience per enemy (Nov 9). Almost all level 48+ quests now also grant gold (Nov 10). Racial vendor mounts are now bind on pickup (Nov 10).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away: holding onto them is no longer worth it. Dungeons are more rewarding than at launch."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f0f36ba3070c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tailoring: wool, silk, and mageweave bags require 1 more bolt and have more slots (Red and Green Woolen Bag: 10; Green and Black Silk Pack: 12; Red Mageweave Bag: 14).",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Bags are worth more: buy them or ask a tailor to craft them."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f8882829ae4a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2e29715fb47d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Grenades: vendors pay 1 silver 25 copper for them (previously 5 silver). Enchanting boots and bracers with Lesser Spirit now actually grants Spirit (previously granted resistance). Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing armor.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Do not craft those pieces to vendor them. Grenades are meant to be used, not vendored."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Analysis: why Protection is best for leveling. Hotfixes barely touched Warrior, so this analysis is based on how Forever has worked since launch Community:",
+        "rich": "Analysis: why Protection is best for leveling. Hotfixes barely touched Warrior, so this analysis is based on how Forever has worked since launch <span class=\"badge-src c\">Community</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rage no longer depends on damage dealt: each hit grants a fixed amount based on weapon speed. A shield Warrior no longer gets rage-starved. Your shield generates rage:",
+        "rich": "Rage no longer depends on damage dealt: each hit grants a fixed amount based on weapon speed. A shield Warrior no longer gets rage-starved. Your shield generates rage:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shield Specialization (rage on block) and Master of Defense (rage on dodge or parry). The more you get hit, the more rage you generate. Revenge hits hard, and Improved Revenge boosts it by 60%.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\"> Shield Specialization (rage on block) and <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Master of Defense (rage on dodge or parry). The more you get hit, the more rage you generate. <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revenge hits hard, and <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Improved Revenge boosts it by 60%.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Thunder Clap works in Defensive Stance and scales with Attack Power. Victory Rush (20) heals you for 10% after each kill: you barely need to eat between fights. Fury (dual-wield, Hurricane, and Bloodthirst at 40) is the alternative if you prefer more damage and care less about safety. The Conquest Capped guide suggests Protection from 16 to 30, then continuing as Protection or switching to Fury.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap works in Defensive Stance and scales with Attack Power. <img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Victory Rush (20) heals you for 10% after each kill: you barely need to eat between fights. Fury (dual-wield, Hurricane, and Bloodthirst at 40) is the alternative if you prefer more damage and care less about safety. The Conquest Capped guide suggests Protection from 16 to 30, then continuing as Protection or switching to Fury.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 16",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Legacy: fixed an issue where Revered Champion wouldn't offer Legacy of Valor ⚠ to eligible Warriors.",
+            "<span class=\"badge-src b\">Blizzard Nov 16</span>",
+            "If he didn't offer it before, talk to him again."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fury: <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Heroic Strike and Cleave now properly trigger Unbridled Wrath ⚠ and <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Reckless Strikes, and no longer consume Flurry charges.",
+            "<span class=\"badge-src b\">Blizzard Nov 16</span>",
+            "Only affects the Fury variant: Heroic Strike and Cleave are good rage dumps again. The Protection build does not change."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/12f642394aff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Berserker Rage now properly removes Sap.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "In PvP, Berserker Rage breaks you out of a Rogue's Sap."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–9 (Valley of Trials, Durotar): Heroic Strike and Battle Shout from level 1. At 4, Charge and Rend; at 6, Thunder Clap; at 8, Hamstring. Equip a shield right away if you find one.",
+        "rich": "Level 1–9 (Valley of Trials, Durotar): <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Heroic Strike and <img class=\"inline-ic\" src=\"assets/pdf-icons/b0b10da12987.jpeg\" alt=\"\" loading=\"lazy\"> Battle Shout from level 1. At 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Charge and <img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\"> Rend; at 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap; at 8, Hamstring. Equip a shield right away if you find one.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 10–15: Defensive Stance, Taunt,",
+        "rich": "Level 10–15: Defensive Stance, Taunt,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sunder Armor and Bloodthirst at 10. Talents: Improved Rend. Revenge and Tactical Mastery at 14.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a15565db2c2b.jpeg\" alt=\"\" loading=\"lazy\"> Sunder Armor and <img class=\"inline-ic\" src=\"assets/pdf-icons/162d096879f5.jpeg\" alt=\"\" loading=\"lazy\"> Bloodthirst at 10. Talents: Improved Rend. <img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\"> Revenge and <img class=\"inline-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\"> Tactical Mastery at 14.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 16–20:",
+        "rich": "Level 16–20:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shield Block at 16 and permanent switch to Defensive Stance. At 20: Victory Rush, Cleave, and Retaliation.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Shield Block at 16 and permanent switch to Defensive Stance. At 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Victory Rush, Cleave, and Retaliation.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–30:",
+        "rich": "Level 20–30:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Vanguard at 28: Charge without leaving Defensive Stance. Execute at 24, Shield Wall at 28. At 30: Berserker Stance and Intercept (class quest in original Classic ⚠).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguard at 28: Charge without leaving Defensive Stance. Execute at 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/2fc2cae587b8.jpeg\" alt=\"\" loading=\"lazy\"> Shield Wall at 28. At 30: Berserker Stance and Intercept (class quest in original Classic ⚠).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 30–43: Concussion Blow, Focused Rage, and",
+        "rich": "Level 30–43: Concussion Blow, Focused Rage, and",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bastion. Shield Slam at 43.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastion. <img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Shield Slam at 43.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 44–60: dungeon defense (Anticipation, Defiance) and Cruelty. Quests 48+: now award gold (Nov 10).",
+        "rich": "Level 44–60: dungeon defense (Anticipation, Defiance) and Cruelty. Quests 48+: now award gold (Nov 10).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Warrior in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Rage normalized by weapon speed: slow and fast hits generate the same rage per second. Community Tactical Mastery is baseline (level 14): you retain up to 10 rage when switching stances.",
+        "rich": "Rage normalized by weapon speed: slow and fast hits generate the same rage per second. <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\"> Tactical Mastery is baseline (level 14): you retain up to 10 rage when switching stances.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Victory Rush heals 10% health for all Warriors starting at 20. New talents: Spear Strike (Arms), Reckless Strikes, Gore Drinker, Lingering Rage, and Furious Precision (Fury), Vanguard, Master of Defense, Bastion, and Focused Rage (Protection). Community (server tree) Retaliation: 15 min cooldown, no longer shared with Recklessness or Shield Wall.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Victory Rush heals 10% health for all Warriors starting at 20. New talents: <img class=\"inline-ic\" src=\"assets/pdf-icons/17989ddc9d9e.jpeg\" alt=\"\" loading=\"lazy\"> Spear Strike (Arms), <img class=\"inline-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"> Reckless Strikes, <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Gore Drinker, Lingering Rage, and Furious Precision (Fury), Vanguard, <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Master of Defense, <img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastion, and <img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\"> Focused Rage (Protection). <span class=\"badge-src c\">Community</span> (server tree) Retaliation: 15 min cooldown, no longer shared with Recklessness or Shield Wall.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Thunder Clap works in Defensive Stance and scales with Attack Power. Rend scales with Attack Power and can critically strike. Training cost: 206–207 gold from 1 to 60 for all classes. Community",
+        "rich": "Thunder Clap works in Defensive Stance and scales with Attack Power. Rend scales with Attack Power and can critically strike. Training cost: 206–207 gold from 1 to 60 for all classes. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Orc Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blood Fury",
+            "Active · 15 s · 2 min",
+            "+10% Attack Power (and Spell Power) for 15 s. <span class=\"badge-src b\">Blizzard</span> <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hardiness",
+            "Passive",
+            "−20% stun duration. <span class=\"badge-src b\">Blizzard</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4054c1906c94.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shatter Curse",
+            "Active · 3 min",
+            "Instantly removes curses and fears and reduces magic damage taken by 5% for 8 s. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b8666e61465f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Command",
+            "Passive",
+            "+5% pet damage. Useless for Warrior."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Why Orc? Race Comparison for Warrior",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Race",
+          "Useful Racials",
+          "What It Gives You"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Orc (recommended)",
+            "Blood Fury, Hardiness, and Shatter Curse.",
+            "Best all-around option: damage every 2 min, shorter stuns, and magic defense. <span class=\"badge-src c\">Community</span> (Conquest Capped, RankedBoost)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e72fc819ad81.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/23e8ca3ec107.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Troll",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/e72fc819ad81.jpeg\" alt=\"\" loading=\"lazy\"> Berserking (+10% attack speed for 15 s), Beast Slaying, and <img class=\"inline-ic\" src=\"assets/pdf-icons/23e8ca3ec107.jpeg\" alt=\"\" loading=\"lazy\"> Regeneration.",
+            "Very comfortable for leveling: less time spent eating."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c93e9421d42.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/14f024340a4d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tauren",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c93e9421d42.jpeg\" alt=\"\" loading=\"lazy\"> Stamina (+5% health) and <img class=\"inline-ic\" src=\"assets/pdf-icons/14f024340a4d.jpeg\" alt=\"\" loading=\"lazy\"> War Stomp (stuns 5 enemies for 2 s).",
+            "Good for tanking packs."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8a9acf394236.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Night Elf (Alliance)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/8a9acf394236.jpeg\" alt=\"\" loading=\"lazy\"> Light of Elune (+10% crit for 15 s) and Quickness (+2% speed) ⚠.",
+            "Best Alliance option alongside Human. Same build."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "The difference between races is small: the build and rotation are the same. Community",
+        "rich": "The difference between races is small: the build and rotation are the same. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "4. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Charge",
+            "4, 26, 46",
+            "Open every fight with rage and a stun. With <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguard (28) you can use it in Defensive Stance."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rend",
+            "4, 10, 20, 30, 40, 50, 60",
+            "In Forever it scales with Attack Power and can critically strike. Use it on enemies that will live 9 s or longer."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Thunder Clap",
+            "6, 18, 28, 38, 48, 58",
+            "Hits 4 enemies and slows their attacks by 20% for 10 s. Works in Defensive Stance. 6 s cooldown."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8db6935c0e63.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ae81ceb96a9d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Defensive Stance, Taunt, and Sunder Armor",
+            "10 (Sunder: 10, 22, 34, 46, 58)",
+            "Your main stance from 16 onward. In original Classic, Defensive Stance came from a level 10 class quest ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Revenge",
+            "14, 24, 34, 44, 54, 60",
+            "After blocking, dodging, or parrying. 5 rage and 5 s cooldown. With Improved Revenge it is your hardest-hitting ability."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/778cdea35464.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tactical Mastery",
+            "14",
+            "Now baseline for all Warriors: you retain up to 10 rage when switching stances <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Block",
+            "16",
+            "+75% block chance for 7 s, up to 2 blocks. 10 rage, 5 s cooldown. Off the global cooldown: use it whenever it's ready."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Victory Rush",
+            "20",
+            "Heals 10% of your max health after killing an enemy that yields experience (20 s window to use, 30 s cooldown). Free. Use it after every kill."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Heroic Strike",
+            "1, 8, 16, 24, 32, 40, 48, 56, 60",
+            "Spend excess rage when the enemy drops below 50%."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b0b10da12987.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Battle Shout and Demoralizing Shout",
+            "Battle: 1, 12, 22, 32, 42, 52, 60 · Demoralizing: 14, 24, 34, 44, 54",
+            "Keep Battle Shout active at all times. Use Demoralizing Shout on tough enemies and packs (it does not generate threat on pull)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Bash",
+            "12, 32, 52",
+            "Interrupts spells. With the talent it also silences."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2fc2cae587b8.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9c39d0eae07c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Wall (28) and Retaliation (20)",
+            "Single rank",
+            "Retaliation has a 15 min cooldown and no longer shares a cooldown with Recklessness or Shield Wall <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Slam (talent)",
+            "43 (talent), 48, 54, 60",
+            "Damage + block value; high threat."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17989ddc9d9e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Spear Strike (new Arms talent)",
+            "Talent",
+            "75% weapon damage, +75% against giants, dragonkin, and mounted enemies (dismounts them). Battle Stance. Not included in this build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c208dbcd8ee2.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reckless Strikes and Gore Drinker (new Fury talents)",
+            "Talents",
+            "Reckless Strikes: your next 4 attacks grant 5 extra rage (costs 25% of base health). Gore Drinker: after Berserker Rage, Bloodthirst, Reckless Strikes, etc., your next 3 attacks heal 1% of your max health. For the Fury variant."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c903a07fda26.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d39c47e6c85f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Whirlwind (36) and Execute (24, 32, 40, 48, 56)",
+            "Berserker / Battle Stance",
+            "For the Fury or Arms variant. Berserker Stance and Berserker Rage unlock at 30."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation (Protection)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1 to 15 (before full shield setup) Charge from range (Battle Stance). 1. Rend if the enemy will live 9 s or longer. 2. Heroic Strike with excess rage; Thunder Clap if there are 2 enemies.",
+        "rich": "Level 1 to 15 (before full shield setup) <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Charge from range (Battle Stance). 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/d43e9595eb84.jpeg\" alt=\"\" loading=\"lazy\"> Rend if the enemy will live 9 s or longer. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Heroic Strike with excess rage; <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap if there are 2 enemies.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "3. Level 16 onward (Defensive Stance) Charge (from Battle Stance until 28; with Vanguard, directly in Defensive Stance).",
+        "rich": "3. Level 16 onward (Defensive Stance) <img class=\"inline-ic\" src=\"assets/pdf-icons/026fa44ff53d.jpeg\" alt=\"\" loading=\"lazy\"> Charge (from Battle Stance until 28; with <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguard, directly in Defensive Stance).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Open with",
+        "rich": "1. Open with",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shield Block whenever it's ready: it is off the global cooldown and every block gives you rage. 2. Revenge whenever it lights up. 3. Thunder Clap and Demoralizing Shout on tough enemies and always against 2 or more enemies.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Shield Block whenever it's ready: it is off the global cooldown and every block gives you rage. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/e7dd3ed8e591.jpeg\" alt=\"\" loading=\"lazy\"> Revenge whenever it lights up. 3. <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap and <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Shout on tough enemies and always against 2 or more enemies.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Sunder Armor; then Heroic Strike when the enemy drops below 50%. Shield Bash to interrupt",
+        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/a15565db2c2b.jpeg\" alt=\"\" loading=\"lazy\"> Sunder Armor; then <img class=\"inline-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"> Heroic Strike when the enemy drops below 50%. <img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\"> Shield Bash to interrupt",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Ira sobrante:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "casters. Shield Slam every 6 s, prioritized over Sunder.",
+        "rich": "casters. <img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Shield Slam every 6 s, prioritized over Sunder.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. From Lvl 43 onward:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Victory Rush (heals 10%).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5c1bb52c2772.jpeg\" alt=\"\" loading=\"lazy\"> Victory Rush (heals 10%).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Después de cada muerte:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blood Fury and Last Stand in tough fights. Shield Wall if a pull goes wrong. Community (Conquest Capped)",
+        "rich": "Blood Fury and Last Stand in tough fights. Shield Wall if a pull goes wrong. <span class=\"badge-src c\">Community</span> (Conquest Capped)",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Multiple Enemies at Once",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Packs of 2 to 4: Charge the first one, Thunder Clap and Demoralizing Shout right away, Shield Block on every cooldown, and Revenge whenever it procs. Cleave (20) with excess rage. With Master of Defense and Shield Specialization, more enemies = more rage.",
+        "rich": "Packs of 2 to 4: Charge the first one, <img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap and <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Shout right away, <img class=\"inline-ic\" src=\"assets/pdf-icons/1e41038af7d8.jpeg\" alt=\"\" loading=\"lazy\"> Shield Block on every cooldown, and Revenge whenever it procs. Cleave (20) with excess rage. With <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Master of Defense and <img class=\"inline-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\"> Shield Specialization, more enemies = more rage.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Thunder Clap only hits 4 enemies: don't pull more than 4 until you have good gear. Concussion Blow (33) and Shield Bash for the caster in the pack; Last Stand if health drops fast.",
+        "rich": "Thunder Clap only hits 4 enemies: don't pull more than 4 until you have good gear. <img class=\"inline-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\"> Concussion Blow (33) and <img class=\"inline-ic\" src=\"assets/pdf-icons/db959365cbd1.jpeg\" alt=\"\" loading=\"lazy\"> Shield Bash for the caster in the pack; <img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\"> Last Stand if health drops fast.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (43 Protection / 5 Fury / 3 Arms)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Master of Defense requires Shield Specialization 5/5 and Shield Slam requires Concussion Blow. Suggested based on Conquest Capped's questing build (Improved Rend, Cruelty, Shield Specialization, Improved Revenge, Master of Defense, Vanguard, and from 31 to 60, Focused Rage, Bastion, and Shield Slam).",
+        "rich": "Order validated against the server talent tree: each tier requires 5 more points than the previous one; Master of Defense requires Shield Specialization 5/5 and Shield Slam requires Concussion Blow. <span class=\"badge-src n\">Suggested</span> based on Conquest Capped's questing build (Improved Rend, Cruelty, Shield Specialization, Improved Revenge, Master of Defense, Vanguard, and from 31 to 60, Focused Rage, Bastion, and Shield Slam).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–12",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ce6a228c1ddb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Rend 3/3 (Arms)",
+            "More bleed damage from <img class=\"inline-ic\" src=\"assets/pdf-icons/ce6a228c1ddb.jpeg\" alt=\"\" loading=\"lazy\"> Rend. In Forever, Rend scales with Attack Power and can critically strike <span class=\"badge-src c\">Community</span>: it's your best damage from 10 to 15."
+          ],
+          [
+            "13–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9d23af00ffd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Specialization 5/5",
+            "Higher shield block chance and 5 rage every time you block (database). Works as soon as you equip a shield, even before you have Shield Block."
+          ],
+          [
+            "18–20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Revenge 3/3",
+            "+60% <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Revenge damage (database and Conquest Capped). Revenge becomes your main attack."
+          ],
+          [
+            "21–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Thunder Clap 2/3",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"> Thunder Clap costs less rage. In Forever it works in Defensive Stance, scales with Attack Power, and slows attacks by 20% <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Master of Defense 2/2",
+            "5 rage when you dodge or parry with a shield (Conquest Capped). Requires Shield Specialization 5/5."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Thunder Clap 3/3",
+            "Thunder Clap even cheaper: use it in every fight against 2 or more enemies."
+          ],
+          [
+            "26–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Bloodrage 2/2",
+            "More rage from <img class=\"inline-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\"> Bloodthirst to open fights without Charge."
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vanguard 1/1",
+            "Charge in Defensive Stance: you no longer switch stances to open and you keep your built-up rage between fights."
+          ],
+          [
+            "29–30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c4f136214d85.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Shield Bash 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/c4f136214d85.jpeg\" alt=\"\" loading=\"lazy\"> Shield Bash silences for 3 s: casters can no longer run away or heal."
+          ],
+          [
+            "31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Last Stand 1/1",
+            "+30% max health for 20 s (3 min cooldown). Your emergency button."
+          ],
+          [
+            "32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Sunder Armor 1/3",
+            "Completes the 20 points needed for tier 5."
+          ],
+          [
+            "33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concussion Blow 1/1",
+            "Stuns for 5 s (45 s cooldown). Prerequisite for Shield Slam."
+          ],
+          [
+            "34–36",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Focused Rage 3/3",
+            "−3 rage cost on your offensive abilities (Revenge, Sunder, Heroic Strike, Shield Slam)."
+          ],
+          [
+            "37–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Sunder Armor 3/3",
+            "−3 rage cost on <img class=\"inline-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\"> Sunder Armor: spend excess rage on Sunder."
+          ],
+          [
+            "39–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bastion 4/5",
+            "More damage while wearing a shield (up to +10% at 5/5). You need 30 points in Protection for Shield Slam."
+          ],
+          [
+            "43",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shield Slam 1/1",
+            "Shield strike that scales with your block value and dispels 1 magic effect (50%). 6 s cooldown. Next ranks at the trainer: 48, 54, and 60."
+          ],
+          [
+            "44",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bastion 5/5",
+            "+10% to all your damage with a shield."
+          ],
+          [
+            "45–49",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/494ea357d1ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Anticipation 5/5",
+            "+20 Defense: fewer hits and crits taken."
+          ],
+          [
+            "50–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/15b8838cc05b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Defiance 3/3",
+            "+15% threat in Defensive Stance with a shield. For tanking high-level dungeons."
+          ],
+          [
+            "53–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca712bb8110a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Shield Wall 2/2",
+            "Greatly reduces the cooldown of <img class=\"inline-ic\" src=\"assets/pdf-icons/ca712bb8110a.jpeg\" alt=\"\" loading=\"lazy\"> Shield Wall."
+          ],
+          [
+            "55–59",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cruelty 5/5 (Fury)",
+            "+5% melee critical strike chance."
+          ],
+          [
+            "60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a26a89e07630.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Will 1/5",
+            "Reduces stun and fear duration. Finishes all 51 points: 43 Protection / 5 Fury / 3 Arms."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Alternative build: for solo leveling or dungeon tanking Community Suggested Solo questing (32 Protection / 19 Fury / 0 Arms): from 10 to 40 it's the same Protection talents, but in this order:",
+        "rich": "Alternative build: for solo leveling or dungeon tanking <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> Solo questing (32 Protection / 19 Fury / 0 Arms): from 10 to 40 it's the same Protection talents, but in this order:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shield Specialization 10–14, Improved Bloodrage 15–16, Improved Revenge 17–19, Improved Thunder Clap 20–22, Last Stand 23, Master of Defense 24 and 26, Vanguard 25, Improved Sunder Armor 27–29, Concussion Blow 30, Wall Focused Rage 33–35, Bastion 36–39, and Shield Slam at 40 (three levels earlier). From 41 to 60 Improved Shield 31–32, Cruelty 41–45, Unbridled Wrath 46–50, Blood Craze 51–53 ⚠, Enrage 54–58, Bastion 5/5 at 59, and Lingering everything goes into Fury:",
+        "rich": "Shield Specialization 10–14, <img class=\"inline-ic\" src=\"assets/pdf-icons/88cba5128b87.jpeg\" alt=\"\" loading=\"lazy\"> Improved Bloodrage 15–16, <img class=\"inline-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"> Improved Revenge 17–19, <img class=\"inline-ic\" src=\"assets/pdf-icons/da5e7e9ab419.jpeg\" alt=\"\" loading=\"lazy\"> Improved Thunder Clap 20–22, <img class=\"inline-ic\" src=\"assets/pdf-icons/ee63691f91df.jpeg\" alt=\"\" loading=\"lazy\"> Last Stand 23, <img class=\"inline-ic\" src=\"assets/pdf-icons/671863bb8e1b.jpeg\" alt=\"\" loading=\"lazy\"> Master of Defense 24 and 26, <img class=\"inline-ic\" src=\"assets/pdf-icons/2a20259a791b.jpeg\" alt=\"\" loading=\"lazy\"> Vanguard 25, <img class=\"inline-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\"> Improved Sunder Armor 27–29, <img class=\"inline-ic\" src=\"assets/pdf-icons/7f7c080f9dd9.jpeg\" alt=\"\" loading=\"lazy\"> Concussion Blow 30, Wall <img class=\"inline-ic\" src=\"assets/pdf-icons/8124e5519b8b.jpeg\" alt=\"\" loading=\"lazy\"> Focused Rage 33–35, <img class=\"inline-ic\" src=\"assets/pdf-icons/4f161737049c.jpeg\" alt=\"\" loading=\"lazy\"> Bastion 36–39, and <img class=\"inline-ic\" src=\"assets/pdf-icons/1a6a23df77d4.jpeg\" alt=\"\" loading=\"lazy\"> Shield Slam at 40 (three levels earlier). From 41 to 60 Improved Shield 31–32, <img class=\"inline-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\"> Cruelty 41–45, Unbridled Wrath 46–50, Blood Craze 51–53 ⚠, Enrage 54–58, Bastion 5/5 at 59, and Lingering everything goes into Fury:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rage 1/5 at 60. You kill faster and don't use the 3 Arms points. Tanking dungeons: use the table above (43 Protection), with Anticipation and Defiance for more defense and threat.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8ec9885984a7.jpeg\" alt=\"\" loading=\"lazy\"> Rage 1/5 at 60. You kill faster and don't use the 3 Arms points. Tanking dungeons: use the table above (43 Protection), with Anticipation and Defiance for more defense and threat.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Both builds reach Shield Slam with the same Protection core. The one above is safer; the alternative kills faster. The tooltips for Unbridled Wrath, Enrage, and Blood Craze aren't in the sources I used yet: read them in your client.",
+        "rich": "Both builds reach Shield Slam with the same Protection core. The one above is safer; the alternative kills faster. The tooltips for Unbridled Wrath, Enrage, and Blood Craze aren't in the sources I used yet: read them in your client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Effects and percentages come from the WoW Forever database. Some client tooltips show \"0%\" on multi-rank talents (a tooltip scaling bug); the actual effect works.",
+        "rich": "Effects and percentages come from the WoW Forever database. Some client tooltips show &quot;0%&quot; on multi-rank talents (a tooltip scaling bug); the actual effect works.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Variants Community Suggested Dual-wield Fury (20–60): Cruelty, Furious Precision (+10% off-hand hit chance), Dual Wield Specialization, Lingering Gore Drinker, and Bloodthirst at 40. Whirlwind at 36. More damage, less safety.",
+        "rich": "Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> Dual-wield Fury (20–60): Cruelty, Furious Precision (+10% off-hand hit chance), Dual Wield Specialization, Lingering <img class=\"inline-ic\" src=\"assets/pdf-icons/758411272700.jpeg\" alt=\"\" loading=\"lazy\"> Gore Drinker, and <img class=\"inline-ic\" src=\"assets/pdf-icons/1cfd9ded14d4.jpeg\" alt=\"\" loading=\"lazy\"> Bloodthirst at 40. Whirlwind at 36. More damage, less safety.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rage, Arms with a two-handed weapon: Sweeping Strikes and Whirlwind with a slow weapon (for example, Ravager ⚠). Since Nov 10, Sweeping Strikes no longer loses charges.",
+        "rich": "Rage, Arms with a two-handed weapon: <img class=\"inline-ic\" src=\"assets/pdf-icons/d87c788fe43d.jpeg\" alt=\"\" loading=\"lazy\"> Sweeping Strikes and Whirlwind with a slow weapon (for example, Ravager ⚠). Since Nov 10, Sweeping Strikes no longer loses charges.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Legacy Talent \"Talented\" ⚠: 5 extra points early; lets you pick up Vanguard and Shield Slam earlier.",
+        "rich": "Legacy Talent &quot;Talented&quot; ⚠: 5 extra points early; lets you pick up Vanguard and Shield Slam earlier.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Gear, Stats & Weapons",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Protection: Stamina first (more health = more healing from Victory Rush and Thrill of Adventure), then Strength and Agility. Spirit helps regenerate health out of combat. Community Fury / Arms: Strength, then Agility (crit); some Spirit.",
+        "rich": "Protection: Stamina first (more health = more healing from Victory Rush and Thrill of Adventure), then Strength and Agility. Spirit helps regenerate health out of combat. <span class=\"badge-src c\">Community</span> Fury / Arms: Strength, then Agility (crit); some Spirit.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Your shield matters as much as your weapon: its armor reduces physical damage (~8%) and every block grants rage. Upgrade it just as diligently as your weapon. Fast weapon (1.3–1.7 speed) with a sharpening stone: flat bonuses apply more often and normalized rage no longer penalizes speed.",
+        "rich": "Your shield matters as much as your weapon: its armor reduces physical damage (~8%) and every block grants rage. Upgrade it just as diligently as your weapon. Fast weapon (1.3–1.7 speed) with a sharpening stone: flat bonuses apply more often and normalized rage no longer penalizes speed.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Always keep a sharpening stone or weightstone applied. Community-recommended weapon upgrades: Cruel Barb ⚠ (17–20), Wingblade ⚠ (18–22), Whirlwind Axe ⚠ (30–36), Ravager ⚠ (38–45).",
+        "rich": "Always keep a sharpening stone or weightstone applied. Community-recommended weapon upgrades: Cruel Barb ⚠ (17–20), Wingblade ⚠ (18–22), Whirlwind Axe ⚠ (30–36), Ravager ⚠ (38–45).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level up your weapon skill on easy enemies for each new weapon before using it in real fights.",
+        "rich": "Level up your weapon skill on easy enemies for each new weapon before using it in real fights.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/131ffd870f50.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0374aabbaf3f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6ccc62bd3ea3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Revenge, Thunder Clap, Sunder Armor, Shield Slam, Battle Shout, Rend",
+            "Yes, always."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4fda621b57e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Heroic Strike, Demoralizing Shout, Charge",
+            "Yes, though if you're tight on gold, train them after the ones above."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a9ca898cfe1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d39c47e6c85f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec1de8a379e5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Overpower, Execute, Cleave, Slam, Hamstring, Mocking Blow",
+            "Only rank 1 if you play Protection."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mining + Blacksmithing: sharpening stones and weightstones so you always have one active. Since Nov 10, Coarse Sharpening Stone levels Blacksmithing up to 90. Community Skinning early on to fund abilities and bags; you can swap it for Mining later.",
+        "rich": "Mining + Blacksmithing: sharpening stones and weightstones so you always have one active. Since Nov 10, Coarse Sharpening Stone levels Blacksmithing up to 90. <span class=\"badge-src c\">Community</span> Skinning early on to fund abilities and bags; you can swap it for Mining later.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Herbalism + Alchemy: healing potions and Agility elixirs. Engineering: bombs to split packs; very strong in PvP at 60. First Aid, Fishing, and Cooking always up to date: free bandages and food.",
+        "rich": "Herbalism + Alchemy: healing potions and Agility elixirs. Engineering: bombs to split packs; very strong in PvP at 60. <img class=\"inline-ic\" src=\"assets/pdf-icons/d45f94ef0f15.jpeg\" alt=\"\" loading=\"lazy\"> First Aid, Fishing, and Cooking always up to date: free bandages and food.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Recommended Legacy Talents Community: \"Thrill of Adventure\" ⚠: at 5/5, each kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. \"Talented\" ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it up (for example, Blacksmithing to 150 and Alchemy to 225)",
+        "rich": "Recommended Legacy Talents <span class=\"badge-src c\">Community</span>: &quot;Thrill of Adventure&quot; ⚠: at 5/5, each kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. &quot;Talented&quot; ⚠ grants 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it up (for example, Blacksmithing to 150 and Alchemy to 225)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community",
+        "rich": "<span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Horde)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Durotar (Valley of Trials), Tirisfal Glades if you start as Undead"
+          ],
+          [
+            "10–20",
+            "The Barrens, Silverpine Forest"
+          ],
+          [
+            "20–30",
+            "Stonetalon Mountains, Ashenvale, Hillsbrad Foothills"
+          ],
+          [
+            "30–40",
+            "Thousand Needles, Desolace, Arathi Highlands, Stranglethorn Vale"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, The Hinterlands, Badlands"
+          ],
+          [
+            "50–60",
+            "Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Western and Eastern Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped route, tested up to 30 in beta; 30 to 60 follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm (13–18), the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep (~22), Blackfathom Deeps (23–25), and the new City of Dalaran ⚠ (English names of the new dungeons). Run each dungeon once for its quests and weapon: in Forever, dungeon quests give half the bonus experience they used to. When a zone turns green, move to a new zone: lower-level mobs give less XP.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Why Orc Is the Best Warrior Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blood Fury: +10% Attack Power every 2 minutes, right when you need it in tough fights. Hardiness: −20% stun duration, great for elites, dungeons, and PvP. Shatter Curse: removes curses and fears and reduces magic damage.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/82626b38be75.jpeg\" alt=\"\" loading=\"lazy\"> Blood Fury: +10% Attack Power every 2 minutes, right when you need it in tough fights. <img class=\"inline-ic\" src=\"assets/pdf-icons/f02cd29c7ea5.jpeg\" alt=\"\" loading=\"lazy\"> Hardiness: −20% stun duration, great for elites, dungeons, and PvP. <img class=\"inline-ic\" src=\"assets/pdf-icons/4054c1906c94.jpeg\" alt=\"\" loading=\"lazy\"> Shatter Curse: removes curses and fears and reduces magic damage.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "You start in Durotar, right next to Orgrimmar and its Warrior trainer.",
+        "rich": "You start in Durotar, right next to Orgrimmar and its Warrior trainer.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. Group & Dungeon Play (Tank)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Protection tanks find groups instantly. Community Tab-target so every enemy gets a Sunder or Revenge. Taunt whenever an enemy goes for the healer.",
+        "rich": "Protection tanks find groups instantly. <span class=\"badge-src c\">Community</span> Tab-target so every enemy gets a Sunder or Revenge. Taunt whenever an enemy goes for the healer.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Demoralizing Shout: generates no threat. Don't open with Pull casters with a ranged weapon and line-of-sight behind a wall so they come to you. Defiance for extra threat.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Demoralizing Shout: generates no threat. Don't open with <img class=\"inline-ic\" src=\"assets/pdf-icons/1ac24c0b8a5e.jpeg\" alt=\"\" loading=\"lazy\"> Pull casters with a ranged weapon and line-of-sight behind a wall so they come to you. <img class=\"inline-ic\" src=\"assets/pdf-icons/15b8838cc05b.jpeg\" alt=\"\" loading=\"lazy\"> Defiance for extra threat.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "From 50 onward:",
+        "rich": "From 50 onward:",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type the spell names exactly as they appear in YOUR client.",
+        "rich": "Type the spell names exactly as they appear in YOUR client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Charge with auto-attack",
+        "rich": "Macro 1 — Charge with auto-attack",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Charge",
+        "rich": "/cast Charge",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Battle Shout only if missing",
+        "rich": "Macro 2 — Battle Shout only if missing",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nobuff:Battle Shout] Battle Shout",
+        "rich": "/cast [nobuff:Battle Shout] Battle Shout",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mouseover Taunt",
+        "rich": "Macro 3 — Mouseover Taunt",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack [harm,nodead]",
+        "rich": "/startattack [harm,nodead]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Defensive Stance",
+        "rich": "/cast Defensive Stance",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead] Taunt",
+        "rich": "/cast [@mouseover,harm,nodead] Taunt",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "All three macros are from the Conquest Capped guide, with Spanish names. Community",
+        "rich": "All three macros are from the Conquest Capped guide, with Spanish names. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Blood Fury + Revenge",
+        "rich": "Macro 4 — Blood Fury + Revenge",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Revenge",
+        "rich": "#showtooltip Revenge",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Revenge",
+        "rich": "/cast Revenge",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Blood Fury is off the global cooldown. If they don't work together in your client, separate them ⚠. Suggested",
+        "rich": "Blood Fury is off the global cooldown. If they don't work together in your client, separate them ⚠. <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "15. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Warrior"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Large alert for Revenge ready, Shield Block active, and Victory Rush available."
+          ],
+          [
+            "OmniCC",
+            "Cooldown countdown for Shield Slam, Thunder Clap, Concussion Blow, and Last Stand."
+          ],
+          [
+            "Plater Nameplates",
+            "You can see who is missing Sunder or Thunder Clap and who is going for the healer."
+          ],
+          [
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Fast loot; quests; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Charge",
+            "Charge (in some guides and in the talent text)",
+            "Charge"
+          ],
+          [
+            "Thunder Clap",
+            "Thunder Clap (in the Improved Thunder Clap text)",
+            "Thunder Clap"
+          ],
+          [
+            "Hurricane",
+            "Whirlwind (in the Improved Whirlwind text)",
+            "Whirlwind"
+          ],
+          [
+            "Revenge",
+            "Vengeance (Mexico translation)",
+            "Revenge"
+          ],
+          [
+            "Bloodthirst",
+            "Bloodrage (in the talent text)",
+            "Bloodrage"
+          ],
+          [
+            "Victory Rush",
+            "—",
+            "Victory Rush"
+          ],
+          [
+            "Shield Slam · Concussion Blow",
+            "—",
+            "Shield Slam · Concussion Blow"
+          ],
+          [
+            "Spear Strike · Reckless Strikes · Gore Drinker",
+            "—",
+            "Spearing Strike · Reckless Swings · Gore Drinker"
+          ],
+          [
+            "Disarm (as listed in the database)",
+            "Disarm",
+            "Disarm"
+          ],
+          [
+            "Blood Fury · Shatter Curse · Hardiness",
+            "—",
+            "Blood Fury · Shatter Curse · Hardiness"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 5 to 16, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels for each rank), talent tree and wowsims / forever simulator data, and community guides (Conquest Capped, Maxroll, RankedBoost). Revised: Nov 17, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 5 to 16, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels for each rank), talent tree and wowsims / forever simulator data, and community guides (Conquest Capped, Maxroll, RankedBoost). Revised: Nov 17, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

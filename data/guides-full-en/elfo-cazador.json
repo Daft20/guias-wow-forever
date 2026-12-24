@@ -1,0 +1,1216 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Beast Mastery Hunter (Alliance, 1–60)",
+        "rich": "Beast Mastery Hunter (Alliance, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Alliance version, updated with the November 10 and 11, 2026 hotfixes: stronger hawk, pets at 115% health, Arcane Shot at 11% base mana, and what changes in your build.",
+        "rich": "Alliance version, updated with the November 10 and 11, 2026 hotfixes: stronger hawk, pets at 115% health, Arcane Shot at 11% base mana, and what changes in your build.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide written for WoW: Forever (Blizzard's new server), patch 1.60.1, with hotfixes verified up to December 14–15, 2026. The server launched on November 4 (build 1.60.1.70790). Previous version: reviewed November 7 (build 1.60.1.70862). This revision: November 15, 2026.",
+        "rich": "Guide written for WoW: Forever (<span class=\"badge-src b\">Blizzard</span>'s new server), patch 1.60.1, with hotfixes verified up to December 14–15, 2026. The server launched on November 4 (build 1.60.1.70790). Previous version: reviewed November 7 (build 1.60.1.70862). This revision: November 15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "How to read the tags: Blizzard confirmed in official notes · Community data from databases, simulations, or community guides · Suggested DaftPlay's recommendation · ⚠ to be confirmed in your client. Names follow the Spanish WoW Forever database (Wowhead); at the end you have a table with names that may appear differently in your client.",
+        "rich": "How to read the tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> data from databases, simulations, or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay's recommendation · ⚠ to be confirmed in your client. Names follow the Spanish WoW Forever database (Wowhead); at the end you have a table with names that may appear differently in your client.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Hunter and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Hunter</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>PvP burst nerfs (Dec 4):</b> <b>Arcane Shot</b> −30% damage, <b>Volley</b> moves to a 30 s cooldown, lower Attack Power scaling on Hunter's Mark and Trueshot Aura, <b>Lone Wolf</b> drops from 20% to 15%, <b>Hawks</b> −25%, and <b>Strider Kick</b> shares CD with Aimed Shot/Multi-Shot.",
+            "<span class=\"badge-src b\">Blizzard Dec 4</span>",
+            "While leveling 1–60 with a pet (BM) you barely notice it; at 60 in raids Survival remains at the top."
+          ],
+          [
+            "<b>Traps and talents:</b> fixed ticks and stacking of <b>Explosive Trap</b> and <b>Frost Trap</b> with <b>Entrapment</b>; cleaned up old test talents.",
+            "<span class=\"badge-src b\">Blizzard Dec 7 & 10</span>",
+            "Your traps in dungeons and multi-pulls respond normally."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "What's New in This Version (Nov 9, 10 & 11 hotfixes)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The hawk hits ~80% harder in melee and <img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Call Hawk costs 11% of base mana at all ranks.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "The hawk is once again your priority starting at level 25: keep 2 hawks active and use <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot in the gaps (they share a cooldown)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot costs 11% of base mana at all ranks. <span class=\"badge-src b\">Blizzard</span> says that at levels 6 and 60 it costs nearly the same as before and slightly less in mid levels.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Since all ranks cost the same, buy every rank: damage goes up and mana cost doesn't."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pets: from 150% to 115% of their normal health. The 150% was a <span class=\"badge-src b\">Blizzard</span> bug.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Your pet is still 15% tougher than in Classic, but it can no longer tank elites on its own. Keep <img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Mend Pet on a comfortable keybind and use it before 40% health."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Impact on the talent tree: pet survival points are worth more than before.",
+            "<span class=\"badge-src n\">Suggested</span>",
+            "At levels 17–19 put all 3 points into <img class=\"inline-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\"> Endurance Training (previously we split them with Improved Revive Pet)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Volley no longer triggers proc effects and cancels when you move. Fixed the bug that caused you to attack very distant enemies just by targeting them.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 11</span>",
+            "Doesn't change your build (Volley stays on the &quot;do not buy&quot; list while leveling)."
+          ],
+          [
+            "",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: now also grant gold.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Dungeon leveling pays off more. Don't save quests for 60: <span class=\"badge-src b\">Blizzard</span> added gold now so you turn them in right away."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Analysis: Hawk or Arcane Shot? Before the hotfix, Maxroll recommended mostly",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Arcane Shot because the hawk hit softly. With the +80% melee damage that changes: the community simulator wowsims (WoW Forever) tuned the hawk using combat logs taken after the hotfix, and its level 60 Beast Mastery build does 912.6 DPS with the hawk rotation versus 886.4 DPS with Arcane Shot only (before the hotfix the hawk lost by 34 DPS). Community It's a simulation, not a Blizzard number, and it measures a geared level 60 character; while leveling the difference is small. Practical takeaway: keep 2 hawks up whenever possible and use Arcane Shot when you already have both out. Unleashed Fury and Ferocity also increase hawk damage and crit (stated in their tooltip in the server database).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot because the hawk hit softly. With the +80% melee damage that changes: the community simulator wowsims (WoW Forever) tuned the hawk using combat logs taken after the hotfix, and its level 60 Beast Mastery build does 912.6 DPS with the hawk rotation versus 886.4 DPS with Arcane Shot only (before the hotfix the hawk lost by 34 DPS). <span class=\"badge-src c\">Community</span> It's a simulation, not a <span class=\"badge-src b\">Blizzard</span> number, and it measures a geared level 60 character; while leveling the difference is small. Practical takeaway: keep 2 hawks up whenever possible and use Arcane Shot when you already have both out. Unleashed Fury and Ferocity also increase hawk damage and crit (stated in their tooltip in the server database).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Quick Guide: Your Level 10 Pet (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "From level 1 to 9 you fight without a pet. Upon reaching level 10, your zone's Hunter trainer gives you the taming beasts quest Community:",
+        "rich": "From level 1 to 9 you fight without a pet. Upon reaching level 10, your zone's Hunter trainer gives you the taming beasts quest <span class=\"badge-src c\">Community</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Night Elf: Hunter trainer in Dolanaar (Teldrassil). Tame 3 beasts in Teldrassil with the quest rod, one by one, and return to",
+        "rich": "1. Night Elf: Hunter trainer in Dolanaar (Teldrassil). Tame 3 beasts in Teldrassil with the quest rod, one by one, and return to",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "him each time.",
+        "rich": "him each time.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Dwarf or Human from Dun Morogh: Hunter trainer in Kharanos. You tame 3 beasts in Dun Morogh (boar, cat, and mountain bear).",
+        "rich": "2. Dwarf or Human from Dun Morogh: Hunter trainer in Kharanos. You tame 3 beasts in Dun Morogh (boar, cat, and mountain bear).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Final step (don't forget): the trainer sends you to the capital (Darnassus for Night Elf, Ironforge for Dwarf). There you learn",
+        "rich": "3. Final step (don't forget): the trainer sends you to the capital (Darnassus for Night Elf, Ironforge for Dwarf). There you learn",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Feed Pet, Revive Pet, and Tame Beast.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\"> Feed Pet, <img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\"> Revive Pet, and <img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\"> Tame Beast.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. First pet: in Teldrassil, a nightsaber (cat: damage) or a bear (tankier). With pets at 115% health since Nov 10, the",
+        "rich": "4. First pet: in Teldrassil, a nightsaber (cat: damage) or a bear (tankier). With pets at 115% health since Nov 10, the",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "bear is more forgiving of mistakes. NPC names, beast names, and coordinates ⚠: Questie marks them on your map. All Alliance Hunter races: Night Elf, Dwarf, Human, and High Order Skyborne.",
+        "rich": "bear is more forgiving of mistakes. NPC names, beast names, and coordinates ⚠: Questie marks them on your map. All Alliance Hunter races: Night Elf, Dwarf, Human, and High Order Skyborne.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Hunter Bestias in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blizzard. According to the community: 2 health per point of your Stamina, 30% of your Armor, Your pet gains stats from your gear: 10% of your Attack Power, and 100% of your critical strike chance. Community It no longer receives buffs from other players. Since November 10 its health is 115% of normal (not 150%).",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>. According to the community: 2 health per point of your Stamina, 30% of your Armor, Your pet gains stats from your gear: 10% of your Attack Power, and 100% of your critical strike chance. <span class=\"badge-src c\">Community</span> It no longer receives buffs from other players. Since November 10 its health is 115% of normal (not 150%).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Aspect of the Hawk active, Auto Shot has a 10% chance from Lethal Aspects (replaces Improved Aspect of the Hawk): with Aspect of the Beast, the same chance (at 5/5, 2% per rank) to grant you +30% ranged attack speed for 12 s; with melee. Community (server database; previously high ranks were not published).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspect of the Hawk active, <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Auto Shot has a 10% chance from <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Lethal Aspects (replaces Improved Aspect of the Hawk): with <img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\"> Aspect of the Beast, the same chance (at 5/5, 2% per rank) to grant you +30% ranged attack speed for 12 s; with <img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\"> melee. <span class=\"badge-src c\">Community</span> (server database; previously high ranks were not published).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Call Hawk (Beast Mastery talent, requires level 25): instant damage and a hawk that attacks your target for 18 s; max 2 at once; Arcane Shot; costs 11% of base mana. Blizzard Initial damage per rank — shares its cooldown (6 s) with — per the community: 58 / 96 / 119 ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Call Hawk (Beast Mastery talent, requires level 25): instant damage and a hawk that attacks your target for 18 s; max 2 at once; <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot; costs 11% of base mana. <span class=\"badge-src b\">Blizzard</span> Initial damage per rank — shares its cooldown (6 s) with <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> — per the community: 58 / 96 / 119 ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bestial Discipline: +100% pet Focus regeneration and 50% of your mana regeneration remains active while casting (at 2/2). Community Lethal Shots (Marksmanship tree): +1% crit per rank to all your attacks (5% at 5/5).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fda749d0ff.jpeg\" alt=\"\" loading=\"lazy\"> Bestial Discipline: +100% pet Focus regeneration and 50% of your mana regeneration remains active while casting (at 2/2). <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\"> Lethal Shots (Marksmanship tree): +1% crit per rank to all your attacks (5% at 5/5).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Careful Aim: your Attack Power increases by up to 100% of your Intellect at 5/5. Community Blizzard: Other changes Aimed Shot comes baseline at level 20 and Multi-Shot shares a cooldown with it; traps can be used in combat; foxes are a new pet family.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\"> Careful Aim: your Attack Power increases by up to 100% of your Intellect at 5/5. <span class=\"badge-src c\">Community</span> <span class=\"badge-src b\">Blizzard</span>: <img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Other changes <img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Aimed Shot comes baseline at level 20 and <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Multi-Shot shares a cooldown with it; traps can be used in combat; foxes are a new pet family.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard:",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "November 3 Hotfix",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> November 3 Hotfix",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Serpent Sting adds 5% of your Attack Power per tick; Arcane Shot scales with 15% of your Attack Power (base damage 25 to 280); all traps share a single 30 s cooldown; Aspect of the Hawk grants +20/35/50/70/90/110 ranged Attack Power depending on rank.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Serpent Sting adds 5% of your Attack Power per tick; <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot scales with 15% of your Attack Power (base damage 25 to 280); all traps share a single 30 s cooldown; <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspect of the Hawk grants +20/35/50/70/90/110 ranged Attack Power depending on rank.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Training costs: training everything from 1 to 60 costs around 206–207 gold, the same for all classes. Community Auto Shot: needs 0.5 s standing still before firing; don't change direction right before each shot.",
+        "rich": "Training costs: training everything from 1 to 60 costs around 206–207 gold, the same for all classes. <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Auto Shot: needs 0.5 s standing still before firing; don't change direction right before each shot.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Night Elf Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in WoW: Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Light of Elune",
+            "Active · 15 s · 3 min",
+            "+10% critical strike chance with spells and attacks for 15 s. Your pet inherits your critical strike chance, so it increases for your pet too. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Quickness",
+            "Passive",
+            "+1% dodge and +2% movement speed. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadowmeld",
+            "Active",
+            "You hide in the shadows while standing still: useful for leaving combat or in PvP."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wisp Spirit",
+            "Passive",
+            "On death you turn into a wisp with +75% speed: you reach your corpse faster."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Why Night Elf? Alliance Hunter race comparison",
+        "rich": "Why Night Elf? Alliance Hunter race comparison",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Race",
+          "Useful Racials for Hunter",
+          "What It Gives You"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Night Elf (recommended)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Light of Elune (+10% crit 15 s), <img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Quickness, and <img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\"> Shadowmeld.",
+            "Your pet copies your crit: both of you gain the +10%. That's why the community ranks it as the best Alliance Hunter."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dwarf",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"> Artisan's Precision (+1% hit), <img class=\"inline-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\"> Big Game Hunter (+5% vs beasts), and <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform.",
+            "Very solid second option for leveling: almost everything you kill is a beast."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Human (new as Hunter)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Cruelty (+1% crit, also for the pet), <img class=\"inline-ic\" src=\"assets/pdf-icons/d38cfc3d2204.jpeg\" alt=\"\" loading=\"lazy\"> The Human Spirit, and <img class=\"inline-ic\" src=\"assets/pdf-icons/25eb9948ea21.jpeg\" alt=\"\" loading=\"lazy\"> Will to Survive.",
+            "Solid option if you want to start in Elwynn Forest."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cf1d30b9b51c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "High Order Skyborne (new race)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\"> Wind Blessed (+2% haste), <img class=\"inline-ic\" src=\"assets/pdf-icons/eb52373a3ca8.jpeg\" alt=\"\" loading=\"lazy\"> Elemental Insight (+5% vs elementals), and <img class=\"inline-ic\" src=\"assets/pdf-icons/cf1d30b9b51c.jpeg\" alt=\"\" loading=\"lazy\"> Read Leyline (+50% health and mana regeneration for 15 s).",
+            "Faster attack speed and less time drinking. Still little community experience so far."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "The difference between races is small: play whichever you like. Community",
+        "rich": "The difference between races is small: play whichever you like. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspect of the Hawk Cheetah: Lvl 20",
+            "10, 18, 28, 38, 48, 58",
+            "Increases your ranged Attack Power; with Lethal Aspects it grants speed procs. <img class=\"inline-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\"> Aspect of the Cheetah (Lvl 20): +30% speed (+36% with Pathfinding)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Serpent Sting",
+            "4, 10, 18, 26, 34, 42, 50, 58",
+            "Your fixed mana spend per mob alongside Auto Shot. Adds 5% of your Attack Power per tick."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Shot",
+            "6, 12, 20 and up",
+            "Costs 11% of base mana at all ranks (Nov 10). Scales with 15% of your Attack Power. Shares cooldown with Call Hawk: use it when you already have 2 hawks out."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call Hawk",
+            "Talent, level 25",
+            "#1 priority starting at 25. Up to 2 hawks lasting 18 s. Melee damage +80% since Nov 10. Scales with Unleashed Fury and Ferocity. Extra ranks at the trainer ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Multi-Shot",
+            "18, 30, 42, 54",
+            "Hits 3 targets; ideal in 2–3 enemy camps and dungeons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mend Pet",
+            "12, 20, 28, 36, 44, 52, 60",
+            "More important since Nov 10 (pet at 115%). Use it before your pet drops below 40%."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bc09ad4b6b31.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intimidation (Lvl 39) and Bestial Wrath (Lvl 40)",
+            "Talents",
+            "Intimidation: your pet stuns for 3 s. Bestial Wrath: pet deals +50% damage for 18 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e660e2061d20.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rapid Fire (Lvl 26) and Feign Death (Lvl 30)",
+            "Single rank",
+            "Rapid Fire: huge ranged attack speed boost for 15 s. Feign Death drops your threat."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Level 10–60 Rotation (updated Nov 10)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "The key is still letting your pet and Auto Shot do the work, but now the hawk enters your main rotation:",
+        "rich": "The key is still letting your pet and Auto Shot do the work, but now the hawk enters your main rotation:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. 1-button opener: macro 1 sends the pet in and activates",
+        "rich": "1. 1-button opener: macro 1 sends the pet in and activates",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Auto Shot. Hunter's Mark only on elites and bosses. Serpent Sting after the first shot, if the mob will live longer than 9–10 s. 2.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Auto Shot. <img class=\"inline-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\"> Hunter's Mark only on elites and bosses. <img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Serpent Sting after the first shot, if the mob will live longer than 9–10 s. 2.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. From Level 25 onward:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Call Hawk as soon as your pet has threat. In long fights cast it again when the first one ends, to keep 2 hawks active at once. Don't recast it before it expires: you waste mana.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\"> Call Hawk as soon as your pet has threat. In long fights cast it again when the first one ends, to keep 2 hawks active at once. Don't recast it before it expires: you waste mana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arcane Shot only when you already have 2 hawks out or the mob is about to die (the hawk lasts 18 s and adds nothing in 5 s fights). 4.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Shot only when you already have 2 hawks out or the mob is about to die (the hawk lasts 18 s and adds nothing in 5 s fights). 4.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "5. Let Auto Shot do its work: stand still 0.5 s before each shot; move right after, not before.",
+        "rich": "5. Let Auto Shot do its work: stand still 0.5 s before each shot; move right after, not before.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Élites o 2+ monstruos:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mend Pet early, Freezing Trap on the second enemy, and from Lvl 40, burst macro 3. Normal mobs that die in under 10 s: Auto Shot + Sting + pet are enough; the hawk pays off on long fights, elites, and bosses.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Mend Pet early, <img class=\"inline-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\"> Freezing Trap on the second enemy, and from Lvl 40, burst macro 3. Normal mobs that die in under 10 s: Auto Shot + Sting + pet are enough; the hawk pays off on long fights, elites, and bosses.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Pets, Quivers & Ammo",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Data from the original guide (Classic quiver system). ⚠ Confirm bonuses and prices in your client.",
+        "rich": "Data from the original guide (Classic quiver system). ⚠ Confirm bonuses and prices in your client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "What to Grab",
+          "Bonus",
+          "Where"
+        ],
+        "rows": [
+          [
+            "10",
+            "Pet: Nightsaber (Cat) or Teldrassil Bear",
+            "Cat: more damage; Bear: tankier ⚠",
+            "Tame in Teldrassil after the level 10 quest. To teach a new rank of Bite or Claw: stable your pet, tame a beast with that rank, use it for 2 fights until you see &quot;You have learned…&quot;, abandon it, and teach it to your pet with <img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\"> Beast Training."
+          ],
+          [
+            "10 and 25",
+            "Medium Quiver + Sharp Arrow (10); Razor Arrow (25)",
+            "~+10% speed ⚠",
+            "Bow and supply vendors in Dolanaar, Darnassus, Auberdine (Darkshore), and Ironforge ⚠."
+          ],
+          [
+            "30 and 40",
+            "Heavy Quiver (30), Quickdraw Quiver (40), Jagged Arrow (40)",
+            "~+12% and +13% ⚠",
+            "Leatherworkers (Auction House); the arrow is sold by an NPC."
+          ],
+          [
+            "60 (raids)",
+            "Swiftfeather Arrow and Swiftstrike Shot (Spanish names ⚠)",
+            "Raid ammo",
+            "Engineering. Since Nov 10 they are no longer Bind on Pickup: they can be bought and sold. <span class=\"badge-src b\">Blizzard</span> clarifies that they won't be available until raids open <span class=\"badge-src b\">Blizzard</span> (Dec 9, according to the community)."
+          ],
+          [
+            "28-60",
+            "Best ranged weapons from quests",
+            "High damage per hit",
+            "Hemet Nesingwary quests in Stranglethorn Vale (level 33–38 weapons); available to both factions. Other weapons from the original guide: ⚠."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Suggested: since pets dropped from 150% to 115% health, for open-world questing against 2–3 mobs (Pet choice after Nov 10), favor a tanky family (boar, bear, or turtle) and save DPS pets (cat, bird of prey) for single-target. Keep happiness high with Feed Pet.",
+        "rich": "<span class=\"badge-src n\">Suggested</span>: since pets dropped from 150% to 115% health, for open-world questing against 2–3 mobs (Pet choice after Nov 10), favor a tanky family (boar, bear, or turtle) and save DPS pets (cat, bird of prey) for single-target. Keep happiness high with <img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\"> Feed Pet.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "with",
+        "rich": "with",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Gold Savings: Reach 60 With More Gold",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Visit your trainer only at key even levels: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58, and 60.",
+        "rich": "Visit your trainer only at key even levels: 4, 6, 8, 10, 12, 18, 20, 26, 28, 30, 34, 36, 38, 40, 42, 44, 48, 50, 52, 54, 58, and 60.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Up to Rank",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspect of the Hawk, Serpent Sting, Multi-Shot, Mend Pet",
+            "All ranks",
+            "Your damage and sustain from 10 to 60."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Shot and Call Hawk",
+            "All ranks (change)",
+            "Since Nov 10, all ranks cost the same 11% of base mana: the higher rank gives you more damage without spending more mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e660e2061d20.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aspect of the Cheetah (20), Rapid Fire (26), Feign Death (30)",
+            "Single rank",
+            "Mobility, burst damage, and combat reset."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hunter's Mark",
+            "Levels 6, 22, 40, 58",
+            "Bosses, elites, and tough enemies."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f3954249f16f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5b23e8c5580a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Wing Clip and Raptor Strike",
+            "Wing Clip: Rank 1 · Raptor Strike: up to Lvl 16",
+            "Wing Clip Rank 1 slows the same for almost 0 mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/788e71f9d75b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Freezing Trap and Frost Trap",
+            "Freezing: Lvl 20 and 40 ranks; Frost: Lvl 28",
+            "Freeze a second mob while your pet kills the first."
+          ],
+          [
+            "",
+            "Skip buying: Mongoose Bite, Scorpid Sting, Viper Sting, Distracting Shot (Rank 2+), Disengage, Immolation Trap, Explosive Trap, Eyes of the Beast, Eagle Eye, Aspect of the Pack and Aspect of the Wild, Volley",
+            "No ranks",
+            "Saves all that gold."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "New gold since November 10 Blizzard Level 48+ quests now award gold (except those that already give valuable items, repeatable quests, and trivial ones). Turn them in right away.",
+        "rich": "New gold since November 10 <span class=\"badge-src b\">Blizzard</span> Level 48+ quests now award gold (except those that already give valuable items, repeatable quests, and trivial ones). Turn them in right away.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Racial vendor mounts: now Bind on Pickup; buy yours directly from the vendor, as they can no longer be resold. Auction House: minimum deposit lowered to 1 copper. Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing pieces.",
+        "rich": "Racial vendor mounts: now Bind on Pickup; buy yours directly from the vendor, as they can no longer be resold. Auction House: minimum deposit lowered to 1 copper. Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing pieces.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tailoring bags (Nov 11): some bags require more cloth and now have more slots: Red / Green Woolen Bag 10, Green / Black Silk Pack 12, and Red Mageweave Bag 14 (Spanish names ⚠).",
+        "rich": "Tailoring bags (Nov 11): some bags require more cloth and now have more slots: Red / Green Woolen Bag 10, Green / Black Silk Pack 12, and Red Mageweave Bag 14 (Spanish names ⚠).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (31 Beast Mastery / 20 Marksmanship)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order reviewed and validated against the server talent tree (each row requires 5 more points than the previous one). Change in this version: the points from levels",
+        "rich": "Order reviewed and validated against the server talent tree (each row requires 5 more points than the previous one). Change in this version: the points from levels",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "17–19.",
+        "rich": "17–19.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lethal Aspects 5/5",
+            "10% chance for +30% ranged attack speed for 12 s with Aspect of the Hawk."
+          ],
+          [
+            "15–16",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/efd484219993.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Focused Fire 2/2",
+            "More damage for you and your pet while your pet is active."
+          ],
+          [
+            "17–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Endurance Training 3/5 (change)",
+            "+9% pet health and armor (3% per point). Offsets the 150% to 115% adjustment. <span class=\"badge-src n\">Suggested</span>"
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4a22ea103132.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bestial Swiftness 1/1",
+            "Your pet runs 30% faster and reaches the enemy first."
+          ],
+          [
+            "21–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/51236e86a628.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pathfinding 2/2",
+            "Faster Aspect of the Cheetah (+36% total)."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1555e157c0db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Unleashed Fury 2/5",
+            "First damage points for your pet and hawks."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47f311a60419.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call Hawk 1/1",
+            "Your new main button (see box above)."
+          ],
+          [
+            "26–28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1555e157c0db.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Unleashed Fury 5/5",
+            "+20% damage for your pet and hawks."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fc73bbc82012.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ferocity 1/5",
+            "Unlocks row 5."
+          ],
+          [
+            "30–31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fda749d0ff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bestial Discipline 2/2",
+            "Focus for your pet; 50% of your mana regeneration continues while casting."
+          ],
+          [
+            "32–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fc73bbc82012.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ferocity 5/5",
+            "More crit for your pet and hawks."
+          ],
+          [
+            "36–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e0e7c2819134.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frenzy 3/5",
+            "Each pet crit grants it attack speed for 8 s."
+          ],
+          [
+            "39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bc09ad4b6b31.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Intimidation 1/1",
+            "3 s stun."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bestial Wrath 1/1",
+            "Your pet deals +50% damage for 18 s."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lethal Shots 5/5 (Marksmanship)",
+            "+5% crit on all your attacks."
+          ],
+          [
+            "46–50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Careful Aim 5/5",
+            "Attack Power equal to 100% of your Intellect."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/508c6aacc59c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rapid Killing 2/2",
+            "−2 min cooldown on Rapid Fire and +20% damage to your next shot after a kill."
+          ],
+          [
+            "53–55",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Stings 3/3",
+            "+20% Serpent Sting damage."
+          ],
+          [
+            "56–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe43ac4a4f94.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mortal Shots 5/5",
+            "+30% ranged critical strike damage."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Alternative Suggested: if you mostly level in a group and your pet doesn't die, you can go back to Improved Revive Pet 2/2 + Endurance Training 1/5 at levels 17–19. Legacy points (Legacy talents) exist in Forever Blizzard; how exactly they are earned: ⚠.",
+        "rich": "Alternative <span class=\"badge-src n\">Suggested</span>: if you mostly level in a group and your pet doesn't die, you can go back to Improved Revive Pet 2/2 + Endurance Training 1/5 at levels 17–19. Legacy points (Legacy talents) exist in Forever <span class=\"badge-src b\">Blizzard</span>; how exactly they are earned: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "8. Professions: Save & Earn Gold While Leveling",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Skinning + Herbalism / Mining: sell Light and Medium Leather to the NPC; save Heavy and Thick Leather, herbs, and ores for the Auction House. Cooking + First Aid: cook the meat from what you skin to feed your pet for free and use bandages to heal without spending mana.",
+        "rich": "Skinning + Herbalism / Mining: sell Light and Medium Leather to the NPC; save Heavy and Thick Leather, herbs, and ores for the Auction House. Cooking + First Aid: cook the meat from what you skin to feed your pet for free and use bandages to heal without spending mana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: vendor Iron Grenades drop to 1 silver 25 copper; Engineering raid ammo (Swiftfeather Arrow, Swiftstrike Shot) is no longer Bind on Pickup. If you plan to raid, Engineering gains value.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: vendor Iron Grenades drop to 1 silver 25 copper; Engineering raid ammo (Swiftfeather Arrow, Swiftstrike Shot) is no longer Bind on Pickup. If you plan to raid, Engineering gains value.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: Journeyman's Campfire Kit exists and since Nov 10 requires Cooking 90 to place (previously 140). Confirmed from the previous version: Tanning Rack requires skill 125. Legacy talents exist.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Journeyman's Campfire Kit exists and since Nov 10 requires Cooking 90 to place (previously 140). Confirmed from the previous version: Tanning Rack requires skill 125. Legacy talents exist.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Still unconfirmed ⚠: Expert at level 10 and Artisan at 25, earning Legacy points when leveling professions to 150/225/300, and bonus rare materials from skinning.",
+        "rich": "Still unconfirmed ⚠: Expert at level 10 and Artisan at 25, earning Legacy points when leveling professions to 150/225/300, and bonus rare materials from skinning.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Why Night Elf Is the Best Alliance Hunter Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Light of Elune increases your and your pet's crit by 10% for 15 s: use it together with Bestial Wrath and Rapid Fire. Quickness (+2% speed) and Shadowmeld help you move around and drop combat in PvP.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Light of Elune increases your and your pet's crit by 10% for 15 s: use it together with <img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\"> Bestial Wrath and <img class=\"inline-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\"> Rapid Fire. <img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Quickness (+2% speed) and <img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\"> Shadowmeld help you move around and drop combat in PvP.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alliance route in Kalimdor: Teldrassil → Darkshore → Ashenvale → Desolace / Thousand Needles → Feralas and Tanaris Suggested. If you prefer the Eastern Kingdoms, take the boat from Auberdine to Menethil Harbor (Wetlands).",
+        "rich": "Alliance route in Kalimdor: Teldrassil → Darkshore → Ashenvale → Desolace / Thousand Needles → Feralas and Tanaris <span class=\"badge-src n\">Suggested</span>. If you prefer the Eastern Kingdoms, take the boat from Auberdine to Menethil Harbor (Wetlands).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Beast Mastery remains one of the fastest solo leveling specs. Since Nov 10, with pets at 115%, keep it healthy with Mend Pet on elites.",
+        "rich": "Beast Mastery remains one of the fastest solo leveling specs. Since Nov 10, with pets at 115%, keep it healthy with Mend Pet on elites.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type each ability name exactly as it appears in YOUR client (see the name table at the end). In one macro, only one ability that triggers the global cooldown can be cast.",
+        "rich": "Type each ability name exactly as it appears in YOUR client (see the name table at the end). In one macro, only one ability that triggers the global cooldown can be cast.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Universal opener (pet + Auto Shot)",
+        "rich": "Macro 1 — Universal opener (pet + Auto Shot)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Auto Shot",
+        "rich": "#showtooltip Auto Shot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Auto Shot",
+        "rich": "/cast !Auto Shot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Hawk and Arcane Shot on one button (from Lvl 25)",
+        "rich": "Macro 2 — Hawk and Arcane Shot on one button (from Lvl 25)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=18 Call Hawk, Call Hawk, Arcane Shot",
+        "rich": "/castsequence reset=18 Call Hawk, Call Hawk, Arcane Shot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Press on cooldown: summons 2 hawks and then uses Arcane Shot; resets after 18 s, when the first hawk expires. Suggested Test it on a training dummy.",
+        "rich": "Press on cooldown: summons 2 hawks and then uses Arcane Shot; resets after 18 s, when the first hawk expires. <span class=\"badge-src n\">Suggested</span> Test it on a training dummy.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Power burst (Light of Elune + Bestial Wrath + Rapid Fire)",
+        "rich": "Macro 3 — Power burst (Light of Elune + Bestial Wrath + Rapid Fire)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ira de bestias",
+        "rich": "#showtooltip Ira de bestias",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Light of Elune",
+        "rich": "/cast Light of Elune",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ira de bestias",
+        "rich": "/cast Ira de bestias",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Rapid Fire",
+        "rich": "/cast Rapid Fire",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Combat reset",
+        "rich": "Macro 4 — Combat reset",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Feign Death",
+        "rich": "#showtooltip Feign Death",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Feign Death",
+        "rich": "/cast Feign Death",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Cast Freezing Trap with its own button after Feign Death.",
+        "rich": "Cast Freezing Trap with its own button after Feign Death.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Hunter Bestias"
+        ],
+        "rows": [
+          [
+            "WeaponSwingTimer (or WeakAuras AutoShot)",
+            "Auto Shot bar to weave movement between shots."
+          ],
+          [
+            "WeakAuras",
+            "Low pet health (Mend Pet), number of active hawks and their duration, active Bestial Wrath."
+          ],
+          [
+            "Plater Nameplates",
+            "Whether the mob is still on your pet; Serpent Sting duration."
+          ],
+          [
+            "OmniCC",
+            "Remaining seconds on Rapid Fire, Intimidation, Feign Death, Bestial Wrath, and Call Hawk."
+          ],
+          [
+            "Leatrix Plus · Questie · GatherMate2 · Auctionator · Postal",
+            "Fast loot and auto-sell grays; quests and tameable beasts on the map; resource nodes and beasts; Auction House prices; one-click mail."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "The in-game Cooldown Manager also works to track your cooldowns without addons.",
+        "rich": "The in-game Cooldown Manager also works to track your cooldowns without addons.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This guide uses the Spanish WoW Forever database names. If your client displays different ones (for example, Mexican Spanish), these are the equivalents:",
+        "rich": "This guide uses the Spanish WoW Forever database names. If your client displays different ones (for example, Mexican Spanish), these are the equivalents:",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Arcane Shot",
+            "Arcane Shot",
+            "Arcane Shot"
+          ],
+          [
+            "Auto Shot",
+            "Auto Shot",
+            "Auto Shot"
+          ],
+          [
+            "Serpent Sting",
+            "Serpent Sting",
+            "Serpent Sting"
+          ],
+          [
+            "Mend Pet",
+            "Mend Pet",
+            "Mend Pet"
+          ],
+          [
+            "Bestial Wrath",
+            "Bestial Wrath",
+            "Bestial Wrath"
+          ],
+          [
+            "Lethal Aspects",
+            "Deadly Aspects",
+            "Deadly Aspects"
+          ],
+          [
+            "Lethal Shots",
+            "Lethal Shots",
+            "Lethal Attacks"
+          ],
+          [
+            "Careful Aim",
+            "Careful Aim",
+            "Careful Aim"
+          ],
+          [
+            "Bestial Swiftness · Bestial Discipline",
+            "Bestial Quickness · Bestial Discipline",
+            "Bestial Swiftness · Bestial Discipline"
+          ],
+          [
+            "Endurance Training · Beast Training",
+            "Stamina Training · Beast Training",
+            "Endurance Training · Beast Training"
+          ],
+          [
+            "Light of Elune · Shadowmeld",
+            "—",
+            "Elune&#x27;s Light · Shadowmeld"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 3 to 14, 2026), WoW Forever database on Wowhead (names, icons, and descriptions), wowsims / forever simulator (change #950, hawk after the hotfix), and community guides (Maxroll, Conquest Capped, Warcraft Tavern). Updated: Nov 15, 2026. Alliance racials: WoW Forever database on Wowhead and Conquest Capped race list (Nov 7, 2026).",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 3 to 14, 2026), WoW Forever database on Wowhead (names, icons, and descriptions), wowsims / forever simulator (change #950, hawk after the hotfix), and community guides (Maxroll, Conquest Capped, Warcraft Tavern). Updated: Nov 15, 2026. Alliance racials: WoW Forever database on Wowhead and Conquest Capped race list (Nov 7, 2026).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

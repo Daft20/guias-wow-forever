@@ -1,3 +1,6 @@
+import { SPELL_ES_TO_EN } from './macros-bilingual.js?v=20261224b';
+import { TALENT_EN } from './talents-en.js?v=20261224b';
+
 export const SPELL_ICONS = [
   ["Palabra de las Sombras: dolor mejorada", "assets/talentos/spell_shadow_shadowwordpain.png"],
   ["Especialización en armas de dos manos", "assets/talentos/inv_axe_09.png"],
@@ -632,7 +635,7 @@ export const SPELL_ICONS = [
   ["Triturar", "assets/talentos/ability_druid_ravage.png"],
   ["Venganza", "assets/talentos/ability_racial_avatar.jpg"],
   ["Ventisca", "assets/iconos/ventisca.jpg"],
-  ["¡Eureka!", "assets/iconos/_eureka_.jpg"],
+  ["¡Eureka!", "assets/iconos/eureka.jpg"],
   ["Abrumar", "assets/talentos/inv_sword_05.png"],
   ["Acechar", "assets/talentos/ability_ambush.png"],
   ["Aguante", "assets/iconos/aguante.jpg"],
@@ -689,17 +692,80 @@ const REGEX = new RegExp(
   `(?<![\\wÁÉÍÓÚÜÑáéíóúüñ])(${SPELL_ICONS.map(([k]) => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\wÁÉÍÓÚÜÑáéíóúüñ])`,
   'g'
 );
+const EN_SINGLE_WORD_SKIP = new Set([
+  'Stamina', 'Command', 'Regeneration', 'Impact', 'Precision', 'Silence', 'Focus',
+  'Haste', 'Toughness', 'Malice', 'Ruthlessness', 'Retaliation', 'Opportunity',
+  'Anticipation', 'Aggression', 'Cruelty', 'Subtlety', 'Vigor', 'Fury', 'Spirit',
+  'Meditation', 'Inspiration', 'Illumination', 'Awareness', 'Purification',
+  'Cooking', 'Tailoring', 'Enchanting', 'Herbalism', 'Quickness', 'Cultivation',
+  'Ruthless', 'Blight', 'Torment', 'Vengeance', 'Deflection', 'Intercept', 'Cleanse',
+  'Purify', 'Purge', 'Fear', 'Blind', 'Bash', 'Dash', 'Bite', 'Claw', 'Rip', 'Rend',
+  'Rake', 'Shred', 'Swipe', 'Maul', 'Kick', 'Charge', 'Sap', 'Sprint', 'Stealth',
+  'Combat', 'Arms', 'Fire', 'Frost', 'Shadow', 'Holy', 'Arcane', 'Balance', 'Survival',
+  'Assassination', 'Protection', 'Restoration', 'Discipline', 'Enhancement', 'Affliction',
+  'Demonology', 'Destruction', 'Marksmanship', 'Retribution', 'Feral', 'Elemental',
+  'Preparation', 'Perception', 'Shoot', 'Fade', 'Renew', 'Smite', 'Wrath', 'Grow',
+  'Clarity', 'Eclipse', 'Rupture', 'Poison', 'Hardiness', 'First', 'Elixir', 'Scroll'
+]);
+const MAP_EN = new Map();
+for (const [es, img] of SPELL_ICONS) {
+  const enRaw = SPELL_ES_TO_EN[es] || TALENT_EN[es]?.name || '';
+  if (!enRaw) continue;
+  // Clean composite labels like "Arcane Focus / Improved Channeling" -> skip slash ambiguities
+  const cleanEn = enRaw.includes(' / ') ? '' : enRaw.trim();
+  if (!cleanEn) continue;
+  if (!cleanEn.includes(' ') && EN_SINGLE_WORD_SKIP.has(cleanEn)) continue;
+  if (!MAP_EN.has(cleanEn)) MAP_EN.set(cleanEn, { img, es });
+}
+const EN_KEYS = [...MAP_EN.keys()].sort((a, b) => b.length - a.length);
+const REGEX_EN = EN_KEYS.length
+  ? new RegExp(`(?<![\\w'’])(${EN_KEYS.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\w'’])`, 'g')
+  : null;
 const HTML_SKIP_RE = /((?:<span\s+class="spell-chip[\s\S]*?<\/span>)|(?:<code[\s\S]*?<\/code>)|(?:<pre[\s\S]*?<\/pre>)|(?:<a\b[\s\S]*?<\/a>)|(?:<[^>]+>))/gi;
 
-export function enrichSpells(html) {
+export function dedupeInlineIcons(html) {
+  let out = String(html || '');
+  if (!out || !out.includes('<img')) return out;
+  let prev;
+  do {
+    prev = out;
+    out = out.replace(
+      /<img\b(?=[^>]*\bclass="[^"]*\binline-ic\b[^"]*")[^>]*\bsrc="([^"]+)"[^>]*>\s*((?:<\/?(?:b|strong|i|em)\b[^>]*>\s*)*)<span class="spell-chip"([^>]*)><img\b[^>]*\bsrc="[^"]+"([^>]*)>/gi,
+      '$2<span class="spell-chip"$3><img src="$1"$4>'
+    );
+  } while (out !== prev);
+  do {
+    prev = out;
+    out = out.replace(
+      /<img\b(?=[^>]*\bclass="[^"]*\binline-ic\b[^"]*")[^>]*>\s*((?:<\/?(?:b|strong|i|em)\b[^>]*>\s*)*)(?=<img\b(?=[^>]*\bclass="[^"]*\binline-ic\b[^"]*")[^>]*>)/gi,
+      '$1'
+    );
+  } while (out !== prev);
+  return out;
+}
+
+export function enrichSpells(html, lang = 'es') {
   const src = String(html || '');
   if (!src) return src;
-  return src.split(HTML_SKIP_RE).map(part => {
+  const isEn = lang === 'en' && REGEX_EN;
+  const enriched = src.split(HTML_SKIP_RE).map(part => {
     if (!part || part.startsWith('<')) return part;
-    return part.replace(REGEX, (match) => {
+    if (isEn) {
+      return part.replace(REGEX_EN, (match) => {
+        const entry = MAP_EN.get(match);
+        if (!entry) return match;
+        const safeEs = entry.es.replace(/"/g, '&quot;');
+        return `<span class="spell-chip" data-es="${safeEs}"><img src="${entry.img}" alt="" loading="lazy" />${match}</span>`;
+      });
+    }
+    return part.replace(REGEX, (match, _g, offset, fullStr) => {
+      if (match === 'Ocaso' && /Bosque del\s+$/i.test(fullStr.slice(Math.max(0, offset - 16), offset))) {
+        return match;
+      }
       const img = MAP.get(match);
       if (!img) return match;
       return `<span class="spell-chip"><img src="${img}" alt="" loading="lazy" />${match}</span>`;
     });
   }).join('');
+  return dedupeInlineIcons(enriched);
 }

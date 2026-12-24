@@ -1,0 +1,508 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Orc Warrior — 2H Arms (1–60) and Transition to Fury Lvl 60",
+        "rich": "Orc Warrior — 2H Arms (1–60) and Transition to Fury Lvl 60",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Dedicated shieldless DPS master guide for Orc (Horde) after the Dec 15 maintenance and Dec 16 & 18 hotfixes: how to leverage Spear Strike (+15 rage), Mortal Strike (150%), and the reworked Enrage to cleave down two enemies at once with Arms 31/20/0—and when to switch to Dual-Wield Fury 17/34/0 at 60.",
+        "rich": "Dedicated <b>shieldless DPS</b> master guide for <b>Orc (Horde)</b> after the Dec 15 maintenance and Dec 16 & 18 hotfixes: how to leverage <b>Spear Strike (+15 rage)</b>, <b>Mortal Strike (150%)</b>, and the reworked <b>Enrage</b> to cleave down two enemies at once with <b>Arms 31/20/0</b>—and when to switch to <b>Dual-Wield Fury 17/34/0</b> at 60.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Looking for a shield-bearing Tank Warrior? It has its own separate entry under Orc Protection Warrior (1–60) above in the Warrior class section.",
+        "rich": "<b>Looking for a shield-bearing Tank Warrior?</b> It has its own separate entry under <b>Orc Protection Warrior (1–60)</b> above in the Warrior class section.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 22, 2026 (includes hotfixes from Dec 15, 16, and 18, 2026).",
+        "rich": "<b>Current web revision: December 22, 2026</b> (includes hotfixes from Dec 15, 16, and 18, 2026).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 15–18, 2026)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Official Change",
+          "Source",
+          "Real Impact on Warrior"
+        ],
+        "rows": [
+          [
+            "<b>Iron Will fixed (Dec 18):</b> now properly grants its duration reduction against fears and stuns (5/10/15%).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Better survivability in PvP and raid encounters with fear mechanics."
+          ],
+          [
+            "<b>Enrage reworked and fixed (Dec 15–16):</b> 30% chance to trigger on ANY hit (+10% damage) and 100% when critically hit (+25% damage). On Dec 16, the exact bonus when receiving critical strikes was fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 15–16</span>",
+            "Brutal engine for Arms in the 55–60 stretch and the absolute foundation of Fury at 60."
+          ],
+          [
+            "<b>Spear Strike generates +15 rage (Dec 15):</b> changed from costing 15 rage to <b>GENERATING 15 rage</b>, dismounts mounted enemies, and deals bonus damage against physical absorbs (Ice Barrier, Mana Shield, Power Word: Shield).",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Unlocked at Lvl 25 in Arms: every opener with Charge + Spear Strike fills your red bar."
+          ],
+          [
+            "<b>Mortal Strike 150% (Dec 15):</b> increased from 100% to <b>150% weapon damage</b> (+85 base).",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Duplicated with Sweeping Strikes (30+), it melts pairs of enemies in three seconds."
+          ],
+          [
+            "<b>Stamina 15 HP + Camping (Dec 1–18):</b> more health per Stamina, +25% consumables, 1-hour elixirs, and camp buffs that no longer overwrite each other (Dec 18).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–18</span>",
+            "Victory Rush heals even more actual health after every kill."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. What Fails (Fury 10–39) & What Wins (Arms 2H 31/20/0)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Specialization",
+          "When TO Use It",
+          "Why It Works or Fails"
+        ],
+        "rows": [
+          [
+            "<b>2H Arms (31/20/0)</b><br><span class=\"badge-src n\">QUEEN 1–60</span>",
+            "<b>Level 10 to 60</b> (Questing, 1v2, open world, and dungeon DPS)",
+            "A single slow weapon (3.4+) eliminates the dual-wield penalty. <b>Weapon Master 5/5</b> works equally with axes, polearms, swords, or maces; <b>Improved Slam</b> is instant without delaying your auto-attack; and <b>Sweeping Strikes + Whirlwind + Mortal Strike 150%</b> delete 2 enemies at a time."
+          ],
+          [
+            "<b>Dual-Wield Fury (17/34/0)</b><br><span class=\"badge-src c\">S-TIER LVL 60</span>",
+            "<b>Level 55–60 only</b> with two good one-handed weapons and hit-rating gear",
+            "<b>Why it fails from 10 to 39:</b> without Furious Precision 3/3 or hit gear, you miss over <b>24%</b> of your white hits. Missed hit = <b>0 rage</b> = zero abilities and constant deaths on double pulls."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Orc (sin atadura de armas) Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Racial Ability",
+          "Type",
+          "Why It Shines on Orc Warrior"
+        ],
+        "rows": [
+          [
+            "<b>Blood Fury</b>",
+            "Active · 15 s · 2 min",
+            "Boosts your Attack Power on demand to chain Sweeping Strikes + Whirlwind + 150% Mortal Strike."
+          ],
+          [
+            "<b>Hardiness</b>",
+            "Passive",
+            "−20% stun duration in PvP and tough encounters."
+          ],
+          [
+            "<b>Shatter Curse</b>",
+            "Active · 3 min",
+            "Cleanses curses and fears while reducing magic damage taken."
+          ],
+          [
+            "<b>Horde Alternative: Troll</b>",
+            "Berserking",
+            "Speeds up heavy 2H weapon swings and feeds Flurry in Fury at 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Infinite Rage Engine & 1v1 / 1v2 Rotation (No Shield)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–19: Charge → Rend (scales with Attack Power and can crit in Forever) → Heroic Strike with excess rage. At level 14 you get baseline Tactical Mastery without spending talent points.",
+        "rich": "<b>Level 1–19:</b> Charge → Rend (scales with Attack Power and can crit in Forever) → Heroic Strike with excess rage. At level 14 you get <b>baseline Tactical Mastery</b> without spending talent points.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–29 (No downtime eating): At 20 you learn Victory Rush (your next instant attack after a kill heals 10% of your max health for free). At 25 Spear Strike comes in: Charge → Spear Strike (+15 rage, dismounts and shatters shields) → Rend → Overpower whenever it procs.",
+        "rich": "<b>Level 20–29 (No downtime eating):</b> At 20 you learn <b>Victory Rush</b> (your next instant attack after a kill heals <b>10%</b> of your max health for free). At 25 <b>Spear Strike</b> comes in: Charge → Spear Strike (+15 rage, dismounts and shatters shields) → Rend → Overpower whenever it procs.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Level 30–60 (1v2 Combo): Group up 2 melee enemies → Charge + Spear Strike → activate Sweeping Strikes (copies your next 5 attacks to the nearby enemy) → Whirlwind (36+) or Cleave → Mortal Strike 150% (40+) duplicated onto both targets → finish off the second one with Victory Rush.",
+        "rich": "<b>Level 30–60 (1v2 Combo):</b> Group up 2 melee enemies → Charge + Spear Strike → activate <b>Sweeping Strikes</b> (copies your next 5 attacks to the nearby enemy) → <b>Whirlwind</b> (36+) or <b>Cleave</b> → <b>Mortal Strike 150%</b> (40+) duplicated onto both targets → finish off the second one with <b>Victory Rush</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "4. Exact Talent Tree: Arms 2H 31/20/0 (1–60 Leveling)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Loaded and ready in the N Window Calculator tab of this very guide (51/51 points validated against the server):",
+        "rich": "Loaded and ready in the <b>N Window Calculator</b> tab of this very guide (51/51 points validated against the server):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Talents (Tree)",
+          "Practical Effect"
+        ],
+        "rows": [
+          [
+            "10–12",
+            "Improved Rend 3/3 (Arms)",
+            "Boosts your opening bleed and unlocks Deep Wounds via the talent arrow."
+          ],
+          [
+            "13–14",
+            "Deflection 2/5 (Arms)",
+            "More parry to trigger Overpower/improve survivability."
+          ],
+          [
+            "15–16",
+            "Improved Charge 2/2 (Arms)",
+            "+6 extra rage on every Charge."
+          ],
+          [
+            "17–20",
+            "Improved Tactical Mastery 3/3 + Anger Management 1/1 (Arms)",
+            "You retain more rage when switching stances and generate rage in combat."
+          ],
+          [
+            "21–24",
+            "Deep Wounds 3/3 + Improved Overpower 1/2 (Arms)",
+            "Automatic critical bleed and finishes the 15 points needed for row 4."
+          ],
+          [
+            "25",
+            "<b>Spear Strike 1/1 (Arms)</b>",
+            "<b>GENERATES +15 rage</b>, dismounts, and shatters magical absorbs."
+          ],
+          [
+            "26–29",
+            "Impale 2/2 + Two-Handed Weapon Specialization 2/3 (Arms)",
+            "+20% critical strike damage and completes 20 points."
+          ],
+          [
+            "30",
+            "<b>Sweeping Strikes 1/1 (Arms)</b>",
+            "Duplicates your next 5 attacks onto a nearby enemy."
+          ],
+          [
+            "31–35",
+            "<b>Weapon Master 5/5 (Arms)</b>",
+            "Unified bonus for Axes, Polearms, Swords, and Maces (zero resets for a new weapon)."
+          ],
+          [
+            "36–39",
+            "Taste for Blood 2/2 + Improved Slam 2/2 (Arms)",
+            "Rend procs Overpower and Slam becomes instant without resetting your white swing."
+          ],
+          [
+            "40",
+            "<b>Mortal Strike 1/1 (Arms)</b>",
+            "<b>150% weapon damage</b> since Dec 15 (31 pts Arms)."
+          ],
+          [
+            "41–50",
+            "Cruelty 5/5 + Unbridled Wrath 5/5 (Fury)",
+            "+5% crit and much more rage per hit."
+          ],
+          [
+            "51–54",
+            "Piercing Howl 1/1 + Blood Craze 3/3 (Fury)",
+            "Slows groups and regenerates health after taking critical strikes."
+          ],
+          [
+            "55–60",
+            "<b>Enrage 5/5</b> + Reckless Strikes 1/1 (Fury)",
+            "30% after any hit (+10% damage) and 100% after a crit (+25% damage)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "5. Level 60 Preset: Dual-Wield Fury (17/34/0)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Switch to this preset (available in the N Window Calculator) only at 55–60 once you get two good one-handed weapons and hit-chance gear:",
+        "rich": "Switch to this preset (available in the N Window Calculator) only at 55–60 once you get <b>two good one-handed weapons</b> and hit-chance gear:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Fury (34 pts): Cruelty 5/5 → Unbridled Wrath 5/5 → Furious Precision 3/3 (+10% off-hand hit) → Blood Craze 3/3 → Enrage 5/5 → Dual Wield Specialization 4/5 → Death Wish 1/1 → Gore Drinker 2/2 → Improved Whirlwind 2/2 → Flurry 3/3 → Bloodthirst 1/1.",
+        "rich": "<b>Fury (34 pts):</b> Cruelty 5/5 → Unbridled Wrath 5/5 → <b>Furious Precision 3/3 (+10% off-hand hit)</b> → Blood Craze 3/3 → Enrage 5/5 → Dual Wield Specialization 4/5 → Death Wish 1/1 → Gore Drinker 2/2 → Improved Whirlwind 2/2 → Flurry 3/3 → Bloodthirst 1/1.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Arms (17 pts): Imp. Rend 3/3 → Imp. Heroic Strike 3/3 → Imp. Tactical Mastery 3/3 → Imp. Overpower 2/2 → Anger Management 1/1 → Deep Wounds 3/3 → Spear Strike 1/1 (+15 rage) → Impale 1/2.",
+        "rich": "<b>Arms (17 pts):</b> Imp. Rend 3/3 → Imp. Heroic Strike 3/3 → Imp. Tactical Mastery 3/3 → Imp. Overpower 2/2 → Anger Management 1/1 → Deep Wounds 3/3 → <b>Spear Strike 1/1 (+15 rage)</b> → Impale 1/2.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Gear, Key 2H Weapons & Gold Savings",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Stat priority 1–60: Slow weapon max damage (3.4+ speed) → Strength → Stamina → Agility/Crit. Always keep a Sharpening Stone or Weightstone on your weapon.",
+        "rich": "<b>Stat priority 1–60:</b> Slow weapon max damage (<b>3.4+ speed</b>) → Strength → Stamina → Agility/Crit. Always keep a Sharpening Stone or Weightstone on your weapon.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Key Horde Weapons: Axe of Orgrimmar (Ragefire Chasm), Crescent Staff (Wailing Caverns), Corpsemaker (Razorfen Kraul), Whirlwind Axe (level 30 quest), Ravager (Scarlet Monastery).",
+        "rich": "<b>Key Horde Weapons:</b> Axe of Orgrimmar (Ragefire Chasm), Crescent Staff (Wailing Caverns), Corpsemaker (Razorfen Kraul), <b>Whirlwind Axe</b> (level 30 quest), Ravager (Scarlet Monastery).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Golden rule for your level 40 mount: DO NOT buy higher ranks of Shield Block, Revenge, or Shield Slam while leveling as 2H Arms.",
+        "rich": "<b>Golden rule for your level 40 mount:</b> <b>DO NOT</b> buy higher ranks of <i>Shield Block</i>, <i>Revenge</i>, or <i>Shield Slam</i> while leveling as 2H Arms.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "7. 1–60 Zone Route — (Orc · Horde · Polestar)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Horde Zones",
+          "Quick Notes"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Durotar (Valley of Trials → Razor Hill)",
+            "Ragefire Chasm (13–18)."
+          ],
+          [
+            "12–23",
+            "Silverpine Forest / The Barrens (The Crossroads)",
+            "Sleeping Bag at 14 (+3% XP). Baseline Tactical Mastery at 14."
+          ],
+          [
+            "23–34",
+            "Stonetalon Mountains / Ashenvale / Thousand Needles / Hillsbrad Foothills",
+            "Spear Strike at 25 and Sweeping Strikes at 30."
+          ],
+          [
+            "34–40",
+            "Desolace / Stranglethorn Vale (37+) / Arathi Highlands",
+            "Save 100 gold for your level 40 mount."
+          ],
+          [
+            "40–45",
+            "<b>The Riverglades</b> — Rog'mar",
+            "Boat from Tanaris; 76 fast quests and Mortal Strike at 40."
+          ],
+          [
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / Un'Goro",
+            "Zul'Farrak (44–48) and Alcaz Prison (48–53)."
+          ],
+          [
+            "52–60",
+            "Felwood / Plaguelands / <b>Mount Hyjal (57–59)</b>",
+            "117 quests in Hyjal; transition to Fury at 55–60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Professions & XP Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "First Aid + Cooking MANDATORY: nourishing food (+5% kill XP), Cozy Sleeping Bag at 14 (+3% XP on everything), and Leatherworking Tent next to a campfire (5% rechargeable rested XP; Dec 18 hotfix prevents losing camp buffs).",
+        "rich": "<b>First Aid + Cooking MANDATORY:</b> nourishing food (+5% kill XP), <b>Cozy Sleeping Bag</b> at 14 (+3% XP on everything), and <b>Leatherworking Tent</b> next to a campfire (5% rechargeable rested XP; Dec 18 hotfix prevents losing camp buffs).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Gold professions: Skinning + Herbalism (with the Dec 17 hotfix Herbalism yields double herbs per node) or Mining + Blacksmithing to craft your own sharpening stones.",
+        "rich": "<b>Gold professions:</b> <b>Skinning + Herbalism</b> (with the Dec 17 hotfix Herbalism yields double herbs per node) or Mining + Blacksmithing to craft your own sharpening stones.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "9. Must-Have Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Charge + Auto Attack",
+        "rich": "Macro 1 — Charge + Auto Attack",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Charge",
+        "rich": "#showtooltip Charge",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Charge",
+        "rich": "/cast Charge",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Orc Burst (Blood Fury + Sweeping Strikes)",
+        "rich": "Macro 2 — Orc Burst (Blood Fury + Sweeping Strikes)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sweeping Strikes",
+        "rich": "#showtooltip Sweeping Strikes",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sweeping Strikes",
+        "rich": "/cast Sweeping Strikes",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Quick Spear Strike (+15 rage)",
+        "rich": "Macro 3 — Quick Spear Strike (+15 rage)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Spear Strike",
+        "rich": "#showtooltip Spear Strike",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Spear Strike",
+        "rich": "/cast Spear Strike",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Mortal Strike + Auto Attack",
+        "rich": "Macro 4 — Mortal Strike + Auto Attack",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Mortal Strike",
+        "rich": "#showtooltip Mortal Strike",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Mortal Strike",
+        "rich": "/cast Mortal Strike",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Recommended Addons",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Polestar (route and highest-value reward), DpsOP - Rotation Helper, What's Training? (avoids buying shield abilities), Lueur (glow on quest items), Dungeon Journal (filter to your class only before rolling Need), Questie, Leatrix Maps/Plus, Auctionator, and Bagnon.",
+        "rich": "<b>Polestar</b> (route and highest-value reward), <b>DpsOP - Rotation Helper</b>, <b>What's Training?</b> (avoids buying shield abilities), <b>Lueur</b> (glow on quest items), <b>Dungeon Journal</b> (filter to your class only before rolling Need), <b>Questie</b>, <b>Leatrix Maps/Plus</b>, <b>Auctionator</b>, and <b>Bagnon</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

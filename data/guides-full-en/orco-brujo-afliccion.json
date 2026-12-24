@@ -1,0 +1,1150 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Affliction (1–60)",
+        "rich": "Affliction (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Updated with the November 10 and 11, 2026 hotfixes: Blight reworked, Soul Siphon only counting your 3 periodic damage spells, demons with more health, and the new rotation.",
+        "rich": "Updated with the November 10 and 11, 2026 hotfixes: Blight reworked, Soul Siphon only counting your 3 periodic damage spells, demons with more health, and the new rotation.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever (Blizzard's new server), patch 1.60.1, with hotfixes verified through December 14–15, 2026. The server launched on November 4 (build 1.60.1.70790). Previous version: reviewed November 7 (build 1.60.1.70862). This revision: November 16, 2026.",
+        "rich": "Guide made for WoW: Forever (<span class=\"badge-src b\">Blizzard</span>'s new server), patch 1.60.1, with hotfixes verified through December 14–15, 2026. The server launched on November 4 (build 1.60.1.70790). Previous version: reviewed November 7 (build 1.60.1.70862). This revision: November 16, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Badges: Blizzard confirmed in official patch notes · Community community databases or guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names that may look different.",
+        "rich": "Badges: <span class=\"badge-src b\">Blizzard</span> confirmed in official patch notes · <span class=\"badge-src c\">Community</span> community databases or guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names that may look different.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Warlock and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Warlock</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Drain Life buffed at low ranks:</b> ranks 1–5 of <b>Drain Life</b> gain between <b>+9% and +20%</b> base values to scale alongside the new Stamina while leveling.",
+            "<span class=\"badge-src b\">Blizzard Dec 11</span>",
+            "1–60 drain-tanking recovers more health against open-world enemies that hit for +20%."
+          ],
+          [
+            "<b>Demon & Affliction fixes (Dec 1–3):</b> Succubus/Incubus spell crit fixed, Demonic Sacrifice no longer lost on relog, Bane of Havoc and Blight action bar issues fixed, and Demonic Aegis corrected.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 3</span>",
+            "Clean, consistent 3-DoT + Blight rotation all the way from 1–60."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "What's New in This Version (Nov 6, 9, 10 & 11 hotfixes)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\"> Blight reworked: deals 30% less damage and no longer increases the damage of your periodic effects. In return, while channeling it (6 s), your <img class=\"inline-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\"> Siphon Life, <img class=\"inline-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\"> Corruption, and <img class=\"inline-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Agony on that target deal their periodic damage 100% faster.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Apply the 3 periodic damage spells first, then Blight. Without them, Blight is just a 30% weaker channel."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blight speeds up ticks without shortening duration: Bane of Agony still lasts 24 s, but ticks twice as often while you channel. The time gained is kept even if you cancel the channel.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "You can interrupt Blight to move or heal without losing the progress gained. You no longer need to &quot;wait for the tick&quot;."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\"> Soul Siphon now only counts Corruption, Siphon Life, and Bane of Agony: 4/8/12% per effect on the target, up to 36%, for Drain Life, Drain Soul, and Blight. Previously it counted any Affliction spell.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Curses no longer count. To reach 36% you need all 3 spells active."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/84e4182b41e5.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/838faabf2650.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b2a503a4413a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Demons: Imp, Voidwalker, Incubus, and Succubus gain ~15% base health. The Imp hits harder with Firebolt ranks 1 to 4. Earlier (Nov 6), the Voidwalker had already gained ~40 health across all levels.",
+            "<span class=\"badge-src b\">Blizzard Nov 6 & 10</span>",
+            "The Voidwalker tanks well in caves again; the Imp performs better from 1 to 10."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7a2bd8ec60a2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Completing the Felsteed quest now grants the riding skill. If you completed it earlier, summon it once to learn Apprentice Riding.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "You can use other mounts after the quest."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/14153f0faa9c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Incinerate is no longer available outside Destruction. Bane of Havoc (Destruction) now properly triggers the global cooldown.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Does not affect this build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3235d219a724.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Command (Orc): fixed an issue where some Warlock pet abilities benefited more than intended.",
+            "<span class=\"badge-src b\">Blizzard Nov 6</span>",
+            "Still +5% damage to your demons."
+          ],
+          [
+            "",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: now reward gold.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away; dungeon leveling pays off more."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Analysis: how Affliction plays now. Blizzard explained why: previously, spamming Blight non-stop outperformed maintaining your periodic damage spells, and the percentage bonus was lost if you cut the channel right before a tick. The stated goal was to make applying Corruption, Siphon Life, and Bane of Agony worthwhile without changing Affliction's total damage. Blizzard The Nov 10 notes do not state whether that total damage stayed the same, so this guide does not list DPS numbers. What definitely changes:",
+        "rich": "Analysis: how Affliction plays now. <span class=\"badge-src b\">Blizzard</span> explained why: previously, spamming Blight non-stop outperformed maintaining your periodic damage spells, and the percentage bonus was lost if you cut the channel right before a tick. The stated goal was to make applying Corruption, Siphon Life, and Bane of Agony worthwhile without changing Affliction's total damage. <span class=\"badge-src b\">Blizzard</span> The Nov 10 notes do not state whether that total damage stayed the same, so this guide does not list DPS numbers. What definitely changes:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "All 3 periodic damage spells are mandatory again: they deal their own damage, stack Soul Siphon to 36%, and Blight speeds them up. Blight no longer heals you: use it when health and mana are high; if you need health, use Drain Life (it also gets the 36% bonus).",
+        "rich": "All 3 periodic damage spells are mandatory again: they deal their own damage, stack Soul Siphon to 36%, and Blight speeds them up. Blight no longer heals you: use it when health and mana are high; if you need health, use <img class=\"inline-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\"> Drain Life (it also gets the 36% bonus).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Pandemic gains value: it doubles the crit damage bonus of your periodic damage spells, and with Blight those ticks happen twice as fast. Multi-target: Blight only speeds up the spells on the target you are channeling.",
+        "rich": "Pandemic gains value: it doubles the crit damage bonus of your periodic damage spells, and with Blight those ticks happen twice as fast. Multi-target: Blight only speeds up the spells on the target you are channeling.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\"> Siphon Life rank 1 can no longer be cast while silenced.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Apply it before getting silenced; while silenced it won't go through."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ],
+          [
+            "",
+            "Fixed items: Channeler&#x27;s Ring grants spell power instead of spirit, and Blessed Band of Light loses its hit. Item names in English ⚠.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "You can trade Blessed Band of Light for a Channeler's Ring with Pix Xizzix; the swap cannot be undone."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–3 (Valley of Trials): you start with Shadow Bolt and Immolate. Accept Cutting Teeth from Gornek (42, 68) and kill 10 Mottled Boars. Upon turning it in, you receive the Tainted Parchment.",
+        "rich": "Level 1–3 (Valley of Trials): you start with <img class=\"inline-ic\" src=\"assets/pdf-icons/b9f9afd06f17.jpeg\" alt=\"\" loading=\"lazy\"> Shadow Bolt and <img class=\"inline-ic\" src=\"assets/pdf-icons/57eff67e0593.jpeg\" alt=\"\" loading=\"lazy\"> Immolate. Accept Cutting Teeth from Gornek (42, 68) and kill 10 Mottled Boars. Upon turning it in, you receive the Tainted Parchment.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 3–4 (free Imp): take the parchment to Nartok (41, 68), talk to Ruzan (43, 69), gather 6 heads in the cave to the northeast (45, 57), and you learn Summon Imp. Since Nov 10, its Firebolt hits harder at ranks 1-4.",
+        "rich": "Level 3–4 (free Imp): take the parchment to Nartok (41, 68), talk to Ruzan (43, 69), gather 6 heads in the cave to the northeast (45, 57), and you learn <img class=\"inline-ic\" src=\"assets/pdf-icons/838faabf2650.jpeg\" alt=\"\" loading=\"lazy\"> Summon Imp. Since Nov 10, its Firebolt hits harder at ranks 1-4.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 4–10: at 4 train",
+        "rich": "Level 4–10: at 4 train",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Corruption and at 8 Bane of Agony. At 6, Life Tap. At 10, Voidwalker quest chain in Razor Hill and The Barrens (Ghaz &#x27; uz and Kranal Fiss). Drain Soul rank 1 at the end of combat for Soul Harvest. Instant Corruption at 14.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\"> Corruption and at 8 <img class=\"inline-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Agony. At 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/5d62ad02940a.jpeg\" alt=\"\" loading=\"lazy\"> Life Tap. At 10, Voidwalker quest chain in Razor Hill and The Barrens (Ghaz &#x27; uz and Kranal Fiss). <img class=\"inline-ic\" src=\"assets/pdf-icons/65b0a87bf14d.jpeg\" alt=\"\" loading=\"lazy\"> Drain Soul rank 1 at the end of combat for Soul Harvest. Instant Corruption at 14.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 10–20:",
+        "rich": "Level 10–20:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–40: Succubus outdoors, Voidwalker in caves. At 30,",
+        "rich": "Level 20–40: Succubus outdoors, Voidwalker in caves. At 30,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Siphon Life: you now have all 3 spells counted by Soul Siphon. At 40, Blight and the Felsteed quest (now grants riding).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\"> Siphon Life: you now have all 3 spells counted by Soul Siphon. At 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\"> Blight and the Felsteed quest (now grants riding).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 40–60: 3 periodic damage spells → Blight or Drain Life depending on your health and mana.",
+        "rich": "Level 40–60: 3 periodic damage spells → Blight or Drain Life depending on your health and mana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Warlock in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blizzard: the old Curse of Agony and Curse of Doom are now Bane of Agony and Bane of Doom. With Banes, you can have 1 Bane + 1 Curse on the same target. Curse of Shadow was removed, and Curse of the Elements now increases damage from all schools.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: the old Curse of Agony and Curse of Doom are now <img class=\"inline-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Agony and <img class=\"inline-ic\" src=\"assets/pdf-icons/ec36025f7e56.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Doom. With Banes, you can have 1 Bane + 1 Curse on the same target. Curse of Shadow was removed, and Curse of the Elements now increases damage from all schools.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blight (Affliction capstone talent, level 40): 6 s channel, Shadow damage every second. Since Nov 10: −30% damage and speeds up your Corruption, Siphon Life, and Bane of Agony by 100% while channeling. Requires Siphon Life. Blizzard Pandemic: +100% critical damage bonus to Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Blight (at 3/3). Community (server database).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\"> Blight (Affliction capstone talent, level 40): 6 s channel, Shadow damage every second. Since Nov 10: −30% damage and speeds up your Corruption, Siphon Life, and Bane of Agony by 100% while channeling. Requires Siphon Life. <span class=\"badge-src b\">Blizzard</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/10c537464621.jpeg\" alt=\"\" loading=\"lazy\"> Pandemic: +100% critical damage bonus to Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Blight (at 3/3). <span class=\"badge-src c\">Community</span> (server database).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Life Tap scales with your Spirit according to its tooltip. Drain Soul: chance for a Soul Shard on each tick, increasing with every tick without a shard (reduced on Nov 2 for non-killing ticks). Blizzard Pets: gain 2 health per point of your Stamina (down from 7.5). After Nov 6 and Nov 10 they have higher base health (see above). Blizzard Training cost: 206–207 gold from 1 to 60 for all classes; Warlock had Grimoire costs deducted. Community Client notes: new spells do not auto-place onto your action bar (open them with P); bags do not auto-equip.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5d62ad02940a.jpeg\" alt=\"\" loading=\"lazy\"> Life Tap scales with your Spirit according to its tooltip. <img class=\"inline-ic\" src=\"assets/pdf-icons/65b0a87bf14d.jpeg\" alt=\"\" loading=\"lazy\"> Drain Soul: chance for a Soul Shard on each tick, increasing with every tick without a shard (reduced on Nov 2 for non-killing ticks). <span class=\"badge-src b\">Blizzard</span> Pets: gain 2 health per point of your Stamina (down from 7.5). After Nov 6 and Nov 10 they have higher base health (see above). <span class=\"badge-src b\">Blizzard</span> Training cost: 206–207 gold from 1 to 60 for all classes; Warlock had Grimoire costs deducted. <span class=\"badge-src c\">Community</span> Client notes: new spells do not auto-place onto your action bar (open them with P); bags do not auto-equip.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Orc Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/81d32b4835e8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blood Fury",
+            "Active · 15 s · 2 min",
+            "+10% Attack Power and Spell Power, without reducing healing received <span class=\"badge-src b\">Blizzard</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3235d219a724.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Command",
+            "Passive",
+            "+5% damage to your demons <span class=\"badge-src b\">Blizzard</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/804daf31c560.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shatter Curse",
+            "Active · 3 min",
+            "Instantly removes all curses and fear effects and reduces magic damage taken by 5% for 8 s. <span class=\"badge-src c\">Community</span> (name and cooldown already confirmed in the server database)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8552afc3348a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hardiness",
+            "Passive",
+            "−20% stun duration <span class=\"badge-src b\">Blizzard</span>."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Talent",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/57eff67e0593.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Immolate",
+            "1, 10, 20 (up to rank 3)",
+            "Useful early on. It does not count for Soul Siphon and is not sped up by Blight: drop it around 24–30."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corruption",
+            "4, 14, 24, 34, 44, 54",
+            "Instant with Improved Corruption 5/5. One of your 3 core spells."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Bane of Agony",
+            "8, 18, 28, 38, 48, 58",
+            "Bane, not a curse: you can apply another curse at the same time. 24 s of ramping damage; with Blight it ticks twice as often."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Siphon Life (talent)",
+            "Level 30",
+            "Heals you and is the third spell counted by Soul Siphon. Prerequisite for Blight."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blight (capstone talent)",
+            "Level 40",
+            "6 s channel: Shadow damage and your 3 periodic damage spells tick at double speed. Does not heal."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drain Life",
+            "14, 22, 30, 38, 46, 54",
+            "Your sustain. With Improved Drains (+20%) and Soul Siphon (+36% with all 3 spells) it becomes very strong. Big power spike at rank 4 (Lvl 38)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5d62ad02940a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Life Tap",
+            "Starting at 6, every 10 levels",
+            "Health to mana. With Demonic Energies it also gives mana to your demon."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65b0a87bf14d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drain Soul",
+            "Level 10 (rank 1)",
+            "Soul Shards and, with Soul Harvest, +100% mana regeneration for 10 s on a kill."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Level 10–60 Rotation (updated Nov 10)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 10 to 29: Voidwalker + periodic damage spells + wand",
+        "rich": "Level 10 to 29: Voidwalker + periodic damage spells + wand",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Send in the Voidwalker (macro 1): it grabs threat with",
+        "rich": "1. Send in the Voidwalker (macro 1): it grabs threat with",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Torment. With +15% health it holds up better than last week. Immolate (only until 24–30) → 2. Corruption → Bane of Agony.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd05a70f28d4.jpeg\" alt=\"\" loading=\"lazy\"> Torment. With +15% health it holds up better than last week. <img class=\"inline-ic\" src=\"assets/pdf-icons/57eff67e0593.jpeg\" alt=\"\" loading=\"lazy\"> Immolate (only until 24–30) → 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\"> Corruption → <img class=\"inline-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Agony.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Finish off with your wand and",
+        "rich": "3. Finish off with your wand and",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drain Soul rank 1 at the end to trigger Soul Harvest. Level 20+: Succubus or Voidwalker Succubus (open world): more damage with Lash of Pain and the +5% from Command.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/65b0a87bf14d.jpeg\" alt=\"\" loading=\"lazy\"> Drain Soul rank 1 at the end to trigger Soul Harvest. Level 20+: Succubus or Voidwalker Succubus (open world): more damage with <img class=\"inline-ic\" src=\"assets/pdf-icons/296596796788.jpeg\" alt=\"\" loading=\"lazy\"> Lash of Pain and the +5% from Command.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Voidwalker (caves and elites): more health since Nov 6 and Nov 10; emergency shield with Sacrifice. Demonic Energies (2/2): your spell damage heals the demon for 15%. With the +15% base health, the demon dies much less.",
+        "rich": "Voidwalker (caves and elites): more health since Nov 6 and Nov 10; emergency shield with <img class=\"inline-ic\" src=\"assets/pdf-icons/036b83c03aa4.jpeg\" alt=\"\" loading=\"lazy\"> Sacrifice. <img class=\"inline-ic\" src=\"assets/pdf-icons/4d0364fd5dbc.jpeg\" alt=\"\" loading=\"lazy\"> Demonic Energies (2/2): your spell damage heals the demon for 15%. With the +15% base health, the demon dies much less.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 30 to 39: three spells + Drain Life Siphon Life (Immolate is no longer needed). 1. Corruption → Bane of Agony →",
+        "rich": "Level 30 to 39: three spells + Drain Life <img class=\"inline-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\"> Siphon Life (Immolate is no longer needed). 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\"> Corruption → <img class=\"inline-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"> Bane of Agony →",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "2. Channel",
+        "rich": "2. Channel",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Drain Life with Soul Siphon at 36%. Level 40 to 60: three spells + Blight or Drain Life",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\"> Drain Life with Soul Siphon at 36%. Level 40 to 60: three spells + Blight or Drain Life",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Apply all 3: Corruption, Bane of Agony, and Siphon Life (macro 2 on a single button).",
+        "rich": "1. Apply all 3: Corruption, Bane of Agony, and Siphon Life (macro 2 on a single button).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Vida y maná altos: canaliza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blight on that target. All 3 spells tick twice as fast for 6 s.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\"> Blight on that target. All 3 spells tick twice as fast for 6 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Vida baja: canaliza",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Drain Life instead of Blight (Blight does not heal). Community: put your spells on the first target and cast Fear; fight the second one with your demon. Use Blight on your",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\"> Drain Life instead of Blight (Blight does not heal). <span class=\"badge-src c\">Community</span>: put your spells on the first target and cast <img class=\"inline-ic\" src=\"assets/pdf-icons/9c5422eca853.jpeg\" alt=\"\" loading=\"lazy\"> Fear; fight the second one with your demon. Use Blight on your",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Two Enemies",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "demon's target, since it only speeds up spells on its own target. Avoid big direct hits on the Feared enemy.",
+        "rich": "demon's target, since it only speeds up spells on its own target. Avoid big direct hits on the Feared enemy.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Wands",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Wand",
+          "DPS (original guide)",
+          "How to Get It"
+        ],
+        "rows": [
+          [
+            "5 / 13",
+            "Lesser / Greater Magic Wand",
+            "11,3 / 17,5",
+            "Enchanting (skill 10 and 70) or Auction House."
+          ],
+          [
+            "15",
+            "Glowing Wand ⚠",
+            "18,9",
+            "Enchanting (skill 95)."
+          ],
+          [
+            "18",
+            "Gravestone Scepter",
+            "29,0",
+            "Blackfathom Deeps quest."
+          ],
+          [
+            "43 / 49 / 55",
+            "High-level Enchanting wands ⚠",
+            "up to 53.3",
+            "In Forever, wands no longer gain damage from your spell power."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Sparklance Wand: since Nov 10 it deals Arcane damage instead of Nature Blizzard.",
+        "rich": "Sparklance Wand: since Nov 10 it deals Arcane damage instead of Nature <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Visit your trainer at key levels (4, 6, 8, 10, 14, 18, 20, 24, 28, 30, 34, 38, 40, 44, 48, 50, 54, 58, and 60).",
+        "rich": "Visit your trainer at key levels (4, 6, 8, 10, 14, 18, 20, 24, 28, 30, 34, 38, 40, 44, 48, 50, 54, 58, and 60).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell",
+          "Up to Rank",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fcbed2d4e7ac.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5576bf1f4142.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2b22262109e5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Corruption, Bane of Agony, Siphon Life, Drain Life",
+            "All ranks",
+            "Since Nov 10, they are the core of your damage."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5d62ad02940a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6c81cd23aeec.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Life Tap, Demon Armor",
+            "All ranks",
+            "Your mana and your armor."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7a2bd8ec60a2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Felsteed",
+            "Level 40",
+            "Since Nov 9, it also grants you riding skill. Exact cost ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/57eff67e0593.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Immolate",
+            "Up to Rank 3 (1, 10, 20)",
+            "Doesn't count toward Soul Siphon: from 24-30 onward you no longer use it."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65b0a87bf14d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Drain Soul",
+            "Rank 1 only ⚠",
+            "Cheap and triggers Soul Harvest."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9c5422eca853.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c9278dc26893.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f9bff919b4d6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fear, Health Funnel, Curse of Weakness",
+            "Rank 1 only",
+            "Enough for control. Curses no longer stack Soul Siphon."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b9f9afd06f17.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Bolt",
+            "Rank 1 until 26; from 28 onward with Nightfall",
+            "From 3 to 26 it costs too much mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/92fde14a1a81.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd05a70f28d4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/036b83c03aa4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/296596796788.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Grimoires",
+            "Only: Blood Pact R1, Torment and Sacrifice R1, Lash of Pain",
+            "Avoid Fire Shield, Phase Shift, Consume Shadows, and Lesser Invisibility."
+          ],
+          [
+            "",
+            "Do not buy: Searing Pain, Soul Fire, Rain of Fire, Hellfire, Drain Mana, higher-rank curses, Eye of Kilrogg, Enslave Demon, Firestone, and Spellstone",
+            "None while leveling",
+            "Saves all that gold."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: quests at level 48 or higher grant gold (except those that already give valuable items, repeatable, and trivial ones); new gold since Nov 10 — vendor racial mounts bind on pickup; the minimum auction deposit drops to 1 copper; Minor Arcane Elixir sells to vendors for only 5 copper.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: quests at level 48 or higher grant gold (except those that already give valuable items, repeatable, and trivial ones); new gold since Nov 10 — vendor racial mounts bind on pickup; the minimum auction deposit drops to 1 copper; Minor Arcane Elixir sells to vendors for only 5 copper.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (38 Affliction / 13 Demonology)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server's talent tree. The build's point allocation didn't change after Nov 10, but now each piece has a different reason.",
+        "rich": "Order validated against the server's talent tree. The build's point allocation didn't change after Nov 10, but now each piece has a different reason.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76a417018921.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Corruption 5/5",
+            "Instant Corruption and +10% damage."
+          ],
+          [
+            "15–16",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/160daaa6ff59.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Soul Harvest 2/2",
+            "Killing with Drain Soul: +100% mana regeneration for 10s."
+          ],
+          [
+            "17–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8eecfd1ed69d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Drains 3/3",
+            "+20% to Drain Life, Drain Soul, and Drain Mana."
+          ],
+          [
+            "20–22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cf5f149a461c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fel Concentration 3/3",
+            "70% chance to avoid pushback on Drains and Blight when taking damage."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6614300bbb43.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Grim Reach 2/2",
+            "+20% Affliction range."
+          ],
+          [
+            "25–26",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4b621606051e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Nightfall 2/2",
+            "Corruption, Drains, and Blight can grant you an instant Shadow Bolt."
+          ],
+          [
+            "27–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/10c537464621.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pandemic 3/3",
+            "+100% critical strike damage bonus to your damage-over-time spells. Worth even more since Nov 10."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/511b38360b9a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Siphon Life 1/1",
+            "The third spell that counts toward Soul Siphon."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/75f7619ee437.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Soul Siphon 3/3",
+            "+12% for each of your 3 spells on the target, up to +36%."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b09bf087c48f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Life Tap 1/2",
+            "Fills out the required points in this row."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/050fe7d28c91.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shadow Mastery 5/5",
+            "+10% Shadow damage."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e09701d376d6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blight 1/1",
+            "See the analysis above."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a01c4ec55aa5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Unholy Power 5/5 (Demonology)",
+            "+10% damage for your demons."
+          ],
+          [
+            "46–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4d0364fd5dbc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Demonic Energies 2/2",
+            "Heals your demon with your damage and grants it mana from Life Tap."
+          ],
+          [
+            "48–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca333cfe35a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Malevolence 5/5 (Affliction)",
+            "+5% Shadow crit; with Pandemic, more hard-hitting critical ticks."
+          ],
+          [
+            "53–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/249123a719b0.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/bd895096867a.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/4d014bdb0afd.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/4af0e9514051.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Suppression 2/5, Fel Vitality 3/3, Demonic Aegis 2/2, and Demonic Sacrifice 1/1",
+            "Fel Vitality: +15% health and mana for your demons. Demonic Sacrifice lasts 2 hours."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variants Community Suggested Some guides updated after the hotfix (Warcraft Tavern) delay Siphon Life until 37 because its Rank 1 is weak, and take Blight at",
+        "rich": "Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> Some guides updated after the hotfix (Warcraft Tavern) delay Siphon Life until 37 because its Rank 1 is weak, and take Blight at",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "47. Esta guía mantiene Succionar vida al 30 porque ahora es pieza de Succión de alma y de Arruinar.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "If your Voidwalker still dies often between 19 and 30, take Unholy Power and Demonic Energies earlier. With the +15% health from Nov 10, that's usually no longer needed.",
+        "rich": "If your Voidwalker still dies often between 19 and 30, take Unholy Power and Demonic Energies earlier. With the +15% health from Nov 10, that's usually no longer needed.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Professions: Save & Earn Gold While Leveling",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Skinning + Tailoring (plus First Aid and Cooking): vendor light and medium leather; put heavy leather on the Auction House. Save the cloth dropped by humanoids (linen, wool, silk, mageweave, and runecloth): with Tailoring you craft your bags and warlock robes, and any leftover cloth sells on the auction house.",
+        "rich": "Skinning + Tailoring (plus First Aid and Cooking): vendor light and medium leather; put heavy leather on the Auction House. Save the cloth dropped by humanoids (linen, wool, silk, mageweave, and runecloth): with Tailoring you craft your bags and warlock robes, and any leftover cloth sells on the auction house.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "First Aid: after combat, Life Tap a few times + 1 bandage and you're back at 100%. Blizzard: Lesser Spirit boots and bracer enchants now actually grant Spirit (they previously granted Enchanting resistance), which is useful for Life Tap.",
+        "rich": "First Aid: after combat, Life Tap a few times + 1 bandage and you're back at 100%. <span class=\"badge-src b\">Blizzard</span>: Lesser Spirit boots and bracer enchants now actually grant Spirit (they previously granted Enchanting resistance), which is useful for Life Tap.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: Journeyman Campfire Kit requires Cooking 90 (since Nov 10); Tanning Rack requires 125; Confirmed: Legacy talents exist. Unconfirmed ⚠: Expert at 10 and Artisan at 25, Legacy points from professions, and extra rare materials from skinning.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Journeyman Campfire Kit requires Cooking 90 (since Nov 10); Tanning Rack requires 125; Confirmed: Legacy talents exist. Unconfirmed ⚠: Expert at 10 and Artisan at 25, Legacy points from professions, and extra rare materials from skinning.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Why Orc Is a Great Warlock Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blood Fury (+10% Spell Power), Command (+5% to your demons), Shatter Curse, and Hardiness fit right in with Warlock. Horde route without crossing continents: Durotar → The Barrens → Stonetalon Mountains → Ashenvale → Thousand Needles.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/81d32b4835e8.jpeg\" alt=\"\" loading=\"lazy\"> Blood Fury (+10% Spell Power), <img class=\"inline-ic\" src=\"assets/pdf-icons/3235d219a724.jpeg\" alt=\"\" loading=\"lazy\"> Command (+5% to your demons), <img class=\"inline-ic\" src=\"assets/pdf-icons/804daf31c560.jpeg\" alt=\"\" loading=\"lazy\"> Shatter Curse, and <img class=\"inline-ic\" src=\"assets/pdf-icons/8552afc3348a.jpeg\" alt=\"\" loading=\"lazy\"> Hardiness fit right in with Warlock. Horde route without crossing continents: Durotar → The Barrens → Stonetalon Mountains → Ashenvale → Thousand Needles.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Synergy from level 1 with a Shaman, who also starts in Durotar.",
+        "rich": "Synergy from level 1 with a Shaman, who also starts in Durotar.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "10. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Write spell names exactly as they appear in YOUR client. A macro can only cast one ability that triggers the global cooldown.",
+        "rich": "Write spell names exactly as they appear in YOUR client. A macro can only cast one ability that triggers the global cooldown.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — All-in-One Voidwalker",
+        "rich": "Macro 1 — All-in-One Voidwalker",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "/cast [pet] Torment; [nopet] Summon Voidwalker",
+        "rich": "/cast [pet] Torment; [nopet] Summon Voidwalker",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Your 3 Spells + Blight on One Button (new)",
+        "rich": "Macro 2 — Your 3 Spells + Blight on One Button (new)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=target Corruption, Bane of Agony, Siphon Life, Blight",
+        "rich": "/castsequence reset=target Corruption, Bane of Agony, Siphon Life, Blight",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "One press per global cooldown; resets when switching targets. If your health is low, press Drain Life instead of the last step. Suggested",
+        "rich": "One press per global cooldown; resets when switching targets. If your health is low, press Drain Life instead of the last step. <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Shoot Wand Without Canceling",
+        "rich": "Macro 3 — Shoot Wand Without Canceling",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Orc Burst (Blood Fury + Blight)",
+        "rich": "Macro 4 — Orc Burst (Blood Fury + Blight)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blight",
+        "rich": "#showtooltip Blight",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blight",
+        "rich": "/cast Blight",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Use it only with all 3 spells already applied.",
+        "rich": "Use it only with all 3 spells already applied.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — All-in-One Succubus",
+        "rich": "Macro 5 — All-in-One Succubus",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nopet] Summon Succubus; [pet:Succubus] Lash of Pain",
+        "rich": "/cast [nopet] Summon Succubus; [pet:Succubus] Lash of Pain",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Mouseover Seduction",
+        "rich": "Macro 6 — Mouseover Seduction",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Seduction",
+        "rich": "#showtooltip Seduction",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow [pet:Succubus]",
+        "rich": "/petfollow [pet:Succubus]",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [pet:Succubus,@mouseover,harm,nodead][pet:Succubus] Seduction",
+        "rich": "/cast [pet:Succubus,@mouseover,harm,nodead][pet:Succubus] Seduction",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Warlock"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates",
+            "Timers for Corruption, Bane of Agony, and Siphon Life on each enemy."
+          ],
+          [
+            "WeakAuras",
+            "&quot;Missing spells&quot; alert before Blight; Shadow Trance (Nightfall); Demon Armor."
+          ],
+          [
+            "OmniCC",
+            "Countdown timers on your icons and your demon's icons."
+          ],
+          [
+            "Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Faster loot; quests; herbs; prices; inventory and soul shards; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Blight",
+            "Wrack (in earlier guides: &quot;Torment&quot;, which is a different Voidwalker spell)",
+            "Wrack"
+          ],
+          [
+            "Bane of Agony · Bane of Doom",
+            "Curse of Agony · Bane of Doom",
+            "Bane of Agony · Bane of Doom"
+          ],
+          [
+            "Soul Siphon",
+            "Soul Siphon (in English guides)",
+            "Soul Siphon"
+          ],
+          [
+            "Improved Drains",
+            "Improved Drains",
+            "Improved Drains"
+          ],
+          [
+            "Bane of Havoc",
+            "Bane of Havoc (in English guides)",
+            "Bane of Havoc"
+          ],
+          [
+            "Summon Voidwalker · Summon Succubus · Summon Felsteed",
+            "Summon Voidwalker · Summon Succubus · Summon Felsteed",
+            "Summon Voidwalker · Summon Succubus · Summon Felsteed"
+          ],
+          [
+            "Lash of Pain",
+            "Lash of Pain",
+            "Lash of Pain"
+          ],
+          [
+            "Shatter Curse",
+            "Break Curse",
+            "Shatter Curse"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 2 to Nov 14, 2026, including developer notes on Blight), WoW Forever database on Wowhead (names, icons, and descriptions), and community guides (Warcraft Tavern, ForeverSpec, Conquest Capped). Updated: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 2 to Nov 14, 2026, including developer notes on Blight), WoW Forever database on Wowhead (names, icons, and descriptions), and community guides (Warcraft Tavern, ForeverSpec, Conquest Capped). Updated: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

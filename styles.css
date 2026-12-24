@@ -2072,3 +2072,152 @@ html[data-theme="light"] .c-tag.lux { color: #6b21a8; background: rgba(147, 51, 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* ---------- Talentos Visuales Nivel por Nivel (Nv. 10 -> 60) ---------- */
+.calc-now-banner {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  padding: 13px 16px; border-radius: 14px; margin: 10px 0 14px;
+  background: linear-gradient(135deg, rgba(245, 185, 66, 0.14), var(--surface-elev));
+  border: 1px solid color-mix(in srgb, var(--gold) 52%, transparent);
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.24);
+}
+.calc-now-banner[data-tree-idx="0"] { border-left: 4px solid #f97316; }
+.calc-now-banner[data-tree-idx="1"] { border-left: 4px solid #f5b942; }
+.calc-now-banner[data-tree-idx="2"] { border-left: 4px solid #38bdf8; }
+.cnb-left { display: flex; align-items: center; gap: 13px; flex: 1 1 320px; min-width: 0; }
+.cnb-ic {
+  width: 44px; height: 44px; border-radius: 10px; flex-shrink: 0;
+  border: 2px solid var(--gold); box-shadow: 0 4px 14px rgba(0,0,0,0.45);
+}
+.cnb-copy { min-width: 0; display: grid; gap: 3px; }
+.cnb-kicker { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.cnb-lvl-pill {
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+  font-size: 11px; font-weight: 800; letter-spacing: 0.03em;
+  background: var(--gold); color: var(--gold-fg);
+}
+.cnb-tree-pill, .tsc-tree {
+  display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 999px;
+  font-size: 10.5px; font-weight: 700;
+}
+.cnb-tree-pill.t0, .tsc-tree.t0 { background: rgba(249, 115, 22, 0.18); color: #fdba74; border: 1px solid rgba(249, 115, 22, 0.42); }
+.cnb-tree-pill.t1, .tsc-tree.t1 { background: rgba(245, 185, 66, 0.18); color: #fde68a; border: 1px solid rgba(245, 185, 66, 0.45); }
+.cnb-tree-pill.t2, .tsc-tree.t2 { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.42); }
+html[data-theme="light"] .cnb-tree-pill.t0, html[data-theme="light"] .tsc-tree.t0 { background: rgba(234, 88, 12, 0.12); color: #9a3412; border-color: rgba(234, 88, 12, 0.35); }
+html[data-theme="light"] .cnb-tree-pill.t1, html[data-theme="light"] .tsc-tree.t1 { background: rgba(161, 98, 7, 0.12); color: #854d0e; border-color: rgba(161, 98, 7, 0.35); }
+html[data-theme="light"] .cnb-tree-pill.t2, html[data-theme="light"] .tsc-tree.t2 { background: rgba(2, 132, 199, 0.12); color: #075985; border-color: rgba(2, 132, 199, 0.35); }
+.cnb-rank-pill {
+  font-size: 11px; font-weight: 700; color: var(--fg-soft);
+  background: var(--glass-bg); border: 1px solid var(--line-bright); padding: 2px 8px; border-radius: 999px;
+}
+.cnb-key-pill {
+  font-size: 10.5px; font-weight: 800; color: #fef08a;
+  background: rgba(245, 185, 66, 0.22); border: 1px solid rgba(245, 185, 66, 0.55); padding: 2px 8px; border-radius: 999px;
+}
+html[data-theme="light"] .cnb-key-pill { color: #713f12; }
+.cnb-copy strong { font-size: 16px; color: var(--heading); line-height: 1.2; }
+.cnb-copy p { margin: 0; font-size: 12.5px; color: var(--fg-soft); line-height: 1.38; }
+.cnb-nav { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex-shrink: 0; }
+.cnb-step-btn { padding: 7px 11px; font-size: 12px; font-weight: 700; }
+.cnb-next-btn {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px;
+  font-size: 12px; font-weight: 700; border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+}
+.cnb-next-btn img { width: 18px; height: 18px; border-radius: 4px; border: 1px solid var(--gold); }
+
+/* Etiqueta de nivel sobre cada casilla del árbol */
+.tal-node { position: relative; }
+.tal-lvl-tag {
+  position: absolute; top: -7px; left: -5px; z-index: 4;
+  padding: 1px 4px; border-radius: 5px;
+  font-size: 9px; font-weight: 800; line-height: 1.15; letter-spacing: -0.01em;
+  background: rgba(9, 13, 24, 0.94); color: #ffd97d;
+  border: 1px solid rgba(245, 185, 66, 0.65);
+  pointer-events: none; white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+.tal-node.is-focus-lvl {
+  outline: 3px solid #ffd97d !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px rgba(245, 185, 66, 0.34), 0 0 20px rgba(245, 185, 66, 0.72) !important;
+  z-index: 6;
+  animation: talFocusPulse 1.5s ease-in-out infinite;
+}
+@keyframes talFocusPulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(245, 185, 66, 0.32), 0 0 18px rgba(245, 185, 66, 0.68); }
+  50% { box-shadow: 0 0 0 7px rgba(245, 185, 66, 0.14), 0 0 28px rgba(255, 217, 125, 0.92); }
+}
+
+/* Hoja de ruta visual nivel por nivel (cards) */
+.tal-roadmap-wrap { margin-top: 18px; }
+.tal-roadmap-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  margin: 14px 0 10px;
+}
+.tal-roadmap-head strong { font-size: 14.5px; color: var(--heading); }
+.tal-roadmap-head span { font-size: 12px; color: var(--muted); }
+.tal-roadmap-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(238px, 1fr)); gap: 10px;
+}
+.tal-step-card {
+  display: grid; gap: 8px; text-align: left; cursor: pointer;
+  padding: 11px 12px; border-radius: 12px;
+  background: var(--surface-solid);
+  border: 1px solid var(--line-bright);
+  color: var(--fg); font-family: inherit;
+  transition: transform 0.15s var(--ease), border-color 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.tal-step-card:hover { transform: translateY(-2px); border-color: var(--gold); box-shadow: 0 8px 22px rgba(0,0,0,0.28); }
+.tal-step-card[data-tree-idx="0"] { border-top: 2px solid #f97316; }
+.tal-step-card[data-tree-idx="1"] { border-top: 2px solid #f5b942; }
+.tal-step-card[data-tree-idx="2"] { border-top: 2px solid #38bdf8; }
+.tal-step-card.is-done { opacity: 0.88; background: color-mix(in srgb, var(--surface-solid) 92%, #22c55e 8%); }
+.tal-step-card.is-future { opacity: 0.68; }
+.tal-step-card.is-current {
+  opacity: 1;
+  border-color: var(--gold) !important;
+  background: linear-gradient(155deg, rgba(245, 185, 66, 0.16), var(--surface-elev));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold) 45%, transparent), 0 10px 26px rgba(0,0,0,0.34);
+}
+.tal-step-card.is-capstone .tsc-lvl { background: rgba(245, 185, 66, 0.24); color: var(--gold-bright); border-color: var(--gold); }
+.tsc-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+.tsc-lvl {
+  font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 6px;
+  background: var(--glass-bg); border: 1px solid var(--line-bright); color: var(--heading);
+}
+.tsc-main { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+.tsc-main img {
+  width: 34px; height: 34px; border-radius: 8px; flex-shrink: 0;
+  border: 1px solid rgba(230, 184, 76, 0.55); background: #000;
+}
+.tsc-copy { min-width: 0; display: grid; gap: 3px; flex: 1; }
+.tsc-name-line { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.tsc-name-line strong { font-size: 13px; color: var(--heading); line-height: 1.2; }
+.tsc-rank { font-size: 10.5px; font-weight: 800; color: var(--gold-bright); white-space: nowrap; }
+.tsc-copy p { margin: 0; font-size: 11.5px; color: var(--fg-soft); line-height: 1.32; }
+
+/* Widget incrustado dentro de la guía maestra */
+.gtv-widget {
+  margin: 12px 0 16px; padding: 14px; border-radius: 16px;
+  background: var(--sub-panel-bg);
+  border: 1px solid var(--line-bright);
+}
+.gtv-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.gtv-lvl-group { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.gtv-label { font-size: 13px; font-weight: 700; color: var(--heading); }
+.gtv-quick-chips { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.gtv-quick-chips .chip { padding: 4px 9px; font-size: 11.5px; }
+.gtv-open-btn { padding: 8px 13px; font-size: 12.5px; }
+.tal-classic-details {
+  margin: 12px 0; border: 1px solid var(--line-bright); border-radius: 12px;
+  background: var(--surface-solid); padding: 8px 12px;
+}
+.tal-classic-details summary {
+  cursor: pointer; font-size: 13px; font-weight: 700; color: var(--gold-bright);
+  padding: 4px 2px; list-style: none;
+}
+.tal-classic-details summary::-webkit-details-marker { display: none; }
+.tal-classic-details[open] summary { margin-bottom: 8px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }

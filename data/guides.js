@@ -280,7 +280,7 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de No-Muerto (23.9 % censo, #1 del servidor): Tirisfal → Argénteos, Voluntad de los Renegados, Canibalizar, Toque de la tumba sin romper CC y Combate 14/37/0 con Apuñalar + Ráfaga con espada. 100 % separada de Orco.",
+    "summary": "Guía 100 % exclusiva de No-Muerto (23.9 % censo, #1 del servidor): Tirisfal → Argénteos, Voluntad de los Renegados, Canibalizar, Toque de la tumba sin romper CC, Venenos Nv. 20 (+ Ganzúa 1–80) y Combate 14/37/0 con Apuñalar + Ráfaga con espada. 100 % separada de Orco.",
     "macros": [
       {
         "name": "Robar automático + Golpe siniestro",
@@ -309,7 +309,7 @@ export const GUIDES = [
     "bestPvpReasonEn": "Will of the Forsaken breaks Fear and Sleep against Warlocks and Priests to secure kills.",
     "isBestPick": false,
     "titleEn": "Undead Combat Rogue (1–60)",
-    "summaryEn": "100% dedicated Undead guide (23.9% census, #1 on server): Tirisfal → Silverpine, Will of the Forsaken, Cannibalize, Touch of the Grave without breaking CC, and 14/37/0 Combat with Shank + Blade Flurry."
+    "summaryEn": "100% dedicated Undead guide (23.9% census, #1 on server): Tirisfal → Silverpine, Will of the Forsaken, Cannibalize, Touch of the Grave without breaking CC, Lvl 20 Poisons quest (+ Lockpicking 1–80), and 14/37/0 Combat with Shank + Blade Flurry."
   },
   {
     "id": "orco-picaro",
@@ -326,7 +326,7 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Orco (top daño jefes Horda): Durotar → Los Baldíos, Furia sangrienta inflando armas y venenos por AP a la vez, Firmeza (−20 % stuns), Trizar maldición y Combate 14/37/0. 100 % separada de No-Muerto.",
+    "summary": "Guía 100 % exclusiva de Orco (top daño jefes Horda): Durotar → Los Baldíos, Furia sangrienta inflando armas y venenos por AP a la vez, Firmeza (−20 % stuns), Trizar maldición, Venenos Nv. 20 (+ Ganzúa 1–80) y Combate 14/37/0. 100 % separada de No-Muerto.",
     "macros": [
       {
         "name": "Estocada o Golpe siniestro",
@@ -354,7 +354,7 @@ export const GUIDES = [
     "bestPveReason": "Furia sangrienta dispara tu Poder de ataque con Subidón de adrenalina y Aluvión de acero.",
     "bestPveReasonEn": "Blood Fury spikes Attack Power alongside Adrenaline Rush and Blade Flurry.",
     "titleEn": "Orc Combat Rogue (1–60)",
-    "summaryEn": "100% dedicated Orc guide (top Horde boss damage): Durotar → Barrens, Blood Fury boosting both weapons and AP-scaling poisons, Hardiness (−20% stuns), Curse Shatter, and 14/37/0 Combat."
+    "summaryEn": "100% dedicated Orc guide (top Horde boss damage): Durotar → Barrens, Blood Fury boosting both weapons and AP-scaling poisons, Hardiness (−20% stuns), Curse Shatter, Lvl 20 Poisons quest (+ Lockpicking 1–80), and 14/37/0 Combat."
   },
   {
     "id": "humano-picaro",
@@ -371,7 +371,7 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Humano (15.6 % censo Alianza): Elwynn → Páramos → Minas de la Muerte (Hoja Cruel), Despiadado (+1 % crítico universal), Voluntad de sobrevivir, Percepción, rotación paso a paso y Combate 14/37/0.",
+    "summary": "Guía 100 % exclusiva de Humano (15.6 % censo Alianza): Elwynn → Páramos → Minas de la Muerte (Hoja Cruel), Despiadado (+1 % crítico universal), Voluntad de sobrevivir, Percepción, Venenos Nv. 20 (+ Ganzúa 1–80) y Combate 14/37/0.",
     "macros": [
       {
         "name": "Robar automático + Golpe siniestro",
@@ -399,7 +399,7 @@ export const GUIDES = [
     "bestPveReason": "Despiadado (+1 % crítico) mejora cada remate y Percepción detecta antes a otros sigilosos.",
     "bestPveReasonEn": "Ruthless (+1% crit) amplifies every finisher and Perception spots stealth openers early.",
     "titleEn": "Human Combat Rogue (1–60)",
-    "summaryEn": "100% dedicated Human guide (15.6% Alliance census): Elwynn → Westfall → Deadmines (Cruel Barb), Ruthless (+1% universal crit), Will to Survive, Perception, step-by-step rotation, and 14/37/0 Combat."
+    "summaryEn": "100% dedicated Human guide (15.6% Alliance census): Elwynn → Westfall → Deadmines (Cruel Barb), Ruthless (+1% universal crit), Will to Survive, Perception, Lvl 20 Poisons quest (+ Lockpicking 1–80), and 14/37/0 Combat."
   },
   {
     "id": "elfo-picaro",
@@ -413,7 +413,7 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Elfo de la Noche (11.9 % censo, top ráfaga PvE Alianza): Teldrassil → Costa Oscura, Luz de Elune (+10 % crítico 15 s) + Ráfaga con espada, Fusión de las sombras, rotación paso a paso y Combate 14/37/0.",
+    "summary": "Guía 100 % exclusiva de Elfo de la Noche (11.9 % censo, top ráfaga PvE Alianza): Teldrassil → Costa Oscura, Luz de Elune (+10 % crítico 15 s) + Ráfaga con espada, Fusión de las sombras, Venenos Nv. 20 (+ Ganzúa 1–80) y Combate 14/37/0.",
     "macros": [
       {
         "name": "Robar automático + Golpe siniestro",
@@ -440,7 +440,7 @@ export const GUIDES = [
     "isBestPvp": false,
     "isBestPick": false,
     "titleEn": "Night Elf Combat Rogue (1–60)",
-    "summaryEn": "100% dedicated Night Elf guide (11.9% census, top Alliance PvE burst): Teldrassil → Darkshore, Light of Elune (+10% crit 15s) + Blade Flurry, Shadowmeld, step-by-step rotation, and 14/37/0 Combat."
+    "summaryEn": "100% dedicated Night Elf guide (11.9% census, top Alliance PvE burst): Teldrassil → Darkshore, Light of Elune (+10% crit 15s) + Blade Flurry, Shadowmeld, Lvl 20 Poisons quest (+ Lockpicking 1–80), and 14/37/0 Combat."
   },
   {
     "id": "gnomo-picaro",
@@ -454,7 +454,7 @@ export const GUIDES = [
     "tiktokUrl": "https://vt.tiktok.com/ZSGfFsEvx/",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía 100 % exclusiva de Gnomo Pícaro (Alianza, #1 ráfaga Alianza en Mobalytics): Dun Morogh → Forjaz → Minas de la Muerte, ¡Eureka! (−10 % energía y +10 % daño 8 s), Mente expansiva (105 energía), Artista del escape (+3 s inmune), rotación pre/post Nv. 42, 7 macros ES/EN y hotfixes hasta el 18 dic.",
+    "summary": "Guía 100 % exclusiva de Gnomo Pícaro (Alianza, #1 ráfaga Alianza en Mobalytics): Dun Morogh → Forjaz → Minas de la Muerte, ¡Eureka! (−10 % energía y +10 % daño 8 s), Mente expansiva (105 energía), Artista del escape, Venenos Nv. 20 (+ Ganzúa 1–80), rotación pre/post Nv. 42 y 7 macros ES/EN.",
     "macros": [
       {
         "name": "Golpe siniestro + Estocada + Robar en sigilo",
@@ -498,7 +498,7 @@ export const GUIDES = [
     "bestPvpReasonEn": "Escape Artist (3s root/slow immunity) and +10% max energy swing tight PvP duels.",
     "isBestPick": false,
     "titleEn": "Gnome Combat Rogue (1–60)",
-    "summaryEn": "100% dedicated Gnome Rogue guide (Alliance, #1 Alliance burst on Mobalytics): Dun Morogh → Ironforge → Deadmines, Eureka! (−10% energy & +10% damage 8s), Expansive Mind (105 energy), Escape Artist (+3s immunity), pre/post Lvl 42 rotation, 7 ES/EN macros, and hotfixes through Dec 18."
+    "summaryEn": "100% dedicated Gnome Rogue guide (Alliance, #1 Alliance burst on Mobalytics): Dun Morogh → Ironforge → Deadmines, Eureka! (−10% energy & +10% damage 8s), Expansive Mind (105 energy), Escape Artist, Lvl 20 Poisons quest (+ Lockpicking 1–80), pre/post Lvl 42 rotation, and 7 ES/EN macros."
   },
   {
     "id": "trol-mago-aoe",
@@ -615,30 +615,37 @@ export const GUIDES = [
     "maps": [
       {
         "title": "Durotar (Nv. 1–13 · Arranque Trol)",
+        "titleEn": "Durotar (Lvl 1–13 · Troll Start)",
         "src": "assets/mapas/durotar_marcado.jpg"
       },
       {
         "title": "Los Baldíos (Nv. 14–23)",
+        "titleEn": "The Barrens (Lvl 14–23)",
         "src": "assets/mapas/barrens_marcado.jpg"
       },
       {
         "title": "Laderas de Trabalomas (Nv. 22–30)",
+        "titleEn": "Hillsbrad Foothills (Lvl 22–30)",
         "src": "assets/mapas/hillsbrad_marcado.jpg"
       },
       {
         "title": "Tierras Altas de Arathi (Nv. 30–35)",
+        "titleEn": "Arathi Highlands (Lvl 30–35)",
         "src": "assets/mapas/arathi_marcado.jpg"
       },
       {
         "title": "Marjal Revolcafango (Nv. 35–40)",
+        "titleEn": "Dustwallow Marsh (Lvl 35–40)",
         "src": "assets/mapas/dustwallow_marcado.jpg"
       },
       {
         "title": "Tanaris y Zul'Farrak (Nv. 40–50)",
+        "titleEn": "Tanaris & Zul'Farrak (Lvl 40–50)",
         "src": "assets/mapas/tanaris_marcado.jpg"
       },
       {
         "title": "Tierras de la Peste del Oeste (Nv. 50–60)",
+        "titleEn": "Western Plaguelands (Lvl 50–60)",
         "src": "assets/mapas/wpl_marcado.jpg"
       }
     ],
@@ -6140,7 +6147,7 @@ export const GUIDES = [
     "youtubeId": "izIBlEAZbn4",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía maestra de Enano Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "summary": "Guía maestra de Enano Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (Petraforma, Precisión de artesano), Venenos Nv. 20 (+ Ganzúa 1–80), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
     "macros": [
       {
         "name": "Petraforma defensiva (limpiar sangrados/venenos/enfermedades)",
@@ -6182,7 +6189,7 @@ export const GUIDES = [
     "isBestPvp": false,
     "isBestPick": false,
     "titleEn": "Dwarf Combat Rogue (1–60)",
-    "summaryEn": "Master Dwarf Rogue Combat (DPS) (Alliance) guide updated Dec 18, 2026: Dun Morogh → 60, racials (Stoneform, Artisan's Precision), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
+    "summaryEn": "Master Dwarf Rogue Combat (DPS) (Alliance) guide updated Dec 18, 2026: Dun Morogh → 60, racials (Stoneform, Artisan's Precision), Lvl 20 Poisons quest (+ Lockpicking 1–80), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
   },
   {
     "id": "cielonato-alianza-picaro",
@@ -6195,7 +6202,7 @@ export const GUIDES = [
     "youtubeId": "izIBlEAZbn4",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía maestra de Cielonato Orden Eminente Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "summary": "Guía maestra de Cielonato Orden Eminente Pícaro Combate (DPS) (Alianza) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Leer línea Ley), Venenos Nv. 20 (+ Ganzúa 1–80), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
     "macros": [
       {
         "name": "Leer línea Ley (+50 %/+100 % regeneración vida y maná)",
@@ -6240,7 +6247,7 @@ export const GUIDES = [
     "isBestPvp": false,
     "isBestPick": false,
     "titleEn": "Skyborne High Order Combat Rogue (1–60)",
-    "summaryEn": "Master Skyborne High Order Rogue Combat (DPS) (Alliance) guide updated Dec 18, 2026: Zephras Isle → 60, racials (Wind Blessed, Read Ley Line), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
+    "summaryEn": "Master Skyborne High Order Rogue Combat (DPS) (Alliance) guide updated Dec 18, 2026: Zephras Isle → 60, racials (Wind Blessed, Read Ley Line), Lvl 20 Poisons quest (+ Lockpicking 1–80), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
   },
   {
     "id": "trol-picaro",
@@ -6253,7 +6260,7 @@ export const GUIDES = [
     "youtubeId": "izIBlEAZbn4",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía maestra de Trol Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "summary": "Guía maestra de Trol Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), Venenos Nv. 20 (+ Ganzúa 1–80), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
     "macros": [
       {
         "name": "Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)",
@@ -6295,7 +6302,7 @@ export const GUIDES = [
     "isBestPvp": false,
     "isBestPick": false,
     "titleEn": "Troll Combat Rogue (1–60)",
-    "summaryEn": "Master Troll Rogue Combat (DPS) (Horde) guide updated Dec 18, 2026: Durotar → 60, racials (Berserking, Rapid Regeneration), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
+    "summaryEn": "Master Troll Rogue Combat (DPS) (Horde) guide updated Dec 18, 2026: Durotar → 60, racials (Berserking, Rapid Regeneration), Lvl 20 Poisons quest (+ Lockpicking 1–80), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
   },
   {
     "id": "cielonato-horda-picaro",
@@ -6308,7 +6315,7 @@ export const GUIDES = [
     "youtubeId": "izIBlEAZbn4",
     "talentClass": "Pícaro",
     "talentPreset": "picaro-combate",
-    "summary": "Guía maestra de Cielonato Formavientos Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
+    "summary": "Guía maestra de Cielonato Formavientos Pícaro Combate (DPS) (Horda) actualizada al 18 dic 2026: Isla de Zephras → 60, raciales (Bendición del viento, Visión cielonata), Venenos Nv. 20 (+ Ganzúa 1–80), rotación paso a paso, talentos picaro-combate sincronizados con Ventana N y 7 macros ES/EN.",
     "macros": [
       {
         "name": "Visión cielonata (+15 % velocidad a pie y montura 30 s)",
@@ -6353,7 +6360,7 @@ export const GUIDES = [
     "isBestPvp": false,
     "isBestPick": false,
     "titleEn": "Skyborne Windshaper Combat Rogue (1–60)",
-    "summaryEn": "Master Skyborne Windshaper Rogue Combat (DPS) (Horde) guide updated Dec 18, 2026: Zephras Isle → 60, racials (Wind Blessed, Skysight), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
+    "summaryEn": "Master Skyborne Windshaper Rogue Combat (DPS) (Horde) guide updated Dec 18, 2026: Zephras Isle → 60, racials (Wind Blessed, Skysight), Lvl 20 Poisons quest (+ Lockpicking 1–80), step-by-step rotation, picaro-combate talents synced with the N Window, and 7 ES/EN macros."
   },
   {
     "id": "humano-cazador-bm",

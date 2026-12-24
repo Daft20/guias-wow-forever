@@ -1,0 +1,999 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Combat Rogue (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Combat Rogue (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Dwarf Combat Rogue (DPS) (Alliance), verified against official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). The king spec from 1 to 60 (14/37/0) with +20–35% poisons, Shank + Blade Flurry, and Subtlety and Assassination presets in the N Window.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Dwarf Combat Rogue (DPS) (Alliance)</b>, verified against official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). The king spec from 1 to 60 (14/37/0) with +20–35% poisons, Shank + Blade Flurry, and Subtlety and Assassination presets in the N Window.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Dwarf Rogue"
+        ],
+        "rows": [
+          [
+            "<b>Massive Rogue buff (Dec 7):</b> Eviscerate +11%, Deadly Poison +35%, Instant Poison +20%, Garrote/Rupture +18%, Mutilate 100% weapon damage, and Aggression 10/20/30%.",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "More consistent damage throughout your entire 1 to 60 leveling."
+          ],
+          [
+            "<b>Blade Flurry + Shank (Dec 3–4):</b> Blade Flurry spreads Shank damage to the second target. Sap no longer breaks Stealth.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–4</span>",
+            "Two enemies at once drop super fast."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Rogue Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Combat (DPS) performs compared to the other Rogue specs in version 1.60.1:",
+        "rich": "Here is how Combat (DPS) performs compared to the other Rogue specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Combat (DPS)</b>",
+            "S+",
+            "S+",
+            "S",
+            "The best spec for leveling 1–60 with a slow sword in the main hand and a fast dagger/sword in the off-hand."
+          ],
+          [
+            "<b>Assassination (preset in N Window)</b>",
+            "A",
+            "S",
+            "S+",
+            "Excellent at level 60 with Mutilate and Deadly Poison +35%."
+          ],
+          [
+            "<b>Subtlety (preset in N Window)</b>",
+            "B+",
+            "A",
+            "A+",
+            "King of PvP and explosive openers with Marked for Death."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Dwarf · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Dun Morogh and your main capital is Ironforge. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "rich": "Your starting zone is <b>Dun Morogh</b> and your main capital is <b>Ironforge</b>. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Sinister Strike + Eviscerate + Stealth",
+            "Visit your capital's weapon master at level 10 to learn swords/maces/axes."
+          ],
+          [
+            "<b>10–21</b>",
+            "Dual Wield (10), Kick (12), Poisons (20), <b>Riposte</b> (21)",
+            "Riposte costs 10 energy, hits for 150% weapon damage, and disarms for 6 s. <b>Lvl 16:</b> learn <b>Lockpicking</b> and raise it to <b>75–80</b> with Thieves' Tools. <b>Lvl 20:</b> mandatory questline (Mathias and the Defias → Klaven's Tower) for <b>Poisons</b> + <b>Recipe: Thistle Tea</b>."
+          ],
+          [
+            "<b>22–30</b>",
+            "<b>Shank</b> (24), Cheap Shot (26), <b>Blade Flurry</b> (30)",
+            "Blade Flurry + Shank destroys 2-mob pulls."
+          ],
+          [
+            "<b>31–42</b>",
+            "Weapon Expertise, Sword/Mace Specialization, and <b>Adrenaline Rush</b> (40–42)",
+            "At 42 you chain Sinister Strikes, Slice and Dice, and Eviscerate nonstop."
+          ],
+          [
+            "<b>43–60</b>",
+            "Malice 5/5, Cruelty 3/3, Lethality 2/2, Improved Slice and Dice 2/3",
+            "Exact 14/37/0 finish ready for Pre-BiS."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Mandatory Lvl 20 Quest: How to Unlock & Craft Poisons (+ Lockpicking 1–80)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "IMPORTANT: At Level 20 the Rogue trainer does NOT teach Poisons directly. You must complete the Alliance class questline (Klaven's Tower), and the final chest requires at least 70 Lockpicking (level it to 75–80 beforehand) plus Thieves' Tools in your bags.",
+        "rich": "<b>IMPORTANT:</b> At Level 20 the Rogue trainer does <b>NOT</b> teach <b>Poisons</b> directly. You must complete the Alliance class questline (<b>Klaven's Tower</b>), and the final chest requires at least <b>70 Lockpicking</b> (level it to <b>75–80</b> beforehand) plus <b>Thieves' Tools</b> in your bags.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Step-by-step questline (Alliance · Lvl 16 to 20):",
+        "rich": "<b>Step-by-step questline (Alliance · Lvl 16 to 20):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "1. Level Lockpicking 1 → 75–80 (Lvl 16+): Learn Lockpicking from your trainer, accept Alther's Mill from Renzik \"The Shiv\" at SI:7 in Stormwind, and speak with Lucius in Lakeshire (Redridge Mountains, 28.1, 52.1) for free Thieves' Tools. Stay at Alther's Mill (52.0, 44.8) opening Practice Lockboxes until you reach 75–80. As a Dwarf, take the Deeprun Tram from Ironforge to Stormwind (you can stop by Hulfdan Blackbeard in Ironforge first). Your Stoneform racial also clears Touch of Zanzil instantly without needing anyone else.",
+        "rich": "1. <b>Level Lockpicking 1 → 75–80 (Lvl 16+):</b> Learn <b>Lockpicking</b> from your trainer, accept <b>Alther's Mill</b> from <b>Renzik &quot;The Shiv&quot;</b> at SI:7 in Stormwind, and speak with <b>Lucius</b> in Lakeshire (Redridge Mountains, <code>28.1, 52.1</code>) for free <b>Thieves' Tools</b>. Stay at <b>Alther's Mill</b> (<code>52.0, 44.8</code>) opening Practice Lockboxes until you reach <b>75–80</b>. As a Dwarf, take the Deeprun Tram from Ironforge to Stormwind (you can stop by Hulfdan Blackbeard in Ironforge first). Your Stoneform racial also clears Touch of Zanzil instantly without needing anyone else.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Start the chain at Lvl 20 (SI:7, Stormwind 75.8, 59.8): Talk to Master Mathias Shaw inside SI:7 headquarters (Old Town) to accept Mathias and the Defias, then travel to southeastern Westfall (68.5, 70.1) to meet Agent Kearnen, who gives you Klaven's Tower.",
+        "rich": "2. <b>Start the chain at Lvl 20 (SI:7, Stormwind <code>75.8, 59.8</code>):</b> Talk to <b>Master Mathias Shaw</b> inside SI:7 headquarters (Old Town) to accept <b>Mathias and the Defias</b>, then travel to southeastern <b>Westfall</b> (<code>68.5, 70.1</code>) to meet <b>Agent Kearnen</b>, who gives you <b>Klaven's Tower</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Pickpocket the key OUTSIDE before climbing (70, 75): Behind the tower patrols the Malformed Defias Drone (Lvl 23–24). Do not fight it: stay in Stealth and use Pick Pocket to steal the Defias Tower Key before touching the top chest (if you loot the chest first, Zanzil's trap blocks Stealth and you cannot pickpocket the key).",
+        "rich": "3. <b>Pickpocket the key OUTSIDE before climbing (<code>70, 75</code>):</b> Behind the tower patrols the <b>Malformed Defias Drone</b> (Lvl 23–24). <b>Do not fight it:</b> stay in Stealth and use <b>Pick Pocket</b> to steal the <b>Defias Tower Key</b> before touching the top chest (if you loot the chest first, Zanzil's trap blocks Stealth and you cannot pickpocket the key).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Sneak up and pick the chest (Lockpicking 70+): Climb past patrols using Distract, apply Sap (in Forever Sap does not break Stealth) to the elite Klaven Mortwake (Lvl 24) at the top, open the Duskwood Chest (70 Lockpicking + key + Thieves' Tools) to grab Klaven Mortwake's Journal, and escape with Sprint or Evasion.",
+        "rich": "4. <b>Sneak up and pick the chest (Lockpicking 70+):</b> Climb past patrols using <b>Distract</b>, apply <b>Sap</b> (in Forever Sap does not break Stealth) to the elite <b>Klaven Mortwake</b> (Lvl 24) at the top, open the <b>Duskwood Chest</b> (<code>70</code> Lockpicking + key + <b>Thieves' Tools</b>) to grab <b>Klaven Mortwake's Journal</b>, and escape with Sprint or Evasion.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "5. Unlock Poisons, Thistle Tea, and cure Touch of Zanzil: Opening the chest infects you with Touch of Zanzil (7 days without Stealth). Turn the journal in to Mathias Shaw in Stormwind (you instantly unlock the Poisons skill and Recipe: Thistle Tea), then head downstairs in SI:7 to Doc Mixilpixil (The Touch of Zanzil, type /lay when prompted) or ask any Paladin, Druid, or use Stoneform to cleanse it in one click.",
+        "rich": "5. <b>Unlock Poisons, Thistle Tea, and cure Touch of Zanzil:</b> Opening the chest infects you with <b>Touch of Zanzil</b> (7 days without Stealth). Turn the journal in to <b>Mathias Shaw</b> in Stormwind (<b>you instantly unlock Poisons and Recipe: Thistle Tea</b>), then head downstairs in SI:7 to <b>Doc Mixilpixil</b> (<i>The Touch of Zanzil</i>, type <code>/lay</code> when prompted) or ask any Paladin, Druid, or use Stoneform to cleanse it in one click.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "How to craft, rank up, and apply your Poisons in WoW Forever (Lvl 20–60):",
+        "rich": "<b>How to craft, rank up, and apply your Poisons in WoW Forever (Lvl 20–60):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step / Level",
+          "What to Buy or Train",
+          "Key Rule in WoW Forever (1.60.1)"
+        ],
+        "rows": [
+          [
+            "<b>Crafting & reagents</b><br>(<code>Key K → Poisons</code>)",
+            "Buy <b>Vials</b> (Empty at Lvl 20, Leaded at 30, Crystal at 40) plus dusts and essences (<i>Dust of Decay</i>, <i>Essence of Pain</i>, <i>Dust of Deterioration</i>, <i>Essence of Agony</i>, <i>Deathweed</i>) from the <b>Poison Supplies</b> vendor beside your trainer.",
+            "Grab <b>Flash Powder</b> for Vanish (Lvl 22) and <b>Blinding Powder</b> for Blind (Lvl 34) from the same vendor so you never run dry."
+          ],
+          [
+            "<b>Higher ranks</b><br>(Lvl 20 to 60)",
+            "Craft poisons to raise your <b>Poisons</b> skill (1–300) and visit your Rogue trainer for new ranks: <b>Instant</b> (20, 28, 36, 44, 52, 60), <b>Crippling</b> (20, 50), <b>Mind-numbing</b> (24, 38, 52), <b>Deadly</b> (30, 38, 46, 54, 60), and <b>Wound</b> (32+).",
+            "Crippling slows fleeing humanoids by 50% in caves and dungeons. Mind-numbing slows casting on elites and in PvP."
+          ],
+          [
+            "<b>Which hand gets what</b><br>(Dec 7 buff)",
+            "<b>Lvl 20–29:</b> Instant Poison (+20% damage in Forever) on both weapons (or Crippling off-hand against runners).<br><b>Lvl 30+ on elites & bosses:</b> Instant main-hand + Deadly Poison (+35% damage in Forever) on a fast off-hand (1.3–1.6s).",
+            "Against fast-dying solo mobs, double Instant Poison delivers immediate burst."
+          ],
+          [
+            "<b>Forever-only synergy</b><br>(Poisons + Sharpening)",
+            "Apply poisons in one click with the <b>Slot 16 & 17 macros</b> (in the Macros section) and cook <b>Thistle Tea</b> (Cooking 60 + <i>Swiftthistle</i>) for 100 instant Energy.",
+            "In WoW Forever poisons <b>scale with Attack Power</b> and <b>do NOT overwrite Sharpening Stones, Weightstones, or Windfury Totem</b>. Always run both together."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Dwarf) & Synergy with Combat (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Dwarf (Alliance):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Dwarf (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Combat (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> <b>Stoneform</b>",
+            "Active: removes bleeds, poisons, and diseases and reduces physical damage taken by 10% for 8 s.",
+            "Cleanses bleeds, poisons, and diseases and reduces physical damage by 10% for 8 s. A lifesaver against poisons and bleeds."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/precision.jpg\" alt=\"\" loading=\"lazy\"> <b>Artisan's Precision</b>",
+            "+1% hit chance with all melee, ranged, and spell attacks.",
+            "+1% universal hit on all attacks and spells, saving you hit rating gear at 60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Big Game Hunter</b>",
+            "+5% damage dealt against Beasts, greatly speeding up leveling in Stranglethorn Vale, Un'Goro, and caves.",
+            "+5% damage against Beasts throughout much of Dun Morogh, Stranglethorn Vale, Tanaris, and Un'Goro."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/cofre.jpg\" alt=\"\" loading=\"lazy\"> <b>Find Treasure</b>",
+            "Shows chests on the minimap to pick up extra gold, potions, and green gear without straying from your route.",
+            "Marks chests on the minimap to pick up extra gold, potions, and green gear without slowing down your route."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison among the Alliance races that can play Rogue:",
+        "rich": "<b>Quick comparison among the <b>Alliance</b> races that can play <b>Rogue</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Human</b>",
+            "Will to Survive",
+            "Ruthless, The Human Spirit, Will to Survive",
+            "Elwynn Forest"
+          ],
+          [
+            "<b>Dwarf (your race)</b>",
+            "Stoneform",
+            "Stoneform, Artisan's Precision, Big Game Hunter",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune",
+            "Light of Elune, Shadowmeld, Quickness",
+            "Teldrassil"
+          ],
+          [
+            "<b>Gnome</b>",
+            "Eureka!",
+            "Eureka!, Expansive Mind, Escape Artist",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Skyborne High Order</b>",
+            "Read Leyline",
+            "Wind Blessed, Read Leyline, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Rogue Combat (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Shank (24) and Riposte (21) make leveling much smoother than in Classic.",
+        "rich": "• <b>Shank</b> (24) and <b>Riposte</b> (21) make leveling much smoother than in Classic.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Blade Flurry also spreads Shank damage (Dec 3 hotfix).",
+        "rich": "• <b>Blade Flurry</b> also spreads Shank damage (Dec 3 hotfix).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Deadly Poison (+35%) and Instant Poison (+20%) multiply your DPS starting at level 20.",
+        "rich": "• <b>Deadly Poison</b> (+35%) and <b>Instant Poison</b> (+20%) multiply your DPS starting at level 20.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Before Lvl 42 (single target)",
+        "rich": "<b>Before Lvl 42 (single target)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Open with Sinister Strike (or Cheap Shot from 26) → activate Slice and Dice with 1–2 points → press Riposte every time you parry and Shank (24) on cooldown → finish with Eviscerate.",
+        "rich": "Open with Sinister Strike (or Cheap Shot from 26) → activate <b>Slice and Dice</b> with 1–2 points → press <b>Riposte</b> every time you parry and <b>Shank</b> (24) on cooldown → finish with <b>Eviscerate</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "From Lvl 42 (with Adrenaline Rush)",
+        "rich": "<b>From Lvl 42 (with Adrenaline Rush)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Keep Slice and Dice active for almost the entire fight → Shank on every cooldown → Sinister Strike up to 4–5 points → Eviscerate. On 2-mob pulls pop Blade Flurry + Adrenaline Rush + active racial.",
+        "rich": "Keep <b>Slice and Dice</b> active for almost the entire fight → <b>Shank</b> on every cooldown → <b>Sinister Strike</b> up to 4–5 points → <b>Eviscerate</b>. On 2-mob pulls pop <b>Blade Flurry</b> + <b>Adrenaline Rush</b> + active racial.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Rogue) tab above 1-to-1. Move the level slider to review your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Rogue)</b> tab above <b>1-to-1</b>. Move the level slider to review your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–11</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_ritualofsacrifice.jpg\" alt=\"\" loading=\"lazy\"> <b>Efficient Strikes</b> (2/2)",
+            "Reduces energy cost of Sinister Strike and Hemorrhage by 5."
+          ],
+          [
+            "<b>12–14</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Improved Eviscerate</b> (3/3)",
+            "Increases Eviscerate damage by 20% and Death Mark damage and storage rate by 20%."
+          ],
+          [
+            "<b>15–17</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_marksmanship.jpg\" alt=\"\" loading=\"lazy\"> <b>Precision</b> (3/3)",
+            "Increases your chance to hit by 3%."
+          ],
+          [
+            "<b>18–20</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_parry.png\" alt=\"\" loading=\"lazy\"> <b>Deflection</b> (3/3)",
+            "Increases your parry chance by 6%."
+          ],
+          [
+            "<b>21</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_challange.jpg\" alt=\"\" loading=\"lazy\"> <b>Riposte</b> (1/1)",
+            "After parrying, deal 150% weapon damage and disarm the target for 6s."
+          ],
+          [
+            "<b>22–23</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowward.jpg\" alt=\"\" loading=\"lazy\"> <b>Endurance</b> (2/2)",
+            "Reduces the cooldown of Sprint and Evasion by 60%."
+          ],
+          [
+            "<b>24</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_invisibilty.jpg\" alt=\"\" loading=\"lazy\"> <b>Lightning Reflexes</b> (1/5)",
+            "Increases your dodge chance by 5%."
+          ],
+          [
+            "<b>25–27</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_racial_avatar.jpg\" alt=\"\" loading=\"lazy\"> <b>Aggression</b> (3/3)",
+            "Increases Eviscerate and Sinister Strike damage by 15%."
+          ],
+          [
+            "<b>28–29</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofstrength.jpg\" alt=\"\" loading=\"lazy\"> <b>Weapon Expertise</b> (2/2)",
+            "Reduces enemy chance to dodge or parry your attacks by 2%."
+          ],
+          [
+            "<b>30</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_punishingblow.jpg\" alt=\"\" loading=\"lazy\"> <b>Blade Flurry</b> (1/1)",
+            "Increases melee attack speed by 20% and cleaves attacks to an additional nearby enemy for 15s."
+          ],
+          [
+            "<b>31–35</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_27.jpg\" alt=\"\" loading=\"lazy\"> <b>Hack and Slash</b> (5/5)",
+            "Axe/Sword: 5% extra swing. Dagger/Fist: +5% crit. Mace: ignore 15% armor."
+          ],
+          [
+            "<b>36</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_35.jpg\" alt=\"\" loading=\"lazy\"> <b>Flawless Execution</b> (1/1)",
+            "Reduces Eviscerate energy cost by 15."
+          ],
+          [
+            "<b>37–38</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_dualwield.png\" alt=\"\" loading=\"lazy\"> <b>Dual Wield Specialization</b> (2/2)",
+            "Increases off-hand weapon damage by 50%."
+          ],
+          [
+            "<b>39</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_kick.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Kick</b> (1/2)",
+            "Kick also silences the target for 2s."
+          ],
+          [
+            "<b>40</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowworddominate.jpg\" alt=\"\" loading=\"lazy\"> <b>Adrenaline Rush</b> (1/1)",
+            "Increases energy regeneration rate by 100% for 15s."
+          ],
+          [
+            "<b>41–45</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_restlessblades.jpg\" alt=\"\" loading=\"lazy\"> <b>Flash of Steel</b> (5/5)",
+            "Increases Shank energy generation by 15 and cuts its cooldown by 2.0s."
+          ],
+          [
+            "<b>46</b>",
+            "Combat",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_kick.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Kick</b> (1/2)",
+            "Kick also silences the target for 2s."
+          ],
+          [
+            "<b>47–51</b>",
+            "Assassination",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_racial_bloodrage.png\" alt=\"\" loading=\"lazy\"> <b>Malice</b> (5/5)",
+            "Increases crit chance with all poisons and attacks by 5%."
+          ],
+          [
+            "<b>52–54</b>",
+            "Assassination",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_disembowel.jpg\" alt=\"\" loading=\"lazy\"> <b>Ruthlessness</b> (3/3)",
+            "Gives your finishing moves a 60% chance to add 1 combo point."
+          ],
+          [
+            "<b>55–56</b>",
+            "Assassination",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_slicedice.png\" alt=\"\" loading=\"lazy\"> <b>Improved Slice and Dice</b> (2/3)",
+            "Increases Slice and Dice duration by 45%."
+          ],
+          [
+            "<b>57–58</b>",
+            "Assassination",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_earthbindtotem.jpg\" alt=\"\" loading=\"lazy\"> <b>Vigor</b> (2/2)",
+            "Increases your maximum Energy by 10."
+          ],
+          [
+            "<b>59–60</b>",
+            "Assassination",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_fiegndead.jpg\" alt=\"\" loading=\"lazy\"> <b>Relentless Attacks</b> (2/2)",
+            "Killing a non-trivial enemy raises crit chance of your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike by 40% for 20s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Agility → Strength/Attack Power → Hit → Stamina.",
+        "rich": "• Priority: Agility → Strength/Attack Power → Hit → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Always use a slow main hand (2.5–2.8 speed sword or mace) and a fast off-hand (1.4–1.8 speed) with Instant/Deadly Poison.",
+        "rich": "• Always use a slow main hand (2.5–2.8 speed sword or mace) and a fast off-hand (1.4–1.8 speed) with Instant/Deadly Poison.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Sinister Strike, Eviscerate, Slice and Dice, Riposte, Shank, Kick, Evasion, Vanish, and Poisons."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Gouge, Blind, and Distract."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Ram in Dun Morogh (Lvl 40, or free class mount for Paladin)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Dwarf: Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "rich": "• <b>Recommended professions for Dwarf:</b> Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Thistle Tea, up-to-date bandages, Instant and Deadly Poison, Elixir of Agility (1 hr), and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Thistle Tea, up-to-date bandages, Instant and Deadly Poison, Elixir of Agility (1 hr), and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Dwarf (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route leaving Dun Morogh toward Ironforge, optimized to take advantage of your racials and Alliance dungeons:",
+        "rich": "Custom route leaving <b>Dun Morogh</b> toward <b>Ironforge</b>, optimized to take advantage of your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Dun Morogh</b>",
+            "Coldridge Valley → Kharanos → Gol'Bolar Quarry. Use Find Treasure near trogg caves."
+          ],
+          [
+            "<b>12–19</b>",
+            "<b>Loch Modan → Westfall</b>",
+            "Easy quests in Thelsamar and then Deadmines (17–21) using the Deeprun Tram to Stormwind."
+          ],
+          [
+            "<b>19–26</b>",
+            "<b>Wetlands → Duskwood</b>",
+            "Menethil Harbor quickly connects you to Darkshore and Darkshire for comfortable pulls."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Arathi Highlands → Gnomeregan</b>",
+            "Gnomeregan is right next to Ironforge and yields great gear, just like Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Stranglethorn Vale → Badlands</b>",
+            "Big Game Hunter (+5% vs Beasts) shines on Hemet Nesingwary's quests (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and gold quests starting at level 48."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Winterspring → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Barrow Deeps, and Hyjal Summit."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)",
+        "rich": "<b>Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stoneform",
+        "rich": "#showtooltip Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Stoneform",
+        "rich": "/cast Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Pick Pocket in Stealth + automatic Sinister Strike",
+        "rich": "<b>Macro 2 — Pick Pocket in Stealth + automatic Sinister Strike</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sinister Strike",
+        "rich": "#showtooltip Sinister Strike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Pick Pocket",
+        "rich": "/cast [stealth] Pick Pocket",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sinister Strike",
+        "rich": "/cast Sinister Strike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Double burst (Blade Flurry + Adrenaline Rush)",
+        "rich": "<b>Macro 3 — Double burst (Blade Flurry + Adrenaline Rush)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blade Flurry",
+        "rich": "#showtooltip Blade Flurry",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blade Flurry",
+        "rich": "/cast Blade Flurry",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Adrenaline Rush",
+        "rich": "/cast Adrenaline Rush",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Mouseover Kick interrupting cast",
+        "rich": "<b>Macro 4 — Mouseover Kick interrupting cast</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Kick",
+        "rich": "#showtooltip Kick",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Kick",
+        "rich": "/cast [@mouseover,harm,nodead][] Kick",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Quick mouseover Blind",
+        "rich": "<b>Macro 5 — Quick mouseover Blind</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blind",
+        "rich": "#showtooltip Blind",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Blind",
+        "rich": "/cast [@mouseover,harm,nodead][] Blind",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Emergency Vanish",
+        "rich": "<b>Macro 6 — Emergency Vanish</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Vanish",
+        "rich": "#showtooltip Vanish",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Vanish",
+        "rich": "/cast Vanish",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Find Treasure (toggle on minimap)",
+        "rich": "<b>Macro 7 — Find Treasure (toggle on minimap)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Find Treasure",
+        "rich": "#showtooltip Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Find Treasure",
+        "rich": "/cast Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeaponSwingTimer, WeakAuras (Slice and Dice and combo tracking), Questie, and ThreatClassic2.",
+        "rich": "• <b>Recommended addons:</b> WeaponSwingTimer, WeakAuras (Slice and Dice and combo tracking), Questie, and ThreatClassic2.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Golpe siniestro</b>",
+            "Sinister Strike"
+          ],
+          [
+            "<b>Hacer picadillo</b>",
+            "Slice and Dice"
+          ],
+          [
+            "<b>Ráfaga con espada</b>",
+            "Blade Flurry"
+          ],
+          [
+            "<b>Subidón de adrenalina</b>",
+            "Adrenaline Rush"
+          ],
+          [
+            "<b>Apuñalar</b>",
+            "Shank"
+          ],
+          [
+            "<b>Estocada</b>",
+            "Riposte"
+          ],
+          [
+            "<b>Petraforma</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Precisión de artesano</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Combat Rogue (Dec 17, 2026), Wowhead Forever, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Combat Rogue (Dec 17, 2026), Wowhead Forever, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

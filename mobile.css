@@ -288,3 +288,12 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
   .cons-spec-grid { grid-template-columns: 1fr; }
   .class-pick-name { font-size: 11px; }
 }
+.calc-now-banner { padding: 11px 12px; gap: 10px; }
+.cnb-left { flex-basis: 100%; align-items: flex-start; gap: 10px; }
+.cnb-ic { width: 38px; height: 38px; }
+.cnb-nav { width: 100%; }
+.cnb-next-btn { flex: 1 1 auto; justify-content: center; }
+.tal-roadmap-grid { grid-template-columns: 1fr; gap: 8px; }
+.gtv-widget { padding: 11px; }
+.gtv-open-btn { width: 100%; justify-content: center; }
+.tal-lvl-tag { font-size: 8px; padding: 0 3px; top: -6px; left: -3px; }

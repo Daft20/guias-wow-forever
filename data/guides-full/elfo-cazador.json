@@ -330,7 +330,7 @@
       {
         "type": "line",
         "plain": "3. Paso final (no lo olvides): el instructor te envía a la capital (Darnassus para el Elfo de la noche, Forjaz para el Enano). Ahí aprendes",
-        "rich": "3. Paso final ( no lo olvides ): el instructor te envía a la capital ( Darnassus para el Elfo de la noche, Forjaz para el Enano ). Ahí aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3. Paso final ( no lo olvides ): el instructor te envía a la capital ( Darnassus para el Elfo de la noche, Forjaz para el Enano ). Ahí aprendes",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -344,14 +344,14 @@
       {
         "type": "line",
         "plain": "mascota,",
-        "rich": "mascota, <img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "mascota,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Revivir mascota y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\"> Revivir mascota y <img class=\"inline-ic\" src=\"assets/pdf-icons/8c54aa86d677.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2ed2b1e9d939.jpeg\" alt=\"\" loading=\"lazy\"> Revivir mascota y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -426,7 +426,7 @@
       {
         "type": "line",
         "plain": "Aspecto del halcón activo,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto del halcón activo, <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspecto del halcón activo,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -440,7 +440,7 @@
       {
         "type": "line",
         "plain": "Aspectos letales (reemplaza a Aspecto del halcón mejorado): con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspectos letales ( reemplaza a Aspecto del halcón mejorado ): con <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\"> Aspectos letales ( reemplaza a Aspecto del halcón mejorado ): con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -454,14 +454,14 @@
       {
         "type": "line",
         "plain": "probabilidad (con 5/5, un 2 % por rango) de darte +30 % de velocidad de ataque a distancia durante 12 s; con",
-        "rich": "probabilidad ( con 5/5, un 2 % por rango ) de darte +30 % de velocidad de ataque a distancia durante 12 s; con <img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "probabilidad ( con 5/5, un 2 % por rango ) de darte +30 % de velocidad de ataque a distancia durante 12 s; con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "cuerpo a cuerpo. Comunidad (base de datos del servidor; antes los rangos altos no estaban publicados).",
-        "rich": "cuerpo a cuerpo. <span class=\"badge-src c\">Comunidad</span> ( base de datos del servidor; antes los rangos altos no estaban publicados ).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e298d204fbe.jpeg\" alt=\"\" loading=\"lazy\"> cuerpo a cuerpo. <span class=\"badge-src c\">Comunidad</span> ( base de datos del servidor; antes los rangos altos no estaban publicados ).",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -482,14 +482,14 @@
       {
         "type": "line",
         "plain": "comparte su tiempo de reutilización (6 s) con",
-        "rich": "comparte su tiempo de reutilización (6 s ) con <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "comparte su tiempo de reutilización (6 s ) con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "comunidad: 58 / 96 / 119 ⚠.",
-        "rich": "comunidad: 58 / 96 / 119 ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\"> comunidad: 58 / 96 / 119 ⚠.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -510,7 +510,7 @@
       {
         "type": "line",
         "plain": "Ataques letales (rama Puntería): +1 % de crítico por rango a todos tus ataques (5 % con 5/5).",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\"> Ataques letales ( rama Puntería ): +1 % de crítico por rango a todos tus ataques (5 % con 5/5). <img class=\"inline-ic\" src=\"assets/pdf-icons/780a855265fd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d2229c369693.jpeg\" alt=\"\" loading=\"lazy\"> Ataques letales ( rama Puntería ): +1 % de crítico por rango a todos tus ataques (5 % con 5/5).",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -531,21 +531,21 @@
       {
         "type": "line",
         "plain": "Blizzard :",
-        "rich": "<span class=\"badge-src b\">Blizzard</span>: <img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Otros cambios",
-        "rich": "Otros cambios",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Otros cambios",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tiro de puntería viene de base al nivel 20 y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Tiro de puntería viene de base al nivel 20 y <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9023c51aa918.jpeg\" alt=\"\" loading=\"lazy\"> Tiro de puntería viene de base al nivel 20 y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -566,21 +566,21 @@
       {
         "type": "line",
         "plain": "Blizzard :",
-        "rich": "<span class=\"badge-src b\">Blizzard</span>: <img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Hotfix del 3 de noviembre",
-        "rich": "Hotfix del 3 de noviembre",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Hotfix del 3 de noviembre",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Aguijón de serpiente suma el 5 % de tu Poder de Ataque por tick;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Aguijón de serpiente suma el 5 % de tu Poder de Ataque por tick; <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\"> Aguijón de serpiente suma el 5 % de tu Poder de Ataque por tick;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -601,7 +601,7 @@
       {
         "type": "line",
         "plain": "de tu Poder de Ataque (daño base 25 a 280); todas las trampas comparten un solo tiempo de reutilización de 30 s;",
-        "rich": "de tu Poder de Ataque ( daño base 25 a 280); todas las trampas comparten un solo tiempo de reutilización de 30 s; <img class=\"inline-ic\" src=\"assets/pdf-icons/1cc5f2956eaa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "de tu Poder de Ataque ( daño base 25 a 280); todas las trampas comparten un solo tiempo de reutilización de 30 s;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -797,14 +797,14 @@
       {
         "type": "line",
         "plain": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el",
-        "rich": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el <img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Apertura con 1 botón: la macro 1 envía a la mascota y activa el",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tiro automático.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Tiro automático. <img class=\"inline-ic\" src=\"assets/pdf-icons/f531099b332e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe3dc3d5d070.jpeg\" alt=\"\" loading=\"lazy\"> Tiro automático.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -825,7 +825,7 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/ac9172c52cea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -858,7 +858,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/b9b6b54fa414.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -877,7 +877,7 @@
       {
         "type": "line",
         "plain": "Sanar mascota temprano,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Sanar mascota temprano, <img class=\"inline-ic\" src=\"assets/pdf-icons/e9c1e0577914.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c2eba9d298bd.jpeg\" alt=\"\" loading=\"lazy\"> Sanar mascota temprano,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -980,7 +980,7 @@
       {
         "type": "line",
         "plain": "con",
-        "rich": "con <img class=\"inline-ic\" src=\"assets/pdf-icons/d1da77615478.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "con",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -1355,14 +1355,14 @@
       {
         "type": "line",
         "plain": "Luz de Elune sube un 10 % el crítico tuyo y de tu mascota durante 15 s: úsala junto a",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Luz de Elune sube un 10 % el crítico tuyo y de tu mascota durante 15 s: úsala junto a <img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2f417973e753.jpeg\" alt=\"\" loading=\"lazy\"> Luz de Elune sube un 10 % el crítico tuyo y de tu mascota durante 15 s: úsala junto a",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Ira de bestias y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\"> Ira de bestias y <img class=\"inline-ic\" src=\"assets/pdf-icons/296789517185.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/79e1cd261d73.jpeg\" alt=\"\" loading=\"lazy\"> Ira de bestias y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1376,7 +1376,7 @@
       {
         "type": "line",
         "plain": "Prontitud (+2 % de velocidad) y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Prontitud (+2 % de velocidad ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/fb8e329ee495.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9a26b4eb2b9e.jpeg\" alt=\"\" loading=\"lazy\"> Prontitud (+2 % de velocidad ) y",
         "bold": false,
         "sz": 7.649999618530273
       },

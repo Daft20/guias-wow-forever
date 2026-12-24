@@ -113,7 +113,7 @@ export const DRUIDA = {
      1,
      5,
      "Estado onírico",
-     "ability_druid_dreamstate"
+     "ability_druid_dreamstate.jpg"
     ],
     [
      6,
@@ -555,7 +555,7 @@ export const FICHAS_WH = {
  "Estado onírico": {
   "rangos": 5,
   "txt": "Aumenta un 10% el daño que infligen tus hechizos Arcanos y de Naturaleza.",
-  "icon": "ability_druid_dreamstate",
+  "icon": "ability_druid_dreamstate.jpg",
   "arbol": "Equilibrio"
  },
  "Forma de lechúcico lunar": {

@@ -1,0 +1,892 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Shadow Priest (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Shadow Priest (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Dwarf Shadow Priest (DPS) (Alliance), verified with official notes from Blizzard (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Relentless DPS for Alliance and Horde with Spirit Tap, Mind Flay, Devouring Plague for all races, and Shadowform at 42.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Dwarf Shadow Priest (DPS) (Alliance)</b>, verified with official notes from <span class=\"badge-src b\">Blizzard</span> (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Relentless DPS for Alliance and Horde with Spirit Tap, Mind Flay, Devouring Plague for all races, and Shadowform at 42.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Dwarf Priest"
+        ],
+        "rows": [
+          [
+            "<b>December Hotfixes (Dec 1–18):</b> Power Word: Shield R1–R9 increases by +7–30% (Dec 11). Elixirs last 1 h and mana potions drop twice as often (Dec 17).",
+            "<span class=\"badge-src b\">Blizzard Dec 11–18</span>",
+            "Even safer leveling with zero downtime drinking."
+          ],
+          [
+            "<b>Universal Devouring Plague:</b> no longer exclusive to Undead—ALL Priest races (including Human, Dwarf, Elf, Gnome, and Troll) learn it at level 20.",
+            "<span class=\"badge-src b\">Blizzard Forever</span>",
+            "The Alliance now has a brutal Shadow Priest with Devouring Contagion."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Priest Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Shadow (DPS) performs compared to the other Priest specs in version 1.60.1:",
+        "rich": "Here is how Shadow (DPS) performs compared to the other Priest specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Shadow (DPS)</b>",
+            "S+",
+            "A",
+            "S",
+            "Mobalytics (<Progress> Yam, Dec 21) highlights its endless sustain and group utility with Vampiric Embrace."
+          ],
+          [
+            "<b>Discipline (Healer / Leveling)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Ideal if you prefer entering all dungeons as a healer without respeccing."
+          ],
+          [
+            "<b>Holy (Pure Healer)</b>",
+            "B",
+            "S",
+            "S",
+            "More geared toward healing in Phase 1 raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Dwarf · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Dun Morogh and your main capital is Ironforge. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "rich": "Your starting zone is <b>Dun Morogh</b> and your main capital is <b>Ironforge</b>. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Shadow Word: Pain (4), Shield (6), Renew (8) + Wand (5)",
+            "Pain + Shield + wand clears mobs while spending almost no mana."
+          ],
+          [
+            "<b>10–19</b>",
+            "Spirit Tap 5/5 (14), Improved Pain 2/2, Shadow Focus 3/5",
+            "On kill you regenerate mana while casting: zero downtime."
+          ],
+          [
+            "<b>20–29</b>",
+            "Mind Flay (20), Devouring Plague (20), Improved Mind Flay, and Shadow Weaving",
+            "Devouring Plague multiplies your damage and heals you in long fights."
+          ],
+          [
+            "<b>30–39</b>",
+            "Vampiric Embrace (30), Shadow Word: Death (32), Silence (36)",
+            "You heal the group for 10%–20% of your Shadow damage and interrupt spells every 45 s."
+          ],
+          [
+            "<b>40–49</b>",
+            "Shadowform (42) + Devouring Contagion (44–45)",
+            "−50% Shadow mana cost, +10% damage, +100% crit, and Plague jumps to 2 enemies on death."
+          ],
+          [
+            "<b>50–60</b>",
+            "Darkness, Premature Death, Twin Disciplines, and Mental Strength",
+            "9/0/42 finish ready for raids and Shadow Pre-BiS."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Dwarf) & Synergy with Shadow (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Dwarf (Alliance):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Dwarf (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Shadow (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> <b>Stoneform</b>",
+            "Active: removes bleeds, poisons, and diseases and reduces physical damage taken by 10% for 8 s.",
+            "Cleanses bleeds, poisons, and diseases and reduces physical damage by 10% for 8 s. A lifesaver against poisons and bleeds."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/precision.jpg\" alt=\"\" loading=\"lazy\"> <b>Artisan's Precision</b>",
+            "+1% hit chance with all melee, ranged, and spell attacks.",
+            "+1% universal hit on all attacks and spells, saving you hit rating gear at 60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Big Game Hunter</b>",
+            "+5% damage dealt against Beasts, greatly speeding up leveling in Stranglethorn Vale, Un'Goro, and caves.",
+            "+5% damage against Beasts throughout much of Dun Morogh, Stranglethorn Vale, Tanaris, and Un'Goro."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/cofre.jpg\" alt=\"\" loading=\"lazy\"> <b>Find Treasure</b>",
+            "Shows chests on the minimap to pick up extra gold, potions, and green gear without straying from your route.",
+            "Marks chests on the minimap to pick up extra gold, potions, and green gear without slowing down your route."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Alliance races that can play Priest:",
+        "rich": "<b>Quick comparison between the <b>Alliance</b> races that can play <b>Priest</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Human</b>",
+            "Will to Survive",
+            "Ruthless, The Human Spirit, Will to Survive",
+            "Elwynn Forest"
+          ],
+          [
+            "<b>Dwarf (your race)</b>",
+            "Stoneform",
+            "Stoneform, Artisan's Precision, Big Game Hunter",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune",
+            "Light of Elune, Shadowmeld, Quickness",
+            "Teldrassil"
+          ],
+          [
+            "<b>Gnome</b>",
+            "Eureka!",
+            "Eureka!, Expansive Mind, Escape Artist",
+            "Dun Morogh"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Priest Shadow (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Devouring Plague now belongs to ALL Priest races starting at level 20.",
+        "rich": "• <b>Devouring Plague</b> now belongs to ALL Priest races starting at level 20.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Devouring Contagion reduces its mana cost by 50% and causes the plague to jump to 2 nearby enemies when the target dies.",
+        "rich": "• <b>Devouring Contagion</b> reduces its mana cost by 50% and causes the plague to jump to 2 nearby enemies when the target dies.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Shadowform reduces the mana cost of all your Shadow spells by 50% and reduces physical damage taken by 15%.",
+        "rich": "• <b>Shadowform</b> reduces the mana cost of all your Shadow spells by 50% and reduces physical damage taken by 15%.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Macabre Inspiration increases your party's Spirit by 15% for 10 s.",
+        "rich": "• <b>Macabre Inspiration</b> increases your party's Spirit by 15% for 10 s.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 1–19",
+        "rich": "<b>Lvl 1–19</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Shield (if tough) → Shadow Word: Pain → Mind Blast → finish off with wand to trigger regeneration.",
+        "rich": "Shield (if tough) → Shadow Word: Pain → Mind Blast → finish off with wand to trigger regeneration.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 20–41",
+        "rich": "<b>Lvl 20–41</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Shield → Pain → Devouring Plague (on elites or tough enemies) → Mind Blast → Mind Flay to finish off. Use Shadow Word: Death only if it is guaranteed to kill.",
+        "rich": "Shield → Pain → Devouring Plague (on elites or tough enemies) → Mind Blast → Mind Flay to finish off. Use Shadow Word: Death only if it is guaranteed to kill.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 42–60 (Shadowform)",
+        "rich": "<b>Lvl 42–60 (Shadowform)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Activate Vampiric Embrace on bosses → Pain → Devouring Plague → Mind Blast on cooldown → Mind Flay (let the channel finish for Macabre Inspiration) → Death below 20% health.",
+        "rich": "Activate Vampiric Embrace on bosses → Pain → Devouring Plague → Mind Blast on cooldown → Mind Flay (let the channel finish for Macabre Inspiration) → Death below 20% health.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches 1-to-1 with the N Window Calculator (Priest) tab above. Move the level slider to review your exact build at each bracket.",
+        "rich": "This table matches <b>1-to-1</b> with the <b>N Window Calculator (Priest)</b> tab above. Move the level slider to review your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_requiem.png\" alt=\"\" loading=\"lazy\"> <b>Spirit Tap</b> (5/5)",
+            "Killing a non-trivial target boosts Spirit by 100% for 15s and keeps 50% mana regen active while casting."
+          ],
+          [
+            "<b>15–16</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowwordpain.png\" alt=\"\" loading=\"lazy\"> <b>Improved Shadow Word: Pain</b> (2/2)",
+            "Extends Shadow Word: Pain duration by 6s."
+          ],
+          [
+            "<b>17–19</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Shadow Focus</b> (3/5)",
+            "Increases your chance to hit with Shadow spells by 5%."
+          ],
+          [
+            "<b>20</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Mind Flay</b> (1/1)",
+            "Assaults target's mind for 63 Shadow damage over 3s and slows movement speed by 50%."
+          ],
+          [
+            "<b>21–22</b>",
+            "Discipline",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_wand_01.png\" alt=\"\" loading=\"lazy\"> <b>Wand Specialization</b> (2/2)",
+            "Increases your damage with wands by 25%."
+          ],
+          [
+            "<b>23–24</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_soulleech_2.png\" alt=\"\" loading=\"lazy\"> <b>Improved Mind Flay</b> (2/2)",
+            "Each tick of Mind Flay deals 20% more damage than the previous tick."
+          ],
+          [
+            "<b>25–26</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Shadow Focus</b> (2/5)",
+            "Increases your chance to hit with Shadow spells by 5%."
+          ],
+          [
+            "<b>27–29</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_blackplague.png\" alt=\"\" loading=\"lazy\"> <b>Shadow Weaving</b> (3/3)",
+            "Shadow damage spells increase Shadow damage the target takes by 2% for 15s, stacking up to 5 times."
+          ],
+          [
+            "<b>30</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unsummonbuilding.png\" alt=\"\" loading=\"lazy\"> <b>Vampiric Embrace</b> (1/1)",
+            "Heals all party members for 10% of your Shadow spell damage for 30s (double healing on yourself)."
+          ],
+          [
+            "<b>31–35</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unholyfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Improved Mind Blast</b> (5/5)",
+            "Reduces Mind Blast cooldown by 2.5s."
+          ],
+          [
+            "<b>36</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_impphaseshift.png\" alt=\"\" loading=\"lazy\"> <b>Silence</b> (1/1)",
+            "Silences the target for 5s and interrupts spellcasting for 3s."
+          ],
+          [
+            "<b>37–41</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_twilight.png\" alt=\"\" loading=\"lazy\"> <b>Darkness</b> (5/5)",
+            "Increases your Shadow spell damage by 10%."
+          ],
+          [
+            "<b>42</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowform.png\" alt=\"\" loading=\"lazy\"> <b>Shadowform</b> (1/1)",
+            "Increases Shadow damage 10%, cuts Shadow mana costs 50%, doubles Shadow crit damage bonus, and reduces physical damage taken 15% (no heals)."
+          ],
+          [
+            "<b>43–47</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_warlock_demonsoul.png\" alt=\"\" loading=\"lazy\"> <b>Macabre Inspiration</b> (5/5)",
+            "Mind Blast and full Mind Flay channels boost you and your party's Spirit by 15% for 10s."
+          ],
+          [
+            "<b>48–49</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_demonicfortitude.png\" alt=\"\" loading=\"lazy\"> <b>Premature Death</b> (2/2)",
+            "Increases Shadow Word: Death crit chance by 30% against targets below 20% health."
+          ],
+          [
+            "<b>50–51</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_devouringplague.png\" alt=\"\" loading=\"lazy\"> <b>Devouring Contagion</b> (2/2)",
+            "Cuts Devouring Plague mana cost by 50%. Targets dying with it spread the remaining duration to 2 nearby enemies."
+          ],
+          [
+            "<b>52–53</b>",
+            "Shadow",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_chilltouch.png\" alt=\"\" loading=\"lazy\"> <b>Shadow Reach</b> (2/2)",
+            "Increases the range of offensive Shadow spells by 20%."
+          ],
+          [
+            "<b>54–58</b>",
+            "Discipline",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_sealofvengeance.png\" alt=\"\" loading=\"lazy\"> <b>Twin Disciplines</b> (5/5)",
+            "Increases damage and healing of instant spells by 5%."
+          ],
+          [
+            "<b>59–60</b>",
+            "Discipline",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Mental Strength</b> (2/5)",
+            "Increases your total Intellect by 10%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Shadow Hit (you have +5% from talent) → Shadow / Spell Power → Spirit → Intellect → Stamina.",
+        "rich": "• Priority: Shadow Hit (you have +5% from talent) → Shadow / Spell Power → Spirit → Intellect → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mandatory wands while leveling: Lesser Magic Wand (5), Greater Magic Wand (13), and Gravestone Scepter (18, Blackfathom Deeps).",
+        "rich": "• Mandatory wands while leveling: Lesser Magic Wand (5), Greater Magic Wand (13), and Gravestone Scepter (18, Blackfathom Deeps).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• In raids, prioritize Shadoweave pieces or drops from Stratholme/Scholomance.",
+        "rich": "• In raids, prioritize Shadoweave pieces or drops from Stratholme/Scholomance.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Pain, Mind Blast, Mind Flay, Devouring Plague, Power Word: Shield, Vampiric Embrace, and Shadow Word: Death."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Psychic Scream and Dispel Magic."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "Smite, Holy Fire, Heal, and Greater Heal if you level pure Shadow."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Ram in Dun Morogh (Lvl 40, or free class mount for Paladin)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Dwarf: Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "rich": "• <b>Recommended professions for Dwarf:</b> Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Shadow Power (1 hour), mana potions (2x drop since Dec 17), up-to-date bandages, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Shadow Power (1 hour), mana potions (2x drop since Dec 17), up-to-date bandages, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Dwarf (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route leaving Dun Morogh toward Ironforge, optimized to take advantage of your racials and Alliance dungeons:",
+        "rich": "Custom route leaving <b>Dun Morogh</b> toward <b>Ironforge</b>, optimized to take advantage of your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Dun Morogh</b>",
+            "Coldridge Valley → Kharanos → Gol'Bolar Quarry. Use Find Treasure near trogg caves."
+          ],
+          [
+            "<b>12–19</b>",
+            "<b>Loch Modan → Westfall</b>",
+            "Easy quests in Thelsamar and then Deadmines (17–21) using the Deeprun Tram to Stormwind."
+          ],
+          [
+            "<b>19–26</b>",
+            "<b>Wetlands → Duskwood</b>",
+            "Menethil Harbor quickly connects you to Darkshore and Darkshire for comfortable pulls."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Arathi Highlands → Gnomeregan</b>",
+            "Gnomeregan is right next to Ironforge and yields great gear, just like Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Stranglethorn Vale → Badlands</b>",
+            "Big Game Hunter (+5% vs Beasts) shines on Hemet Nesingwary's quests (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and gold quests starting at level 48."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Winterspring → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Barrow Deeps, and Hyjal Summit."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)",
+        "rich": "<b>Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stoneform",
+        "rich": "#showtooltip Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Stoneform",
+        "rich": "/cast Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Pain on mouseover enemy",
+        "rich": "<b>Macro 2 — Pain on mouseover enemy</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shadow Word: Pain",
+        "rich": "#showtooltip Shadow Word: Pain",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Shadow Word: Pain",
+        "rich": "/cast [@mouseover,harm,nodead][] Shadow Word: Pain",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Shield on self or mouseover ally",
+        "rich": "<b>Macro 3 — Shield on self or mouseover ally</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Power Word: Shield",
+        "rich": "#showtooltip Power Word: Shield",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "rich": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Silence on mouseover or focus",
+        "rich": "<b>Macro 4 — Silence on mouseover or focus</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Silence",
+        "rich": "#showtooltip Silence",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Silence",
+        "rich": "/cast [@mouseover,harm,nodead][] Silence",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Non-canceling Wand Shoot",
+        "rich": "<b>Macro 5 — Non-canceling Wand Shoot</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Shadow Word: Death without unnecessarily breaking channel",
+        "rich": "<b>Macro 6 — Shadow Word: Death without unnecessarily breaking channel</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shadow Word: Death",
+        "rich": "#showtooltip Shadow Word: Death",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Shadow Word: Death",
+        "rich": "/cast [@mouseover,harm,nodead][] Shadow Word: Death",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Find Treasure (toggle on minimap)",
+        "rich": "<b>Macro 7 — Find Treasure (toggle on minimap)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Find Treasure",
+        "rich": "#showtooltip Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Find Treasure",
+        "rich": "/cast Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: Quartz (so you don't clip Mind Flay ticks), ThreatClassic2, Questie, and WeakAuras.",
+        "rich": "• <b>Recommended addons:</b> Quartz (so you don't clip Mind Flay ticks), ThreatClassic2, Questie, and WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Despelleje mental</b>",
+            "Mind Flay"
+          ],
+          [
+            "<b>Explosión mental</b>",
+            "Mind Blast"
+          ],
+          [
+            "<b>Peste devoradora</b>",
+            "Devouring Plague"
+          ],
+          [
+            "<b>Forma de las Sombras</b>",
+            "Shadowform"
+          ],
+          [
+            "<b>Unirse a vampírica</b>",
+            "Vampiric Embrace"
+          ],
+          [
+            "<b>Palabra de las Sombras: muerte</b>",
+            "Shadow Word: Death"
+          ],
+          [
+            "<b>Petraforma</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Precisión de artesano</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Shadow Priest ( Yam, Dec 21, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Shadow Priest (<Progress> Yam, Dec 21, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

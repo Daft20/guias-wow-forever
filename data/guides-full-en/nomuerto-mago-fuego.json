@@ -1,0 +1,879 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Undead Fire Mage — DPS (1–60 and Raids)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Undead Fire Mage — DPS (1–60 and Raids)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Undead Fire Mage (DPS) (Horde), verified with official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Maximum single-target damage in raids and dungeons (17/31/3): Heating Up, fast Pyroblast, Ignite, Improved Scorch, and Combustion.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Undead Fire Mage (DPS) (Horde)</b>, verified with official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Maximum single-target damage in raids and dungeons (17/31/3): Heating Up, fast Pyroblast, Ignite, Improved Scorch, and Combustion.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Undead Mage"
+        ],
+        "rows": [
+          [
+            "<b>Heating Up, Pyroblast, and Frostfire (Dec 1–18):</b> fixed Pyroblast and Frostfire Bolt scaling. Mana potions drop at double the rate (Dec 17) and elixirs last 1 hr (Dec 11).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–18</span>",
+            "Fire's mana consumption in raids and dungeons is much more manageable."
+          ],
+          [
+            "<b>Wards and Mana Shield (Dec 11):</b> +8–30% on lower ranks to compensate for not having Ice Barrier.",
+            "<span class=\"badge-src b\">Blizzard Dec 11</span>",
+            "Use Mana Shield and Fire Ward on high-damage pulls."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Mage Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Fire (DPS) performs compared to the other Mage specs in version 1.60.1:",
+        "rich": "Here is how Fire (DPS) performs compared to the other Mage specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Fire (DPS)</b>",
+            "A",
+            "A+",
+            "S+",
+            "The best Mage spec for raid bosses (Mobalytics Asuna_qt Dec 17)."
+          ],
+          [
+            "<b>Arcane (DPS)</b>",
+            "A+",
+            "S",
+            "S",
+            "Explosive burst with Arcane Power and great sustain."
+          ],
+          [
+            "<b>Frost Questing</b>",
+            "S",
+            "S",
+            "A",
+            "Safer in open world and PvP thanks to Ice Block and Ice Barrier."
+          ],
+          [
+            "<b>AoE Farm No Blizzard</b>",
+            "S+",
+            "A",
+            "B",
+            "The fastest spec for farming levels in the open world."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Undead · Tirisfal Glades)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Tirisfal Glades and your main capital is Undercity. Key weapon masters: Archibald (Undercity: 1H/2H swords, daggers, crossbows) and Hanashi (Orgrimmar: axes, bows).",
+        "rich": "Your starting zone is <b>Tirisfal Glades</b> and your main capital is <b>Undercity</b>. Key weapon masters: Archibald (Undercity: 1H/2H swords, daggers, crossbows) and Hanashi (Orgrimmar: axes, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>10–20</b>",
+            "Accelerant 5/5 (14), Ignite 5/5 (19), Pyroblast (20)",
+            "Faster Fireball and Ignite +40% damage over 4 s on every crit."
+          ],
+          [
+            "<b>21–31</b>",
+            "Improved Fire Blast 2/2, Incineration 5/5, Heating Up (28), Improved Scorch 3/3",
+            "With 3 stacks of Heating Up, you cast an almost instant Pyroblast."
+          ],
+          [
+            "<b>32–40</b>",
+            "Critical Mass 3/3, Fire Power 3/3, Master of Elements 2/3, Combustion (40)",
+            "Combustion guarantees 3 crits in a row that trigger a massive Ignite."
+          ],
+          [
+            "<b>41–48</b>",
+            "Elemental Precision 3/3 (Frost) + Improved Channeling 5/5 (Arcane)",
+            "Secures +6% spell hit and less cast pushback."
+          ],
+          [
+            "<b>49–60</b>",
+            "Arcane Concentration 5/5, Missile Barrage 2/2, Subtlety 2/2, Arcane Blast, Meditation 2/3",
+            "Exact 17/31/3 finish (Mobalytics Asuna_qt, Dec 17, 2026) with sustainable mana."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Undead) & Synergy with Fire (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Undead (Horde):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Undead (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Fire (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> <b>Will of the Forsaken</b>",
+            "Removes and grants temporary immunity to Fear, Charm, and Sleep effects.",
+            "Clears Fear, Sleep, and Charm instantly so you never lose time or control on bosses or in PvP."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/canibalizar.jpg\" alt=\"\" loading=\"lazy\"> <b>Cannibalize</b>",
+            "In Forever it restores 7% health AND 7% mana every 2 s for 10 s from humanoid or undead corpses.",
+            "In Forever it heals 7% health AND 7% mana every 2 s for 10 s. Saves you a ton of food and water."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/toque_de_la_tumba.jpg\" alt=\"\" loading=\"lazy\"> <b>Touch of the Grave</b>",
+            "20% chance on hit/cast to drain 4–5% max health. In Forever it no longer breaks CC.",
+            "20% proc chance to drain 4–5% max health and it no longer breaks crowd control (CC)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/respiracion_subacuatica.jpg\" alt=\"\" loading=\"lazy\"> <b>Underwater Breathing</b>",
+            "Indefinite underwater breathing, super convenient in Darkshore, Swamp of Sorrows, Arathi Highlands, and flooded caves.",
+            "Total comfort on underwater quests all across Azeroth."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Horde races that can play Mage:",
+        "rich": "<b>Quick comparison between the <b>Horde</b> races that can play <b>Mage</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Undead (your race)</b>",
+            "Will of the Forsaken",
+            "Will of the Forsaken, Cannibalize, Touch of the Grave",
+            "Tirisfal Glades"
+          ],
+          [
+            "<b>Troll</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Mage Fire (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Heating Up (new talent in Fire row 4) stacks up to 3 charges from Fireball, Frostfire, Fire Blast, or Scorch crits to reduce the cast time of your next Pyroblast by 25%.",
+        "rich": "• <b>Heating Up</b> (new talent in Fire row 4) stacks up to 3 charges from Fireball, Frostfire, Fire Blast, or Scorch crits to reduce the cast time of your next <b>Pyroblast</b> by 25%.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Improved Fire Blast lowers its CD and adds +15 yd range (plus grants an extra Heating Up stack).",
+        "rich": "• <b>Improved Fire Blast</b> lowers its CD and adds +15 yd range (plus grants an extra Heating Up stack).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Fire Power scales up to +12% based on your own Fire effects on the enemy.",
+        "rich": "• <b>Fire Power</b> scales up to +12% based on your own Fire effects on the enemy.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Missile Barrage in the secondary Arcane tree gives you free Arcane Missiles at double speed.",
+        "rich": "• <b>Missile Barrage</b> in the secondary Arcane tree gives you free Arcane Missiles at double speed.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Single target / Bosses (Lvl 28–60)",
+        "rich": "<b>Single target / Bosses (Lvl 28–60)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Open out of combat with Pyroblast → on long fights keep up 5 stacks of Improved Scorch → use Fire Blast on every cooldown → at 3 stacks of Heating Up unload Pyroblast → cast Arcane Missiles when Missile Barrage procs → fill with Fireball.",
+        "rich": "Open out of combat with <b>Pyroblast</b> → on long fights keep up 5 stacks of <b>Improved Scorch</b> → use <b>Fire Blast</b> on every cooldown → at <b>3 stacks of Heating Up</b> unload <b>Pyroblast</b> → cast <b>Arcane Missiles</b> when <b>Missile Barrage</b> procs → fill with <b>Fireball</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Combustion Window",
+        "rich": "<b>Combustion Window</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Once you have Scorch 5/5 applied, pop your active racial + Combustion and chain Fireball + Fire Blast to build a giant Ignite.",
+        "rich": "Once you have Scorch 5/5 applied, pop your active racial + <b>Combustion</b> and chain Fireball + Fire Blast to build a giant Ignite.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Groups (Dungeon AoE)",
+        "rich": "<b>Groups (Dungeon AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Pre-cast Flamestrike → move into medium range and cast Arcane Explosion (if the tank holds threat). Remember to use Mana Agate, a mana potion, or Evocation.",
+        "rich": "Pre-cast <b>Flamestrike</b> → move into medium range and cast <b>Arcane Explosion</b> (if the tank holds threat). Remember to use Mana Agate, a mana potion, or Evocation.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches 1-to-1 with the N Window Calculator (Mage) tab above. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches <b>1-to-1</b> with the <b>N Window Calculator (Mage)</b> tab above. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flamebolt.png\" alt=\"\" loading=\"lazy\"> <b>Accelerant</b> (5/5)",
+            "Reduces the cast time of Fireball, Frostfire Bolt, and Arcane Wrath by 0.5s."
+          ],
+          [
+            "<b>15–19</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_incinerate.png\" alt=\"\" loading=\"lazy\"> <b>Ignite</b> (5/5)",
+            "Critical strikes from your Fire damage spells burn the target for an additional 40% of the spell's damage over 4s."
+          ],
+          [
+            "<b>20</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_fireball02.png\" alt=\"\" loading=\"lazy\"> <b>Pyroblast</b> (1/1)",
+            "Hurls an immense fiery boulder causing 101 to 131 Fire damage and an extra 44 Fire damage over 12s."
+          ],
+          [
+            "<b>21–22</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_lavaspawn.png\" alt=\"\" loading=\"lazy\"> <b>Improved Fire Blast</b> (2/2)",
+            "Reduces the cooldown of Fire Blast by 2s and increases its range by 15 yd."
+          ],
+          [
+            "<b>23–27</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flameshock.png\" alt=\"\" loading=\"lazy\"> <b>Incineration</b> (5/5)",
+            "Increases the critical strike chance of Fire Blast, Ice Lance, Arcane Blast, and Scorch by 10%."
+          ],
+          [
+            "<b>28</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_firebolt.png\" alt=\"\" loading=\"lazy\"> <b>Heating Up</b> (1/1)",
+            "Non-periodic crits with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast within 20s by 25%. Stacks up to 3 times."
+          ],
+          [
+            "<b>29–31</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_soulburn.png\" alt=\"\" loading=\"lazy\"> <b>Improved Scorch</b> (3/3)",
+            "Your Scorch has a 100% chance to make the target vulnerable to Fire, increasing Fire damage taken by 3% for 30s. Stacks up to 5 times."
+          ],
+          [
+            "<b>32–34</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_wispheal.png\" alt=\"\" loading=\"lazy\"> <b>Critical Mass</b> (3/3)",
+            "Increases the critical strike chance of your Fire spells by 6%."
+          ],
+          [
+            "<b>35–37</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Fire Power</b> (3/3)",
+            "Increases your Fire spell damage by 3% per Fire effect on the target, up to 12%. Multi-school effects do not count."
+          ],
+          [
+            "<b>38–39</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_masterofelements.png\" alt=\"\" loading=\"lazy\"> <b>Master of Elements</b> (2/3)",
+            "Your Fire and Frost critical strikes refund 30% of their base mana cost."
+          ],
+          [
+            "<b>40</b>",
+            "Fire",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_sealoffire.png\" alt=\"\" loading=\"lazy\"> <b>Combustion</b> (1/1)",
+            "Increases your Fire spell critical strike chance by 10% per Fire damage hit until you land 3 non-periodic Fire crits."
+          ],
+          [
+            "<b>41–43</b>",
+            "Frost",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_ice_magicdamage.png\" alt=\"\" loading=\"lazy\"> <b>Elemental Precision</b> (3/3)",
+            "Increases your chance to hit with all spells by 6%."
+          ],
+          [
+            "<b>44–48</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_starfall.png\" alt=\"\" loading=\"lazy\"> <b>Arcane Focus / Improved Channeling</b> (5/5)",
+            "Gives your Arcane Missiles a 100% chance not to lose casting time when taking damage, and 70% for Arcane Blast and Arcane Wrath."
+          ],
+          [
+            "<b>49–53</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Arcane Concentration</b> (5/5)",
+            "Gives you a 10% chance to enter Clearcasting after any damaging spell hits, reducing the mana cost of your next damage spell by 100%."
+          ],
+          [
+            "<b>54–55</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mage_missilebarrage.png\" alt=\"\" loading=\"lazy\"> <b>Missile Barrage</b> (2/2)",
+            "Gives Arcane Blast a 40% chance and Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt a 20% chance to cut your next Arcane Missiles channel by 50%, make it free, and fire missiles every 0.5s."
+          ],
+          [
+            "<b>56–57</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_dispelmagic.png\" alt=\"\" loading=\"lazy\"> <b>Arcane Subtlety</b> (2/2)",
+            "Reduces your target's resistance to all your spells by 15 and lowers threat generated by Arcane spells by 30%."
+          ],
+          [
+            "<b>58</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_blast.png\" alt=\"\" loading=\"lazy\"> <b>Arcane Blast</b> (1/1)",
+            "Blasts the target with energy for 34 to 38 Arcane damage. Each cast grants 12% of your Intellect as spell damage and increases Arcane Blast mana cost by 100%. Stacks up to 4 times for 18s."
+          ],
+          [
+            "<b>59–60</b>",
+            "Arcane",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_siphonmana.png\" alt=\"\" loading=\"lazy\"> <b>Arcane Meditation</b> (2/3)",
+            "Allows 50% of your mana regeneration to continue while casting."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Spell Hit (you get +6% with Elemental Precision) → Spell Crit (triggers Ignite and Heating Up) → Fire Power / Spell Power → Intellect.",
+        "rich": "• Priority: Spell Hit (you get +6% with Elemental Precision) → Spell Crit (triggers Ignite and Heating Up) → Fire Power / Spell Power → Intellect.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Watch out for Fire-immune enemies in classic raids (you can swap to Arcane or Frost on those bosses).",
+        "rich": "• Watch out for Fire-immune enemies in classic raids (you can swap to Arcane or Frost on those bosses).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mobalytics Pre-BiS pieces: Sorcerer's Crown, Robe of the Archmage, Belt of the Archmage, and Elemental Mage Staff.",
+        "rich": "• Mobalytics Pre-BiS pieces: Sorcerer's Crown, Robe of the Archmage, Belt of the Archmage, and Elemental Mage Staff.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Fireball, Fire Blast, Scorch, Pyroblast, Flamestrike, Arcane Explosion, Arcane Missiles, Arcane Intellect, and Create Water."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Frost Nova (only to root and escape) and Polymorph."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "High-rank Frostbolt if you go pure Fire and don't do PvP."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Skeletal Horse in Tirisfal Glades (Lvl 40, or free mount on Paladin/Warlock)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Undead: Tailoring + Enchanting or Herbalism + Alchemy (Cannibalize already saves you half your food and water).",
+        "rich": "• <b>Recommended professions for Undead:</b> Tailoring + Enchanting or Herbalism + Alchemy (Cannibalize already saves you half your food and water).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Greater Firepower (1 hr), Mana Agate, mana potions (2x drop), Brilliant Wizard Oil, and Cat Familiar (+12 Intellect).",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Greater Firepower (1 hr), Mana Agate, mana potions (2x drop), Brilliant Wizard Oil, and Cat Familiar (+12 Intellect).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Undead (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route starting from Tirisfal Glades toward Undercity, optimized to take advantage of your racials and Horde dungeons:",
+        "rich": "Custom route starting from <b>Tirisfal Glades</b> toward <b>Undercity</b>, optimized to take advantage of your racials and <b>Horde</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Tirisfal Glades</b>",
+            "Deathknell → Brill → Undercity. Use Cannibalize after every fight against humanoids so you never slow down."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Silverpine Forest</b>",
+            "The Sepulcher and Shadowfang Keep (22–26). If you prefer fast groups, take the zeppelin to Orgrimmar for Wailing Caverns."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Hillsbrad Foothills → The Barrens (south)</b>",
+            "Tarren Mill offers great quest chains and close access to Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Arathi Highlands</b>",
+            "Cannibalize shines brutally well against humanoids in Arathi Highlands and the Hillsbrad Foothills farms."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Badlands / Dustwallow Marsh</b>",
+            "Alternate between Hemet Nesingwary (33–38) and elementals/humanoids for cloth."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests that reward direct gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Western / Eastern Plaguelands → Felwood</b>",
+            "Undercity is close to the Plaguelands, ideal for Cannibalize on undead and Pre-BiS."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Will of the Forsaken (remove Fear/Sleep/Charm)",
+        "rich": "<b>Macro 1 — Will of the Forsaken (remove Fear/Sleep/Charm)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Will of the Forsaken",
+        "rich": "#showtooltip Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Will of the Forsaken",
+        "rich": "/cast Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Counterspell interrupting cast",
+        "rich": "<b>Macro 2 — Counterspell interrupting cast</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Counterspell",
+        "rich": "#showtooltip Counterspell",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Counterspell",
+        "rich": "/cast [@mouseover,harm,nodead][] Counterspell",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Combustion + Fireball",
+        "rich": "<b>Macro 3 — Combustion + Fireball</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Combustion",
+        "rich": "#showtooltip Combustion",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Combustion",
+        "rich": "/cast Combustion",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fireball",
+        "rich": "/cast Fireball",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Mouseover Polymorph",
+        "rich": "<b>Macro 4 — Mouseover Polymorph</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Polymorph",
+        "rich": "#showtooltip Polymorph",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Polymorph",
+        "rich": "/cast [@mouseover,harm,nodead][] Polymorph",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Non-canceling Wand Shoot",
+        "rich": "<b>Macro 5 — Non-canceling Wand Shoot</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Cannibalize (7% health and 7% mana every 2 s)",
+        "rich": "<b>Macro 6 — Cannibalize (7% health and 7% mana every 2 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Cannibalize",
+        "rich": "#showtooltip Cannibalize",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Cannibalize",
+        "rich": "/cast Cannibalize",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeakAuras (key for tracking Heating Up stacks and Ignite), ThreatClassic2 (very important in Fire), Quartz, and Questie.",
+        "rich": "• <b>Recommended addons:</b> WeakAuras (key for tracking Heating Up stacks and Ignite), ThreatClassic2 (very important in Fire), Quartz, and Questie.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Piroexplosión</b>",
+            "Pyroblast"
+          ],
+          [
+            "<b>Bola de Fuego</b>",
+            "Fireball"
+          ],
+          [
+            "<b>Explosión de Fuego</b>",
+            "Fire Blast"
+          ],
+          [
+            "<b>Chamuscar</b>",
+            "Scorch"
+          ],
+          [
+            "<b>Combustión</b>",
+            "Combustion"
+          ],
+          [
+            "<b>Calentamiento</b>",
+            "Heating Up"
+          ],
+          [
+            "<b>Fogonazo</b>",
+            "Flamestrike"
+          ],
+          [
+            "<b>Voluntad de los Renegados</b>",
+            "Undead Racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Canibalizar</b>",
+            "Undead Racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Fire Mage (Asuna_qt, Dec 17, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Fire Mage (Asuna_qt, Dec 17, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

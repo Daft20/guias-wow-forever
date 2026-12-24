@@ -1,0 +1,935 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Human Protection Paladin — Tank (Alliance 1–60 · Build 12/31/8)",
+        "rich": "Human Protection Paladin — Tank (Alliance 1–60 · Build 12/31/8)",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Human Paladin Tank (Alliance): the Infinite Mana 12/31/8 engine (fast weapon + shield + 3 to 5 enemies in front), ranged taunt with Judgement + Seal of Fury and Righteous Fury at 80% threat, taking advantage of Will to Survive and Ruthless (+1% crit) with Exorcism crits.",
+        "rich": "Exclusive master guide for <b>Human Paladin Tank (Alliance)</b>: the <b>Infinite Mana 12/31/8</b> engine (fast weapon + shield + 3 to 5 enemies in front), ranged taunt with <b>Judgement + Seal of Fury</b> and <b>Righteous Fury at 80% threat</b>, taking advantage of <b>Will to Survive</b> and <b>Ruthless (+1% crit)</b> with Exorcism crits.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Looking for Human Retribution DPS or Dwarf Tank? Both have their own separate guides under the Paladin class.",
+        "rich": "<b>Looking for Human Retribution DPS or Dwarf Tank?</b> Both have their own separate guides under the Paladin class.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 22, 2026 (includes hotfixes through Dec 21).",
+        "rich": "<b>Current web revision: December 22, 2026</b> (includes hotfixes through Dec 21).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Paladin and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Paladin</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>FREE Lvl 40 Mount fixed (Dec 18):</b> if you completed your Paladin class quest and didn't receive Apprentice Riding, speak with <b>Lord Grayson Shadowbreaker</b> (Stormwind Cathedral, Alliance) or <b>Danitha Morr</b> (Bandarion Keep, Horde).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Direct 100 gold savings for all Paladins at level 40."
+          ],
+          [
+            "<b>Threat and tanking (Dec 7):</b> <b>Righteous Fury</b> increases its total threat bonus to <b>80%</b> (previously 33%), balanced by −18% direct damage on threat abilities; Eye for an Eye and Sanctified Judgements fixed (Dec 3).",
+            "<span class=\"badge-src b\">Blizzard Dec 3 & 7</span>",
+            "Protection Paladin locks down aggro in 5-man groups and raids without losing threat to DPS."
+          ],
+          [
+            "<b>Holy Paladin (Dec 7 & 15):</b> <b>Holy Shock</b> buffed by +20% (Dec 7) and <b>+100%</b> base healing (Dec 15); <b>Oath of Light</b> no longer costs mana and scales up to 600 at 60; direct buffs to Flash of Light and Infusion of Light. Also, <i>The Bloodied Missive</i> can now be recovered in Theramore (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 9 & 15</span>",
+            "If you heal at 60 or swap to Holy in raids, the healing and mana jump is huge."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "What's New in This Version",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement now counts as a ranged attack: it uses your ranged hit chance and no longer triggers item or talent effects that depend on melee hits.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Your taunt with Judgement + Seal of Fury can miss against higher-level enemies: the <img class=\"inline-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"> Elemental Precision talent (melee hit) no longer helps it. Gear with &quot;+% chance to hit&quot; usually counts for both ⚠ (check the item tooltip)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration no longer stops dealing its extra damage when enemies inside it disappear.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Your AoE threat is more consistent in dungeons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\"> Redoubt and seals can now be tracked in the in-game Cooldown Manager.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "You can see their procs without addons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Previously unconfirmed data (server database): Swift Judgement (1 min, does not consume the seal, does not share a cooldown with Judgement); Templar's Bulwark (5 min + 1 min Forbearance); Sacred Duty (−60 s); Iron Creed (−15% damage for 6 s, not −6%).",
+            "<span class=\"badge-src c\">Community</span>",
+            "See corrected sections 1 and 7."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Correction to this guide: the row 5 Protection talent is called <img class=\"inline-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\"> Reckoning, not &quot;Repentance&quot; (which is Retribution). And &quot;Consistency&quot; is <img class=\"inline-ic\" src=\"assets/pdf-icons/ef50022b1471.jpeg\" alt=\"\" loading=\"lazy\"> Toughness.",
+            "<span class=\"badge-src c\">Community</span>",
+            "Look for the correct names in your talent tree."
+          ],
+          [
+            "",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: award gold. Vendor racial mounts are bind on pickup.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "As a tank, dungeons are now your best route."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Judgement of Command now triggers on-hit effects and counts as a melee attack. Other judgements remain ranged attacks.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "If you use Seal of Command, its judgement triggers item and talent effects that require melee hits."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap (Human · Elwynn)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Human (Alliance) Zones",
+          "Protection Tank Milestones"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Elwynn Forest (Goldshire)",
+            "Seal of Righteousness (1), ranged Judgement (4), Holy Strike (6). Train Redemption at Stormwind Cathedral."
+          ],
+          [
+            "12–22",
+            "Westfall / Loch Modan / Redridge Mountains",
+            "<b>Sleeping Bag at 14 (+3% XP)</b>. Tank Deadmines (16–23) with <b>Templar's Bulwark at 20</b> and <b>Shield Specialization at 21</b>."
+          ],
+          [
+            "22–34",
+            "Duskwood / Wetlands / Hillsbrad Foothills / Gnomeregan",
+            "<b>Swift Judgement at 25</b> (second taunt) and <b>Holy Shield at 30</b>. All 34 dungeons grant +50% XP with no queue."
+          ],
+          [
+            "34–41",
+            "Desolace / Dustwallow Marsh / Stranglethorn Vale (37+)",
+            "At 40: <b>Shield Oath</b> + free mount (if you missed riding skill, talk to Lord Grayson Shadowbreaker)."
+          ],
+          [
+            "41–52",
+            "<b>The Riverglades (41–45)</b> → Zul'Farrak → <b>Alcaz Prison (48–53)</b>",
+            "Pure agile tanking of 4–5 enemies at once and direct gold from 48+ quests."
+          ],
+          [
+            "52–60",
+            "Un'Goro / Plaguelands / <b>Mount Hyjal (57–59)</b>",
+            "Holy Conduit (−40% mana) at 51–52 and Sanctified Judgement at 58–60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Forever Changes for Paladin Protection",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Judgement no longer consumes your Seal and, since Nov 11, is a ranged attack (ranged hit, no melee procs) Blizzard. 10 yd range. Righteous Fury (level 10): each hit adds Holy damage and, with a shield, grants you absorption; Judgement with Seal of Fury Seal of Fury + taunts the enemy. Exact values ⚠. Righteous Fury's threat was increased.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement no longer consumes your Seal and, since Nov 11, is a ranged attack (ranged hit, no melee procs) <span class=\"badge-src b\">Blizzard</span>. 10 yd range. <img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\"> Righteous Fury (level 10): each hit adds Holy damage and, with a shield, grants you absorption; Judgement with Seal of Fury <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Fury + <img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\"> taunts the enemy. Exact values ⚠. Righteous Fury's threat was increased.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Swift Judgement (talent): unleashes your seal's energy without consuming it; 1 min cooldown and does not share a cooldown with Judgement Community. It's an emergency second Judgement (double taunt).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Swift Judgement (talent): unleashes your seal's energy without consuming it; 1 min cooldown and does not share a cooldown with Judgement <span class=\"badge-src c\">Community</span>. It's an emergency second Judgement (double taunt).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Holy Strike (level 6): instant attack with a 10 s cooldown; 6 s with Shield Oath. Blessing of Kings from the trainer at 20. 1 hour Blessings.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike (level 6): instant attack with a 10 s cooldown; 6 s with Shield Oath. <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Kings from the trainer at 20. 1 hour Blessings.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consecration and Templar's Bulwark (talent): absorb shield equal to 100% of your maximum health for 8 s; 5 min cooldown and 1 min Forbearance Community.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration and <img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"> Templar's Bulwark (talent): absorb shield equal to 100% of your maximum health for 8 s; 5 min cooldown and 1 min Forbearance <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Sacred Duty reduces its cooldown by 60 s (as well as Divine Shield and Divine Protection). Shield Specialization: +30% shield absorption and mana on block (amount ⚠). Shield Oath (capstone talent): Holy Strike −4 s cooldown, strikes with your shield triggering Holy Shield and Shield Specialization without consuming charges, and you block spells for 6 s Community.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Sacred Duty reduces its cooldown by 60 s (as well as Divine Shield and Divine Protection). <img class=\"inline-ic\" src=\"assets/pdf-icons/a4eb4009bdd2.jpeg\" alt=\"\" loading=\"lazy\"> Shield Specialization: +30% shield absorption and mana on block (amount ⚠). <img class=\"inline-ic\" src=\"assets/pdf-icons/58bdd9f68aa3.jpeg\" alt=\"\" loading=\"lazy\"> Shield Oath (capstone talent): Holy Strike −4 s cooldown, strikes with your shield triggering Holy Shield and Shield Specialization without consuming charges, and you block spells for 6 s <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Iron Creed: +30% Holy Strike threat and, with Righteous Fury, Holy Strike reduces damage you take by 15% for 6 s. Redoubt: melee hits taken have a 10% chance to increase your block chance for 10 s or 5 blocks (percentage per rank ⚠).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/913219142586.jpeg\" alt=\"\" loading=\"lazy\"> Iron Creed: +30% Holy Strike threat and, with Righteous Fury, Holy Strike reduces damage you take by 15% for 6 s. <img class=\"inline-ic\" src=\"assets/pdf-icons/3833fb3f0e98.jpeg\" alt=\"\" loading=\"lazy\"> Redoubt: melee hits taken have a 10% chance to increase your block chance for 10 s or 5 blocks (percentage per rank ⚠).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Divine Shield changed in Forever ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Divine Shield changed in Forever ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Human (Paladin Tanque) Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Racial Ability",
+          "Type",
+          "Why It Shines on Human Paladin Tanque"
+        ],
+        "rows": [
+          [
+            "<b>Will to Survive</b>",
+            "Active · 2 min",
+            "Breaks stuns in dungeons, raids, and PvP without burning Divine Shield."
+          ],
+          [
+            "<b>Ruthless</b>",
+            "Passive",
+            "<b>+1% universal crit</b> with any weapon and spell (remember Exorcism can crit in Forever)."
+          ],
+          [
+            "<b>Perception</b>",
+            "Active · 2 min",
+            "Detects stealthers in the open world and battlegrounds."
+          ],
+          [
+            "<b>The Human Spirit</b>",
+            "Passive",
+            "Diplomacy bonus ideal for grinding raid and mount reputations faster."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Ability Catalog",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Rank Levels",
+          "How It Works"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Strike",
+            "6, 14, 22, 30, 38, 46, 54, 60",
+            "Instant attack dealing Holy damage; 6 s with Shield Oath."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Righteous Fury",
+            "Level 10",
+            "Extra Holy threat; damage reduction comes from talents."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Judgement",
+            "Level 4",
+            "Does not consume your Seal; 10 yd; ranged attack since Nov 11. Taunts with Seal of Fury."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Consecration",
+            "20, 30, 40, 50, 60",
+            "AoE damage for 8 s; hits the first 4 enemies ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blessing of Kings",
+            "Level 20",
+            "Increased stats for 1 hour."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Shield (talent)",
+            "30, 40, 50, 60",
+            "+30% block chance for 10 s and Holy damage on block; 10 s cooldown."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Exorcism",
+            "Level 20",
+            "Damage against Undead and Demons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lay on Hands",
+            "20, 28, 36, 44, 52, 60",
+            "20 min cooldown in Forever according to the original guide ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Templar's Bulwark (talent)",
+            "Level 20",
+            "See section 1."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotation (1–60)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blessing of Kings (from lvl 20; before that, Blessing of Might) and Before fighting, keep active: Righteous Fury, Seal of Fury, Retribution Aura (or Devotion Aura against slow, hard-hitting enemies).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Kings (from lvl 20; before that, <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Might) and <img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"> Before fighting, keep active: <img class=\"inline-ic\" src=\"assets/pdf-icons/e357eb88926d.jpeg\" alt=\"\" loading=\"lazy\"> Righteous Fury, <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Fury, Retribution Aura (or <img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Devotion Aura against slow, hard-hitting enemies).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Levels 1 to 19",
+        "rich": "Levels 1 to 19",
+        "bold": false,
+        "sz": 8.625
+      }
+    ]
+  },
+  {
+    "title": "1. Levels 1 to 9:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Seal of Righteousness, Judgement, and Holy Strike; fast weapon + shield.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness, Judgement, and Holy Strike; fast weapon + shield.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Guarda",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Stoneform for hard-hitting elites or those that poison or bleed. Levels 20 to 60: Pull 3-4 mobs, activate Holy Shield (from lvl 30), face them (you cannot block from behind), stand in Consecration, and alternate Holy Strike and Judgement.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform for hard-hitting elites or those that poison or bleed. Levels 20 to 60: Pull 3-4 mobs, activate <img class=\"inline-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\"> Holy Shield (from lvl 30), face them (you cannot block from behind), stand in Consecration, and alternate Holy Strike and Judgement.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Since Nov 11: if an enemy runs away and your Judgement misses, use Swift Judgement as a second taunt (does not share a cooldown). If your health drops: Templar's Bulwark. Do not cast Holy Light with 3-4 mobs on you: you cannot block while casting. First Templar's Bulwark, Divine Protection or Stoneform, Hammer of Justice.",
+        "rich": "Since Nov 11: if an enemy runs away and your Judgement misses, use <img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Swift Judgement as a second taunt (does not share a cooldown). If your health drops: <img class=\"inline-ic\" src=\"assets/pdf-icons/ec83ade29bdc.jpeg\" alt=\"\" loading=\"lazy\"> Templar's Bulwark. Do not cast <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Holy Light with 3-4 mobs on you: you cannot block while casting. First Templar's Bulwark, <img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Divine Protection or <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform, <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Justice.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Fast Weapons & Shields",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dungeons to tank: Deadmines ⚠ and those confirmed by Blizzard: Ragefire Chasm, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, Scarlet Monastery, Zul'Farrak, Blackrock Depths, Scholomance, Stratholme, The Drowned City, Blackmaw Hold, and since the Nov 6 and Nov 9 hotfixes, also Ruins of Lordaeron, Alcaz Prison, The Shaper's Terrace, and Deathless Marrow. Krol'dok Stronghold: ⚠.",
+        "rich": "Dungeons to tank: Deadmines ⚠ and those confirmed by <span class=\"badge-src b\">Blizzard</span>: Ragefire Chasm, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, Scarlet Monastery, Zul'Farrak, Blackrock Depths, Scholomance, Stratholme, The Drowned City, Blackmaw Hold, and since the Nov 6 and Nov 9 hotfixes, also Ruins of Lordaeron, Alcaz Prison, The Shaper's Terrace, and Deathless Marrow. Krol'dok Stronghold: ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Weapon / Shield",
+          "Where"
+        ],
+        "rows": [
+          [
+            "14–18",
+            "Fast sword or mace and shield",
+            "Deadmines (Westfall) or the new Excavation Site: Wetlands ⚠."
+          ],
+          [
+            "18– 24",
+            "Shields from Shadowfang Keep / Wailing Caverns",
+            "Shadowfang Keep and Blackfathom Deeps."
+          ],
+          [
+            "29– 40",
+            "Knightly Longsword (1.50 s) + Aegis of the Scarlet Commander",
+            "Scarlet Monastery; The Drowned City (since Nov 9 its creatures hit 30% softer, as intended)."
+          ],
+          [
+            "41– 52",
+            "Fast weapons with Spell Power",
+            "Zul'Farrak; plate from lvl 40."
+          ],
+          [
+            "55– 60",
+            "Draconis Shield, pre-BiS weapons",
+            "Blackrock Depths, Scholomance, Stratholme, Blackmaw Hold. Since Nov 9, Heart of the Mountain (Blackrock Depths) can be looted more than once."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Gloves of Holy Might now work as intended (Nov 9) Blizzard.",
+        "rich": "Gloves of Holy Might now work as intended (Nov 9) <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Gold-Saving Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Training everything from 1 to 60 costs around 206-207 gold. Paladin mount at 40: whether it is free or cheap is conflicting across sources ⚠; keep enough gold saved for a regular mount. Racial vendor mounts are now Bind on Pickup Blizzard.",
+        "rich": "Training everything from 1 to 60 costs around 206-207 gold. Paladin mount at 40: whether it is free or cheap is conflicting across sources ⚠; keep enough gold saved for a regular mount. Racial vendor mounts are now Bind on Pickup <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Up to Rank",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/79334917369e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Fury, Holy Strike, Consecration, Holy Shield, Righteous Fury",
+            "All ranks",
+            "Threat, damage, and mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Retribution Aura, Devotion Aura, Blessing of Kings, Exorcism",
+            "All ranks",
+            "Tanking auras and blessing."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Light and Flash of Light",
+            "Even ranks; Flash from lvl 20",
+            "Healing yourself between pulls."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hammer of Justice, Divine Protection, Divine Shield, Lay on Hands",
+            "Rank 1 (Lay on Hands: rank up from lvl 50)",
+            "Enough to interrupt or save yourself."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Righteousness and Blessing of Might",
+            "Stop ranking up at 10/20",
+            "Replaced by Seal of Fury and Blessing of Kings."
+          ],
+          [
+            "",
+            "Do not buy: Seal of the Crusader (Rank 2+), Seal of Justice, Seal of Light, Seal of Wisdom, Turn Undead (Rank 2+), Holy Wrath, Hammer of Wrath, Divine Intervention, Blessing of Sacrifice, Concentration Aura, and Resistance Auras (Rank 2+)",
+            "—",
+            "You save that gold."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: level 48+ quests award gold; minimum auction deposit set to 1 copper; vendors pay less New Gold since Nov 10 for bound Blacksmithing pieces.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: level 48+ quests award gold; minimum auction deposit set to 1 copper; vendors pay less New Gold since Nov 10 for bound Blacksmithing pieces.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (12 Holy / 31 Protection / 8 Retribution)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "100% FIXED (51/51 points validated against the server): Infinite Mana build for tanking pulls of 3 to 5 enemies and all 34 dungeons without stopping to drink.",
+        "rich": "<b>100% FIXED (51/51 points validated against the server):</b> <b>Infinite Mana</b> build for tanking pulls of 3 to 5 enemies and all 34 dungeons without stopping to drink.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Talent (Tree)",
+          "Practical Effect in WoW Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "Redoubt 5/5 (Prot)",
+            "+30% block chance when hit and unlocks Shield Specialization."
+          ],
+          [
+            "15–17",
+            "Precision 3/3 (Prot)",
+            "+3% melee hit chance."
+          ],
+          [
+            "18–19",
+            "Sacred Duty 2/2 (Prot)",
+            "More Stamina and −60 s on Templar's Bulwark / Divine Shield."
+          ],
+          [
+            "20",
+            "<b>Templar's Bulwark 1/1 (Prot)</b>",
+            "Instant shield for <b>100% of your maximum health</b> for 8 s."
+          ],
+          [
+            "21–22",
+            "<b>Shield Specialization 2/2 (Prot)</b>",
+            "+30% absorption and <b>+4% of your mana on EVERY block</b> (infinite mana engine)."
+          ],
+          [
+            "23–24",
+            "Improved Hammer of Justice 2/3 (Prot)",
+            "Completes 15 points in Protection."
+          ],
+          [
+            "25",
+            "<b>Swift Judgement 1/1 (Prot)</b>",
+            "Second Judgement every 1 min without consuming the seal or sharing a cooldown."
+          ],
+          [
+            "26–28",
+            "<b>Improved Righteous Fury 3/3 (Prot)</b>",
+            "<b>−9% all damage taken</b> with Righteous Fury at 80% threat (Dec 7)."
+          ],
+          [
+            "29",
+            "Toughness 1/5 (Prot)",
+            "Completes 20 points in Protection."
+          ],
+          [
+            "30",
+            "<b>Holy Shield 1/1 (Prot)</b>",
+            "Skyrockets your blocks and reflects Holy damage in front of you."
+          ],
+          [
+            "31–35",
+            "Reckoning 5/5 (Prot)",
+            "100% chance to gain extra attack charges when blocking."
+          ],
+          [
+            "36–38",
+            "Iron Creed 3/3 (Prot)",
+            "+30% threat on Holy Strike and −15% damage taken for 6 s."
+          ],
+          [
+            "39",
+            "Stoicism 1/2 (Prot)",
+            "Completes 30 points in Protection."
+          ],
+          [
+            "40",
+            "<b>Shield Oath 1/1 (Prot)</b>",
+            "<b>−4 s cooldown on Holy Strike</b> and strike with your shield (31 pts Prot)."
+          ],
+          [
+            "41–45",
+            "Divine Strength 5/5 (Holy)",
+            "+10% Strength = higher block value and threat."
+          ],
+          [
+            "46–50",
+            "Improved Seals 5/5 (Holy)",
+            "More damage on seals and judgements; unlocks row 3."
+          ],
+          [
+            "51–52",
+            "<b>Holy Conduit 2/2 (Holy)</b>",
+            "<b>−40% mana cost</b> on Consecration, Exorcism, Holy Wrath, and Hammer of Wrath (12 pts Holy)."
+          ],
+          [
+            "53–57",
+            "Deflection 5/5 (Retribution)",
+            "+5% melee parry."
+          ],
+          [
+            "58–60",
+            "<b>Sanctified Judgement 3/3 (Retribution)</b>",
+            "Refunds <b>60% of the seal's mana</b> upon judging (8 pts Retribution)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "8. Professions & XP Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Skinning + Mining (or Herbalism): Consecration kills multiple beasts at once. Mining + Blacksmithing for your weapons and shields (Rough Sharpening Stone now gives skill-ups up to 90).",
+        "rich": "Skinning + Mining (or Herbalism): Consecration kills multiple beasts at once. Mining + Blacksmithing for your weapons and shields (Rough Sharpening Stone now gives skill-ups up to 90).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "First Aid + Cooking. Eating grants bonus experience, the Cozy Sleeping Bag, and Waylaid Supplies boxes: ⚠. Since Nov 9, Waylaid Supplies and artisan orders also drop in dungeons Blizzard.",
+        "rich": "First Aid + Cooking. Eating grants bonus experience, the Cozy Sleeping Bag, and Waylaid Supplies boxes: ⚠. Since Nov 9, Waylaid Supplies and artisan orders also drop in dungeons <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: Journeyman Campfire Kit at Cooking 90; Legacy talents exist. Unconfirmed ⚠: Expert at 10, Artisan at 25, and Confirmed Legacy points per profession.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Journeyman Campfire Kit at Cooking 90; Legacy talents exist. Unconfirmed ⚠: Expert at 10, Artisan at 25, and Confirmed Legacy points per profession.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Human vs Dwarf for Alliance Tank",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Choose Human if you mix dungeons, raids, and PvP (anti-stun + +1% universal crit + starting zone right next to Stormwind Cathedral). Choose Dwarf (separate sister guide) if you want maximum pure mitigation with Stoneform and +1% passive hit.",
+        "rich": "<b>Choose Human</b> if you mix dungeons, raids, and PvP (anti-stun + +1% universal crit + starting zone right next to Stormwind Cathedral). <b>Choose Dwarf</b> (separate sister guide) if you want maximum pure mitigation with <b>Stoneform</b> and +1% passive hit.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Holy Strike",
+        "rich": "Macro 1 — Holy Strike",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Holy Strike",
+        "rich": "#showtooltip Holy Strike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Holy Strike",
+        "rich": "/cast Holy Strike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Judgement (and Swift Judgement separately)",
+        "rich": "Macro 2 — Judgement (and Swift Judgement separately)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Judgement",
+        "rich": "#showtooltip Judgement",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Judgement",
+        "rich": "/cast Judgement",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Put Swift Judgement on its own button: it has a 1 min cooldown and does not share one with Judgement, so a castsequence would lock it.",
+        "rich": "Put <img class=\"inline-ic\" src=\"assets/pdf-icons/a51d1bd5bffa.jpeg\" alt=\"\" loading=\"lazy\"> Swift Judgement on its own button: it has a 1 min cooldown and does not share one with Judgement, so a castsequence would lock it.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Panic Button (Templar's Bulwark)",
+        "rich": "Macro 3 — Panic Button (Templar's Bulwark)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Templar's Bulwark",
+        "rich": "#showtooltip Templar's Bulwark",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Templar's Bulwark",
+        "rich": "/cast Templar's Bulwark",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Put Stoneform on an adjacent button: use it right after if heavy hits keep coming.",
+        "rich": "Put <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform on an adjacent button: use it right after if heavy hits keep coming.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Blessing of Protection on the healer",
+        "rich": "Macro 4 — Blessing of Protection on the healer",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blessing of Protection",
+        "rich": "#showtooltip Blessing of Protection",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@focus,help,nodead][@mouseover,help,nodead] Blessing of Protection",
+        "rich": "/cast [@focus,help,nodead][@mouseover,help,nodead] Blessing of Protection",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "11. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Tanks"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates (or ThreatClassic2)",
+            "See who is targeting you and who to taunt."
+          ],
+          [
+            "WeakAuras",
+            "Holy Shield charges, Templar's Bulwark, and Forbearance."
+          ],
+          [
+            "OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Timers; loot; class quests; ore nodes; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Redoubt",
+            "Redoubt",
+            "Redoubt"
+          ],
+          [
+            "Templar's Bulwark",
+            "Templar's Bulwark",
+            "Templar&#x27;s Bulwark"
+          ],
+          [
+            "Swift Judgement",
+            "Swift Judgement",
+            "Swift Judgement"
+          ],
+          [
+            "Shield Oath",
+            "Shieldsworn",
+            "Shieldsworn"
+          ],
+          [
+            "Iron Creed",
+            "Iron Creed",
+            "Iron Creed"
+          ],
+          [
+            "Reckoning",
+            "(the previous guide mistakenly said &quot;Repentance&quot;)",
+            "Reckoning"
+          ],
+          [
+            "Toughness",
+            "(the previous guide said &quot;Consistency&quot;)",
+            "Toughness"
+          ],
+          [
+            "Stoneform · Artisan's Precision",
+            "Stoneform",
+            "Stoneform · Artisan&#x27;s Precision"
+          ],
+          [
+            "Retribution Aura",
+            "Retribution Aura",
+            "Retribution Aura"
+          ],
+          [
+            "Blessing of Kings · Blessing of Might",
+            "Blessing of Kings · Blessing of Might",
+            "Blessing of Kings · Blessing of Might"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official Blizzard \"WoW: Forever Hotfixes\" notes (Nov 2–14, 2026), WoW Forever database on Wowhead (names, icons, tooltips, and talent tree), and community guides. Revision: Nov 15, 2026. Alliance racials: WoW Forever database on Wowhead and Conquest Capped race list (Nov 7, 2026).",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official <span class=\"badge-src b\">Blizzard</span> &quot;WoW: Forever Hotfixes&quot; notes (Nov 2–14, 2026), WoW Forever database on Wowhead (names, icons, tooltips, and talent tree), and community guides. Revision: Nov 15, 2026. Alliance racials: WoW Forever database on Wowhead and Conquest Capped race list (Nov 7, 2026).",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

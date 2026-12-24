@@ -225,14 +225,14 @@
       {
         "type": "line",
         "plain": "Tu daño viene de mantener un sello y usar",
-        "rich": "Tu daño viene de mantener un sello y usar <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Tu daño viene de mantener un sello y usar",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sentencia y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -246,14 +246,14 @@
       {
         "type": "line",
         "plain": "Arma lenta de dos manos para",
-        "rich": "Arma lenta de dos manos para <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Arma lenta de dos manos para",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sello de orden (desde el 22). Con arma rápida o mucho poder con hechizos,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden ( desde el 22). Con arma rápida o mucho poder con hechizos, <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Sello de orden ( desde el 22). Con arma rápida o mucho poder con hechizos,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -274,14 +274,14 @@
       {
         "type": "line",
         "plain": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con",
-        "rich": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Tu maná es también tu vida: si el enemigo muere con maná de sobra, cúrate con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "No eres un farmeador de área grande:",
-        "rich": "No eres un farmeador de área grande: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> No eres un farmeador de área grande:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -302,7 +302,7 @@
       {
         "type": "line",
         "plain": "Al nivel 60 la build de banda también es Retribución con",
-        "rich": "Al nivel 60 la build de banda también es Retribución con <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Al nivel 60 la build de banda también es Retribución con",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -356,14 +356,14 @@
       {
         "type": "line",
         "plain": "Sagrada te hace daño al principio, es parte de la historia) y Aceptando la realidad.",
-        "rich": "Sagrada te hace daño al principio, es parte de la historia ) y Aceptando la realidad. <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Sagrada te hace daño al principio, es parte de la historia ) y Aceptando la realidad.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sello de rectitud y, al 4,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud y, al 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Sello de rectitud y, al 4,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -377,7 +377,7 @@
       {
         "type": "line",
         "plain": "6–12 (Rémol y Fortaleza Bandarion): en Rémol aprendes",
-        "rich": "6–12 ( Rémol y Fortaleza Bandarion ): en Rémol aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "6–12 ( Rémol y Fortaleza Bandarion ): en Rémol aprendes",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -412,14 +412,14 @@
       {
         "type": "line",
         "plain": "Consagración,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración, <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consagración,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Bendición de los Reyes y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes y <img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -433,14 +433,14 @@
       {
         "type": "line",
         "plain": "20:",
-        "rich": "20: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "20:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "en español sin confirmar): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. Comunidad (Icy Veins)",
-        "rich": "en español sin confirmar ): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> en español sin confirmar ): cruza los dos continentes y varias mazmorras, y te dura hasta el ~30. <span class=\"badge-src c\">Comunidad</span> ( Icy Veins )",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -454,7 +454,7 @@
       {
         "type": "line",
         "plain": "22–40: Sello de orden al 22, Arrepentimiento al 33,",
-        "rich": "22–40: Sello de orden al 22, Arrepentimiento al 33, <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "22–40: Sello de orden al 22, Arrepentimiento al 33,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -475,7 +475,7 @@
       {
         "type": "line",
         "plain": "40–60: Cólera desellada al 40,",
-        "rich": "40–60: Cólera desellada al 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "40–60: Cólera desellada al 40,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -529,28 +529,28 @@
       {
         "type": "line",
         "plain": "Árbol de Reprensión nuevo:",
-        "rich": "Árbol de Reprensión nuevo: <img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Árbol de Reprensión nuevo:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Enjuiciador Sagrado (renueva tus sentencias),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\"> Enjuiciador Sagrado ( renueva tus sentencias ), <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\"> Enjuiciador Sagrado ( renueva tus sentencias ),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Campeón de la Luz (Intelecto → daño con hechizos),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Campeón de la Luz ( Intelecto → daño con hechizos ), <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Campeón de la Luz ( Intelecto → daño con hechizos ),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Cólera desellada (copias de sello) y",
-        "rich": "Cólera desellada ( copias de sello ) y <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Cólera desellada ( copias de sello ) y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -571,14 +571,14 @@
       {
         "type": "line",
         "plain": "Arrepentimiento está en Reprensión (fila 5) y combina con la Sentencia de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Arrepentimiento está en Reprensión ( fila 5) y combina con la Sentencia de <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Arrepentimiento está en Reprensión ( fila 5) y combina con la Sentencia de",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Montura gratis al 40 y misión del arma de clase al 20 Comunidad (Mobalytics, Icy Veins) ⚠.",
-        "rich": "Montura gratis al 40 y misión del arma de clase al 20 <span class=\"badge-src c\">Comunidad</span> ( Mobalytics, Icy Veins ) ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Montura gratis al 40 y misión del arma de clase al 20 <span class=\"badge-src c\">Comunidad</span> ( Mobalytics, Icy Veins ) ⚠.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -740,7 +740,7 @@
       {
         "type": "line",
         "plain": "Nivel 1–21:",
-        "rich": "Nivel 1–21: <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 1–21:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -754,7 +754,7 @@
       {
         "type": "line",
         "plain": "Desde el 22:",
-        "rich": "Desde el 22: <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Desde el 22:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -775,7 +775,7 @@
       {
         "type": "line",
         "plain": "Vuelve a",
-        "rich": "Vuelve a <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Vuelve a",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -810,7 +810,7 @@
       {
         "type": "line",
         "plain": "Desde el 40,",
-        "rich": "Desde el 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Desde el 40,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -836,42 +836,42 @@
       {
         "type": "line",
         "plain": "Aura de devoción para recibir menos daño;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Aura de devoción para recibir menos daño; <img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Aura de devoción para recibir menos daño;",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Aura de castigo con varios enemigos o en grupo) y una bendición (",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"> Aura de castigo con varios enemigos o en grupo ) y una bendición ( <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"> Aura de castigo con varios enemigos o en grupo ) y una bendición (",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Antes de pelear: un aura (",
-        "rich": "Antes de pelear: un aura ( <img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Antes de pelear: un aura (",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Bendición del poderío, y desde el 20",
-        "rich": "Bendición del poderío, y desde el 20 <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Bendición del poderío, y desde el 20",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Bendición de los Reyes). Vuelve a ponerla después de usar",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes ). Vuelve a ponerla después de usar <img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de los Reyes ). Vuelve a ponerla después de usar",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Bendición de Libertad o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad o <img class=\"inline-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -906,14 +906,14 @@
       {
         "type": "line",
         "plain": "1.",
-        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sentencia y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -927,7 +927,7 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -948,14 +948,14 @@
       {
         "type": "line",
         "plain": "Sello del Cruzado →",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Sello del Cruzado → <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Sello del Cruzado →",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sentencia → cambia a",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia → cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia → cambia a",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -969,28 +969,28 @@
       {
         "type": "line",
         "plain": "1. Contra enemigos que duran:",
-        "rich": "1. Contra enemigos que duran: <img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Contra enemigos que duran:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sentencia y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Golpe Sagrado cada vez que estén listos. Con Sello de orden, usa",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Martillo de justicia o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia o <img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1004,7 +1004,7 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1025,7 +1025,7 @@
       {
         "type": "line",
         "plain": "3.",
-        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1039,7 +1039,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1072,7 +1072,7 @@
       {
         "type": "line",
         "plain": "Martillo de justicia y cúrate con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia y cúrate con <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Martillo de justicia y cúrate con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1086,14 +1086,14 @@
       {
         "type": "line",
         "plain": "Protección divina o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Protección divina o <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Protección divina o",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Escudo divino (34) para curarte o huir.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Escudo divino (34) para curarte o huir. <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Escudo divino (34) para curarte o huir.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1107,7 +1107,7 @@
       {
         "type": "line",
         "plain": "Bendición de Libertad +",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad + <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Bendición de Libertad +",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1126,7 +1126,7 @@
       {
         "type": "line",
         "plain": "Lo importante:",
-        "rich": "Lo importante: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Lo importante:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1368,7 +1368,7 @@
       {
         "type": "line",
         "plain": "Oración en vez de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Oración en vez de <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Oración en vez de",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1382,21 +1382,21 @@
       {
         "type": "line",
         "plain": "Al principio puedes ir por",
-        "rich": "Al principio puedes ir por <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Al principio puedes ir por",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Sentencia mejorada y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia mejorada y <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Sentencia mejorada y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Convicción antes que",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Convicción antes que <img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Convicción antes que",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1436,7 +1436,7 @@
       {
         "type": "line",
         "plain": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 (con",
-        "rich": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 ( con <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Aguante y Espíritu: menos tiempo parado. Intelecto desde el 35-40 ( con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1824,7 +1824,7 @@
       {
         "type": "line",
         "plain": "Canibalizar te ahorra comida y bebida en cada pelea, y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar te ahorra comida y bebida en cada pelea, y <img class=\"inline-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Canibalizar te ahorra comida y bebida en cada pelea, y",
         "bold": false,
         "sz": 7.649999618530273
       },

@@ -1,0 +1,1211 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Undead Retribution (Horde, 1–60)",
+        "rich": "Undead Retribution (Horde, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Retribution, the most popular spec for leveling a Paladin: seals, rotation, talents validated against the server tree, weapons, gold saving, and AoE farming, with verified hotfixes through December 14–15, 2026.",
+        "rich": "Retribution, the most popular spec for leveling a Paladin: seals, rotation, talents validated against the server tree, weapons, gold saving, and AoE farming, with verified hotfixes through December 14–15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever (Blizzard's new server), patch 1.60.1, with verified hotfixes through December 14–15, 2026. New guide: November 13, 2026, updated November 15.",
+        "rich": "Guide made for WoW: Forever (<span class=\"badge-src b\">Blizzard</span>'s new server), patch 1.60.1, with verified hotfixes through December 14–15, 2026. New guide: November 13, 2026, updated November 15.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard confirmed in official notes · Community server database or community guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> server database or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Paladin and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Paladin</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Threat and tanking (Dec 7):</b> <b>Righteous Fury</b> increases its total threat bonus to <b>80%</b> (previously 33%), balanced by −18% direct damage on threat abilities; Eye for an Eye and Sanctified Judgements fixed (Dec 3).",
+            "<span class=\"badge-src b\">Blizzard Dec 3 & 7</span>",
+            "Protection Paladin locks down aggro in 5-man groups and raids without losing threat to DPS."
+          ],
+          [
+            "<b>Holy Paladin (Dec 7 & 15):</b> <b>Holy Shock</b> buffed by +20% (Dec 7) and <b>+100%</b> base healing (Dec 15); <b>Oath of Light</b> no longer costs mana and scales up to 600 at 60; direct buffs to Flash of Light and Infusion of Light. Also, <i>The Bloodied Missive</i> can now be recovered in Theramore (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 9 & 15</span>",
+            "If you heal at 60 or swap to Holy in raids, the healing and mana jump is huge."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (Nov 9, 10 & 11) for Paladin",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement now counts as a ranged attack: it uses your ranged hit chance and no longer triggers item or talent effects that depend on melee hits.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "May miss more against higher-level enemies. <img class=\"inline-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"> Precision (melee hit) does not help it; gear with &quot;+% hit chance&quot; usually counts for both ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration no longer stops dealing its extra damage when enemies inside it disappear.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Your AoE damage on packs of 3-4 is more consistent."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seals can now be tracked in the game's Cooldown Manager.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "You can see how much time is left on your seal without addons."
+          ],
+          [
+            "",
+            "Gloves of Holy Might ⚠ now work as intended.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Viable gloves for Retribution if they drop for you."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/52f8e97343c6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: +50% experience per enemy (Nov 9). Almost all level 48+ quests now also grant gold (Nov 10). Racial vendor mounts are now bind on pickup (Nov 10).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away: holding onto them is no longer worth it. Dungeons are more rewarding than at launch."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05e5cca09c62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tailoring: wool, silk, and mageweave bags require 1 more bolt and have more slots (Red and Green Woolen Bag: 10; Green and Black Silk Pack: 12; Red Mageweave Bag: 14).",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Bags are worth more: buy them or ask a tailor to craft them."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/604ff0866439.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3b4b96cfa077.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Grenades: vendors pay 1 silver 25 copper for them (previously 5 silver). Enchanting boots and bracers with Lesser Spirit now actually grants Spirit (previously granted resistance). Vendors pay less for some bound Leatherworking, Tailoring, and Blacksmithing armor.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Do not craft those pieces to vendor them. Grenades are meant to be used, not vendored."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Analysis: How to Level a Retribution Paladin in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Community (Icy Veins, Mobalytics Nov 12, wowsims / forever simulator) Your damage comes from keeping a seal up and using Judgement and Holy Strike on cooldown. Judgement does not consume your seal.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Icy Veins, Mobalytics Nov 12, wowsims / forever simulator) Your damage comes from keeping a seal up and using <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement and <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike on cooldown. Judgement does not consume your seal.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Slow two-handed weapon for Seal of Command (from 22). With a fast weapon or lots of spell power, Seal of Righteousness. Holy Light and keep going without stopping to eat. Your mana is also your health: if the enemy dies with mana to spare, heal with You are not a big AoE farmer:",
+        "rich": "Slow two-handed weapon for <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Command (from 22). With a fast weapon or lots of spell power, <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness. <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Holy Light and keep going without stopping to eat. Your mana is also your health: if the enemy dies with mana to spare, heal with <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> You are not a big AoE farmer:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consecration only deals its heavy damage to the first 4 enemies. Packs of 3-4 max. Unsealed Wrath (wowsims / forever simulator, Nov 12). At level 60 the raid build is also Retribution with",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration only deals its heavy damage to the first 4 enemies. Packs of 3-4 max. <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\"> Unsealed Wrath (wowsims / forever simulator, Nov 12). At level 60 the raid build is also Retribution with",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Judgement of Command now triggers on-hit effects and counts as a melee attack. Other judgements remain ranged attacks.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "If you use Seal of Command, its judgement triggers item and talent effects that require melee hits."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1–5 (Deathknell, Tirisfal Glades): at the chapel with Aramis Hammerhand. Quests Rediscovering the Light (heal 5 wounded guards: Holy Light hurts you at first, it's part of the story) and Accepting Reality.",
+        "rich": "1–5 (Deathknell, Tirisfal Glades): at the chapel with Aramis Hammerhand. Quests Rediscovering the Light (heal 5 wounded guards: Holy Light hurts you at first, it's part of the story) and Accepting Reality.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Seal of Righteousness and, at 4, Judgement. 6–12 (Brill and Bandarion Keep): in Brill you learn Holy Strike at 6. Around 8–11, A Second Home takes you to Bandarion Keep, the home of the Forsaken paladins in the Whispering Forest ⚠ of Tirisfal; nearly all your class quests are there.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness and, at 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement. 6–12 (Brill and Bandarion Keep): in Brill you learn <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike at 6. Around 8–11, A Second Home takes you to Bandarion Keep, the home of the Forsaken paladins in the Whispering Forest ⚠ of Tirisfal; nearly all your class quests are there.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "9–18 (weapons): Ragefire Chasm quest for the Axe of Orgrimmar ⚠ (from 9, in a group); in Ruins of Lordaeron, the quest The Wrath of Rath&#x27;mael gives the Forsaken Greataxe ⚠, and in Wailing Caverns, Leaders of the Fang gives Hammerbone ⚠.",
+        "rich": "9–18 (weapons): Ragefire Chasm quest for the Axe of Orgrimmar ⚠ (from 9, in a group); in Ruins of Lordaeron, the quest The Wrath of Rath&#x27;mael gives the Forsaken Greataxe ⚠, and in Wailing Caverns, Leaders of the Fang gives Hammerbone ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Consecration, Blessing of Kings, and Exorcism. Start the Horde class weapon chain, Wolfsbane ⚠ (level 20: Spanish name unconfirmed): it crosses both continents and several dungeons, and lasts you until ~30. Community (Icy Veins) Divine Shield at 34. At 40: your own Undead Paladin warhorse (free",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration, <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Kings, and <img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\"> Exorcism. Start the Horde class weapon chain, Wolfsbane ⚠ (level 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Spanish name unconfirmed): it crosses both continents and several dungeons, and lasts you until ~30. <span class=\"badge-src c\">Community</span> (Icy Veins) <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Divine Shield at 34. At 40: your own Undead Paladin warhorse (free",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "22–40: Seal of Command at 22, Repentance at 33,",
+        "rich": "22–40: Seal of Command at 22, Repentance at 33,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "according to the community ⚠) and plate armor. Hammer of Wrath at 44. Quests from 48 onward give gold (Nov 10). At 60, epic class mount",
+        "rich": "according to the community ⚠) and plate armor. <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Wrath at 44. Quests from 48 onward give gold (Nov 10). At 60, epic class mount",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40–60: Unsealed Wrath at 40,",
+        "rich": "40–60: Unsealed Wrath at 40,",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "chain. Community Quests and coordinates from the Protection guide; Questie marks them. Exact Spanish quest and weapon names ⚠.",
+        "rich": "chain. <span class=\"badge-src c\">Community</span> Quests and coordinates from the Protection guide; Questie marks them. Exact Spanish quest and weapon names ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Paladin Retribution in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Judgement does not consume your seal Community (database): you cast Judgement and keep the same seal. Since Nov 11 it is a ranged attack Blizzard. Holy Strike (level 6) is your bread-and-butter attack: cheap and deals weapon + Holy damage.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement does not consume your seal <span class=\"badge-src c\">Community</span> (database): you cast Judgement and keep the same seal. Since Nov 11 it is a ranged attack <span class=\"badge-src b\">Blizzard</span>. <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike (level 6) is your bread-and-butter attack: cheap and deals weapon + Holy damage.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "New Retribution tree: Holy Adjudicator (refreshes your judgements), Champion of the Light (Intellect → spell damage), Unsealed Wrath (seal copies), and Pursuit of Justice at 20. It is no longer the Classic tree: do not use old talent lists.",
+        "rich": "New Retribution tree: <img class=\"inline-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\"> Holy Adjudicator (refreshes your judgements), <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Champion of the Light (Intellect → spell damage), Unsealed Wrath (seal copies), and <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\"> Pursuit of Justice at 20. It is no longer the Classic tree: do not use old talent lists.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Seal of Command (double damage to incapacitated targets). Repentance is in Retribution (row 5) and combos with Judgement of Free mount at 40 and class weapon quest at 20 Community (Mobalytics, Icy Veins) ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Command (double damage to incapacitated targets). <img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Repentance is in Retribution (row 5) and combos with Judgement of <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Free mount at 40 and class weapon quest at 20 <span class=\"badge-src c\">Community</span> (Mobalytics, Icy Veins) ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Training cost: around 206-207 gold from 1 to 60 Community.",
+        "rich": "Training cost: around 206-207 gold from 1 to 60 <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Undead Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cannibalize",
+            "Active · 2 min · 10 s",
+            "7% health and 7% mana every 2 s for 10 s next to a humanoid or undead corpse (5 yd); moving cancels it. End fights with it: it's free food and water. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Will of the Forsaken",
+            "Active · 2 min",
+            "Instantly removes Fear, Sleep, and Charm. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e9e945749edf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Touch of the Grave",
+            "Passive",
+            "Your attacks sometimes drain health from the enemy. Exists according to several guides; the exact proc rate disagrees across sources ⚠."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/96a693f89f2e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Underwater Breathing",
+            "Passive",
+            "+300% underwater breath duration."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "On the Horde, Paladin can only be Undead in Forever (there are no Blood Elves). Community",
+        "rich": "On the Horde, Paladin can only be Undead in Forever (there are no Blood Elves). <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Spell & Ability Catalog",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Learned At",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Righteousness",
+            "Level 1",
+            "Extra Holy damage on every hit; slow weapons deal more per hit. Scales better with spell power. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Judgement",
+            "Level 4",
+            "Unleashes your seal on the enemy without consuming it. 10 yd, 10 s. Since Nov 11 it counts as a ranged attack. Off the global cooldown ⚠ (Icy Veins)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Strike",
+            "Level 6",
+            "Instant strike with weapon and Holy damage. Cheap: use it every time it's ready."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of the Crusader",
+            "Low level ⚠",
+            "Its Judgement makes the enemy take more Holy damage for 40 s (your hits refresh it). With the seal active you attack 40% faster but for less damage per hit: cast Judgement and swap seals. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lay on Hands and Blessing of Protection",
+            "Level 10",
+            "Lay on Hands: heals you to full health at the cost of all your mana. Blessing of Protection: immune to physical damage. <span class=\"badge-src c\">Community</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Consecration",
+            "Level 20",
+            "AoE Holy damage over 8 s to everyone standing in it, but only the first 4 enemies take the extra heavy damage. Expensive on mana. <span class=\"badge-src c\">Community</span> (database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blessing of Kings",
+            "Level 20",
+            "Your best blessing: boosts all stats. Before 20, <img class=\"inline-ic\" src=\"assets/pdf-icons/7c2ff1f415f6.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Might."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Exorcism",
+            "Level 20",
+            "Only against undead and demons: heavy hit from 30 yd, 15 s. Useful for pulling enemies from afar."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Command (talent)",
+            "Level 22 (talent)",
+            "70% extra weapon damage around 7 times per minute; its Judgement deals double damage to stunned or incapacitated enemies."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Repentance (talent)",
+            "Level 33 (talent)",
+            "Incapacitates a humanoid for up to 6 s; any damage wakes them up."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Divine Shield",
+            "Level 34",
+            "Immune to everything, but you deal half damage. <span class=\"badge-src c\">Community</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hammer of Wrath",
+            "Level 44",
+            "Execute at 30 yd against enemies at 20% health or less (1 s cast; Champion of the Light speeds it up)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4f32e8e45ce9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hammer of Justice, Blessing of Freedom, Purify",
+            "—",
+            "Stun; immunity to slows and roots; dispel poisons and diseases."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Which Seal Should I Use?",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–21:",
+        "rich": "Level 1–21:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Seal of Righteousness. There is no other damage seal. From 22: Seal of Command with a slow weapon (3.3 speed or slower). It procs around 7 times per minute regardless of weapon speed, so a slow, hard-hitting weapon hits harder on each proc. Community (Icy Veins, Mobalytics) Switch back to Seal of Righteousness if you get a very strong fast weapon (like the Manual Crowd Pummeler ⚠ from Gnomeregan) or lots of spell power: it scales better with spell power and on every hit.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness. There is no other damage seal. From 22: <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Command with a slow weapon (3.3 speed or slower). It procs around 7 times per minute regardless of weapon speed, so a slow, hard-hitting weapon hits harder on each proc. <span class=\"badge-src c\">Community</span> (Icy Veins, Mobalytics) Switch back to <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness if you get a very strong fast weapon (like the Manual Crowd Pummeler ⚠ from Gnomeregan) or lots of spell power: it scales better with spell power and on every hit.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Seal of the Crusader to open against long-lived enemies (elites, bosses): cast Judgement with it so the enemy takes more Holy damage for 40 s, then swap to your damage seal.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Seal of the Crusader to open against long-lived enemies (elites, bosses): cast Judgement with it so the enemy takes more Holy damage for 40 s, then swap to your damage seal.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "From 40, Unsealed Wrath: hit with one seal to store copies (up to 3) and swap to the other: each copy has its own chance to proc. For questing, keeping Seal of Command up is enough; seal twisting matters more at 60. Suggested",
+        "rich": "From 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\"> Unsealed Wrath: hit with one seal to store copies (up to 3) and swap to the other: each copy has its own chance to proc. For questing, keeping Seal of Command up is enough; seal twisting matters more at 60. <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation (Single Target)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Devotion Aura to take less damage; Retribution Aura with multiple enemies or in a group) and a blessing (Before fighting: an aura (Blessing of Might, and from 20 Blessing of Kings). Reapply it after using Blessing of Freedom or Blessing of Protection.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\"> Devotion Aura to take less damage; <img class=\"inline-ic\" src=\"assets/pdf-icons/c4920c8f1024.jpeg\" alt=\"\" loading=\"lazy\"> Retribution Aura with multiple enemies or in a group) and a blessing (Before fighting: an aura (Blessing of Might, and from 20 <img class=\"inline-ic\" src=\"assets/pdf-icons/78bff829292c.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Kings). Reapply it after using <img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Freedom or <img class=\"inline-ic\" src=\"assets/pdf-icons/6b2239834690.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Protection.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 1 to 19 Seal of Righteousness always up. 1. Judgement and Holy Strike on cooldown. 2.",
+        "rich": "Level 1 to 19 <img class=\"inline-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Righteousness always up. 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement and <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike on cooldown. 2.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "3. Auto-attacks in between; refresh the seal when it is about to expire.",
+        "rich": "3. Auto-attacks in between; refresh the seal when it is about to expire.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20 onward Seal of the Crusader → Judgement → swap to Seal of Command.",
+        "rich": "Level 20 onward <img class=\"inline-ic\" src=\"assets/pdf-icons/fe2837e36a06.jpeg\" alt=\"\" loading=\"lazy\"> Seal of the Crusader → <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement → swap to <img class=\"inline-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"> Seal of Command.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Against long-lived enemies:",
+        "rich": "1. Against long-lived enemies:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Judgement and Holy Strike on cooldown. With Seal of Command, use Hammer of Justice or Repentance right before 2. Judgement: it hits for double.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement and <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike on cooldown. With Seal of Command, use <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Justice or <img class=\"inline-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\"> Repentance right before 2. Judgement: it hits for double.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Exorcism against undead and demons (also for pulling them from range). 3. Consecration only if you have spare mana or 3-4 enemies that will live the full 8 s. 4. Hammer of Wrath to finish off low-HP runners.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/49ded0b685ea.jpeg\" alt=\"\" loading=\"lazy\"> Exorcism against undead and demons (also for pulling them from range). 3. <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration only if you have spare mana or 3-4 enemies that will live the full 8 s. 4. <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Wrath to finish off low-HP runners.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. From Lvl 44 onward:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Do not spend Judgement or Holy Strike if the next auto-attack will already kill it: save your mana to heal. Community (Icy Veins) If the fight gets rough Hammer of Justice and heal with Holy Light while it's stunned.",
+        "rich": "Do not spend Judgement or Holy Strike if the next auto-attack will already kill it: save your mana to heal. <span class=\"badge-src c\">Community</span> (Icy Veins) If the fight gets rough <img class=\"inline-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Justice and heal with <img class=\"inline-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"> Holy Light while it's stunned.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Divine Protection or Divine Shield (34) to heal or escape. Lay on Hands only as a last resort: it burns all your mana. Blessing of Freedom + Pursuit of Justice to escape slows.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"> Divine Protection or <img class=\"inline-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"> Divine Shield (34) to heal or escape. <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\"> Lay on Hands only as a last resort: it burns all your mana. <img class=\"inline-ic\" src=\"assets/pdf-icons/d4a183870de1.jpeg\" alt=\"\" loading=\"lazy\"> Blessing of Freedom + <img class=\"inline-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\"> Pursuit of Justice to escape slows.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Multi-Target & AoE Gold Farming",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "The key thing: Consecration damages everyone standing in it, but only the first 4 take the extra heavy damage (server database). That's why Retribution does not pull huge packs like a Mage. Gather 3-4 enemies, stand in the center, Consecration, and Judgement + Holy Strike the lowest-health target. Community Gold farming spots (EU auction house prices, Nov 9) Community (ConquestCapped). Item and creature names in Spanish ⚠:",
+        "rich": "The key thing: <img class=\"inline-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\"> Consecration damages everyone standing in it, but only the first 4 take the extra heavy damage (server database). That's why Retribution does not pull huge packs like a Mage. Gather 3-4 enemies, stand in the center, Consecration, and Judgement + Holy Strike the lowest-health target. <span class=\"badge-src c\">Community</span> Gold farming spots (EU auction house prices, Nov 9) <span class=\"badge-src c\">Community</span> (ConquestCapped). Item and creature names in Spanish ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Level",
+          "Where & What",
+          "Why It Is Worth It"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "38– 39",
+            "Arathi Highlands: thunder, fire, and water exiles. Charms and elementals (Air, Fire, Water).",
+            "Warriors pay well for the charms for their axe quest; elementals always sell."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "37– 40",
+            "Badlands: rock elementals. Elemental Earth.",
+            "Profession materials."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "40– 44",
+            "Feralas: Gordunni ogres (Mageweave, potions) and Longtooth howlers (meat).",
+            "Cloth for Tailoring and First Aid."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "41–47",
+            "Tanaris: rocs. The Hinterlands: moonkin. Giant Eggs, feathers.",
+            "Giant Eggs are needed for the Artisan Cooking quest and the new Forever recipes."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "48+",
+            "Level 48 or higher quests.",
+            "Almost all give gold since Nov 10 <span class=\"badge-src b\">Blizzard</span>: turn them in right away."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3079f058a733.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Skinning and",
+            "Mining or Herbalism: every pack of beasts you kill with Consecration",
+            "also drops leather. Never buy or sell gold for real money: <span class=\"badge-src b\">Blizzard</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (12 Holy / 8 Protection / 31 Retribution)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server tree (wowsims / forever, Nov 12): each row requires 5 more points, Vengeance requires Seal of Command, and Unsealed Wrath requires Repentance and 30 points. Base: Mobalytics (Nov 12) Community.",
+        "rich": "Order validated against the server tree (wowsims / forever, Nov 12): each row requires 5 more points, Vengeance requires Seal of Command, and Unsealed Wrath requires Repentance and 30 points. Base: Mobalytics (Nov 12) <span class=\"badge-src c\">Community</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Deflection 5/5",
+            "+1% parry per rank. Less damage taken while fighting solo. (Alternative: Benediction to save mana.)"
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Conviction 3/3",
+            "Higher critical strike chance with spells and attacks. Procs Vengeance more often later on."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Judgement 2/2",
+            "-1 s cooldown on <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Judgement per rank: more Judgements per fight."
+          ],
+          [
+            "20–21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fdcc1e8c6f43.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Pursuit of Justice 2/2",
+            "Higher movement speed, including while mounted (does not stack with other speed effects). Key for the class weapon quest, which crosses both continents."
+          ],
+          [
+            "22",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Command 1/1",
+            "Your main seal for leveling with a slow weapon (see section 4). Its Judgement deals double damage against stunned or incapacitated enemies."
+          ],
+          [
+            "23–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sanctified Judgement 2/3",
+            "Your Judgement refunds part of the mana cost of the judged seal."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa78f064bae8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Two-Handed Weapon Specialization 3/3",
+            "+2% physical and Holy damage per rank with a two-handed weapon, and reduced threat."
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c48ce83ab91a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Adjudicator 1/1",
+            "+20% <img class=\"inline-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"> Holy Strike damage and refreshes your judgements on the target."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sanctified Judgement 3/3",
+            "Finishes the talent: more mana refunded."
+          ],
+          [
+            "30–32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8f0e3521742c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vengeance 3/3",
+            "After a critical strike, increased physical and Holy damage for 30 s (stacks up to 5 times). Requires Seal of Command."
+          ],
+          [
+            "33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/75c3103a40a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Repentance 1/1",
+            "Incapacitates a humanoid for up to 6 s (1 min cooldown). Breathing room to heal yourself or land a double Judgement with Seal of Command (macro in section 12)."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Benediction 1/5",
+            "Unlocks row 6 (25 points in Retribution). Lower mana cost on instant casts."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Champion of the Light 5/5",
+            "Converts part of your Intellect into spell damage and speeds up <img class=\"inline-ic\" src=\"assets/pdf-icons/d7b4c079f966.jpeg\" alt=\"\" loading=\"lazy\"> Hammer of Wrath. From here on Intellect scales much better (see section 8). Exact value ⚠ (sources disagree)."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f1e6596709cf.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Unsealed Wrath 1/1",
+            "Capstone talent. Your hits store copies of your active seal (up to 3); when striking with another seal, each stored copy has its chance to trigger. See section 4."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2cc6b62f0b26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Divine Strength 5/5 (Holy)",
+            "+2% Strength per rank."
+          ],
+          [
+            "46–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe5ad94a8214.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reverence 2/2 (Holy)",
+            "Part of your mana regeneration continues while casting."
+          ],
+          [
+            "48–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Seals 5/5 (Holy)",
+            "More damage from your seals and judgements. (The client may display &quot;0%&quot;: tooltip bug.)"
+          ],
+          [
+            "53–57",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Divine Intellect 5/5 (Protection)",
+            "+2% Intellect per rank; scales Champion of the Light."
+          ],
+          [
+            "58–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Precision 3/3 (Protection)",
+            "+1% hit chance per rank. Rounds out all 51 points: 12 Holy / 8 Protection / 31 Retribution."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variants Community (Icy Veins) Benediction instead of Deflection (more mana, less defense). Early on you can take Improved Judgement and Conviction before Sanctified Judgement if you want more damage than mana.",
+        "rich": "Variants <span class=\"badge-src c\">Community</span> (Icy Veins) <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Benediction instead of <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Deflection (more mana, less defense). Early on you can take <img class=\"inline-ic\" src=\"assets/pdf-icons/bd52e048a4ab.jpeg\" alt=\"\" loading=\"lazy\"> Improved Judgement and <img class=\"inline-ic\" src=\"assets/pdf-icons/c32265bd2fdd.jpeg\" alt=\"\" loading=\"lazy\"> Conviction before <img class=\"inline-ic\" src=\"assets/pdf-icons/e4d3fe029072.jpeg\" alt=\"\" loading=\"lazy\"> Sanctified Judgement if you want more damage than mana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "If you play with lots of spell power and Seal of Righteousness, the point in Seal of Command can go elsewhere (but Vengeance requires it).",
+        "rich": "If you play with lots of spell power and Seal of Righteousness, the point in Seal of Command can go elsewhere (but Vengeance requires it).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Stats, Gear & Weapons",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Weapon damage: most important stat. Slow two-handed weapon (3.3+) for Seal of Command. A faster weapon is only worth it if its DPS is much higher (+15%). Community (Mobalytics) Stamina and Spirit: less downtime. Intellect from level 35-40 (with Champion of the Light): more spell damage and more mana.",
+        "rich": "Weapon damage: most important stat. Slow two-handed weapon (3.3+) for Seal of Command. A faster weapon is only worth it if its DPS is much higher (+15%). <span class=\"badge-src c\">Community</span> (Mobalytics) Stamina and Spirit: less downtime. Intellect from level 35-40 (with <img class=\"inline-ic\" src=\"assets/pdf-icons/100f4256acea.jpeg\" alt=\"\" loading=\"lazy\"> Champion of the Light): more spell damage and more mana.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Strength and spell power: both are good; spell power boosts Consecration, seals, and Judgement. Sometimes it is worth wearing leather or cloth with spell power.",
+        "rich": "Strength and spell power: both are good; spell power boosts Consecration, seals, and Judgement. Sometimes it is worth wearing leather or cloth with spell power.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hit and crit: very strong but rare until 60. Since Nov 11, ranged hit also matters for Judgement. Key weapons Community (Icy Veins) ⚠ names: Axe of Orgrimmar (Ragefire Chasm, quest from 9), Forsaken Greataxe (Ruins of Lordaeron), Hammerbone (Wailing Caverns), Wolfsbane (class weapon, from 20), and Manual Crowd Pummeler (Gnomeregan), which can last you until 60 with Seal of Righteousness.",
+        "rich": "Hit and crit: very strong but rare until 60. Since Nov 11, ranged hit also matters for Judgement. Key weapons <span class=\"badge-src c\">Community</span> (Icy Veins) ⚠ names: Axe of Orgrimmar (Ragefire Chasm, quest from 9), Forsaken Greataxe (Ruins of Lordaeron), Hammerbone (Wailing Caverns), Wolfsbane (class weapon, from 20), and Manual Crowd Pummeler (Gnomeregan), which can last you until 60 with Seal of Righteousness.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blacksmithing: Crusader&#x27;s Silvered Chain Helm ⚠ at 20 (bind on pickup, you must craft it yourself).",
+        "rich": "Blacksmithing: Crusader&#x27;s Silvered Chain Helm ⚠ at 20 (bind on pickup, you must craft it yourself).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Train & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/6cc789636663.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/4995c99a9d62.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3d108b090476.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Righteousness, Holy Strike, Consecration, Exorcism, Hammer of Wrath, Blessing of Might / Kings",
+            "Yes, always. It is your damage. (Seal of Command scales with talent ranks ⚠.)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86f0be823d7c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d6070b64b764.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/78322431b01a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Holy Light, Flash of Light, Devotion Aura, Retribution Aura",
+            "Even ranks: you heal yourself between fights."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cbbb17df1363.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/dc63ecd29cd6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/21f6630719e6.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1ef5af597c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hammer of Justice, Divine Protection, Divine Shield, Lay on Hands, Seal of the Crusader",
+            "Rank 1 is enough (Lay on Hands: train upgrades from level 50)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6dec0cb9f4fe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/f717a3d15a87.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1a1664951448.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Seal of Justice, Seal of Light, Seal of Wisdom, Seal of Fury and Righteous Fury (if not tanking), Holy Wrath, Turn Undead 2+, Divine Intervention, Blessing of Sacrifice, resistance auras 2+",
+            "No. Save that gold for your weapon and plate armor. <span class=\"badge-src n\">Suggested</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mining + Blacksmithing: your weapons, mail, and later plate. Community Herbalism + Alchemy: potions for leveling and good gold. Engineering: grenades for PvP (your weak spot is having no slows) and recharging Manual Crowd Pummeler ⚠.",
+        "rich": "Mining + Blacksmithing: your weapons, mail, and later plate. <span class=\"badge-src c\">Community</span> Herbalism + Alchemy: potions for leveling and good gold. Engineering: grenades for PvP (your weak spot is having no slows) and recharging Manual Crowd Pummeler ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Skinning: with Consecration you kill multiple beasts at once. Cooking (eating grants +5% experience according to the community ⚠) and First Aid (bandages without spending mana). Every starting zone has a new quest that gives \"Mining for Dummies\" ⚠ to learn Mining without going to the capital. Community (Mobalytics) Recommended Legacy Talents Community: \"Thrill of Adventure\" ⚠: at 5/5, every kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. \"Talented\" ⚠ gives 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it (for example, Blacksmithing at 150 and Alchemy at 225).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3079f058a733.jpeg\" alt=\"\" loading=\"lazy\"> Skinning: with Consecration you kill multiple beasts at once. Cooking (eating grants +5% experience according to the community ⚠) and First Aid (bandages without spending mana). Every starting zone has a new quest that gives &quot;Mining for Dummies&quot; ⚠ to learn Mining without going to the capital. <span class=\"badge-src c\">Community</span> (Mobalytics) Recommended Legacy Talents <span class=\"badge-src c\">Community</span>: &quot;Thrill of Adventure&quot; ⚠: at 5/5, every kill of a non-trivial enemy outside dungeons, raids, and battlegrounds restores 5% health and mana over 10 s. &quot;Talented&quot; ⚠ gives 5 extra talent points early (on alts). Each crafting profession grants Legacy points as you level it (for example, Blacksmithing at 150 and Alchemy at 225).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠.",
+        "rich": "⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community",
+        "rich": "<span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Horde)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Tirisfal Glades and Bandarion Keep"
+          ],
+          [
+            "10–20",
+            "The Barrens, Silverpine Forest"
+          ],
+          [
+            "20–30",
+            "Stonetalon Mountains, Ashenvale, Hillsbrad Foothills"
+          ],
+          [
+            "30–40",
+            "Thousand Needles, Desolace, Arathi Highlands, Stranglethorn Vale"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, The Hinterlands, Badlands"
+          ],
+          [
+            "50–60",
+            "Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Western and Eastern Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "12. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type the names exactly as they appear in YOUR client. Suggested",
+        "rich": "Type the names exactly as they appear in YOUR client. <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Repentance + Judgement (double damage with Seal of Command)",
+        "rich": "Macro 1 — Repentance + Judgement (double damage with Seal of Command)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Repentance",
+        "rich": "/cast Repentance",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Judgement",
+        "rich": "/cast Judgement",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Works because Judgement does not trigger the global cooldown and does not wake up the enemy. Community (Icy Veins)",
+        "rich": "Works because Judgement does not trigger the global cooldown and does not wake up the enemy. <span class=\"badge-src c\">Community</span> (Icy Veins)",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Holy Strike with auto-attack",
+        "rich": "Macro 2 — Holy Strike with auto-attack",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Holy Strike",
+        "rich": "#showtooltip Holy Strike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Holy Strike",
+        "rich": "/cast Holy Strike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Stun + Judgement",
+        "rich": "Macro 3 — Stun + Judgement",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Hammer of Justice",
+        "rich": "#showtooltip Hammer of Justice",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Hammer of Justice",
+        "rich": "/cast Hammer of Justice",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Judgement",
+        "rich": "/cast Judgement",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Blessing of Protection on yourself (panic)",
+        "rich": "Macro 4 — Blessing of Protection on yourself (panic)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blessing of Protection",
+        "rich": "#showtooltip Blessing of Protection",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@player] Blessing of Protection",
+        "rich": "/cast [@player] Blessing of Protection",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "13. Why Undead Retribution Paladin",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "It is the most-played race/class combo in Forever: between 5.5% and 6.1% of all characters according to two public censuses on Nov 12. Community (ConquestCapped, AOTC.gg) Retribution is the spec with the most leveling guides (Wowhead, Icy Veins, Mobalytics) and the most recommended for solo leveling. The census does not track spec ⚠.",
+        "rich": "It is the most-played race/class combo in Forever: between 5.5% and 6.1% of all characters according to two public censuses on Nov 12. <span class=\"badge-src c\">Community</span> (ConquestCapped, AOTC.gg) Retribution is the spec with the most leveling guides (Wowhead, Icy Veins, Mobalytics) and the most recommended for solo leveling. The census does not track spec ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cannibalize saves you food and water after every fight, and Will of the Forsaken saves you from fears. First time the Horde has paladins: custom lore at Bandarion Keep and a unique class mount. Community",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/56a1571aa58e.jpeg\" alt=\"\" loading=\"lazy\"> Cannibalize saves you food and water after every fight, and <img class=\"inline-ic\" src=\"assets/pdf-icons/3fe28969c0c5.jpeg\" alt=\"\" loading=\"lazy\"> Will of the Forsaken saves you from fears. First time the Horde has paladins: custom lore at Bandarion Keep and a unique class mount. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Your seal timer, Vengeance, Unsealed Wrath copies, and Judgement cooldown."
+          ],
+          [
+            "OmniCC",
+            "Countdowns for Judgement, Holy Strike, Repentance, and Hammer of Justice."
+          ],
+          [
+            "Questie · Leatrix Plus · GatherMate2 · Auctionator · Baganator · Postal",
+            "Quests; fast loot; ore veins and herbs; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "15. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Judgement",
+            "Judgement",
+            "Judgement"
+          ],
+          [
+            "Seal of Command",
+            "Seal of Command",
+            "Seal of Command"
+          ],
+          [
+            "Seal of Righteousness",
+            "Seal of Righteousness",
+            "Seal of Righteousness"
+          ],
+          [
+            "Holy Strike",
+            "Holy Strike",
+            "Holy Strike"
+          ],
+          [
+            "Holy Adjudicator",
+            "—",
+            "Sacred Arbiter"
+          ],
+          [
+            "Unsealed Wrath",
+            "Unsealed Wrath",
+            "Unsealed Wrath"
+          ],
+          [
+            "Champion of the Light",
+            "—",
+            "Champion of the Light"
+          ],
+          [
+            "Benediction",
+            "Benediction (talent)",
+            "Benediction"
+          ],
+          [
+            "Deflection",
+            "Deflection",
+            "Deflection"
+          ],
+          [
+            "Pursuit of Justice",
+            "—",
+            "Pursuit of Justice"
+          ],
+          [
+            "Sanctified Judgement",
+            "Sanctified Judgement",
+            "Sanctified Judgement"
+          ],
+          [
+            "Retribution Aura",
+            "Retribution Aura",
+            "Retribution Aura"
+          ],
+          [
+            "Retribution (tree)",
+            "Retribution",
+            "Retribution"
+          ],
+          [
+            "Cannibalize · Will of the Forsaken · Touch of the Grave",
+            "Cannibalize",
+            "Cannibalize · Will of the Forsaken · Touch of the Grave"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 5 to 14, 2026), WoW Forever database on Wowhead (names, icons, tooltips, and rank levels), talent tree and data from the wowsims / forever simulator, and community guides (Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern). Reviewed: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 5 to 14, 2026), WoW Forever database on Wowhead (names, icons, tooltips, and rank levels), talent tree and data from the wowsims / forever simulator, and community guides (Conquest Capped, Maxroll, RankedBoost, Icy Veins, Mobalytics, Warcraft Tavern). Reviewed: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

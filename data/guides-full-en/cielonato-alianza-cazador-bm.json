@@ -1,0 +1,873 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Skyborne High Order Beast Mastery Hunter (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Skyborne High Order Beast Mastery Hunter (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Skyborne High Order Beast Mastery Hunter (Alliance), verified with official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). The easiest and fastest spec for solo leveling (31/20/0): tank pet with +15% health, Call Hawk, and Bestial Wrath.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Skyborne High Order Beast Mastery Hunter (Alliance)</b>, verified with official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). The easiest and fastest spec for solo leveling (31/20/0): tank pet with +15% health, Call Hawk, and Bestial Wrath.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Skyborne High Order Hunter"
+        ],
+        "rows": [
+          [
+            "<b>December tuning (Dec 4–18):</b> PvP nerfs to Arcane Shot (−30%), Volley (30 s CD), and Hawks (−25%), plus fixes to Explosive Trap and Frost Trap (Dec 10).",
+            "<span class=\"badge-src b\">Blizzard Dec 4–10</span>",
+            "In the open world you still breeze through mobs thanks to your pet having 115% health."
+          ],
+          [
+            "<b>December baseline (Dec 1–18):</b> elixirs last 1 h, food/bandages +25%, and camp buffs no longer overwrite each other.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–18</span>",
+            "Watch Mend Pet on double pulls due to the +20% enemy damage."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Hunter Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Beast Mastery performs compared to the other Hunter specs in version 1.60.1:",
+        "rich": "Here is how Beast Mastery performs compared to the other Hunter specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Beast Mastery</b>",
+            "S+",
+            "S",
+            "A+",
+            "The easiest and safest leveling spec in WoW Forever from 1 to 60."
+          ],
+          [
+            "<b>Marksmanship (DPS)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Higher personal damage and party aura at level 60 with Sniper Shot."
+          ],
+          [
+            "<b>Survival</b>",
+            "A",
+            "A",
+            "A",
+            "Shines in PvP control and hybrid combat."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Skyborne High Order · Zephras Isle)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Zephras Isle and your main capital is Stormwind. Key weapon masters: Woo Ping (Stormwind: swords, maces, staves, bows) and Buliwyf (Ironforge: axes and guns).",
+        "rich": "Your starting zone is <b>Zephras Isle</b> and your main capital is <b>Stormwind</b>. Key weapon masters: Woo Ping (Stormwind: swords, maces, staves, bows) and Buliwyf (Ironforge: axes and guns).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Level quickly to 10 with Auto Shot and Serpent Sting",
+            "Don't waste time looking for a pet before level 10."
+          ],
+          [
+            "<b>10–19</b>",
+            "Tame Beast questline (10) → tame a Boar, Cat, or Bird of Prey",
+            "Train Lethal Aspects 5/5 and Focused Fire 2/2."
+          ],
+          [
+            "<b>20–29</b>",
+            "Aspect of the Cheetah (20), <b>Call Hawk</b> (28)",
+            "Keep up to 2 hawks active in long fights."
+          ],
+          [
+            "<b>30–40</b>",
+            "Feign Death (30), Intimidation (33), <b>Bestial Wrath</b> (40)",
+            "Your pet becomes unstoppable with +50% damage for 18 s."
+          ],
+          [
+            "<b>41–60</b>",
+            "Marksmanship 20 pts: Lethal Shots 5/5, Careful Aim 5/5, Mortal Shots 5/5",
+            "31/20/0 finish with Intellect converted into Attack Power."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Skyborne High Order) & Synergy with Beast Mastery",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in WoW Forever client `1.60.1.71542` for Skyborne High Order (Alliance):",
+        "rich": "Exact values verified in WoW Forever client `1.60.1.71542` for <b>Skyborne High Order (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Beast Mastery"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> <b>Wind Blessed</b>",
+            "+2% permanent haste to melee, ranged, and spell casting attacks.",
+            "+2% permanent attack and casting haste to shoot and cast faster in any content."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/leer_linea_ley.jpg\" alt=\"\" loading=\"lazy\"> <b>Read Leyline</b>",
+            "Active (15 s, 2 min CD): +50% health and mana regeneration (+100% if you attuned a leyline for 1 h).",
+            "+50% health and mana regeneration (+100% if you attuned a leyline). Reduces your downtime to nearly zero."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/caminar.jpg\" alt=\"\" loading=\"lazy\"> <b>Walk on Air</b>",
+            "Active (10 s, 90 s CD): controlled glide with no fall damage to shortcut high terrain and escape ambushes.",
+            "10 s controlled glide (90 s CD) with no fall damage to descend mountains and shorten quests."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/perspicacia.jpg\" alt=\"\" loading=\"lazy\"> <b>Elemental Insight</b>",
+            "+5% damage dealt against Elementals in Badlands, Arathi Highlands, Molten Core, and events.",
+            "+5% damage against Elementals on farming routes (Arathi Highlands, Badlands) and elemental bosses."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Alliance races that can play Hunter:",
+        "rich": "<b>Quick comparison between the <b>Alliance</b> races that can play <b>Hunter</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Human</b>",
+            "Will to Survive",
+            "Ruthless, The Human Spirit, Will to Survive",
+            "Elwynn Forest"
+          ],
+          [
+            "<b>Dwarf</b>",
+            "Stoneform",
+            "Stoneform, Artisan's Precision, Big Game Hunter",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune",
+            "Light of Elune, Shadowmeld, Quickness",
+            "Teldrassil"
+          ],
+          [
+            "<b>Skyborne High Order (your race)</b>",
+            "Read Leyline",
+            "Wind Blessed, Read Leyline, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Hunter Beast Mastery",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Call Hawk (28) provides massive sustained damage and scales with Ferocity and Unleashed Fury.",
+        "rich": "• <b>Call Hawk</b> (28) provides massive sustained damage and scales with Ferocity and Unleashed Fury.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Arrows and bullets no longer bind on pickup: buy the fastest ones on the Auction House.",
+        "rich": "• <b>Arrows and bullets no longer bind on pickup</b>: buy the fastest ones on the Auction House.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Pets at 115% health with melee crit fixed.",
+        "rich": "• <b>Pets at 115% health</b> with melee crit fixed.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Standard pull (single target)",
+        "rich": "<b>Standard pull (single target)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Open with the pet macro + Auto Shot → Serpent Sting after the first shot → Call Hawk on tough enemies (or Arcane Shot on short-lived mobs) → always move right after shooting.",
+        "rich": "Open with the pet macro + <b>Auto Shot</b> → <b>Serpent Sting</b> after the first shot → <b>Call Hawk</b> on tough enemies (or <b>Arcane Shot</b> on short-lived mobs) → always move right after shooting.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Burst and emergencies",
+        "rich": "<b>Burst and emergencies</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Combine Bestial Wrath + Rapid Fire + active racial. Use Mend Pet before it drops below half health and Feign Death if you pull aggro.",
+        "rich": "Combine <b>Bestial Wrath</b> + <b>Rapid Fire</b> + active racial. Use <b>Mend Pet</b> before it drops below half health and <b>Feign Death</b> if you pull aggro.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Hunter) tab above 1-to-1. Move the level slider to review your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Hunter)</b> tab above <b>1-to-1</b>. Move the level slider to review your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\"> <b>Lethal Aspects</b> (5/5)",
+            "With Aspect of the Hawk active, Auto Shot has a 10% chance to raise ranged attack speed 30% for 12s. With Aspect of the Beast active, melee auto attacks have the same proc."
+          ],
+          [
+            "<b>15–16</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_weapon_crossbow_10.jpg\" alt=\"\" loading=\"lazy\"> <b>Focused Fire</b> (2/2)",
+            "Increases all damage dealt by you and your pet by 2% while your pet is active."
+          ],
+          [
+            "<b>17–19</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_reincarnation.jpg\" alt=\"\" loading=\"lazy\"> <b>Endurance Training</b> (3/5)",
+            "Increases your pets' health and armor by 15%."
+          ],
+          [
+            "<b>20</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Bestial Swiftness</b> (1/1)",
+            "Increases your pets' movement speed by 30%."
+          ],
+          [
+            "<b>21–22</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mount_jungletiger.jpg\" alt=\"\" loading=\"lazy\"> <b>Pathfinding</b> (2/2)",
+            "Increases the speed bonus of Aspect of the Cheetah and Aspect of the Pack by 6%."
+          ],
+          [
+            "<b>23–24</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Unleashed Fury</b> (2/5)",
+            "Increases damage dealt by your pets and hawks by 15%."
+          ],
+          [
+            "<b>25</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_animalhandler.jpg\" alt=\"\" loading=\"lazy\"> <b>Summon Hawk</b> (1/1)",
+            "Commands a hawk to dive on your target dealing [32/48/52 + 0.05 * Ranged AP] physical damage for 18s (max 2 hawks). Shares cooldown with Arcane Shot."
+          ],
+          [
+            "<b>26–28</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Unleashed Fury</b> (3/5)",
+            "Increases damage dealt by your pets and hawks by 15%."
+          ],
+          [
+            "<b>29</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Ferocity</b> (1/5)",
+            "Increases the critical strike chance of your pets and hawks by 10%."
+          ],
+          [
+            "<b>30–31</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_abolishmagic.png\" alt=\"\" loading=\"lazy\"> <b>Bestial Discipline</b> (2/2)",
+            "Increases pet focus regeneration by 20% and allows 50% of your mana regen to continue while casting."
+          ],
+          [
+            "<b>32–35</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Ferocity</b> (4/5)",
+            "Increases the critical strike chance of your pets and hawks by 10%."
+          ],
+          [
+            "<b>36–38</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_03.jpg\" alt=\"\" loading=\"lazy\"> <b>Frenzy</b> (3/5)",
+            "Grants your pet a 100% chance to gain 30% attack speed for 8s after landing a critical strike."
+          ],
+          [
+            "<b>39</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_devour.jpg\" alt=\"\" loading=\"lazy\"> <b>Intimidation</b> (1/1)",
+            "Commands your pet to stun the target for 3s on its next attack with +100% crit chance. High threat."
+          ],
+          [
+            "<b>40</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_ferociousbite.jpg\" alt=\"\" loading=\"lazy\"> <b>Bestial Wrath</b> (1/1)",
+            "Enrages your pet for 50% bonus damage for 18s, immune to fear and stopping effects."
+          ],
+          [
+            "<b>41–45</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\"> <b>Lethal Shots</b> (5/5)",
+            "Increases your critical strike chance with all attacks by 5%."
+          ],
+          [
+            "<b>46–50</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_zenarchery.jpg\" alt=\"\" loading=\"lazy\"> <b>Careful Aim</b> (5/5)",
+            "Increases your attack power by 100% of your Intellect."
+          ],
+          [
+            "<b>51–52</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidkilling.jpg\" alt=\"\" loading=\"lazy\"> <b>Rapid Killing</b> (2/2)",
+            "Cuts Rapid Fire cooldown by 2 min. Killing a non-trivial target boosts your next Shot within 20s by 20%."
+          ],
+          [
+            "<b>53–55</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_quickshot.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Stings</b> (3/3)",
+            "Increases Serpent Sting damage by 20%, cuts Viper Sting CD by 6s, and extends Scorpid Sting by 45s."
+          ],
+          [
+            "<b>56–60</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_piercedamage.jpg\" alt=\"\" loading=\"lazy\"> <b>Mortal Shots</b> (5/5)",
+            "Increases the critical strike damage bonus of your ranged abilities by 30%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Agility → Ranged Attack Power → Intellect (grants Attack Power via Careful Aim) → Stamina.",
+        "rich": "• Priority: Agility → Ranged Attack Power → Intellect (grants Attack Power via Careful Aim) → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Upgrade your quiver at 10, 25, 30, and 40 and always carry good ammunition.",
+        "rich": "• Upgrade your quiver at 10, 25, 30, and 40 and always carry good ammunition.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Aspect of the Hawk, Serpent Sting, Multi-Shot, Mend Pet, Arcane Shot, Cheetah, Rapid Fire, and Feign Death."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Wing Clip and Freezing Trap."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "Mongoose Bite, Disengage, Scorpid/Viper Sting, and Eyes of the Beast."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Skyborne mount from Zephras Isle / Alliance capitals (Lvl 40, remember it requires the Forever Heroic Pack)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Skyborne High Order: Herbalism (double herbs per node since Dec 17) + Alchemy or Tailoring/Leatherworking depending on your armor.",
+        "rich": "• <b>Recommended professions for Skyborne High Order:</b> Herbalism (double herbs per node since Dec 17) + Alchemy or Tailoring/Leatherworking depending on your armor.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables & camp: Elixir of Agility (1 h), pet food, bandages, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables & camp:</b> Elixir of Agility (1 h), pet food, bandages, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Skyborne High Order (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route starting from Zephras Isle toward Stormwind, optimized to leverage your racials and Alliance dungeons:",
+        "rich": "Custom route starting from <b>Zephras Isle</b> toward <b>Stormwind</b>, optimized to leverage your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "<b>Zephras Isle (Alliance Skyborne)</b>",
+            "Complete the entire exclusive island questline and learn to use Walk on Air to travel between platforms."
+          ],
+          [
+            "<b>13–20</b>",
+            "<b>Stormwind → Westfall / Loch Modan</b>",
+            "Take the skyship to Stormwind, visit trainers, and enter Deadmines (17–21)."
+          ],
+          [
+            "<b>20–27</b>",
+            "<b>Redridge Mountains → Duskwood</b>",
+            "Darkshire and Stormwind Stockades (22–26) keep the pace high without long travel times."
+          ],
+          [
+            "<b>27–35</b>",
+            "<b>Wetlands → Arathi Highlands</b>",
+            "Take advantage of Elemental Insight against the elemental exiles in Arathi Highlands (38–39)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Badlands</b>",
+            "Rock elementals in Badlands drop expensive materials and take +5% extra damage."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and 48+ quests for straight gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Barrow Deeps, Hyjal Summit, and Stratholme."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Read Leyline (+50%/+100% health & mana regen)",
+        "rich": "<b>Macro 1 — Read Leyline (+50%/+100% health & mana regen)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Read Leyline",
+        "rich": "#showtooltip Read Leyline",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Read Leyline",
+        "rich": "/cast Read Leyline",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Universal opener (pet + Auto Shot)",
+        "rich": "<b>Macro 2 — Universal opener (pet + Auto Shot)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Auto Shot",
+        "rich": "#showtooltip Auto Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Auto Shot",
+        "rich": "/cast !Auto Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Call Hawk + pet attack",
+        "rich": "<b>Macro 3 — Call Hawk + pet attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Call Hawk",
+        "rich": "#showtooltip Call Hawk",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Call Hawk",
+        "rich": "/cast Call Hawk",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Burst (Bestial Wrath + Rapid Fire)",
+        "rich": "<b>Macro 4 — Burst (Bestial Wrath + Rapid Fire)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Bestial Wrath",
+        "rich": "#showtooltip Bestial Wrath",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Bestial Wrath",
+        "rich": "/cast Bestial Wrath",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Rapid Fire",
+        "rich": "/cast Rapid Fire",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Clean Feign Death (true reset)",
+        "rich": "<b>Macro 5 — Clean Feign Death (true reset)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Feign Death",
+        "rich": "#showtooltip Feign Death",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Feign Death",
+        "rich": "/cast Feign Death",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Walk on Air (10 s glide)",
+        "rich": "<b>Macro 6 — Walk on Air (10 s glide)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Walk on Air",
+        "rich": "#showtooltip Walk on Air",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Walk on Air",
+        "rich": "/cast Walk on Air",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeaponSwingTimer (to time Auto Shot without clipping it), Questie, ThreatClassic2, and WeakAuras.",
+        "rich": "• <b>Recommended addons:</b> WeaponSwingTimer (to time Auto Shot without clipping it), Questie, ThreatClassic2, and WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Invocar halcón</b>",
+            "Call Hawk"
+          ],
+          [
+            "<b>Cólera de las bestias</b>",
+            "Bestial Wrath"
+          ],
+          [
+            "<b>Picadura de serpiente</b>",
+            "Serpent Sting"
+          ],
+          [
+            "<b>Aliviar mascota</b>",
+            "Mend Pet"
+          ],
+          [
+            "<b>Fingir muerte</b>",
+            "Feign Death"
+          ],
+          [
+            "<b>Fuego rápido</b>",
+            "Rapid Fire"
+          ],
+          [
+            "<b>Bendición del viento</b>",
+            "Skyborne High Order racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Leer línea Ley</b>",
+            "Skyborne High Order racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Master Hunter Guide, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Master Hunter Guide, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

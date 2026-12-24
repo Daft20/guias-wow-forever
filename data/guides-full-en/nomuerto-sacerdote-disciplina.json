@@ -1,0 +1,503 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Undead Discipline Priest — Immortal Leveling (1–60) and Raids",
+        "rich": "Undead Discipline Priest — Immortal Leveling (1–60) and Raids",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Standalone master guide for Discipline Priest as Undead (Horde) after the 4 cumulative December buffs: 60% cheaper shields, Penance +100% healing, and free 2-for-1 Power Infusion. Level from 1 to 60 without stopping to drink and heal any dungeon or raid without paying for a respec.",
+        "rich": "Standalone master guide for <b>Discipline Priest</b> as <b>Undead (Horde)</b> after the 4 cumulative December buffs: <b>60% cheaper</b> shields, <b>Penance +100% healing</b>, and <b>free 2-for-1 Power Infusion</b>. Level from 1 to 60 without stopping to drink and heal any dungeon or raid without paying for a respec.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Looking for Shadow Priest DPS? It is still available in its own separate tab under the Priest class.",
+        "rich": "<b>Looking for Shadow Priest DPS?</b> It is still available in its own separate tab under the Priest class.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 22, 2026 (includes hotfixes from Dec 11–21, 2026).",
+        "rich": "<b>Current web revision: December 22, 2026</b> (includes hotfixes from Dec 11–21, 2026).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 11–21, 2026)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Official Change",
+          "Source",
+          "How It Boosts Discipline"
+        ],
+        "rows": [
+          [
+            "<b>2-for-1 Power Infusion (Dec 15):</b> when cast on an ally, it now <b>always applies to you for free</b> at the same time and empowers Power Word: Shield.",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Your best Mage/Warlock and you both get a double burst from a single button."
+          ],
+          [
+            "<b>Penance +100% (Dec 15):</b> doubles its base healing on allies (in addition to its 3 offensive Holy bolts).",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Lifesaver button at level 35 for leveling and topping off tanks in Barrow Deeps/Hyjal."
+          ],
+          [
+            "<b>Soul Warding −60% mana (Dec 15):</b> increases Shield's mana cost reduction from 15% to <b>60%</b> and cuts its cooldown by 4 s.",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Power Word: Shield costs less than half while leveling and in raids."
+          ],
+          [
+            "<b>Reinforced R1–R9 Shields (Dec 11):</b> +7% to +30% base absorption across leveling ranks.",
+            "<span class=\"badge-src b\">Blizzard Dec 11</span>",
+            "No enemy breaks your shield or causes cast pushback."
+          ],
+          [
+            "<b>Herbalism x2 and Camping (Dec 17–18):</b> double herbs per node, enemies drop double mana potions, and campfire buffs no longer overwrite each other.",
+            "<span class=\"badge-src b\">Blizzard Dec 17–18</span>",
+            "Cheap to stock up on flasks/mana and maintain +5% + 3% XP."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. The 2 Mistakes That OOM Priests (& Why Discipline Wins)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mistake 1 — Not getting a wand at level 5: buy or craft Lesser Magic Wand (Lvl 5) and Greater Magic Wand (Lvl 13). In Forever, Wand Specialization costs only 2 points for +25% damage (down from 5).",
+        "rich": "<b>Mistake 1 — Not getting a wand at level 5:</b> buy or craft <i>Lesser Magic Wand</i> (Lvl 5) and <i>Greater Magic Wand</i> (Lvl 13). In Forever, <b>Wand Specialization</b> costs only <b>2 points for +25% damage</b> (down from 5).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Mistake 2 — Spamming Smite until the mob dies: that resets the 5-second rule and shuts off your Spirit mana regeneration. Finishing off with a wand keeps your mana ticking up while the enemy dies.",
+        "rich": "<b>Mistake 2 — Spamming Smite until the mob dies:</b> that resets the 5-second rule and shuts off your Spirit mana regeneration. Finishing off with a wand keeps your mana ticking up while the enemy dies.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "2. Undead (y Peste devoradora para TODOS al 20) Racial Abilities",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "In WoW Forever, all Priests of any race learn Devouring Plague for free at level 20, so you choose your race for real utility:",
+        "rich": "In WoW Forever, <b>all Priests of any race learn Devouring Plague for free at level 20</b>, so you choose your race for real utility:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Horde Race",
+          "Why Pick It"
+        ],
+        "rows": [
+          [
+            "<b>Undead (#1 Open World / PvP)</b>",
+            "<b>Will of the Forsaken</b> (anti-fear), <b>Cannibalize</b>, and <b>Touch of the Grave</b> (does not break CC since Dec 1)."
+          ],
+          [
+            "<b>Troll (Boss Burst)</b>",
+            "<b>Berserking</b> to speed up Penance and heals during critical raid moments."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Immortal Cycle 1–60 (100% HP · 95% Mana)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1. Cast Power Word: Shield (−60% mana with Soul Warding at 31) to avoid cast pushback.",
+        "rich": "1. Cast <b>Power Word: Shield</b> (−60% mana with Soul Warding at 31) to avoid cast pushback.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Open with Holy Fire → Shadow Word: Pain (and Devouring Plague from 20 on tough mobs).",
+        "rich": "2. Open with <b>Holy Fire</b> → <b>Shadow Word: Pain</b> (and <b>Devouring Plague</b> from 20 on tough mobs).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. At level 35+, unleash offensive Penance empowered by Power in Light.",
+        "rich": "3. At level 35+, unleash offensive <b>Penance</b> empowered by <i>Power in Light</i>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Finish off with wand (!Shoot): +25% damage, zero mana cost, blue bar refilling on its own, and Spirit Tap 5/5 doubles your Spirit when the enemy dies.",
+        "rich": "4. <b>Finish off with wand (!Shoot):</b> +25% damage, zero mana cost, blue bar refilling on its own, and <b>Spirit Tap 5/5</b> doubles your Spirit when the enemy dies.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "4. Exact Talent Tree: Immortal 32/14/5 (+ Raids 32/19/0)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Talents (Tree)",
+          "Practical Effect"
+        ],
+        "rows": [
+          [
+            "10–11",
+            "<b>Wand Specialization 2/2 (Disc)</b>",
+            "+25% wand damage for just 2 points."
+          ],
+          [
+            "12–16",
+            "<b>Spirit Tap 5/5 (Shadow)</b>",
+            "+100% Spirit and 50% regeneration after killing."
+          ],
+          [
+            "17–19",
+            "Power in Light 3/5 (Disc)",
+            "More damage on Smite and Penance against targets with Holy Fire or Pain."
+          ],
+          [
+            "20–24",
+            "Mental Strength 5/5 (Disc)",
+            "+10% maximum Intellect."
+          ],
+          [
+            "25–27",
+            "Improved Power Word: Shield 3/3 (Disc)",
+            "+20% absorption (row 3 in Forever)."
+          ],
+          [
+            "28–30",
+            "Meditation 3/3 (Disc)",
+            "50% mana regeneration while casting."
+          ],
+          [
+            "31",
+            "<b>Soul Warding 1/1 (Disc)</b>",
+            "<b>−60% mana on shields</b> and −4s cooldown."
+          ],
+          [
+            "32–34",
+            "Improved Inner Fire 3/3 (Disc)",
+            "+45% armor and more charges."
+          ],
+          [
+            "35",
+            "<b>Penance 1/1 (Disc)</b>",
+            "<b>+100% base healing</b> or triple offensive burst."
+          ],
+          [
+            "36–40",
+            "Renewed Hope 5/5 (Disc)",
+            "More crit on allies with shield / Weakened Soul."
+          ],
+          [
+            "41–43",
+            "<b>Divine Aegis 3/3 (Disc)</b>",
+            "Your crits create an extra free bubble on the tank."
+          ],
+          [
+            "44",
+            "Inner Focus 1/1 (Disc)",
+            "Next spell free and +25% crit."
+          ],
+          [
+            "45",
+            "<b>Power Infusion 1/1 (Disc)</b>",
+            "<b>Applies to your ally AND you for free at the same time</b> (Dec 15)."
+          ],
+          [
+            "46",
+            "Twin Disciplines 1/5 (Disc)",
+            "Completes 32 points in Discipline."
+          ],
+          [
+            "47–51",
+            "Holy Specialization 5/5 (Holy)",
+            "+5% Holy crit to trigger Divine Aegis."
+          ],
+          [
+            "52–56",
+            "Divine Fury 5/5 (Holy)",
+            "−0.5s on Smite, Holy Fire, and Heal."
+          ],
+          [
+            "57",
+            "Holy Nova 1/1 (Holy)",
+            "Heals and deals AoE damage without generating threat."
+          ],
+          [
+            "58–60",
+            "<b>Inspiration 3/3 (Holy)</b>",
+            "+25% armor to the tank after a crit (14 pts Holy)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Pure Raid Variant Lvl 60 (32/19/0): once you are only running Barrow Deeps, Hyjal Summit, and Onyxia, move the 5 points from Spirit Tap to Holy (loaded in the Discipline Raid 32/19/0 preset of the N Window Calculator).",
+        "rich": "<b>Pure Raid Variant Lvl 60 (32/19/0):</b> once you are only running Barrow Deeps, Hyjal Summit, and Onyxia, move the 5 points from <i>Spirit Tap</i> to Holy (loaded in the <b>Discipline Raid 32/19/0</b> preset of the N Window Calculator).",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Gear, Wands & Gold Savings",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Stat priority: Up-to-date Wand → Spirit / Spell Power → Intellect → Stamina. Buy Lesser Magic Wand (lvl 5) and Greater Magic Wand (lvl 13) on the AH for a few coins instead of leveling Enchanting to 10.",
+        "rich": "<b>Stat priority:</b> Up-to-date Wand → Spirit / Spell Power → Intellect → Stamina. Buy <i>Lesser Magic Wand</i> (lvl 5) and <i>Greater Magic Wand</i> (lvl 13) on the AH for a few coins instead of leveling Enchanting to 10.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Professions: Tailoring + Herbalism (taking advantage of +100% herbs from Dec 17) and mandatory First Aid.",
+        "rich": "<b>Professions:</b> Tailoring + Herbalism (taking advantage of +100% herbs from Dec 17) and mandatory First Aid.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. 1–60 Zone Route — (Undead · Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Horde Zones",
+          "Milestones"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "Tirisfal Glades (Brill → Undercity)",
+            "Wand at 5 and Wand Specialization 2/2 at 11."
+          ],
+          [
+            "12–23",
+            "Silverpine Forest / The Barrens",
+            "Cozy Sleeping Bag at 14 (+3% XP) and Devouring Plague at 20."
+          ],
+          [
+            "23–34",
+            "Stonetalon Mountains / Hillsbrad Foothills / Thousand Needles",
+            "Soul Warding (−60% mana) at 31."
+          ],
+          [
+            "34–40",
+            "Desolace / Arathi Highlands / Stranglethorn Vale (37+)",
+            "Penance at 35 and mount at 40."
+          ],
+          [
+            "40–52",
+            "<b>The Riverglades (40–44)</b> → Zul'Farrak → <b>Alcaz Prison (48–53)</b>",
+            "Power Infusion 2-for-1 at 45."
+          ],
+          [
+            "52–60",
+            "Un'Goro / Plaguelands / <b>Mount Hyjal (57–59)</b>",
+            "Ready to heal Barrow Deeps, Hyjal, and Onyxia."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Must-Have Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Mouseover Shield (or self)",
+        "rich": "Macro 1 — Mouseover Shield (or self)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Power Word: Shield",
+        "rich": "#showtooltip Power Word: Shield",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "rich": "/cast [@mouseover,help,nodead][@player] Power Word: Shield",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Anti-lock Wand",
+        "rich": "Macro 2 — Anti-lock Wand",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Smart Penance (heals mouseover ally or damages target)",
+        "rich": "Macro 3 — Smart Penance (heals mouseover ally or damages target)",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Penance",
+        "rich": "#showtooltip Penance",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][] Penance",
+        "rich": "/cast [@mouseover,help,nodead][] Penance",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Power Infusion + Inner Focus",
+        "rich": "Macro 4 — Power Infusion + Inner Focus",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Power Infusion",
+        "rich": "#showtooltip Power Infusion",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Inner Focus",
+        "rich": "/cast Inner Focus",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Power Infusion",
+        "rich": "/cast [@mouseover,help,nodead][@player] Power Infusion",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Recommended Addons",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Polestar, Questie, Lueur, Dungeon Journal, What's Training?, Leatrix Maps/Plus, Auctionator, and Bagnon. In 10- and 20-player raids, enable native raid frames and your @mouseover shield macro.",
+        "rich": "<b>Polestar</b>, <b>Questie</b>, <b>Lueur</b>, <b>Dungeon Journal</b>, <b>What's Training?</b>, <b>Leatrix Maps/Plus</b>, <b>Auctionator</b>, and <b>Bagnon</b>. In 10- and 20-player raids, enable native raid frames and your @mouseover shield macro.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Recommended Addons & Quick Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Addons: VuhDo or Grid2 (to track Weakened Soul and shields), Clique, Questie, and WeakAuras.",
+        "rich": "• <b>Addons:</b> VuhDo or Grid2 (to track Weakened Soul and shields), Clique, Questie, and WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Instance limit: remember the limit of 5 resets per hour when farming dungeons.",
+        "rich": "• <b>Instance limit:</b> remember the limit of 5 resets per hour when farming dungeons.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Capitals: grab the world buffs from the 6 capital cities before heading out to 20+ zones.",
+        "rich": "• <b>Capitals:</b> grab the world buffs from the 6 capital cities before heading out to 20+ zones.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Verified Sources & Racial Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Sources: Blizzard Hotfixes (Dec 1–18, 2026), Wowhead Forever, and MetaBot 1.60.1.71542.",
+        "rich": "• Sources: Blizzard Hotfixes (Dec 1–18, 2026), Wowhead Forever, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Racial macro — Will of the Forsaken (remove Fear/Sleep/Charm)",
+        "rich": "<b>Racial macro — Will of the Forsaken (remove Fear/Sleep/Charm)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Will of the Forsaken",
+        "rich": "#showtooltip Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Will of the Forsaken",
+        "rich": "/cast Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  }
+]

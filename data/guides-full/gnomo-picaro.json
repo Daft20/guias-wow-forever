@@ -19,7 +19,7 @@
       {
         "type": "line",
         "plain": "Guía maestra exclusiva de Gnomo Pícaro (Alianza), investigada desde cero cruzando notas oficiales de Blizzard, Mobalytics (17 dic), Wowhead Forever (2 dic + base de datos de hechizos) y MetaBot (cliente 1.60.1.71542). En Mobalytics figura como la mejor raza de la Alianza para Pícaro por alinear ¡Eureka! con Ráfaga con espada, Subidón de adrenalina y Té de cardo, sumado a Mente expansiva (+5 % energía máxima = 105 en Wowhead Forever) y Artista del escape.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Pícaro (Alianza)</b>, investigada cruzando notas oficiales de <span class=\"badge-src b\">Blizzard</span>, <b>Mobalytics</b> (17 dic), <b>Wowhead Forever</b> (2 dic + DB de hechizos) y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Mobalytics la coloca como <b>#1 de la Alianza</b> en ráfaga gracias a <b>¡Eureka!</b> + <b>Ráfaga con espada</b> + <b>Subidón de adrenalina</b> + <b>Té de cardo</b>, junto a <b>Mente expansiva (105 de energía máxima)</b> y <b>Artista del escape</b>.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Pícaro (Alianza)</b>, investigada cruzando notas oficiales de <span class=\"badge-src b\">Blizzard</span>, <b>Mobalytics</b> (17 dic), <b>Wowhead Forever</b> (2 dic + DB de hechizos) y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Mobalytics la coloca como <b>#1 de la Alianza</b> en ráfaga gracias a <b>¡Eureka!</b> + <b>Ráfaga con espada</b> + <b>Subidón de adrenalina</b> + <b>Té de cardo</b>, junto a <b>Mente expansiva (105 de energía máxima)</b> y <b>Artista del escape</b>.",
         "bold": false,
         "sz": 9.5
       }
@@ -91,7 +91,7 @@
         "rows": [
           [
             "<b>1–9</b>",
-            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Golpe siniestro + <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Golpe siniestro + <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerar",
             "Racial activa desde nivel 1. Aprovecha Dun Morogh y aprende hachas/mazas/ballestas en Forjaz (10 platas c/u)."
           ],
           [
@@ -101,13 +101,13 @@
           ],
           [
             "<b>12–16</b>",
-            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> (12) + <b>Saco de dormir acogedor</b> (14)",
-            "Empieza a cortar curaciones y mantén el +3 % XP del saco de dormir."
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> (12) + <b>Saco de dormir acogedor</b> (14) + <b>Ganzúa 75–80</b> (16)",
+            "Empieza a cortar curaciones, mantén el +3 % XP del saco de dormir y sube Ganzúa en el Molino de Alther antes del nv. 20."
           ],
           [
             "<b>18–22</b>",
             "<b>Minas de la Muerte</b> (Hoja Cruel) + <b>La torre de Klaven</b> (20) + <img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Estocada</b> (21)",
-            "La misión de clase del 20 te desbloquea <b>Venenos</b> y <b>Té de cardo</b>. Al 21 llega Estocada (10 energía, 150 % arma, desarma 6 s)."
+            "La misión de clase del 20 te desbloquea <b>Venenos</b> y <b>Té de cardo</b>. Al 21 llega Estocada (10 energía, 150 % arma, desarma 6 s). <b>Nv. 16:</b> aprende <b>Ganzúa</b> y súbela a <b>75–80</b> con Herramientas de ladrón. <b>Nv. 20:</b> cadena obligatoria (Mathias y los Defias → La torre de Klaven) para <b>Venenos</b> + <b>Receta: té de cardo</b>."
           ],
           [
             "<b>24–26</b>",
@@ -128,6 +128,98 @@
             "<b>43–60</b>",
             "Misiones 48+ dan oro · Clarofluvial → Monte Hyjal",
             "Llegas al 60 listo para bandas Fase 1 o cambiar a Sutileza/Asesinato."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Misión obligatoria Nv. 20: Cómo desbloquear y fabricar Venenos (+ Ganzúa 1–80)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "IMPORTANTE: Al llegar a nivel 20 el instructor de Pícaros NO te enseña Venenos directo. Debes completar la cadena de clase de la Alianza (La torre de Klaven) y el cofre superior exige 70 de Ganzúa mínimo (sube a 75–80 antes de ir) más Herramientas de ladrón en la bolsa.",
+        "rich": "<b>IMPORTANTE:</b> Al llegar a nivel 20 el instructor de Pícaros <b>NO</b> te enseña <b>Venenos</b> directo. Debes completar la cadena de clase de la Alianza (<b>La torre de Klaven</b>) y el cofre final exige <b>70 de Ganzúa mínimo</b> (sube a <b>75–80</b> antes de ir) más <b>Herramientas de ladrón</b> en la bolsa.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Paso a paso de la cadena (Alianza · Nv. 16 al 20):",
+        "rich": "<b>Paso a paso de la cadena (Alianza · Nv. 16 al 20):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "1. Prepara Ganzúa 1 → 75–80 (Nv. 16+): Aprende Ganzúa en tu instructor, acepta El molino de Alther (Alther's Mill) con Renzik \"El Chafarote\" en el IV:7 de Ventormenta y habla con Lucius en Villa del Lago (Crestagrana, 28.1, 52.1) para conseguir gratis tus Herramientas de ladrón. Quédate abriendo los Arcones de prácticas del Molino de Alther (52.0, 44.8) hasta subir a 75–80. Como Gnomo, toma el Tren Subterráneo desde Forjaz hasta el Distrito de los Enanos en Ventormenta (y si quieres puedes iniciar el enlace previo con Hulfdan Barbanegra en Forjaz).",
+        "rich": "1. <b>Prepara Ganzúa 1 → 75–80 (Nv. 16+):</b> Aprende <b>Ganzúa</b> en tu instructor, acepta <b>El molino de Alther</b> (<i>Alther's Mill</i>) con <b>Renzik &quot;El Chafarote&quot;</b> en el IV:7 de Ventormenta y habla con <b>Lucius</b> en Villa del Lago (Crestagrana, <code>28.1, 52.1</code>) para conseguir gratis tus <b>Herramientas de ladrón</b>. Quédate abriendo los <b>Arcones de prácticas</b> del Molino de Alther (<code>52.0, 44.8</code>) hasta subir a <b>75–80</b>. Como Gnomo, toma el Tren Subterráneo desde Forjaz hasta el Distrito de los Enanos en Ventormenta (y si quieres puedes iniciar el enlace previo con Hulfdan Barbanegra en Forjaz).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Inicia la cadena al Nv. 20 (IV:7, Ventormenta 75.8, 59.8): Habla con el Maestro Mathias Shaw en el cuartel del IV:7 (Casco Antiguo) para aceptar Mathias y los Defias (Mathias and the Defias) y viaja al sureste de Páramos de Poniente (68.5, 70.1) para encontrarte con la Agente Kearnen, que te entrega La torre de Klaven (Klaven's Tower).",
+        "rich": "2. <b>Inicia la cadena al Nv. 20 (IV:7, Ventormenta <code>75.8, 59.8</code>):</b> Habla con el <b>Maestro Mathias Shaw</b> en el cuartel del IV:7 (Casco Antiguo) para aceptar <b>Mathias y los Defias</b> (<i>Mathias and the Defias</i>) y viaja al sureste de <b>Páramos de Poniente</b> (<code>68.5, 70.1</code>) con la <b>Agente Kearnen</b>, quien te entrega <b>La torre de Klaven</b> (<i>Klaven's Tower</i>).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Roba la llave AFUERA antes de subir (70, 75): Detrás de la torre patrulla el Zángano Defias malformado (nv. 23–24). No pelees con él: entra en Sigilo y usa Robar (Pick Pocket) para sacarle la Llave de la torre Defias antes de tocar el cofre superior. Si abres el cofre primero, la trampa de Zanzil te bloquea el Sigilo y no podrás robar la llave.",
+        "rich": "3. <b>Roba la llave AFUERA antes de subir (<code>70, 75</code>):</b> Detrás de la torre patrulla el <b>Zángano Defias malformado</b> (nv. 23–24). <b>No pelees con él:</b> entra en Sigilo y usa <b>Robar</b> (<i>Pick Pocket</i>) para sacarle la <b>Llave de la torre Defias</b> antes de tocar el cofre superior (si abres el cofre sin la llave, la trampa de Zanzil te bloquea el Sigilo y no podrás robarla).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Sube en sigilo y abre el cofre (Ganzúa 70+): Sube esquivando patrullas con Distraer, aplica Porrazo (Sap, en Forever no rompe sigilo) al élite Klaven Mortoalerta (nv. 24) en la cima, abre el Cofre del Bosque del Ocaso (70 Ganzúa + llave + Herramientas de ladrón) para recoger el Diario de Klaven Mortoalerta y baja con Correr o Evasión.",
+        "rich": "4. <b>Sube en sigilo y abre el cofre (Ganzúa 70+):</b> Sube esquivando patrullas con <b>Distraer</b>, aplica <b>Porrazo</b> (<i>Sap</i>, en Forever no rompe sigilo) al élite <b>Klaven Mortoalerta</b> (nv. 24) en la cima, abre el <b>Cofre del Bosque del Ocaso</b> (<code>70</code> Ganzúa + llave + <b>Herramientas de ladrón</b>) para recoger el <b>Diario de Klaven Mortoalerta</b> y baja con Correr o Evasión.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "5. Desbloquea Venenos, Té de cardo y cura el Toque de Zanzil: Al abrir el cofre recibes el veneno Toque de Zanzil (7 días sin Sigilo). Entrega el diario a Mathias Shaw en Ventormenta (desbloqueas al instante la habilidad Venenos y la Receta: té de cardo) y baja al sótano del IV:7 con Doc Mixilpixil (El toque de Zanzil, usa /tumbarse o /lay cuando lo pida) o pide a cualquier Paladín, Druida o Enano (Petraforma) que te limpie el veneno en un clic.",
+        "rich": "5. <b>Desbloquea Venenos, Té de cardo y cura el Toque de Zanzil:</b> Al abrir el cofre recibes el veneno <b>Toque de Zanzil</b> (7 días sin Sigilo). Entrega el diario a <b>Mathias Shaw</b> en Ventormenta (<b>desbloqueas al instante Venenos y la Receta: té de cardo</b>) y baja al sótano del IV:7 con <b>Doc Mixilpixil</b> (<i>El toque de Zanzil</i>, escribe <code>/tumbarse</code> o <code>/lay</code> cuando lo pida) o pide a cualquier Paladín, Druida o usa Petraforma para limpiarlo en un clic.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Cómo conseguir, fabricar y aplicar tus Venenos en WoW Forever (Nv. 20–60):",
+        "rich": "<b>Cómo conseguir, fabricar y aplicar tus Venenos en WoW Forever (Nv. 20–60):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Paso / Nivel",
+          "Qué comprar o entrenar",
+          "Regla clave en WoW Forever (1.60.1)"
+        ],
+        "rows": [
+          [
+            "<b>Fabricación y materiales</b><br>(<code>Tecla K → Venenos</code>)",
+            "Compra <b>Viales</b> (vacío nv. 20, emplomado nv. 30, cristal nv. 40) y polvos o esencias (<i>Polvo de decadencia</i>, <i>Esencia de dolor</i>, <i>Polvo deteriorado</i>, <i>Esencia de agonía</i>, <i>Hierba mortal</i>) en el vendedor de <b>Suministros de venenos</b> junto a tu instructor.",
+            "Ahí mismo compra <b>Polvo destellante</b> para Esfumar (nv. 22) y <b>Polvo cegador</b> para Ceguera (nv. 34) para nunca quedarte sin reactivos."
+          ],
+          [
+            "<b>Nuevos rangos</b><br>(Nv. 20 al 60)",
+            "Fabrica venenos para subir la habilidad <b>Venenos</b> (1–300) y vuelve al Instructor de Pícaros para comprar rangos superiores: <b>Instantáneo</b> (20, 28, 36, 44, 52, 60), <b>Entorpecedor</b> (20, 50), <b>Aturdimiento mental</b> (24, 38, 52), <b>Mortal</b> (30, 38, 46, 54, 60) e <b>Hiriente</b> (32+).",
+            "Entorpecedor frena 50 % a humanoides que huyen en cuevas o mazmorras. Aturdimiento mental ralentiza casteos en élites y JcJ."
+          ],
+          [
+            "<b>Qué veneno va en cada mano</b><br>(Buff 7 dic)",
+            "<b>Nv. 20–29:</b> Veneno instantáneo (+20 % daño en Forever) en ambas armas (o Entorpecedor en izquierda contra mobs que corren).<br><b>Nv. 30+ en élites y jefes:</b> Veneno instantáneo en derecha + Veneno mortal (+35 % daño en Forever) en mano izquierda rápida (1.3–1.6 s).",
+            "Contra mobs normales que mueren rápido lleva Instantáneo en las dos armas para daño inmediato."
+          ],
+          [
+            "<b>Sinergia exclusiva de Forever</b><br>(Venenos + Afilado)",
+            "Aplica tus venenos con las <b>Macros de ranuras 16 y 17</b> (en la sección de Macros) y cocina <b>Té de cardo</b> (Cocina 60 + <i>Cardopresto</i>) para recuperar 100 de energía al instante.",
+            "En WoW Forever los venenos <b>escalan con Poder de Ataque</b> y <b>NO borran las Piedras de afilar, Contrapesos ni Viento Furioso</b>. Lleva siempre ambos activos a la vez."
           ]
         ],
         "hasIconCol": false
@@ -193,7 +285,7 @@
         ],
         "rows": [
           [
-            "<img class=\"cell-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"cell-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\">",
             "<b>¡Eureka!</b> (nuevo en Forever)",
             "Activa · 8 s · 2 min",
             "Tus habilidades de daño no periódicas cuestan <b>10 % menos de energía</b> y hacen <b>10 % más de daño</b> durante 8 s. <span class=\"badge-src c\">Comunidad</span> MetaBot (<code>1.60.1.71542</code>) · Mobalytics."
@@ -233,7 +325,7 @@
         ],
         "rows": [
           [
-            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>Gnomo</b><br><span class=\"badge-src n\">ESTA GUÍA</span>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>Gnomo</b><br><span class=\"badge-src n\">ESTA GUÍA</span>",
             "<b>¡Eureka!</b>, <b>Mente expansiva</b> (105 energía), <b>Artista del escape</b>, Esp. ingeniería",
             "<b>#1 Alianza en ráfaga</b> según Mobalytics: combina ¡Eureka! con Ráfaga, Subidón y Té de cardo, más escape gratis cada 2 min."
           ],
@@ -469,7 +561,7 @@
       {
         "type": "line",
         "plain": "Ráfaga con espada (30): actívala con 2 enemigos pegados y usa",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada (30): actívala con 2 enemigos pegados y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada (30): actívala con 2 enemigos pegados y usa",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -483,14 +575,14 @@
       {
         "type": "line",
         "plain": "Con",
-        "rich": "Con <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "va a ambos. Con",
-        "rich": "va a ambos. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> va a ambos. Con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -504,28 +596,28 @@
       {
         "type": "line",
         "plain": "Si viene un tercero:",
-        "rich": "Si viene un tercero: <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Si viene un tercero:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Incapacitación o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Incapacitación o <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Incapacitación o",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Golpe a los riñones al más peligroso; si se complica,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Golpe a los riñones al más peligroso; si se complica, <img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Golpe a los riñones al más peligroso; si se complica,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Esfumar o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Esfumar o <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Esfumar o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -955,7 +1047,7 @@
       {
         "type": "line",
         "plain": "Como Pícaro no llevas buffs de grupo, así que tu valor en mazmorras está en cortar casteos peligrosos y controlar pulls (Wowhead Forever / Mobalytics): usa Porrazo antes del pull (no rompe sigilo), Correr + Patada para traer magos de atrás, Incapacitación y Golpe a los riñones de respaldo, y Exponer armadura si el grupo es físico. Mantén Hacer picadillo vivo entre pulls y usa Ráfaga con espada + ¡Eureka! siempre que esté disponible.",
-        "rich": "Como Pícaro no aportas buffs de grupo, así que tu valor real está en el control: <img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Porrazo</b> antes del pull (no rompe sigilo), <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> <b>Correr</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> para cortar y traer lanzadores de atrás, <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Incapacitación</b> y <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe a los riñones</b> como segundos cortes, y <b>Ganzúa</b> al día para cofres cerrados. Usa <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga con espada</b> + <img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> cada vez que estén listas.",
+        "rich": "Como Pícaro no aportas buffs de grupo, así que tu valor real está en el control: <img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Porrazo</b> antes del pull (no rompe sigilo), <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> <b>Correr</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Patada</b> para cortar y traer lanzadores de atrás, <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Incapacitación</b> y <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> <b>Golpe a los riñones</b> como segundos cortes, y <b>Ganzúa</b> al día para cofres cerrados. Usa <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Ráfaga con espada</b> + <img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b> cada vez que estén listas.",
         "bold": false,
         "sz": 9.5
       }

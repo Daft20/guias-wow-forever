@@ -19,7 +19,7 @@
       {
         "type": "line",
         "plain": "Guía maestra de Gnomo Guerrero Armas / Furia (DPS) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). DPS cuerpo a cuerpo con arma de 2 manos del 1 al 60 (31/20/0): Lanzazo (+15 ira), Golpes de barrido, Golpe mortal al 150 % y transición a Furia al 60.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Guerrero Armas / Furia (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). DPS cuerpo a cuerpo con arma de 2 manos del 1 al 60 (31/20/0): Lanzazo (+15 ira), Golpes de barrido, Golpe mortal al 150 % y transición a Furia al 60.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Guerrero Armas / Furia (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). DPS cuerpo a cuerpo con arma de 2 manos del 1 al 60 (31/20/0): Lanzazo (+15 ira), Golpes de barrido, Golpe mortal al 150 % y transición a Furia al 60.",
         "bold": false,
         "sz": 9.5
       }
@@ -184,7 +184,7 @@
         ],
         "rows": [
           [
-            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
             "Activa (8 s, 2 min CD): −10 % costo de maná/ira/energía y +10 % de daño o sanación directa no periódica.",
             "Tu botón estrella en Guerrero Armas / Furia (DPS): reduce 10 % el costo de recurso y suma +10 % daño o sanación directa no periódica durante 8 s (2 min CD)."
           ],

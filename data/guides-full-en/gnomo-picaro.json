@@ -1,0 +1,1315 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Gnome Combat Rogue (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Gnome Combat Rogue (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Gnome Rogue (Alliance), researched by cross-checking official Blizzard notes, Mobalytics (Dec 17), Wowhead Forever (Dec 2 + spell DB), and MetaBot (client 1.60.1.71542). Mobalytics ranks it #1 in the Alliance for burst damage thanks to Eureka! + Blade Flurry + Adrenaline Rush + Thistle Tea, alongside Expansive Mind (105 max energy) and Escape Artist.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Gnome Rogue (Alliance)</b>, researched by cross-checking official <span class=\"badge-src b\">Blizzard</span> notes, <b>Mobalytics</b> (Dec 17), <b>Wowhead Forever</b> (Dec 2 + spell DB), and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Mobalytics ranks it <b>#1 in the Alliance</b> for burst damage thanks to <b>Eureka!</b> + <b>Blade Flurry</b> + <b>Adrenaline Rush</b> + <b>Thistle Tea</b>, alongside <b>Expansive Mind (105 max energy)</b> and <b>Escape Artist</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Latest verified official round (Dec 18, 2026, with no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Latest verified official round (<b>Dec 18, 2026</b>, with no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Gnome Rogue"
+        ],
+        "rows": [
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 value while the other lasts and automatically reactivate when it expires).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and Grinding Wheel are no longer wasted if a Paladin or Druid buffs you."
+          ],
+          [
+            "<b>Eureka! & Economy (Dec 17):</b> Herbalism grants <b>+100% herbs per node</b> and 1–3% extra Black Lotus; enemies drop twice as many mana potions; <i>Eureka!</i> also fixed for other classes.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much faster, and Agility elixirs drop in price."
+          ],
+          [
+            "<b>Phase 1 Nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit health/damage reduced by 10–40% (Dec 17 note: Wild King was reduced by 40%, not 60%).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Much smoother transition into raiding upon reaching level 60."
+          ],
+          [
+            "<b>Massive Rogue Buff (Dec 7):</b> Eviscerate <b>+11%</b>, Deadly Poison <b>+35%</b>, Instant Poison <b>+20%</b>, Garrote and Rupture <b>+18%</b>, Mutilate <b>100%</b> weapon (+50% vs poisoned), Aggression <b>10/20/30%</b>, and Hemorrhage <b>145% / 210%</b> with a dagger.",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "As Combat, your Sinister Strike, Eviscerate, and poisons hit much harder all the way from 1–60."
+          ],
+          [
+            "<b>Blade Flurry + Shank + Preparation (Dec 3–4):</b> <i>Blade Flurry</i> spreads <i>Shank</i> damage to a second target; <i>Relentless Strikes</i> and <i>Preparation</i> (Shank reset) fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 3–4</span>",
+            "On pairs of enemies, Blade Flurry + Eureka! + Shank deletes both at once."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina gives <b>15 HP/pt</b> above 20; food, bandages, and potions +25%; 30-min elixirs last <b>1 hour</b> (Dec 11); world buffs in all <b>6 capital cities</b> instead of 1–20 zones (Dec 9); <i>Sap</i> no longer breaks stealth or levels weapon skill (Dec 1).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Always prioritize Stamina alongside Agility, keep bandages up to date, and stop by Ironforge/Stormwind before heading out to level."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap (Gnome · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Gnome Rogue Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>Eureka!</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Sinister Strike + <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerate",
+            "Racial active from level 1. Take advantage of Dun Morogh and train axes/maces/crossbows in Ironforge (10 silver each)."
+          ],
+          [
+            "<b>10</b>",
+            "Class quest: <b>Blade of Cunning</b> (<i>Rogue dagger</i>) + Dual Wield",
+            "Guaranteed dagger (+2 Agility), excellent as a fast off-hand weapon for many levels."
+          ],
+          [
+            "<b>12–16</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Kick</b> (12) + <b>Cozy Sleeping Bag</b> (14) + <b>Lockpicking 75–80</b> (16)",
+            "Start interrupting heals, keep the +3% XP buff from the sleeping bag up, and level Lockpicking at Alther's Mill before Lvl 20."
+          ],
+          [
+            "<b>18–22</b>",
+            "<b>Deadmines</b> (Cruel Barb) + <b>Klaven's Tower</b> (20) + <img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Riposte</b> (21)",
+            "The level 20 class quest unlocks <b>Poisons</b> and <b>Thistle Tea</b>. At 21 you get Riposte (10 energy, 150% weapon damage, 6 s disarm). <b>Lvl 16:</b> train <b>Lockpicking</b> and level it to <b>75–80</b> with Thieves' Tools. <b>Lvl 20:</b> mandatory chain (Mathias and the Defias → Klaven's Tower) for <b>Poisons</b> + <b>Recipe: Thistle Tea</b>."
+          ],
+          [
+            "<b>24–26</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Shank</b> (24) + <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> <b>Cheap Shot</b> (26)",
+            "Free energy every 10 s and a 4 s stun opener from stealth."
+          ],
+          [
+            "<b>30</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Blade Flurry</b>",
+            "Unlocks your strongest cooldown for 2-enemy pulls; always pair it with <b>Eureka!</b>."
+          ],
+          [
+            "<b>40–42</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> <b>Adrenaline Rush</b> (40) + <img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> <b>Slice and Dice R2</b> (42)",
+            "Your power spike: +30% attack speed on Slice and Dice R2 changes your rotation, plus +100% energy regen at 40."
+          ],
+          [
+            "<b>43–60</b>",
+            "Level 48+ quests award gold · The Riverglades → Mount Hyjal",
+            "You hit 60 ready for Phase 1 raids or to respec into Subtlety/Assassination."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Mandatory Lvl 20 Quest: How to Unlock & Craft Poisons (+ Lockpicking 1–80)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "IMPORTANT: At Level 20 the Rogue trainer does NOT teach Poisons directly. You must complete the Alliance class questline (Klaven's Tower), and the final chest requires at least 70 Lockpicking (level it to 75–80 beforehand) plus Thieves' Tools in your bags.",
+        "rich": "<b>IMPORTANT:</b> At Level 20 the Rogue trainer does <b>NOT</b> teach <b>Poisons</b> directly. You must complete the Alliance class questline (<b>Klaven's Tower</b>), and the final chest requires at least <b>70 Lockpicking</b> (level it to <b>75–80</b> beforehand) plus <b>Thieves' Tools</b> in your bags.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Step-by-step questline (Alliance · Lvl 16 to 20):",
+        "rich": "<b>Step-by-step questline (Alliance · Lvl 16 to 20):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "1. Level Lockpicking 1 → 75–80 (Lvl 16+): Learn Lockpicking from your trainer, accept Alther's Mill from Renzik \"The Shiv\" at SI:7 in Stormwind, and speak with Lucius in Lakeshire (Redridge Mountains, 28.1, 52.1) for free Thieves' Tools. Stay at Alther's Mill (52.0, 44.8) opening Practice Lockboxes until you reach 75–80. As a Gnome, take the Deeprun Tram from Ironforge straight to the Dwarven District in Stormwind (you can also pick up the optional breadcrumb from Hulfdan Blackbeard in Ironforge).",
+        "rich": "1. <b>Level Lockpicking 1 → 75–80 (Lvl 16+):</b> Learn <b>Lockpicking</b> from your trainer, accept <b>Alther's Mill</b> from <b>Renzik &quot;The Shiv&quot;</b> at SI:7 in Stormwind, and speak with <b>Lucius</b> in Lakeshire (Redridge Mountains, <code>28.1, 52.1</code>) for free <b>Thieves' Tools</b>. Stay at <b>Alther's Mill</b> (<code>52.0, 44.8</code>) opening Practice Lockboxes until you reach <b>75–80</b>. As a Gnome, take the Deeprun Tram from Ironforge straight to the Dwarven District in Stormwind (you can also pick up the optional breadcrumb from Hulfdan Blackbeard in Ironforge).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Start the chain at Lvl 20 (SI:7, Stormwind 75.8, 59.8): Talk to Master Mathias Shaw inside SI:7 headquarters (Old Town) to accept Mathias and the Defias, then travel to southeastern Westfall (68.5, 70.1) to meet Agent Kearnen, who gives you Klaven's Tower.",
+        "rich": "2. <b>Start the chain at Lvl 20 (SI:7, Stormwind <code>75.8, 59.8</code>):</b> Talk to <b>Master Mathias Shaw</b> inside SI:7 headquarters (Old Town) to accept <b>Mathias and the Defias</b>, then travel to southeastern <b>Westfall</b> (<code>68.5, 70.1</code>) to meet <b>Agent Kearnen</b>, who gives you <b>Klaven's Tower</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Pickpocket the key OUTSIDE before climbing (70, 75): Behind the tower patrols the Malformed Defias Drone (Lvl 23–24). Do not fight it: stay in Stealth and use Pick Pocket to steal the Defias Tower Key before touching the top chest (if you loot the chest first, Zanzil's trap blocks Stealth and you cannot pickpocket the key).",
+        "rich": "3. <b>Pickpocket the key OUTSIDE before climbing (<code>70, 75</code>):</b> Behind the tower patrols the <b>Malformed Defias Drone</b> (Lvl 23–24). <b>Do not fight it:</b> stay in Stealth and use <b>Pick Pocket</b> to steal the <b>Defias Tower Key</b> before touching the top chest (if you loot the chest first, Zanzil's trap blocks Stealth and you cannot pickpocket the key).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Sneak up and pick the chest (Lockpicking 70+): Climb past patrols using Distract, apply Sap (in Forever Sap does not break Stealth) to the elite Klaven Mortwake (Lvl 24) at the top, open the Duskwood Chest (70 Lockpicking + key + Thieves' Tools) to grab Klaven Mortwake's Journal, and escape with Sprint or Evasion.",
+        "rich": "4. <b>Sneak up and pick the chest (Lockpicking 70+):</b> Climb past patrols using <b>Distract</b>, apply <b>Sap</b> (in Forever Sap does not break Stealth) to the elite <b>Klaven Mortwake</b> (Lvl 24) at the top, open the <b>Duskwood Chest</b> (<code>70</code> Lockpicking + key + <b>Thieves' Tools</b>) to grab <b>Klaven Mortwake's Journal</b>, and escape with Sprint or Evasion.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "5. Unlock Poisons, Thistle Tea, and cure Touch of Zanzil: Opening the chest infects you with Touch of Zanzil (7 days without Stealth). Turn the journal in to Mathias Shaw in Stormwind (you instantly unlock the Poisons skill and Recipe: Thistle Tea), then head downstairs in SI:7 to Doc Mixilpixil (The Touch of Zanzil, type /lay when prompted) or ask any Paladin, Druid, or use Stoneform to cleanse it in one click.",
+        "rich": "5. <b>Unlock Poisons, Thistle Tea, and cure Touch of Zanzil:</b> Opening the chest infects you with <b>Touch of Zanzil</b> (7 days without Stealth). Turn the journal in to <b>Mathias Shaw</b> in Stormwind (<b>you instantly unlock Poisons and Recipe: Thistle Tea</b>), then head downstairs in SI:7 to <b>Doc Mixilpixil</b> (<i>The Touch of Zanzil</i>, type <code>/lay</code> when prompted) or ask any Paladin, Druid, or use Stoneform to cleanse it in one click.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "How to craft, rank up, and apply your Poisons in WoW Forever (Lvl 20–60):",
+        "rich": "<b>How to craft, rank up, and apply your Poisons in WoW Forever (Lvl 20–60):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Step / Level",
+          "What to Buy or Train",
+          "Key Rule in WoW Forever (1.60.1)"
+        ],
+        "rows": [
+          [
+            "<b>Crafting & reagents</b><br>(<code>Key K → Poisons</code>)",
+            "Buy <b>Vials</b> (Empty at Lvl 20, Leaded at 30, Crystal at 40) plus dusts and essences (<i>Dust of Decay</i>, <i>Essence of Pain</i>, <i>Dust of Deterioration</i>, <i>Essence of Agony</i>, <i>Deathweed</i>) from the <b>Poison Supplies</b> vendor beside your trainer.",
+            "Grab <b>Flash Powder</b> for Vanish (Lvl 22) and <b>Blinding Powder</b> for Blind (Lvl 34) from the same vendor so you never run dry."
+          ],
+          [
+            "<b>Higher ranks</b><br>(Lvl 20 to 60)",
+            "Craft poisons to raise your <b>Poisons</b> skill (1–300) and visit your Rogue trainer for new ranks: <b>Instant</b> (20, 28, 36, 44, 52, 60), <b>Crippling</b> (20, 50), <b>Mind-numbing</b> (24, 38, 52), <b>Deadly</b> (30, 38, 46, 54, 60), and <b>Wound</b> (32+).",
+            "Crippling slows fleeing humanoids by 50% in caves and dungeons. Mind-numbing slows casting on elites and in PvP."
+          ],
+          [
+            "<b>Which hand gets what</b><br>(Dec 7 buff)",
+            "<b>Lvl 20–29:</b> Instant Poison (+20% damage in Forever) on both weapons (or Crippling off-hand against runners).<br><b>Lvl 30+ on elites & bosses:</b> Instant main-hand + Deadly Poison (+35% damage in Forever) on a fast off-hand (1.3–1.6s).",
+            "Against fast-dying solo mobs, double Instant Poison delivers immediate burst."
+          ],
+          [
+            "<b>Forever-only synergy</b><br>(Poisons + Sharpening)",
+            "Apply poisons in one click with the <b>Slot 16 & 17 macros</b> (in the Macros section) and cook <b>Thistle Tea</b> (Cooking 60 + <i>Swiftthistle</i>) for 100 instant Energy.",
+            "In WoW Forever poisons <b>scale with Attack Power</b> and <b>do NOT overwrite Sharpening Stones, Weightstones, or Windfury Totem</b>. Always run both together."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Rogue in Forever",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Forever Change",
+          "Source",
+          "Real Impact"
+        ],
+        "rows": [
+          [
+            "<b>Continuous energy (1 every 0.1 s)</b>",
+            "<span class=\"badge-src c\">Community</span> Mobalytics",
+            "Same overall rate (10/s), without waiting for Classic's 20-energy ticks every 2 s."
+          ],
+          [
+            "<b>Axe access + universal Hack and Slash</b>",
+            "<span class=\"badge-src c\">Community</span> Mobalytics",
+            "Swords and axes grant an extra swing; maces ignore armor; daggers/fist weapons grant crit. Train axes in <b>Ironforge</b>."
+          ],
+          [
+            "<b>Poisons + Sharpening Stone + Windfury together</b>",
+            "<span class=\"badge-src c\">Community</span> Mobalytics",
+            "Poisons no longer force you to give up sharpening stones (and they scale with Attack Power)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Shank (new, Lvl 24 and 44)</b>",
+            "<span class=\"badge-src b\">Blizzard</span>",
+            "Off-hand strike that cannot miss, refunds energy, and spreads with Blade Flurry (Dec 3)."
+          ],
+          [
+            "<b>Sap does not break stealth</b>",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Safe crowd control in caves and dungeons (though it no longer levels weapon skill)."
+          ],
+          [
+            "<b>Which build works 1–60: Combat</b>",
+            "<span class=\"badge-src n\">Suggested</span>",
+            "Subtlety and Assassination shine at 60 after Dec 7, but from 10 to 39 they struggle against 2 enemies or without daggers/backstab positioning."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Your Gnome (WoW Forever) Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Verified Effect on Gnome Rogue"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Eureka!</b> (new in Forever)",
+            "Active · 8 s · 2 min",
+            "Your non-periodic damaging abilities cost <b>10% less energy</b> and deal <b>10% more damage</b> for 8 s. <span class=\"badge-src c\">Community</span> MetaBot (<code>1.60.1.71542</code>) · Mobalytics."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/mente_expansiva.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Expansive Mind</b>",
+            "Passive",
+            "<b>+5% max energy</b> (increases from 100 to <b>105</b>). Verified on the Rogue-specific entry on <span class=\"badge-src c\">Community</span> <b>Wowhead Forever</b> (<code>spell=1259803</code>)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/artista_del_escape.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Escape Artist</b>",
+            "Active · 2 min",
+            "Instantly removes <b>roots and slows</b> and grants <b>3 s of immunity</b> to them. Crucial in PvP and against immobilizing mobs. <span class=\"badge-src c\">Community</span> MetaBot."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/iconos/especializacion_de_ingenieria.jpg\" alt=\"\" loading=\"lazy\">",
+            "<b>Engineering Specialization</b>",
+            "Passive",
+            "<b>−20% misfires / backfires</b> when using Engineering devices (grenades, trinkets, nets). <span class=\"badge-src c\">Community</span> MetaBot."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Why Gnome? Race Comparison for Rogue (Alliance)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Race (Alliance)",
+          "Key Forever Racials",
+          "Verdict (Mobalytics · Dec 17, 2026)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>Gnome</b><br><span class=\"badge-src n\">THIS GUIDE</span>",
+            "<b>Eureka!</b>, <b>Expansive Mind</b> (105 energy), <b>Escape Artist</b>, Engineering Specialization",
+            "<b>#1 Alliance for burst</b> per Mobalytics: pairs Eureka! with Blade Flurry, Adrenaline Rush, and Thistle Tea, plus a free escape every 2 min."
+          ],
+          [
+            "<b>Skyborne (High Order Skyborne)</b>",
+            "Wind Blessed (haste), Elemental Insight (+5% vs elementals), Walk on Air",
+            "Very strong for mobility and fights against elementals."
+          ],
+          [
+            "<b>Dwarf</b>",
+            "Artisan's Precision (+1% hit), Big Game Hunter, Stoneform",
+            "Excellent for leveling thanks to +1% hit and poison/bleed cleanse."
+          ],
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune (+10% crit 15 s), Shadowmeld, Quickness",
+            "Great PvE alternative and free stealth reset (has its own guide on the site)."
+          ],
+          [
+            "<b>Human</b>",
+            "Will to Survive, Perception, Ruthless (+1% universal crit)",
+            "Alliance PvP king against other Rogues/Druids (has its own guide on the site)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "On the site you have separate guides for Human, Night Elf, and Gnome (Alliance), plus Undead and Orc (Horde).",
+        "rich": "On the site you have separate guides for <b>Human</b>, <b>Night Elf</b>, and <b>Gnome</b> (Alliance), plus <b>Undead</b> and <b>Orc</b> (Horde).",
+        "bold": false,
+        "sz": 8.5
+      }
+    ]
+  },
+  {
+    "title": "4. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sinister Strike",
+            "1, 6, 14, 22, 30, 38, 46, 54",
+            "Your combo point generator. 45 Energy (40 with Efficient Strikes)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Eviscerate",
+            "1, 8, 16, 24, 32, 40, 48, 56, 60",
+            "Damage finisher. 35 Energy (20 with Flawless Execution)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Slice and Dice",
+            "10, 42",
+            "+20% attack speed; lasts longer per combo point (9 s with 1 point, 21 s with 5)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Evasion",
+            "8",
+            "+50% Dodge for 15 s. With Endurance, every ~2 min."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Stealth and Sprint",
+            "Stealth: 1, 20, 40, 60 · Sprint: 10, 34, 58",
+            "Sprint: +50% movement speed for 15 s and does not break Stealth."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Kick (12, 26, 42, 58) and Gouge (6, 18, 32, 46, 60)",
+            "—",
+            "Kick interrupts; Gouge incapacitates the enemy for 4 s."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cheap Shot",
+            "26",
+            "Opener from Stealth: stuns for 4 s and awards 2 combo points."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shank (new in Forever)",
+            "24, 44",
+            "Off-hand strike (50% weapon damage) that cannot miss, costs 5 Energy, and refunds 15. 10 s cooldown. Use it whenever it is ready."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/12dd11e65952.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d36ea75909ff.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Poisons",
+            "Instant: 20, 28, 36, 44, 52, 60 · Crippling: 20, 50 · Deadly: 30, 38… · Wound: 32, 40…",
+            "In Forever they scale with Attack Power and use charges <span class=\"badge-src c\">Community</span>. Instant Poison on the main hand and Deadly Poison on the off-hand."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Kidney Shot",
+            "30, 50",
+            "Finisher that stuns for 1 s per combo point (20 s)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/81211a043baa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vanish (22, 42) and Blind (34)",
+            "—",
+            "For escaping a losing fight."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/cc741932865f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ambush (18…) and Backstab (4…)",
+            "—",
+            "With daggers. This build uses swords, axes, or maces: only train the first rank."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Rotation (Step by Step · Pre/Post Lvl 42)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "In WoW Forever, Energy regenerates continuously (1 point every 0.1 s instead of 20 every 2 s) and your rotation shifts at level 42 when you train Slice and Dice Rank 2 (+30% attack speed, previously +20%). Community Mobalytics (Dec 17, 2026) · Wowhead Forever (Dec 2, 2026).",
+        "rich": "In <b>WoW Forever</b>, Energy regenerates continuously (<b>1 point every 0.1 s</b> instead of 20 every 2 s) and your rotation shifts at <b>level 42</b> when you train <b>Slice and Dice Rank 2</b> (<b>+30%</b> attack speed, previously +20%). <span class=\"badge-src c\">Community</span> Mobalytics (Dec 17, 2026) · Wowhead Forever (Dec 2, 2026).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Before Lvl 42 (Slice and Dice Rank 1 = +20% attack speed):",
+        "rich": "<b>Before Lvl 42 (Slice and Dice Rank 1 = +20% attack speed):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Priority",
+          "Ability",
+          "When to Use It & Why"
+        ],
+        "rows": [
+          [
+            "<b>1. Opener</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Stealth</b> → <img class=\"inline-ic\" src=\"assets/pdf-icons/be80dd9dac60.jpeg\" alt=\"\" loading=\"lazy\"> <b>Cheap Shot</b>",
+            "From Lvl 26 onward, open with <b>Cheap Shot</b> (2 combo points + 4 s stun). Before 26, open with <b>Sinister Strike</b>."
+          ],
+          [
+            "<b>2. Reaction</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Riposte</b> (Lvl 21+)",
+            "Whenever it lights up after a parry: costs 10 Energy, deals 150% weapon damage, and disarms for 6 s."
+          ],
+          [
+            "<b>3. Finisher</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> <b>Eviscerate</b>",
+            "Cast it when <b>you cannot fit another Sinister Strike</b> before the enemy dies. Use Slice and Dice R1 only if you are fighting 2 enemies back to back."
+          ],
+          [
+            "<b>4. Energy</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Shank</b> (Lvl 24+)",
+            "Use it when you are <b>below 60 Energy</b> so you do not cap and waste the free Energy."
+          ],
+          [
+            "<b>5. Generator</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sinister Strike</b>",
+            "Your main strike to spend the rest of your Energy and generate combo points."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "From Lvl 42+ (Slice and Dice Rank 2 = +30% attack speed):",
+        "rich": "<b>From Lvl 42+ (Slice and Dice Rank 2 = +30% attack speed):</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Priority",
+          "Ability",
+          "When to Use It & Why"
+        ],
+        "rows": [
+          [
+            "<b>1. Reaction</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\"> <b>Riposte</b>",
+            "Top priority every time it procs after a parry (cuts a huge amount of physical damage)."
+          ],
+          [
+            "<b>2. Key Buff</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\"> <b>Slice and Dice R2</b>",
+            "Keep it active with <b>2 or more combo points</b>: +30% attack speed multiplies weapon and poison damage."
+          ],
+          [
+            "<b>3. Energy</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> <b>Shank</b>",
+            "Whenever you are <b>below 60 Energy</b> (never misses and spreads with Blade Flurry as of Dec 3)."
+          ],
+          [
+            "<b>4. Generator</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sinister Strike</b>",
+            "Your main button. Use <b>Eviscerate</b> if you are at 5 points and Slice and Dice still has plenty of time left, or right before the target dies."
+          ],
+          [
+            "<b>5. Gnome Burst</b>",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Blade Flurry</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> <b>Adrenaline Rush</b>",
+            "Pair <b>Eureka!</b> (−10% energy cost / +10% damage) with <b>Blade Flurry</b> on two-target pulls, or with <b>Adrenaline Rush</b> and <b>Thistle Tea</b> on bosses. Use <b>Escape Artist</b> to break roots and slows and keep attacking."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Survival & control tip (Wowhead Forever): Kick (12) interrupts heals and heavy spells. If you run out of Energy against an enemy that does not cast, use Gouge, step back for a second to recover Energy or bandage, and re-engage.",
+        "rich": "<b>Survival & control tip (Wowhead Forever):</b> <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Kick</b> (12) interrupts heals and heavy spells. If you run out of Energy against an enemy that does not cast, use <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Gouge</b>, step back for a second to recover Energy or bandage, and re-engage.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Two or More Enemies",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Blade Flurry (30): activate it with 2 enemies stacked together and use Evasion if both are hitting you. Target the one with higher health: your damage with hits both. With Endurance, Evasion is back every ~2 min.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Blade Flurry (30): activate it with 2 enemies stacked together and use <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Evasion if both are hitting you. Target the one with higher health: your damage with <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> hits both. With <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Endurance, Evasion is back every ~2 min.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "If a third mob arrives: Gouge or Kidney Shot on the most dangerous one; if things go south, Vanish or Sprint. Adrenaline Rush (40) + Blade Flurry = the highest-damage window for Rogue overall.",
+        "rich": "If a third mob arrives: <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Gouge or <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Kidney Shot on the most dangerous one; if things go south, <img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Vanish or <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> Sprint. <img class=\"inline-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\"> Adrenaline Rush (40) + Blade Flurry = the highest-damage window for Rogue overall.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (37 Combat / 14 Assassination)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server tree: each tier requires 5 more points than the previous one; Riposte requires Deflection 3/3, Weapon Expertise requires Elemental Precision 3/3, and Adrenaline Rush requires Blade Flurry. Suggested based on the Conquest Capped order (cheaper strikes, Improved Eviscerate, Elemental Precision and Deflection, Riposte, Endurance, and Blade Flurry at 30), using the actual Forever talent tree names.",
+        "rich": "Order validated against the server tree: each tier requires 5 more points than the previous one; Riposte requires Deflection 3/3, Weapon Expertise requires Elemental Precision 3/3, and Adrenaline Rush requires Blade Flurry. <span class=\"badge-src n\">Suggested</span> based on the Conquest Capped order (cheaper strikes, Improved Eviscerate, Elemental Precision and Deflection, Riposte, Endurance, and Blade Flurry at 30), using the actual Forever talent tree names.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–11",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Efficient Strikes 2/2",
+            "−5 Energy cost on <img class=\"inline-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"> Sinister Strike: more strikes per fight from your very first point."
+          ],
+          [
+            "12–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Eviscerate 3/3",
+            "+20% damage to <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerate (and Death Mark)."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ea128caef5e3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Precision 3/3",
+            "More hit chance: fewer misses while dual-wielding."
+          ],
+          [
+            "18–20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Deflection 3/3",
+            "More parry chance. Prerequisite for Riposte."
+          ],
+          [
+            "21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a5d24285b68c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Riposte 1/1",
+            "Activates on parry: 150% weapon damage and disarms for 6 s for just 10 Energy (6 s cooldown). Use it whenever it lights up."
+          ],
+          [
+            "22–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Endurance 2/2",
+            "−60% cooldown on <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> Sprint and <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\"> Evasion: Evasion drops from 5 min to about 2 min."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9808dcd5505d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Reflexes 1/5",
+            "One point of Dodge to reach the 15 points needed for row 4."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8f0e3521742c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Aggression 3/3",
+            "+damage to Sinister Strike and Eviscerate."
+          ],
+          [
+            "28–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a341a698c2ca.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Weapon Expertise 2/2",
+            "−2% chance for enemies to dodge or parry your attacks. Requires Elemental Precision 3/3."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blade Flurry 1/1",
+            "+20% attack speed and each strike hits a second nearby enemy for 15 s (2 min, 25 Energy). Works with any weapon."
+          ],
+          [
+            "31–35",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9f16e2a70656.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hack and Slash 5/5",
+            "Bonus based on your weapon: axe/sword, 5% extra attack chance; dagger/fist, +5% crit; mace, ignores 15% armor."
+          ],
+          [
+            "36",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c18ae6135da5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flawless Execution 1/1",
+            "−15 Energy cost on <img class=\"inline-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"> Eviscerate."
+          ],
+          [
+            "37–38",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/759b99a44dfa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dual Wield Specialization 2/2",
+            "More off-hand damage (and <img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Shank damage, since it strikes with the off-hand)."
+          ],
+          [
+            "39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Kick 1/2",
+            "Fills out the 30 points needed for Adrenaline Rush."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/575fbb847e95.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Adrenaline Rush 1/1",
+            "+100% Energy regeneration for 15 s (5 min). Requires Blade Flurry."
+          ],
+          [
+            "41–45",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8249048438f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flash of Steel 5/5",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Shank grants 15 more Energy and its cooldown is reduced by 2.5 s. New talent ⚠ (no Spanish name in the database)."
+          ],
+          [
+            "46",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Kick 2/2",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> Kick silences for 2 s."
+          ],
+          [
+            "47–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6e7fecf1e844.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Malice 5/5 (Assassination)",
+            "+5% critical strike chance with all attacks and poisons."
+          ],
+          [
+            "52–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1646910b301b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cruelty 3/3 (Assassination)",
+            "Your finishing moves have a 60% chance to add 1 combo point."
+          ],
+          [
+            "55–56",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/76fd69480198.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Slice and Dice 2/3 (Assassination)",
+            "Slice and Dice lasts longer."
+          ],
+          [
+            "57–58",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Vigor 2/2 (Assassination)",
+            "+10 maximum Energy."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3e6f82eae801.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Remorseless Attacks 2/2 (Assassination)",
+            "After killing a target, increased crit on your next Sinister Strike. Completes all 51 points: 37 Combat / 14 Assassination."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Some client tooltips display \"0 %\" on multi-rank talents (a text scaling bug); the actual effect works. Variants Community Suggested With daggers: swap Hack and Slash for Puncturing Wounds (Backstab) and use Ambush to open. Slower for leveling, better in PvP.",
+        "rich": "Some client tooltips display &quot;0 %&quot; on multi-rank talents (a text scaling bug); the actual effect works. Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> With daggers: swap Hack and Slash for Puncturing Wounds (Backstab) and use Ambush to open. Slower for leveling, better in PvP.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Assassination (poisons, Mutilate at 40): strong at 60. For leveling, Combat is much smoother. Legacy talent \"Talented\" ⚠: 5 extra points early on; brings forward Riposte and Blade Flurry.",
+        "rich": "Assassination (poisons, Mutilate at 40): strong at 60. For leveling, Combat is much smoother. Legacy talent &quot;Talented&quot; ⚠: 5 extra points early on; brings forward Riposte and Blade Flurry.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cross-source note (Dec 17, 2026): both Community Mobalytics (Djexde) and Wowhead Forever (warstry / Simonize) suggest the 16/35/0 variant if you prefer taking Remorseless Attacks 2/2, Improved Slice and Dice 3/3, Vigor 2/2, Lethality 2/2, and Cold Blood 1/1 at 60. Our N Window Calculator uses the base 14/37/0 preset.",
+        "rich": "<b>Cross-source note (Dec 17, 2026):</b> both <span class=\"badge-src c\">Community</span> Mobalytics (<i>Djexde</i>) and Wowhead Forever (<i>warstry / Simonize</i>) suggest the <b>16/35/0</b> variant if you prefer taking <i>Remorseless Attacks 2/2</i>, <i>Improved Slice and Dice 3/3</i>, <i>Vigor 2/2</i>, <i>Lethality 2/2</i>, and <i>Cold Blood 1/1</i> at 60. Our N Window Calculator uses the base <b>14/37/0</b> preset.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Gear, Stats, Key Weapons & Weapon Masters",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Stat priority (Mobalytics): Agility > Strength > Attack Power > Stamina (in Forever Stamina grants 15 HP/pt above 20). Secondary stats: Hit > Expertise > Crit. Weapon rule: SLOW main hand (2.5–2.8 s) and FAST off-hand (1.3–1.6 s) to apply poisons and trigger Shank.",
+        "rich": "<b>Stat priority (Mobalytics):</b> <b>Agility</b> &gt; <b>Strength</b> &gt; <b>Attack Power</b> &gt; <b>Stamina</b> (in Forever Stamina grants 15 HP/pt above 20). Secondary stats: <b>Hit</b> &gt; Expertise &gt; Crit.<br><b>Weapon rule:</b> <b>SLOW main hand</b> (2.5–2.8 s) and <b>FAST off-hand</b> (1.3–1.6 s) to apply poisons and trigger Shank.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Bracket",
+          "Recommended Weapons & Rewards (Alliance)",
+          "Where to Get Them"
+        ],
+        "rows": [
+          [
+            "Lvl 10",
+            "<b>Blade of Cunning</b> (<i>+2 Agi</i>)",
+            "Short Rogue class quest (guaranteed)."
+          ],
+          [
+            "Lvl 16–22",
+            "<b>Cruel Barb</b> (<i>1H Sword</i>) + <b>Thief's Blade</b>",
+            "<b>Deadmines</b> (Edwin VanCleef)."
+          ],
+          [
+            "Lvl 24–30",
+            "<b>Pronged Reaver</b> / <b>Excavated Dagger</b> / <b>Ruby-Adorned Blade</b>",
+            "Razorfen Downs, Wetlands Excavation, and the stealth quest <i>The Eye of Bhossca</i> (Scarlet Monastery)."
+          ],
+          [
+            "Lvl 34–42",
+            "<b>Vanquisher's Sword</b> (<i>1H Sword</i>) / <i>Sword of Omen</i>",
+            "Razorfen Downs and Scarlet Monastery quests."
+          ],
+          [
+            "Lvl 45–52",
+            "<b>Thrash Blade</b>",
+            "Princess Theradras quest in <b>Maraudon</b> (its extra swing stacks with Hack and Slash)."
+          ],
+          [
+            "Lvl 55–60",
+            "<b>Dal'Rend's Arms</b> / Undermine Reals gear",
+            "<b>Upper Blackrock Spire (UBRS)</b> and Pix Xizzix (Booty Bay)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Weapon Masters (10 silver each) for Gnome: Ironforge (1H Axes, 1H Maces, Fist Weapons, Crossbows, Guns) · Stormwind via Deeprun Tram (1H Swords, Crossbows) · Darnassus (Fist Weapons, Bows).",
+        "rich": "<b>Weapon Masters (10 silver each) for Gnome:</b> <b>Ironforge</b> (1H Axes, 1H Maces, Fist Weapons, Crossbows, Guns) · <b>Stormwind</b> via Deeprun Tram (1H Swords, Crossbows) · <b>Darnassus</b> (Fist Weapons, Bows).",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings, Professions, Camp & Legacy Points",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/47252f02d232.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2c1d57dc43bb.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sinister Strike, Eviscerate, Shank, Slice and Dice, poisons",
+            "Yes, always."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Kick, Kidney Shot, Stealth, Sprint",
+            "Yes, whenever you can."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/cc741932865f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e884a7c2e72e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/97669cd90605.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Backstab, Ambush, Garrote, Rupture, Feint, Expose Armor",
+            "Only Rank 1 if you play Combat Swords."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "Recomendación para Gnome Rogue (Wowhead / Mobalytics)",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/primeros_auxilios.jpg\" alt=\"\" loading=\"lazy\"> <b>Secondary Professions</b>",
+            "<b>First Aid</b> + <b>Cooking</b>",
+            "Bandages between mobs (or after Gouge) and the <i>Well Fed</i> buff (+XP in Forever)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/especializacion_de_ingenieria.jpg\" alt=\"\" loading=\"lazy\"> <b>Professions</b>",
+            "<b>Skinning + Leatherworking</b> (leveling/Tent) or <b>Herbalism / Mining</b> (gold, +100% herbs Dec 17); <b>Engineering</b> at 60",
+            "Take advantage of <b>Engineering Specialization</b> (−20% misfires) with grenades and trinkets."
+          ],
+          [
+            "<b>Camp</b>",
+            "<b>Camp Chair</b> (+2% crit) · <b>Grinding Wheel</b> (Strength) · <b>Lodestone</b> (AP) · <b>Sleeping Bag</b> (+3% XP)",
+            "Official Wowhead Forever recommendation because Paladins/Druids usually buff you with Might and Mark of the Wild."
+          ],
+          [
+            "<b>Legacy Points</b>",
+            "<b>Thrill of Adventure</b> (first character) · <b>Talented</b> (alts)",
+            "<i>Thrill of Adventure</i> heals you for 5% health over 10 s after every kill; <i>Talented</i> unlocks Blade Flurry earlier."
+          ],
+          [
+            "<b>Consumables</b>",
+            "<b>Thistle Tea</b> + sharpening stones + Elixir of Lesser Agility + Instant Poison",
+            "In Forever, sharpening stones stack with your poisons and Windfury."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route (Gnome · Alliance · Polestar)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Gnome (Alliance) Zones",
+          "Rogue Notes (Pick Pocket, Poisons & Lockpicking)"
+        ],
+        "rows": [
+          [
+            "1–12",
+            "<b>Dun Morogh</b> (Coldridge Valley → Kharanos → Ironforge)",
+            "Pick Pocket troggs and frost trolls starting at Lvl 4. Train weapons in Ironforge and take the Deeprun Tram to Stormwind at 12."
+          ],
+          [
+            "12–22",
+            "<b>Loch Modan</b> → Westfall → Redridge Mountains",
+            "<b>Sleeping Bag</b> at 14 (+3% XP). <b>Deadmines (16–23)</b> for Cruel Barb. Complete <b>Klaven's Tower</b> at 20 (Poisons + Thistle Tea)."
+          ],
+          [
+            "22–32",
+            "Duskwood → Wetlands → Ashenvale",
+            "Riposte (21), <b>Shank</b> (24), and Cheap Shot (26). Level Lockpicking 70–150 in Wetlands and Defias camps."
+          ],
+          [
+            "32–41",
+            "Hillsbrad Foothills → Arathi Highlands → Desolace → Stranglethorn Vale (37+)",
+            "Blade Flurry (30) + Eureka!. Save your 100 gold for your level 40 mount."
+          ],
+          [
+            "41–45",
+            "<b>The Riverglades</b> — Fort Farholde",
+            "Enter through Redridge Mountains (95 quests in a row). Krol'dok Bastion (40–45). Train <b>Slice and Dice R2</b> at 42."
+          ],
+          [
+            "45–52",
+            "Shen'dralas / Tanaris / Feralas / The Hinterlands",
+            "<b>Zul'Farrak</b> (44–48) and <b>Alcaz Prison</b> (48–53). Lockpicking 225–300 in Tanaris."
+          ],
+          [
+            "52–60",
+            "Un'Goro Crater / Plaguelands / <b>Mount Hyjal (57–59)</b>",
+            "117 quests in Hyjal with your hearthstone set to Everlook and direct gold rewards on 48+ quests."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Group & Dungeon Play",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "As a Rogue you bring no party buffs, so your real value is crowd control: Sap before the pull (does not break stealth), Sprint + Kick to interrupt and pull backline casters, Gouge and Kidney Shot as backup interrupts, and Lockpicking kept up to date for locked chests. Use Blade Flurry + Eureka! whenever they are ready.",
+        "rich": "As a Rogue you bring no party buffs, so your real value is crowd control: <img class=\"inline-ic\" src=\"assets/pdf-icons/a22091eaa64e.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sap</b> before the pull (does not break stealth), <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\"> <b>Sprint</b> + <img class=\"inline-ic\" src=\"assets/pdf-icons/b845c500de84.jpeg\" alt=\"\" loading=\"lazy\"> <b>Kick</b> to interrupt and pull backline casters, <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> <b>Gouge</b> and <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> <b>Kidney Shot</b> as backup interrupts, and <b>Lockpicking</b> kept up to date for locked chests. Use <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> <b>Blade Flurry</b> + <img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>Eureka!</b> whenever they are ready.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "12. Must-Have Macros for Gnome Rogue (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Sinister Strike + Riposte + Pick Pocket in stealth",
+        "rich": "<b>Macro 1 — Sinister Strike + Riposte + Pick Pocket in stealth</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sinister Strike",
+        "rich": "#showtooltip Sinister Strike",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast [stealth] Pick Pocket",
+        "rich": "/cast [stealth] Pick Pocket",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Riposte",
+        "rich": "/cast Riposte",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sinister Strike",
+        "rich": "/cast Sinister Strike",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Non-canceling Stealth (spammable)",
+        "rich": "<b>Macro 2 — Non-canceling Stealth (spammable)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stealth",
+        "rich": "#showtooltip Stealth",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Stealth",
+        "rich": "/cast !Stealth",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Shank + Riposte with auto-attack",
+        "rich": "<b>Macro 3 — Shank + Riposte with auto-attack</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shank",
+        "rich": "#showtooltip Shank",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Riposte",
+        "rich": "/cast Riposte",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Shank",
+        "rich": "/cast Shank",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Instant Gnome escape (Escape Artist + Sprint)",
+        "rich": "<b>Macro 4 — Instant Gnome escape (Escape Artist + Sprint)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Escape Artist",
+        "rich": "#showtooltip Escape Artist",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Escape Artist",
+        "rich": "/cast Escape Artist",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sprint",
+        "rich": "/cast Sprint",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Full Gnome burst (Eureka! + Blade Flurry + Adrenaline Rush + Trinkets 13 & 14)",
+        "rich": "<b>Macro 5 — Full Gnome burst (Eureka! + Blade Flurry + Adrenaline Rush + Trinkets 13 & 14)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blade Flurry",
+        "rich": "#showtooltip Blade Flurry",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Eureka!",
+        "rich": "/cast Eureka!",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blade Flurry",
+        "rich": "/cast Blade Flurry",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Adrenaline Rush",
+        "rich": "/cast Adrenaline Rush",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 13",
+        "rich": "/use 13",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 14",
+        "rich": "/use 14",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Main Hand Poison (enter your exact rank, e.g., II or III)",
+        "rich": "<b>Macro 6 — Main Hand Poison (enter your exact rank, e.g., II or III)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#show 16",
+        "rich": "#show 16",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use Instant Poison",
+        "rich": "/use Instant Poison",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 16",
+        "rich": "/use 16",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/click StaticPopup1Button1",
+        "rich": "/click StaticPopup1Button1",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Off Hand Poison (enter your exact rank, e.g., II or III)",
+        "rich": "<b>Macro 7 — Off Hand Poison (enter your exact rank, e.g., II or III)</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "#show 17",
+        "rich": "#show 17",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use Instant Poison",
+        "rich": "/use Instant Poison",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/use 17",
+        "rich": "/use 17",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "/click StaticPopup1Button1",
+        "rich": "/click StaticPopup1Button1",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Watch out with poison macros (confirmed in Mobalytics comments): in WoW Forever you must include the exact rank of the poison in your bag (e.g., Instant Poison II / Instant Poison III) so it applies when pressed.",
+        "rich": "<b>Watch out with poison macros (confirmed in Mobalytics comments):</b> in WoW Forever you must include the <b>exact rank</b> of the poison in your bag (e.g., <code>Instant Poison II</code> / <code>Instant Poison III</code>) so it applies when pressed.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "15. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Rogue"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Riposte ready, Slice and Dice about to expire, poison charges, and large combo points."
+          ],
+          [
+            "OmniCC",
+            "Cooldown countdown for Shank, Blade Flurry, Evasion, and Kidney Shot."
+          ],
+          [
+            "Plater Nameplates",
+            "Shows which enemy still has poisons or stuns on them."
+          ],
+          [
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Fast loot; quests; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Client Spell Names & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Sinister Strike",
+            "—",
+            "Sinister Strike"
+          ],
+          [
+            "Eviscerate",
+            "Rip (Mexico/LatAm translation)",
+            "Eviscerate"
+          ],
+          [
+            "Slice and Dice",
+            "Shred / Slice and Dice",
+            "Slice and Dice"
+          ],
+          [
+            "Riposte",
+            "Riposte (in older guides)",
+            "Riposte"
+          ],
+          [
+            "Blade Flurry",
+            "Blade Flurry",
+            "Blade Flurry"
+          ],
+          [
+            "Adrenaline Rush",
+            "Adrenaline Rush",
+            "Adrenaline Rush"
+          ],
+          [
+            "Endurance",
+            "Stamina (in some guides)",
+            "Endurance"
+          ],
+          [
+            "Shank",
+            "—",
+            "Shank"
+          ],
+          [
+            "Hack and Slash · Flash of Steel",
+            "—",
+            "Hack and Slash · Flash of Steel"
+          ],
+          [
+            "Gouge",
+            "Gouge",
+            "Gouge"
+          ],
+          [
+            "Sprint",
+            "Sprint",
+            "Sprint"
+          ],
+          [
+            "Vanish",
+            "Vanish",
+            "Vanish"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Verified sources (Dec 23, 2026): official Blizzard WoW: Forever Hotfixes notes through Dec 18, 2026 (news/24315281), Mobalytics (Djexde, updated Dec 17, 2026), Wowhead Forever (warstry / Simonize, Dec 2, 2026 and spell=1259803 Expansive Mind Rogue), and MetaBot.gg (client 1.60.1.71542). Guide created by DaftPlay; not an official Blizzard document.",
+        "rich": "<b>Verified sources (Dec 23, 2026):</b> official <span class=\"badge-src b\">Blizzard</span> <i>WoW: Forever Hotfixes</i> notes through <b>Dec 18, 2026</b> (<code>news/24315281</code>), <b>Mobalytics</b> (<i>Djexde</i>, updated Dec 17, 2026), <b>Wowhead Forever</b> (<i>warstry / Simonize</i>, Dec 2, 2026 and <code>spell=1259803</code> <i>Expansive Mind</i> Rogue), and <b>MetaBot.gg</b> (client <code>1.60.1.71542</code>). Guide created by DaftPlay; not an official Blizzard document.",
+        "bold": false,
+        "sz": 7.2
+      }
+    ]
+  }
+]

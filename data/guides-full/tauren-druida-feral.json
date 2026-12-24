@@ -260,7 +260,7 @@
       {
         "type": "line",
         "plain": "Mordisco primigenio (31 puntos, desde el hotfix del 30 de octubre),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio (31 puntos, desde el hotfix del 30 de octubre ), <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio (31 puntos, desde el hotfix del 30 de octubre ),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -274,7 +274,7 @@
       {
         "type": "line",
         "plain": "Talentos nuevos:",
-        "rich": "Talentos nuevos: <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Talentos nuevos:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -383,49 +383,49 @@
       {
         "type": "line",
         "plain": "Cólera y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Cólera y <img class=\"inline-ic\" src=\"assets/pdf-icons/6dd4c7932d7c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Cólera y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Toque curativo desde el 1,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6dd4c7932d7c.jpeg\" alt=\"\" loading=\"lazy\"> Toque curativo desde el 1, <img class=\"inline-ic\" src=\"assets/pdf-icons/3f447796736b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6dd4c7932d7c.jpeg\" alt=\"\" loading=\"lazy\"> Toque curativo desde el 1,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Marca de lo salvaje. Al 4,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3f447796736b.jpeg\" alt=\"\" loading=\"lazy\"> Marca de lo salvaje. Al 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3f447796736b.jpeg\" alt=\"\" loading=\"lazy\"> Marca de lo salvaje. Al 4,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Fuegolunar y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar y <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Rejuvenecimiento; al 6,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> Rejuvenecimiento; al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> Rejuvenecimiento; al 6,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Nivel 1–9 (Mulgore):",
-        "rich": "Nivel 1–9 ( Mulgore ): <img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 1–9 ( Mulgore ):",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Espinas; al 8,",
-        "rich": "Espinas; al 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Espinas; al 8,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -439,21 +439,21 @@
       {
         "type": "line",
         "plain": "Nivel 10: misión de",
-        "rich": "Nivel 10: misión de <img class=\"inline-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 10: misión de",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Forma de oso en Cima del Trueno.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\"> Forma de oso en Cima del Trueno. <img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/beca29c61c81.jpeg\" alt=\"\" loading=\"lazy\"> Forma de oso en Cima del Trueno.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Machaque y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Machaque y <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Machaque y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -474,14 +474,14 @@
       {
         "type": "line",
         "plain": "Flagelo y Forma acuática (misión) al 16,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo y Forma acuática ( misión ) al 16, <img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo y Forma acuática ( misión ) al 16,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Fuego feérico al 18. Al 20: misión de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\"> Fuego feérico al 18. Al 20: misión de <img class=\"inline-ic\" src=\"assets/pdf-icons/3843915a7f90.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\"> Fuego feérico al 18. Al 20: misión de",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -495,35 +495,35 @@
       {
         "type": "line",
         "plain": "Nivel 16–20:",
-        "rich": "Nivel 16–20: <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 16–20:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Luna),",
-        "rich": "Luna ), <img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Luna ),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Destripar, Triturar, Renacer y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Destripar, Triturar, Renacer y <img class=\"inline-ic\" src=\"assets/pdf-icons/33931d50aab0.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Destripar, Triturar, Renacer y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Acechar,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Acechar, <img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Acechar,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Zarpa,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Zarpa, <img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Zarpa,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -537,14 +537,14 @@
       {
         "type": "line",
         "plain": "Arañazo y Mordedura feroz al 24,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Arañazo y Mordedura feroz al 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Arañazo y Mordedura feroz al 24,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Carga feral (talento) y Diligencia.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral ( talento ) y Diligencia. <img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral ( talento ) y Diligencia.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -558,28 +558,28 @@
       {
         "type": "line",
         "plain": "Nivel 20–30:",
-        "rich": "Nivel 20–30: <img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 20–30:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Lacerar al 31,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar al 31, <img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar al 31,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Devastar al 32,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Devastar al 32, <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Devastar al 32,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Lanzarse al 36. Al 40:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Lanzarse al 36. Al 40: <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\"> Lanzarse al 36. Al 40:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -593,14 +593,14 @@
       {
         "type": "line",
         "plain": "Nivel 30–40:",
-        "rich": "Nivel 30–40: <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 30–40:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Nivel 40–60: resto de Feral y",
-        "rich": "Nivel 40–60: resto de Feral y <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 40–60: resto de Feral y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -633,42 +633,42 @@
       {
         "type": "line",
         "plain": "Disciplina depredadora y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Disciplina depredadora y <img class=\"inline-ic\" src=\"assets/pdf-icons/0f0d644690d4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Disciplina depredadora y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Talentos nuevos:",
-        "rich": "Talentos nuevos: <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0f0d644690d4.jpeg\" alt=\"\" loading=\"lazy\"> Talentos nuevos:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Mordisco primigenio,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio, <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Poder cambiante,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Poder cambiante, <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Poder cambiante,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Lacerar,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar, <img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Desgarrar y rasgar,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"> Desgarrar y rasgar, <img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\"> Desgarrar y rasgar,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -905,7 +905,7 @@
       {
         "type": "line",
         "plain": "Cólera desde el alcance máximo, luego",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Cólera desde el alcance máximo, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\"> Cólera desde el alcance máximo, luego",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -919,21 +919,21 @@
       {
         "type": "line",
         "plain": "1.",
-        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/ff7d946538fa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Enredaderas si llega a ti y da un paso atrás. Cúrate entre peleas con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\"> Enredaderas si llega a ti y da un paso atrás. Cúrate entre peleas con <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\"> Enredaderas si llega a ti y da un paso atrás. Cúrate entre peleas con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/b2b3ebcfd5ed.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\"> 2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -954,7 +954,7 @@
       {
         "type": "line",
         "plain": "1. Abre con 2 Cóleras y un Fuegolunar; cambia a",
-        "rich": "1. Abre con 2 Cóleras y un Fuegolunar; cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Abre con 2 Cóleras y un Fuegolunar; cambia a",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -968,21 +968,21 @@
       {
         "type": "line",
         "plain": "Enfurecer (12) y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"> Enfurecer (12) y <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\"> Enfurecer (12) y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Clamor desmoralizador; gasta la ira en",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Clamor desmoralizador; gasta la ira en <img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\"> Clamor desmoralizador; gasta la ira en",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Machaque (o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Machaque ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dedc697d93a5.jpeg\" alt=\"\" loading=\"lazy\"> Machaque ( o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -996,7 +996,7 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/32eb0ea43aaa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1017,14 +1017,14 @@
       {
         "type": "line",
         "plain": "Acechar hasta la espalda del enemigo. Desde el 32, abre con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Acechar hasta la espalda del enemigo. Desde el 32, abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\"> Acechar hasta la espalda del enemigo. Desde el 32, abre con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Devastar; desde el 36, con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Devastar; desde el 36, con <img class=\"inline-ic\" src=\"assets/pdf-icons/31ef02258378.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/09a273ab9fd5.jpeg\" alt=\"\" loading=\"lazy\"> Devastar; desde el 36, con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1038,14 +1038,14 @@
       {
         "type": "line",
         "plain": "1.",
-        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/b2bccc1e3aa0.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/661b3afe39ca.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1064,7 +1064,7 @@
       {
         "type": "line",
         "plain": "Arañazo desde el 24;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Arañazo desde el 24; <img class=\"inline-ic\" src=\"assets/pdf-icons/d7d1bbb79f5b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\"> Arañazo desde el 24;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1078,14 +1078,14 @@
       {
         "type": "line",
         "plain": "Zarpa;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Zarpa; <img class=\"inline-ic\" src=\"assets/pdf-icons/6a6da0e2290a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7a3e3409c208.jpeg\" alt=\"\" loading=\"lazy\"> Zarpa;",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Destripar solo si el enemigo va a vivir el sangrado completo; si no,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Destripar solo si el enemigo va a vivir el sangrado completo; si no, <img class=\"inline-ic\" src=\"assets/pdf-icons/d0c2ea3d1502.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\"> Destripar solo si el enemigo va a vivir el sangrado completo; si no,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1099,7 +1099,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/06ab8bdd701f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -1130,7 +1130,7 @@
       {
         "type": "line",
         "plain": "Comunidad (Conquest Capped): ponte",
-        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Conquest Capped ): ponte <img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<span class=\"badge-src c\">Comunidad</span> ( Conquest Capped ): ponte",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1151,42 +1151,42 @@
       {
         "type": "line",
         "plain": "Espinas,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\"> Espinas, <img class=\"inline-ic\" src=\"assets/pdf-icons/c658bc594cbd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\"> Espinas,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "con",
-        "rich": "con <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Fuegolunar, cambia a",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar, cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar, cambia a",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Forma de oso y usa",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\"> Forma de oso y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ad192abdd4a.jpeg\" alt=\"\" loading=\"lazy\"> Forma de oso y usa",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Flagelo. Desde el 40,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo. Desde el 40, <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo. Desde el 40,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Mordisco primigenio cuando queden 2 o menos.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio cuando queden 2 o menos. <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\"> Mordisco primigenio cuando queden 2 o menos.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1242,14 +1242,14 @@
       {
         "type": "line",
         "plain": "En Forever el oso recibió tres mejoras: más ira con los críticos,",
-        "rich": "En Forever el oso recibió tres mejoras: más ira con los críticos, <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "En Forever el oso recibió tres mejoras: más ira con los críticos,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Flagelo escala con el Poder de Ataque y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo escala con el Poder de Ataque y <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo escala con el Poder de Ataque y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1263,7 +1263,7 @@
       {
         "type": "line",
         "plain": "el 40.",
-        "rich": "el 40. <img class=\"inline-ic\" src=\"assets/pdf-icons/35d3847b7bb2.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "el 40.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1284,14 +1284,14 @@
       {
         "type": "line",
         "plain": "Cómo: Espinas, Rejuvenecimiento y Recrecimiento encima,",
-        "rich": "Cómo: Espinas, Rejuvenecimiento y Recrecimiento encima, <img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Cómo: Espinas, Rejuvenecimiento y Recrecimiento encima,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Fuegolunar a cada enemigo para juntarlos, Forma de oso,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar a cada enemigo para juntarlos, Forma de oso, <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a070e83f4def.jpeg\" alt=\"\" loading=\"lazy\"> Fuegolunar a cada enemigo para juntarlos, Forma de oso,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1305,7 +1305,7 @@
       {
         "type": "line",
         "plain": "desmoralizador y Flagelo sin parar.",
-        "rich": "desmoralizador y Flagelo sin parar. <img class=\"inline-ic\" src=\"assets/pdf-icons/bb8efb869f64.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "desmoralizador y Flagelo sin parar.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1528,7 +1528,7 @@
       {
         "type": "line",
         "plain": "con",
-        "rich": "con <img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1549,35 +1549,35 @@
       {
         "type": "line",
         "plain": "Feral (34):",
-        "rich": "Feral (34): <img class=\"inline-ic\" src=\"assets/pdf-icons/653e834c9855.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Feral (34):",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Ferocidad 5/5 (10–14),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/653e834c9855.jpeg\" alt=\"\" loading=\"lazy\"> Ferocidad 5/5 (10–14), <img class=\"inline-ic\" src=\"assets/pdf-icons/684b44070591.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/653e834c9855.jpeg\" alt=\"\" loading=\"lazy\"> Ferocidad 5/5 (10–14),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Presteza feral 2/2 (15–16),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/684b44070591.jpeg\" alt=\"\" loading=\"lazy\"> Presteza feral 2/2 (15–16), <img class=\"inline-ic\" src=\"assets/pdf-icons/cae9275745b1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/684b44070591.jpeg\" alt=\"\" loading=\"lazy\"> Presteza feral 2/2 (15–16),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Instinto feral 3/3 (17–19),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cae9275745b1.jpeg\" alt=\"\" loading=\"lazy\"> Instinto feral 3/3 (17–19), <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/cae9275745b1.jpeg\" alt=\"\" loading=\"lazy\"> Instinto feral 3/3 (17–19),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Carga feral (20),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral (20), <img class=\"inline-ic\" src=\"assets/pdf-icons/d86725932ed4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral (20),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1591,35 +1591,35 @@
       {
         "type": "line",
         "plain": "(21–22),",
-        "rich": "(21–22), <img class=\"inline-ic\" src=\"assets/pdf-icons/9396e1711f36.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "(21–22),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Garras afiladas 2/2 (23–24),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9396e1711f36.jpeg\" alt=\"\" loading=\"lazy\"> Garras afiladas 2/2 (23–24), <img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9396e1711f36.jpeg\" alt=\"\" loading=\"lazy\"> Garras afiladas 2/2 (23–24),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Disciplina depredadora (25),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Disciplina depredadora (25), <img class=\"inline-ic\" src=\"assets/pdf-icons/8441d701a5d7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d6d1bdf597d8.jpeg\" alt=\"\" loading=\"lazy\"> Disciplina depredadora (25),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Frenesí sangriento 2/2 (26–27),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8441d701a5d7.jpeg\" alt=\"\" loading=\"lazy\"> Frenesí sangriento 2/2 (26–27), <img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8441d701a5d7.jpeg\" alt=\"\" loading=\"lazy\"> Frenesí sangriento 2/2 (26–27),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Lacerar (28),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar (28), <img class=\"inline-ic\" src=\"assets/pdf-icons/bf71feae18ad.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/66470b7ec252.jpeg\" alt=\"\" loading=\"lazy\"> Lacerar (28),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1633,21 +1633,21 @@
       {
         "type": "line",
         "plain": "Instinto natural 2/2 (31–32), Golpes depredadores 3/3 (33–34),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\"> Instinto natural 2/2 (31–32), Golpes depredadores 3/3 (33–34), <img class=\"inline-ic\" src=\"assets/pdf-icons/f0e7d1ea0097.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\"> Instinto natural 2/2 (31–32), Golpes depredadores 3/3 (33–34),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "depredadores 1/3 (29),",
-        "rich": "depredadores 1/3 (29), <img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "depredadores 1/3 (29),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Líder de la manada (30),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\"> Líder de la manada (30), <img class=\"inline-ic\" src=\"assets/pdf-icons/d8beaa937aba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7d664c6f2783.jpeg\" alt=\"\" loading=\"lazy\"> Líder de la manada (30),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1661,14 +1661,14 @@
       {
         "type": "line",
         "plain": "rasgar 5/5 (35–39),",
-        "rich": "rasgar 5/5 (35–39), <img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "rasgar 5/5 (35–39),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Poder cambiante (40),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Poder cambiante (40), <img class=\"inline-ic\" src=\"assets/pdf-icons/167bd665d034.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9f1ec37468cf.jpeg\" alt=\"\" loading=\"lazy\"> Poder cambiante (40),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1682,35 +1682,35 @@
       {
         "type": "line",
         "plain": "Restauración (17):",
-        "rich": "Restauración (17): <img class=\"inline-ic\" src=\"assets/pdf-icons/20ad49c227a4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Restauración (17):",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Corazón de lo Salvaje 5/5 (42–46),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/20ad49c227a4.jpeg\" alt=\"\" loading=\"lazy\"> Corazón de lo Salvaje 5/5 (42–46), <img class=\"inline-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/20ad49c227a4.jpeg\" alt=\"\" loading=\"lazy\"> Corazón de lo Salvaje 5/5 (42–46),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Metamorfosis natural 3/3 (47–49),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\"> Metamorfosis natural 3/3 (47–49), <img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\"> Metamorfosis natural 3/3 (47–49),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Refracción 3/3 (50–52),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Refracción 3/3 (50–52), <img class=\"inline-ic\" src=\"assets/pdf-icons/16ab6f1bc482.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/530881b49b1f.jpeg\" alt=\"\" loading=\"lazy\"> Refracción 3/3 (50–52),",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arreglo rápido (58). Del 59 al 60:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\"> Arreglo rápido (58). Del 59 al 60: <img class=\"inline-ic\" src=\"assets/pdf-icons/e2aede12f326.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\"> Arreglo rápido (58). Del 59 al 60:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1724,7 +1724,7 @@
       {
         "type": "line",
         "plain": "Naturalista 5/5 (53–57),",
-        "rich": "Naturalista 5/5 (53–57), <img class=\"inline-ic\" src=\"assets/pdf-icons/419ac7621715.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Naturalista 5/5 (53–57),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1773,14 +1773,14 @@
       {
         "type": "line",
         "plain": "de la naturaleza, Génesis,",
-        "rich": "de la naturaleza, Génesis, <img class=\"inline-ic\" src=\"assets/pdf-icons/3ca54db6349a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "de la naturaleza, Génesis,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Enjambre de insectos (25), Venganza, Gracia de la naturaleza (30), Eclipse, Furia de luna y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3ca54db6349a.jpeg\" alt=\"\" loading=\"lazy\"> Enjambre de insectos (25), Venganza, Gracia de la naturaleza (30), Eclipse, Furia de luna y <img class=\"inline-ic\" src=\"assets/pdf-icons/e9e700746b8b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3ca54db6349a.jpeg\" alt=\"\" loading=\"lazy\"> Enjambre de insectos (25), Venganza, Gracia de la naturaleza (30), Eclipse, Furia de luna y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1898,7 +1898,7 @@
       {
         "type": "line",
         "plain": "Herboristería + Alquimia: oro y tus propias pociones; el Tauren recoge hierbas extra con",
-        "rich": "Herboristería + Alquimia: oro y tus propias pociones; el Tauren recoge hierbas extra con <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Herboristería + Alquimia: oro y tus propias pociones; el Tauren recoge hierbas extra con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2044,7 +2044,7 @@
       {
         "type": "line",
         "plain": "Plainsrunning ⚠ y",
-        "rich": "Plainsrunning ⚠ y <img class=\"inline-ic\" src=\"assets/pdf-icons/ef982ae93d44.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Plainsrunning ⚠ y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2070,21 +2070,21 @@
       {
         "type": "line",
         "plain": "Tanque: forma de oso, abre con",
-        "rich": "Tanque: forma de oso, abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Tanque: forma de oso, abre con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Carga feral o Fuegolunar,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral o Fuegolunar, <img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/38bfca060143.jpeg\" alt=\"\" loading=\"lazy\"> Carga feral o Fuegolunar,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Flagelo para mantener a todos,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo para mantener a todos, <img class=\"inline-ic\" src=\"assets/pdf-icons/dcf9a642d6ab.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/37fed7695d6a.jpeg\" alt=\"\" loading=\"lazy\"> Flagelo para mantener a todos,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2105,7 +2105,7 @@
       {
         "type": "line",
         "plain": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu.",
-        "rich": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu. <img class=\"inline-ic\" src=\"assets/pdf-icons/599dd27d0e69.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Sanador: Rejuvenecimiento, Recrecimiento y Toque curativo con equipo de Intelecto y Espíritu.",
         "bold": false,
         "sz": 7.649999618530273
       },

@@ -1,0 +1,866 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Holy Paladin — Healer (1–60 & Raids)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Dwarf Holy Paladin — Healer (1–60 & Raids)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Dwarf Holy Paladin (Healer) (Alliance), verified with official notes from Blizzard (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Main tank healer for raids and dungeons (32/7/12): free Oath of Light, Holy Shock +100%, Infusion of Light, and Light's Vigil.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Dwarf Holy Paladin (Healer) (Alliance)</b>, verified with official notes from <span class=\"badge-src b\">Blizzard</span> (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Main tank healer for raids and dungeons (32/7/12): free Oath of Light, Holy Shock +100%, Infusion of Light, and Light's Vigil.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Dwarf Paladin"
+        ],
+        "rows": [
+          [
+            "<b>Massive Holy buff (Dec 15):</b> Holy Shock +100% healing, Oath of Light costs 0 mana with up to +600 healing, and buffs to Flash and Infusion of Light.",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Turns the Holy Paladin into a tireless tank-healing machine."
+          ],
+          [
+            "<b>Potions and camp (Dec 17–18):</b> double mana potion drops, and camp buffs are no longer overwritten by your Blessings.",
+            "<span class=\"badge-src b\">Blizzard Dec 17–18</span>",
+            "More cheap mana for long fights in Barrow Deeps and Hyjal Summit."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Paladin Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Holy (Healer) performs compared to the other Paladin specs in version 1.60.1:",
+        "rich": "Here is how Holy (Healer) performs compared to the other Paladin specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Holy (Healer)</b>",
+            "B (solo) / S (group)",
+            "S+",
+            "S+",
+            "The best single-target healer on the server (Mobalytics <Progress> Devil Dec 22)."
+          ],
+          [
+            "<b>Protection (Tank)</b>",
+            "S",
+            "S+",
+            "S+",
+            "Great alternative to tank solo/dungeons up to 55 and respec to Holy."
+          ],
+          [
+            "<b>Retribution (DPS)</b>",
+            "S",
+            "A",
+            "A+",
+            "More comfortable if you play without a fixed group before 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Dwarf · Dun Morogh)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Dun Morogh and your main capital is Ironforge. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "rich": "Your starting zone is <b>Dun Morogh</b> and your main capital is <b>Ironforge</b>. Key weapon masters: Buliwyf (Ironforge: axes, maces, guns) and Woo Ping (Stormwind: swords, staves, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>10–20</b>",
+            "Spiritual Focus 5/5, Healing Light 3/3, Reverence 2/2, Divine Favor (20)",
+            "Your guaranteed crits with Divine Favor save any pull."
+          ],
+          [
+            "<b>21–31</b>",
+            "Illumination 5/5 (refunds 50% mana on crit), Oath of Light (26), Infusion of Light 2/2, Purifying Power 2/2, Holy Shock (31)",
+            "At 26–31 the entire Forever Holy engine comes online."
+          ],
+          [
+            "<b>32–41</b>",
+            "Boundless Light 2/2, Divine Precision 2/2, Holy Power 5/5, Light's Vigil (41)",
+            "Light's Vigil turns your next Holy Shock into a free group heal with no CD."
+          ],
+          [
+            "<b>42–60</b>",
+            "Divine Intellect 5/5, Sacred Duty 2/2, Benediction 5/5, Conviction 3/3, Improved Judgement 2/2, Pursuit of Justice 2/2",
+            "Exact 32/7/12 finish (Mobalytics <Progress> Devil, Dec 22, 2026)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Dwarf) & Synergy with Holy (Healer)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Dwarf (Alliance):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Dwarf (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Holy (Healer)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneskintotem.jpg\" alt=\"\" loading=\"lazy\"> <b>Stoneform</b>",
+            "Active: removes bleeds, poisons, and diseases and reduces physical damage taken by 10% for 8 s.",
+            "Cleanses bleeds, poisons, and diseases and reduces physical damage by 10% for 8 s. A lifesaver against poisons and bleeds."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/precision.jpg\" alt=\"\" loading=\"lazy\"> <b>Artisan's Precision</b>",
+            "+1% hit chance with all melee, ranged, and spell attacks.",
+            "+1% universal hit on all attacks and spells, saving you hit rating gear at 60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Big Game Hunter</b>",
+            "+5% damage dealt against Beasts, greatly speeding up leveling in Stranglethorn Vale, Un'Goro, and caves.",
+            "+5% damage against Beasts throughout much of Dun Morogh, Stranglethorn Vale, Tanaris, and Un'Goro."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/cofre.jpg\" alt=\"\" loading=\"lazy\"> <b>Find Treasure</b>",
+            "Shows chests on the minimap to pick up extra gold, potions, and green gear without straying from your route.",
+            "Marks chests on the minimap to pick up extra gold, potions, and green gear without slowing down your route."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Alliance races that can play Paladin:",
+        "rich": "<b>Quick comparison between the <b>Alliance</b> races that can play <b>Paladin</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Human</b>",
+            "Will to Survive",
+            "Ruthless, The Human Spirit, Will to Survive",
+            "Elwynn Forest"
+          ],
+          [
+            "<b>Dwarf (your race)</b>",
+            "Stoneform",
+            "Stoneform, Artisan's Precision, Big Game Hunter",
+            "Dun Morogh"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Paladin Holy (Healer)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Oath of Light (26) empowers your Holy Light, Flash of Light, and Holy Shock on your target tank for 5 min.",
+        "rich": "• <b>Oath of Light</b> (26) empowers your Holy Light, Flash of Light, and Holy Shock on your target tank for 5 min.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Infusion of Light makes your Holy Shock and Flash of Light crits reduce the cast time of your next Holy Light by 1.0 s.",
+        "rich": "• <b>Infusion of Light</b> makes your Holy Shock and Flash of Light crits reduce the cast time of your next Holy Light by <b>1.0 s</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Light's Vigil (41) primes an AoE heal for the entire party on your next Holy Shock on that ally.",
+        "rich": "• <b>Light's Vigil</b> (41) primes an AoE heal for the entire party on your next Holy Shock on that ally.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Illumination refunds 50% of the base mana cost on every healing crit.",
+        "rich": "• <b>Illumination</b> refunds 50% of the base mana cost on every healing crit.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Healing Priority Step by Step (1–60 & Dungeons/Raids)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Party / raid preparation",
+        "rich": "<b>Party / raid preparation</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Put Oath of Light on the main tank (5 min, lasts the whole fight). Hand out Blessing of Kings / Wisdom / Might.",
+        "rich": "Put <b>Oath of Light</b> on the main tank (5 min, lasts the whole fight). Hand out Blessing of Kings / Wisdom / Might.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Healing priority (Tank)",
+        "rich": "<b>Healing priority (Tank)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Use Holy Shock on cooldown (crit = Infusion of Light). Heal light damage with Flash of Light (very cheap and fast). With Infusion active or high damage, use Holy Light.",
+        "rich": "Use <b>Holy Shock</b> on cooldown (crit = <b>Infusion of Light</b>). Heal light damage with <b>Flash of Light</b> (very cheap and fast). With Infusion active or high damage, use <b>Holy Light</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Group damage / emergencies",
+        "rich": "<b>Group damage / emergencies</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Place Light's Vigil on an injured ally and cast Holy Shock on them to heal the entire party without consuming a CD. In panic: Divine Favor + Holy Shock / Holy Light or Lay on Hands.",
+        "rich": "Place <b>Light's Vigil</b> on an injured ally and cast <b>Holy Shock</b> on them to heal the entire party without consuming a CD. In panic: <b>Divine Favor</b> + <b>Holy Shock</b> / <b>Holy Light</b> or <b>Lay on Hands</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches 1-to-1 with the N Window Calculator (Paladin) tab above. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches <b>1-to-1</b> with the <b>N Window Calculator (Paladin)</b> tab above. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_blink.jpg\" alt=\"\" loading=\"lazy\"> <b>Spiritual Focus</b> (5/5)",
+            "Gives Flash of Light, Holy Light, and Vigil of Light a 70% chance not to lose casting time when taking damage."
+          ],
+          [
+            "<b>15–17</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_holybolt.png\" alt=\"\" loading=\"lazy\"> <b>Healing Light</b> (3/3)",
+            "Increases healing done by Holy Light, Flash of Light, and Holy Shock by 12%."
+          ],
+          [
+            "<b>18–19</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_divineillumination.png\" alt=\"\" loading=\"lazy\"> <b>Reverence</b> (2/2)",
+            "Allows 30% of your mana regeneration to continue while casting."
+          ],
+          [
+            "<b>20</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_heal.jpg\" alt=\"\" loading=\"lazy\"> <b>Divine Favor</b> (1/1)",
+            "Gives your next Flash of Light, Holy Light, or Holy Shock a 100% critical strike chance."
+          ],
+          [
+            "<b>21–25</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_greaterheal.jpg\" alt=\"\" loading=\"lazy\"> <b>Illumination</b> (5/5)",
+            "After a critical heal with Flash of Light, Holy Light, Vigil of Light, or Holy Shock, refund 50% of its base mana cost."
+          ],
+          [
+            "<b>26</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_greaterblessingoflight.jpg\" alt=\"\" loading=\"lazy\"> <b>Oath of Light</b> (1/1)",
+            "Swear an oath to protect an ally for 5 min, empowering your Holy Light, Flash of Light, and Holy Shock heals on them (one active per Paladin)."
+          ],
+          [
+            "<b>27–28</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_infusionoflight.jpg\" alt=\"\" loading=\"lazy\"> <b>Infusion of Light</b> (2/2)",
+            "Holy Shock and Flash of Light crits cut the cast time of your next Holy Light within 15s by 1.0s."
+          ],
+          [
+            "<b>29–30</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_purifyingpower.jpg\" alt=\"\" loading=\"lazy\"> <b>Purifying Power</b> (2/2)",
+            "Cuts Cleanse and Purify mana cost by 20% and Exorcism/Holy Wrath cooldown by 33%."
+          ],
+          [
+            "<b>31</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_searinglight.png\" alt=\"\" loading=\"lazy\"> <b>Holy Shock</b> (1/1)",
+            "Blasts the target with Holy energy for 129–139 damage to an enemy or heals an ally for 110–118."
+          ],
+          [
+            "<b>32–33</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_sacredcleansing.jpg\" alt=\"\" loading=\"lazy\"> <b>Boundless Light</b> (2/2)",
+            "Increases Holy Shock crit chance by 30% when cast on allies without your Oath of Light."
+          ],
+          [
+            "<b>34–35</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_mindsooth.jpg\" alt=\"\" loading=\"lazy\"> <b>Divine Precision</b> (2/2)",
+            "Increases Holy spell hit chance by 8% and cuts silence durations on you by 20%."
+          ],
+          [
+            "<b>36–40</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_power.jpg\" alt=\"\" loading=\"lazy\"> <b>Holy Power</b> (5/5)",
+            "Increases the critical healing bonus of your Holy spells by 50%."
+          ],
+          [
+            "<b>41</b>",
+            "Holy",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_paladin_judgementofthepure.jpg\" alt=\"\" loading=\"lazy\"> <b>Vigil of Light</b> (1/1)",
+            "Applies Vigil to an ally for 30s. Your next Holy Shock on them triggers no cooldown and heals their party for 326–344."
+          ],
+          [
+            "<b>42–46</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Divine Intellect</b> (5/5)",
+            "Increases your total Intellect by 10%."
+          ],
+          [
+            "<b>47–48</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_divineintervention.jpg\" alt=\"\" loading=\"lazy\"> <b>Sacred Duty</b> (2/2)",
+            "Cuts Divine Shield, Divine Protection, and Templar's Bulwark CDs by 60s and Forbearance duration by 10s."
+          ],
+          [
+            "<b>49–53</b>",
+            "Retribution",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Benediction</b> (5/5)",
+            "Reduces the mana cost of all instant spells and abilities by 10%."
+          ],
+          [
+            "<b>54–56</b>",
+            "Retribution",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_retributionaura.jpg\" alt=\"\" loading=\"lazy\"> <b>Conviction</b> (3/3)",
+            "Increases your critical strike chance with all spells and attacks by 6%."
+          ],
+          [
+            "<b>57–58</b>",
+            "Retribution",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_righteousfury.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Judgement</b> (2/2)",
+            "Reduces Judgement cooldown by 2s."
+          ],
+          [
+            "<b>59–60</b>",
+            "Retribution",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_persuitofjustice.jpg\" alt=\"\" loading=\"lazy\"> <b>Pursuit of Justice</b> (2/2)",
+            "Increases movement and mount speed by 15%. Does not stack with other movement speed bonuses."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Spell Crit (triggers Illumination and Infusion of Light) → Healing Power → Intellect → MP5 → Stamina.",
+        "rich": "• Priority: Spell Crit (triggers Illumination and Infusion of Light) → Healing Power → Intellect → MP5 → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Don't be afraid to equip cloth or leather with high crit and healing while leveling, but at 60 aim for healing mail/plate whenever possible.",
+        "rich": "• Don't be afraid to equip cloth or leather with high crit and healing while leveling, but at 60 aim for healing mail/plate whenever possible.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Holy Light (mid-ranks for mana saving and max rank for spikes), Flash of Light, Holy Shock, Cleanse, Purify, Blessings, and Divine Shield."
+          ],
+          [
+            "<b>Huge savings</b>",
+            "Free level 40 mount via class quest."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Ram in Dun Morogh (Lvl 40, or free class mount for Paladin)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Dwarf: Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "rich": "• <b>Recommended professions for Dwarf:</b> Mining + Blacksmithing or Engineering (taking advantage of Find Treasure on chests) and Herbalism after the Dec 17 2x buff.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Intellect/Wisdom (1 h), Brilliant Mana Oil, mana potions (2x drop), and Sleeping Bag (+3% XP)..",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Intellect/Wisdom (1 h), Brilliant Mana Oil, mana potions (2x drop), and Sleeping Bag (+3% XP)..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Dwarf (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route leaving Dun Morogh toward Ironforge, optimized to take advantage of your racials and Alliance dungeons:",
+        "rich": "Custom route leaving <b>Dun Morogh</b> toward <b>Ironforge</b>, optimized to take advantage of your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Dun Morogh</b>",
+            "Coldridge Valley → Kharanos → Gol'Bolar Quarry. Use Find Treasure near trogg caves."
+          ],
+          [
+            "<b>12–19</b>",
+            "<b>Loch Modan → Westfall</b>",
+            "Easy quests in Thelsamar and then Deadmines (17–21) using the Deeprun Tram to Stormwind."
+          ],
+          [
+            "<b>19–26</b>",
+            "<b>Wetlands → Duskwood</b>",
+            "Menethil Harbor quickly connects you to Darkshore and Darkshire for comfortable pulls."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Arathi Highlands → Gnomeregan</b>",
+            "Gnomeregan is right next to Ironforge and yields great gear, just like Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Stranglethorn Vale → Badlands</b>",
+            "Big Game Hunter (+5% vs Beasts) shines on Hemet Nesingwary's quests (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and gold quests starting at level 48."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Winterspring → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Barrow Deeps, and Hyjal Summit."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)",
+        "rich": "<b>Macro 1 — Defensive Stoneform (cleanse bleeds/poisons/diseases)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stoneform",
+        "rich": "#showtooltip Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Stoneform",
+        "rich": "/cast Stoneform",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Smart Holy Shock (heals or damages)",
+        "rich": "<b>Macro 2 — Smart Holy Shock (heals or damages)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Holy Shock",
+        "rich": "#showtooltip Holy Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists,nodead][] Holy Shock",
+        "rich": "/cast [@mouseover,exists,nodead][] Holy Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mouseover Flash of Light",
+        "rich": "<b>Macro 3 — Mouseover Flash of Light</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Flash of Light",
+        "rich": "#showtooltip Flash of Light",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Flash of Light",
+        "rich": "/cast [@mouseover,help,nodead][@player] Flash of Light",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Divine Favor + Holy Light (100% crit)",
+        "rich": "<b>Macro 4 — Divine Favor + Holy Light (100% crit)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Divine Favor",
+        "rich": "#showtooltip Divine Favor",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Divine Favor",
+        "rich": "/cast Divine Favor",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Holy Light",
+        "rich": "/cast [@mouseover,help,nodead][@player] Holy Light",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Mouseover or focus Oath of Light",
+        "rich": "<b>Macro 5 — Mouseover or focus Oath of Light</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Oath of Light",
+        "rich": "#showtooltip Oath of Light",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Oath of Light",
+        "rich": "/cast [@mouseover,help,nodead][@player] Oath of Light",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Mouseover Cleanse",
+        "rich": "<b>Macro 6 — Mouseover Cleanse</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Cleanse",
+        "rich": "#showtooltip Cleanse",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Cleanse",
+        "rich": "/cast [@mouseover,help,nodead][@player] Cleanse",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Find Treasure (toggle on minimap)",
+        "rich": "<b>Macro 7 — Find Treasure (toggle on minimap)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Find Treasure",
+        "rich": "#showtooltip Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Find Treasure",
+        "rich": "/cast Find Treasure",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: VuhDo or Grid2 (essential for tracking Oath and Vigil), Clique, PallyPower, and Decursive..",
+        "rich": "• <b>Recommended addons:</b> VuhDo or Grid2 (essential for tracking Oath and Vigil), Clique, PallyPower, and Decursive..",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Choque Sagrado</b>",
+            "Holy Shock"
+          ],
+          [
+            "<b>Juramento de luz</b>",
+            "Oath of Light"
+          ],
+          [
+            "<b>Vigilia de la Luz</b>",
+            "Light's Vigil"
+          ],
+          [
+            "<b>Destello de Luz</b>",
+            "Flash of Light"
+          ],
+          [
+            "<b>Luz Sagrada</b>",
+            "Holy Light"
+          ],
+          [
+            "<b>Favor divino</b>",
+            "Divine Favor"
+          ],
+          [
+            "<b>Petraforma</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Precisión de artesano</b>",
+            "Dwarf racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Holy Paladin ( Devil, Dec 22, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Holy Paladin (<Progress> Devil, Dec 22, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

@@ -19,7 +19,7 @@
       {
         "type": "line",
         "plain": "Guía maestra de Gnomo Mago Arcano (DPS) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Ráfaga pura e Intelecto escalando en daño (32/16/3): Explosión Arcana, Cólera Arcana, Tromba de misiles, Presencia mental y Poder Arcano.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Mago Arcano (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Ráfaga pura e Intelecto escalando en daño (32/16/3): Explosión Arcana, Cólera Arcana, Tromba de misiles, Presencia mental y Poder Arcano.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Mago Arcano (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Ráfaga pura e Intelecto escalando en daño (32/16/3): Explosión Arcana, Cólera Arcana, Tromba de misiles, Presencia mental y Poder Arcano.",
         "bold": false,
         "sz": 9.5
       }
@@ -198,7 +198,7 @@
         ],
         "rows": [
           [
-            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
             "Activa (8 s, 2 min CD): −10 % costo de maná/ira/energía y +10 % de daño o sanación directa no periódica.",
             "Tu botón estrella en Mago Arcano (DPS): reduce 10 % el costo de recurso y suma +10 % daño o sanación directa no periódica durante 8 s (2 min CD)."
           ],

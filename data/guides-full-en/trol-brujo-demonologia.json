@@ -1,0 +1,851 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Troll Demonology Warlock — DPS (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Troll Demonology Warlock — DPS (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Troll Demonology Warlock (DPS) (Horde), verified against official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Natural tank and very high pet DPS (0/31/20): Demonic Brand + Searing Pain, Soul Link, Master Demonologist, and Demonic Pact.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Troll Demonology Warlock (DPS) (Horde)</b>, verified against official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Natural tank and very high pet DPS (0/31/20): Demonic Brand + Searing Pain, Soul Link, Master Demonologist, and Demonic Pact.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Troll Warlock"
+        ],
+        "rows": [
+          [
+            "<b>Demonology Rework (Dec 1–18):</b> Demonic Sacrifice is no longer lost on relog, Demonic Pact lets you have one sacrificed demon AND another active, and Succubus/Incubus critical strikes work properly.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–18</span>",
+            "It is the sturdiest spec in the entire game and top-performing in Phase 1 simulations (Mobalytics Dec 17)."
+          ],
+          [
+            "<b>December baseline:</b> pets with +15% health, 1-hour elixirs, and double mana potion drops.",
+            "<span class=\"badge-src b\">Blizzard Dec 11–18</span>",
+            "You can spam Searing Pain nonstop while your pet melts the enemy."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Warlock Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Demonology (DPS) performs compared to the other Warlock specs in version 1.60.1:",
+        "rich": "Here is how Demonology (DPS) performs compared to the other Warlock specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Demonology (DPS)</b>",
+            "S+",
+            "S+",
+            "S+",
+            "Unmatched survivability with Soul Link + massive damage with Imp or Succubus."
+          ],
+          [
+            "<b>Affliction (DPS)</b>",
+            "S+",
+            "S",
+            "S",
+            "Great for multi-target with DoTs and drains."
+          ],
+          [
+            "<b>Destruction (DPS)</b>",
+            "B+",
+            "S",
+            "S",
+            "More geared toward direct damage with strong crit gear."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Troll · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting point is Durotar and your main capital is Orgrimmar. Key Weapon Masters: Hanashi (Orgrimmar: axes, bows, daggers, thrown) and Sayoc (Orgrimmar).",
+        "rich": "Your starting point is <b>Durotar</b> and your main capital is <b>Orgrimmar</b>. Key Weapon Masters: Hanashi (Orgrimmar: axes, bows, daggers, thrown) and Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>10–19</b>",
+            "Demonic Embrace 5/5 (+15% Stamina), Unholy Power 5/5 (+10% pet damage)",
+            "Your demon hits hard and you gain a massive health pool."
+          ],
+          [
+            "<b>20–32</b>",
+            "Aegis 2/2, Fel Vitality 3/3, Demonic Energies 2/2, Demonic Sacrifice (27), Master Summoner 2/2, <b>Demonic Brand</b> 3/3",
+            "With Demonic Brand, your Searing Pain triggers brutal elemental attacks from your demon."
+          ],
+          [
+            "<b>33–40</b>",
+            "<b>Soul Link</b> (33), Demonic Knowledge 1/3, <b>Master Demonologist</b> 5/5, <b>Demonic Pact</b> (40)",
+            "30% of the damage you take is redirected to your pet. And at 40, you sacrifice a different demon than the one you use (e.g., sacrifice Succubus + summon Imp)."
+          ],
+          [
+            "<b>41–60</b>",
+            "Destruction 20 pts: Bane 5/5, Cataclysm 3/3, Aftermath 2/5, <b>Ruin</b> 5/5, <b>Shadowburn</b>, Agonizing Flames 3/3, Intensity 1/3",
+            "Exact 0/31/20 cap to shred in dungeons and raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Troll) & Synergy with Demonology (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in WoW Forever client `1.60.1.71542` for Troll (Horde):",
+        "rich": "Exact values verified in WoW Forever client `1.60.1.71542` for <b>Troll (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Demonology (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/iracundia.jpg\" alt=\"\" loading=\"lazy\"> <b>Berserking</b>",
+            "Active (15 s, 3 min CD): +10% attack and spell casting speed.",
+            "+10% attack and casting speed for 15 s (3 min CD), excellent on bosses and large pulls."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Rapid Regeneration</b>",
+            "Active: regenerates 50% of your maximum health over 6 s while standing still without taking damage (saves bandages).",
+            "Recovers 50% of your maximum health over 6 s while standing still without taking damage, saving you bandages."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Regeneration</b>",
+            "+20% passive health regeneration, with 20% active even in combat.",
+            "+20% passive health regeneration (20% active even while fighting)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_head_dragon_black.jpg\" alt=\"\" loading=\"lazy\"> <b>Beast Slaying</b>",
+            "+5% damage dealt against Beasts throughout 1–60.",
+            "+5% damage against Beasts throughout your entire leveling route."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Horde races that can play Warlock:",
+        "rich": "<b>Quick comparison between the <b>Horde</b> races that can play <b>Warlock</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Undead</b>",
+            "Will of the Forsaken",
+            "Will of the Forsaken, Cannibalize, Touch of the Grave",
+            "Tirisfal Glades"
+          ],
+          [
+            "<b>Troll (your race)</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Warlock Demonology (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Demonic Pact (40) lets you keep Demonic Sacrifice active while summoning a *different* demon (double damage bonus).",
+        "rich": "• <b>Demonic Pact</b> (40) lets you keep <b>Demonic Sacrifice</b> active while summoning a *different* demon (double damage bonus).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Demonic Brand lowers the threat of Searing Pain by 50% and adds 6 extra elemental attacks to your pet.",
+        "rich": "• <b>Demonic Brand</b> lowers the threat of <b>Searing Pain</b> by 50% and adds 6 extra elemental attacks to your pet.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Demonic Energies heals your pet for 15% of your damage and copies all the mana you gain from Life Tap to it.",
+        "rich": "• <b>Demonic Energies</b> heals your pet for 15% of your damage and copies all the mana you gain from Life Tap to it.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Leveling 1–39",
+        "rich": "<b>Leveling 1–39</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Send your demon → Immolate → Corruption → Searing Pain (from 30 onward, keep Demonic Brand active so your demon shreds the enemy) → finish with wand or Drain Soul R1.",
+        "rich": "Send your demon → <b>Immolate</b> → <b>Corruption</b> → <b>Searing Pain</b> (from 30 onward, keep Demonic Brand active so your demon shreds the enemy) → finish with wand or Drain Soul R1.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 40–60 (Fire / Imp — Mobalytics Dec 17)",
+        "rich": "<b>Lvl 40–60 (Fire / Imp — Mobalytics Dec 17)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Sacrifice the Succubus (+15% Fire damage) and summon the Imp (+10% Fire from Master Demonologist). Keep Immolate + Bane of Agony up → spam Searing Pain (low threat and procs Demonic Brand) → finish with Shadowburn.",
+        "rich": "Sacrifice the <b>Succubus</b> (+15% Fire damage) and summon the <b>Imp</b> (+10% Fire from Master Demonologist). Keep <b>Immolate</b> + <b>Bane of Agony</b> up → spam <b>Searing Pain</b> (low threat and procs Demonic Brand) → finish with <b>Shadowburn</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Fire-Immune Bosses Variant",
+        "rich": "<b>Fire-Immune Bosses Variant</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Sacrifice the Imp (+15% Shadow) and summon the Succubus (+10% Shadow), using Shadow Bolt as filler.",
+        "rich": "Sacrifice the <b>Imp</b> (+15% Shadow) and summon the <b>Succubus</b> (+10% Shadow), using <b>Shadow Bolt</b> as filler.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Warlock) tab above 1-to-1. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Warlock)</b> tab above <b>1-to-1</b>. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_metamorphosis.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Embrace</b> (5/5)",
+            "Increases your total Stamina by 15%."
+          ],
+          [
+            "<b>15–19</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowworddominate.jpg\" alt=\"\" loading=\"lazy\"> <b>Unholy Power</b> (5/5)",
+            "Increases damage dealt by your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 10%."
+          ],
+          [
+            "<b>20–21</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_ragingscream.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Aegis</b> (2/2)",
+            "Increases the effectiveness of Demon Skin and Demon Armor by 30%."
+          ],
+          [
+            "<b>22–24</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_demonictactics.jpg\" alt=\"\" loading=\"lazy\"> <b>Fel Vitality</b> (3/3)",
+            "Increases your max mana by 15% and your demons' max health and mana by 15%."
+          ],
+          [
+            "<b>25–26</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_felmending.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Energies</b> (2/2)",
+            "Heals your pet for 15% of spell damage dealt. Your demon gains 100% of mana restored by Life Tap."
+          ],
+          [
+            "<b>27</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_psychicscream.png\" alt=\"\" loading=\"lazy\"> <b>Demonic Sacrifice</b> (1/1)",
+            "Sacrifices your active demon for a 2h buff. Imp: +15% Shadow dmg. Voidwalker: 2% mana/4s. Succubus/Incubus: +15% Fire dmg. Felhunter: 3% HP/4s."
+          ],
+          [
+            "<b>28–29</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_impphaseshift.png\" alt=\"\" loading=\"lazy\"> <b>Master Summoner</b> (2/2)",
+            "Cuts demon summon cast time by 4s and mana cost by 40%."
+          ],
+          [
+            "<b>30–32</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_demonhunter_chaoticimprint_fire.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Brand</b> (3/3)",
+            "Searing Pain generates 50% less threat and brands the target for 10s so your pet's next 6 hits deal bonus Fire or Shadow damage."
+          ],
+          [
+            "<b>33</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_gathershadows.png\" alt=\"\" loading=\"lazy\"> <b>Soul Link</b> (1/1)",
+            "Your active demon takes 30% of all damage you receive, and both you and your demon deal 3% more damage."
+          ],
+          [
+            "<b>34</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_improvedvampiricembrace.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Knowledge</b> (1/3)",
+            "Increases your spell damage and your demon's spell damage by up to 100% of your level while active."
+          ],
+          [
+            "<b>35–39</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowpact.jpg\" alt=\"\" loading=\"lazy\"> <b>Master Demonologist</b> (5/5)",
+            "Grants passive bonuses while summoned. Imp: +10% Fire dmg. Voidwalker: -10% physical dmg taken. Succubus/Incubus: +10% Shadow dmg. Felhunter: -10% magic dmg taken."
+          ],
+          [
+            "<b>40</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_ability_soulharvesterwarlock_demonicsoul.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Pact</b> (1/1)",
+            "Demonic Sacrifice is no longer canceled when summoning a different demon (re-summoning the sacrificed pet still clears it)."
+          ],
+          [
+            "<b>41–45</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_deathpact.png\" alt=\"\" loading=\"lazy\"> <b>Bane</b> (5/5)",
+            "Cuts Shadow Bolt, Immolate, and Incinerate cast time by 0.5s, and Soul Fire cast time by 2s."
+          ],
+          [
+            "<b>46–48</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_windsofwoe.jpg\" alt=\"\" loading=\"lazy\"> <b>Cataclysm</b> (3/3)",
+            "Reduces the mana cost of your Destruction spells by 10%."
+          ],
+          [
+            "<b>49–50</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_fire.png\" alt=\"\" loading=\"lazy\"> <b>Aftermath</b> (2/5)",
+            "Increases initial Immolate damage by 50% and gives Conflagrate a 100% chance to daze targets by 50% for 5s."
+          ],
+          [
+            "<b>51–55</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowwordpain.png\" alt=\"\" loading=\"lazy\"> <b>Ruin</b> (5/5)",
+            "Increases the critical strike damage bonus of your Destruction spells by 100%."
+          ],
+          [
+            "<b>56</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_scourgebuild.jpg\" alt=\"\" loading=\"lazy\"> <b>Shadowburn</b> (1/1)",
+            "Instantly blasts the target for 65–74 Shadow damage. Yields a Soul Shard if a non-trivial target dies within 8s."
+          ],
+          [
+            "<b>57–59</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_soulburn.png\" alt=\"\" loading=\"lazy\"> <b>Agonizing Flames</b> (3/3)",
+            "Increases Searing Pain crit chance by 10% and all Destruction spell damage by 10%."
+          ],
+          [
+            "<b>60</b>",
+            "Destruction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_lavaspawn.png\" alt=\"\" loading=\"lazy\"> <b>Intensity</b> (1/3)",
+            "Gives Destruction spells a 70% chance not to lose casting time when taking damage."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Fire/Shadow Power (depending on your active demon) → Hit → Crit (Ruin doubles bonus) → Stamina → Intellect.",
+        "rich": "• Priority: Fire/Shadow Power (depending on your active demon) → Hit → Crit (Ruin doubles bonus) → Stamina → Intellect.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Searing Pain, Immolate, Shadow Bolt, Shadowburn, Life Tap, Demon Armor, and grimoires for your Imp/Succubus/Voidwalker."
+          ],
+          [
+            "<b>Huge savings</b>",
+            "FREE Felsteed at level 40 via the class quest."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Raptor in Durotar (Lvl 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Troll: Skinning + Herbalism (x2 since Dec 17) or Engineering/Tailoring depending on your specialization.",
+        "rich": "• <b>Recommended professions for Troll:</b> Skinning + Herbalism (x2 since Dec 17) or Engineering/Tailoring depending on your specialization.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Firepower (or Shadow Power, 1 h), mana potions (2x drop), bandages, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Firepower (or Shadow Power, 1 h), mana potions (2x drop), bandages, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Troll (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dedicated route starting from Durotar to Orgrimmar, optimized to take advantage of your racials and Horde dungeons:",
+        "rich": "Dedicated route starting from <b>Durotar</b> to <b>Orgrimmar</b>, optimized to take advantage of your racials and <b>Horde</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar (Echo Isles / Sen'jin)</b>",
+            "Valley of Trials → Sen'jin Village → Razor Hill → Orgrimmar. Train early in your first few levels."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>The Barrens (north)</b>",
+            "Beasts in The Crossroads drop super fast with Beast Slaying. Ragefire Chasm (13–18) and Wailing Caverns (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>The Barrens (South) → Stonetalon Mountains / Ashenvale</b>",
+            "Short quest chains, minimal travel, and Blackfathom Deeps (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Hillsbrad Foothills</b>",
+            "Alternate open-world quests with Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Dustwallow Marsh</b>",
+            "Beast Slaying (+5%) melts through the entire Hemet Nesingwary chain (33–38)."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests for raw gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Scholomance, and Phase 1 raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Berserking (+10% attack and casting speed for 15 s)",
+        "rich": "<b>Macro 1 — Berserking (+10% attack and casting speed for 15 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Berserking",
+        "rich": "#showtooltip Berserking",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Berserking",
+        "rich": "/cast Berserking",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Searing Pain with pet attack (mandatory for Demo)",
+        "rich": "<b>Macro 2 — Searing Pain with pet attack (mandatory for Demo)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Searing Pain",
+        "rich": "#showtooltip Searing Pain",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Searing Pain",
+        "rich": "/cast Searing Pain",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Emergency Summon (Fel Domination + Voidwalker)",
+        "rich": "<b>Macro 3 — Emergency Summon (Fel Domination + Voidwalker)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fel Domination",
+        "rich": "#showtooltip Fel Domination",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Fel Domination",
+        "rich": "/cast Fel Domination",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Summon Voidwalker",
+        "rich": "/cast Summon Voidwalker",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — All-in-One Imp",
+        "rich": "<b>Macro 4 — All-in-One Imp</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Summon Imp",
+        "rich": "#showtooltip Summon Imp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nopet] Summon Imp",
+        "rich": "/cast [nopet] Summon Imp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Quick Shadowburn",
+        "rich": "<b>Macro 5 — Quick Shadowburn</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shadowburn",
+        "rich": "#showtooltip Shadowburn",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Shadowburn",
+        "rich": "/cast [@mouseover,harm,nodead][] Shadowburn",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Rapid Regeneration (heal 50% HP in 6 s)",
+        "rich": "<b>Macro 6 — Rapid Regeneration (heal 50% HP in 6 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Rapid Regeneration",
+        "rich": "#showtooltip Rapid Regeneration",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Rapid Regeneration",
+        "rich": "/cast Rapid Regeneration",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeakAuras (Demonic Brand and Demonic Pact), ThreatClassic2, Quartz, and Questie.",
+        "rich": "• <b>Recommended addons:</b> WeakAuras (Demonic Brand and Demonic Pact), ThreatClassic2, Quartz, and Questie.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Dolor abrasador</b>",
+            "Searing Pain"
+          ],
+          [
+            "<b>Vínculo de alma</b>",
+            "Soul Link"
+          ],
+          [
+            "<b>Sacrificio demoníaco</b>",
+            "Demonic Sacrifice"
+          ],
+          [
+            "<b>Pacto demoníaco</b>",
+            "Demonic Pact"
+          ],
+          [
+            "<b>Quemadura de las Sombras</b>",
+            "Shadowburn"
+          ],
+          [
+            "<b>Dominio de lo maldito</b>",
+            "Fel Domination"
+          ],
+          [
+            "<b>Iracundia</b>",
+            "Troll racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Regeneración rápida</b>",
+            "Troll racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Demonology Warlock (Dec 17, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Demonology Warlock (Dec 17, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

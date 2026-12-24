@@ -1,0 +1,984 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Elemental (1–60)",
+        "rich": "Elemental (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Updated with the Nov 9, 10, and 11, 2026 hotfixes: Durotar totems, Lightning Overload fixed, weapon imbues via weapon totems, corrected talent tree, and gold saving.",
+        "rich": "Updated with the Nov 9, 10, and 11, 2026 hotfixes: Durotar totems, Lightning Overload fixed, weapon imbues via weapon totems, corrected talent tree, and gold saving.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever (the new Blizzard server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. The server launched on Nov 4 (build 1.60.1.70790). Previous version: reviewed Nov 7. This revision: Nov 15, 2026.",
+        "rich": "Guide made for WoW: Forever (the new <span class=\"badge-src b\">Blizzard</span> server), patch 1.60.1, with hotfixes verified through Dec 14–15, 2026. The server launched on Nov 4 (build 1.60.1.70790). Previous version: reviewed Nov 7. This revision: Nov 15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard official notes · Community community databases or guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. WoW Forever database names in Spanish (Wowhead); equivalence table at the end.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> official notes · <span class=\"badge-src c\">Community</span> community databases or guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. WoW Forever database names in Spanish (Wowhead); equivalence table at the end.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Shaman and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Shaman</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Enhancement and Elemental (Dec 7):</b> <b>Maelstrom Weapon</b> adds up to <b>+9% spell hit</b> and <b>+15% damage</b> on Lightning Bolt at 5 stacks; <b>Call of Thunder</b> (Elemental) reduces the mana cost of Lightning Bolt and Chain Lightning by <b>50%</b>; Lightning Mastery drops to a 2 min CD.",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "In Enhancement your instant bolts miss less, and in Elemental you spend half as much mana."
+          ],
+          [
+            "<b>Restoration (Dec 15 maint.) and Windfury Totem (Dec 1):</b> <b>Riptide</b> drops to an <b>8 s</b> cooldown, applies an initial tick instantly, and increases its Chain Heal bonus to <b>+50%</b>; <b>Mana Tide Totem</b> grants +25% mana. Windfury Totem now properly adds its Attack Power.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 15</span>",
+            "Restoration gains a lot of responsiveness on the move for Barrow Deeps and Hyjal Summit."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "What's New in This Version",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What It Means (Elemental)"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Overload now deals the correct damage with Lightning Bolt.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Your key talent performs as it should. No changes to the build."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enhancement Shaman nerfed: Stormstrike down to 100% weapon damage and 8 s cooldown; Mental Dexterity lowered to 33/66/100%; Maelstrom Weapon grants 20% per stack and procs 6–10 times per minute.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Does not affect Elemental. <span class=\"badge-src b\">Blizzard</span> stated that the Shock and Lightning Bolt changes meant for Elemental were pushing Enhancement toward Intellect gear: Intellect and Spell Power gear goes back to being mostly yours, meaning less loot competition."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "You can now have both an imbued weapon and a weapon totem active at the same time (for example, <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon and <img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Totem).",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "In a party, your Windfury Totem no longer clashes with another Shaman's imbued weapons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fixed rank 2 of <img class=\"inline-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\"> Flametongue Totem, which was not working.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "Useful for melee in your party; you don't need it for leveling."
+          ],
+          [
+            "",
+            "Rage of the Storm (Shaman quest reward; Spanish name ⚠) now grants 16 Strength (previously Intellect) and 3.6 speed.",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "No longer a weapon for Elemental."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Correction to this guide: the previous talent order put Eye of the Storm at level 24, when that row requires 15 points (you only had 14).",
+            "<span class=\"badge-src c\">Community</span> server tree",
+            "New order validated in section 7."
+          ],
+          [
+            "",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: now grant gold. Alcaz Prison, The Shaper's Terrace, and Deathless Marrow exist (listed in the Nov 9 hotfixes).",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Dungeon leveling pays off more; turn in your quests right away."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ],
+          [
+            "",
+            "Fixed items: Channeler&#x27;s Ring grants spell power instead of spirit, and Blessed Band of Light loses its hit. Item names in English ⚠.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "You can trade Blessed Band of Light for a Channeler's Ring with Pix Xizzix; the swap cannot be undone."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Quick Durotar Totem Guide",
+        "rich": "Quick Durotar Totem Guide",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "The 4 totems are obtained through quests at levels 4 (Earth), 10 (Fire), 20 (Water), and 30 (Air). For fast leveling, do the first two and save the Water quest for whenever it suits you.",
+        "rich": "The 4 totems are obtained through quests at levels 4 (Earth), 10 (Fire), 20 (Water), and 30 (Air). For fast leveling, do the first two and save the Water quest for whenever it suits you.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Earth Totem (level 4): in Valley of Trials, talk to Canaga Earthcaller (42, 73), kill 2 Vile Boars, drink the Earth Sapta, and follow",
+        "rich": "1. Earth Totem (level 4): in Valley of Trials, talk to Canaga Earthcaller (42, 73), kill 2 Vile Boars, drink the Earth Sapta, and follow",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "the southwest path to Spirit Rock (44, 76). Unlocks Strength of Earth Totem and Earthbind Totem.",
+        "rich": "the southwest path to Spirit Rock (44, 76). Unlocks <img class=\"inline-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\"> Strength of Earth Totem and <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"> Earthbind Totem.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Fire Totem (level 10): Razor Hill (54, 42) with Swart, then Kranal Fiss at the entrance to The Barrens (55, 20), then Telf Joolam on the",
+        "rich": "2. Fire Totem (level 10): Razor Hill (54, 42) with Swart, then Kranal Fiss at the entrance to The Barrens (55, 20), then Telf Joolam on the",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Durotar mountain (38, 58). Get 1 Fire Tar (Razormane Geomancers, 41, 62) and 1 Reagent Pouch (Burning Blade Cultists, 52, 29), defeat the minor elemental, and turn it in. Unlocks Searing Totem.",
+        "rich": "Durotar mountain (38, 58). Get 1 Fire Tar (Razormane Geomancers, 41, 62) and 1 Reagent Pouch (Burning Blade Cultists, 52, 29), defeat the minor elemental, and turn it in. Unlocks <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. Water Totem (Level 20): longest questline (not mandatory for leveling).",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Coordinates from the original guide; Questie marks them on the map. On Nov 11 Blizzard restored to bags the totems some Shamans lost due to a server crash.",
+        "rich": "Coordinates from the original guide; Questie marks them on the map. On Nov 11 <span class=\"badge-src b\">Blizzard</span> restored to bags the totems some Shamans lost due to a server crash.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Shaman in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Lava Burst no longer exists (removed on Nov 2). Damage moves to lightning spells. Blizzard Lightning Bolt: higher base damage across all ranks and 2.5 s base cast time (previously 3). Blizzard Lightning Overload (3/3): 30% chance to cast a second bolt for half damage, free and with no threat. Damage fixed on Nov 9. Blizzard Lightning Mastery (capstone talent): 15 s with Lightning Bolt 0.5 s faster and no cooldown on Chain Lightning; 3 min. Community Earthbound: your Earthbind Totem roots nearby enemies for 5 s when placed.",
+        "rich": "Lava Burst no longer exists (removed on Nov 2). Damage moves to lightning spells. <span class=\"badge-src b\">Blizzard</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt: higher base damage across all ranks and 2.5 s base cast time (previously 3). <span class=\"badge-src b\">Blizzard</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Overload (3/3): 30% chance to cast a second bolt for half damage, free and with no threat. Damage fixed on Nov 9. <span class=\"badge-src b\">Blizzard</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Mastery (capstone talent): 15 s with Lightning Bolt 0.5 s faster and no cooldown on <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> Chain Lightning; 3 min. <span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/8013c77ec6f6.jpeg\" alt=\"\" loading=\"lazy\"> Earthbound: your Earthbind Totem roots nearby enemies for 5 s when placed.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Call of Flame: +15% Fire totem, Flame Shock, and Fire Nova damage, and extends Flame Shock up to 9 s (with 3/3). Water Shield (3 orbs; 2% of your max mana per orb when hit or landing a crit, one orb Useful Restoration branch:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\"> Call of Flame: +15% Fire totem, Flame Shock, and Fire Nova damage, and extends <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock up to 9 s (with 3/3). <img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\"> Water Shield (3 orbs; 2% of your max mana per orb when hit or landing a crit, one orb Useful Restoration branch:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "every 3.5 s at most) and Awareness (5% of your mana regen continues while casting, per point). Community Totems: buff totems last longer and reach farther.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\"> every 3.5 s at most) and <img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\"> Awareness (5% of your mana regen continues while casting, per point). <span class=\"badge-src c\">Community</span> Totems: buff totems last longer and reach farther.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fire Nova is its own spell, no longer a totem. Totemic Call brings your totems to your feet; Totemic Recall retrieves them. The 25% mana refund: ⚠. Imbued weapons (Rockbiter, Flametongue, Frostbrand, Windfury): 60 minutes. Since Nov 10 they stack with weapon totems.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova is its own spell, no longer a totem. <img class=\"inline-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Call brings your totems to your feet; <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Recall retrieves them. The 25% mana refund: ⚠. Imbued weapons (Rockbiter, Flametongue, Frostbrand, Windfury): 60 minutes. Since Nov 10 they stack with weapon totems.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Orc Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/421cc76ce788.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blood Fury",
+            "Active · 15 s · 2 min",
+            "+10% Attack Power and Spell Power, without reducing healing received <span class=\"badge-src b\">Blizzard</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/48a8148ca0da.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shatter Curse",
+            "Active · 3 min",
+            "Removes curses and fears; −5% magic damage for 8 s <span class=\"badge-src c\">Community</span>."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5b2515a8e876.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Hardiness",
+            "Passive",
+            "−20% stun duration <span class=\"badge-src b\">Blizzard</span>."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Command (+5% pet damage) only affects Hunters and Warlocks.",
+        "rich": "Command (+5% pet damage) only affects Hunters and Warlocks.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Ability Catalog",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Talent",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Bolt",
+            "1, 8, 14, 20, 26, 32, 38, 44, 50, 56",
+            "Your main spell. 2.5 s cast time, less with Elemental Alacrity."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Chain Lightning",
+            "32, 40, 48, 56",
+            "Jumps between targets; no cooldown during Lightning Mastery."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flame Shock",
+            "10, 18, 28, 40, 52, 60",
+            "Your most efficient DoT; lasts longer with Call of Flame."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fire Nova",
+            "12, 22, 32, 42, 52",
+            "Dedicated AoE spell against groups."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earth Shock",
+            "Rank 1 at level 4",
+            "Interrupts for almost 0 mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Water Shield (Restoration talent)",
+            "Requires level 20 and 10 points in Restoration",
+            "0 mana; 2% max mana per orb."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Mastery (capstone talent)",
+            "Level 40",
+            "See section 1."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ghost Wolf and Totemic Recall",
+            "Level 20",
+            "Wolf for running; Totemic Recall retrieves your totems when finished."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "4. Rotation (1–60)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Levels 1 to 20",
+        "rich": "Levels 1 to 20",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Keep",
+        "rich": "1. Keep",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rockbiter Weapon and Lightning Shield up.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Rockbiter Weapon and <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield up.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Open with 2",
+        "rich": "2. Open with 2",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lightning Bolts while the mob approaches, then Flame Shock.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolts while the mob approaches, then <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. With two or more enemies, drop",
+        "rich": "3. With two or more enemies, drop",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Searing Totem and finish with melee hits to regenerate mana through Spirit. Levels 20 to 60 One-handed weapon and shield; stop fighting in melee. Control combo: Lightning Bolt + Flame Shock; when it gets close, Earthbind Totem (with Earthbound it roots them for 5 s), back up, and cast 2–3 more Lightning Bolts.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem and finish with melee hits to regenerate mana through Spirit. Levels 20 to 60 One-handed weapon and shield; stop fighting in melee. Control combo: Lightning Bolt + Flame Shock; when it gets close, <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"> Earthbind Totem (with Earthbound it roots them for 5 s), back up, and cast 2–3 more Lightning Bolts.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Camps of 3–4: Earthbind Totem, Magma Totem, and Fire Nova; then Chain Lightning with Lightning Mastery. Duo with a Warlock: since Nov 6 and Nov 10 their Voidwalker and Succubus have more health (~+15%), so they tank better for you. Blizzard",
+        "rich": "Camps of 3–4: Earthbind Totem, <img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"> Magma Totem, and <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova; then <img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> Chain Lightning with <img class=\"inline-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Mastery. Duo with a Warlock: since Nov 6 and Nov 10 their Voidwalker and Succubus have more health (~+15%), so they tank better for you. <span class=\"badge-src b\">Blizzard</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Key Weapons & Shields",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dungeons confirmed by Blizzard: Wailing Caverns, Blackfathom Deeps, Ragefire Chasm, Scarlet Monastery, Zul&#x27;Farrak, Blackrock Depths, and new ones like The Drowned City, Blackmaw Hold, Excavation Site: Wetlands, Alcaz Prison, The Shaper&#x27;s Terrace, and Deathless Marrow (Nov 6 and 9 hotfixes). Krol&#x27;dok Stronghold remains unconfirmed ⚠.",
+        "rich": "Dungeons confirmed by <span class=\"badge-src b\">Blizzard</span>: Wailing Caverns, Blackfathom Deeps, Ragefire Chasm, Scarlet Monastery, Zul&#x27;Farrak, Blackrock Depths, and new ones like The Drowned City, Blackmaw Hold, Excavation Site: Wetlands, Alcaz Prison, The Shaper&#x27;s Terrace, and Deathless Marrow (Nov 6 and 9 hotfixes). Krol&#x27;dok Stronghold remains unconfirmed ⚠.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Weapon / Shield",
+          "Where (original guide)"
+        ],
+        "rows": [
+          [
+            "10–17",
+            "Staff or mace from Orgrimmar / The Barrens",
+            "Ragefire Chasm quests."
+          ],
+          [
+            "18",
+            "Crescent Staff (25.4 DPS)",
+            "Leaders of the Fang quest, Wailing Caverns."
+          ],
+          [
+            "24–27",
+            "Rod of the Sleepwalker / shield from Blackfathom Deeps",
+            "Blackfathom Deeps."
+          ],
+          [
+            "34–39",
+            "Hypnotic Blade + orb or shield",
+            "Scarlet Monastery."
+          ],
+          [
+            "44–52",
+            "Gahz&#x27;rilla Fang and Zul&#x27;Farrak weapons",
+            "Zul&#x27;Farrak."
+          ],
+          [
+            "55–60",
+            "Pre-BiS weapons",
+            "Blackrock Depths and Blackmaw Hold."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Earthen Silk Slippers ( Spanish name ⚠ ) were granting more spell damage than intended; Blizzard fixed it on Nov 11 Blizzard.",
+        "rich": "Earthen Silk Slippers ( Spanish name ⚠ ) were granting more spell damage than intended; <span class=\"badge-src b\">Blizzard</span> fixed it on Nov 11 <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "6. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Training everything from 1 to 60 costs around 206-207 gold. Visit your trainer at key levels (4, 6, 8, 10, 12, 14, 18, 20, 22, 26, 28, 32, 38, 40, 44, 48, 50, 52, 56, and 60).",
+        "rich": "Training everything from 1 to 60 costs around 206-207 gold. Visit your trainer at key levels (4, 6, 8, 10, 12, 14, 18, 20, 22, 26, 28, 32, 38, 40, 44, 48, 50, 52, 56, and 60).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Totem",
+          "Up to Rank",
+          "Why"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Bolt, Chain Lightning, Flame Shock, Fire Nova",
+            "All ranks",
+            "100 % of your damage."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Wave, Lightning Shield, Searing Totem, Mana Spring Totem",
+            "All ranks",
+            "Healing and mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3a95a35cca4e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ghost Wolf, Totemic Recall, Purge",
+            "Single rank (Purge: Rank 1 until 32)",
+            "Enough for its role."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earth Shock, Frost Shock",
+            "Rank 1 only",
+            "Interrupt or slow with almost no mana."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rockbiter Weapon",
+            "Up to Rank 3 (Lvl 16)",
+            "From 20 onward you kill with lightning."
+          ],
+          [
+            "",
+            "Do not buy: Windfury Weapon, Flametongue Weapon, Frostbrand Weapon, Lesser Healing Wave, Stoneclaw Totem and Stoneskin Totem (Rank 2+), Sentry Totem, Windwall Totem, Far Sight",
+            "No ranks",
+            "Saves all that gold."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: quests at level 48 or higher grant gold; racial vendor mounts bind on pickup; minimum New gold since Nov 10 auction deposit at 1 copper. The level 40 mount: exact cost ⚠.",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: quests at level 48 or higher grant gold; racial vendor mounts bind on pickup; minimum New gold since Nov 10 auction deposit at 1 copper. The level 40 mount: exact cost ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (33 Elemental / 7 Enhancement / 11 Restoration)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order corrected and validated against the server's tree ( each row requires 5 more points than the previous one ).",
+        "rich": "Order corrected and validated against the server's tree ( each row requires 5 more points than the previous one ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concussion 5/5",
+            "+5 % damage to Lightning Bolt, Chain Lightning, and Earth Shock."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a8185f1b64e2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Alacrity 3/3",
+            "Reduced cast time on your lightning spells."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Convection 2/5",
+            "Lower mana cost."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e30d47e401f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Focus 1/1",
+            "10 % chance for your next damage spell to be free."
+          ],
+          [
+            "21–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/831f9626e2a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Convection 5/5",
+            "−10 % mana cost on Shocks and lightning spells."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of Flame 1/3 (change)",
+            "Fills the 15 points required for the next row."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a90f9c2b5929.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Eye of the Storm 3/3",
+            "70 % chance not to lose cast time when taking hits."
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8013c77ec6f6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earthbound 1/1",
+            "Earthbind Totem roots for 5 s."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of Flame 2/3",
+            "More damage and duration on Flame Shock."
+          ],
+          [
+            "30",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/fca2c11136f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of Thunder 1/1",
+            "+5 % critical strike chance with your lightning spells."
+          ],
+          [
+            "31–33",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/61535a09d23a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Overload 3/3",
+            "30 % chance for a free second bolt."
+          ],
+          [
+            "34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of Flame 3/3",
+            "+15 % Fire damage and 9 s longer Flame Shock."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/58add8d979b6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Fury 5/5",
+            "+100 % critical strike damage bonus."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/f9a4676b9f08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Mastery 1/1",
+            "See section 1."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trial by Fire 2/2",
+            "Fire Nova +20 % damage and shorter cooldown."
+          ],
+          [
+            "43–47",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tidal Focus 5/5 (Restoration)",
+            "−5 % mana cost on healing spells."
+          ],
+          [
+            "48–50",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Awareness 3/3",
+            "15 % of your mana regeneration continues while casting."
+          ],
+          [
+            "51–52",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/16ab6f1bc482.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Natural Grace 2/3",
+            "Less threat; completes the 10 points."
+          ],
+          [
+            "53",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Water Shield 1/1",
+            "Free mana when taking hits and crits."
+          ],
+          [
+            "54–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa7428490a67.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ancestral Knowledge 5/5 and Improved Lightning Shield 2/3 (Enhancement)",
+            "+10 % Intellect and more Lightning Shield damage."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Suggested: take the 11 Restoration points first ( Tidal Focus, Awareness, Natural Grace Alternative if you run out of mana leveling 2 and Water Shield at level 20) and then Elemental. You lose damage from 20 to 30, but you barely stop to drink.",
+        "rich": "<span class=\"badge-src n\">Suggested</span>: take the 11 Restoration points first ( Tidal Focus, Awareness, Natural Grace Alternative if you run out of mana leveling 2 and Water Shield at level 20) and then Elemental. You lose damage from 20 to 30, but you barely stop to drink.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Mining + Skinning ( or Herbalism + Alchemy ): ore and heavy leather to the Auction House; light and medium leather to the vendor. First Aid + Cooking: bandages save mana between fights.",
+        "rich": "Mining + Skinning ( or Herbalism + Alchemy ): ore and heavy leather to the Auction House; light and medium leather to the vendor. First Aid + Cooking: bandages save mana between fights.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard: Coarse Grinding Stone ( coarse grinding stone, name ⚠ ) now gives skill-ups up to 90 ( previously 75). Blacksmithing Blizzard: Journeyman Campfire Kit at Cooking 90; Tanning Rack at 125; Legacy talents exist. Unconfirmed ⚠:",
+        "rich": "<span class=\"badge-src b\">Blizzard</span>: Coarse Grinding Stone ( coarse grinding stone, name ⚠ ) now gives skill-ups up to 90 ( previously 75). Blacksmithing <span class=\"badge-src b\">Blizzard</span>: Journeyman Campfire Kit at Cooking 90; Tanning Rack at 125; Legacy talents exist. Unconfirmed ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Confirmed Expert at 10, Artisan at 25, and Legacy points per profession.",
+        "rich": "Confirmed Expert at 10, Artisan at 25, and Legacy points per profession.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Burst (Blood Fury + Lightning Mastery)",
+        "rich": "Macro 1 — Burst (Blood Fury + Lightning Mastery)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Lightning Mastery",
+        "rich": "#showtooltip Lightning Mastery",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Lightning Mastery",
+        "rich": "/cast Lightning Mastery",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Cheap interrupt",
+        "rich": "Macro 2 — Cheap interrupt",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Earth Shock",
+        "rich": "#showtooltip Earth Shock",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Earth Shock(Rango 1)",
+        "rich": "/cast Earth Shock(Rango 1)",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Earthbind Totem and Fire Nova",
+        "rich": "Macro 3 — Earthbind Totem and Fire Nova",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Fire Nova",
+        "rich": "#showtooltip Fire Nova",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=10 Earthbind Totem, Fire Nova",
+        "rich": "/castsequence reset=10 Earthbind Totem, Fire Nova",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Efficient opener",
+        "rich": "Macro 4 — Efficient opener",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Flame Shock",
+        "rich": "#showtooltip Flame Shock",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=6 Flame Shock, Searing Totem",
+        "rich": "/castsequence reset=6 Flame Shock, Searing Totem",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "10. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Shaman Elemental"
+        ],
+        "rows": [
+          [
+            "Plater Nameplates",
+            "Flame Shock timer and threat warning."
+          ],
+          [
+            "WeakAuras",
+            "Elemental Focus (Clearcasting), Water Shield orbs, Fire Nova cooldown."
+          ],
+          [
+            "OmniCC · Leatrix Plus · Questie · GatherMate2 · Auctionator · Baganator · Postal",
+            "Cooldown timers; fast loot; totem quests; ore veins and herbs; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Rockbiter Weapon",
+            "Rockbiter Weapon",
+            "Rockbiter Weapon"
+          ],
+          [
+            "Windfury Weapon",
+            "Windfury Weapon",
+            "Windfury Weapon"
+          ],
+          [
+            "Elemental Alacrity",
+            "Elemental Alacrity",
+            "Elemental Alacrity"
+          ],
+          [
+            "Call of Flame",
+            "Call of Flame",
+            "Call of Flame"
+          ],
+          [
+            "Earthbound",
+            "Earthbound",
+            "Earthbound"
+          ],
+          [
+            "Lightning Mastery",
+            "Lightning Mastery",
+            "Lightning Mastery"
+          ],
+          [
+            "Healing Wave",
+            "Healing Wave",
+            "Healing Wave"
+          ],
+          [
+            "Totemic Recall",
+            "Totemic Recall",
+            "Totemic Recall"
+          ],
+          [
+            "Mindfulness",
+            "Mindfulness",
+            "Mindfulness"
+          ],
+          [
+            "Shatter Curse",
+            "Break Curse",
+            "Shatter Curse"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 2 to 14, 2026), the WoW Forever database on Wowhead (names, icons, descriptions, and talent tree), and community guides. Revised: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 2 to 14, 2026), the WoW Forever database on Wowhead (names, icons, descriptions, and talent tree), and community guides. Revised: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

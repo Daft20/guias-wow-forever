@@ -1,0 +1,933 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Tauren 2H Arms Warrior (1–60 & Fury Lvl 60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Tauren 2H Arms Warrior (1–60 & Fury Lvl 60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Tauren Arms / Fury Warrior (DPS) (Horde), verified against official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). 2-handed melee DPS from 1 to 60 (31/20/0): Spear Strike (+15 Rage), Sweeping Strikes, 150% Mortal Strike, and transition to Fury at 60.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Tauren Arms / Fury Warrior (DPS) (Horde)</b>, verified against official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). 2-handed melee DPS from 1 to 60 (31/20/0): Spear Strike (+15 Rage), Sweeping Strikes, 150% Mortal Strike, and transition to Fury at 60.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Tauren Warrior"
+        ],
+        "rows": [
+          [
+            "<b>Key Arms buff (Dec 15):</b> Spear Strike now <b>generates +15 rage</b> and breaks physical absorbs. Mortal Strike increases to <b>150% weapon damage</b> and Enrage is reworked (30% after any hit).",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "2H Arms crushes dual-wield Fury between levels 10 and 39."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina gives 15 HP/pt, bandages and food +25%, and elixirs last 1 hour.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Much less time bandaging between pulls."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Warrior Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "How Arms / Fury (DPS) performs compared to the other Warrior specs in version 1.60.1:",
+        "rich": "How Arms / Fury (DPS) performs compared to the other Warrior specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Arms / Fury (DPS)</b>",
+            "S",
+            "S",
+            "S+",
+            "The best non-shield Warrior leveling path (10–60) with the option to switch to Fury 17/34/0 at 60."
+          ],
+          [
+            "<b>Protection (Tank)</b>",
+            "A+",
+            "S+",
+            "S+",
+            "Instant groups to tank all 34 dungeons with Vanguard and Shield Slam."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Tauren · Mulgore)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting point is Mulgore and your main capital is Thunder Bluff. Key weapon masters: Ansekhwa (Thunder Bluff: 1H/2H maces, staves, guns) and Hanashi (Orgrimmar: axes, bows).",
+        "rich": "Your starting point is <b>Mulgore</b> and your main capital is <b>Thunder Bluff</b>. Key weapon masters: Ansekhwa (Thunder Bluff: 1H/2H maces, staves, guns) and Hanashi (Orgrimmar: axes, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Heroic Strike, Battle Shout, Charge (4), Rend (4), Thunder Clap (6), Hamstring (8)",
+            "Always carry food, bandages, and the 2H weapon with the highest base damage."
+          ],
+          [
+            "<b>10–19</b>",
+            "Defensive Stance (10), Overpower (12), Tactical Mastery (14), Improved Rend, and Improved Charge",
+            "Rend in Forever scales with Attack Power and can critically strike."
+          ],
+          [
+            "<b>20–29</b>",
+            "Victory Rush (20, heals 10% after a kill), Spear Strike (25, +15 rage)",
+            "Spear Strike at 25 gives you rage instead of spending it."
+          ],
+          [
+            "<b>30–39</b>",
+            "Berserker Stance (30), Sweeping Strikes (30), Whirlwind (36), and Whirlwind Axe quest",
+            "On 2-mob pulls, Sweeping Strikes + Whirlwind deletes them instantly."
+          ],
+          [
+            "<b>40–60</b>",
+            "Mortal Strike (40, 150% weapon damage) + 20 pts in Fury (Cruelty 5/5, Enrage)",
+            "31/20/0 finish. At 60 you can swap to Fury 17/34/0 once you gather hit rating."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Tauren) & Synergy with Arms / Fury (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever `1.60.1.71542` client for Tauren (Horde):",
+        "rich": "Exact values verified in the WoW Forever `1.60.1.71542` client for <b>Tauren (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Arms / Fury (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>War Stomp</b>",
+            "Active (2 min CD): stuns up to 5 enemies within 8 yd for 2 s, ideal as an interrupt or breathing room to heal.",
+            "Stuns up to 5 enemies within 8 yd for 2 s. Use it as a spell interrupt or defensive breather."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/aguante.jpg\" alt=\"\" loading=\"lazy\"> <b>Stamina</b>",
+            "+5% total health (scales hugely with the Dec 1 change to 15 HP per point of Stamina).",
+            "+5% total health, even more valuable after the Dec 1 change to 15 HP per point of Stamina."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_15.png\" alt=\"\" loading=\"lazy\"> <b>Cultivation</b>",
+            "Allows you to duplicate a nearby herb even if you don't have Herbalism, multiplying income.",
+            "Duplicates a nearby herb even if you don't have Herbalism, stacked with the Dec 17 2x bonus."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Plainsrunning</b>",
+            "Increases speed by +2% every 5 s while running up to +60%, saving hours before the level 40 mount.",
+            "Increases your running speed up to +60% before buying the level 40 mount."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison of Horde races that can play Warrior:",
+        "rich": "<b>Quick comparison of <b>Horde</b> races that can play <b>Warrior</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Undead</b>",
+            "Will of the Forsaken",
+            "Will of the Forsaken, Cannibalize, Touch of the Grave",
+            "Tirisfal Glades"
+          ],
+          [
+            "<b>Tauren (your race)</b>",
+            "War Stomp",
+            "War Stomp, Stamina, Cultivation",
+            "Mulgore"
+          ],
+          [
+            "<b>Troll</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ],
+          [
+            "<b>Skyborne Windshaper</b>",
+            "Skysight",
+            "Wind Blessed, Skysight, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Warrior Arms / Fury (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Spear Strike generates +15 rage and deals bonus damage against mounted targets, dragons, giants, and absorb shields.",
+        "rich": "• <b>Spear Strike</b> generates <b>+15 rage</b> and deals bonus damage against mounted targets, dragons, giants, and absorb shields.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mortal Strike increases to 150% weapon damage after the Dec 15 maintenance.",
+        "rich": "• <b>Mortal Strike</b> increases to <b>150% weapon damage</b> after the Dec 15 maintenance.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Victory Rush (20) heals you for 10% after every kill, easing the Warrior's classic weak spot.",
+        "rich": "• <b>Victory Rush</b> (20) heals you for 10% after every kill, easing the Warrior's classic weak spot.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Tactical Mastery is baseline starting at level 14 so you can stance-dance without losing all your rage.",
+        "rich": "• <b>Tactical Mastery</b> is baseline starting at level 14 so you can stance-dance without losing all your rage.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 1–24 (single target)",
+        "rich": "<b>Lvl 1–24 (single target)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Charge → Rend (if it lives 9 s+) → Overpower whenever it lights up → Heroic Strike with excess rage. Use Victory Rush after every kill.",
+        "rich": "Charge → Rend (if it lives 9 s+) → Overpower whenever it lights up → Heroic Strike with excess rage. Use Victory Rush after every kill.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 25–39 (2+ enemies)",
+        "rich": "<b>Lvl 25–39 (2+ enemies)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Charge → Spear Strike (+15 rage) → Sweeping Strikes → Whirlwind (from 36) → Overpower and Heroic Strike.",
+        "rich": "Charge → <b>Spear Strike</b> (+15 rage) → <b>Sweeping Strikes</b> → <b>Whirlwind</b> (from 36) → Overpower and Heroic Strike.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 40–60 (single target and bosses)",
+        "rich": "<b>Lvl 40–60 (single target and bosses)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Charge → Spear Strike → Mortal Strike on cooldown → Rend to proc Taste for Blood → Overpower → Execute below 20% health.",
+        "rich": "Charge → <b>Spear Strike</b> → <b>Mortal Strike</b> on cooldown → <b>Rend</b> to proc Taste for Blood → <b>Overpower</b> → <b>Execute</b> below 20% health.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Warrior) tab above 1-to-1. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Warrior)</b> tab above <b>1-to-1</b>. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–12</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_gouge.png\" alt=\"\" loading=\"lazy\"> <b>Improved Rend</b> (3/3)",
+            "Increases the bleed damage of Rend by 35%."
+          ],
+          [
+            "<b>13–14</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_parry.png\" alt=\"\" loading=\"lazy\"> <b>Deflection</b> (2/5)",
+            "Increases your parry chance by 5%."
+          ],
+          [
+            "<b>15–16</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_charge.png\" alt=\"\" loading=\"lazy\"> <b>Improved Charge</b> (2/2)",
+            "Increases the rage generated by Charge by 6."
+          ],
+          [
+            "<b>17–19</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_enchantarmor.png\" alt=\"\" loading=\"lazy\"> <b>Improved Tactical Mastery</b> (3/3)",
+            "Allows Tactical Mastery to retain up to 15 additional rage when switching stances."
+          ],
+          [
+            "<b>20</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofstamina.png\" alt=\"\" loading=\"lazy\"> <b>Anger Management</b> (1/1)",
+            "Generates 1 rage every 3s in combat and reduces rage decay out of combat by 30%."
+          ],
+          [
+            "<b>21–23</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_backstab.png\" alt=\"\" loading=\"lazy\"> <b>Deep Wounds</b> (3/3)",
+            "Your critical strikes bleed the target for 60% of your average melee weapon damage over 12s."
+          ],
+          [
+            "<b>24</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_05.png\" alt=\"\" loading=\"lazy\"> <b>Improved Overpower</b> (1/2)",
+            "Increases the critical strike chance of Overpower by 50%."
+          ],
+          [
+            "<b>25</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_spear_01.png\" alt=\"\" loading=\"lazy\"> <b>Spear Strike</b> (1/1)",
+            "Brutal strike dealing 75% weapon damage. Deals an extra 75% weapon damage against giants, dragonkin, and mounted targets (dismounting them)."
+          ],
+          [
+            "<b>26–27</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\"> <b>Impale</b> (2/2)",
+            "Increases the critical strike damage bonus of your abilities by 20%."
+          ],
+          [
+            "<b>28–29</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_axe_09.png\" alt=\"\" loading=\"lazy\"> <b>Two-Handed Weapon Specialization</b> (2/3)",
+            "Increases damage dealt with two-handed melee weapons by 6%."
+          ],
+          [
+            "<b>30</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_slicedice.png\" alt=\"\" loading=\"lazy\"> <b>Sweeping Strikes</b> (1/1)",
+            "Your next 5 melee attacks strike an additional nearby enemy."
+          ],
+          [
+            "<b>31–35</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/garrison_weaponupgrade.png\" alt=\"\" loading=\"lazy\"> <b>Weapon Master</b> (5/5)",
+            "Melee attacks gain bonuses by weapon type. Axe/Polearm: +5% crit. Mace/Staff: ignore 15% armor. Sword: 5% chance for an extra attack."
+          ],
+          [
+            "<b>36–37</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_sword_01.png\" alt=\"\" loading=\"lazy\"> <b>Taste for Blood</b> (2/2)",
+            "Main-hand melee attacks against enemies afflicted by Rend have a 20% chance to enable Overpower."
+          ],
+          [
+            "<b>38–39</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_decisivestrike.png\" alt=\"\" loading=\"lazy\"> <b>Improved Slam</b> (2/2)",
+            "Reduces Slam cooldown by 0.5s, cast time and GCD, and prevents Slam from resetting your melee swing timer."
+          ],
+          [
+            "<b>40</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_savageblow.png\" alt=\"\" loading=\"lazy\"> <b>Mortal Strike</b> (1/1)",
+            "A vicious strike dealing weapon damage plus 85 and reducing healing received by the target by 50% for 10s."
+          ],
+          [
+            "<b>41–45</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Cruelty</b> (5/5)",
+            "Increases your melee critical strike chance by 5%."
+          ],
+          [
+            "<b>46–50</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_stoneclawtotem.png\" alt=\"\" loading=\"lazy\"> <b>Unbridled Wrath</b> (5/5)",
+            "Gives a 60% chance to generate 1 extra rage when dealing melee weapon damage."
+          ],
+          [
+            "<b>51</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_deathscream.png\" alt=\"\" loading=\"lazy\"> <b>Piercing Howl</b> (1/1)",
+            "Dazes all enemies within 10 yd, slowing movement speed by 50% for 6s."
+          ],
+          [
+            "<b>52–54</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_summonimp.png\" alt=\"\" loading=\"lazy\"> <b>Blood Craze</b> (3/3)",
+            "Regenerates 3% of your total health over 6s after taking a critical strike or a single hit over 20% max HP."
+          ],
+          [
+            "<b>55–59</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unholyfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Enrage</b> (5/5)",
+            "30% chance to deal 10% more physical damage for 12s after taking any damaging attack."
+          ],
+          [
+            "<b>60</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_bloodfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Reckless Strikes</b> (1/1)",
+            "Your next 4 melee attacks generate 5 additional rage. Lasts 8s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: DPS and SLOW 2H weapon speed (3.3–3.8) → Strength → Stamina → Agility/Crit.",
+        "rich": "• Priority: DPS and SLOW 2H weapon speed (3.3–3.8) → Strength → Stamina → Agility/Crit.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• With Weapon Master (45): Axe (+5% crit), Mace (ignores 15% armor), Sword (5% extra hit).",
+        "rich": "• With <b>Weapon Master</b> (45): Axe (+5% crit), Mace (ignores 15% armor), Sword (5% extra hit).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Always apply a sharpening stone to your weapon for cheap flat damage.",
+        "rich": "• Always apply a sharpening stone to your weapon for cheap flat damage.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Mortal Strike, Spear Strike, Whirlwind, Overpower, Rend, Charge, Battle Shout, Victory Rush, and Execute."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Hamstring, Thunder Clap (if pure DPS), and Mocking Blow."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "High-rank shield abilities if you aren't going to tank."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Kodo in Mulgore (Lvl 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Tauren: Herbalism + Alchemy (Cultivation duplicates nearby herbs on top of the Dec 17 2x bonus = fast gold).",
+        "rich": "• <b>Recommended professions for Tauren:</b> Herbalism + Alchemy (Cultivation duplicates nearby herbs on top of the Dec 17 2x bonus = fast gold).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Sharpening stones, max First Aid bandages, Elixir of Strength/Stamina (1 h), and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Sharpening stones, max First Aid bandages, Elixir of Strength/Stamina (1 h), and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Tauren (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dedicated route starting from Mulgore toward Thunder Bluff, optimized to leverage your Horde racials and dungeons:",
+        "rich": "Dedicated route starting from <b>Mulgore</b> toward <b>Thunder Bluff</b>, optimized to leverage your <b>Horde</b> racials and dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Mulgore</b>",
+            "Camp Narache → Bloodhoof Village → Thunder Bluff. Take advantage of Plainsrunning on long stretches."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>The Barrens (north)</b>",
+            "The Crossroads, Ragefire Chasm (13–18), and Wailing Caverns (17–22) gear you up without leaving Kalimdor."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>The Barrens (South) → Stonetalon Mountains / Ashenvale</b>",
+            "Quest chains and Shadowfang Keep (22–26) / Blackfathom Deeps (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Hillsbrad Foothills / Arathi Highlands</b>",
+            "Shimmering Flats in Thousand Needles and Scarlet Monastery wings (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Desolace / Feralas</b>",
+            "Gather every extra herb with Cultivation to fund your riding effortlessly."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests for raw gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Hyjal Summit, and Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — War Stomp (2 s stun in 8 yd area)",
+        "rich": "<b>Macro 1 — War Stomp (2 s stun in 8 yd area)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip War Stomp",
+        "rich": "#showtooltip War Stomp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast War Stomp",
+        "rich": "/cast War Stomp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Charge + auto-attack",
+        "rich": "<b>Macro 2 — Charge + auto-attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Charge",
+        "rich": "#showtooltip Charge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Charge",
+        "rich": "/cast Charge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mortal Strike with auto-attack",
+        "rich": "<b>Macro 3 — Mortal Strike with auto-attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Mortal Strike",
+        "rich": "#showtooltip Mortal Strike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Mortal Strike",
+        "rich": "/cast Mortal Strike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — 1v2 Combo (Sweeping Strikes + Whirlwind)",
+        "rich": "<b>Macro 4 — 1v2 Combo (Sweeping Strikes + Whirlwind)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sweeping Strikes",
+        "rich": "#showtooltip Sweeping Strikes",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Battle Stance",
+        "rich": "/cast Battle Stance",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sweeping Strikes",
+        "rich": "/cast Sweeping Strikes",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Instant swap to Overpower",
+        "rich": "<b>Macro 5 — Instant swap to Overpower</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Overpower",
+        "rich": "#showtooltip Overpower",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Battle Stance",
+        "rich": "/cast Battle Stance",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Overpower",
+        "rich": "/cast Overpower",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Auto-attack Execute",
+        "rich": "<b>Macro 6 — Auto-attack Execute</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Execute",
+        "rich": "#showtooltip Execute",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Execute",
+        "rich": "/cast Execute",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Plainsrunning (extended run without a mount)",
+        "rich": "<b>Macro 7 — Plainsrunning (extended run without a mount)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Plainsrunning",
+        "rich": "#showtooltip Plainsrunning",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Plainsrunning",
+        "rich": "/cast Plainsrunning",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeaponSwingTimer (mandatory so you don't clip your white swing), ThreatClassic2, Questie, and WeakAuras.",
+        "rich": "• <b>Recommended addons:</b> WeaponSwingTimer (mandatory so you don't clip your white swing), ThreatClassic2, Questie, and WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Golpe mortal</b>",
+            "Mortal Strike"
+          ],
+          [
+            "<b>Lanzazo</b>",
+            "Spear Strike"
+          ],
+          [
+            "<b>Golpes de barrido</b>",
+            "Sweeping Strikes"
+          ],
+          [
+            "<b>Torbellino</b>",
+            "Whirlwind"
+          ],
+          [
+            "<b>Ataque de la victoria</b>",
+            "Victory Rush"
+          ],
+          [
+            "<b>Abrumar</b>",
+            "Overpower"
+          ],
+          [
+            "<b>Pisotón de guerra</b>",
+            "Tauren racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Aguante</b>",
+            "Tauren racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Arms Master Guide, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Arms Master Guide, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

@@ -1,0 +1,849 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Tauren Shaman Enhancement (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Tauren Shaman Enhancement (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Tauren Shaman Enhancement (DPS) (Horde), verified with official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Fast melee DPS (17/26/8): no totem twisting, Stormstrike at 25 (8 s CD), Windfury at 30, and improved Maelstrom Weapon.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Tauren Shaman Enhancement (DPS) (Horde)</b>, verified with official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Fast melee DPS (17/26/8): no totem twisting, Stormstrike at 25 (8 s CD), Windfury at 30, and improved Maelstrom Weapon.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Tauren Shaman"
+        ],
+        "rows": [
+          [
+            "<b>Maelstrom Weapon & Windfury Totem (Dec 1–7):</b> Maelstrom Weapon adds up to +9% spell hit and +15% Lightning Bolt damage at 5 stacks. Windfury Totem fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–7</span>",
+            "Your instant bolts almost never miss and scale much better."
+          ],
+          [
+            "<b>December baseline (Dec 11–18):</b> elixirs last 1 hour, Stamina 15 HP/pt, and camping without overwriting buffs.",
+            "<span class=\"badge-src b\">Blizzard Dec 11–18</span>",
+            "Fewer stops on long routes."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Shaman Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Enhancement (DPS) performs compared to the other Shaman specs in version 1.60.1:",
+        "rich": "Here is how Enhancement (DPS) performs compared to the other Shaman specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Enhancement (DPS)</b>",
+            "S",
+            "S",
+            "A+",
+            "The most comfortable way to level a Shaman from 1 to 60 without relying on water."
+          ],
+          [
+            "<b>Elemental (DPS)</b>",
+            "A",
+            "S",
+            "S+",
+            "Massive magical burst after the 50% mana cost reduction to Call of Thunder (Dec 7)."
+          ],
+          [
+            "<b>Restoration (Healer)</b>",
+            "B",
+            "S+",
+            "S+",
+            "Top raid healer after the buffs to Riptide and Chain Heal (Dec 15)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Tauren · Mulgore)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting point is Mulgore and your main capital is Thunder Bluff. Key weapon masters: Ansekhwa (Thunder Bluff: 1H/2H maces, staves, guns) and Hanashi (Orgrimmar: axes, bows).",
+        "rich": "Your starting point is <b>Mulgore</b> and your main capital is <b>Thunder Bluff</b>. Key weapon masters: Ansekhwa (Thunder Bluff: 1H/2H maces, staves, guns) and Hanashi (Orgrimmar: axes, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–19</b>",
+            "Lightning Bolt, Earth Shock (4), Earth (4) and Fire (10) Totems, Lightning Shield (8)",
+            "Use Rockbiter Weapon or Flametongue Weapon while you don't have Windfury."
+          ],
+          [
+            "<b>20–29</b>",
+            "Ghost Wolf (20), Water Totem (20), <b>Stormstrike</b> (25, 8 s CD)",
+            "Instant and indoor Ghost Wolf if you take its talents."
+          ],
+          [
+            "<b>30–39</b>",
+            "Windfury Weapon (30), Air Totem (30), Maelstrom Weapon",
+            "Your damage skyrockets with every Windfury proc."
+          ],
+          [
+            "<b>40–60</b>",
+            "Farseer's Rage + 8 Restoration (Tidal Focus) + 17 Elemental",
+            "17/26/8 finish ready for dungeons and raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Tauren) & Synergy with Enhancement (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever `1.60.1.71542` client for Tauren (Horde):",
+        "rich": "Exact values verified in the WoW Forever `1.60.1.71542` client for <b>Tauren (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Enhancement (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>War Stomp</b>",
+            "Active (2 min CD): stuns up to 5 enemies within 8 yd for 2 s, ideal as an interrupt or breathing room to heal.",
+            "Stuns up to 5 enemies within 8 yd for 2 s. Use it as a spell interrupt or defensive breather."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/aguante.jpg\" alt=\"\" loading=\"lazy\"> <b>Stamina</b>",
+            "+5% total health (scales hugely with the Dec 1 change to 15 HP per point of Stamina).",
+            "+5% total health, even more valuable after the Dec 1 change to 15 HP per point of Stamina."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_15.png\" alt=\"\" loading=\"lazy\"> <b>Cultivation</b>",
+            "Allows you to duplicate a nearby herb even if you don't have Herbalism, multiplying income.",
+            "Duplicates a nearby herb even if you don't have Herbalism, stacked with the Dec 17 2x bonus."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Plainsrunning</b>",
+            "Increases speed by +2% every 5 s while running up to +60%, saving hours before the level 40 mount.",
+            "Increases your running speed up to +60% before buying the level 40 mount."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison of Horde races that can play Shaman:",
+        "rich": "<b>Quick comparison of <b>Horde</b> races that can play <b>Shaman</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Tauren (your race)</b>",
+            "War Stomp",
+            "War Stomp, Stamina, Cultivation",
+            "Mulgore"
+          ],
+          [
+            "<b>Troll</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ],
+          [
+            "<b>Skyborne Windshaper</b>",
+            "Skysight",
+            "Wind Blessed, Skysight, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Shaman Enhancement (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Windfury Totem is a passive party aura in Forever (no more totem twisting).",
+        "rich": "• <b>Windfury Totem</b> is a passive party aura in Forever (no more totem twisting).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Stormstrike drops to level 25 with an 8 s cooldown and empowers your next Bolt or Shock.",
+        "rich": "• <b>Stormstrike</b> drops to level 25 with an 8 s cooldown and empowers your next Bolt or Shock.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Mental Dexterity converts 100% of your Intellect into Attack Power.",
+        "rich": "• <b>Mental Dexterity</b> converts 100% of your Intellect into Attack Power.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Before combat",
+        "rich": "<b>Before combat</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Imbued weapon (Rockbiter/Flametongue from 1–29, Windfury from 30+) and Lightning Shield always active.",
+        "rich": "Imbued weapon (Rockbiter/Flametongue from 1–29, Windfury from 30+) and Lightning Shield always active.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 25–60 (single target)",
+        "rich": "<b>Lvl 25–60 (single target)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Drop Searing Totem → Stormstrike on cooldown → Lightning Bolt at 5 stacks of Maelstrom Weapon → Earth/Flame Shock. Use Totemic Recall at the end to recover mana.",
+        "rich": "Drop <b>Searing Totem</b> → <b>Stormstrike</b> on cooldown → <b>Lightning Bolt</b> at 5 stacks of <b>Maelstrom Weapon</b> → <b>Earth/Flame Shock</b>. Use <b>Totemic Recall</b> at the end to recover mana.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches 1-to-1 with the N Window Calculator (Shaman) tab above. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches <b>1-to-1</b> with the <b>N Window Calculator (Shaman)</b> tab above. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderbolt.png\" alt=\"\" loading=\"lazy\"> <b>Thundering Strikes</b> (5/5)",
+            "Increases your critical strike chance with all spells and attacks by 5%."
+          ],
+          [
+            "<b>15–17</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_mentalquickness.jpg\" alt=\"\" loading=\"lazy\"> <b>Mental Dexterity</b> (3/3)",
+            "Increases your attack power by 100% of your Intellect."
+          ],
+          [
+            "<b>18–20</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_grimward.jpg\" alt=\"\" loading=\"lazy\"> <b>Ancestral Knowledge</b> (3/5)",
+            "Increases your Intellect by 10%."
+          ],
+          [
+            "<b>21</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_elementalabsorption.jpg\" alt=\"\" loading=\"lazy\"> <b>Shamanistic Focus</b> (1/1)",
+            "Reduces the mana cost of Shock spells and Lightning Shield by 45%."
+          ],
+          [
+            "<b>22–24</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_flametounge.jpg\" alt=\"\" loading=\"lazy\"> <b>Elemental Weapons</b> (3/3)",
+            "Boosts Rockbiter AP by 20%, Windfury effect by 40%, and Flametongue/Frostbrand damage by 15%."
+          ],
+          [
+            "<b>25</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_shaman_stormstrike.jpg\" alt=\"\" loading=\"lazy\"> <b>Stormstrike</b> (1/1)",
+            "Deals 100% weapon damage and boosts your next Lightning Bolt, Chain Lightning, or Earth Shock damage by 20% for 12s."
+          ],
+          [
+            "<b>26–27</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_spiritwolf.png\" alt=\"\" loading=\"lazy\"> <b>Improved Ghost Wolf</b> (2/2)",
+            "Reduces Ghost Wolf cast time by 3.0s and allows it to be used indoors."
+          ],
+          [
+            "<b>28–29</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_ghoulfrenzy.png\" alt=\"\" loading=\"lazy\"> <b>Flurry</b> (2/5)",
+            "Increases attack speed by 30% for your next 3 swings after landing a melee crit."
+          ],
+          [
+            "<b>30–31</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shaman_improvedstormstrike.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Stormstrike</b> (2/2)",
+            "Stormstrike grants 50% mana regen while casting for 15s and resets its cooldown whenever you dodge or parry."
+          ],
+          [
+            "<b>32</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_parry.png\" alt=\"\" loading=\"lazy\"> <b>Spirit Weapons</b> (1/1)",
+            "Grants Parry, lowers threat by 30% without Rockbiter, and raises threat by 30% while Rockbiter is active."
+          ],
+          [
+            "<b>33–37</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_manarecharge.jpg\" alt=\"\" loading=\"lazy\"> <b>Tidal Focus</b> (5/5)",
+            "Cuts healing mana cost by 5% and increases chance to hit by 5%."
+          ],
+          [
+            "<b>38–40</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Awareness / Totemic Mastery</b> (3/3)",
+            "Allows 50% of your mana regeneration to continue while casting."
+          ],
+          [
+            "<b>41–42</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Mental Quickness</b> (2/2)",
+            "Increases your spell damage and healing by up to 30% of your Intellect."
+          ],
+          [
+            "<b>43</b>",
+            "Enhancement",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shaman_maelstromweapon.jpg\" alt=\"\" loading=\"lazy\"> <b>Maelstrom Weapon</b> (1/5)",
+            "Melee hits have a chance (based on weapon speed) to cut cast time and mana cost of your next Lightning Bolt by 20%. Stacks up to 5 times for 30s."
+          ],
+          [
+            "<b>44–48</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_earthshock.jpg\" alt=\"\" loading=\"lazy\"> <b>Concussion</b> (5/5)",
+            "Increases damage dealt by Lightning Bolt, Chain Lightning, and Earth Shock by 5%."
+          ],
+          [
+            "<b>49–51</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_immolation.png\" alt=\"\" loading=\"lazy\"> <b>Call of Flame</b> (3/3)",
+            "Increases damage from Fire totems, Flame Shock, and Fire Nova by 15% and extends Flame Shock by 9s."
+          ],
+          [
+            "<b>52–54</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_elementaldevastation.jpg\" alt=\"\" loading=\"lazy\"> <b>Elemental Devastation</b> (3/3)",
+            "Direct spell crits increase your melee crit chance by 9% for 10s."
+          ],
+          [
+            "<b>55</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_manaburn.png\" alt=\"\" loading=\"lazy\"> <b>Elemental Focus</b> (1/1)",
+            "10% chance to enter Clearcasting after any Nature, Fire, or Frost damage spell, reducing your next damage spell's mana cost by 100%."
+          ],
+          [
+            "<b>56–58</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_frostward.png\" alt=\"\" loading=\"lazy\"> <b>Reverberation</b> (3/5)",
+            "Reduces the cooldown of your Shock spells by 1.0s."
+          ],
+          [
+            "<b>59–60</b>",
+            "Elemental",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_fire_sealoffire.png\" alt=\"\" loading=\"lazy\"> <b>Trial by Fire</b> (2/2)",
+            "Increases Fire Nova damage by 20%, cuts its cooldown by 4s, and extends Magma Totem duration by 20s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Strength → Agility → Intellect (scales to AP with Mental Dexterity) → Stamina.",
+        "rich": "• Priority: Strength → Agility → Intellect (scales to AP with Mental Dexterity) → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Look for a slow main-hand weapon for Windfury.",
+        "rich": "• Look for a slow main-hand weapon for Windfury.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Stormstrike, Lightning Bolt, Earth/Flame Shocks, Lightning Shield, Weapon Imbues, and Healing Wave."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "High ranks of Chain Lightning or situational totems."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Kodo in Mulgore (Lvl 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Tauren: Herbalism + Alchemy (Cultivation duplicates nearby herbs on top of the Dec 17 2x bonus = fast gold).",
+        "rich": "• <b>Recommended professions for Tauren:</b> Herbalism + Alchemy (Cultivation duplicates nearby herbs on top of the Dec 17 2x bonus = fast gold).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camping: Strength/Agility Elixir (1 hour), bandages, cheap water, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camping:</b> Strength/Agility Elixir (1 hour), bandages, cheap water, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Tauren (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dedicated route starting from Mulgore toward Thunder Bluff, optimized to leverage your Horde racials and dungeons:",
+        "rich": "Dedicated route starting from <b>Mulgore</b> toward <b>Thunder Bluff</b>, optimized to leverage your <b>Horde</b> racials and dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Mulgore</b>",
+            "Camp Narache → Bloodhoof Village → Thunder Bluff. Take advantage of Plainsrunning on long stretches."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>The Barrens (north)</b>",
+            "The Crossroads, Ragefire Chasm (13–18), and Wailing Caverns (17–22) gear you up without leaving Kalimdor."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>The Barrens (South) → Stonetalon Mountains / Ashenvale</b>",
+            "Quest chains and Shadowfang Keep (22–26) / Blackfathom Deeps (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Hillsbrad Foothills / Arathi Highlands</b>",
+            "Shimmering Flats in Thousand Needles and Scarlet Monastery wings (30–40)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Desolace / Feralas</b>",
+            "Gather every extra herb with Cultivation to fund your riding effortlessly."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests for raw gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Hyjal Summit, and Barrow Deeps."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — War Stomp (2 s stun in 8 yd area)",
+        "rich": "<b>Macro 1 — War Stomp (2 s stun in 8 yd area)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip War Stomp",
+        "rich": "#showtooltip War Stomp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast War Stomp",
+        "rich": "/cast War Stomp",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Mouseover Earth Shock interrupt",
+        "rich": "<b>Macro 2 — Mouseover Earth Shock interrupt</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Earth Shock",
+        "rich": "#showtooltip Earth Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Earth Shock",
+        "rich": "/cast [@mouseover,harm,nodead][] Earth Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Stormstrike + auto-attack",
+        "rich": "<b>Macro 3 — Stormstrike + auto-attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stormstrike",
+        "rich": "#showtooltip Stormstrike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Stormstrike",
+        "rich": "/cast Stormstrike",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Mouseover Lesser Healing Wave",
+        "rich": "<b>Macro 4 — Mouseover Lesser Healing Wave</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Lesser Healing Wave",
+        "rich": "#showtooltip Lesser Healing Wave",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Lesser Healing Wave",
+        "rich": "/cast [@mouseover,help,nodead][@player] Lesser Healing Wave",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Mouseover Flame Shock",
+        "rich": "<b>Macro 5 — Mouseover Flame Shock</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Flame Shock",
+        "rich": "#showtooltip Flame Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Flame Shock",
+        "rich": "/cast [@mouseover,harm,nodead][] Flame Shock",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Plainsrunning (extended run without mount)",
+        "rich": "<b>Macro 6 — Plainsrunning (extended run without mount)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Plainsrunning",
+        "rich": "#showtooltip Plainsrunning",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Plainsrunning",
+        "rich": "/cast Plainsrunning",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeakAuras (to track the 5 stacks of Maelstrom Weapon), TotemTimers, ThreatClassic2, and Questie.",
+        "rich": "• <b>Recommended addons:</b> WeakAuras (to track the 5 stacks of Maelstrom Weapon), TotemTimers, ThreatClassic2, and Questie.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Golpe de tormenta</b>",
+            "Stormstrike"
+          ],
+          [
+            "<b>Arma vorágine</b>",
+            "Maelstrom Weapon"
+          ],
+          [
+            "<b>Lobo fantasmal</b>",
+            "Ghost Wolf"
+          ],
+          [
+            "<b>Regreso totémico</b>",
+            "Totemic Recall"
+          ],
+          [
+            "<b>Choque de tierra</b>",
+            "Earth Shock"
+          ],
+          [
+            "<b>Descarga de relámpagos</b>",
+            "Lightning Bolt"
+          ],
+          [
+            "<b>Pisotón de guerra</b>",
+            "Tauren racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Aguante</b>",
+            "Tauren racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Master Shaman Guide, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Master Shaman Guide, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

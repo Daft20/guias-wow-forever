@@ -239,7 +239,7 @@
       {
         "type": "line",
         "plain": "Comunidad : Descarga de Escarcha ralentiza,",
-        "rich": "<span class=\"badge-src c\">Comunidad</span>: Descarga de Escarcha ralentiza, <img class=\"inline-ic\" src=\"assets/pdf-icons/4511a97f03b4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: Descarga de Escarcha ralentiza,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -260,7 +260,7 @@
       {
         "type": "line",
         "plain": "ralentización en congelación y",
-        "rich": "ralentización en congelación y <img class=\"inline-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "ralentización en congelación y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -450,35 +450,35 @@
       {
         "type": "line",
         "plain": "con",
-        "rich": "con <img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Bola de Fuego y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Bola de Fuego y <img class=\"inline-ic\" src=\"assets/pdf-icons/068201338d0b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0d738486b34c.jpeg\" alt=\"\" loading=\"lazy\"> Bola de Fuego y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Armadura de Escarcha. Al 4 llegan",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/068201338d0b.jpeg\" alt=\"\" loading=\"lazy\"> Armadura de Escarcha. Al 4 llegan <img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/068201338d0b.jpeg\" alt=\"\" loading=\"lazy\"> Armadura de Escarcha. Al 4 llegan",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Descarga de Escarcha y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de Escarcha y <img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de Escarcha y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Crear agua; al 6,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\"> Crear agua; al 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/33fa8d8e17f4.jpeg\" alt=\"\" loading=\"lazy\"> Crear agua; al 6,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -492,14 +492,14 @@
       {
         "type": "line",
         "plain": "Conjurar comida; al 8,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\"> Conjurar comida; al 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/71a63c47c235.jpeg\" alt=\"\" loading=\"lazy\"> Conjurar comida; al 8,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Polimorfia. Mantén",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"> Polimorfia. Mantén <img class=\"inline-ic\" src=\"assets/pdf-icons/d3d4888b6a10.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0e54bf5318c7.jpeg\" alt=\"\" loading=\"lazy\"> Polimorfia. Mantén",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -527,7 +527,7 @@
       {
         "type": "line",
         "plain": "Evocación y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\"> Evocación y <img class=\"inline-ic\" src=\"assets/pdf-icons/13008abd2321.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\"> Evocación y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -541,21 +541,21 @@
       {
         "type": "line",
         "plain": "Nivel 20:",
-        "rich": "Nivel 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 20:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Lanza de hielo,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo, <img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\"> Lanza de hielo,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Traslación,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\"> Traslación, <img class=\"inline-ic\" src=\"assets/pdf-icons/e0406f5a4e9a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\"> Traslación,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -569,28 +569,28 @@
       {
         "type": "line",
         "plain": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28.",
-        "rich": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28. <img class=\"inline-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 20–30: Trizar al 25, Bloqueo de hielo al 28.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Contrahechizo y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo y <img class=\"inline-ic\" src=\"assets/pdf-icons/d4fe9748cf1d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Explosión de Escarcha al 24,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4fe9748cf1d.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Escarcha al 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/740c3a41b86e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4fe9748cf1d.jpeg\" alt=\"\" loading=\"lazy\"> Explosión de Escarcha al 24,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Cono de frío al 26,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/740c3a41b86e.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío al 26, <img class=\"inline-ic\" src=\"assets/pdf-icons/068201338d0b.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/740c3a41b86e.jpeg\" alt=\"\" loading=\"lazy\"> Cono de frío al 26,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -618,7 +618,7 @@
       {
         "type": "line",
         "plain": "Nivel 30–40:",
-        "rich": "Nivel 30–40: <img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 30–40:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -632,7 +632,7 @@
       {
         "type": "line",
         "plain": "Nivel 40–60:",
-        "rich": "Nivel 40–60: <img class=\"inline-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 40–60:",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -658,7 +658,7 @@
       {
         "type": "line",
         "plain": "Dedos de Escarcha y el nuevo",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha y el nuevo <img class=\"inline-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha y el nuevo",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -679,7 +679,7 @@
       {
         "type": "line",
         "plain": "Bloqueo de hielo es un talento (fila 4 de Escarcha).",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/36659ecc8bcd.jpeg\" alt=\"\" loading=\"lazy\"> Bloqueo de hielo es un talento ( fila 4 de Escarcha ). <img class=\"inline-ic\" src=\"assets/pdf-icons/a54ad0f12cf1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/36659ecc8bcd.jpeg\" alt=\"\" loading=\"lazy\"> Bloqueo de hielo es un talento ( fila 4 de Escarcha ).",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -700,21 +700,21 @@
       {
         "type": "line",
         "plain": "Arcano tiene",
-        "rich": "Arcano tiene <img class=\"inline-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Arcano tiene",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tromba de misiles y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8bcfad7e5a99.jpeg\" alt=\"\" loading=\"lazy\"> Tromba de misiles y <img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8bcfad7e5a99.jpeg\" alt=\"\" loading=\"lazy\"> Tromba de misiles y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Cólera Arcana; Fuego tiene",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\"> Cólera Arcana; Fuego tiene <img class=\"inline-ic\" src=\"assets/pdf-icons/772010dacedd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/855785bddf41.jpeg\" alt=\"\" loading=\"lazy\"> Cólera Arcana; Fuego tiene",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -728,7 +728,7 @@
       {
         "type": "line",
         "plain": "Explosión Arcana,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"> Explosión Arcana, <img class=\"inline-ic\" src=\"assets/pdf-icons/8bcfad7e5a99.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/851ad3e12cf9.jpeg\" alt=\"\" loading=\"lazy\"> Explosión Arcana,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -983,7 +983,7 @@
       {
         "type": "line",
         "plain": "1. Abre con",
-        "rich": "1. Abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/29e8fe53eaef.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Abre con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1004,14 +1004,14 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/9874072147e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "3. Si llega a ti:",
-        "rich": "3. Si llega a ti: <img class=\"inline-ic\" src=\"assets/pdf-icons/1ae9d093b995.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3. Si llega a ti:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1025,7 +1025,7 @@
       {
         "type": "line",
         "plain": "4. Remata con la varita (",
-        "rich": "4. Remata con la varita ( <img class=\"inline-ic\" src=\"assets/pdf-icons/0784c7b3d64c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4. Remata con la varita (",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1051,14 +1051,14 @@
       {
         "type": "line",
         "plain": "Mordiescarcha congela al objetivo, o si salta",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4511a97f03b4.jpeg\" alt=\"\" loading=\"lazy\"> Mordiescarcha congela al objetivo, o si salta <img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4511a97f03b4.jpeg\" alt=\"\" loading=\"lazy\"> Mordiescarcha congela al objetivo, o si salta",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Dedos de Escarcha (desde el 30):",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha ( desde el 30): <img class=\"inline-ic\" src=\"assets/pdf-icons/20e6f1fb9153.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6c1198a03df1.jpeg\" alt=\"\" loading=\"lazy\"> Dedos de Escarcha ( desde el 30):",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1093,7 +1093,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/5059c989262c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -1136,14 +1136,14 @@
       {
         "type": "line",
         "plain": "Comunidad : junta 3 o 4 enemigos,",
-        "rich": "<span class=\"badge-src c\">Comunidad</span>: junta 3 o 4 enemigos, <img class=\"inline-ic\" src=\"assets/pdf-icons/1ae9d093b995.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<span class=\"badge-src c\">Comunidad</span>: junta 3 o 4 enemigos,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Nova de Escarcha, paso atrás,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ae9d093b995.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Escarcha, paso atrás, <img class=\"inline-ic\" src=\"assets/pdf-icons/77db76c0aec1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1ae9d093b995.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Escarcha, paso atrás,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1157,7 +1157,7 @@
       {
         "type": "line",
         "plain": "Desde el 14, con",
-        "rich": "Desde el 14, con <img class=\"inline-ic\" src=\"assets/pdf-icons/760cacf05978.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Desde el 14, con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1171,7 +1171,7 @@
       {
         "type": "line",
         "plain": "congelado, luego",
-        "rich": "congelado, luego <img class=\"inline-ic\" src=\"assets/pdf-icons/740c3a41b86e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "congelado, luego",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1185,7 +1185,7 @@
       {
         "type": "line",
         "plain": "Desde el 20, con",
-        "rich": "Desde el 20, con <img class=\"inline-ic\" src=\"assets/pdf-icons/13008abd2321.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Desde el 20, con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1225,7 +1225,7 @@
       {
         "type": "line",
         "plain": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla.",
-        "rich": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla. <img class=\"inline-ic\" src=\"assets/pdf-icons/36659ecc8bcd.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Si la Nova es resistida, reinicia la pelea en vez de intentar salvarla.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1536,7 +1536,7 @@
       {
         "type": "line",
         "plain": "Inicio con Tromba de misiles (Warcraft Tavern): 7 puntos en Arcano primero (Especialización en varitas 2/2, Recuperación Arcana 3/3 y",
-        "rich": "Inicio con Tromba de misiles ( Warcraft Tavern ): 7 puntos en Arcano primero ( Especialización en varitas 2/2, Recuperación Arcana 3/3 y <img class=\"inline-ic\" src=\"assets/pdf-icons/8bcfad7e5a99.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Inicio con Tromba de misiles ( Warcraft Tavern ): 7 puntos en Arcano primero ( Especialización en varitas 2/2, Recuperación Arcana 3/3 y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1599,7 +1599,7 @@
       {
         "type": "line",
         "plain": "Escalofrío del invierno 5/5 y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"> Escalofrío del invierno 5/5 y <img class=\"inline-ic\" src=\"assets/pdf-icons/6d942fbb98e1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/4dd0fbc20124.jpeg\" alt=\"\" loading=\"lazy\"> Escalofrío del invierno 5/5 y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1778,14 +1778,14 @@
       {
         "type": "line",
         "plain": "Sastrería +",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/15d745fe533a.jpeg\" alt=\"\" loading=\"lazy\"> Sastrería + <img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/15d745fe533a.jpeg\" alt=\"\" loading=\"lazy\"> Sastrería +",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta.",
-        "rich": "potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f362f027b644.jpeg\" alt=\"\" loading=\"lazy\"> potencian la Escarcha. Encantamiento hace tus varitas y desencanta lo que reemplazas. Los Magos matan muchos humanoides: tela nunca falta.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1944,7 +1944,7 @@
       {
         "type": "line",
         "plain": "Contrahechizo a sanadores y lanzadores desde el 24.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo a sanadores y lanzadores desde el 24. <img class=\"inline-ic\" src=\"assets/pdf-icons/a75d9dc1ccfa.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b01a64a021d7.jpeg\" alt=\"\" loading=\"lazy\"> Contrahechizo a sanadores y lanzadores desde el 24.",
         "bold": false,
         "sz": 7.649999618530273
       },

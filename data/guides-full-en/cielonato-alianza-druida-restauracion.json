@@ -1,0 +1,879 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Skyborne High Order Restoration Druid — Healer (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Skyborne High Order Restoration Druid — Healer (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Skyborne High Order Restoration Druid (Healer) (Alliance), verified against official notes from Blizzard (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). December's most-played healer in WoW Forever (11/0/40): Efflorescence, Swiftmend, Wild Growth, and nonstop mana regen with Reflection.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Skyborne High Order Restoration Druid (Healer) (Alliance)</b>, verified against official notes from <span class=\"badge-src b\">Blizzard</span> (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). December's most-played healer in WoW Forever (11/0/40): Efflorescence, Swiftmend, Wild Growth, and nonstop mana regen with Reflection.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Skyborne High Order Druid"
+        ],
+        "rows": [
+          [
+            "<b>Camps, Herbalism, and elixirs (Dec 11–18):</b> camp buffs are no longer overwritten by Mark of the Wild, herbs yield 2x, and Spirit/Intellect elixirs last 1 hour.",
+            "<span class=\"badge-src b\">Blizzard Dec 11–18</span>",
+            "More Spirit means stronger direct healing from Efflorescence when your HoTs expire."
+          ],
+          [
+            "<b>December baseline (Dec 1):</b> Stamina increases to 15 HP/pt and damage in level 50+ dungeons increases by 10%.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Wild Growth and preemptive Rejuvenation shine more than ever in raids."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Druid Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Restoration (Healer) compares to the other Druid specs in patch 1.60.1:",
+        "rich": "Here is how Restoration (Healer) compares to the other Druid specs in patch 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Restoration (Healer)</b>",
+            "B (solo) / S (group)",
+            "S+",
+            "S+",
+            "The current king of group healing thanks to Wild Growth and Efflorescence (Mobalytics <Progress> Devil, Dec 22)."
+          ],
+          [
+            "<b>Feral (Bear / Cat)</b>",
+            "S+",
+            "S",
+            "S",
+            "You can level as Feral up to 40–50 and respec to Restoration without high cost, or level straight through by healing dungeons."
+          ],
+          [
+            "<b>Balance (DPS)</b>",
+            "A",
+            "A",
+            "A",
+            "Solid damage with Eclipse and a +3% spell crit aura."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Skyborne High Order · Zephras Isle)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Zephras Isle and your main capital is Stormwind. Key weapon masters: Woo Ping (Stormwind: swords, maces, staves, bows) and Buliwyf (Ironforge: axes and guns).",
+        "rich": "Your starting zone is <b>Zephras Isle</b> and your main capital is <b>Stormwind</b>. Key weapon masters: Woo Ping (Stormwind: swords, maces, staves, bows) and Buliwyf (Ironforge: axes and guns).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Wrath, Moonfire (4), Rejuvenation (4), Thorns (6), Brambles (8)",
+            "At low levels, kill mobs with Wrath + Moonfire and heal yourself with Rejuvenation."
+          ],
+          [
+            "<b>10–19</b>",
+            "Heart of the Wild 5/5 + Naturalist 5/5",
+            "Naturalist gives you +10% solo damage and reduces the cast time of Healing Touch and Wild Growth by 0.5 s."
+          ],
+          [
+            "<b>20–29</b>",
+            "Bloom (20), Gift of Nature (25), Swiftmend (26), Improved Rejuvenation (29)",
+            "At 20 your HoTs finish with a healing burst equal to 100% of your Spirit. At 26 you get a massive instant heal."
+          ],
+          [
+            "<b>30–41</b>",
+            "Nature's Swiftness (30), Living Spirit (33), Reflection (36), Improved Regrowth (41)",
+            "You never run out of mana casting spells and Regrowth crits more than half the time."
+          ],
+          [
+            "<b>42–53</b>",
+            "Wild Growth (42), Genesis (47), Majesty (49), Moonglow (52), Splendor (53)",
+            "Your most broken tool in Forever: heals the entire party instantly over 7 s and Splendor extends your HoTs."
+          ],
+          [
+            "<b>54–60</b>",
+            "Nature's Focus (58) + Tranquil Spirit (60)",
+            "Exact 11/0/40 closing build from Mobalytics (<Progress> Devil, Dec 22, 2026) ready for Barrow Deeps and Hyjal Summit."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Skyborne High Order) & Synergy with Restoration (Healer)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in WoW Forever client `1.60.1.71542` for Skyborne High Order (Alliance):",
+        "rich": "Exact values verified in WoW Forever client `1.60.1.71542` for <b>Skyborne High Order (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Restoration (Healer)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/bendicion.jpg\" alt=\"\" loading=\"lazy\"> <b>Wind Blessed</b>",
+            "+2% permanent haste to melee, ranged, and spell casting attacks.",
+            "+2% permanent attack and casting haste to shoot and cast faster in any content."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/leer_linea_ley.jpg\" alt=\"\" loading=\"lazy\"> <b>Read Leyline</b>",
+            "Active (15 s, 2 min CD): +50% health and mana regeneration (+100% if you attuned a leyline for 1 h).",
+            "+50% health and mana regeneration (+100% if you attuned a leyline). Reduces your downtime to nearly zero."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/caminar.jpg\" alt=\"\" loading=\"lazy\"> <b>Walk on Air</b>",
+            "Active (10 s, 90 s CD): controlled glide with no fall damage to shortcut high terrain and escape ambushes.",
+            "10 s controlled glide (90 s CD) with no fall damage to descend mountains and shorten quests."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/perspicacia.jpg\" alt=\"\" loading=\"lazy\"> <b>Elemental Insight</b>",
+            "+5% damage dealt against Elementals in Badlands, Arathi Highlands, Molten Core, and events.",
+            "+5% damage against Elementals on farming routes (Arathi Highlands, Badlands) and elemental bosses."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison of the Alliance races that can play Druid:",
+        "rich": "<b>Quick comparison of the <b>Alliance</b> races that can play <b>Druid</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune",
+            "Light of Elune, Shadowmeld, Quickness",
+            "Teldrassil"
+          ],
+          [
+            "<b>Skyborne High Order (your race)</b>",
+            "Read Leyline",
+            "Wind Blessed, Read Leyline, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Druid Restoration (Healer)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Bloom adds an automatic final heal equal to 100% of your Spirit when Rejuvenation or Regrowth expires (50% if dispelled).",
+        "rich": "• <b>Bloom</b> adds an automatic final heal equal to 100% of your Spirit when Rejuvenation or Regrowth expires (50% if dispelled).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Wild Growth (final Restoration talent) heals the entire party within 43.5 yd over 7 s with decaying ticks.",
+        "rich": "• <b>Wild Growth</b> (final Restoration talent) heals the entire party within 43.5 yd over 7 s with decaying ticks.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Swiftmend consumes an active HoT to instantly heal its entire remaining duration.",
+        "rich": "• <b>Swiftmend</b> consumes an active HoT to instantly heal its entire remaining duration.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Nature's Splendor in Balance extends Rejuvenation (+3 s) and Regrowth (+6 s), multiplying your efficiency.",
+        "rich": "• <b>Nature's Splendor</b> in Balance extends Rejuvenation (+3 s) and Regrowth (+6 s), multiplying your efficiency.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Healing Priority Step by Step (1–60 & Dungeons/Raids)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Leveling 1–39 (solo or dungeons)",
+        "rich": "<b>Leveling 1–39 (solo or dungeons)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Solo with Wrath + Moonfire + Thorns (Naturalist adds +10% damage). In dungeons keep Rejuvenation on the tank and heal spikes with Regrowth.",
+        "rich": "Solo with Wrath + Moonfire + Thorns (Naturalist adds +10% damage). In dungeons keep Rejuvenation on the tank and heal spikes with Regrowth.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Tank healing priority (Lvl 42–60)",
+        "rich": "<b>Tank healing priority (Lvl 42–60)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Keep Rejuvenation active at all times (triggers Bloom when it ends). If they take heavy damage: Regrowth → Swiftmend (if below 40%) → Healing Touch R4–R6 to save mana.",
+        "rich": "Keep Rejuvenation active at all times (triggers Bloom when it ends). If they take heavy damage: Regrowth → Swiftmend (if below 40%) → Healing Touch R4–R6 to save mana.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Party / raid damage (AoE)",
+        "rich": "<b>Party / raid damage (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Cast Wild Growth on the lowest-health party on cooldown, spread Rejuvenation across 2–3 targets, and save Nature's Swiftness + max-rank Healing Touch or Tranquility for emergencies.",
+        "rich": "Cast Wild Growth on the lowest-health party on cooldown, spread Rejuvenation across 2–3 targets, and save Nature's Swiftness + max-rank Healing Touch or Tranquility for emergencies.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Druid) tab above 1-to-1. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Druid)</b> tab above <b>1-to-1</b>. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_blessingofagility.png\" alt=\"\" loading=\"lazy\"> <b>Heart of the Wild</b> (5/5)",
+            "Increases Intellect by 10%, Bear Form Stamina by 20%, and Cat Form Strength by 10%."
+          ],
+          [
+            "<b>15–19</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingtouch.png\" alt=\"\" loading=\"lazy\"> <b>Naturalist</b> (5/5)",
+            "Reduces Healing Touch and Wild Growth cast time by 0.5s and increases all damage dealt by 10%."
+          ],
+          [
+            "<b>20</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_herb_felblossom.png\" alt=\"\" loading=\"lazy\"> <b>Flourish / Bloom</b> (1/1)",
+            "When Rejuvenation or Regrowth ends, heals the target for 100% of your Spirit (50% if dispelled)."
+          ],
+          [
+            "<b>21–25</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_protectionformnature.png\" alt=\"\" loading=\"lazy\"> <b>Gift of Nature</b> (5/5)",
+            "Increases the effect of all healing spells by 10%."
+          ],
+          [
+            "<b>26</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_relics_idolofrejuvenation.png\" alt=\"\" loading=\"lazy\"> <b>Swiftmend</b> (1/1)",
+            "Consumes your active Rejuvenation or Regrowth to instantly heal for its full periodic amount."
+          ],
+          [
+            "<b>27–29</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_rejuvenation.png\" alt=\"\" loading=\"lazy\"> <b>Improved Rejuvenation</b> (3/3)",
+            "Increases the effect of Rejuvenation by 15%."
+          ],
+          [
+            "<b>30</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\"> <b>Nature's Swiftness</b> (1/1)",
+            "Your next Nature spell becomes instant cast."
+          ],
+          [
+            "<b>31–33</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_giftofthewaterspirit.png\" alt=\"\" loading=\"lazy\"> <b>Living Spirit</b> (3/3)",
+            "Increases your Spirit by 15%."
+          ],
+          [
+            "<b>34–36</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_frost_windwalkon.png\" alt=\"\" loading=\"lazy\"> <b>Reflection</b> (3/3)",
+            "Allows 50% of your mana regeneration to continue while casting."
+          ],
+          [
+            "<b>37–41</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_resistnature.png\" alt=\"\" loading=\"lazy\"> <b>Improved Regrowth</b> (5/5)",
+            "Increases Regrowth critical effect chance by 50%."
+          ],
+          [
+            "<b>42</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_flourish.png\" alt=\"\" loading=\"lazy\"> <b>Wild Growth</b> (1/1)",
+            "Heals the target and their party for 336 over 7s within 43.5 yd, healing rapidly at first then tapering off."
+          ],
+          [
+            "<b>43–47</b>",
+            "Balance",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_arcane_arcane03.png\" alt=\"\" loading=\"lazy\"> <b>Genesis</b> (5/5)",
+            "Increases periodic damage and healing of your spells by 10%."
+          ],
+          [
+            "<b>48–49</b>",
+            "Balance",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_staff_01.png\" alt=\"\" loading=\"lazy\"> <b>Nature's Majesty</b> (2/2)",
+            "Increases spell and melee critical strike chance by 4%."
+          ],
+          [
+            "<b>50–52</b>",
+            "Balance",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sentinal.png\" alt=\"\" loading=\"lazy\"> <b>Moonglow</b> (3/3)",
+            "Reduces the mana cost of your damaging spells by 25%."
+          ],
+          [
+            "<b>53</b>",
+            "Balance",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_natureresistancetotem.png\" alt=\"\" loading=\"lazy\"> <b>Nature's Splendor</b> (1/1)",
+            "Extends Moonfire and Rejuvenation by 3s, Regrowth by 6s, and Insect Swarm by 2s."
+          ],
+          [
+            "<b>54–58</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_healingwavegreater.png\" alt=\"\" loading=\"lazy\"> <b>Nature's Focus</b> (5/5)",
+            "Gives Arcane and Nature spells a 70% chance not to lose cast time when taking damage."
+          ],
+          [
+            "<b>59–60</b>",
+            "Restoration",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_elunesgrace.png\" alt=\"\" loading=\"lazy\"> <b>Tranquil Spirit</b> (2/5)",
+            "Reduces Healing Touch and Tranquility mana cost by 10%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Stat priority: Healing Power → Spirit (multiplies Bloom and Reflection) → Intellect → Stamina.",
+        "rich": "• Stat priority: Healing Power → Spirit (multiplies Bloom and Reflection) → Intellect → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• In Forever a high Spirit stat is worth its weight in gold because it turns into free direct healing every time Rejuvenation or Regrowth ends.",
+        "rich": "• In Forever a high Spirit stat is worth its weight in gold because it turns into free direct healing every time Rejuvenation or Regrowth ends.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Key gear: \"of the Owl\" or \"of the Invoker\" cloth and leather while leveling, Pre-BiS pieces from Stratholme, Dire Maul, and Blackrock Depths at 60.",
+        "rich": "• Key gear: \"of the Owl\" or \"of the Invoker\" cloth and leather while leveling, Pre-BiS pieces from Stratholme, Dire Maul, and Blackrock Depths at 60.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Rejuvenation, Regrowth, Healing Touch (mid ranks to save mana and max rank for spikes), Mark of the Wild, Innervate, Remove Curse, and Cure Poison."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Thorns (if only healing), Brambles, and Faerie Fire."
+          ],
+          [
+            "<b>Skip while leveling</b>",
+            "High-rank Bear Form or Cat Form abilities if you already decided to level by healing dungeons."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Skyborne mount from Zephras Isle / Alliance capitals (Lvl 40, remember it requires the Forever Heroic Pack)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Skyborne High Order: Herbalism (double herbs per node since Dec 17) + Alchemy or Tailoring/Leatherworking depending on your armor.",
+        "rich": "• <b>Recommended professions for Skyborne High Order:</b> Herbalism (double herbs per node since Dec 17) + Alchemy or Tailoring/Leatherworking depending on your armor.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Brilliant Mana Oil, mana potions (now drop double since Dec 17), 1 h Spirit elixir, and Spirit/Stamina food.",
+        "rich": "• <b>Consumables and camp:</b> Brilliant Mana Oil, mana potions (now drop double since Dec 17), 1 h Spirit elixir, and Spirit/Stamina food.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Skyborne High Order (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route starting from Zephras Isle toward Stormwind, optimized to leverage your racials and Alliance dungeons:",
+        "rich": "Custom route starting from <b>Zephras Isle</b> toward <b>Stormwind</b>, optimized to leverage your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–13</b>",
+            "<b>Zephras Isle (Alliance Skyborne)</b>",
+            "Complete the entire exclusive island questline and learn to use Walk on Air to travel between platforms."
+          ],
+          [
+            "<b>13–20</b>",
+            "<b>Stormwind → Westfall / Loch Modan</b>",
+            "Take the skyship to Stormwind, visit trainers, and enter Deadmines (17–21)."
+          ],
+          [
+            "<b>20–27</b>",
+            "<b>Redridge Mountains → Duskwood</b>",
+            "Darkshire and Stormwind Stockades (22–26) keep the pace high without long travel times."
+          ],
+          [
+            "<b>27–35</b>",
+            "<b>Wetlands → Arathi Highlands</b>",
+            "Take advantage of Elemental Insight against the elemental exiles in Arathi Highlands (38–39)."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Badlands</b>",
+            "Rock elementals in Badlands drop expensive materials and take +5% extra damage."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and 48+ quests for straight gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Barrow Deeps, Hyjal Summit, and Stratholme."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Read Leyline (+50%/+100% health & mana regen)",
+        "rich": "<b>Macro 1 — Read Leyline (+50%/+100% health & mana regen)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Read Leyline",
+        "rich": "#showtooltip Read Leyline",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Read Leyline",
+        "rich": "/cast Read Leyline",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Mouseover Wild Growth (@mouseover)",
+        "rich": "<b>Macro 2 — Mouseover Wild Growth (@mouseover)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Wild Growth",
+        "rich": "#showtooltip Wild Growth",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Wild Growth",
+        "rich": "/cast [@mouseover,help,nodead][@player] Wild Growth",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Mouseover Rejuvenation",
+        "rich": "<b>Macro 3 — Mouseover Rejuvenation</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Rejuvenation",
+        "rich": "#showtooltip Rejuvenation",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Rejuvenation",
+        "rich": "/cast [@mouseover,help,nodead][@player] Rejuvenation",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Emergency (Nature's Swiftness + Healing Touch)",
+        "rich": "<b>Macro 4 — Emergency (Nature's Swiftness + Healing Touch)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Nature's Swiftness",
+        "rich": "#showtooltip Nature's Swiftness",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Nature's Swiftness",
+        "rich": "/cast Nature's Swiftness",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Healing Touch",
+        "rich": "/cast [@mouseover,help,nodead][@player] Healing Touch",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Mouseover Swiftmend",
+        "rich": "<b>Macro 5 — Mouseover Swiftmend</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Swiftmend",
+        "rich": "#showtooltip Swiftmend",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Swiftmend",
+        "rich": "/cast [@mouseover,help,nodead][@player] Swiftmend",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Self or mouseover ally Innervate",
+        "rich": "<b>Macro 6 — Self or mouseover ally Innervate</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Innervate",
+        "rich": "#showtooltip Innervate",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,help,nodead][@player] Innervate",
+        "rich": "/cast [@mouseover,help,nodead][@player] Innervate",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Walk on Air (10 s glide)",
+        "rich": "<b>Macro 7 — Walk on Air (10 s glide)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Walk on Air",
+        "rich": "#showtooltip Walk on Air",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Walk on Air",
+        "rich": "/cast Walk on Air",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: Grid2 or VuhDo (essential to track your HoTs), Clique (or @mouseover macros), Decursive, and ThreatClassic2.",
+        "rich": "• <b>Recommended addons:</b> Grid2 or VuhDo (essential to track your HoTs), Clique (or @mouseover macros), Decursive, and ThreatClassic2.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Crecimiento salvaje</b>",
+            "Wild Growth"
+          ],
+          [
+            "<b>Arreglo rápido</b>",
+            "Swiftmend"
+          ],
+          [
+            "<b>Floración</b>",
+            "Bloom"
+          ],
+          [
+            "<b>Rapidez de la Naturaleza</b>",
+            "Nature's Swiftness"
+          ],
+          [
+            "<b>Recrecimiento</b>",
+            "Regrowth"
+          ],
+          [
+            "<b>Rejuvenecimiento</b>",
+            "Rejuvenation"
+          ],
+          [
+            "<b>Estimular</b>",
+            "Innervate"
+          ],
+          [
+            "<b>Bendición del viento</b>",
+            "Skyborne High Order racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Leer línea Ley</b>",
+            "Skyborne High Order racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Restoration Druid ( Devil, Dec 22, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Restoration Druid (<Progress> Devil, Dec 22, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

@@ -1,4 +1,4 @@
-import { TREE_NAME_EN, TALENT_EN } from './data/talents-en.js?v=20261223r';
+import { TREE_NAME_EN, TALENT_EN } from './data/talents-en.js?v=20261224b';
 
 function escAttr(str) {
   return String(str || '')
@@ -17,6 +17,205 @@ function resolveAssetPath(val, fallback = 'inv_misc_questionmark.jpg') {
   if (!val) return `assets/talentos/${fallback}`;
   if (val.startsWith('assets/')) return val;
   return `assets/talentos/${resolveIconFile(val)}`;
+}
+
+function getClassLabel(className, isEn) {
+  if (!isEn) return className;
+  const map = {
+    Mago: 'Mage', Guerrero: 'Warrior', Cazador: 'Hunter', Paladín: 'Paladin',
+    Brujo: 'Warlock', Chamán: 'Shaman', Druida: 'Druid', Sacerdote: 'Priest', Pícaro: 'Rogue'
+  };
+  return map[className] || className;
+}
+
+function makeTalentHelpers(className, isEn) {
+  const getTreeName = (n) => (isEn ? (TREE_NAME_EN[n] || n) : n);
+  const getTalInfo = (tal, treeName) => {
+    const [, , max, esName, , esDesc] = tal;
+    if (!isEn) {
+      return { name: esName, desc: esDesc || `Talento de ${treeName} (rango máx. ${max}).` };
+    }
+    const found = TALENT_EN[`${className}::${esName}`] || TALENT_EN[esName];
+    return {
+      name: found ? found.name : esName,
+      desc: found ? found.desc : (esDesc || `${getTreeName(treeName)} talent (max rank ${max}).`)
+    };
+  };
+  return { getTreeName, getTalInfo };
+}
+
+function formatLvlSpan(startLv, endLv, isEn, compact = false) {
+  if (compact) {
+    return startLv === endLv
+      ? `${isEn ? 'L' : 'Nv.'}${startLv}`
+      : `${isEn ? 'L' : 'Nv.'}${startLv}–${endLv}`;
+  }
+  return startLv === endLv
+    ? `${isEn ? 'LVL' : 'NV.'} ${startLv}`
+    : `${isEn ? 'LVL' : 'NV.'} ${startLv}–${endLv}`;
+}
+
+function buildPresetTimeline(trees, presetOrder, getTalInfo, getTreeName) {
+  const byLevel = new Map();
+  const milestones = [];
+  const nodeRanges = new Map();
+  if (!presetOrder || !presetOrder.length) {
+    return { byLevel, milestones, nodeLevelLabels: new Map() };
+  }
+
+  const runningRanks = trees.map(() => ({}));
+  let curLv = 10;
+
+  for (const [tIdx, row, col, pts] of presetOrder) {
+    const tree = trees[tIdx];
+    if (!tree) continue;
+    const tal = tree.tal.find(t => t[0] === row && t[1] === col);
+    if (!tal) continue;
+    const [, , maxRank, , icon] = tal;
+    const { name, desc } = getTalInfo(tal, tree.nombre);
+    const treeName = getTreeName(tree.nombre);
+    const iconSrc = resolveAssetPath(icon);
+    const key = `${tIdx}:${row}-${col}`;
+    const startLv = curLv;
+    const startRank = (runningRanks[tIdx][`${row}-${col}`] || 0) + 1;
+
+    let added = 0;
+    for (let p = 0; p < pts && curLv <= 60; p++) {
+      const nextRank = Math.min(maxRank, (runningRanks[tIdx][`${row}-${col}`] || 0) + 1);
+      runningRanks[tIdx][`${row}-${col}`] = nextRank;
+      const isCapstone = (maxRank === 1) || (row >= 4 && nextRank === maxRank);
+      byLevel.set(curLv, {
+        level: curLv,
+        pointIndex: curLv - 9,
+        tIdx,
+        treeName,
+        row,
+        col,
+        rankAtLevel: nextRank,
+        maxRank,
+        name,
+        desc,
+        iconSrc,
+        isCapstone
+      });
+      curLv++;
+      added++;
+    }
+    if (added > 0) {
+      const endLv = curLv - 1;
+      const endRank = runningRanks[tIdx][`${row}-${col}`];
+      const isCapstone = (maxRank === 1) || (row >= 4 && endRank === maxRank);
+      milestones.push({
+        idx: milestones.length,
+        startLv,
+        endLv,
+        tIdx,
+        treeName,
+        row,
+        col,
+        startRank,
+        endRank,
+        maxRank,
+        ptsAdded: added,
+        name,
+        desc,
+        iconSrc,
+        isCapstone
+      });
+      if (!nodeRanges.has(key)) nodeRanges.set(key, []);
+      nodeRanges.get(key).push(startLv === endLv ? `${startLv}` : `${startLv}–${endLv}`);
+    }
+  }
+
+  const nodeLevelLabels = new Map();
+  for (const [k, spans] of nodeRanges.entries()) {
+    nodeLevelLabels.set(k, spans.join(','));
+  }
+  return { byLevel, milestones, nodeLevelLabels };
+}
+
+function renderSpotlightHtml(timeline, targetLevel, isEn, { forceShowLevel = false, showStartBtn = true } = {}) {
+  const cur = timeline.byLevel.get(targetLevel);
+  if (!cur) return '';
+  const showFullHint = targetLevel === 60 && !forceShowLevel;
+  if (showFullHint) {
+    return `
+      <div class="calc-now-banner is-overview">
+        <div class="cnb-left">
+          <span class="cnb-lvl-pill">${isEn ? 'LVL 60 · 51/51' : 'NV. 60 · 51/51'}</span>
+          <div class="cnb-copy">
+            <strong>${isEn ? 'Full Level 60 Build Loaded' : 'Build completa de Nivel 60 cargada'}</strong>
+            <p>${isEn
+              ? 'Type your exact level above or tap any step card below to see where every single point goes from 10 to 60.'
+              : 'Escribe tu nivel exacto arriba o toca cualquier tarjeta abajo para ver dónde va cada punto del nivel 10 al 60.'}</p>
+          </div>
+        </div>
+        ${showStartBtn ? `<button class="btn-glass cnb-next-btn" data-jump-lv="10" type="button">${isEn ? 'Step from Lvl 10 →' : 'Ver paso a paso (Nv. 10) →'}</button>` : ''}
+      </div>
+    `;
+  }
+  const prev = targetLevel > 10 ? timeline.byLevel.get(targetLevel - 1) : null;
+  const next = targetLevel < 60 ? timeline.byLevel.get(targetLevel + 1) : null;
+  const shortDesc = String(cur.desc || '').replace(/\s+/g, ' ').trim();
+  const trimDesc = shortDesc.length > 175 ? `${shortDesc.slice(0, 172)}...` : shortDesc;
+  return `
+    <div class="calc-now-banner" data-tree-idx="${cur.tIdx}">
+      <div class="cnb-left">
+        <img class="cnb-ic" src="${escAttr(cur.iconSrc)}" alt="${escAttr(cur.name)}" />
+        <div class="cnb-copy">
+          <div class="cnb-kicker">
+            <span class="cnb-lvl-pill">${isEn ? `LEVEL ${cur.level} POINT` : `PUNTO DEL NIVEL ${cur.level}`}</span>
+            <span class="cnb-tree-pill t${cur.tIdx}">${escAttr(cur.treeName)}</span>
+            <span class="cnb-rank-pill">${isEn ? 'Rank' : 'Rango'} ${cur.rankAtLevel}/${cur.maxRank}</span>
+            ${cur.isCapstone ? `<span class="cnb-key-pill">★ ${isEn ? 'Key Pick' : 'Talento clave'}</span>` : ''}
+          </div>
+          <strong>${escAttr(cur.name)}</strong>
+          <p>${escAttr(trimDesc)}</p>
+        </div>
+      </div>
+      <div class="cnb-nav">
+        ${prev ? `<button class="btn-glass cnb-step-btn" data-jump-lv="${prev.level}" type="button" title="${escAttr(prev.name)}">← ${isEn ? `L${prev.level}` : `Nv.${prev.level}`}</button>` : ''}
+        ${next ? `<button class="btn-glass cnb-next-btn" data-jump-lv="${next.level}" type="button"><img src="${escAttr(next.iconSrc)}" alt="" /><span>${isEn ? `Next (L${next.level}):` : `Sig. (Nv.${next.level}):`} ${escAttr(next.name)} →</span></button>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+function renderRoadmapCardsHtml(timeline, targetLevel, isEn) {
+  return `
+    <div class="tal-roadmap-grid">
+      ${timeline.milestones.map(step => {
+        const statusCls = step.endLv < targetLevel
+          ? 'is-done'
+          : (step.startLv <= targetLevel && targetLevel <= step.endLv)
+            ? 'is-current'
+            : 'is-future';
+        const rankTxt = step.startRank === step.endRank
+          ? `${step.endRank}/${step.maxRank}`
+          : `+${step.ptsAdded} → ${step.endRank}/${step.maxRank}`;
+        const shortDesc = String(step.desc || '').replace(/\s+/g, ' ').trim();
+        const descCut = shortDesc.length > 120 ? `${shortDesc.slice(0, 117)}...` : shortDesc;
+        return `
+          <button class="tal-step-card ${statusCls} ${step.isCapstone ? 'is-capstone' : ''}" data-tree-idx="${step.tIdx}" data-step-lv="${step.endLv}" type="button">
+            <div class="tsc-top">
+              <span class="tsc-lvl">${step.isCapstone ? '★ ' : ''}${formatLvlSpan(step.startLv, step.endLv, isEn)}</span>
+              <span class="tsc-tree t${step.tIdx}">${escAttr(step.treeName)}</span>
+            </div>
+            <div class="tsc-main">
+              <img src="${escAttr(step.iconSrc)}" alt="" loading="lazy" />
+              <div class="tsc-copy">
+                <div class="tsc-name-line">
+                  <strong>${escAttr(step.name)}</strong>
+                  <span class="tsc-rank">${rankTxt}</span>
+                </div>
+                <p>${escAttr(descCut)}</p>
+              </div>
+            </div>
+          </button>
+        `;
+      }).join('')}
+    </div>
+  `;
 }
 
 export function encodeBuild(trees, state) {
@@ -42,29 +241,93 @@ export function decodeBuild(code, trees) {
   return state;
 }
 
+export function renderGuideTalentRoadmapWidget(container, treeData, presetOrder, options = {}) {
+  if (!container || !treeData || !presetOrder || !presetOrder.length) return;
+  const trees = treeData.arboles;
+  const className = options.className || treeData.clase || 'Mago';
+  const isEn = options.lang === 'en';
+  const { getTreeName, getTalInfo } = makeTalentHelpers(className, isEn);
+  const timeline = buildPresetTimeline(trees, presetOrder, getTalInfo, getTreeName);
+  let targetLevel = Math.max(10, Math.min(60, Number(options.initialLevel) || 20));
+
+  container.innerHTML = `
+    <div class="gtv-widget">
+      <div class="gtv-bar">
+        <div class="gtv-lvl-group">
+          <span class="gtv-label">${isEn ? 'Your level:' : '¿Qué nivel eres?'}</span>
+          <div class="calc-lvl-num-wrap">
+            <button class="calc-lvl-step" id="gtvDec" type="button" aria-label="${isEn ? 'Decrease level' : 'Bajar nivel'}">−</button>
+            <input id="gtvNum" class="calc-level-num" type="number" min="10" max="60" inputmode="numeric" value="${targetLevel}" aria-label="${isEn ? 'Level 10 to 60' : 'Nivel 10 a 60'}" />
+            <button class="calc-lvl-step" id="gtvInc" type="button" aria-label="${isEn ? 'Increase level' : 'Subir nivel'}">+</button>
+          </div>
+          <div class="gtv-quick-chips">
+            ${[10, 20, 30, 40, 50, 60].map(lv => `<button class="chip ${targetLevel === lv ? 'active' : ''}" data-gtv-lv="${lv}" type="button">${isEn ? `L${lv}` : `Nv.${lv}`}</button>`).join('')}
+          </div>
+        </div>
+        <button class="cta gtv-open-btn" id="gtvOpenTree" type="button">⊞ ${isEn ? `Open Interactive Talent Tree (N)` : `Abrir Árbol Interactivo (Ventana N)`}</button>
+      </div>
+      <div id="gtvSpotlight"></div>
+      <div class="tal-roadmap-head">
+        <strong>🧭 ${isEn ? 'Visual Level-by-Level Talent Order (Lvl 10 → 60)' : 'Orden visual nivel por nivel (Nv. 10 → 60)'}</strong>
+        <span>${isEn ? 'Tap any card to inspect that level · ★ marks key talents' : 'Toca cualquier tarjeta para ver ese nivel · ★ marca talentos clave'}</span>
+      </div>
+      <div id="gtvCards"></div>
+    </div>
+  `;
+
+  const numEl = container.querySelector('#gtvNum');
+  const decBtn = container.querySelector('#gtvDec');
+  const incBtn = container.querySelector('#gtvInc');
+  const openBtn = container.querySelector('#gtvOpenTree');
+  const spotEl = container.querySelector('#gtvSpotlight');
+  const cardsEl = container.querySelector('#gtvCards');
+
+  function update(nextLv) {
+    targetLevel = Math.max(10, Math.min(60, Math.round(Number(nextLv) || targetLevel)));
+    if (numEl) numEl.value = String(targetLevel);
+    container.querySelectorAll('[data-gtv-lv]').forEach(b => b.classList.toggle('active', Number(b.dataset.gtvLv) === targetLevel));
+    spotEl.innerHTML = renderSpotlightHtml(timeline, targetLevel, isEn, { forceShowLevel: true, showStartBtn: false });
+    cardsEl.innerHTML = renderRoadmapCardsHtml(timeline, targetLevel, isEn);
+
+    spotEl.querySelectorAll('[data-jump-lv]').forEach(b => {
+      b.addEventListener('click', () => update(b.dataset.jumpLv));
+    });
+    cardsEl.querySelectorAll('[data-step-lv]').forEach(b => {
+      b.addEventListener('click', () => {
+        update(b.dataset.stepLv);
+        spotEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    });
+    options.onLevelChange?.(targetLevel);
+  }
+
+  decBtn?.addEventListener('click', () => update(targetLevel - 1));
+  incBtn?.addEventListener('click', () => update(targetLevel + 1));
+  numEl?.addEventListener('focus', () => numEl.select());
+  numEl?.addEventListener('input', () => {
+    const raw = numEl.value.trim();
+    if (/^\d+$/.test(raw)) {
+      const n = Number(raw);
+      if (n >= 10 && n <= 60) update(n);
+    }
+  });
+  numEl?.addEventListener('change', () => update(numEl.value));
+  container.querySelectorAll('[data-gtv-lv]').forEach(b => b.addEventListener('click', () => update(b.dataset.gtvLv)));
+  openBtn?.addEventListener('click', () => options.onOpenTree?.(targetLevel));
+
+  update(targetLevel);
+}
+
 export function renderTalentCalculator(container, treeData, presetOrder = null, options = {}) {
   const MAX_POINTS = 51;
   const trees = treeData.arboles;
   const className = options.className || treeData.clase || 'Mago';
   const lang = options.lang === 'en' ? 'en' : 'es';
   const isEn = lang === 'en';
-  const classLabelMap = {
-    Mago: 'Mage', Guerrero: 'Warrior', Cazador: 'Hunter', Paladín: 'Paladin',
-    Brujo: 'Warlock', Chamán: 'Shaman', Druida: 'Druid', Sacerdote: 'Priest', Pícaro: 'Rogue'
-  };
-  const classDisplay = isEn ? (classLabelMap[className] || className) : className;
-  const getTreeName = (n) => (isEn ? (TREE_NAME_EN[n] || n) : n);
-  const getTalInfo = (tal, treeName) => {
-    const [, , max, esName, , esDesc] = tal;
-    if (!isEn) {
-      return { name: esName, desc: esDesc || `Talento de ${treeName} (rango máx. ${max}).` };
-    }
-    const found = TALENT_EN[`${className}::${esName}`] || TALENT_EN[esName];
-    return {
-      name: found ? found.name : esName,
-      desc: found ? found.desc : (esDesc || `${getTreeName(treeName)} talent (max rank ${max}).`)
-    };
-  };
+  const classDisplay = getClassLabel(className, isEn);
+  const { getTreeName, getTalInfo } = makeTalentHelpers(className, isEn);
+  const timeline = buildPresetTimeline(trees, presetOrder, getTalInfo, getTreeName);
+
   const defaultHint = isEn
     ? 'Hover or tap any talent to read its WoW Forever description.'
     : 'Pasa el ratón o toca un talento para ver su descripción de WoW Forever.';
@@ -73,6 +336,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   let targetLevel = 60;
   let tapMode = 1; // 1 = sumar, -1 = quitar (ideal en teléfono)
   let lastInfo = defaultHint;
+  let presetActive = Boolean(presetOrder && !options.initialCode);
+  let focusFromRoadmap = false;
 
   function getReqs(tree) {
     if (tree.reqs) {
@@ -168,8 +433,12 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     state = decodeBuild(options.initialCode, trees);
     const initPts = totalPoints();
     targetLevel = Math.max(10, Math.min(60, initPts > 0 ? initPts + 9 : 60));
+    presetActive = false;
   } else if (presetOrder) {
-    applyOrderUpTo(presetOrder, 60);
+    targetLevel = options.initialLevel ? Math.max(10, Math.min(60, Math.round(Number(options.initialLevel)))) : 60;
+    applyOrderUpTo(presetOrder, targetLevel);
+    presetActive = true;
+    focusFromRoadmap = Boolean(options.initialLevel && options.initialLevel < 60);
   }
 
   function notifyChange() {
@@ -178,7 +447,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     }
   }
 
-  const skyborneFaction = options.skyborneFaction || null; // 'Alianza' | 'Horda' | null
+  const skyborneFaction = options.skyborneFaction || null;
   const skyborneStripHtml = skyborneFaction ? `
     <div class="calc-skyborne-strip">
       <div class="calc-skyborne-head">
@@ -200,7 +469,6 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     </div>
   ` : '';
 
-  // Estructura persistente: la barra superior y sus controles de nivel JAMAS se destruyen al arrastrar o escribir
   container.innerHTML = `
     <div class="calc-wrap">
       ${skyborneStripHtml}
@@ -226,8 +494,18 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
           <button class="cta ghost calc-btn" id="calcResetBtn" type="button">${isEn ? 'Reset' : 'Reiniciar'}</button>
         </div>
       </div>
+      ${presetOrder ? `<div id="calcNowBannerSlot"></div>` : ''}
       <div class="calc-trees" id="calcTreesSlot"></div>
       <div id="calcTooltip" class="calc-info">${lastInfo}</div>
+      ${presetOrder ? `
+        <div class="tal-roadmap-wrap">
+          <div class="tal-roadmap-head">
+            <strong>🧭 ${isEn ? 'Exact Level-by-Level Order (Lvl 10 → 60)' : 'Orden exacto nivel por nivel (Nv. 10 → 60)'}</strong>
+            <span>${isEn ? 'Tap any step card to highlight it directly on the tree above' : 'Toca cualquier tramo para resaltarlo directo en el árbol de arriba'}</span>
+          </div>
+          <div id="calcRoadmapSlot"></div>
+        </div>
+      ` : ''}
     </div>
   `;
 
@@ -242,8 +520,10 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   const presetBtn = container.querySelector('#calcPresetBtn');
   const shareBtn = container.querySelector('#calcShareBtn');
   const resetBtn = container.querySelector('#calcResetBtn');
+  const bannerSlot = container.querySelector('#calcNowBannerSlot');
   const treesSlot = container.querySelector('#calcTreesSlot');
   const tooltipEl = container.querySelector('#calcTooltip');
+  const roadmapSlot = container.querySelector('#calcRoadmapSlot');
 
   function syncModeBtn() {
     modeBtn.className = `cta ${tapMode === -1 ? '' : 'ghost'} calc-btn`;
@@ -260,6 +540,21 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     maxPtsEl.textContent = String(maxPts);
     splitEl.textContent = `(${counts.join(' / ')})`;
     tooltipEl.innerHTML = lastInfo;
+
+    const focusPick = (presetActive && (targetLevel < 60 || focusFromRoadmap)) ? timeline.byLevel.get(targetLevel) : null;
+
+    if (bannerSlot) {
+      bannerSlot.innerHTML = presetActive
+        ? renderSpotlightHtml(timeline, targetLevel, isEn, { forceShowLevel: focusFromRoadmap || targetLevel < 60 })
+        : '';
+      bannerSlot.querySelectorAll('[data-jump-lv]').forEach(b => {
+        b.addEventListener('click', () => {
+          presetActive = true;
+          focusFromRoadmap = true;
+          applyLevel(b.dataset.jumpLv, { syncNum: true, syncSlider: true });
+        });
+      });
+    }
 
     treesSlot.innerHTML = trees.map((tree, tIdx) => {
       const dispTree = getTreeName(tree.nombre);
@@ -278,14 +573,17 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
           const cur = state[tIdx][`${r}-${c}`] || 0;
           const avail = canAdd(tIdx, tal);
           const maxed = cur >= max;
+          const isFocus = Boolean(focusPick && focusPick.tIdx === tIdx && focusPick.row === r && focusPick.col === c);
+          const lvlLabel = timeline.nodeLevelLabels.get(`${tIdx}:${r}-${c}`) || '';
           const cls = maxed ? 'maxed' : cur > 0 ? 'active' : avail ? 'avail' : 'locked';
           cells.push(`
-            <button class="tal-node ${cls}" type="button" style="${posStyle}"
+            <button class="tal-node ${cls} ${isFocus ? 'is-focus-lvl' : ''}" type="button" style="${posStyle}"
               data-t="${tIdx}" data-r="${r}" data-c="${c}"
               data-tt-name="${escAttr(tName)}"
-              data-tt-meta="${escAttr(`${dispTree} · ${isEn ? 'Rank' : 'Rango'} ${cur}/${max}`)}"
+              data-tt-meta="${escAttr(`${dispTree} · ${isEn ? 'Rank' : 'Rango'} ${cur}/${max}${lvlLabel ? ` · ${isEn ? 'Lvl' : 'Nv.'} ${lvlLabel}` : ''}`)}"
               data-tt-icon="${escAttr(iconSrc)}"
               data-tt-desc="${escAttr(tDesc)}">
+              ${lvlLabel ? `<span class="tal-lvl-tag">${isEn ? 'L' : 'Nv.'}${lvlLabel}</span>` : ''}
               <img src="${iconSrc}" alt="${escAttr(tName)}" loading="lazy" />
               <span class="tal-rank">${cur}/${max}</span>
             </button>
@@ -337,12 +635,16 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
         if (tapMode === 1 && canAdd(tIdx, tal)) {
           const next = (state[tIdx][`${r}-${c}`] || 0) + 1;
           state[tIdx][`${r}-${c}`] = next;
+          presetActive = false;
+          focusFromRoadmap = false;
           lastInfo = formatInfo(next);
           notifyChange();
           renderTreesAndSummary();
         } else if (tapMode === -1 && canRemove(tIdx, tal)) {
           const next = (state[tIdx][`${r}-${c}`] || 0) - 1;
           state[tIdx][`${r}-${c}`] = next;
+          presetActive = false;
+          focusFromRoadmap = false;
           lastInfo = formatInfo(next);
           notifyChange();
           renderTreesAndSummary();
@@ -357,12 +659,26 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
         if (canRemove(tIdx, tal)) {
           const next = (state[tIdx][`${r}-${c}`] || 0) - 1;
           state[tIdx][`${r}-${c}`] = next;
+          presetActive = false;
+          focusFromRoadmap = false;
           lastInfo = formatInfo(next);
           notifyChange();
           renderTreesAndSummary();
         }
       });
     });
+
+    if (roadmapSlot) {
+      roadmapSlot.innerHTML = renderRoadmapCardsHtml(timeline, targetLevel, isEn);
+      roadmapSlot.querySelectorAll('[data-step-lv]').forEach(card => {
+        card.addEventListener('click', () => {
+          presetActive = true;
+          focusFromRoadmap = true;
+          applyLevel(card.dataset.stepLv, { syncNum: true, syncSlider: true });
+          treesSlot.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      });
+    }
   }
 
   function applyLevel(rawLv, { syncNum = true, syncSlider = true } = {}) {
@@ -371,6 +687,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
     if (syncNum && lvlNum) lvlNum.value = String(lv);
     if (syncSlider && lvlSlider) lvlSlider.value = String(lv);
     if (presetOrder) {
+      presetActive = true;
+      if (lv < 60) focusFromRoadmap = true;
       applyOrderUpTo(presetOrder, lv);
       notifyChange();
     }
@@ -384,6 +702,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
 
   resetBtn.addEventListener('click', () => {
     state = trees.map(() => ({}));
+    presetActive = false;
+    focusFromRoadmap = false;
     lastInfo = defaultHint;
     notifyChange();
     renderTreesAndSummary();
@@ -406,6 +726,8 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
 
   if (presetBtn) {
     presetBtn.addEventListener('click', () => {
+      presetActive = true;
+      focusFromRoadmap = false;
       applyLevel(60, { syncNum: true, syncSlider: true });
     });
   }
@@ -417,9 +739,7 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   }
 
   if (lvlNum) {
-    lvlNum.addEventListener('focus', () => {
-      lvlNum.select();
-    });
+    lvlNum.addEventListener('focus', () => lvlNum.select());
     lvlNum.addEventListener('input', () => {
       const raw = lvlNum.value.trim();
       if (!/^\d+$/.test(raw)) return;
@@ -447,15 +767,11 @@ export function renderTalentCalculator(container, treeData, presetOrder = null, 
   }
 
   if (lvlDec) {
-    lvlDec.addEventListener('click', () => {
-      applyLevel(targetLevel - 1, { syncNum: true, syncSlider: true });
-    });
+    lvlDec.addEventListener('click', () => applyLevel(targetLevel - 1, { syncNum: true, syncSlider: true }));
   }
 
   if (lvlInc) {
-    lvlInc.addEventListener('click', () => {
-      applyLevel(targetLevel + 1, { syncNum: true, syncSlider: true });
-    });
+    lvlInc.addEventListener('click', () => applyLevel(targetLevel + 1, { syncNum: true, syncSlider: true }));
   }
 
   syncModeBtn();

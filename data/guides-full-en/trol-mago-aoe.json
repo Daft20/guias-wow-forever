@@ -1,0 +1,741 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Troll AoE Farm Mage — Ultimate No-Blizzard Guide (1–60)",
+        "rich": "Troll AoE Farm Mage — Ultimate No-Blizzard Guide (1–60)",
+        "bold": true,
+        "sz": 19.995
+      },
+      {
+        "type": "line",
+        "plain": "Master guide 100% focused on leveling from 1 to 60 in the open world through AoE pulls WITHOUT using Blizzard. Note: high-level dungeon gold farming belongs to a separate guide.",
+        "rich": "Master guide 100% focused on leveling from 1 to 60 in the open world through AoE pulls WITHOUT using Blizzard. Note: high-level dungeon gold farming belongs to a separate guide.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Updated to the current state of WoW: Forever (patch 1.60.1 · hotfixes verified through December 14–15, 2026): higher health scaling from Stamina (15 HP/pt above 20), consumables +25%, enemy damage +20% in the open world, Frost Power dispellable in PvP (Dec 4), and the definitive drop of Blizzard for leveling.",
+        "rich": "<b>Updated to the current state of WoW: Forever (patch 1.60.1 · hotfixes verified through December 14–15, 2026):</b> higher health scaling from Stamina (15 HP/pt above 20), consumables +25%, enemy damage +20% in the open world, Frost Power dispellable in PvP (Dec 4), and the definitive drop of Blizzard for leveling.",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Blizzard confirmed in official notes · Community databases / guides · Suggested tested by DaftPlay",
+        "rich": "<span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> databases / guides · <span class=\"badge-src n\">Suggested</span> tested by DaftPlay",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Mage and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Mage</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Low-rank shields buffed:</b> <b>Ice Barrier</b> (R1–R3 +10–20%), <b>Mana Shield</b> (R1–R5 +8–20%), and <b>Fire/Frost Wards</b> (R1–R4 +15–30%) gain higher base absorption while leveling.",
+            "<span class=\"badge-src b\">Blizzard Dec 11</span>",
+            "You survive big pulls much better between levels 20 and 55 without changing the level 60 ceiling."
+          ],
+          [
+            "<b>Blizzard and Icy Veins:</b> <b>Fingers of Frost</b> rolls only once per Blizzard wave; Blizzard no longer procs Clearcasting at low ranks; <b>Icy Veins</b> becomes dispellable in PvP (Dec 4); Pyroblast and Frostfire Bolt fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 4</span>",
+            "For AoE leveling, Nova → Flamestrike + Cone of Cold + Arcane Explosion rules (no Blizzard)."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Why NOT to Use Blizzard & How Real AoE Works in Forever",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Verified Mechanic",
+          "In Your Rotation"
+        ],
+        "rows": [
+          [
+            "<b>Blizzard dropped (0/3):</b> in Forever, Blizzard slows less, breaks Frost Nova immediately, Fingers of Frost only procs once per wave, and no longer triggers Clearcasting at low ranks. <span class=\"badge-src b\">Blizzard</span>",
+            "Do not spend a single copper training Blizzard or a single point in Improved Blizzard (0/3). Your main damage comes from Arcane Explosion + the burst combo Flamestrike + Cone of Cold."
+          ],
+          [
+            "<b>Boosted health and stamina:</b> each point of Stamina above 20 grants 15 health, and bandages/potions/food heal +25% against enemies that hit +20% harder in the open world. <span class=\"badge-src b\">Blizzard</span>",
+            "ALWAYS prioritize Stamina + Intellect (\"of the Eagle\") and armor kits to gather 7–8+ enemies without dying."
+          ],
+          [
+            "<b>Limited dungeons:</b> max 5 entries/hour and 0 XP if anyone is >12 levels above the enemy. <span class=\"badge-src b\">Blizzard</span>",
+            "Open-world AoE farming is the fastest and most consistent route from 1 to 60 with no hourly lockouts."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap (Arcane 10–25 → Respec 26 → Frost AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1. Levels 1–13 (Durotar → The Barrens · no AoE):",
+        "rich": "1. Levels 1–13 (Durotar → The Barrens · no AoE):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Level with fast quests taking advantage of Troll racials (Berserking +10% casting speed for 15 s, Beast Slaying +5% damage, and Regeneration). Get a Lesser Magic Wand at level 5 and a Greater Magic Wand at level 13 until unlocking Arcane Explosion (14) and Flamestrike (16).",
+        "rich": "Level with fast quests taking advantage of Troll racials (Berserking +10% casting speed for 15 s, Beast Slaying +5% damage, and Regeneration). Get a Lesser Magic Wand at level 5 and a Greater Magic Wand at level 13 until unlocking Arcane Explosion (14) and Flamestrike (16).",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Levels 10–25 (Phase 1 · Early Arcane AoE):",
+        "rich": "2. Levels 10–25 (Phase 1 · Early Arcane AoE):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Start putting points into Arcane: Wand Specialization 2/2, Arcane Recovery 3/3, Arcane Concentration 5/5 (Clearcasting), Arcane Impact 3/3 (+6% crit on Arcane Explosion), Arcane Subtlety 2/2, and Arcane Meditation 1/3.",
+        "rich": "Start putting points into Arcane: Wand Specialization 2/2, Arcane Recovery 3/3, Arcane Concentration 5/5 (Clearcasting), Arcane Impact 3/3 (+6% crit on Arcane Explosion), Arcane Subtlety 2/2, and Arcane Meditation 1/3.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Level 26 (Mandatory respec to Frost AoE · 0/3 Blizzard):",
+        "rich": "3. Level 26 (Mandatory respec to Frost AoE · 0/3 Blizzard):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "As soon as you hit level 26, train Cone of Cold and immediately respec talents to move all 17 points into Frost (up to Ice Block + Shatter 1/3). DO NOT take Frostbite (it splits the pack).",
+        "rich": "As soon as you hit level 26, train Cone of Cold and immediately respec talents to move all 17 points into Frost (up to Ice Block + Shatter 1/3). DO NOT take Frostbite (it splits the pack).",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Levels 27–40 (Full control and Ice Barrier):",
+        "rich": "4. Levels 27–40 (Full control and Ice Barrier):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Finish Shatter 3/3 (28), Cold Snap (30), Arctic Reach 2/2 (32), Ice Shards 5/5 (33), Improved Cone of Cold 3/3 (36), Frost Channeling 3/3 (39), and Ice Barrier (40).",
+        "rich": "Finish Shatter 3/3 (28), Cold Snap (30), Arctic Reach 2/2 (32), Ice Shards 5/5 (33), Improved Cone of Cold 3/3 (36), Frost Channeling 3/3 (39), and Ice Barrier (40).",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "5. Levels 41–60 (Finish without touching Blizzard 0/3):",
+        "rich": "5. Levels 41–60 (Finish without touching Blizzard 0/3):",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "From 41 to 60 do NOT touch Blizzard: put 19 points into Arcane (Wand Specialization 2/2, Recovery 3/3, Concentration 5/5, Impact 3/3, Subtlety 2/2, Meditation 3/3, Arcane Protection 1/2) and finish Fingers of Frost 2/2 at level 60.",
+        "rich": "From 41 to 60 do NOT touch Blizzard: put 19 points into Arcane (Wand Specialization 2/2, Recovery 3/3, Concentration 5/5, Impact 3/3, Subtlety 2/2, Meditation 3/3, Arcane Protection 1/2) and finish Fingers of Frost 2/2 at level 60.",
+        "bold": false,
+        "sz": 10.5
+      }
+    ]
+  },
+  {
+    "title": "Live Rotation, Movement & Explosive Combo",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Movement while gathering (Never walk backward)",
+        "rich": "Movement while gathering (Never walk backward)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "1. Always run in a lateral arc (strafing with A/D), NEVER walk backward with S so you don't take hits from behind or get dazed.",
+        "rich": "1. Always run in a lateral arc (strafing with A/D), NEVER walk backward with S so you don't take hits from behind or get dazed.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Pull distant enemies with a wand or Fire Blast and use fences or trees to stack them quickly (4–5 enemies on a basic pull, 7–8+ on an advanced pull). Remember that Disarm does not interrupt your spells.",
+        "rich": "2. Pull distant enemies with a wand or Fire Blast and use fences or trees to stack them quickly (4–5 enemies on a basic pull, 7–8+ on an advanced pull). Remember that Disarm does not interrupt your spells.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Wearing down (100% → 45–50% health)",
+        "rich": "Wearing down (100% → 45–50% health)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Circle around the tight pack using pure Arcane Explosion, guided by the green range box (14 yards) from the GuideMMO addon.",
+        "rich": "Circle around the tight pack using pure Arcane Explosion, guided by the green range box (14 yards) from the GuideMMO addon.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "The Burst Combo (Flamestrike + Cone of Cold on Shatter)",
+        "rich": "The Burst Combo (Flamestrike + Cone of Cold on Shatter)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "When they drop to ~45–50% health: cast Frost Nova → position yourself in the Sweet Spot extended by Arctic Reach (inside the cone, outside melee range) → cast Flamestrike and spam Cone of Cold before the cast finishes. That way Cone of Cold hits first alongside Flamestrike while they are still frozen, getting double +50% crit from Shatter.",
+        "rich": "When they drop to ~45–50% health: cast Frost Nova → position yourself in the Sweet Spot extended by Arctic Reach (inside the cone, outside melee range) → cast Flamestrike and spam Cone of Cold before the cast finishes. That way Cone of Cold hits first alongside Flamestrike while they are still frozen, getting double +50% crit from Shatter.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Emergencies:",
+        "rich": "Emergencies:",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "If they resist Nova or surround you, double-tap Ice Block to group them up and exit immediately, followed by Cold Snap to reset Frost Nova, Cone of Cold, and Ice Block.",
+        "rich": "If they resist Nova or surround you, double-tap Ice Block to group them up and exit immediately, followed by Cold Snap to reset Frost Nova, Cone of Cold, and Ice Block.",
+        "bold": false,
+        "sz": 10.5
+      }
+    ]
+  },
+  {
+    "title": "Final Talent Tree (Arcane 10–25 → Respec 26 → 19/0/32)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Talent",
+          "Reason in AoE Farm (No Blizzard)"
+        ],
+        "rows": [
+          [
+            "10–11",
+            "Wand Specialization 2/2 (Arcane)",
+            "+25% wand damage to fly from 10 to 14."
+          ],
+          [
+            "12–14",
+            "Arcane Recovery 3/3 (Arcane)",
+            "Converts Intellect into extra physical armor."
+          ],
+          [
+            "15–19",
+            "Arcane Concentration 5/5 (Arcane)",
+            "10% free cast (Clearcasting) to save mana."
+          ],
+          [
+            "20–22",
+            "Arcane Impact 3/3 (Arcane)",
+            "+6% critical strike chance on Arcane Explosion."
+          ],
+          [
+            "23–25",
+            "Arcane Subtlety 2/2 + Arcane Meditation 1/3",
+            "Closes out Phase 1 before the mandatory respec at 26."
+          ],
+          [
+            "26 (RESPEC)",
+            "Frost 17 pts: Elemental Precision 3/3 + Frost Warding 2/2 + Improved Frost Nova 2/2 + Permafrost 3/3 + Ice Lance 1/1 + Ice Shards 4/5 + Ice Block 1/1 + Shatter 1/3",
+            "Train Cone of Cold and respec to Frost. DO NOT take Frostbite."
+          ],
+          [
+            "27–28",
+            "Shatter 3/3",
+            "+50% crit against frozen targets."
+          ],
+          [
+            "29–30",
+            "Arctic Reach 1/2 → Cold Snap 1/1",
+            "Resets Frost Nova, Cone of Cold, and Ice Block."
+          ],
+          [
+            "31–33",
+            "Fingers of Frost 1/2 → Arctic Reach 2/2 → Ice Shards 5/5",
+            "Extends the Sweet Spot and grants +100% crit damage (double damage)."
+          ],
+          [
+            "34–36",
+            "Improved Cone of Cold 3/3",
+            "+35% base damage on your main instant finisher."
+          ],
+          [
+            "37–40",
+            "Frost Channeling 3/3 → Ice Barrier 1/1",
+            "−15% mana cost, absorption shield, +15% Frost damage, and zero spell pushback."
+          ],
+          [
+            "41–59",
+            "Arcane 19 pts: Wand Spec 2/2, Recovery 3/3, Concentration 5/5, Impact 3/3, Subtlety 2/2, Meditation 3/3, Arcane Protection 1/2",
+            "Do NOT touch Blizzard (0/3). Maximum mana regen and Arcane Explosion crit."
+          ],
+          [
+            "60",
+            "Fingers of Frost 2/2",
+            "Completes the final 19/0/32 build."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1–60 Routes & Spots (Open World + Cross-Faction)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "PvE vs PvP note: if you play on a PvE server you can cross over to Alliance spots (like Westfall or Dabyrie's Farmstead); on a PvP server be extra careful or stick to Horde routes. The GuideMMO Forever Mage AoE addon (/guidemmo) includes all 26 spots pinned directly on your map.",
+        "rich": "PvE vs PvP note: if you play on a PvE server you can cross over to Alliance spots (like Westfall or Dabyrie's Farmstead); on a PvP server be extra careful or stick to Horde routes. The GuideMMO Forever Mage AoE addon (/guidemmo) includes all 26 spots pinned directly on your map.",
+        "bold": true,
+        "sz": 10.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Zone",
+          "Spot & Exact Strategy"
+        ],
+        "rows": [
+          [
+            "1–13",
+            "Durotar → The Barrens",
+            "Valley of Trials → Sen'jin → Razor Hill (fast quests + Lesser Wand at 5 and Greater Wand at 13)."
+          ],
+          [
+            "14–25",
+            "The Barrens / Westfall",
+            "Lions and plainstriders near The Crossroads; or cross over to Westfall for melee human packs."
+          ],
+          [
+            "22–30",
+            "Hillsbrad Foothills",
+            "Hillsbrad Fields: melee human farmers in an open field (6–8+ pulls)."
+          ],
+          [
+            "30–35",
+            "Arathi Highlands / Alterac",
+            "Dabyrie's Farmstead / Go'Shek Farm (clean open terrain) and Alterac camps."
+          ],
+          [
+            "35–40",
+            "Dustwallow Marsh",
+            "Dreadmurk Shore: open beach and huts pulling with a wand. Wipe them with the combo from ~50% health before they flee in panic at 15%."
+          ],
+          [
+            "40–46",
+            "Swamp of Sorrows / Tanaris",
+            "Melee camps with Ice Barrier (40) and Lost Rigger Cove (pirates)."
+          ],
+          [
+            "43–52",
+            "Tanaris / Un'Goro Crater",
+            "Wastewander camps and open-world beasts (no 5-entries/hour limit)."
+          ],
+          [
+            "50–60",
+            "Western Plaguelands",
+            "Sorrow Hill and undead camps (they don't flee at low health; clean pulls all the way to 60)."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Gear, Weapons, Patches & Why NOT to Stack Spell Power",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "ALWAYS Stamina + Intellect (\"of the Eagle\" gear and staff)",
+        "rich": "ALWAYS Stamina + Intellect (\"of the Eagle\" gear and staff)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Equip green/blue \"of the Eagle\" pieces and apply Heavy Armor Kits (+24 Armor and +3 Stamina each) on chest, hands, legs, and boots. With this, at level 35 you exceed 3,010 HP and 3,198 mana.",
+        "rich": "Equip green/blue \"of the Eagle\" pieces and apply Heavy Armor Kits (+24 Armor and +3 Stamina each) on chest, hands, legs, and boots. With this, at level 35 you exceed 3,010 HP and 3,198 mana.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Why NOT to stack Spell Power on gear:",
+        "rich": "Why NOT to stack Spell Power on gear:",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "It's already proven not to be worth it for leveling AoE: your instant AoE spells have low scaling, you lose around 1,000 health, you lose armor from Arcane Recovery, and you run out of mana mid-pull. You get cheap flat spell damage from Lesser Wizard Oil, Imbue Frost, and Arcane Elixir without sacrificing a single point of Stamina.",
+        "rich": "It's already proven not to be worth it for leveling AoE: your instant AoE spells have low scaling, you lose around 1,000 health, you lose armor from Arcane Recovery, and you run out of mana mid-pull. You get cheap flat spell damage from Lesser Wizard Oil, Imbue Frost, and Arcane Elixir without sacrificing a single point of Stamina.",
+        "bold": false,
+        "sz": 10.5
+      }
+    ]
+  },
+  {
+    "title": "Required Profession, First Aid Toy, Consumables & Revelations Pro Tip",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1. Mandatory First Aid + Basic Campfire (Verified in client):",
+        "rich": "1. Mandatory First Aid + Basic Campfire (Verified in client):",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Level First Aid to heal 50% of your health in 6 s between pulls and complete Camping for Beginners: First Aid to unlock the First Aid Kit toy (requires First Aid 20). Placed next to the Basic Campfire Kit (Cooking 1), it gives you up to 2 hours of a camp buff with +14 to +20 Stamina (it is mutually exclusive with a Priest's Power Word: Fortitude, so when solo leveling it's your permanent free buff).",
+        "rich": "Level First Aid to heal 50% of your health in 6 s between pulls and complete Camping for Beginners: First Aid to unlock the First Aid Kit toy (requires First Aid 20). Placed next to the Basic Campfire Kit (Cooking 1), it gives you up to 2 hours of a camp buff with +14 to +20 Stamina (it is mutually exclusive with a Priest's Power Word: Fortitude, so when solo leveling it's your permanent free buff).",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "2. WoW: Forever exclusive consumables and stackable buffs:",
+        "rich": "2. WoW: Forever exclusive consumables and stackable buffs:",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Consumable / Buff",
+          "Verified Effect & AoE Edge"
+        ],
+        "rows": [
+          [
+            "Elixir of Defense (Lvl 29, then Greater)",
+            "+250 physical armor for 1 hour. Stacks with Scroll of Protection (+180 armor), 4 Armor Kits, and Ice Armor."
+          ],
+          [
+            "Scroll of Stamina + Protection",
+            "+12 Stamina and +180 Armor extra to survive 8+ enemy pulls."
+          ],
+          [
+            "Familiar Scrolls (1 hour)",
+            "Start with Rat Familiar (Lvl 5) and Frog Familiar (Lvl 16); at Level 25 use Scroll of Cat Familiar (+12 Intellect for 1 hour, super cheap on the Auction House)."
+          ],
+          [
+            "Scroll of Imbue Frost (Lvl 16 / Greater 46)",
+            "Imbues your staff for 1 hour with +8 Frost damage and STACKS ON TOP of Lesser Wizard Oil without replacing it."
+          ],
+          [
+            "Arcane Elixir (Lesser / Standard) + Potions + Agate",
+            "Extra spell damage without losing Stamina. From Lvl 28 always carry Healing Potions + Mana Potions + Mana Agate (they don't share a cooldown)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "3. GOLDEN PRO TIP — Enchanting: Enchant Weapon - Revelation (Only if you have spare gold and a good blue weapon):",
+        "rich": "3. GOLDEN PRO TIP — Enchanting: Enchant Weapon - Revelation (Only if you have spare gold and a good blue weapon):",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Enchant Weapon - Revelation (Enchanting 140, Formula 249481, works on 2-handed staves and 1-handed weapons) coexists on the same staff with Wizard Oil + Imbue Frost. Exact effect: when a spell hit does NOT crit, it has a chance to trigger a guaranteed 100% crit on your next spell. While wearing down 8 enemies with Arcane Explosion it procs constantly, and combined with Ice Shards (+100% crit damage = double damage), it makes your next Cone of Cold or Flamestrike blast with a guaranteed 100% crit. Buy the mats on the Auction House and ask in Trade (/2) for an enchanter to apply it.",
+        "rich": "Enchant Weapon - Revelation (Enchanting 140, Formula 249481, works on 2-handed staves and 1-handed weapons) coexists on the same staff with Wizard Oil + Imbue Frost. Exact effect: when a spell hit does NOT crit, it has a chance to trigger a guaranteed 100% crit on your next spell. While wearing down 8 enemies with Arcane Explosion it procs constantly, and combined with Ice Shards (+100% crit damage = double damage), it makes your next Cone of Cold or Flamestrike blast with a guaranteed 100% crit. Buy the mats on the Auction House and ask in Trade (/2) for an enchanter to apply it.",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Saving gold at the trainer:",
+        "rich": "4. Saving gold at the trainer:",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "Only train AoE spells, Armor, Intellect, and Water. Do not spend a single copper on Blizzard, Fireball, or Arcane Missiles to ensure your respec at 26 and your mount at 40.",
+        "rich": "Only train AoE spells, Armor, Intellect, and Water. Do not spend a single copper on Blizzard, Fireball, or Arcane Missiles to ensure your respec at 26 and your mount at 40.",
+        "bold": false,
+        "sz": 10.5
+      }
+    ]
+  },
+  {
+    "title": "Recommended AoE Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Macro 1 — Double-tap Ice Block (emergencies)",
+        "rich": "Macro 1 — Double-tap Ice Block (emergencies)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ice Block",
+        "rich": "#showtooltip Ice Block",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "/cancelaura Ice Block",
+        "rich": "/cancelaura Ice Block",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ice Block",
+        "rich": "/cast Ice Block",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Troll AoE Burst (Berserking + Flamestrike)",
+        "rich": "Macro 2 — Troll AoE Burst (Berserking + Flamestrike)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Flamestrike",
+        "rich": "#showtooltip Flamestrike",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Berserking",
+        "rich": "/cast Berserking",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast Flamestrike",
+        "rich": "/cast Flamestrike",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Non-canceling Wand (Lvl 5–13)",
+        "rich": "Macro 3 — Non-canceling Wand (Lvl 5–13)",
+        "bold": true,
+        "sz": 11.5
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 10.5
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 10.5
+      }
+    ]
+  },
+  {
+    "title": "Official 9-Addon Pack (led by GuideMMO Forever Mage AoE)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "#",
+          "Addon (_forever_ client)",
+          "Role in This Guide"
+        ],
+        "rows": [
+          [
+            "1 ★",
+            "GuideMMO Forever Mage AoE (GuidemmosMageAOEGuide · /guidemmo or /mageaoe)",
+            "MANDATORY: window with all 26 Alliance and Horde spots and a direct map pin, square Arcane Explosion range indicator (~14 yd: green in range / red out of range), and talent path (skips the Blizzard points from 40+)."
+          ],
+          [
+            "2",
+            "SpellActivationOverlay",
+            "Shows glowing arcs in the center of the screen when Fingers of Frost or Clearcasting proc without taking your eyes off the pull."
+          ],
+          [
+            "3",
+            "MiniCE (MinimalistCooldownEdge)",
+            "Clean numeric countdown on Frost Nova, Cone of Cold, Cold Snap, and Blink to time the combo to the second."
+          ],
+          [
+            "4",
+            "What's Training?",
+            "Shows in your spellbook what you buy per level and its cost so you only travel to the trainer at key levels (14, 22, 26…)."
+          ],
+          [
+            "5",
+            "Polestar Guides",
+            "In-game step-by-step guides to fly from 1 to 13 and complete Camping for Beginners: First Aid."
+          ],
+          [
+            "6",
+            "Questie (+ QuestieDB)",
+            "Marks quests and objectives on the map for the 1–13 start and quick turn-ins along the way."
+          ],
+          [
+            "7",
+            "Leatrix Plus and Leatrix Maps",
+            "Instant auto-loot (key when looting 8 corpses), auto-sell gray items, auto-repair, increased camera distance, and revealed map with levels/coordinates."
+          ],
+          [
+            "8",
+            "Bagnon and BagBrother",
+            "Combines bags to organize stacks of water, bandages, scrolls, and cloth, and check bank/inventory across characters."
+          ],
+          [
+            "9",
+            "Dungeon Journal (ForeverDungeonJournal)",
+            "Built-in journal with WoW: Forever dungeons, bosses, and loot to locate \"of the Eagle\" pieces or upgrades without alt-tabbing to a browser."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Spell Names in Your Client (ES / EN)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "English (WoW: Forever)"
+        ],
+        "rows": [
+          [
+            "Arcane Explosion · Flamestrike",
+            "Arcane Explosion · Flamestrike"
+          ],
+          [
+            "Cone of Cold · Frost Nova",
+            "Cone of Cold · Frost Nova"
+          ],
+          [
+            "Cold Snap · Ice Block",
+            "Cold Snap · Ice Block"
+          ],
+          [
+            "Shatter · Ice Barrier · Arctic Reach",
+            "Shatter · Ice Barrier · Arctic Reach"
+          ],
+          [
+            "Elixir of Defense · Lesser Wizard Oil",
+            "Elixir of Defense · Lesser Wizard Oil"
+          ],
+          [
+            "Cat Familiar · Imbue Frost · Revelation",
+            "Cat Familiar · Imbue Frost · Revelation"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  }
+]

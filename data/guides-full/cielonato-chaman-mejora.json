@@ -274,14 +274,14 @@
       {
         "type": "line",
         "plain": "Su daño viene de un arma de dos manos lenta +",
-        "rich": "Su daño viene de un arma de dos manos lenta + <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Su daño viene de un arma de dos manos lenta +",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma tótem Viento Furioso +",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso + <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso +",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -302,14 +302,14 @@
       {
         "type": "line",
         "plain": "El maná es tu límite: los primeros 30 niveles se juegan con cuidado (",
-        "rich": "El maná es tu límite: los primeros 30 niveles se juegan con cuidado ( <img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "El maná es tu límite: los primeros 30 niveles se juegan con cuidado (",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Enfoque chamanístico al 21,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\"> Enfoque chamanístico al 21, <img class=\"inline-ic\" src=\"assets/pdf-icons/8101f4e01f03.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6063d237eb65.jpeg\" alt=\"\" loading=\"lazy\"> Enfoque chamanístico al 21,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -330,7 +330,7 @@
       {
         "type": "line",
         "plain": "30,",
-        "rich": "30, <img class=\"inline-ic\" src=\"assets/pdf-icons/bf311cf9e6cc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "30,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -351,7 +351,7 @@
       {
         "type": "line",
         "plain": "Muy móvil:",
-        "rich": "Muy móvil: <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Muy móvil:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -372,7 +372,7 @@
       {
         "type": "line",
         "plain": "Aguanta 1 o 2 enemigos a la vez; con más, usa Nova de Fuego y tótems. Genera mucha amenaza hasta",
-        "rich": "Aguanta 1 o 2 enemigos a la vez; con más, usa Nova de Fuego y tótems. Genera mucha amenaza hasta <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Aguanta 1 o 2 enemigos a la vez; con más, usa Nova de Fuego y tótems. Genera mucha amenaza hasta",
         "bold": false,
         "sz": 7.649999618530273
       }
@@ -420,21 +420,21 @@
       {
         "type": "line",
         "plain": "Windshaper Boro (42,8; 23,6). Con",
-        "rich": "Windshaper Boro (42,8; 23,6). Con <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Windshaper Boro (42,8; 23,6). Con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma comerrocas,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas, <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Descarga de relámpagos y, al 3-4, tu misión Llamada de la Tierra. Al 8:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos y, al 3-4, tu misión Llamada de la Tierra. Al 8: <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos y, al 3-4, tu misión Llamada de la Tierra. Al 8:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -455,7 +455,7 @@
       {
         "type": "line",
         "plain": "del Fuego (nivel 10) también termina en Valanaar. Al 12 sale",
-        "rich": "del Fuego ( nivel 10) también termina en Valanaar. Al 12 sale <img class=\"inline-ic\" src=\"assets/pdf-icons/72a4275ea74e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "del Fuego ( nivel 10) también termina en Valanaar. Al 12 sale",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -504,42 +504,42 @@
       {
         "type": "line",
         "plain": "Lobo fantasmal,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Lobo fantasmal, <img class=\"inline-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Lobo fantasmal,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Llamada de los elementos,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de los elementos, <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/93c0edbf62f1.jpeg\" alt=\"\" loading=\"lazy\"> Llamada de los elementos,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Regreso totémico y empieza Llamada del Agua (larga, hazla poco a poco). 25:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico y empieza Llamada del Agua ( larga, hazla poco a poco ). 25: <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Regreso totémico y empieza Llamada del Agua ( larga, hazla poco a poco ). 25:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "20:",
-        "rich": "20: <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\"> 20:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma tótem Viento Furioso y Llamada del Aire. 32:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y Llamada del Aire. 32: <img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso y Llamada del Aire. 32:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Cadena de relámpagos y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\"> Cadena de relámpagos y <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8150042dafec.jpeg\" alt=\"\" loading=\"lazy\"> Cadena de relámpagos y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -553,14 +553,14 @@
       {
         "type": "line",
         "plain": "Golpe de tormenta. 30:",
-        "rich": "Golpe de tormenta. 30: <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Golpe de tormenta. 30:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "40–60: igual que el resto de la Horda: Bigger Rock on Bigger Stick, Beastslayer y Bonecrusher (secciones 8 y 11).",
-        "rich": "40–60: igual que el resto de la Horda: Bigger Rock on Bigger Stick, Beastslayer y Bonecrusher ( secciones 8 y 11).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> 40–60: igual que el resto de la Horda: Bigger Rock on Bigger Stick, Beastslayer y Bonecrusher ( secciones 8 y 11).",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -689,7 +689,7 @@
       {
         "type": "line",
         "plain": "Sin \"twisting\":",
-        "rich": "Sin &quot; twisting &quot;: <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Sin &quot; twisting &quot;:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -703,28 +703,28 @@
       {
         "type": "line",
         "plain": "Árbol nuevo de Mejora:",
-        "rich": "Árbol nuevo de Mejora: <img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Árbol nuevo de Mejora:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Maña mental y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\"> Maña mental y <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3fe62f5d39b6.jpeg\" alt=\"\" loading=\"lazy\"> Maña mental y",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Presura mental convierten Intelecto en poder,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\"> Presura mental convierten Intelecto en poder, <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5b8d1e9dde4.jpeg\" alt=\"\" loading=\"lazy\"> Presura mental convierten Intelecto en poder,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Armas de espíritu da paradas,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\"> Armas de espíritu da paradas, <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\"> Armas de espíritu da paradas,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -738,7 +738,7 @@
       {
         "type": "line",
         "plain": "vorágine y",
-        "rich": "vorágine y <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "vorágine y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1102,7 +1102,7 @@
       {
         "type": "line",
         "plain": "Spirits (camino en 49,23). Te da el Tótem de Tierra y aprendes",
-        "rich": "Spirits ( camino en 49,23). Te da el Tótem de Tierra y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Spirits ( camino en 49,23). Te da el Tótem de Tierra y aprendes",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1130,7 +1130,7 @@
       {
         "type": "line",
         "plain": "Eternal Flame a Sessaria Skystride en Valanaar en menos de 5 minutos. Te da el Tótem de Fuego y aprendes",
-        "rich": "Eternal Flame a Sessaria Skystride en Valanaar en menos de 5 minutos. Te da el Tótem de Fuego y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Eternal Flame a Sessaria Skystride en Valanaar en menos de 5 minutos. Te da el Tótem de Fuego y aprendes",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1165,7 +1165,7 @@
       {
         "type": "line",
         "plain": "Vallefresno → Bosque de Argénteos (a matar a la manifestación de Agua) → Brine. Tu instructor te da el Tótem de Agua y aprendes",
-        "rich": "Vallefresno → Bosque de Argénteos ( a matar a la manifestación de Agua ) → Brine. Tu instructor te da el Tótem de Agua y aprendes <img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Vallefresno → Bosque de Argénteos ( a matar a la manifestación de Agua ) → Brine. Tu instructor te da el Tótem de Agua y aprendes",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1268,14 +1268,14 @@
       {
         "type": "line",
         "plain": "Nivel 1–29:",
-        "rich": "Nivel 1–29: <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Nivel 1–29:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma comerrocas si tanqueas o vas con poca vida;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas con poca vida; <img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas con poca vida;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1289,7 +1289,7 @@
       {
         "type": "line",
         "plain": "Desde el 30: siempre",
-        "rich": "Desde el 30: siempre <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Desde el 30: siempre",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1303,21 +1303,21 @@
       {
         "type": "line",
         "plain": "Tótems de Tierra:",
-        "rich": "Tótems de Tierra: <img class=\"inline-ic\" src=\"assets/pdf-icons/096d080b9329.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Tótems de Tierra:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem Fuerza de la tierra para daño,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/096d080b9329.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra para daño, <img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/096d080b9329.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuerza de la tierra para daño,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem piel de piedra si te pegan mucho. Fuego:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem piel de piedra si te pegan mucho. Fuego: <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/932239c601c9.jpeg\" alt=\"\" loading=\"lazy\"> Tótem piel de piedra si te pegan mucho. Fuego:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1331,14 +1331,14 @@
       {
         "type": "line",
         "plain": "Tótem de magma si tienes maná de sobra). Agua:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma si tienes maná de sobra ). Agua: <img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\"> Tótem de magma si tienes maná de sobra ). Agua:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem Fuente de maná. Aire:",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná. Aire: <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e11c408a79bc.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná. Aire:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1352,7 +1352,7 @@
       {
         "type": "line",
         "plain": "siempre (o",
-        "rich": "siempre ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "siempre ( o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1373,14 +1373,14 @@
       {
         "type": "line",
         "plain": "Al cambiar de zona, usa",
-        "rich": "Al cambiar de zona, usa <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Al cambiar de zona, usa",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Poner todos los tótems en cada pelea te deja sin maná: solo Tótem abrasador y Fuerza de la tierra si estás solo; el resto, en peleas largas o",
-        "rich": "Poner todos los tótems en cada pelea te deja sin maná: solo Tótem abrasador y Fuerza de la tierra si estás solo; el resto, en peleas largas o",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\"> Poner todos los tótems en cada pelea te deja sin maná: solo Tótem abrasador y Fuerza de la tierra si estás solo; el resto, en peleas largas o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1399,7 +1399,7 @@
       {
         "type": "line",
         "plain": "Arma comerrocas si tanqueas o vas solo;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas solo; <img class=\"inline-ic\" src=\"assets/pdf-icons/6f643822ebd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\"> Arma comerrocas si tanqueas o vas solo;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1413,14 +1413,14 @@
       {
         "type": "line",
         "plain": "Antes de pelear: pon siempre un arma imbuida (",
-        "rich": "Antes de pelear: pon siempre un arma imbuida ( <img class=\"inline-ic\" src=\"assets/pdf-icons/a9a6f910c107.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Antes de pelear: pon siempre un arma imbuida (",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma tótem Viento Furioso) y un escudo (",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso ) y un escudo ( <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\"> Arma tótem Viento Furioso ) y un escudo (",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1434,7 +1434,7 @@
       {
         "type": "line",
         "plain": "30 siempre",
-        "rich": "30 siempre <img class=\"inline-ic\" src=\"assets/pdf-icons/7bb6d4ae5fd5.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "30 siempre",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1462,7 +1462,7 @@
       {
         "type": "line",
         "plain": "1. 2–3",
-        "rich": "1. 2–3 <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. 2–3",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1476,7 +1476,7 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1490,7 +1490,7 @@
       {
         "type": "line",
         "plain": "3. Auto-ataque para acabar. Pon",
-        "rich": "3. Auto - ataque para acabar. Pon <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3. Auto - ataque para acabar. Pon",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1504,7 +1504,7 @@
       {
         "type": "line",
         "plain": "Escudo de relámpagos antes de pelear y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos antes de pelear y <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\"> Escudo de relámpagos antes de pelear y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1518,7 +1518,7 @@
       {
         "type": "line",
         "plain": "1.",
-        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/2538f834ed91.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1532,7 +1532,7 @@
       {
         "type": "line",
         "plain": "2. Abre con",
-        "rich": "2. Abre con <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2. Abre con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1546,7 +1546,7 @@
       {
         "type": "line",
         "plain": "3.",
-        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1560,7 +1560,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1581,14 +1581,14 @@
       {
         "type": "line",
         "plain": "1.",
-        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Descarga de relámpagos (rango máximo) cuando tengas 5 acumulaciones de",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos ( rango máximo ) cuando tengas 5 acumulaciones de <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\"> Descarga de relámpagos ( rango máximo ) cuando tengas 5 acumulaciones de",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1602,14 +1602,14 @@
       {
         "type": "line",
         "plain": "2.",
-        "rich": "2. <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "2.",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Choque de tierra cada vez que esté listo; cambia a",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra cada vez que esté listo; cambia a <img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\"> Choque de tierra cada vez que esté listo; cambia a",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1623,7 +1623,7 @@
       {
         "type": "line",
         "plain": "3.",
-        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/3e78ad2f7f30.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1637,7 +1637,7 @@
       {
         "type": "line",
         "plain": "4.",
-        "rich": "4. <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "4.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1651,7 +1651,7 @@
       {
         "type": "line",
         "plain": "5. Auto-ataque hasta que muera. Usa",
-        "rich": "5. Auto - ataque hasta que muera. Usa <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "5. Auto - ataque hasta que muera. Usa",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1665,7 +1665,7 @@
       {
         "type": "line",
         "plain": "Si el maná aprieta: deja de usar Choques y deja que el auto-ataque y Viento Furioso hagan el trabajo. Entre peleas,",
-        "rich": "Si el maná aprieta: deja de usar Choques y deja que el auto - ataque y Viento Furioso hagan el trabajo. Entre peleas, <img class=\"inline-ic\" src=\"assets/pdf-icons/53d5efb2af24.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Si el maná aprieta: deja de usar Choques y deja que el auto - ataque y Viento Furioso hagan el trabajo. Entre peleas,",
         "bold": false,
         "sz": 6.600000381469727
       },
@@ -1686,7 +1686,7 @@
       {
         "type": "line",
         "plain": "Tótem Garra de piedra para que tanquee un momento y te cures con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Garra de piedra para que tanquee un momento y te cures con <img class=\"inline-ic\" src=\"assets/pdf-icons/fc234e218e71.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a5772cc7a682.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Garra de piedra para que tanquee un momento y te cures con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1700,14 +1700,14 @@
       {
         "type": "line",
         "plain": "Choque de Escarcha o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\"> Choque de Escarcha o <img class=\"inline-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9c4194f6c2e6.jpeg\" alt=\"\" loading=\"lazy\"> Choque de Escarcha o",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem Nexo Terrestre para ralentizar y huir;",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Nexo Terrestre para ralentizar y huir; <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/17c2aa368e54.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Nexo Terrestre para ralentizar y huir;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1721,7 +1721,7 @@
       {
         "type": "line",
         "plain": "Petraforma para quitar sangrados o venenos y bajar el daño físico. Y como último recurso,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e4aa9c3e3a49.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma para quitar sangrados o venenos y bajar el daño físico. Y como último recurso, <img class=\"inline-ic\" src=\"assets/pdf-icons/cef189d90b70.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e4aa9c3e3a49.jpeg\" alt=\"\" loading=\"lazy\"> Petraforma para quitar sangrados o venenos y bajar el daño físico. Y como último recurso,",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1740,7 +1740,7 @@
       {
         "type": "line",
         "plain": "Lo importante:",
-        "rich": "Lo importante: <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Lo importante:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1768,7 +1768,7 @@
       {
         "type": "line",
         "plain": "Tótem abrasador (o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador ( o <img class=\"inline-ic\" src=\"assets/pdf-icons/f108d0053c62.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\"> Tótem abrasador ( o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1782,7 +1782,7 @@
       {
         "type": "line",
         "plain": "1. Pon",
-        "rich": "1. Pon <img class=\"inline-ic\" src=\"assets/pdf-icons/2c3a79a589db.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "1. Pon",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1796,7 +1796,7 @@
       {
         "type": "line",
         "plain": "Nova de Fuego; aplica",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; aplica <img class=\"inline-ic\" src=\"assets/pdf-icons/ff4b72ef12a1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\"> Nova de Fuego; aplica",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1810,7 +1810,7 @@
       {
         "type": "line",
         "plain": "3.",
-        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/9b3e31d491fe.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1892,7 +1892,7 @@
       {
         "type": "line",
         "plain": "Lleva Desuello o Minería: cada grupo de bestias da cuero.",
-        "rich": "Lleva Desuello o Minería: cada grupo de bestias da cuero. <img class=\"inline-ic\" src=\"assets/pdf-icons/4755a41a841e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Lleva Desuello o Minería: cada grupo de bestias da cuero.",
         "bold": false,
         "sz": 6.600000381469727
       },
@@ -2085,14 +2085,14 @@
       {
         "type": "line",
         "plain": "Aluvión 5/5,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> Aluvión 5/5, <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> Aluvión 5/5,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Arma vorágine 5/5 y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine 5/5 y <img class=\"inline-ic\" src=\"assets/pdf-icons/f19afd5ea18e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Arma vorágine 5/5 y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2106,14 +2106,14 @@
       {
         "type": "line",
         "plain": "Cambia los puntos de Restauración (Enfoque de las mareas y Conciencia) por:",
-        "rich": "Cambia los puntos de Restauración ( Enfoque de las mareas y Conciencia ) por: <img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Cambia los puntos de Restauración ( Enfoque de las mareas y Conciencia ) por:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "clarividente (tu cooldown de +30 % de velocidad de ataque). El resto de Elemental se queda igual.",
-        "rich": "clarividente ( tu cooldown de +30 % de velocidad de ataque ). El resto de Elemental se queda igual.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/042700e7562a.jpeg\" alt=\"\" loading=\"lazy\"> clarividente ( tu cooldown de +30 % de velocidad de ataque ). El resto de Elemental se queda igual.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2251,7 +2251,7 @@
       {
         "type": "line",
         "plain": "Daño del arma: lo primero. Arma de dos manos lenta (Icy Veins: ideal 3,3 a 3,8;",
-        "rich": "Daño del arma: lo primero. Arma de dos manos lenta ( Icy Veins: ideal 3,3 a 3,8; <img class=\"inline-ic\" src=\"assets/pdf-icons/800ae8c5476a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Daño del arma: lo primero. Arma de dos manos lenta ( Icy Veins: ideal 3,3 a 3,8;",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2453,7 +2453,7 @@
       {
         "type": "line",
         "plain": "objetos y misiones en inglés ⚠. Mejora puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve \"claramente peor\". Aprende",
-        "rich": "objetos y misiones en inglés ⚠. Mejora puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve &quot; claramente peor &quot;. Aprende <img class=\"inline-ic\" src=\"assets/pdf-icons/70c52d89e992.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "objetos y misiones en inglés ⚠. Mejora puede usar escudo y arma de una mano si tanqueas, pero Mobalytics lo ve &quot; claramente peor &quot;. Aprende",
         "bold": false,
         "sz": 6.600000381469727
       },
@@ -2818,14 +2818,14 @@
       {
         "type": "line",
         "plain": "de Viento Furioso\" y la probabilidad de",
-        "rich": "de Viento Furioso &quot; y la probabilidad de <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "de Viento Furioso &quot; y la probabilidad de",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "a partir de los raciales publicados.",
-        "rich": "a partir de los raciales publicados.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> a partir de los raciales publicados.",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -2839,7 +2839,7 @@
       {
         "type": "line",
         "plain": "Mucha movilidad: Vista del cielo y Caminar sobre el aire se suman a",
-        "rich": "Mucha movilidad: Vista del cielo y Caminar sobre el aire se suman a <img class=\"inline-ic\" src=\"assets/pdf-icons/9961edb6b9d6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Mucha movilidad: Vista del cielo y Caminar sobre el aire se suman a",
         "bold": false,
         "sz": 7.649999618530273
       },

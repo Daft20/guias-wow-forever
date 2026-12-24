@@ -1,0 +1,928 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Human Protection Warrior — Tank (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Human Protection Warrior — Tank (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Human Protection Warrior (Tank) (Alliance), verified with official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Dungeon and raid tank for Alliance and Horde (3/5/43): baseline Tactical Mastery, Vanguard at 28, Revenge +60%, and Shield Slam at 43.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Human Protection Warrior (Tank) (Alliance)</b>, verified with official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Dungeon and raid tank for Alliance and Horde (3/5/43): baseline Tactical Mastery, Vanguard at 28, Revenge +60%, and Shield Slam at 43.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Human Warrior"
+        ],
+        "rows": [
+          [
+            "<b>Rage, Stamina, and Deflection (Dec 1–18):</b> Stamina gives 15 HP/pt (Dec 1), Deflection on bracers/neck increases to +5 Defense (Dec 9), and defense elixirs last 1 h.",
+            "<span class=\"badge-src b\">Blizzard Dec 1–18</span>",
+            "Far more health and mitigation across all 34 dungeons."
+          ],
+          [
+            "<b>Weapon adjustments (Dec 15):</b> Spear Strike generates +15 rage and helps if you swap to 2H outside dungeons.",
+            "<span class=\"badge-src b\">Blizzard Dec 15</span>",
+            "Swap between shield in groups and 2H solo if you want to farm faster."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Warrior Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "How Protection (Tank) performs compared to the other Warrior specs in version 1.60.1:",
+        "rich": "How Protection (Tank) performs compared to the other Warrior specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Protection (Tank)</b>",
+            "A+",
+            "S+",
+            "S+",
+            "Instant group invites in all dungeons from 1 to 60 and Phase 1 raids."
+          ],
+          [
+            "<b>Arms / Fury (DPS)</b>",
+            "S",
+            "S",
+            "S+",
+            "Faster solo questing from 10 to 40."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Human · Elwynn Forest)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Elwynn Forest and your main capital is Stormwind. Key weapon masters: Woo Ping (Stormwind: 1H/2H swords, maces, staves, bows, crossbows) and Buliwyf (Ironforge: axes, guns).",
+        "rich": "Your starting zone is <b>Elwynn Forest</b> and your main capital is <b>Stormwind</b>. Key weapon masters: Woo Ping (Stormwind: 1H/2H swords, maces, staves, bows, crossbows) and Buliwyf (Ironforge: axes, guns).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Heroic Strike, Charge (4), Rend (4), Thunder Clap (6), Hamstring (8)",
+            "Equip a shield from level 1 if you want to level your defense skill early on."
+          ],
+          [
+            "<b>10–19</b>",
+            "Defensive Stance (10), Taunt, Sunder Armor, Revenge (14), and Tactical Mastery (14)",
+            "With Shield Specialization 5/5 every block grants +5 rage."
+          ],
+          [
+            "<b>20–29</b>",
+            "Victory Rush (20), Last Stand (25), and <b>Vanguard</b> (28)",
+            "Vanguard lets you use Charge directly in Defensive Stance."
+          ],
+          [
+            "<b>30–42</b>",
+            "Berserker Stance (30), Concussion Blow (33), Focused Rage, and Bastion",
+            "Cheaper abilities and +10% damage while wearing a shield."
+          ],
+          [
+            "<b>43–60</b>",
+            "Shield Slam (43) + Cruelty 5/5 (Fury) + Improved Rend 3/3 (Arms)",
+            "Exact 3/5/43 closing build synced with the N Window Calculator."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Human) & Synergy with Protection (Tank)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in WoW Forever client `1.60.1.71542` for Human (Alliance):",
+        "rich": "Exact values verified in WoW Forever client `1.60.1.71542` for <b>Human (Alliance)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Protection (Tank)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Ruthless</b>",
+            "+1% critical strike chance with all attacks and spells (including heals and DoTs that can crit).",
+            "+1% universal crit on attacks and spells. Scales directly all the way from 1–60."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/el_espiritu_humano.jpg\" alt=\"\" loading=\"lazy\"> <b>The Human Spirit</b>",
+            "+10% total Spirit, speeding up out-of-combat health regeneration and mana regeneration on caster classes.",
+            "+10% total Spirit, key for out-of-combat health regeneration and mana on casters."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_unyieldingfaith.jpg\" alt=\"\" loading=\"lazy\"> <b>Will to Survive</b>",
+            "Instantly removes stun effects without relying on a defensive trinket.",
+            "Clears stuns instantly without spending a trinket, saving you in caves, PvP, and stun-heavy bosses."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_sleep.png\" alt=\"\" loading=\"lazy\"> <b>Perception</b>",
+            "Greatly increases stealth detection for 20 s, useful against open-world ambushes and PvP.",
+            "Detects stealthed enemies before they open on you in open-world play and PvP."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison among the Alliance races that can play Warrior:",
+        "rich": "<b>Quick comparison among the <b>Alliance</b> races that can play <b>Warrior</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Human (your race)</b>",
+            "Will to Survive",
+            "Ruthless, The Human Spirit, Will to Survive",
+            "Elwynn Forest"
+          ],
+          [
+            "<b>Dwarf</b>",
+            "Stoneform",
+            "Stoneform, Artisan's Precision, Big Game Hunter",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Night Elf</b>",
+            "Light of Elune",
+            "Light of Elune, Shadowmeld, Quickness",
+            "Teldrassil"
+          ],
+          [
+            "<b>Gnome</b>",
+            "Eureka!",
+            "Eureka!, Expansive Mind, Escape Artist",
+            "Dun Morogh"
+          ],
+          [
+            "<b>Skyborne High Order</b>",
+            "Read Leyline",
+            "Wind Blessed, Read Leyline, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Warrior Protection (Tank)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Rage normalized by weapon speed: a fast weapon (1.3–1.7 speed) generates smooth rage and responds instantly.",
+        "rich": "• <b>Rage normalized by weapon speed</b>: a fast weapon (1.3–1.7 speed) generates smooth rage and responds instantly.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Vanguard (28) eliminates annoying stance-dancing to initiate every pull.",
+        "rich": "• <b>Vanguard</b> (28) eliminates annoying stance-dancing to initiate every pull.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Master of Defense (24) and Shield Specialization (17) flood you with rage whenever you block, dodge, or parry.",
+        "rich": "• <b>Master of Defense</b> (24) and <b>Shield Specialization</b> (17) flood you with rage whenever you block, dodge, or parry.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Shield Slam (43) scales with your block value and dispels magic.",
+        "rich": "• <b>Shield Slam</b> (43) scales with your block value and dispels magic.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 1–15",
+        "rich": "<b>Lvl 1–15</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Charge (Battle Stance) → Rend if it lives 9 s+ → Thunder Clap on 2+ enemies → Heroic Strike with excess rage.",
+        "rich": "Charge (Battle Stance) → Rend if it lives 9 s+ → Thunder Clap on 2+ enemies → Heroic Strike with excess rage.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 16–42 (Tanking)",
+        "rich": "<b>Lvl 16–42 (Tanking)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Charge (in Defensive Stance from 28) → Shield Block on cooldown → Revenge whenever it lights up → Thunder Clap and Demoralizing Shout on packs → Sunder Armor on the focus target.",
+        "rich": "Charge (in Defensive Stance from 28) → <b>Shield Block</b> on cooldown → <b>Revenge</b> whenever it lights up → <b>Thunder Clap</b> and <b>Demoralizing Shout</b> on packs → <b>Sunder Armor</b> on the focus target.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 43–60 (with Shield Slam)",
+        "rich": "<b>Lvl 43–60 (with Shield Slam)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Priority: Shield Slam (6 s CD) → Revenge → Shield Block → Sunder Armor → Heroic Strike if excess rage (>50) → Victory Rush after every kill.",
+        "rich": "Priority: <b>Shield Slam</b> (6 s CD) → <b>Revenge</b> → <b>Shield Block</b> → <b>Sunder Armor</b> → <b>Heroic Strike</b> if excess rage (>50) → <b>Victory Rush</b> after every kill.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Warrior) tab above 1-to-1. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Warrior)</b> tab above <b>1-to-1</b>. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–12</b>",
+            "Arms",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_gouge.png\" alt=\"\" loading=\"lazy\"> <b>Improved Rend</b> (3/3)",
+            "Increases the bleed damage of Rend by 35%."
+          ],
+          [
+            "<b>13–17</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_06.png\" alt=\"\" loading=\"lazy\"> <b>Shield Specialization</b> (5/5)",
+            "Increases block chance by 5% and generates 5 rage every time you block."
+          ],
+          [
+            "<b>18–20</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_revenge.png\" alt=\"\" loading=\"lazy\"> <b>Improved Revenge</b> (3/3)",
+            "Increases Revenge damage by 60%."
+          ],
+          [
+            "<b>21–22</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderclap.png\" alt=\"\" loading=\"lazy\"> <b>Improved Thunder Clap</b> (2/3)",
+            "Reduces the rage cost of Thunder Clap by 6."
+          ],
+          [
+            "<b>23–24</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldguard.png\" alt=\"\" loading=\"lazy\"> <b>Master of Defense</b> (2/2)",
+            "Generates 5 rage whenever you dodge or parry while wearing a shield."
+          ],
+          [
+            "<b>25</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderclap.png\" alt=\"\" loading=\"lazy\"> <b>Improved Thunder Clap</b> (1/3)",
+            "Reduces the rage cost of Thunder Clap by 6."
+          ],
+          [
+            "<b>26–27</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_racial_bloodrage.png\" alt=\"\" loading=\"lazy\"> <b>Improved Bloodrage</b> (2/2)",
+            "Increases total rage generated by Bloodrage by 50."
+          ],
+          [
+            "<b>28</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldcharge.png\" alt=\"\" loading=\"lazy\"> <b>Vanguard</b> (1/1)",
+            "Allows Charge to be used while in Defensive Stance."
+          ],
+          [
+            "<b>29–30</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldbash.png\" alt=\"\" loading=\"lazy\"> <b>Improved Shield Bash</b> (2/2)",
+            "Gives Shield Bash a 100% chance to silence the target for 3s."
+          ],
+          [
+            "<b>31</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_holy_ashestoashes.png\" alt=\"\" loading=\"lazy\"> <b>Last Stand</b> (1/1)",
+            "Temporarily grants 30% of your maximum health for 20s. The extra health is lost when the effect expires."
+          ],
+          [
+            "<b>32</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_sunder.png\" alt=\"\" loading=\"lazy\"> <b>Improved Sunder Armor</b> (1/3)",
+            "Reduces the rage cost of Sunder Armor by 3."
+          ],
+          [
+            "<b>33</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_thunderbolt.png\" alt=\"\" loading=\"lazy\"> <b>Concussion Blow</b> (1/1)",
+            "Stuns the target for 5s."
+          ],
+          [
+            "<b>34–36</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_focusedrage.png\" alt=\"\" loading=\"lazy\"> <b>Focused Rage</b> (3/3)",
+            "Reduces the rage cost of your offensive abilities by 3."
+          ],
+          [
+            "<b>37–38</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_sunder.png\" alt=\"\" loading=\"lazy\"> <b>Improved Sunder Armor</b> (2/3)",
+            "Reduces the rage cost of Sunder Armor by 3."
+          ],
+          [
+            "<b>39–42</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_04.png\" alt=\"\" loading=\"lazy\"> <b>Bastion</b> (4/5)",
+            "Increases all damage you deal while wearing a shield by 10%."
+          ],
+          [
+            "<b>43</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_05.png\" alt=\"\" loading=\"lazy\"> <b>Shield Slam</b> (1/1)",
+            "Slams the target with your shield for 421 to 439 damage modified by block value, with a 50% chance to dispel 1 Magic effect. High threat."
+          ],
+          [
+            "<b>44</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_shield_04.png\" alt=\"\" loading=\"lazy\"> <b>Bastion</b> (1/5)",
+            "Increases all damage you deal while wearing a shield by 10%."
+          ],
+          [
+            "<b>45–49</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_mirrorimage.png\" alt=\"\" loading=\"lazy\"> <b>Anticipation</b> (5/5)",
+            "Increases your Defense skill by 20."
+          ],
+          [
+            "<b>50–52</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_innerrage.png\" alt=\"\" loading=\"lazy\"> <b>Defiance</b> (3/3)",
+            "Increases threat generated in Defensive Stance while wearing a shield by 20%."
+          ],
+          [
+            "<b>53–54</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_warrior_shieldwall.png\" alt=\"\" loading=\"lazy\"> <b>Improved Shield Wall</b> (2/2)",
+            "Reduces the cooldown of Shield Wall by 11 min."
+          ],
+          [
+            "<b>55–59</b>",
+            "Fury",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_rogue_eviscerate.png\" alt=\"\" loading=\"lazy\"> <b>Cruelty</b> (5/5)",
+            "Increases your melee critical strike chance by 5%."
+          ],
+          [
+            "<b>60</b>",
+            "Protection",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_magic_magearmor.png\" alt=\"\" loading=\"lazy\"> <b>Iron Will</b> (1/5)",
+            "Reduces the duration of stun and fear effects on you by 15%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Stamina (15 HP/pt and bigger Victory Rush heals) → Defense / Block → Strength → Agility.",
+        "rich": "• Priority: Stamina (15 HP/pt and bigger Victory Rush heals) → Defense / Block → Strength → Agility.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Use a fast 1H weapon (1.3–1.7 speed) with a sharpening stone and upgrade your shield at every bracket.",
+        "rich": "• Use a fast 1H weapon (1.3–1.7 speed) with a sharpening stone and upgrade your shield at every bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Revenge, Thunder Clap, Sunder Armor, Shield Slam, Battle Shout, Demoralizing Shout, Taunt, and Shield Block."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Overpower, Execute, Hamstring, and Mocking Blow if playing pure tank."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Horse in Elwynn Forest (Lvl 40, or free class mount for Paladin/Warlock)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Human: Skinning + Herbalism (double gathering since Dec 17) or Tailoring/Blacksmithing depending on your armor.",
+        "rich": "• <b>Recommended professions for Human:</b> Skinning + Herbalism (double gathering since Dec 17) or Tailoring/Blacksmithing depending on your armor.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Defense Elixir (+250 armor 1 h), max bandages, Stamina food, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Defense Elixir (+250 armor 1 h), max bandages, Stamina food, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Human (Alliance)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route starting from Elwynn Forest toward Stormwind, optimized to leverage your racials and Alliance dungeons:",
+        "rich": "Custom route starting from <b>Elwynn Forest</b> toward <b>Stormwind</b>, optimized to leverage your racials and <b>Alliance</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Elwynn Forest</b>",
+            "Northshire Abbey → Goldshire → Tower of Azora. Stop by Stormwind for a starter bag and weapons."
+          ],
+          [
+            "<b>12–18</b>",
+            "<b>Westfall / Loch Modan</b>",
+            "Defias quests up to the Deadmines entrance (17–21) for early blue gear."
+          ],
+          [
+            "<b>18–26</b>",
+            "<b>Redridge Mountains → Duskwood</b>",
+            "Lakeshire, Gnolls, and worgen in Darkshire. The Stockade in Stormwind gives great value at 22–26."
+          ],
+          [
+            "<b>26–34</b>",
+            "<b>Wetlands → Arathi Highlands / Hillsbrad Foothills</b>",
+            "Alternate between Arathi Highlands, Bay Crater, and the Scarlet Monastery wings (30–40)."
+          ],
+          [
+            "<b>34–42</b>",
+            "<b>Stranglethorn Vale → Dustwallow Marsh</b>",
+            "Hemet Nesingwary's Camp (33–38) for top weapons and Dreadmurk Shore for steady experience."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests that pay direct gold toward your riding skill."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Scholomance, and the new Forever instances."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Will to Survive (anti-stun) + attack",
+        "rich": "<b>Macro 1 — Will to Survive (anti-stun) + attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Will to Survive",
+        "rich": "#showtooltip Will to Survive",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Will to Survive",
+        "rich": "/cast Will to Survive",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Mouseover Taunt (switches to Defensive Stance)",
+        "rich": "<b>Macro 2 — Mouseover Taunt (switches to Defensive Stance)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Taunt",
+        "rich": "#showtooltip Taunt",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack [harm,nodead]",
+        "rich": "/startattack [harm,nodead]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Defensive Stance",
+        "rich": "/cast Defensive Stance",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead] Taunt",
+        "rich": "/cast [@mouseover,harm,nodead] Taunt",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Charge with auto-attack",
+        "rich": "<b>Macro 3 — Charge with auto-attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Charge",
+        "rich": "#showtooltip Charge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Charge",
+        "rich": "/cast Charge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Shield Block + Revenge on 1 key",
+        "rich": "<b>Macro 4 — Shield Block + Revenge on 1 key</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Revenge",
+        "rich": "#showtooltip Revenge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Shield Block",
+        "rich": "/cast Shield Block",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Revenge",
+        "rich": "/cast Revenge",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Emergency Shield Wall",
+        "rich": "<b>Macro 5 — Emergency Shield Wall</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shield Wall",
+        "rich": "#showtooltip Shield Wall",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Defensive Stance",
+        "rich": "/cast Defensive Stance",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Shield Wall",
+        "rich": "/cast Shield Wall",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Shield Bash (spell interrupt)",
+        "rich": "<b>Macro 6 — Shield Bash (spell interrupt)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shield Bash",
+        "rich": "#showtooltip Shield Bash",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Shield Bash",
+        "rich": "/cast [@mouseover,harm,nodead][] Shield Bash",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 7 — Perception (stealth hunting)",
+        "rich": "<b>Macro 7 — Perception (stealth hunting)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Perception",
+        "rich": "#showtooltip Perception",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Perception",
+        "rich": "/cast Perception",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: ThreatClassic2 (mandatory), NeatPlates (color-coded aggro), Questie, and WeakAuras.",
+        "rich": "• <b>Recommended addons:</b> ThreatClassic2 (mandatory), NeatPlates (color-coded aggro), Questie, and WeakAuras.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Embate con escudo</b>",
+            "Shield Slam"
+          ],
+          [
+            "<b>Bloquear con escudo</b>",
+            "Shield Block"
+          ],
+          [
+            "<b>Muro de escudo</b>",
+            "Shield Wall"
+          ],
+          [
+            "<b>Hender armadura</b>",
+            "Sunder Armor"
+          ],
+          [
+            "<b>Revancha</b>",
+            "Revenge"
+          ],
+          [
+            "<b>Irritar</b>",
+            "Taunt"
+          ],
+          [
+            "<b>Despiadado</b>",
+            "Human racial (translated in the EN selector)"
+          ],
+          [
+            "<b>El espíritu humano</b>",
+            "Human racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Protection Master Guide, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Protection Master Guide, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

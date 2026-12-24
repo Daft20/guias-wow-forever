@@ -235,7 +235,7 @@
       {
         "type": "line",
         "plain": "Combate es fuerte desde el primer punto, funciona con cualquier tipo de arma y",
-        "rich": "Combate es fuerte desde el primer punto, funciona con cualquier tipo de arma y <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Combate es fuerte desde el primer punto, funciona con cualquier tipo de arma y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -263,14 +263,14 @@
       {
         "type": "line",
         "plain": "La energía se regenera de forma continua, los puntos de combo se pueden mover con",
-        "rich": "La energía se regenera de forma continua, los puntos de combo se pueden mover con <img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "La energía se regenera de forma continua, los puntos de combo se pueden mover con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "los venenos escalan con el Poder de",
-        "rich": "los venenos escalan con el Poder de",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\"> los venenos escalan con el Poder de",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -338,7 +338,7 @@
           [
             "12–23",
             "Bosque de Argénteos / Los Baldíos",
-            "Campamentos humanoides (bolsillos llenos para financiar venenos). Al 14 inicia cadena del <b>Saco de dormir acogedor (+3 % XP)</b>. Al 20 Venenos y al 21 <b>Estocada</b>."
+            "Campamentos humanoides (bolsillos llenos para financiar venenos). Al 14 inicia cadena del <b>Saco de dormir acogedor (+3 % XP)</b>. Al 20 Venenos y al 21 <b>Estocada</b>. <b>Nv. 16:</b> aprende <b>Ganzúa</b> y súbela a <b>75–80</b> con Herramientas de ladrón. <b>Nv. 20:</b> cadena obligatoria (El saludo destrozado → Misión: posible, pero no probable → La asistencia de Hinott) para <b>Venenos</b> + <b>Receta: té de cardo</b>."
           ],
           [
             "23–34",
@@ -364,6 +364,98 @@
             "52–60",
             "Frondavil / Tierras de la Peste / <b>Monte Hyjal (57–59)</b>",
             "Misiones 48+ dan oro extra directo. Al 60 puedes seguir Combate o pasar a Sutileza/Asesinato en banda."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Misión obligatoria Nv. 20: Cómo desbloquear y fabricar Venenos (+ Ganzúa 1–80)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "IMPORTANTE: Al llegar a nivel 20 el instructor de Pícaros NO te enseña Venenos directo. Debes completar la cadena de clase de la Horda (Misión: posible, pero no probable → La asistencia de Hinott) y el arcón final exige 70 de Ganzúa mínimo (sube a 75–80 antes de ir) más Herramientas de ladrón en la bolsa.",
+        "rich": "<b>IMPORTANTE:</b> Al llegar a nivel 20 el instructor de Pícaros <b>NO</b> te enseña <b>Venenos</b> directo. Debes completar la cadena de clase de la Horda (<b>Misión: posible, pero no probable</b> → <b>La asistencia de Hinott</b>) y el arcón final exige <b>70 de Ganzúa mínimo</b> (sube a <b>75–80</b> antes de ir) más <b>Herramientas de ladrón</b> en la bolsa.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Paso a paso de la cadena (Horda · Nv. 16 al 20):",
+        "rich": "<b>Paso a paso de la cadena (Horda · Nv. 16 al 20):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "1. Prepara Ganzúa 1 → 75–80 (Nv. 16+): Aprende Ganzúa y acepta Saquear a los saqueadores (Plunder the Plunderers) con Wrenix el Miserable al norte de Trinquete (Los Baldíos, 63.1, 36.3). Recoge gratis las Herramientas de ladrón y el A.C.A.E. en el aparato junto a él y sube Ganzúa de 1 a 75–80 en las Cajas fuertes de bucanero de la bodega del Barco Pirata al sur de Trinquete (aprox. 64, 49). Si sale el loro gigante Polly al abrir el cofre principal, usa el A.C.A.E. al instante para encogerlo. Como Orco, sales al lado de Orgrimmar y Los Baldíos, así que puedes hacer Wrenix (nv. 16) y la torre de Fizzule en la misma ruta.",
+        "rich": "1. <b>Prepara Ganzúa 1 → 75–80 (Nv. 16+):</b> Aprende <b>Ganzúa</b> y acepta <b>Saquear a los saqueadores</b> (<i>Plunder the Plunderers</i>) con <b>Wrenix el Miserable</b> al norte de Trinquete (Los Baldíos, <code>63.1, 36.3</code>). Recoge gratis las <b>Herramientas de ladrón</b> y el <b>A.C.A.E.</b> en el aparato junto a él y sube Ganzúa de <b>1 a 75–80</b> en las <b>Cajas fuertes de bucanero</b> de la bodega del <b>Barco Pirata</b> al sur de Trinquete (aprox. <code>64, 49</code>). Si aparece el loro gigante Polly al abrir el cofre principal, usa el A.C.A.E. al instante para encogerlo. Como Orco, sales al lado de Orgrimmar y Los Baldíos, así que puedes hacer Wrenix (nv. 16) y la torre de Fizzule en la misma ruta.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "2. Saludo secreto al Nv. 20 (Orgrimmar 43.0, 53.7): Habla con Shenthul en la Hendidura de las Sombras de Orgrimmar, acepta El saludo destrozado (The Shattered Salute), selecciónalo y escribe /saludar (/salute). Te entregará Tapadera (Deep Cover) junto con una Pistola de bengalas.",
+        "rich": "2. <b>Saludo secreto al Nv. 20 (Orgrimmar <code>43.0, 53.7</code>):</b> Habla con <b>Shenthul</b> en la Hendidura de las Sombras de Orgrimmar, acepta <b>El saludo destrozado</b> (<i>The Shattered Salute</i>), selecciónalo y escribe <code>/saludar</code> (<code>/salute</code>). Te entregará <b>Tapadera</b> (<i>Deep Cover</i>) junto con una <b>Pistola de bengalas</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "3. Señal exacta en la Torre de Ventura y Cía. (Los Baldíos 55.4, 5.6): Al norte del Fangal, párate frente a la torre, dispara 2 veces la Pistola de bengalas y acércate al Maestro de tareas Fizzule escribiendo /saludar (/salute). Si fallas el orden se vuelve hostil. Entrega Tapadera y acepta Misión: posible, pero no probable (Mission: Possible But Not Probable).",
+        "rich": "3. <b>Señal exacta en la Torre de Ventura y Cía. (Los Baldíos <code>55.4, 5.6</code>):</b> Al norte del Fangal, párate frente a la torre, <b>dispara 2 veces la Pistola de bengalas</b> y acércate al <b>Maestro de tareas Fizzule</b> escribiendo <code>/saludar</code> (<code>/salute</code>). Si fallas el orden se vuelve hostil. Entrega Tapadera y acepta <b>Misión: posible, pero no probable</b> (<i>Mission: Possible But Not Probable</i>).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "4. Roba la llave, derrota a Gallywix y abre su arcón (Ganzúa 70+): Entra en Sigilo y usa Robar (Pick Pocket) al Supervisor Silixiz abajo para obtener la Llave de la torre de Silixiz. Sube eliminando 2 Zánganos mutados, 2 Patrulleros y 2 Vigías, vence arriba al élite Gran supervisor Puzik Gallywix (usa Evasión + poción) por su cabeza y abre el Arcón de Gallywix (70 Ganzúa + Herramientas de ladrón) para sacar el Alijo de la mezcla alterada de Zanzil.",
+        "rich": "4. <b>Roba la llave, derrota a Gallywix y abre su arcón (Ganzúa 70+):</b> Entra en Sigilo y usa <b>Robar</b> (<i>Pick Pocket</i>) al <b>Supervisor Silixiz</b> abajo para obtener la <b>Llave de la torre de Silixiz</b>. Sube eliminando <b>2 Zánganos mutados</b>, <b>2 Patrulleros</b> y <b>2 Vigías</b>, vence arriba al élite <b>Gran supervisor Puzik Gallywix</b> (usa Evasión + poción) por su cabeza y abre el <b>Arcón de Gallywix</b> (<code>70</code> Ganzúa + <b>Herramientas de ladrón</b>) para sacar el <b>Alijo de la mezcla alterada de Zanzil</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "5. Recibe Té de cardo, cura el Toque de Zanzil y aprende Venenos: Al abrir el arcón contraes Toque de Zanzil (bloquea Sigilo). Entrega a Shenthul en Orgrimmar (recibes la Receta: té de cardo) y sigue con La asistencia de Hinott (Hinott's Assistance): toma el zepelín a Tirisfal y baja a Molino Tarren (Trabalomas, 61.6, 19.2) para que Serge Hinott te cure el veneno y te enseñe formalmente Venenos. Cualquier Chamán o Druida también puede limpiarte el veneno por el camino.",
+        "rich": "5. <b>Recibe Té de cardo, cura el Toque de Zanzil y aprende Venenos:</b> Al abrir el arcón contraes <b>Toque de Zanzil</b> (bloquea Sigilo). Entrega a <b>Shenthul</b> en Orgrimmar (<b>recibes la Receta: té de cardo</b>) y sigue con <b>La asistencia de Hinott</b> (<i>Hinott's Assistance</i>): toma el zepelín a Tirisfal y baja a <b>Molino Tarren</b> (Trabalomas, <code>61.6, 19.2</code>) para que <b>Serge Hinott</b> te cure el veneno y te enseñe formalmente <b>Venenos</b> (cualquier Chamán o Druida también puede limpiarte el veneno en el camino).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Cómo conseguir, fabricar y aplicar tus Venenos en WoW Forever (Nv. 20–60):",
+        "rich": "<b>Cómo conseguir, fabricar y aplicar tus Venenos en WoW Forever (Nv. 20–60):</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Paso / Nivel",
+          "Qué comprar o entrenar",
+          "Regla clave en WoW Forever (1.60.1)"
+        ],
+        "rows": [
+          [
+            "<b>Fabricación y materiales</b><br>(<code>Tecla K → Venenos</code>)",
+            "Compra <b>Viales</b> (vacío nv. 20, emplomado nv. 30, cristal nv. 40) y polvos o esencias (<i>Polvo de decadencia</i>, <i>Esencia de dolor</i>, <i>Polvo deteriorado</i>, <i>Esencia de agonía</i>, <i>Hierba mortal</i>) en el vendedor de <b>Suministros de venenos</b> junto a tu instructor.",
+            "Ahí mismo compra <b>Polvo destellante</b> para Esfumar (nv. 22) y <b>Polvo cegador</b> para Ceguera (nv. 34) para nunca quedarte sin reactivos."
+          ],
+          [
+            "<b>Nuevos rangos</b><br>(Nv. 20 al 60)",
+            "Fabrica venenos para subir la habilidad <b>Venenos</b> (1–300) y vuelve al Instructor de Pícaros para comprar rangos superiores: <b>Instantáneo</b> (20, 28, 36, 44, 52, 60), <b>Entorpecedor</b> (20, 50), <b>Aturdimiento mental</b> (24, 38, 52), <b>Mortal</b> (30, 38, 46, 54, 60) e <b>Hiriente</b> (32+).",
+            "Entorpecedor frena 50 % a humanoides que huyen en cuevas o mazmorras. Aturdimiento mental ralentiza casteos en élites y JcJ."
+          ],
+          [
+            "<b>Qué veneno va en cada mano</b><br>(Buff 7 dic)",
+            "<b>Nv. 20–29:</b> Veneno instantáneo (+20 % daño en Forever) en ambas armas (o Entorpecedor en izquierda contra mobs que corren).<br><b>Nv. 30+ en élites y jefes:</b> Veneno instantáneo en derecha + Veneno mortal (+35 % daño en Forever) en mano izquierda rápida (1.3–1.6 s).",
+            "Contra mobs normales que mueren rápido lleva Instantáneo en las dos armas para daño inmediato."
+          ],
+          [
+            "<b>Sinergia exclusiva de Forever</b><br>(Venenos + Afilado)",
+            "Aplica tus venenos con las <b>Macros de ranuras 16 y 17</b> (en la sección de Macros) y cocina <b>Té de cardo</b> (Cocina 60 + <i>Cardopresto</i>) para recuperar 100 de energía al instante.",
+            "En WoW Forever los venenos <b>escalan con Poder de Ataque</b> y <b>NO borran las Piedras de afilar, Contrapesos ni Viento Furioso</b>. Lleva siempre ambos activos a la vez."
           ]
         ],
         "hasIconCol": false
@@ -411,14 +503,14 @@
       {
         "type": "line",
         "plain": "Habilidades nuevas:",
-        "rich": "Habilidades nuevas: <img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Habilidades nuevas:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Apuñalar (24),",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar (24), <img class=\"inline-ic\" src=\"assets/pdf-icons/a49bd03d939c.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/626cbdc2392a.jpeg\" alt=\"\" loading=\"lazy\"> Apuñalar (24),",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -741,7 +833,7 @@
       {
         "type": "line",
         "plain": "Ráfaga con espada (30): actívala con 2 enemigos pegados y usa",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada (30): actívala con 2 enemigos pegados y usa <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> Ráfaga con espada (30): actívala con 2 enemigos pegados y usa",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -755,14 +847,14 @@
       {
         "type": "line",
         "plain": "Con",
-        "rich": "Con <img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "va a ambos. Con",
-        "rich": "va a ambos. Con <img class=\"inline-ic\" src=\"assets/pdf-icons/fe6dd9a538ac.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6ea8297e6ef7.jpeg\" alt=\"\" loading=\"lazy\"> va a ambos. Con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -776,28 +868,28 @@
       {
         "type": "line",
         "plain": "Si viene un tercero:",
-        "rich": "Si viene un tercero: <img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Si viene un tercero:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Incapacitación o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Incapacitación o <img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/007da7d824f6.jpeg\" alt=\"\" loading=\"lazy\"> Incapacitación o",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Golpe a los riñones al más peligroso; si se complica,",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Golpe a los riñones al más peligroso; si se complica, <img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/fd1beba51cb1.jpeg\" alt=\"\" loading=\"lazy\"> Golpe a los riñones al más peligroso; si se complica,",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Esfumar o",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Esfumar o <img class=\"inline-ic\" src=\"assets/pdf-icons/a5b9152e4256.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/7daa7222e2be.jpeg\" alt=\"\" loading=\"lazy\"> Esfumar o",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1056,7 +1148,7 @@
       {
         "type": "line",
         "plain": "Espadas, hachas o mazas:",
-        "rich": "Espadas, hachas o mazas: <img class=\"inline-ic\" src=\"assets/pdf-icons/9f16e2a70656.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Espadas, hachas o mazas:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -1286,7 +1378,7 @@
       {
         "type": "line",
         "plain": "Hacer picadillo siempre activo;",
-        "rich": "Hacer picadillo siempre activo; <img class=\"inline-ic\" src=\"assets/pdf-icons/5a3ff5f6f6fb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Hacer picadillo siempre activo;",
         "bold": false,
         "sz": 7.649999618530273
       },

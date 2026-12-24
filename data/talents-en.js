@@ -3897,6 +3897,7 @@ const HEADING_EXACT_EN = {
   'Los 2 errores que dejan sin maná al Sacerdote (y por qué Disciplina gana)': 'The 2 Mistakes That OOM Priests (& Why Discipline Wins)',
   'Profesión obligatoria, juguete de Primeros auxilios, consumibles y Pro Tip Revelación': 'Required Profession, First Aid Toy, Consumables & Revelations Pro Tip',
   '10. Ruta de zonas 1–60 (Gnomo · Alianza · Polestar)': '10. 1–60 Zone Route (Gnome · Alliance · Polestar)',
+  'Misión obligatoria Nv. 20: Cómo desbloquear y fabricar Venenos (+ Ganzúa 1–80)': 'Mandatory Lvl 20 Quest: How to Unlock & Craft Poisons (+ Lockpicking 1–80)',
 };
 
 export function translateGuideHeadingEn(title) {
@@ -4102,6 +4103,9 @@ const HEADER_EXACT_EN = {
   'Zonas Alianza': 'Alliance Zones',
   'Zonas Horda': 'Horde Zones',
   '¿Comprar cada rango?': 'Buy Every Rank?',
+  'Paso / Nivel': 'Step / Level',
+  'Qué comprar o entrenar': 'What to Buy or Train',
+  'Regla clave en WoW Forever (1.60.1)': 'Key Rule in WoW Forever (1.60.1)',
 };
 
 export function translateTableHeaderEn(hdr) {

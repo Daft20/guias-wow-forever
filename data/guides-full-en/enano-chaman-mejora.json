@@ -1,0 +1,1475 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Enhancement ( Alliance, 1–60)",
+        "rich": "Enhancement ( Alliance, 1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Enhancement ( melee ), the best-performing specialization for solo leveling: Stormstrike, imbued weapons, totems, mana, talents validated against the server's tree, gold saving, and Fire Nova farming, with hotfixes verified through December 14–15, 2026.",
+        "rich": "Enhancement ( melee ), the best-performing specialization for solo leveling: Stormstrike, imbued weapons, totems, mana, talents validated against the server's tree, gold saving, and Fire Nova farming, with hotfixes verified through December 14–15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever ( the new Blizzard server ), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 15, 2026.",
+        "rich": "Guide made for WoW: Forever ( the new <span class=\"badge-src b\">Blizzard</span> server ), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tags: Blizzard confirmed in official notes · Community server database or community guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "rich": "Tags: <span class=\"badge-src b\">Blizzard</span> confirmed in official notes · <span class=\"badge-src c\">Community</span> server database or community guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names are from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names you may see differently.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Shaman and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Shaman</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Enhancement and Elemental (Dec 7):</b> <b>Maelstrom Weapon</b> adds up to <b>+9% spell hit</b> and <b>+15% damage</b> on Lightning Bolt at 5 stacks; <b>Call of Thunder</b> (Elemental) reduces the mana cost of Lightning Bolt and Chain Lightning by <b>50%</b>; Lightning Mastery drops to a 2 min CD.",
+            "<span class=\"badge-src b\">Blizzard Dec 7</span>",
+            "In Enhancement your instant bolts miss less, and in Elemental you spend half as much mana."
+          ],
+          [
+            "<b>Restoration (Dec 15 maint.) and Windfury Totem (Dec 1):</b> <b>Riptide</b> drops to an <b>8 s</b> cooldown, applies an initial tick instantly, and increases its Chain Heal bonus to <b>+50%</b>; <b>Mana Tide Totem</b> grants +25% mana. Windfury Totem now properly adds its Attack Power.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 15</span>",
+            "Restoration gains a lot of responsiveness on the move for Barrow Deeps and Hyjal Summit."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (through Nov 14) for Enhancement Shaman",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"> Stormstrike nerfed: 100% weapon damage (down from 150%) and 8 s cooldown (up from 6 s).",
+            "<span class=\"badge-src b\">Blizzard</span> Nov 13 notes (Icy Veins: \"Nov 12 hotfix\") ⚠",
+            "Still your best hit, but you wait longer and the 25 power spike is smoother. Fill the gap with Earth Shock and auto-attack."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\"> Mental Dexterity now grants 33 / 66 / 100% of your Intellect as attack power (down from 50 / 100 / 150%).",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Strength is back to being your best stat. Intellect is still useful for mana, but do not chase it anymore."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\"> Maelstrom Weapon: 20% reduced cast time and mana cost per stack at all ranks; proc rate now scales with rank (6 / 7 / 8 / 9 / 10 procs per minute; down from 20 per minute at all ranks).",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "With 1 point you will barely see it; with 5 you will. In the leveling build, 1 point is enough (Icy Veins)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Weapon imbues and weapon totems can be used together (Windfury Weapon + Windfury Totem). The totem now triggers off all melee abilities.",
+            "<span class=\"badge-src b\">Blizzard</span> Nov 12–13",
+            "Windfury is the imbue <span class=\"badge-src b\">Blizzard</span> wants for Enhancement: from level 30 onward, keep it on at all times."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b622c852ed24.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fixed Rank 2 of Flametongue Totem (it was not working). Maelstrom Weapon is now visible in the Cooldown Manager.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Makes it much easier to track your Maelstrom Weapon stacks without addons."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Almost all level 48+ quests award gold; dungeons grant +50% XP; mounts from racial vendors are Bind on Pickup.",
+            "<span class=\"badge-src b\">Blizzard</span> Nov 9–13",
+            "Turn in your quests right away. <span class=\"badge-src b\">Blizzard</span> promised to revisit Shamans again in early 2027 ⚠."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "The exact date of the Enhancement nerf varies by source: Icy Veins calls it the \"November 12 hotfix\" while Blizzard's list shows it in the Nov 13 notes. The effects are the same. ⚠",
+        "rich": "The exact date of the Enhancement nerf varies by source: Icy Veins calls it the \"November 12 hotfix\" while <span class=\"badge-src b\">Blizzard</span>'s list shows it in the Nov 13 notes. The effects are the same. ⚠",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "Analysis: How to Level an Enhancement Shaman in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Community (Icy Veins Nov 13, Mobalytics Nov 7, Wowhead Nov 6) One of the best leveling specs in the game. Method rates it as the best Shaman spec for leveling; Mobalytics says it levels smoothly with high damage and is worth using even if you plan to play Elemental or Restoration at 60.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Icy Veins Nov 13, Mobalytics Nov 7, Wowhead Nov 6) One of the best leveling specs in the game. Method rates it as the best Shaman spec for leveling; Mobalytics says it levels smoothly with high damage and is worth using even if you plan to play Elemental or Restoration at 60.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Its damage comes from a slow two-handed weapon + Windfury Weapon + Stormstrike and Shocks. The slower and harder-hitting the weapon, the better (Icy Veins: 3.3 to 3.8 speed is ideal).",
+        "rich": "Its damage comes from a slow two-handed weapon + <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon + <img class=\"inline-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"> Stormstrike and Shocks. The slower and harder-hitting the weapon, the better (Icy Veins: 3.3 to 3.8 speed is ideal).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Mana is your main bottleneck: the first 30 levels require careful play ( Shamanistic Focus at 21, Improved Stormstrike, and Awareness at 38). After that, you barely need to drink.",
+        "rich": "Mana is your main bottleneck: the first 30 levels require careful play (<img class=\"inline-ic\" src=\"assets/pdf-icons/11ef440efeac.jpeg\" alt=\"\" loading=\"lazy\"> Shamanistic Focus at 21, <img class=\"inline-ic\" src=\"assets/pdf-icons/feb5bba94808.jpeg\" alt=\"\" loading=\"lazy\"> Improved Stormstrike, and <img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\"> Awareness at 38). After that, you barely need to drink.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30. Up to level 24 you still do not have Stormstrike, so a slower pace is normal. Do not delay level 25 just to grab Water Shield early (Mobalytics: \"it feels awful\").",
+        "rich": "30. Up to level 24 you still do not have Stormstrike, so a slower pace is normal. Do not delay level 25 just to grab Water Shield early (Mobalytics: \"it feels awful\").",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Very mobile: Improved Ghost Wolf (instant cast and usable indoors) from level 20 makes traveling super fast. Spirit Weapons. Handles 1 or 2 enemies at a time; against more, use Fire Nova and totems. Generates high threat until",
+        "rich": "Very mobile: <img class=\"inline-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"> Improved Ghost Wolf (instant cast and usable indoors) from level 20 makes traveling super fast. <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Spirit Weapons. Handles 1 or 2 enemies at a time; against more, use Fire Nova and totems. Generates high threat until",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "1–9 ( Coldridge Valley, Dun Morogh ): Shaman trainer Teo Hammerstorm in Anvilmar. With Rockbiter Weapon, Lightning Bolt and, at 4, Earth Shock. At 4: Call of Earth quest. At 8:",
+        "rich": "1–9 ( Coldridge Valley, Dun Morogh ): Shaman trainer Teo Hammerstorm in Anvilmar. With <img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Rockbiter Weapon, <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt and, at 4, <img class=\"inline-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> Earth Shock. At 4: Call of Earth quest. At 8:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Lightning Shield.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "10–19: Call of Fire quest ( level 10; Dun Morogh and Loch Modan ): grants",
+        "rich": "10–19: Call of Fire quest ( level 10; Dun Morogh and Loch Modan ): grants",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Searing Totem. At 12 you unlock Fire Nova. Zones: Loch Modan and Darkshore ( Icy Veins ). Weapon: Ironforge Greathammer ⚠ in the Hall of Thanes ( levels 12–15).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem. At 12 you unlock <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova. Zones: Loch Modan and Darkshore ( Icy Veins ). Weapon: Ironforge Greathammer ⚠ in the Hall of Thanes ( levels 12–15).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ghost Wolf, Call of the Elements, and Totemic Recall. Start Call of Water ( long: chip away at it between 20: quests ). 25: Stormstrike, your first big power spike.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"> Ghost Wolf, <img class=\"inline-ic\" src=\"assets/pdf-icons/844c8bc9a3f0.jpeg\" alt=\"\" loading=\"lazy\"> Call of the Elements, and <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Recall. Start Call of Water ( long: chip away at it between 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"> quests ). 25: <img class=\"inline-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"> Stormstrike, your first big power spike.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Windfury Weapon ( second big power spike ), Grounding Totem, and the Call of Air quest ( Arathi Highlands ). The 30: final chain The Tempest &#x27; s Weapons ⚠ is not recommended right now: it requires Razorfen Kraul and twisted totems from several zones.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon ( second big power spike ), <img class=\"inline-ic\" src=\"assets/pdf-icons/9c7e6b29fc35.jpeg\" alt=\"\" loading=\"lazy\"> Grounding Totem, and the Call of Air quest ( Arathi Highlands ). The 30: <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> final chain The Tempest &#x27; s Weapons ⚠ is not recommended right now: it requires Razorfen Kraul and twisted totems from several zones.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Chain Lightning and Windfury Totem. 32:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> Chain Lightning and <img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Totem. 32:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40–60: Weapon: Bonebiter ( Scarlet Monastery ) or Ravager (37), and Bigger Rock on Bigger Stick from Krol &#x27; dok Stronghold, which carries you to 60.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\"> 40–60: Weapon: Bonebiter ( Scarlet Monastery ) or Ravager (37), and Bigger Rock on Bigger Stick from Krol &#x27; dok Stronghold, which carries you to 60.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Quests from 48 onward grant gold. Community ( Icy Veins, Mobalytics ) Item and quest names in English ⚠: your Spanish client may show them differently; Questie marks every step. Weapons and zones by level are from Icy Veins (Nov 13 ) and Mobalytics (Nov 7 ).",
+        "rich": "Quests from 48 onward grant gold. <span class=\"badge-src c\">Community</span> ( Icy Veins, Mobalytics ) Item and quest names in English ⚠: your Spanish client may show them differently; Questie marks every step. Weapons and zones by level are from Icy Veins (Nov 13 ) and Mobalytics (Nov 7 ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Shaman Enhancement in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Two-handed, no dual-wield: there are no plans for dual-wield; Enhancement is a two-handed physical/magic hybrid. Community (Icy Veins) No totem twisting: Windfury Totem is an aura and is no longer twisted with Grace of Air; you drop it and keep it up.",
+        "rich": "Two-handed, no dual-wield: there are no plans for dual-wield; Enhancement is a two-handed physical/magic hybrid. <span class=\"badge-src c\">Community</span> (Icy Veins) No totem twisting: <img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Totem is an aura and is no longer twisted with Grace of Air; you drop it and keep it up.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "New Enhancement tree: Mental Dexterity and Mental Quickness convert Intellect into power, Spirit Weapons grants parry, Maelstrom Weapon, and Farseer's Rage (+30% attack speed for 25 s; 3 min CD). Do not use old Classic talent trees.",
+        "rich": "New Enhancement tree: <img class=\"inline-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\"> Mental Dexterity and <img class=\"inline-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\"> Mental Quickness convert Intellect into power, <img class=\"inline-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\"> Spirit Weapons grants parry, <img class=\"inline-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\"> Maelstrom Weapon, and <img class=\"inline-ic\" src=\"assets/pdf-icons/0d943e711d7d.jpeg\" alt=\"\" loading=\"lazy\"> Farseer's Rage (+30% attack speed for 25 s; 3 min CD). Do not use old Classic talent trees.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fire Nova is a spell, no longer a totem, and radiates from your active Fire totem. Stormstrike unlocks at 25 with an 8 s cooldown (down from 20 s in Classic, up from 6 s in beta).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova is a spell, no longer a totem, and radiates from your active Fire totem. Stormstrike unlocks at 25 with an 8 s cooldown (down from 20 s in Classic, up from 6 s in beta).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "All totem buffs are raid-wide; Call of the Elements drops all four at once after a 3 s cast. Community (Mobalytics) Training cost: around 206–207 gold from 1 to 60 for all classes Community (dev notes, Nov 2).",
+        "rich": "All totem buffs are raid-wide; Call of the Elements drops all four at once after a 3 s cast. <span class=\"badge-src c\">Community</span> (Mobalytics) Training cost: around 206–207 gold from 1 to 60 for all classes <span class=\"badge-src c\">Community</span> (dev notes, Nov 2).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Dwarf Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Stoneform",
+            "Active · 8 s · 3 min",
+            "Removes bleeds, poisons, and diseases, grants immunity to them, and −10 % to all physical damage taken for 8 s. <span class=\"badge-src c\">Community</span> (server database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Artisan's Precision",
+            "Passive",
+            "+1 % hit chance with all spells and attacks. With Tidal Focus (+5 %) and gear, it helps keep your attacks from missing. <span class=\"badge-src c\">Community</span> (Icy Veins, Mobalytics)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/065415157259.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Big Game Hunter",
+            "Passive",
+            "+5 % damage against beasts: a huge portion of your quests are beasts. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/69bc2ae56e07.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Find Treasure",
+            "Active",
+            "Marks nearby treasures on the minimap and gives a chance for bonus items from most chests. <span class=\"badge-src c\">Community</span> (Mobalytics, TimeSaver)"
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Dwarf is the only Alliance Shaman race in Forever: there is no choice to make. On Horde: Orc, Troll, Tauren, and Skyborne. The races are within 1 % DPS of each other. Community ( Icy Veins, Mobalytics )",
+        "rich": "Dwarf is the only Alliance Shaman race in Forever: there is no choice to make. On Horde: Orc, Troll, Tauren, and Skyborne. The races are within 1 % DPS of each other. <span class=\"badge-src c\">Community</span> ( Icy Veins, Mobalytics )",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "3. Spell & Ability Catalog",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Learned At",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Bolt",
+            "Levels 1, 8, 14, 20, 26, 32, 38, 44, 50, 56",
+            "Your main pulling spell and Maelstrom Weapon spender. Use Rank 1 for pulling (cheap) and max rank when you have 5 stacks. <span class=\"badge-src c\">Community</span> (Wowhead, Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earth Shock",
+            "Levels 4, 8, 14, 24, 36, 48, 60",
+            "Nature damage that interrupts enemy spellcasts. Cheap with Shamanistic Focus. Shares a cooldown with <img class=\"inline-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\"> Frost Shock and <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flame Shock",
+            "Levels 10, 18, 28, 40, 52, 60",
+            "Damage over time; in groups, alternate it with Earth Shock. Lasts longer with Call of Flame. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Shock",
+            "Levels 20, 34, 46, 58",
+            "Slows the enemy for 8 s and generates less threat: use it instead of Earth Shock if you are pulling threat in dungeons. <span class=\"badge-src c\">Community</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Lightning Shield",
+            "Levels 8, 16, 24, 32, 40, 48, 56",
+            "Your most mana-efficient spell: always refresh it between fights. Charges drop quickly when you are being hit. <span class=\"badge-src c\">Community</span> (Wowhead)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fire Nova",
+            "Levels 12, 22, 32, 42, 52",
+            "No longer a totem: it is a spell that erupts within 10 yds of your active Fire totem. Your main AoE damage. Requires a Fire totem down and a lot of mana. <span class=\"badge-src c\">Community</span> (Mobalytics, Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Searing Totem",
+            "Fire quest (level 10) + ranks 20, 30, 40, 50, 60",
+            "Deals single-target damage and serves as the anchor for <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova. The most cost-effective totem."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Magma Totem",
+            "Levels 26, 36, 46, 56",
+            "Constant AoE damage; also anchors Fire Nova. Costs a ton of mana: only drop it against 3+ enemies that will live for 15 s or more. <span class=\"badge-src c\">Community</span> (Mobalytics)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Rockbiter Weapon",
+            "Levels 1, 8, 16, 24, 34, 44, 54",
+            "More attack power and extra threat. Your go-to imbue until level 30, and in dungeons if you are tanking."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8239011a8317.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flametongue Weapon",
+            "Levels 10, 18, 26, 36, 46, 56",
+            "Extra Fire damage on every swing. Both solo and in groups before level 30, it outperforms Rockbiter if you are not tanking. <span class=\"badge-src c\">Community</span> (Mobalytics)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Windfury Weapon",
+            "Level 30 (ranks 30, 40, 50, 60)",
+            "The huge level 30 power spike: 20% chance on every hit to strike twice more. Lasts 1 hour. Since the hotfix, it stacks with Windfury Totem. <span class=\"badge-src b\">Blizzard</span> <span class=\"badge-src c\">Community</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Windfury Totem",
+            "Levels 32, 42, 52",
+            "Party aura (no more totem twisting). Triggers from all your melee abilities as of Nov 13. High mana cost; drop it when grouped with other melee. <span class=\"badge-src b\">Blizzard Nov 13</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ghost Wolf",
+            "Level 20",
+            "+40% movement speed with no duration limit; with Improved Ghost Wolf it becomes instant cast and usable indoors. However, you cannot attack. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/59cca2c6affe.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Chain Lightning",
+            "Levels 32, 40, 48, 56",
+            "Bounces between enemies; Concussion increases its damage. Rarely used as Enhancement."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8dde01cf28ae.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Wave and Lesser Healing Wave",
+            "Levels 1+ (Healing Wave), 20+ (Lesser)",
+            "Your heals: Healing Wave to top off between fights, Lesser Healing Wave (faster cast) in emergencies during combat."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ebd99e5b18f4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0fe704544f1f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earthbind, Stoneclaw, and Tremor",
+            "Levels 6, 8, 18",
+            "Earthbind slows by 50% (kiting); Stoneclaw \"tanks\" briefly if you pull too many mobs; Tremor removes fear, charm, and sleep every 5 s. <span class=\"badge-src c\">Community</span> (Icy Veins)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/844c8bc9a3f0.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of the Elements, Totemic Recall, Totemic Call",
+            "Levels 20, 20, 22",
+            "Individual totems drop in 1 s; Call of the Elements summons a preset of 4 after a 3 s cast. Totemic Recall recalls your active totems and refunds 25% mana ⚠. Totemic Call is very mana-expensive."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Dwarf totem quests ( Dun Morogh and Loch Modan )",
+        "rich": "Dwarf totem quests ( Dun Morogh and Loch Modan )",
+        "bold": false,
+        "sz": 10.875
+      },
+      {
+        "type": "line",
+        "plain": "Dwarves have their own totem quests, new in Forever Community ( Icy Veins, Warcraft Tavern ):",
+        "rich": "Dwarves have their own totem quests, new in Forever <span class=\"badge-src c\">Community</span> ( Icy Veins, Warcraft Tavern ):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Call of Earth ( level 4): in Coldridge Valley, inside Anvilmar, talk to Teo Hammerstorm (28.8, 66.2). Bring him 2 Icepaw bear",
+        "rich": "1. Call of Earth ( level 4): in Coldridge Valley, inside Anvilmar, talk to Teo Hammerstorm (28.8, 66.2). Bring him 2 Icepaw bear",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "pendants from the Frostmane Troll Whelps (27.3, 79.6). Drink the Earth Sapta next to Spirit Rock (25.0, 62.4; the path starts at Stoneskin Totem ⚠.",
+        "rich": "pendants from the Frostmane Troll Whelps (27.3, 79.6). Drink the Earth Sapta next to Spirit Rock (25.0, 62.4; the path starts at <img class=\"inline-ic\" src=\"assets/pdf-icons/f8927dd2ba6d.jpeg\" alt=\"\" loading=\"lazy\"> Stoneskin Totem ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "25.8, 69.3), speak with the elemental, and return with the quartz. Grants the Earth Totem and teaches",
+        "rich": "25.8, 69.3), speak with the elemental, and return with the quartz. Grants the Earth Totem and teaches",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Call of Fire ( level 10): your trainer sends you to Bruegs Kindleborn in Dun Morogh ( the path starts at 86.7, 47.0) and then to",
+        "rich": "2. Call of Fire ( level 10): your trainer sends you to Bruegs Kindleborn in Dun Morogh ( the path starts at 86.7, 47.0) and then to",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Braldir Ashmantle in Loch Modan (32.0, 66.3). Collect Fire Tar from the Tunnel Rat Geomancers in Silver Stream Mine (35.6, 20.2) and a Reagent Pouch from the Stonesplinter Seers (31.0, 77.4). Drink the Fire Sapta at the summit (31.9, 64.5), kill the Searing Totem. Do it as soon as you can.",
+        "rich": "Braldir Ashmantle in Loch Modan (32.0, 66.3). Collect Fire Tar from the Tunnel Rat Geomancers in Silver Stream Mine (35.6, 20.2) and a Reagent Pouch from the Stonesplinter Seers (31.0, 77.4). Drink the Fire Sapta at the summit (31.9, 64.5), kill the <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem. Do it as soon as you can.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fire elemental, light the brazier, and bring the torch back to Bruegs. Grants the Fire Totem and teaches",
+        "rich": "Fire elemental, light the brazier, and bring the torch back to Bruegs. Grants the Fire Totem and teaches",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Call of Water ( level 20): Norric Lochthane in Loch Modan (41.9, 19.0) → Hervdana Saegrund in a cave behind a waterfall in",
+        "rich": "3. Call of Water ( level 20): Norric Lochthane in Loch Modan (41.9, 19.0) → Hervdana Saegrund in a cave behind a waterfall in",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Wetlands (65.7, 76.4) → water samples in Wetlands, Redridge Mountains (73.7, 61.6), and Astranaar's lake in Ashenvale (37.0, 51.6) → shrine by Stendel's Pond in Westfall (47.5, 60.4) → Westfall to kill the Water Manifestation. It's long and the totems aren't vital: chip away at it between other quests. On Nov 10 Blizzard fixed an issue where the finale wouldn't always complete Blizzard.",
+        "rich": "Wetlands (65.7, 76.4) → water samples in Wetlands, Redridge Mountains (73.7, 61.6), and Astranaar's lake in Ashenvale (37.0, 51.6) → shrine by Stendel's Pond in Westfall (47.5, 60.4) → Westfall to kill the Water Manifestation. It's long and the totems aren't vital: chip away at it between other quests. On Nov 10 <span class=\"badge-src b\">Blizzard</span> fixed an issue where the finale wouldn't always complete <span class=\"badge-src b\">Blizzard</span>.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Call of Air ( level 30): Veyric Thundervein in Arathi Highlands (59.8, 27.6; the path starts at 60.5, 35.2). Short and simple: it",
+        "rich": "4. Call of Air ( level 30): Veyric Thundervein in Arathi Highlands (59.8, 27.6; the path starts at 60.5, 35.2). Short and simple: it",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "grants the Air Totem and unlocks The Tempest &#x27; s Weapons chain ⚠. The final chain ( The Tempest &#x27; s Weapons ). Starts at 30 but is tough: Razorfen Kraul for a note, four sets of 5 Twisted Totems ( Desolace 37–41, Swamp of Sorrows 34–37, Badlands 39–41, Dustwallow Marsh 35–38), and finally hot springs below Darkcloud Pinnacle with elites ( some immune to Nature ). Reward: Elementalist &#x27; s Guard and a choice of weapon between Lightning &#x27; s Grasp, Tidebringer &#x27; s Claw, and Rage of the Storm ( the Enhancement one: 16 Strength and 3.6 speed after the Nov 10 hotfix ⚠ ). Mobalytics (Nov 7 ): \" doable with help around 30 and solo around 37; I don't recommend it, it takes forever \". Community NPC names in English; items and zones in your client may vary ⚠. Guides disagree on which spell each earth and fire quest grants: check your spellbook. Icy Veins doesn't list shaman quests past 30 yet.",
+        "rich": "grants the Air Totem and unlocks The Tempest &#x27; s Weapons chain ⚠. The final chain ( The Tempest &#x27; s Weapons ). Starts at 30 but is tough: Razorfen Kraul for a note, four sets of 5 Twisted Totems ( Desolace 37–41, Swamp of Sorrows 34–37, Badlands 39–41, Dustwallow Marsh 35–38), and finally hot springs below Darkcloud Pinnacle with elites ( some immune to Nature ). Reward: Elementalist &#x27; s Guard and a choice of weapon between Lightning &#x27; s Grasp, Tidebringer &#x27; s Claw, and Rage of the Storm ( the Enhancement one: 16 Strength and 3.6 speed after the Nov 10 hotfix ⚠ ). Mobalytics (Nov 7 ): &quot; doable with help around 30 and solo around 37; I don't recommend it, it takes forever &quot;. <span class=\"badge-src c\">Community</span> NPC names in English; items and zones in your client may vary ⚠. Guides disagree on which spell each earth and fire quest grants: check your spellbook. Icy Veins doesn't list shaman quests past 30 yet.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Weapon Imbues & Totems: What to Drop & When",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–29:",
+        "rich": "Level 1–29:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rockbiter Weapon if tanking or low on health; Flametongue Weapon if not tanking. Lasts 1 hour. From 30 onward: always Windfury Weapon. That is the big level 30 spike (Icy Veins). Community Earth Totems:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Rockbiter Weapon if tanking or low on health; <img class=\"inline-ic\" src=\"assets/pdf-icons/8239011a8317.jpeg\" alt=\"\" loading=\"lazy\"> Flametongue Weapon if not tanking. Lasts 1 hour. From 30 onward: always <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon. That is the big level 30 spike (Icy Veins). <span class=\"badge-src c\">Community</span> Earth Totems:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Strength of Earth Totem for damage, Stoneskin Totem if taking heavy hits. Fire: Searing Totem ( Magma Totem if you have mana to spare). Water: Mana Spring Totem. Air:",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/11b0c20e541c.jpeg\" alt=\"\" loading=\"lazy\"> Strength of Earth Totem for damage, <img class=\"inline-ic\" src=\"assets/pdf-icons/f8927dd2ba6d.jpeg\" alt=\"\" loading=\"lazy\"> Stoneskin Totem if taking heavy hits. Fire: <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem (<img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"> Magma Totem if you have mana to spare). Water: <img class=\"inline-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"> Mana Spring Totem. Air:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Windfury Totem in groups or always (or Grounding Totem against casters). Totemic Recall (off the GCD) to recall your totems and recover 25% mana ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/e3392d4fc0a9.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Totem in groups or always (or <img class=\"inline-ic\" src=\"assets/pdf-icons/9c7e6b29fc35.jpeg\" alt=\"\" loading=\"lazy\"> Grounding Totem against casters). <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Totemic Recall (off the GCD) to recall your totems and recover 25% mana ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "When changing zones, use Dropping all four totems every fight will run you oom: only drop Searing Totem and Strength of Earth when solo; save the rest for long fights or elites. Community (Mobalytics)",
+        "rich": "When changing zones, use <img class=\"inline-ic\" src=\"assets/pdf-icons/95910cece193.jpeg\" alt=\"\" loading=\"lazy\"> Dropping all four totems every fight will run you oom: only drop Searing Totem and Strength of Earth when solo; save the rest for long fights or elites. <span class=\"badge-src c\">Community</span> (Mobalytics)",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation (Single Target)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Rockbiter Weapon if tanking or soloing; Flametongue Weapon if not tanking; from Before fighting: always keep a weapon imbue up ( Windfury Weapon) and a shield ( Lightning Shield). Drop your Fire totem before engaging.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Rockbiter Weapon if tanking or soloing; <img class=\"inline-ic\" src=\"assets/pdf-icons/8239011a8317.jpeg\" alt=\"\" loading=\"lazy\"> Flametongue Weapon if not tanking; from Before fighting: always keep a weapon imbue up (<img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon) and a shield (<img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield). Drop your Fire totem before engaging.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30 always Community (Icy Veins, Mobalytics) Level 1 to 9 Lightning Bolt while the enemy approaches.",
+        "rich": "30 always <span class=\"badge-src c\">Community</span> (Icy Veins, Mobalytics) Level 1 to 9 <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt while the enemy approaches.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. 2–3",
+        "rich": "1. 2–3",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Earth Shock as soon as it is ready (from level 4). Interrupt dangerous casts. 2. Lightning Shield at 8.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> Earth Shock as soon as it is ready (from level 4). Interrupt dangerous casts. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield at 8.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Auto-attack to finish. Apply",
+        "rich": "3. Auto-attack to finish. Apply",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 10 to 24 (no Stormstrike yet) Lightning Shield before pulling and Searing Totem before entering melee. 1. Flame Shock (or a Lightning Bolt) and melee. Save Shock if the enemy is about to die.",
+        "rich": "Level 10 to 24 (no Stormstrike yet) <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield before pulling and <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem before entering melee. 1. <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock (or a Lightning Bolt) and melee. Save Shock if the enemy is about to die.",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "2. Open with",
+        "rich": "2. Open with",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Earth Shock whenever it is ready if you have mana to spare. 3. Fire Nova on 3+ enemies with mana to spare. 4. Level 25 onward Stormstrike whenever it is ready (and whenever it resets on a dodge or parry).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> Earth Shock whenever it is ready if you have mana to spare. 3. <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova on 3+ enemies with mana to spare. 4. Level 25 onward <img class=\"inline-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\"> Stormstrike whenever it is ready (and whenever it resets on a dodge or parry).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Lightning Bolt (max rank) when you have 5 stacks of Maelstrom Weapon if you have it. 2. Earth Shock whenever it's ready; switch to Frost Shock if you're pulling threat.",
+        "rich": "1. <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt (max rank) when you have 5 stacks of <img class=\"inline-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\"> Maelstrom Weapon if you have it. 2. <img class=\"inline-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> Earth Shock whenever it's ready; switch to <img class=\"inline-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\"> Frost Shock if you're pulling threat.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. Fire Nova only with an active Fire totem and 4 or more enemies (or 3 if you have mana to spare). 4. Farseer's Rage ⚠ on cooldown if you have it (raid build).",
+        "rich": "3. <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova only with an active Fire totem and 4 or more enemies (or 3 if you have mana to spare). 4. <img class=\"inline-ic\" src=\"assets/pdf-icons/0d943e711d7d.jpeg\" alt=\"\" loading=\"lazy\"> Farseer's Rage ⚠ on cooldown if you have it (raid build).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "5. Auto-attack until it dies. Use",
+        "rich": "5. Auto-attack until it dies. Use",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Healing Wave and keep going. Community If mana gets tight: stop using Shocks and let auto-attacks and Windfury do the work. Between fights, (Wowhead, Icy Veins) If the fight gets rough Stoneclaw Totem so it tanks for a moment and heal yourself with Lesser Healing Wave.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"> Healing Wave and keep going. <span class=\"badge-src c\">Community</span> If mana gets tight: stop using Shocks and let auto-attacks and Windfury do the work. Between fights, (Wowhead, Icy Veins) If the fight gets rough <img class=\"inline-ic\" src=\"assets/pdf-icons/ebd99e5b18f4.jpeg\" alt=\"\" loading=\"lazy\"> Stoneclaw Totem so it tanks for a moment and heal yourself with <img class=\"inline-ic\" src=\"assets/pdf-icons/8dde01cf28ae.jpeg\" alt=\"\" loading=\"lazy\"> Lesser Healing Wave.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Frost Shock or Earthbind Totem to slow and run; Ghost Wolf to escape (instant cast). Stoneform to remove bleeds or poisons and reduce physical damage. And as a last resort, Reincarnation (1 hour, needs an ankh) ⚠.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3bdb79799af2.jpeg\" alt=\"\" loading=\"lazy\"> Frost Shock or <img class=\"inline-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"> Earthbind Totem to slow and run; <img class=\"inline-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\"> Ghost Wolf to escape (instant cast). <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform to remove bleeds or poisons and reduce physical damage. And as a last resort, <img class=\"inline-ic\" src=\"assets/pdf-icons/fb3b129e5e3e.jpeg\" alt=\"\" loading=\"lazy\"> Reincarnation (1 hour, needs an ankh) ⚠.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. Multi-Target & AoE Gold Farming",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "The key thing: Fire Nova explodes 10 yd from your active Fire totem, not from you, and costs quite a bit of mana. Mobalytics recommends it with 4 or more enemies, and with 3 if you have mana to spare. Mana runs out fast: that's why Enhancement doesn't farm huge packs. Community (Mobalytics, Icy Veins) Searing Totem (or Magma Totem with mana to spare) where you're going to fight. Drop it before the enemies arrive.",
+        "rich": "The key thing: <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova explodes 10 yd from your active Fire totem, not from you, and costs quite a bit of mana. Mobalytics recommends it with 4 or more enemies, and with 3 if you have mana to spare. Mana runs out fast: that's why Enhancement doesn't farm huge packs. <span class=\"badge-src c\">Community</span> (Mobalytics, Icy Veins) <img class=\"inline-ic\" src=\"assets/pdf-icons/86a25f2ecb6f.jpeg\" alt=\"\" loading=\"lazy\"> Searing Totem (or <img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"> Magma Totem with mana to spare) where you're going to fight. Drop it before the enemies arrive.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Drop",
+        "rich": "1. Drop",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Pull 3 or 4 enemies toward the totem; let your ally or the terrain group them up. Careful: Fire Nova generates a lot of threat.",
+        "rich": "2. Pull 3 or 4 enemies toward the totem; let your ally or the terrain group them up. Careful: Fire Nova generates a lot of threat.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fire Nova; apply Flame Shock to as many as you can; finish off the weakest ones with auto-attacks. 3. Trial by Fire (level 59), Fire Nova has a 4 s shorter cooldown and deals +20% damage.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova; apply <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock to as many as you can; finish off the weakest ones with auto-attacks. 3. <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Trial by Fire (level 59), Fire Nova has a 4 s shorter cooldown and deals +20% damage.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "4. Con",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Gold farming spots (EU auction prices, Nov 9) Community (ConquestCapped). Suggested: these are just spots with packs of 3-4 enemies close together and work for Enhancement with Fire Nova; exact gold-per-hour figures for Shaman aren't measured ⚠. Item and creature names in Spanish ⚠:",
+        "rich": "Gold farming spots (EU auction prices, Nov 9) <span class=\"badge-src c\">Community</span> (ConquestCapped). <span class=\"badge-src n\">Suggested</span>: these are just spots with packs of 3-4 enemies close together and work for Enhancement with Fire Nova; exact gold-per-hour figures for Shaman aren't measured ⚠. Item and creature names in Spanish ⚠:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Level",
+          "Where & What",
+          "Why It Is Worth It"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "38– 39",
+            "Arathi Highlands: thunder, fire, and water exiles. Charms and elementals (Air, Fire, Water).",
+            "Warriors pay well for the charms for their axe quest; elementals always sell."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "37– 40",
+            "Badlands: rock elementals. Elemental Earth.",
+            "Profession materials. Big Game Hunter (+5 % against beasts) does not apply to elementals."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "40– 44",
+            "Feralas: Gordunni ogres (Mageweave, potions) and Longtooth howlers (meat).",
+            "Cloth for Tailoring and First Aid."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "41– 47",
+            "Tanaris: rocs. The Hinterlands: moonkin. Giant Eggs, feathers.",
+            "Giant Eggs are required by the Artisan Cooking quest and the new Forever recipes. Big Game Hunter (+5 % vs beasts) helps."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/80fe2f611f74.jpeg\" alt=\"\" loading=\"lazy\">",
+            "48+",
+            "Level 48 or higher quests.",
+            "Almost all give gold since Nov 10 <span class=\"badge-src b\">Blizzard</span>: turn them in right away."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Take Skinning or Mining: every pack of beasts gives leather. Find Treasure marks nearby chests and gives extra items. Never buy or sell gold for real money: Blizzard punishes it.",
+        "rich": "Take Skinning or Mining: every pack of beasts gives leather. <img class=\"inline-ic\" src=\"assets/pdf-icons/69bc2ae56e07.jpeg\" alt=\"\" loading=\"lazy\"> Find Treasure marks nearby chests and gives extra items. Never buy or sell gold for real money: <span class=\"badge-src b\">Blizzard</span> punishes it.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (26 Enhancement / 8 Restoration / 17 Elemental)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server's talent tree (wowsims / forever): each row requires 5 more points (Stormstrike, 15 points in Enhancement; Maelstrom Weapon, 25) and you reach 25 right on Stormstrike. Base: Icy Veins' \"solo and dungeon\" build (Nov 13, after the hotfix), with Mobalytics' leveling order (Nov 7). Community",
+        "rich": "Order validated against the server's talent tree (wowsims / forever): each row requires 5 more points (Stormstrike, 15 points in Enhancement; Maelstrom Weapon, 25) and you reach 25 right on Stormstrike. Base: Icy Veins' &quot;solo and dungeon&quot; build (Nov 13, after the hotfix), with Mobalytics' leveling order (Nov 7). <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0b498b1dfbad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Thundering Strikes 5/5",
+            "+1% critical strike chance with spells and attacks per rank. More crits = more <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Flurry and <img class=\"inline-ic\" src=\"assets/pdf-icons/05ce94f8d50f.jpeg\" alt=\"\" loading=\"lazy\"> Elemental Devastation later."
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2d19b853a044.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mental Dexterity 3/3",
+            "Converts Intellect into attack power: 33 / 66 / 100% of your Intellect (nerfed in the hotfix; previously 50 / 100 / 150%). Requires 5 points in Enhancement."
+          ],
+          [
+            "18–20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/aa7428490a67.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ancestral Knowledge 3/5",
+            "+2% Intellect per rank: more mana and more attack power with Mental Dexterity. The remaining two points don't fit in this build."
+          ],
+          [
+            "21",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/11ef440efeac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shamanistic Focus 1/1",
+            "−45% mana cost on your Shocks and <img class=\"inline-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Shield. Your first big mana saver."
+          ],
+          [
+            "22–24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8239011a8317.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Weapons 3/3",
+            "Stronger weapon imbues: +20% attack power from <img class=\"inline-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"> Rockbiter Weapon, +40% effect from <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon, and +15% damage from Flametongue and Frostbrand (at 3/3)."
+          ],
+          [
+            "25",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/18a89de31552.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Stormstrike 1/1",
+            "Your signature ability. Instant strike dealing 100% weapon damage (8 s cooldown after the hotfix), and your next Lightning Bolt, Chain Lightning, or Earth Shock deals +20% damage. Can be picked up starting at 25 (requires 15 points in Enhancement)."
+          ],
+          [
+            "26–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/596eeff9cc0e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Ghost Wolf 2/2",
+            "Ghost Wolf becomes instant cast and usable indoors. Your mobility from level 20 on."
+          ],
+          [
+            "28–29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flurry 2/5",
+            "+6% attack speed per rank for 3 swings after a melee crit (12% at 2/2)."
+          ],
+          [
+            "30–31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/feb5bba94808.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Stormstrike 2/2",
+            "When using Stormstrike, 15 s of mana regeneration while casting (50%), and dodging or parrying resets its cooldown. Your first in-combat mana upgrade. Level it right when you unlock <img class=\"inline-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"> Windfury Weapon (level 30)."
+          ],
+          [
+            "32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2ca70db9f745.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Spirit Weapons 1/1",
+            "Gives you parry chance (more Stormstrike resets) and reduces threat from your attacks by 30% if you're not using Rockbiter Weapon."
+          ],
+          [
+            "33–37",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2aa45fbebde6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tidal Focus 5/5 (Restoration)",
+            "−1% healing mana cost and +1% hit chance per rank (+5% hit at 5/5). Dip into Restoration just to reach Awareness."
+          ],
+          [
+            "38–40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Awareness 3/3 (Restoration)",
+            "Up to 50% of your mana regeneration continues while casting (stacks with Improved Stormstrike). With this, you barely have to drink."
+          ],
+          [
+            "41–42",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7d72c1d56463.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mental Quickness 2/2",
+            "Spell power from Intellect (up to 30% of your Intellect) and, with 2 points, opens the Maelstrom Weapon row."
+          ],
+          [
+            "43",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Maelstrom Weapon 1/5",
+            "After your melee hits there is a chance (depends on your weapon speed) for your next <img class=\"inline-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"> Lightning Bolt to cast faster and cost less mana (20% per stack, up to 5). A single point is enough to unlock it; don't spend more here (Icy Veins, after the hotfix)."
+          ],
+          [
+            "44–48",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Concussion 5/5 (Elemental)",
+            "+1% damage per rank for Lightning Bolt, Chain Lightning, and <img class=\"inline-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"> Earth Shock."
+          ],
+          [
+            "49–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0aed6b5b1272.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of Flame 3/3 (Elemental)",
+            "+15% damage for your Fire totems, <img class=\"inline-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"> Flame Shock, and <img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova, and Flame Shock lasts 9 s longer."
+          ],
+          [
+            "52–54",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05ce94f8d50f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Devastation 3/3 (Elemental)",
+            "When a direct spell of yours crits, you gain +9% melee crit chance for 10 s. Feeds into <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Flurry."
+          ],
+          [
+            "55",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e30d47e401f7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Focus 1/1 (Elemental)",
+            "10% chance to enter Clearcasting after a Fire, Frost, or Nature spell: your next spell costs 0 mana."
+          ],
+          [
+            "56–58",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9f6c17f0bcd7.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Reverberation 3/5 (Elemental)",
+            "−0.2 s cooldown on your Shocks per rank (−0.6 s at 3/5)."
+          ],
+          [
+            "59–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Trial by Fire 2/2 (Elemental)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/019d1d8c51cc.jpeg\" alt=\"\" loading=\"lazy\"> Fire Nova deals +20% damage and has a 4 s shorter cooldown; <img class=\"inline-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"> Magma Totem lasts 20 s longer. Finishes the 51 points: 26 Enhancement / 8 Restoration / 17 Elemental."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "At 60: raid build (34 Enhancement / 17 Elemental) Community (Icy Veins, Nov 13) Flurry 5/5, Maelstrom Weapon 5/5, and Farseer's Swap the Restoration points (Tidal Focus and Awareness) for:",
+        "rich": "At 60: raid build (34 Enhancement / 17 Elemental) <span class=\"badge-src c\">Community</span> (Icy Veins, Nov 13) <img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Flurry 5/5, <img class=\"inline-ic\" src=\"assets/pdf-icons/010218ce3b0b.jpeg\" alt=\"\" loading=\"lazy\"> Maelstrom Weapon 5/5, and <img class=\"inline-ic\" src=\"assets/pdf-icons/0d943e711d7d.jpeg\" alt=\"\" loading=\"lazy\"> Farseer's Swap the Restoration points (Tidal Focus and Awareness) for:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Rage (your +30% attack speed cooldown). The rest of Elemental stays the same. This is for raids with a Paladin's Judgement of Wisdom. If you play solo or in dungeons without one, stick with the leveling build.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/2aed4a2abb19.jpeg\" alt=\"\" loading=\"lazy\"> Rage (your +30% attack speed cooldown). The rest of Elemental stays the same. This is for raids with a Paladin's Judgement of Wisdom. If you play solo or in dungeons without one, stick with the leveling build.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Icy Veins says Improved Ghost Wolf is optional but highly recommended; if you skip it, put 2 points into Tidal Focus. Leveling variants Community (Mobalytics, Wowhead) Mobalytics and Wowhead (Nov 6-7, before the hotfix) put more points into Flurry and Maelstrom Weapon and finish with Concussion and Elemental Devastation; the hotfix made those less appealing.",
+        "rich": "Icy Veins says Improved Ghost Wolf is optional but highly recommended; if you skip it, put 2 points into Tidal Focus. Leveling variants <span class=\"badge-src c\">Community</span> (Mobalytics, Wowhead) Mobalytics and Wowhead (Nov 6-7, before the hotfix) put more points into Flurry and Maelstrom Weapon and finish with Concussion and Elemental Devastation; the hotfix made those less appealing.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Optional respec at 25 (Icy Veins): up to 24 you can go straight for Awareness in Restoration and, at 25, respec to reach Stormstrike. Costs gold; not necessary.",
+        "rich": "Optional respec at 25 (Icy Veins): up to 24 you can go straight for Awareness in Restoration and, at 25, respec to reach Stormstrike. Costs gold; not necessary.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Water Shield (Restoration, 10 points): restores mana when hit or crit, but overwrites your Lightning Shield. Beta guides put it at 43-46; Icy Veins' post-hotfix build no longer takes it. Suggested: try it if mana still feels tight.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0179ca995b42.jpeg\" alt=\"\" loading=\"lazy\"> Water Shield (Restoration, 10 points): restores mana when hit or crit, but overwrites your Lightning Shield. Beta guides put it at 43-46; Icy Veins' post-hotfix build no longer takes it. <span class=\"badge-src n\">Suggested</span>: try it if mana still feels tight.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Stats, Gear & Weapons",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Weapon damage: first priority. Slow two-handed weapon ( Icy Veins: 3.3 to 3.8). Each swing hits harder and Windfury and Stormstrike copy it. Strength: 2 Attack Power per point; after the hotfix it's your best stat. Intellect: 1 Attack Power per point with Mental Dexterity, plus mana and spell crit; still good, just no longer at the expense of Strength. Community ( Icy Veins, Wowhead ) Attack Power (2 AP = 1 Strength ), Spirit ( your regen continues in combat with Improved Stormstrike and Awareness ), Agility ( crit and dodge, better with Flurry ), Stamina if you tank or feel in danger.",
+        "rich": "Weapon damage: first priority. Slow two-handed weapon ( Icy Veins: 3.3 to 3.8). Each swing hits harder and Windfury and Stormstrike copy it. Strength: 2 Attack Power per point; after the hotfix it's your best stat. Intellect: 1 Attack Power per point with Mental Dexterity, plus mana and spell crit; still good, just no longer at the expense of Strength. <span class=\"badge-src c\">Community</span> ( Icy Veins, Wowhead ) Attack Power (2 AP = 1 Strength ), Spirit ( your regen continues in combat with Improved Stormstrike and Awareness ), Agility ( crit and dodge, better with Flurry ), Stamina if you tank or feel in danger.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Hit and expertise: very strong but rare until 60. Spell Power: a bonus, not a priority ( your spells scale worse ). Community ( Mobalytics ) Leather until 40 and mail from 40 onward ( Shamans wear mail at 40 ⚠ ). If you have Leatherworking, craft the Strength pieces ( Totemic Leather Armor, Brawler &#x27; s, Stormrider &#x27; s ⚠ ) from 11 to 40.",
+        "rich": "Hit and expertise: very strong but rare until 60. Spell Power: a bonus, not a priority ( your spells scale worse ). <span class=\"badge-src c\">Community</span> ( Mobalytics ) Leather until 40 and mail from 40 onward ( Shamans wear mail at 40 ⚠ ). If you have Leatherworking, craft the Strength pieces ( Totemic Leather Armor, Brawler &#x27; s, Stormrider &#x27; s ⚠ ) from 11 to 40.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Key weapons Community ( Mobalytics and Icy Veins; English names ⚠ ):",
+        "rich": "Key weapons <span class=\"badge-src c\">Community</span> ( Mobalytics and Icy Veins; English names ⚠ ):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Weapon",
+          "Source"
+        ],
+        "rows": [
+          [
+            "12–15",
+            "Ironforge Greathammer",
+            "Quest Old Ironforge Incursion · Hall of Thanes"
+          ],
+          [
+            "18",
+            "Smite&#x27;s Mighty Hammer",
+            "Quest Mr. Smite · Deadmines (minimum level 18)"
+          ],
+          [
+            "26–30",
+            "Heavehammer",
+            "Quest Prehistoric Prism · Excavation: Wetlands"
+          ],
+          [
+            "28–32",
+            "Defender of Dalaran",
+            "Quest Heart of Disruption · Dalaran City"
+          ],
+          [
+            "29",
+            "Corpsemaker",
+            "Overlord Ramtusk · Razorfen Kraul (minimum 29)"
+          ],
+          [
+            "37",
+            "Ravager",
+            "Herod · Scarlet Monastery, Armory (minimum 37)"
+          ],
+          [
+            "38–40",
+            "Bonebiter",
+            "Quest In the Name of the Light · Scarlet Monastery"
+          ],
+          [
+            "30–37",
+            "Rage of the Storm",
+            "End of The Tempest&#x27;s Weapons (doable with help at 30, solo around 37); 16 Strength, 3.6 speed ⚠ (Nov 10 hotfix)"
+          ],
+          [
+            "up to 60",
+            "Bigger Rock on Bigger Stick",
+            "Quest Eye of Mugg · Krol&#x27;dok Stronghold: lasts you until 60 (Icy Veins)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Enhancement can use a shield and one-hander if you tank: Mobalytics calls it \" clearly worse \" for damage. Visit the Ironforge weapon master to learn Two-Handed Axes and Maces as soon as possible.",
+        "rich": "Enhancement can use a shield and one-hander if you tank: Mobalytics calls it &quot; clearly worse &quot; for damage. Visit the Ironforge weapon master to learn Two-Handed Axes and Maces as soon as possible.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Train & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Ability",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/740f5efc94c3.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/31a97d984ef9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/d9babb276707.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/002ec4221ce3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Earth Shock, Flame Shock, Windfury Weapon, Lightning Shield, Fire Nova, Strength of Earth Totem, Windfury Totem, Searing Totem",
+            "Yes, always. This is your damage (Wowhead's &quot;must-buy&quot; list). <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d38c332820ce.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a19bd4790d59.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/5088163c41aa.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8239011a8317.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Healing Wave, Lesser Healing Wave, Lightning Bolt, Rockbiter Weapon, Flametongue Weapon",
+            "Even ranks: healing and whichever weapon imbue you use."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/53fe35b31271.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ebd99e5b18f4.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/90d55217c118.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0fe704544f1f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Magma Totem, Stoneclaw Totem, Earthbind Totem, Tremor Totem, Chain Lightning, Frost Shock",
+            "Rank 1 is enough and level them later."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/e641ad8b6e1c.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/844c8bc9a3f0.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/7f8d3dbc3b08.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/9c7e6b29fc35.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Call of the Elements, Call of the Ancestors, Call of the Spirits, Totemic Call, Mana Spring Totem, Healing Stream Totem, Grounding Totem",
+            "Optional. Wowhead lists them as &quot;optional&quot;; buy them later. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9481f3b45dec.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ea4b2bec2895.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/0fe26893fe90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Resistance totems, Windwall Totem, Sentry Totem, Water Walking, Water Breathing",
+            "No. Save that gold for your weapon, your level 40 mount (100 gold), and your riding training. <span class=\"badge-src n\">Suggested</span>"
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Leatherworking + Skinning: the combo recommended by Icy Veins: bind-on-pickup Strength pieces at each bracket up to 40, and your own Tent (5 % rested experience ). Community Enchanting: keeps your gear enchanted and crafts the Polished Driftwood Icon ⚠ ( an idol that grants mana ), a resource for your mana issues.",
+        "rich": "Leatherworking + Skinning: the combo recommended by Icy Veins: bind-on-pickup Strength pieces at each bracket up to 40, and your own Tent (5 % rested experience ). <span class=\"badge-src c\">Community</span> Enchanting: keeps your gear enchanted and crafts the Polished Driftwood Icon ⚠ ( an idol that grants mana ), a resource for your mana issues.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alchemy + Herbalism: potions and Mana Well for camps; herbs sell well. Mining + Skinning: to sell materials; people leveling Blacksmithing, Engineering, or Leatherworking need them ( Wowhead ).",
+        "rich": "Alchemy + Herbalism: potions and Mana Well for camps; herbs sell well. Mining + Skinning: to sell materials; people leveling Blacksmithing, Engineering, or Leatherworking need them ( Wowhead ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Cooking ( eating grants +5 % experience according to the community ⚠ ) and First Aid ( bandages without spending mana ). Legacy: Thrill of Adventure ⚠ ( at 5/5, every kill of a non-trivial enemy restores 5 % health and mana over 10 s; \" surprisingly a lot of mana between mobs \", Icy Veins ), Well Rested, and Talented ⚠ ( up to 5 extra talent points soon ) Community",
+        "rich": "Cooking ( eating grants +5 % experience according to the community ⚠ ) and First Aid ( bandages without spending mana ). Legacy: Thrill of Adventure ⚠ ( at 5/5, every kill of a non-trivial enemy restores 5 % health and mana over 10 s; &quot; surprisingly a lot of mana between mobs &quot;, Icy Veins ), Well Rested, and Talented ⚠ ( up to 5 extra talent points soon ) <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Alliance)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Alliance)"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Coldridge Valley (Dun Morogh)"
+          ],
+          [
+            "10–20",
+            "Loch Modan, Darkshore, Westfall, Westfall"
+          ],
+          [
+            "20–30",
+            "Redridge Mountains, Duskwood, Ashenvale"
+          ],
+          [
+            "30–40",
+            "Wetlands, Arathi Highlands, Stranglethorn Vale, Thousand Needles"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠ and Badlands"
+          ],
+          [
+            "40–50",
+            "Stranglethorn Vale (south), Tanaris, Feralas, The Hinterlands"
+          ],
+          [
+            "50–60",
+            "Tanaris and Searing Gorge, Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Western and Eastern Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Community (Icy Veins, Nov 13: ordered by level). Useful dungeons: Hall of Thanes, Deadmines, The Stockade, Blackfathom Deeps, Excavation: Wetlands, Dalaran City, Gnomeregan, Scarlet Monastery, Krol&#x27;dok Stronghold, Zul&#x27;Farrak, and Alcaz Prison ⚠ (new dungeon names in English). Run each dungeon once for its quests and weapon.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Icy Veins, Nov 13: ordered by level). Useful dungeons: Hall of Thanes, Deadmines, The Stockade, Blackfathom Deeps, Excavation: Wetlands, Dalaran City, Gnomeregan, Scarlet Monastery, Krol&#x27;dok Stronghold, Zul&#x27;Farrak, and Alcaz Prison ⚠ (new dungeon names in English). Run each dungeon once for its quests and weapon.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type the names exactly as they appear in YOUR client. Suggested (based on Mobalytics')",
+        "rich": "Type the names exactly as they appear in YOUR client. <span class=\"badge-src n\">Suggested</span> (based on Mobalytics')",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Interrupt with Earth Shock (any target)",
+        "rich": "Macro 1 — Interrupt with Earth Shock (any target)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/stopcasting",
+        "rich": "/stopcasting",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Earth Shock; Earth Shock",
+        "rich": "/cast [@mouseover,exists] Earth Shock; Earth Shock",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Same with Flame Shock and Frost Shock: just change the name. You can leave Rank 1 just for interrupting (cheaper). Community (Mobalytics)",
+        "rich": "Same with Flame Shock and Frost Shock: just change the name. You can leave Rank 1 just for interrupting (cheaper). <span class=\"badge-src c\">Community</span> (Mobalytics)",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Flame Shock on multiple targets",
+        "rich": "Macro 2 — Flame Shock on multiple targets",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Flame Shock; Flame Shock",
+        "rich": "/cast [@mouseover,exists] Flame Shock; Flame Shock",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Heal an ally on mouseover",
+        "rich": "Macro 3 — Heal an ally on mouseover",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,exists] Lesser Healing Wave; Lesser Healing Wave",
+        "rich": "/cast [@mouseover,exists] Lesser Healing Wave; Lesser Healing Wave",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Stormstrike with auto-attack",
+        "rich": "Macro 4 — Stormstrike with auto-attack",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Stormstrike",
+        "rich": "#showtooltip Stormstrike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/startattack",
+        "rich": "/startattack",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Stormstrike",
+        "rich": "/cast Stormstrike",
+        "bold": false,
+        "sz": 7.0425004959106445
+      }
+    ]
+  },
+  {
+    "title": "13. Why Dwarf Enhancement Shaman",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "It is the only Alliance Shaman race and one of the most played combinations in Forever: Dwarf Shaman is the third most played combination (5.1% and 4.6% according to two Nov 12 censuses) and the only Shaman in the top 10. Community (ConquestCapped, AOTC.gg) Enhancement is the best Shaman leveling spec (Method) and is A-tier on Wowhead; Elemental, on the other hand, is C-tier.",
+        "rich": "It is the only Alliance Shaman race and one of the most played combinations in Forever: Dwarf Shaman is the third most played combination (5.1% and 4.6% according to two Nov 12 censuses) and the only Shaman in the top 10. <span class=\"badge-src c\">Community</span> (ConquestCapped, AOTC.gg) Enhancement is the best Shaman leveling spec (Method) and is A-tier on Wowhead; Elemental, on the other hand, is C-tier.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community Artisan's Precision (+1% hit) and Stoneform (defensive) come built-in; Find Treasure grants extra loot. Same build and rotation as any Shaman race: only the racials and questing route change.",
+        "rich": "<span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8333cd9576.jpeg\" alt=\"\" loading=\"lazy\"> Artisan's Precision (+1% hit) and <img class=\"inline-ic\" src=\"assets/pdf-icons/257c1351f571.jpeg\" alt=\"\" loading=\"lazy\"> Stoneform (defensive) come built-in; <img class=\"inline-ic\" src=\"assets/pdf-icons/69bc2ae56e07.jpeg\" alt=\"\" loading=\"lazy\"> Find Treasure grants extra loot. Same build and rotation as any Shaman race: only the racials and questing route change.",
+        "bold": false,
+        "sz": 6.225000381469727
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Purpose"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Stormstrike cooldown, Maelstrom Weapon stacks, your totems, and your Lightning Shield."
+          ],
+          [
+            "OmniCC",
+            "Cooldown timers for Stormstrike, Shocks, and Fire Nova."
+          ],
+          [
+            "Questie · Leatrix Plus · GatherMate2 · Auctionator · Baganator · Postal",
+            "Quests; fast loot; ore veins and herbs; prices; inventory; mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "15. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Stormstrike",
+            "—",
+            "Stormstrike"
+          ],
+          [
+            "Maelstrom Weapon",
+            "—",
+            "Maelstrom Weapon"
+          ],
+          [
+            "Mental Dexterity · Mental Quickness",
+            "—",
+            "Mental Dexterity · Mental Quickness"
+          ],
+          [
+            "Improved Stormstrike",
+            "—",
+            "Improved Stormstrike"
+          ],
+          [
+            "Farseer's Rage",
+            "—",
+            "Rage of the Farseer"
+          ],
+          [
+            "Windfury Weapon",
+            "Windfury Weapon",
+            "Windfury Weapon"
+          ],
+          [
+            "Windfury Totem",
+            "—",
+            "Windfury Totem"
+          ],
+          [
+            "Mindfulness",
+            "—",
+            "Mindfulness"
+          ],
+          [
+            "Tidal Focus",
+            "—",
+            "Tidal Focus"
+          ],
+          [
+            "Fire Nova",
+            "—",
+            "Fire Nova"
+          ],
+          [
+            "Lightning Bolt",
+            "Lightning Bolt",
+            "Lightning Bolt"
+          ],
+          [
+            "Elemental Devastation",
+            "—",
+            "Elemental Devastation"
+          ],
+          [
+            "Stoneform · Big Game Hunter · Artisan's Precision · Find Treasure",
+            "Stoneform · —",
+            "Stoneform · Big Game Hunter · Artisan&#x27;s Precision · Find Treasure"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official Blizzard \"WoW: Forever Hotfixes\" notes (Nov 5–13, 2026), WoW Forever database on Wowhead (names, icons, rank levels), guides from Icy Veins (Nov 13), Mobalytics (Nicktew, Nov 7), and Wowhead (Yebb, Nov 6), wowsims/forever talent simulator tree, TimeSaver (gold), and community censuses (ConquestCapped, AOTC.gg). Reviewed: Nov 15, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official <span class=\"badge-src b\">Blizzard</span> &quot;WoW: Forever Hotfixes&quot; notes (Nov 5–13, 2026), WoW Forever database on Wowhead (names, icons, rank levels), guides from Icy Veins (Nov 13), Mobalytics (Nicktew, Nov 7), and Wowhead (Yebb, Nov 6), wowsims/forever talent simulator tree, TimeSaver (gold), and community censuses (ConquestCapped, AOTC.gg). Reviewed: Nov 15, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

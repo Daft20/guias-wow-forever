@@ -1,0 +1,1484 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Frost ( Horde ) (1–60)",
+        "rich": "Frost ( Horde ) (1–60)",
+        "bold": false,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Frost Mage for the Horde: questing build with Ice Lance, AoE pack farming, the best race ( including Orc, new in Forever ), and what changed with the hotfixes verified through December 14–15, 2026.",
+        "rich": "Frost Mage for the Horde: questing build with Ice Lance, AoE pack farming, the best race ( including Orc, new in Forever ), and what changed with the hotfixes verified through December 14–15, 2026.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Guide made for WoW: Forever ( the new Blizzard server ), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 13, 2026, updated November 21.",
+        "rich": "Guide made for WoW: Forever ( the new <span class=\"badge-src b\">Blizzard</span> server ), patch 1.60.1, with hotfixes verified through December 14–15, 2026. New guide: November 13, 2026, updated November 21.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Badges: Blizzard confirmed in official patch notes · Community community databases or guides · Suggested DaftPlay recommendation · ⚠ to be confirmed in your client. Names from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names that may look different.",
+        "rich": "Badges: <span class=\"badge-src b\">Blizzard</span> confirmed in official patch notes · <span class=\"badge-src c\">Community</span> community databases or guides · <span class=\"badge-src n\">Suggested</span> DaftPlay recommendation · ⚠ to be confirmed in your client. Names from the Spanish WoW Forever database ( Wowhead ); at the end there is a table with names that may look different.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Current web revision: December 14, 2026 (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "rich": "<b>Current web revision: December 14, 2026</b> (includes Dec 1–14 hotfixes and Dec 15 maintenance adjustments).",
+        "bold": true,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Update (Dec 16–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "rich": "Quick summary of the latest global hotfixes applied after the previous revision of this guide:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Date",
+          "Verified Change",
+          "Leveling Impact"
+        ],
+        "rows": [
+          [
+            "<b>Dec 18</b>",
+            "Camp buffs (Sleeping Bag +3% XP, Chair +2% crit, and campfire) are no longer wiped if you receive a similar class buff.",
+            "They drop to 0 value while the other lasts and come back on their own when it ends."
+          ],
+          [
+            "<b>Dec 17</b>",
+            "Herbalism yields +100% herbs per node (+1–3% Black Lotus) and enemies drop double mana potions.",
+            "Farming profitability increases dramatically and consumable costs drop."
+          ],
+          [
+            "<b>Dec 16–17</b>",
+            "Barrow Deeps and Hyjal Summit have health and damage reduced by 10% to 40% (Wild King dropped 40%).",
+            "Cleaner transition into Phase 1 raids upon reaching level 60."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "December Updates (Dec 1–15, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Official summary of everything that changed between December 1 and 15, 2026 for Mage and global WoW Forever systems:",
+        "rich": "Official summary of everything that changed between <b>December 1 and 15, 2026</b> for <b>Mage</b> and global WoW Forever systems:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "How It Affects You Now"
+        ],
+        "rows": [
+          [
+            "<b>Low-rank shields buffed:</b> <b>Ice Barrier</b> (R1–R3 +10–20%), <b>Mana Shield</b> (R1–R5 +8–20%), and <b>Fire/Frost Wards</b> (R1–R4 +15–30%) gain higher base absorption while leveling.",
+            "<span class=\"badge-src b\">Blizzard Dec 11</span>",
+            "You survive big pulls much better between levels 20 and 55 without changing the level 60 ceiling."
+          ],
+          [
+            "<b>Blizzard and Icy Veins:</b> <b>Fingers of Frost</b> rolls only once per Blizzard wave; Blizzard no longer procs Clearcasting at low ranks; <b>Icy Veins</b> becomes dispellable in PvP (Dec 4); Pyroblast and Frostfire Bolt fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 4</span>",
+            "For AoE leveling, Nova → Flamestrike + Cone of Cold + Arcane Explosion rules (no Blizzard)."
+          ],
+          [
+            "<b>Stamina and global combat:</b> every point of Stamina above 20 grants <b>15 health</b> (previously 10). In return, open-world enemies hit <b>+20%</b> harder and 50+ dungeons <b>+10%</b> harder.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Prioritize Stamina on your leveling gear and don't force big pulls without defense or healing."
+          ],
+          [
+            "<b>Consumables and 1-hour elixirs:</b> food, bandages, and potions restore <b>+25%</b> more; 30-min stat elixirs now last a <b>full 1 hour</b>; Winterfall Firewater changes to 30 min; Raid Flasks cost <b>~33% less</b> (20 herbs and 6 oils).",
+            "<span class=\"badge-src b\">Blizzard Dec 1 & 11</span>",
+            "Always carry up-to-date bandages, food, and elixirs: they last twice as long for the same gold."
+          ],
+          [
+            "<b>World Buffs and Phase 1 Raids:</b> World Buffs reach all <b>6 capital cities</b> but no longer cover 1–20 zones. Since Dec 9, Barrow Deeps (10-man), Hyjal Summit (20-man), and Onyxia (40-man) are open; on Monday <b>Dec 14</b> a retroactive raid loot rework arrives.",
+            "<span class=\"badge-src b\">Blizzard Dec 9–14</span>",
+            "Do not sell or disenchant Week 1 raid pieces (they upgrade automatically), and clear out the Drakefire Amulet quest for Onyxia beforehand."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "Hotfix Highlights (Nov 6, 9, 10 & 11) for Mage",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "On November 10 and 11, Mage was untouched. The Frost build in this guide did not change from those hotfixes.",
+            "<span class=\"badge-src b\">Blizzard Nov 10 & 11</span>",
+            "Stick with Frost: it is the fastest and safest specialization for leveling."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Concentration: its proc chance is now split between the cast and each missile (previously it gave 10% on cast and on each missile). Ground ticks of <img class=\"inline-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"> Flamestrike no longer consume Clearcasting.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "Only affects Arcane. This build does not use Arcane Concentration."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Blast (Arcane talent) lasts 18 s again. The &quot;Research&quot; spell was removed: you should only have &quot;Study&quot; after completing the corresponding quest.",
+            "<span class=\"badge-src b\">Blizzard Nov 6</span>",
+            "If &quot;Research&quot; shows up for you, it is not yours: it disappears on relog."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "The Nifty Stopwatch (Engineering trinket) no longer shares a cooldown with <img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Blink or other movement abilities.",
+            "<span class=\"badge-src b\">Blizzard Nov 9</span>",
+            "You can use both back-to-back to escape."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a79dfde89956.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Sparklance Wand ⚠ now deals Arcane damage (previously Nature).",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "More useful against enemies that resist Nature."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/7af296b78439.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Iron Grenades (Engineering): vendors now buy them for 1 silver 25 copper (previously 5 silver).",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "No longer worth selling to vendors: save them for big packs."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a73995a3872.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Tailoring: wool, silk, and mageweave bags now require 1 extra bolt and have more slots (Red and Green Woolen Bag: 10; Green and Black Silk Pack: 12; Red Mageweave Bag: 14). Earthen Silk Slippers ⚠ grant less spell damage.",
+            "<span class=\"badge-src b\">Blizzard Nov 11</span>",
+            "If you are a tailor, your bags are worth more. The slippers still work, just not as strong anymore."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ec1fe5bc1920.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: +50% experience per enemy. Level 48+ quests: now reward gold. Racial vendor mounts: bind on pickup.",
+            "<span class=\"badge-src b\">Blizzard Nov 9 & 10</span>",
+            "Turn in your quests right away. Dungeons give better returns, though still less than in original Classic."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Enchanting boots and bracers with Lesser Spirit now actually grants Spirit (previously granted resistance).",
+            "<span class=\"badge-src b\">Blizzard Nov 10</span>",
+            "Spirit speeds up your mana regeneration between fights."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Analysis: how Mage is built right now. The hotfixes did not change Frost Mage, so this analysis is based on how Forever has worked since launch: Community: Frostbolt slows, Frostbite turns that slow into a freeze—making Frost the best specialization for leveling—and Ice Lance deals +300% damage to frozen targets. Enemies barely reach you, and you spend less time eating and drinking.",
+        "rich": "Analysis: how Mage is built right now. The hotfixes did not change Frost Mage, so this analysis is based on how Forever has worked since launch: <span class=\"badge-src c\">Community</span>: Frostbolt slows, <img class=\"inline-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\"> Frostbite turns that slow into a freeze—making Frost the best specialization for leveling—and <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Ice Lance deals +300% damage to frozen targets. Enemies barely reach you, and you spend less time eating and drinking.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ice Lance is a talent ( level 20, 10 points in Frost ) with an 8 s cooldown. That is why this build rushes straight for it: 10 points from 10 to 19 and Ice Lance at 20.",
+        "rich": "Ice Lance is a talent ( level 20, 10 points in Frost ) with an 8 s cooldown. That is why this build rushes straight for it: 10 points from 10 to 19 and Ice Lance at 20.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fingers of Frost (30) and Shatter (25) are the damage spike: two spells in a row treat the target as frozen with +50% crit. Community: What no longer works—spamming Frostbolt rank 1 for cheap freezes ( low ranks barely trigger procs ) and easy AoE farming with Blizzard ( it now slows less and breaks freezes ). Wands no longer scale with spell power, and you have to stand still for 0.5 s before shooting.",
+        "rich": "Fingers of Frost (30) and Shatter (25) are the damage spike: two spells in a row treat the target as frozen with +50% crit. <span class=\"badge-src c\">Community</span>: What no longer works—spamming Frostbolt rank 1 for cheap freezes ( low ranks barely trigger procs ) and easy AoE farming with Blizzard ( it now slows less and breaks freezes ). Wands no longer scale with spell power, and you have to stand still for 0.5 s before shooting.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Fire and Arcane work from 1 to 20 ( Fireball has a 35 yd range ), but Frost does not need a talent respec and has the full AoE kit. If you are not going to farm packs, staying Fire also works. Community",
+        "rich": "Fire and Arcane work from 1 to 20 ( Fireball has a 35 yd range ), but Frost does not need a talent respec and has the full AoE kit. If you are not going to farm packs, staying Fire also works. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 13 & 14",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Frost Nova now properly breaks from DoT effects and Blizzard damage.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Do not stand inside your own Blizzard expecting Frost Nova to hold."
+          ],
+          [
+            "",
+            "Dungeons: dungeon mobs grant zero XP to anyone in the party if they are trivial for any party member. On November 14 <span class=\"badge-src b\">Blizzard</span> relaxed this: XP is only nullified when the highest-level player is more than 12 levels above the mob.",
+            "<span class=\"badge-src b\">Blizzard Nov 13 & 14</span>",
+            "Run dungeons with players close to your level. A high-level friend can no longer power-level the group."
+          ],
+          [
+            "",
+            "Stuns: fixed an issue where players had no diminishing returns against mob stuns, or when stunning mobs.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "Two stuns in a row on the same target have reduced duration; do not rely on stun-locking."
+          ],
+          [
+            "",
+            "Fixed items: Channeler&#x27;s Ring grants spell power instead of spirit, and Blessed Band of Light loses its hit. Item names in English ⚠.",
+            "<span class=\"badge-src b\">Blizzard Nov 13</span>",
+            "You can trade Blessed Band of Light for a Channeler's Ring with Pix Xizzix; the swap cannot be undone."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Updates from Nov 16–20",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Change",
+          "Source",
+          "What You Do Now"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "From November 16 to 20, there were no Mage-specific changes. The Frost build in this guide remains the same. The Whiteout and Crackling staves (⚠) are now equalized: 25 Stamina, 25 Intellect, and 74 spell power.",
+            "<span class=\"badge-src b\">Blizzard Nov 17</span>",
+            "If you find either one, it is a great staff for leveling."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Dungeons: each player can reset and enter each dungeon a maximum of 5 times per hour (previously 10).",
+            "<span class=\"badge-src b\">Blizzard Nov 20</span>",
+            "If you loop-farm a dungeon, count 5 entries per hour, not 10. Open-world AoE farming does not have that limit."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a760ac9c97.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Upper Blackrock Spire: enemy health and damage are restored to their intended levels. Requires a full group.",
+            "<span class=\"badge-src b\">Blizzard Nov 17</span>",
+            "Go with 5 prepared players."
+          ],
+          [
+            "",
+            "Might of Stormwind and Warchief's Blessing ⚠ are always canceled on death and no longer apply to creatures.",
+            "<span class=\"badge-src b\">Blizzard Nov 17</span>",
+            "Do not die with the buff active: it will be lost."
+          ],
+          [
+            "",
+            "PvP: the Battle for Alterac Valley quests require level 58.",
+            "<span class=\"badge-src b\">Blizzard Nov 17</span>",
+            "You cannot accept them until level 58."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9a73995a3872.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Camping: the Seed Hybridizer returns with new values and a chance to fail. The sleeping bag grants a Rested aura and cannot be used while mounted.",
+            "<span class=\"badge-src b\">Blizzard Nov 17 & 19</span>",
+            "Combining seeds can now fail: do not put in ones you do not want to lose."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "Level 1–60 Roadmap",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1–9 ( Valley of Trials in Durotar ( Troll and Orc ) or Tirisfal Glades ( Undead )): you start with Fireball and Frost Armor. At 4 come Frostbolt and Create Water; at 6, Fire Blast and Conjure Food; at 8, Polymorph.",
+        "rich": "Level 1–9 ( Valley of Trials in Durotar ( Troll and Orc ) or Tirisfal Glades ( Undead )): you start with <img class=\"inline-ic\" src=\"assets/pdf-icons/49fc4d65b05a.jpeg\" alt=\"\" loading=\"lazy\"> Fireball and <img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\"> Frost Armor. At 4 come <img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"> Frostbolt and <img class=\"inline-ic\" src=\"assets/pdf-icons/10fc643f1193.jpeg\" alt=\"\" loading=\"lazy\"> Create Water; at 6, <img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\"> Fire Blast and <img class=\"inline-ic\" src=\"assets/pdf-icons/3af733b7ff7c.jpeg\" alt=\"\" loading=\"lazy\"> Conjure Food; at 8, <img class=\"inline-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\"> Polymorph.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Keep Arcane Intellect and Frost Armor up at all times.",
+        "rich": "Keep <img class=\"inline-ic\" src=\"assets/pdf-icons/9ec7404f2049.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Intellect and Frost Armor up at all times.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 10–19: Frost Nova at 10. Talents: Improved Frostbolt, Frostbite, and Improved Frost Nova. Get a wand as soon as",
+        "rich": "Level 10–19: Frost Nova at 10. Talents: Improved Frostbolt, Frostbite, and Improved Frost Nova. Get a wand as soon as",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "possible. Evocation and Blizzard. Learn your teleports ( Orgrimmar and Undercity at 20; Thunder Level 20: Ice Lance, Blink, Bluff at 30) and use them instead of your hearthstone.",
+        "rich": "possible. <img class=\"inline-ic\" src=\"assets/pdf-icons/ede733b3af37.jpeg\" alt=\"\" loading=\"lazy\"> Evocation and <img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\"> Blizzard. Learn your teleports ( Orgrimmar and Undercity at 20; Thunder Level 20: <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Ice Lance, <img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Blink, Bluff at 30) and use them instead of your hearthstone.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 20–30: Shatter at 25, Ice Block at 28.",
+        "rich": "Level 20–30: Shatter at 25, Ice Block at 28.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Counterspell and Frost Blast at 24, Cone of Cold at 26, Ice Armor at 30. Fingers of Frost at 30. Cold Snap and Winter's Chill. Mana Gem from 28 onward.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\"> Counterspell and <img class=\"inline-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\"> Frost Blast at 24, <img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cone of Cold at 26, <img class=\"inline-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\"> Ice Armor at 30. <img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Fingers of Frost at 30. Cold Snap and Winter's Chill. Mana Gem from 28 onward.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 30–40:",
+        "rich": "Level 30–40:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Ice Barrier at 40. Level 48+ quests: now reward gold (Nov 10).",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Ice Barrier at 40. Level 48+ quests: now reward gold (Nov 10).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Level 40–60:",
+        "rich": "Level 40–60:",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "1. What Changed for Mage in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ice Lance is a Frost talent ( level 20) with an 8 s cooldown and +300% damage against frozen targets. Community ( server database ) Fingers of Frost and the new Winter's Chill ( now buffs your Cone of Cold ) are new talents in the Frost tree.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Ice Lance is a Frost talent ( level 20) with an 8 s cooldown and +300% damage against frozen targets. <span class=\"badge-src c\">Community</span> ( server database ) <img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Fingers of Frost and the new <img class=\"inline-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\"> Winter's Chill ( now buffs your Cone of Cold ) are new talents in the Frost tree.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Community Ice Block is a talent ( Frost row 4 ). Ice Barrier is the capstone talent and also increases your Frost damage by 15%. Frost Blast: new Frost spell (24, 36, and 48), cheap and fast, that slows. Community Arcane has Missile Barrage and Arcane Wrath; Fire has Heating Up and Frostfire Bolt. Along with Arcane Blast, they are level 60 options, not leveling picks.",
+        "rich": "<span class=\"badge-src c\">Community</span> <img class=\"inline-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\"> Ice Block is a talent ( Frost row 4 ). <img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Ice Barrier is the capstone talent and also increases your Frost damage by 15%. <img class=\"inline-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\"> Frost Blast: new Frost spell (24, 36, and 48), cheap and fast, that slows. <span class=\"badge-src c\">Community</span> Arcane has <img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\"> Missile Barrage and <img class=\"inline-ic\" src=\"assets/pdf-icons/d874fafc1ebb.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Wrath; Fire has <img class=\"inline-ic\" src=\"assets/pdf-icons/493c0e8d2baa.jpeg\" alt=\"\" loading=\"lazy\"> Heating Up and Frostfire Bolt. Along with <img class=\"inline-ic\" src=\"assets/pdf-icons/663b44a5e3cc.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Blast, they are level 60 options, not leveling picks.",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Wands: no longer scale with spell power and require standing still for 0.5 s before shooting. Community Training cost: 206–207 gold from 1 to 60 for all classes. Community Client notice: new spells are not placed on your action bar automatically ( open them with P ).",
+        "rich": "Wands: no longer scale with spell power and require standing still for 0.5 s before shooting. <span class=\"badge-src c\">Community</span> Training cost: 206–207 gold from 1 to 60 for all classes. <span class=\"badge-src c\">Community</span> Client notice: new spells are not placed on your action bar automatically ( open them with P ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Your Troll Racial Abilities",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Racial Ability",
+          "Type",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Berserking",
+            "Active · 15 s · 3 min",
+            "+10% spell casting and attack speed for 15 s. <span class=\"badge-src c\">Community</span> (server database)"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Beast Slaying",
+            "Passive",
+            "+5% damage against beasts: Durotar and The Barrens are full of them."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/17f00ade9597.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Regeneration",
+            "Passive",
+            "+20% health regeneration, and 20% remains active in combat (database tooltip). Some guides describe it differently ⚠."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "3. Why Troll? Horde Mage Race Comparison",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Race",
+          "Useful Racials for Mage",
+          "What It Gives You"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Troll (recommended)",
+            "Berserking (+10% casting speed for 15 s), Beast Slaying, and Regeneration.",
+            "More Frostbolts per minute in every tough fight and an advantage in beast-heavy zones."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6904b12e6593.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c5181f6b7a1f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Undead",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/6904b12e6593.jpeg\" alt=\"\" loading=\"lazy\"> Touch of the Grave: chance to drain up to 5% of your maximum health from the enemy (every 15 s). <img class=\"inline-ic\" src=\"assets/pdf-icons/c5181f6b7a1f.jpeg\" alt=\"\" loading=\"lazy\"> Cannibalize (7% health and mana every 2 s) and <img class=\"inline-ic\" src=\"assets/pdf-icons/507189d65515.jpeg\" alt=\"\" loading=\"lazy\"> Will of the Forsaken against fears.",
+            "Very comfortable for questing. Watch out in group farming: the drain from Touch of the Grave can break Frost Nova. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ff159e24227b.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/070c0be5e820.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Orc (new as a Mage in Forever)",
+            "<img class=\"inline-ic\" src=\"assets/pdf-icons/ff159e24227b.jpeg\" alt=\"\" loading=\"lazy\"> Blood Fury (+10% Spell Power for 15 s, every 2 min), <img class=\"inline-ic\" src=\"assets/pdf-icons/070c0be5e820.jpeg\" alt=\"\" loading=\"lazy\"> Shatter Curse, and <img class=\"inline-ic\" src=\"assets/pdf-icons/da61c18b298c.jpeg\" alt=\"\" loading=\"lazy\"> Hardiness. Command does nothing for Mage.",
+            "Good burst and defense. If you already play Orc, it is a solid option."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Community guides agree: Troll or Undead are the best Horde options for leveling, though the difference is small. Play whichever race you like. Community",
+        "rich": "Community guides agree: Troll or Undead are the best Horde options for leveling, though the difference is small. Play whichever race you like. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "4. Ability Catalog (Training Levels)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell / Talent",
+          "Rank Levels",
+          "How It Works in Forever"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frostbolt",
+            "4, 8, 14, 20, 26, 32, 38, 44, 50, 56, 60",
+            "Your main spell. Always use the highest rank: since beta, lower ranks almost never trigger Frostbite. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Lance (talent)",
+            "20 (talent), 28, 34, 42, 48, 56",
+            "Deals +300% against frozen targets. Use it as soon as the enemy is frozen: damage breaks the freeze."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Nova",
+            "10, 26, 40, 54",
+            "Freezes nearby enemies: Nova, step back, and Ice Lance."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/05b26b38832d.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Blast (new in Forever)",
+            "24, 36, 48",
+            "Cheap 1.5 s cast that slows by 40% for 9 s. Useful to cheaply slow a second enemy. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fire Blast",
+            "6, 14, 22, 30, 38, 46, 54",
+            "Instant finisher while moving."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blink",
+            "20",
+            "20 yd forward. To escape or reposition after Nova."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cone of Cold",
+            "26, 34, 42, 50, 58",
+            "Slows in a cone; with Winter's Chill at 5 stacks it hits hard."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Explosion",
+            "14, 22, 30, 38, 46, 54",
+            "AoE damage around you. Only if you farm packs."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Flamestrike",
+            "16, 24, 32, 40, 48, 56",
+            "Fire AoE. Since Nov 9 its ground ticks no longer consume Clearcasting. <span class=\"badge-src b\">Blizzard</span> Only if you farm packs."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Blizzard",
+            "20, 28, 36, 44, 52, 60",
+            "In Forever it slows less and breaks freezes. Only if you farm packs. <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Polymorph",
+            "8, 20, 40, 60",
+            "Isolates the dangerous enemy in each pack."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Counterspell",
+            "24",
+            "Interrupts healers and casters."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ede733b3af37.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Evocation",
+            "20",
+            "Restores mana quickly over 8 s (8 min cooldown)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/b1c4f4fa5ca1.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Armor → Ice Armor",
+            "1, 10, 20 → 30, 40, 50, 60",
+            "Armor and slows whoever hits you. Switch to Mage Armor on dungeon bosses."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Barrier (talent)",
+            "40 (talent), 46, 52, 58",
+            "Shield + Frost damage (see talents)."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/10fc643f1193.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/3af733b7ff7c.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Create Water and Conjure Food",
+            "Water 4, 10, 20, 30… · Food 6, 12, 22, 32…",
+            "Never pay for drinks: conjure a stack before heading out."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/64c523d40dac.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Mana Gems",
+            "Agate 28 · Jade 38 · Citrine 48 · Ruby 58",
+            "Instant mana for when a fight gets rough."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9ec7404f2049.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Intellect",
+            "1, 14, 28, 42, 56",
+            "Always keep it up on yourself and your party."
+          ]
+        ],
+        "hasIconCol": true
+      }
+    ]
+  },
+  {
+    "title": "5. Questing Rotation (Single Target)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Level 1 to 19",
+        "rich": "Level 1 to 19",
+        "bold": false,
+        "sz": 8.625
+      },
+      {
+        "type": "line",
+        "plain": "1. Open with",
+        "rich": "1. Open with",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Frostbolt from max range and keep casting while the enemy walks slowed. Fire Blast as a finisher or while moving. 2.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"> Frostbolt from max range and keep casting while the enemy walks slowed. <img class=\"inline-ic\" src=\"assets/pdf-icons/0c75257d7792.jpeg\" alt=\"\" loading=\"lazy\"> Fire Blast as a finisher or while moving. 2.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. If it reaches you:",
+        "rich": "3. If it reaches you:",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Frost Nova, take a few steps back, and go back to Frostbolt.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Frost Nova, take a few steps back, and go back to Frostbolt.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "4. Finish with your wand (",
+        "rich": "4. Finish with your wand (",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Shoot ) so you don't spend mana on a nearly dead enemy. Level 20 onward ( with Ice Lance )",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/a79dfde89956.jpeg\" alt=\"\" loading=\"lazy\"> Shoot ) so you don't spend mana on a nearly dead enemy. Level 20 onward ( with Ice Lance )",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "2. Si",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Frostbite freezes the target, or if Fingers of Frost procs ( from 30): Ice Lance immediately. Damage breaks the freeze: don't wait.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\"> Frostbite freezes the target, or if <img class=\"inline-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\"> Fingers of Frost procs ( from 30): <img class=\"inline-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"> Ice Lance immediately. Damage breaks the freeze: don't wait.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "3. If it reaches you: Frost Nova → step back → Ice Lance → Frostbolt.",
+        "rich": "3. If it reaches you: Frost Nova → step back → Ice Lance → Frostbolt.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Blink if you need distance fast; Fire Blast if the target isn't frozen and you're moving. 4.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/65577648358f.jpeg\" alt=\"\" loading=\"lazy\"> Blink if you need distance fast; Fire Blast if the target isn't frozen and you're moving. 4.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "5. From Lvl 35: with 5 stacks of Winter's Chill,",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Cone of Cold hits very hard.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cone of Cold hits very hard.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. From Lvl 40 onward:",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Ice Barrier before the pull ( shield + 15% Frost damage for 1 min ). Fighting higher-level enemies: a resisted spell costs you mana, damage, and the slow. Pick up Elemental Precision 3/3 earlier if it happens often. Community",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\"> Ice Barrier before the pull ( shield + 15% Frost damage for 1 min ). Fighting higher-level enemies: a resisted spell costs you mana, damage, and the slow. Pick up Elemental Precision 3/3 earlier if it happens often. <span class=\"badge-src c\">Community</span>",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "6. AoE Pack Farming",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Community: gather 3 or 4 enemies, Frost Nova, step back, Flamestrike on the pack From 14, with Arcane Explosion while frozen, then Cone of Cold and Arcane Explosion to finish. Still the most reliable option up to packs of 7.",
+        "rich": "<span class=\"badge-src c\">Community</span>: gather 3 or 4 enemies, <img class=\"inline-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\"> Frost Nova, step back, <img class=\"inline-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"> Flamestrike on the pack From 14, with <img class=\"inline-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Explosion while frozen, then <img class=\"inline-ic\" src=\"assets/pdf-icons/dd8574d5d222.jpeg\" alt=\"\" loading=\"lazy\"> Cone of Cold and Arcane Explosion to finish. Still the most reliable option up to packs of 7.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "From 20, with Blizzard ( packs of 8 to 10):",
+        "rich": "From 20, with <img class=\"inline-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\"> Blizzard ( packs of 8 to 10):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "1. Gather the enemies and keep them stacked on you with Arcane Explosion.",
+        "rich": "1. Gather the enemies and keep them stacked on you with Arcane Explosion.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "2. Start Blizzard on the last second of Nova: in Forever, Blizzard breaks the freeze and splits them if you cast it earlier.",
+        "rich": "2. Start Blizzard on the last second of Nova: in Forever, Blizzard breaks the freeze and splits them if you cast it earlier.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "3. After Blizzard ends, Cone of Cold to keep them slowed until Nova returns.",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "4. Second Nova → Flamestrike on the frozen pack → Cone of Cold as it lands ( Shatter crits ) → 2 Arcane Explosions for runners.",
+        "rich": "4. Second Nova → Flamestrike on the frozen pack → Cone of Cold as it lands ( Shatter crits ) → 2 Arcane Explosions for runners.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "If Nova is resisted, reset the pull instead of trying to salvage it. Ice Block saves a pull gone wrong. Pick your spot based on your AoE spell ranks, not enemy color.",
+        "rich": "If Nova is resisted, reset the pull instead of trying to salvage it. <img class=\"inline-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\"> Ice Block saves a pull gone wrong. Pick your spot based on your AoE spell ranks, not enemy color.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Bring mana potions, a mana gem, and grenades ( Iron Grenades now vendor for little: use them ). AoE gold farming: the Mage's strong suit Community Frost Mage is the best class at gathering packs of enemies: everything they drop is gold and vendor loot, and XP comes along with it. Spots recommended by the community, by level bracket ⚠ ( not all are tested in Forever ):",
+        "rich": "Bring mana potions, a mana gem, and grenades ( Iron Grenades now vendor for little: use them ). AoE gold farming: the Mage's strong suit <span class=\"badge-src c\">Community</span> Frost Mage is the best class at gathering packs of enemies: everything they drop is gold and vendor loot, and XP comes along with it. Spots recommended by the community, by level bracket ⚠ ( not all are tested in Forever ):",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "10-20: Alliance: Darkshore furbolgs and, from 14, the Defias camps in Westfall. Horde: lions and plainstriders in",
+        "rich": "10-20: Alliance: Darkshore furbolgs and, from 14, the Defias camps in Westfall. Horde: lions and plainstriders in",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "The Barrens.",
+        "rich": "The Barrens.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "20-30: Hillsbrad Fields, Mosshide gnolls in Wetlands, and Raven Hill and worgen in Duskwood.",
+        "rich": "20-30: Hillsbrad Fields, Mosshide gnolls in Wetlands, and Raven Hill and worgen in Duskwood.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "30-40: Azurelode Mine, Dabyrie's Farmstead and Go&#x27;Shek Farm in Arathi Highlands, murlocs in Dustwallow Marsh.",
+        "rich": "30-40: Azurelode Mine, Dabyrie's Farmstead and Go&#x27;Shek Farm in Arathi Highlands, murlocs in Dustwallow Marsh.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "35-45: Riverglades ( new Forever zone, English name ⚠ ), still untested.",
+        "rich": "35-45: Riverglades ( new Forever zone, English name ⚠ ), still untested.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "40-50: Lost Rigger Cove and bandit camps ( Wastewander ⚠ ) in Tanaris.",
+        "rich": "40-50: Lost Rigger Cove and bandit camps ( Wastewander ⚠ ) in Tanaris.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "50-60: Felwood trolls, Scarlet camps in the Plaguelands.",
+        "rich": "50-60: Felwood trolls, Scarlet camps in the Plaguelands.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Where NOT to go: spamming a single dungeon from 40 to 52 barely works ( dungeon XP is still low and there is now a cap of 5 instances per hour, Nov 20 ). Vendor trash as soon as it's worth around 50 copper.",
+        "rich": "Where NOT to go: spamming a single dungeon from 40 to 52 barely works ( dungeon XP is still low and there is now a cap of 5 instances per hour, Nov 20 ). Vendor trash as soon as it's worth around 50 copper.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Source: Conquest Capped Mage guide ( rev. Nov 8 ) and community. Zone names from Wowhead Classic ⚠ to be confirmed in your client.",
+        "rich": "Source: Conquest Capped Mage guide ( rev. Nov 8 ) and community. Zone names from Wowhead Classic ⚠ to be confirmed in your client.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "7. Talent Tree Levels 10–60 (48 Frost / 3 Arcane)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Order validated against the server's talent tree: each row requires 5 more points than the previous one, Fingers of Frost requires Ice Lance, and Ice Barrier requires Cold Snap. Suggested based on the community questing build.",
+        "rich": "Order validated against the server's talent tree: each row requires 5 more points than the previous one, Fingers of Frost requires Ice Lance, and Ice Barrier requires Cold Snap. <span class=\"badge-src n\">Suggested</span> based on the community questing build.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Icon",
+          "Talent",
+          "Effect in Forever"
+        ],
+        "rows": [
+          [
+            "10–14",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/08cbffad0e44.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Frostbolt 5/5",
+            "−0.5 s to Frostbolt cast time (0.1 s per point). <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "15–17",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a17bbbe2147.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frostbite 3/3",
+            "Your chill effects have a 15% chance to freeze for 5 s: this is what sets up your Ice Lances. Drop it if you're going to AoE farm packs (see variants)."
+          ],
+          [
+            "18–19",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/648cf784fcdc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Frost Nova 2/2",
+            "−4 s cooldown on Frost Nova: more freeze windows for Ice Lance."
+          ],
+          [
+            "20",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Lance 1/1",
+            "The key piece. Instant, 8 s cooldown, +300% damage against frozen targets. Requires 10 points in Frost. Higher ranks are trained at the trainer (28, 34, 42, 48, 56)."
+          ],
+          [
+            "21–23",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3d6d0ec24709.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Channeling 3/3",
+            "−15% mana cost and −30% threat on your Frost spells."
+          ],
+          [
+            "24",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1bfb50b478bb.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Blizzard 1/3",
+            "Blizzard slows (and counts as a chill effect). One point is enough for questing."
+          ],
+          [
+            "25–27",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/6a86489b755e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Shatter 3/3",
+            "+50% critical strike chance with all spells against frozen targets (the client tooltip shows a lower value due to a scaling bug; the real figure comes from game data). <span class=\"badge-src c\">Community</span>"
+          ],
+          [
+            "28",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/32372a65c16f.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Block 1/1",
+            "In Forever it's a talent: 10 s immune to everything. Saves you from a lost fight."
+          ],
+          [
+            "29",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/90d3732e50ad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Permafrost 1/3",
+            "Fills out the 20 points needed for the Fingers of Frost row."
+          ],
+          [
+            "30–31",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/c1720b8370a3.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fingers of Frost 2/2",
+            "Your chill effects have a 15% chance to make your next 2 spells treat the target as frozen (15 s): Ice Lance without needing Nova. Requires Ice Lance."
+          ],
+          [
+            "32",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8240402826bc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Cold Snap 1/1",
+            "Resets your Frost cooldowns: second Nova, second Ice Block. Prerequisite for Ice Barrier."
+          ],
+          [
+            "33–34",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca90c8caac26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Shards 2/5",
+            "More Frost crit damage and completes the 25 points."
+          ],
+          [
+            "35–39",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Winter's Chill 5/5",
+            "Frostbolt and Ice Lance with Fingers of Frost stack Winter's Chill (up to 5): your next Cone of Cold gets +20% damage per stack and extra spell power. <span class=\"badge-src c\">Community</span> (values from game data)."
+          ],
+          [
+            "40",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8c740680981e.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Barrier 1/1",
+            "Shield that absorbs damage and grants +15% Frost damage for 1 min; while the shield holds, +5% more and you suffer no spell pushback when hit."
+          ],
+          [
+            "41–43",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ca90c8caac26.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Ice Shards 5/5",
+            "+100% bonus Frost crit damage: your Ice Lance crits hit like a truck."
+          ],
+          [
+            "44–46",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/8ef6ee0c895a.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Cone of Cold 3/3",
+            "+15% Cone of Cold damage; with Winter's Chill it's your finisher."
+          ],
+          [
+            "47–48",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/2081c3eb79a5.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arctic Reach 2/2",
+            "More range on Frostbolt, Ice Lance, and Blizzard, and larger radius for Nova and Cone."
+          ],
+          [
+            "49–51",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/acae79d1ffa8.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Elemental Precision 3/3",
+            "+6% spell hit chance. Take it earlier if you frequently fight higher-level enemies."
+          ],
+          [
+            "52–55",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/1bfb50b478bb.jpeg\" alt=\"\" loading=\"lazy\"> <img class=\"cell-ic\" src=\"assets/pdf-icons/90d3732e50ad.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Improved Blizzard 3/3 and Permafrost 3/3",
+            "More control for multi-target pulls."
+          ],
+          [
+            "56–57",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/ac1c95ad59cc.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frost Warding 2/2",
+            "+15% armor and resistances from Frost Armor and Ice Armor."
+          ],
+          [
+            "58–60",
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/9bcc434659bd.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Recovery 3/3 (Arcane)",
+            "Armor equal to 50% of your Intellect. Finishes all 51 points: 48 Frost / 3 Arcane."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Variants Community Suggested AoE build: swap Frostbite 3/3 for Permafrost 3/3 ( random freezes split the pack ). Missile Barrage opener ( Warcraft Tavern ): 7 points in Arcane first ( Wand Specialization 2/2, Arcane Recovery 3/3, and Missile Barrage 2/2) for free Arcane Missiles. Delays Ice Lance until 27.",
+        "rich": "Variants <span class=\"badge-src c\">Community</span> <span class=\"badge-src n\">Suggested</span> AoE build: swap Frostbite 3/3 for Permafrost 3/3 ( random freezes split the pack ). Missile Barrage opener ( Warcraft Tavern ): 7 points in Arcane first ( Wand Specialization 2/2, Arcane Recovery 3/3, and Missile Barrage 2/2) for free Arcane Missiles. Delays Ice Lance until 27.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Legacy Talent \"Talented\" ⚠ ( English name ): grants 5 extra points early on an alt and gets you Ice Lance or Shatter sooner. This order does not count those points.",
+        "rich": "Legacy Talent &quot;Talented&quot; ⚠ ( English name ): grants 5 extra points early on an alt and gets you Ice Lance or Shatter sooner. This order does not count those points.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Alternative dungeon and group build: 41 Frost / 10 Arcane",
+        "rich": "Alternative dungeon and group build: 41 Frost / 10 Arcane",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "⚠",
+        "rich": "⚠",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Community Switch to this build when running dungeons or grouping. It's the same Frost core, with 10 points in Arcane instead of the last 7 points in Frost and Arcane from the main build. Key points:",
+        "rich": "<span class=\"badge-src c\">Community</span> Switch to this build when running dungeons or grouping. It's the same Frost core, with 10 points in Arcane instead of the last 7 points in Frost and Arcane from the main build. Key points:",
+        "bold": false,
+        "sz": 6.225000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Winter's Chill 5/5 and Improved Cone of Cold 3/3: Frostbolts to build stacks and Cone of Cold as the finishing blow against enemies in front. Missile Barrage 2/2: each Frostbolt has a 20% chance to make your next Arcane Missiles free and fire twice as fast. If it procs after a Frostbolt, cast Missiles before the next one.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dbe988feaa39.jpeg\" alt=\"\" loading=\"lazy\"> Winter's Chill 5/5 and <img class=\"inline-ic\" src=\"assets/pdf-icons/8ef6ee0c895a.jpeg\" alt=\"\" loading=\"lazy\"> Improved Cone of Cold 3/3: Frostbolts to build stacks and Cone of Cold as the finishing blow against enemies in front. <img class=\"inline-ic\" src=\"assets/pdf-icons/46caef956754.jpeg\" alt=\"\" loading=\"lazy\"> Missile Barrage 2/2: each Frostbolt has a 20% chance to make your next Arcane Missiles free and fire twice as fast. If it procs after a Frostbolt, cast Missiles before the next one.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Arcane Concentration 3/3: 6% Clearcasting chance on hit, ideal for free Blizzards in long dungeons. Since Nov 9 its proc chance is split across the cast and each missile.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/8616ba2eb650.jpeg\" alt=\"\" loading=\"lazy\"> Arcane Concentration 3/3: 6% Clearcasting chance on hit, ideal for free Blizzards in long dungeons. Since Nov 9 its proc chance is split across the cast and each missile.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Keep Ice Barrier up before every pull (+15% Frost damage ) and Mage Armor on caster bosses. Source: ForeverDB, «Frost dungeon at 60» build ( Nov 20 data, patch 1.60.1). Note: ForeverDB warns that level 60 could not be tested in beta ( it stopped at 30): it's a theorycrafted plan from client data, untested in-game.",
+        "rich": "Keep Ice Barrier up before every pull (+15% Frost damage ) and Mage Armor on caster bosses. Source: ForeverDB, «Frost dungeon at 60» build ( Nov 20 data, patch 1.60.1). Note: ForeverDB warns that level 60 could not be tested in beta ( it stopped at 30): it's a theorycrafted plan from client data, untested in-game.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "8. Gear, Stats & Wands",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Questing: Spell Power → Intellect → Spirit → Stamina. In Forever, caster weapons actually have real spell power: a better staff or dagger means more damage. Community AoE farming: Intellect and Stamina first ( more mana and health = bigger pulls ).",
+        "rich": "Questing: Spell Power → Intellect → Spirit → Stamina. In Forever, caster weapons actually have real spell power: a better staff or dagger means more damage. <span class=\"badge-src c\">Community</span> AoE farming: Intellect and Stamina first ( more mana and health = bigger pulls ).",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Green \"of the Eagle\" and \"of the Sorcerer\" ⚠ items are the best for both playstyles. Wand: get one early. Enchanters craft a Lesser Magic Wand at level 5 and a Greater Magic Wand at 13 ⚠ ( names to be confirmed ). Minor Wizard Oil ⚠ for your weapon early on.",
+        "rich": "Green &quot;of the Eagle&quot; and &quot;of the Sorcerer&quot; ⚠ items are the best for both playstyles. Wand: get one early. Enchanters craft a Lesser Magic Wand at level 5 and a Greater Magic Wand at 13 ⚠ ( names to be confirmed ). Minor Wizard Oil ⚠ for your weapon early on.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Use \"Comprehend Scroll\" ⚠ on the scrolls you find: they give free temporary buffs.",
+        "rich": "Use &quot;Comprehend Scroll&quot; ⚠ on the scrolls you find: they give free temporary buffs.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "9. Gold Savings: What to Buy & Skip",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Icon",
+          "Spell",
+          "Buy Every Rank?"
+        ],
+        "rows": [
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/3bb407635c2d.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/1e86ebf52a90.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/b7787ceb1467.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Frostbolt, Ice Lance, Frost Nova, Arcane Intellect, Create Water, Conjure Food",
+            "Yes, always."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/50edf86f8ed9.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/c879d9dc8399.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/a6275297f028.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Arcane Explosion, Flamestrike, Blizzard",
+            "Only if you AoE farm packs. If you only quest, save that gold."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/49fc4d65b05a.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/32461e99eaf6.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fireball, Arcane Missiles",
+            "Not after 20 if you play Frost."
+          ],
+          [
+            "<img class=\"cell-ic\" src=\"assets/pdf-icons/29a0be25cc4f.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/ac1c95ad59cc.jpeg\" alt=\"\" loading=\"lazy\"><img class=\"cell-ic\" src=\"assets/pdf-icons/8cbff32c4087.jpeg\" alt=\"\" loading=\"lazy\">",
+            "Fire Ward, Frost Ward, Mana Shield, Amplify and Dampen Magic",
+            "First rank, and later only if you actually use them."
+          ]
+        ],
+        "hasIconCol": true
+      },
+      {
+        "type": "line",
+        "plain": "Suggested Teleports cost runes: use them to train and vendor in the capital (Orgrimmar and Undercity) on the same trip.",
+        "rich": "<span class=\"badge-src n\">Suggested</span> Teleports cost runes: use them to train and vendor in the capital (Orgrimmar and Undercity) on the same trip.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "10. Professions",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Enchanting: the best pairing Community. From 10, Tailoring crafts blue caster gear, and some bind-on-pickup pieces Tailoring + boost Frost. Enchanting crafts your wands and disenchants what you replace. Mages kill lots of humanoids: cloth is never in short supply.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\"> Enchanting: the best pairing <span class=\"badge-src c\">Community</span>. From 10, Tailoring crafts blue caster gear, and some bind-on-pickup pieces <img class=\"inline-ic\" src=\"assets/pdf-icons/8b35016106f3.jpeg\" alt=\"\" loading=\"lazy\"> Tailoring + <img class=\"inline-ic\" src=\"assets/pdf-icons/40336657bc72.jpeg\" alt=\"\" loading=\"lazy\"> boost Frost. Enchanting crafts your wands and disenchants what you replace. Mages kill lots of humanoids: cloth is never in short supply.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Tailoring bags after Nov 11 Blizzard: more slots but 1 extra bolt of cloth ( see changes table ). First Aid: sheep or Nova and bandage. Each crafting profession grants a Legacy point at 150, 225, and 300 Community. Recommended Legacy Talent: \"Thrill of Adventure\" ⚠ ( English name ): at 5/5 every kill outside dungeons restores 5% health and mana over 10 s.",
+        "rich": "Tailoring bags after Nov 11 <span class=\"badge-src b\">Blizzard</span>: more slots but 1 extra bolt of cloth ( see changes table ). <img class=\"inline-ic\" src=\"assets/pdf-icons/cdd45709b10e.jpeg\" alt=\"\" loading=\"lazy\"> First Aid: sheep or Nova and bandage. Each crafting profession grants a Legacy point at 150, 225, and 300 <span class=\"badge-src c\">Community</span>. Recommended Legacy Talent: &quot;Thrill of Adventure&quot; ⚠ ( English name ): at 5/5 every kill outside dungeons restores 5% health and mana over 10 s.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "11. Zone Route (Horde)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Levels",
+          "Questing Zones (Horde)",
+          "AoE Grinding Spots"
+        ],
+        "rows": [
+          [
+            "1–10",
+            "Durotar, Tirisfal Glades",
+            "None: quests and wand"
+          ],
+          [
+            "10–20",
+            "The Barrens, Silverpine Forest",
+            "Lions and plainstriders in The Barrens (from level 14)"
+          ],
+          [
+            "20–30",
+            "Stonetalon Mountains, Ashenvale, Hillsbrad Foothills",
+            "Hillsbrad Fields (Hillsbrad Foothills)"
+          ],
+          [
+            "30–40",
+            "Thousand Needles, Desolace, Arathi Highlands, Stranglethorn Vale",
+            "Azurelode Mine and farms in Arathi Highlands; Dustwallow Marsh murlocs"
+          ],
+          [
+            "35–45",
+            "Riverglades (new Forever zone) ⚠",
+            "Untested so far"
+          ],
+          [
+            "40–50",
+            "Tanaris, Feralas, The Hinterlands, Badlands",
+            "Lost Rigger Cove and Wastewander camps in Tanaris"
+          ],
+          [
+            "50–60",
+            "Un&#x27;Goro Crater, Felwood, Burning Steppes, Winterspring, Eastern Plaguelands",
+            "Felwood trolls, Scarlet camps in the Plaguelands"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Community (Conquest Capped guide, tested up to 30 in beta; from 30 to 60 it follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm, the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, and the new City of Dalaran ⚠ (new dungeon names in English). When a zone turns green, switch zones: in Forever, low-level enemies give less XP.",
+        "rich": "<span class=\"badge-src c\">Community</span> (Conquest Capped guide, tested up to 30 in beta; from 30 to 60 it follows the Classic flow). Dungeons worth running up to 30: Ragefire Chasm, the new Ruins of Lordaeron, Wailing Caverns, Shadowfang Keep, Blackfathom Deeps, and the new City of Dalaran ⚠ (new dungeon names in English). When a zone turns green, switch zones: in Forever, low-level enemies give less XP.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "12. Why Troll Is a Great Horde Mage Race",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Berserking speeds up your Frostbolts right in the tough fights. Beast Slaying: Durotar, The Barrens, and many Horde zones are packed with beasts.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/356df02ac025.jpeg\" alt=\"\" loading=\"lazy\"> Berserking speeds up your Frostbolts right in the tough fights. <img class=\"inline-ic\" src=\"assets/pdf-icons/22f980a42f12.jpeg\" alt=\"\" loading=\"lazy\"> Beast Slaying: Durotar, The Barrens, and many Horde zones are packed with beasts.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "You start in Durotar: Orgrimmar and your Mage trainer are right next door, and Teleport: Orgrimmar unlocks at 20. If you prefer Undead or Orc, the build and rotation in this guide are the same.",
+        "rich": "You start in Durotar: Orgrimmar and your Mage trainer are right next door, and Teleport: Orgrimmar unlocks at 20. If you prefer Undead or Orc, the build and rotation in this guide are the same.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "13. Group & Dungeon Play",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Conjure water and food for everyone before the first pull and cast Arcane Intellect on the whole party. Polymorph a dangerous enemy in each pack before the tank pulls.",
+        "rich": "Conjure water and food for everyone before the first pull and cast Arcane Intellect on the whole party. <img class=\"inline-ic\" src=\"assets/pdf-icons/019b0b2b3789.jpeg\" alt=\"\" loading=\"lazy\"> Polymorph a dangerous enemy in each pack before the tank pulls.",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "Counterspell healers and casters from 24. Remove Lesser Curse from 18. Wait for the tank to build threat before using AoE. If an enemy comes for you: Nova and Blink, don't run to the healer.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/d4a9568b66d3.jpeg\" alt=\"\" loading=\"lazy\"> Counterspell healers and casters from 24. <img class=\"inline-ic\" src=\"assets/pdf-icons/9d781af0b028.jpeg\" alt=\"\" loading=\"lazy\"> Remove Lesser Curse from 18. Wait for the tank to build threat before using AoE. If an enemy comes for you: Nova and Blink, don't run to the healer.",
+        "bold": false,
+        "sz": 7.649999618530273
+      }
+    ]
+  },
+  {
+    "title": "14. Recommended Macros",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Write spell names exactly as they appear in YOUR client. A macro can only cast one ability that triggers the global cooldown.",
+        "rich": "Write spell names exactly as they appear in YOUR client. A macro can only cast one ability that triggers the global cooldown.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Focus Polymorph",
+        "rich": "Macro 1 — Focus Polymorph",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Polymorph",
+        "rich": "#showtooltip Polymorph",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@focus,harm,nodead][] Polymorph",
+        "rich": "/cast [@focus,harm,nodead][] Polymorph",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Set focus on the dangerous enemy (/focus) and keep attacking your target.",
+        "rich": "Set focus on the dangerous enemy (/focus) and keep attacking your target.",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Non-canceling Wand",
+        "rich": "Macro 2 — Non-canceling Wand",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Troll Burst (Berserking + Frostbolt)",
+        "rich": "Macro 3 — Troll Burst (Berserking + Frostbolt)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Frostbolt",
+        "rich": "#showtooltip Frostbolt",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Berserking",
+        "rich": "/cast Berserking",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Frostbolt",
+        "rich": "/cast Frostbolt",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Use it on long fights (elites, higher-level enemies, or a farming pack): 15 s of faster casts. If Berserking triggers the global cooldown, split it into two presses ⚠. Suggested",
+        "rich": "Use it on long fights (elites, higher-level enemies, or a farming pack): 15 s of faster casts. If Berserking triggers the global cooldown, split it into two presses ⚠. <span class=\"badge-src n\">Suggested</span>",
+        "bold": false,
+        "sz": 6.600000381469727
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Mouseover Counterspell",
+        "rich": "Macro 4 — Mouseover Counterspell",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Counterspell",
+        "rich": "#showtooltip Counterspell",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Counterspell",
+        "rich": "/cast [@mouseover,harm,nodead][] Counterspell",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Ice Block toggle (in and out)",
+        "rich": "Macro 5 — Ice Block toggle (in and out)",
+        "bold": false,
+        "sz": 7.649999618530273
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Ice Block",
+        "rich": "#showtooltip Ice Block",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cancelaura Ice Block",
+        "rich": "/cancelaura Ice Block",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "/cast Ice Block",
+        "rich": "/cast Ice Block",
+        "bold": false,
+        "sz": 7.0425004959106445
+      },
+      {
+        "type": "line",
+        "plain": "First press: encase yourself. Second: exit before the 10 s.",
+        "rich": "First press: encase yourself. Second: exit before the 10 s.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  },
+  {
+    "title": "15. Recommended Addons (CurseForge, Classic Profile)",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Addon",
+          "Why It Helps Mage"
+        ],
+        "rows": [
+          [
+            "WeakAuras",
+            "Large alert for Fingers of Frost, frozen enemy (Ice Lance ready), and Winter's Chill stacks."
+          ],
+          [
+            "OmniCC",
+            "Countdown for Nova, Ice Lance, Blink, and Ice Block."
+          ],
+          [
+            "Plater Nameplates",
+            "See which enemies are frozen or slowed during AoE farming."
+          ],
+          [
+            "Leatrix Plus · Questie · Auctionator · Baganator · Postal",
+            "Auto-loot; quests; prices; inventory (water and food take up bag slots); mail."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "16. Spell Names in Your Client",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "In This Guide",
+          "Think of It As",
+          "English"
+        ],
+        "rows": [
+          [
+            "Arcane Explosion",
+            "Arcane Blast (Arcane Explosion in old guides; in Forever &quot;Arcane Blast&quot; is a different spell)",
+            "Arcane Explosion"
+          ],
+          [
+            "Arcane Blast",
+            "Arcane Blast",
+            "Arcane Blast"
+          ],
+          [
+            "Frost Blast",
+            "Frost Blast (in English guides). Do not confuse with Frost Nova",
+            "Frost Blast"
+          ],
+          [
+            "Flamestrike",
+            "Pyrostrike (name used by the Improved Flamestrike talent)",
+            "Flamestrike"
+          ],
+          [
+            "Blink",
+            "—",
+            "Blink"
+          ],
+          [
+            "Frostbite · Cold Snap",
+            "—",
+            "Frostbite · Cold Snap"
+          ],
+          [
+            "Shatter · Winter's Chill",
+            "Winter's Chill (the debuff left on the enemy)",
+            "Shatter · Winter&#x27;s Chill"
+          ],
+          [
+            "Create Water · Conjure Food",
+            "—",
+            "Conjure Water · Conjure Food"
+          ],
+          [
+            "Berserking · Read Leyline · Touch of the Grave",
+            "—",
+            "Berserking · Read Leyline · Touch of the Grave"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Guide created by DaftPlay for the community. Not an official Blizzard document. Sources: official \"WoW: Forever Hotfixes\" notes from Blizzard (Nov 5–14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels), talent tree and data from the wowsims / forever simulator, and community guides (Warcraft Tavern, Conquest Capped). Updated: Nov 21, 2026.",
+        "rich": "Guide created by DaftPlay for the community. Not an official <span class=\"badge-src b\">Blizzard</span> document. Sources: official &quot;WoW: Forever Hotfixes&quot; notes from <span class=\"badge-src b\">Blizzard</span> (Nov 5–14, 2026), WoW Forever database on Wowhead (names, icons, descriptions, and levels), talent tree and data from the wowsims / forever simulator, and community guides (Warcraft Tavern, Conquest Capped). Updated: Nov 21, 2026.",
+        "bold": false,
+        "sz": 6.600000381469727
+      }
+    ]
+  }
+]

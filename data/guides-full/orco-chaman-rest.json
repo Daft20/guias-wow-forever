@@ -257,14 +257,14 @@
       {
         "type": "line",
         "plain": "en el sur de Los Baldíos (43, 77).",
-        "rich": "en el sur de Los Baldíos (43, 77). <img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "en el sur de Los Baldíos (43, 77).",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Tótem Fuente de maná y",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y <img class=\"inline-ic\" src=\"assets/pdf-icons/0a933b232c8d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -297,7 +297,7 @@
       {
         "type": "line",
         "plain": "Mareas vivas (talento final, nivel 40): 445 de curación en 15 s, 150 de maná, 12 s de reutilización; tu siguiente",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas ( talento final, nivel 40): 445 de curación en 15 s, 150 de maná, 12 s de reutilización; tu siguiente <img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas ( talento final, nivel 40): 445 de curación en 15 s, 150 de maná, 12 s de reutilización; tu siguiente",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -360,7 +360,7 @@
       {
         "type": "line",
         "plain": "Llamada totémica trae tus tótems a tus pies; los tótems duran más y llegan más lejos. El 25 % de maná al recoger con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus tótems a tus pies; los tótems duran más y llegan más lejos. El 25 % de maná al recoger con <img class=\"inline-ic\" src=\"assets/pdf-icons/42a6b7a8b006.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\"> Llamada totémica trae tus tótems a tus pies; los tótems duran más y llegan más lejos. El 25 % de maná al recoger con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -402,7 +402,7 @@
       {
         "type": "line",
         "plain": "Subir de nivel:",
-        "rich": "Subir de nivel: <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Subir de nivel:",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -528,14 +528,14 @@
       {
         "type": "line",
         "plain": "Lleva Escudo de agua. Mata con",
-        "rich": "Lleva Escudo de agua. Mata con <img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Lleva Escudo de agua. Mata con",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Choque de llamas +",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas + <img class=\"inline-ic\" src=\"assets/pdf-icons/aa197ea2bcc4.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/0f6650266e7d.jpeg\" alt=\"\" loading=\"lazy\"> Choque de llamas +",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -549,14 +549,14 @@
       {
         "type": "line",
         "plain": "Dúo con un Brujo Aflicción:",
-        "rich": "Dúo con un Brujo Aflicción: <img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "Dúo con un Brujo Aflicción:",
         "bold": false,
         "sz": 7.649999618530273
       },
       {
         "type": "line",
         "plain": "Mareas vivas u",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas u <img class=\"inline-ic\" src=\"assets/pdf-icons/61c0724e7dfb.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/ffc4987f67ba.jpeg\" alt=\"\" loading=\"lazy\"> Mareas vivas u",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -589,7 +589,7 @@
       {
         "type": "line",
         "plain": "Tótem Fuente de maná y muévelo con",
-        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y muévelo con <img class=\"inline-ic\" src=\"assets/pdf-icons/dada2b75a70e.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "<img class=\"inline-ic\" src=\"assets/pdf-icons/3c8e20bfaf19.jpeg\" alt=\"\" loading=\"lazy\"> Tótem Fuente de maná y muévelo con",
         "bold": false,
         "sz": 7.649999618530273
       },
@@ -615,7 +615,7 @@
       {
         "type": "line",
         "plain": "3. Si todo el grupo recibe daño,",
-        "rich": "3. Si todo el grupo recibe daño, <img class=\"inline-ic\" src=\"assets/pdf-icons/d2705030cc78.jpeg\" alt=\"\" loading=\"lazy\">",
+        "rich": "3. Si todo el grupo recibe daño,",
         "bold": false,
         "sz": 7.649999618530273
       },

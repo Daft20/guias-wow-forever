@@ -1,0 +1,852 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Orc Marksmanship Hunter — DPS (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Orc Marksmanship Hunter — DPS (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Orc Marksmanship Hunter (DPS) (Horde), verified against official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Long-range marksman (20/31/0) with Rapid Killing, Trueshot Aura, Flurry, Rapid Recuperation, and Sniper Shot.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/brujo/furia.png\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Orc Marksmanship Hunter (DPS) (Horde)</b>, verified against official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Long-range marksman (20/31/0) with Rapid Killing, Trueshot Aura, Flurry, Rapid Recuperation, and Sniper Shot.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Orc Hunter"
+        ],
+        "rows": [
+          [
+            "<b>Marksmanship & trap tuning (Dec 4–10):</b> Lone Wolf drops to 15% in PvP, Volley 30 s CD, and Explosive / Frost Trap fix.",
+            "<span class=\"badge-src b\">Blizzard Dec 4–10</span>",
+            "In PvE Marksmanship maintains outstanding single-target and AoE DPS."
+          ],
+          [
+            "<b>Potions & elixirs (Dec 11–17):</b> elixirs last 1 h and mana potions drop twice as often.",
+            "<span class=\"badge-src b\">Blizzard Dec 11–17</span>",
+            "Sustain from Rapid Recuperation lets you shoot non-stop."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Hunter Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Marksmanship (DPS) performs compared to the other Hunter specs in version 1.60.1:",
+        "rich": "Here is how Marksmanship (DPS) performs compared to the other Hunter specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Marksmanship (DPS)</b>",
+            "S",
+            "S+",
+            "S+",
+            "The king of Hunter DPS in level 60 dungeons and raids (Mobalytics Dec 4)."
+          ],
+          [
+            "<b>Beast Mastery</b>",
+            "S+",
+            "S",
+            "A+",
+            "Pet holds up even better solo before level 40."
+          ],
+          [
+            "<b>Survival</b>",
+            "A",
+            "A",
+            "A",
+            "PvP and trap specialist."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Orc · Durotar)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Durotar and your main capital is Orgrimmar. Key weapon masters: Hanashi (Orgrimmar: 1H/2H axes, bows, daggers, fist weapons) and Sayoc (Orgrimmar).",
+        "rich": "Your starting zone is <b>Durotar</b> and your main capital is <b>Orgrimmar</b>. Key weapon masters: Hanashi (Orgrimmar: 1H/2H axes, bows, daggers, fist weapons) and Sayoc (Orgrimmar).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>10–19</b>",
+            "Lethal Shots 5/5 (+5% crit), Careful Aim 5/5 (100% Intellect → AP)",
+            "Your Intellect is worth gold starting at level 15."
+          ],
+          [
+            "<b>20–30</b>",
+            "Improved Stings 3/3, Rapid Killing 2/2, <b>Trueshot Aura</b> (25), Mortal Shots 5/5",
+            "At 25 you already buff your entire party, and at 30 your ranged crits hit for +30%."
+          ],
+          [
+            "<b>31–40</b>",
+            "Rapid Recuperation 2/2, Flurry 3/3, Ranged Weapon Specialization 4/5, <b>Sniper Shot</b> (40)",
+            "At 40 you open fights from way far out and extend your next 3 shots by +10 yds."
+          ],
+          [
+            "<b>41–60</b>",
+            "Beast Mastery 20 pts: Lethal Aspects 5/5, Stamina 3/5, Focused Fire 2/2, Swiftness, Pathfinding, Unleashed Fury 5/5, Ferocity 2/5",
+            "Exact 20/31/0 finish balancing your damage and your pet's."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Orc) & Synergy with Marksmanship (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Orc (Horde):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Orc (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Marksmanship (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/furia.png\" alt=\"\" loading=\"lazy\"> <b>Blood Fury</b>",
+            "Active (15 s, 2 min CD): +10% Attack Power and Spell Power with no healing penalty in Forever.",
+            "On Marksmanship Hunter (DPS), it grants +10% Attack Power and Spell Power for 15 s with no healing penalty. Always use it alongside your offensive cooldowns."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/firmeza.png\" alt=\"\" loading=\"lazy\"> <b>Hardiness</b>",
+            "Reduces the duration of all stun effects taken by 20%.",
+            "−20% duration of stuns taken."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/chaman/trizar.jpg\" alt=\"\" loading=\"lazy\"> <b>Shatter Curse</b>",
+            "Removes active curses and fear effects and reduces magic damage taken by 5% for 8 s.",
+            "Removes curses/fears and lowers magic damage taken by 5% for 8 s."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/brujo/ordenar.png\" alt=\"\" loading=\"lazy\"> <b>Command</b>",
+            "+5% pet damage for Hunter and Warlock.",
+            "+5% pet damage (if playing Hunter or Warlock)."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison of Horde races that can play Hunter:",
+        "rich": "<b>Quick comparison of <b>Horde</b> races that can play <b>Hunter</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc (your race)</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Tauren</b>",
+            "War Stomp",
+            "War Stomp, Stamina, Cultivation",
+            "Mulgore"
+          ],
+          [
+            "<b>Troll</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ],
+          [
+            "<b>Skyborne Windshaper</b>",
+            "Skysight",
+            "Wind Blessed, Skysight, Walk on Air",
+            "Zephras Isle"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Hunter Marksmanship (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Rapid Killing lowers Rapid Fire's CD by 2 min and grants +20% damage on your next shot after killing an enemy.",
+        "rich": "• <b>Rapid Killing</b> lowers Rapid Fire's CD by 2 min and grants +20% damage on your next shot after killing an enemy.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Rapid Recuperation maintains 50%–100% of your mana regeneration while casting Serpent Sting.",
+        "rich": "• <b>Rapid Recuperation</b> maintains 50%–100% of your mana regeneration while casting Serpent Sting.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Sniper Shot (40) is your brutal opener on bosses and in the open world.",
+        "rich": "• <b>Sniper Shot</b> (40) is your brutal opener on bosses and in the open world.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Single target / Bosses",
+        "rich": "<b>Single target / Bosses</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Keep Aspect of the Hawk up → Hunter's Mark on bosses → open with Sniper Shot + Auto Shot → Serpent Sting (triggers Rapid Recuperation) → Multi-Shot and Arcane Shot on cooldown.",
+        "rich": "Keep <b>Aspect of the Hawk</b> up → <b>Hunter's Mark</b> on bosses → open with <b>Sniper Shot</b> + <b>Auto Shot</b> → <b>Serpent Sting</b> (triggers Rapid Recuperation) → <b>Multi-Shot</b> and <b>Arcane Shot</b> on cooldown.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Groups (AoE)",
+        "rich": "<b>Groups (AoE)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "On big pulls, step in briefly to drop Explosive Trap (Mobalytics note), back out, and chain Multi-Shot + Volley.",
+        "rich": "On big pulls, step in briefly to drop <b>Explosive Trap</b> (Mobalytics note), back out, and chain <b>Multi-Shot</b> + <b>Volley</b>.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Hunter) tab above 1-to-1. Move the level slider to review your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Hunter)</b> tab above <b>1-to-1</b>. Move the level slider to review your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_searingarrow.png\" alt=\"\" loading=\"lazy\"> <b>Lethal Shots</b> (5/5)",
+            "Increases your critical strike chance with all attacks by 5%."
+          ],
+          [
+            "<b>15–19</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_zenarchery.jpg\" alt=\"\" loading=\"lazy\"> <b>Careful Aim</b> (5/5)",
+            "Increases your attack power by 100% of your Intellect."
+          ],
+          [
+            "<b>20–22</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_quickshot.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Stings</b> (3/3)",
+            "Increases Serpent Sting damage by 20%, cuts Viper Sting CD by 6s, and extends Scorpid Sting by 45s."
+          ],
+          [
+            "<b>23–24</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidkilling.jpg\" alt=\"\" loading=\"lazy\"> <b>Rapid Killing</b> (2/2)",
+            "Cuts Rapid Fire cooldown by 2 min. Killing a non-trivial target boosts your next Shot within 20s by 20%."
+          ],
+          [
+            "<b>25</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_trueshot.jpg\" alt=\"\" loading=\"lazy\"> <b>Trueshot Aura</b> (1/1)",
+            "Increases ranged attack power of party/raid members within 45 yd by 20."
+          ],
+          [
+            "<b>26–30</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_piercedamage.jpg\" alt=\"\" loading=\"lazy\"> <b>Mortal Shots</b> (5/5)",
+            "Increases the critical strike damage bonus of your ranged abilities by 30%."
+          ],
+          [
+            "<b>31–32</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_hunter_rapidregeneration.jpg\" alt=\"\" loading=\"lazy\"> <b>Rapid Recuperation</b> (2/2)",
+            "Applying Serpent Sting lets 50% of mana regen continue while casting for 15s (100% on Rapid Killing)."
+          ],
+          [
+            "<b>33–35</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_upgrademoonglaive.jpg\" alt=\"\" loading=\"lazy\"> <b>Barrage</b> (3/3)",
+            "Increases damage dealt by Multi-Shot, Aimed Shot, and Volley by 15%."
+          ],
+          [
+            "<b>36–39</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_weapon_rifle_06.jpg\" alt=\"\" loading=\"lazy\"> <b>Ranged Weapon Specialization</b> (4/5)",
+            "Increases damage dealt with ranged weapons by 5%."
+          ],
+          [
+            "<b>40</b>",
+            "Marksmanship",
+            "<img class=\"inline-ic\" src=\"assets/talentos/hunter_pvp_snipershot.jpg\" alt=\"\" loading=\"lazy\"> <b>Sniper Shot</b> (1/1)",
+            "Long-range shot dealing ranged damage plus 320 and boosting the range of your next 3 shots by 10 yd for 10s."
+          ],
+          [
+            "<b>41–45</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_ravenform.png\" alt=\"\" loading=\"lazy\"> <b>Lethal Aspects</b> (5/5)",
+            "With Aspect of the Hawk active, Auto Shot has a 10% chance to raise ranged attack speed 30% for 12s. With Aspect of the Beast active, melee auto attacks have the same proc."
+          ],
+          [
+            "<b>46–48</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_nature_reincarnation.jpg\" alt=\"\" loading=\"lazy\"> <b>Endurance Training</b> (3/5)",
+            "Increases your pets' health and armor by 15%."
+          ],
+          [
+            "<b>49–50</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_weapon_crossbow_10.jpg\" alt=\"\" loading=\"lazy\"> <b>Focused Fire</b> (2/2)",
+            "Increases all damage dealt by you and your pet by 2% while your pet is active."
+          ],
+          [
+            "<b>51</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_druid_dash.jpg\" alt=\"\" loading=\"lazy\"> <b>Bestial Swiftness</b> (1/1)",
+            "Increases your pets' movement speed by 30%."
+          ],
+          [
+            "<b>52–53</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_mount_jungletiger.jpg\" alt=\"\" loading=\"lazy\"> <b>Pathfinding</b> (2/2)",
+            "Increases the speed bonus of Aspect of the Cheetah and Aspect of the Pack by 6%."
+          ],
+          [
+            "<b>54–58</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_bullrush.png\" alt=\"\" loading=\"lazy\"> <b>Unleashed Fury</b> (5/5)",
+            "Increases damage dealt by your pets and hawks by 15%."
+          ],
+          [
+            "<b>59–60</b>",
+            "Beast Mastery",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_misc_monsterclaw_04.png\" alt=\"\" loading=\"lazy\"> <b>Ferocity</b> (2/5)",
+            "Increases the critical strike chance of your pets and hawks by 10%."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Agility → Hit (to cap) → Crit → Intellect (100% converted to AP via Careful Aim) → Stamina.",
+        "rich": "• Priority: Agility → Hit (to cap) → Crit → Intellect (100% converted to AP via Careful Aim) → Stamina.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Prioritize slow ranged weapons with high damage per shot (bigger hits on Sniper Shot and Multi-Shot).",
+        "rich": "• Prioritize slow ranged weapons with high damage per shot (bigger hits on Sniper Shot and Multi-Shot).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Sniper Shot, Aimed Shot, Multi-Shot, Serpent Sting, Aspect of the Hawk, Rapid Fire, Feign Death, and Explosive Trap."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Wing Clip and Freezing Trap."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Battle wolf in Orgrimmar (Lvl 40)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Orc: Skinning + Herbalism (2x herbs since Dec 17) or Mining + Blacksmithing for early weapons.",
+        "rich": "• <b>Recommended professions for Orc:</b> Skinning + Herbalism (2x herbs since Dec 17) or Mining + Blacksmithing for early weapons.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Agility (1 h), fast ammo, Agility/Stamina food, and Sleeping Bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Agility (1 h), fast ammo, Agility/Stamina food, and Sleeping Bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Orc (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Dedicated route starting from Durotar to Orgrimmar, optimized to take advantage of your racials and Horde dungeons:",
+        "rich": "Dedicated route starting from <b>Durotar</b> to <b>Orgrimmar</b>, optimized to take advantage of your racials and <b>Horde</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Durotar</b>",
+            "Valley of Trials → Razor Hill → Orgrimmar. Don't forget to train weapons and buy cheap bags before crossing to The Crossroads."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>The Barrens (north)</b>",
+            "Quest chains in The Crossroads, Ragefire Chasm (13–18), and Wailing Caverns (17–22)."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>The Barrens (south) → Ashenvale / Stonetalon Mountains</b>",
+            "Smooth questing and fast access to Shadowfang Keep (22–26) and Blackfathom Deeps (23–25)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Hillsbrad Foothills / Arathi Highlands</b>",
+            "The Plateau and the Scarlet Monastery wings (30–40) provide direct upgrades."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Dustwallow Marsh / Badlands</b>",
+            "Hemet Nesingwary (33–38) for weapons and Arathi farms for gold."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests for raw gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Un'Goro Crater → Felwood → Plaguelands</b>",
+            "Pre-BiS in Blackrock Depths, Stratholme, Scholomance, and Phase 1 raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Blood Fury (+10% Attack Power and Spell Power)",
+        "rich": "<b>Macro 1 — Blood Fury (+10% Attack Power and Spell Power)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Blood Fury",
+        "rich": "#showtooltip Blood Fury",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Blood Fury",
+        "rich": "/cast Blood Fury",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — Sniper Shot opener + pet attack",
+        "rich": "<b>Macro 2 — Sniper Shot opener + pet attack</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Sniper Shot",
+        "rich": "#showtooltip Sniper Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Sniper Shot",
+        "rich": "/cast Sniper Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — Auto Shot without canceling",
+        "rich": "<b>Macro 3 — Auto Shot without canceling</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Auto Shot",
+        "rich": "#showtooltip Auto Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Auto Shot",
+        "rich": "/cast !Auto Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — Feign Death + Freezing Trap",
+        "rich": "<b>Macro 4 — Feign Death + Freezing Trap</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Freezing Trap",
+        "rich": "#showtooltip Freezing Trap",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/stopattack",
+        "rich": "/stopattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petfollow",
+        "rich": "/petfollow",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Feign Death",
+        "rich": "/cast Feign Death",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Freezing Trap",
+        "rich": "/cast Freezing Trap",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Quick Scatter Shot at cursor",
+        "rich": "<b>Macro 5 — Quick Scatter Shot at cursor</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Scatter Shot",
+        "rich": "#showtooltip Scatter Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [@mouseover,harm,nodead][] Scatter Shot",
+        "rich": "/cast [@mouseover,harm,nodead][] Scatter Shot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Shatter Curse (cleanse curse + −5% magic damage)",
+        "rich": "<b>Macro 6 — Shatter Curse (cleanse curse + −5% magic damage)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shatter Curse",
+        "rich": "#showtooltip Shatter Curse",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Shatter Curse",
+        "rich": "/cast Shatter Curse",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: WeaponSwingTimer (essential for Marksmanship so you don't clip Auto Shot), WeakAuras, ThreatClassic2, and Questie.",
+        "rich": "• <b>Recommended addons:</b> WeaponSwingTimer (essential for Marksmanship so you don't clip Auto Shot), WeakAuras, ThreatClassic2, and Questie.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Disparo de francotirador</b>",
+            "Sniper Shot"
+          ],
+          [
+            "<b>Multidisparo</b>",
+            "Multi-Shot"
+          ],
+          [
+            "<b>Disparo disperso</b>",
+            "Scatter Shot"
+          ],
+          [
+            "<b>Picadura de serpiente</b>",
+            "Serpent Sting"
+          ],
+          [
+            "<b>Aura de disparo certero</b>",
+            "Trueshot Aura"
+          ],
+          [
+            "<b>Fingir muerte</b>",
+            "Feign Death"
+          ],
+          [
+            "<b>Furia sangrienta</b>",
+            "Orc Racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Firmeza</b>",
+            "Orc Racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Marksmanship Hunter (Dec 4, 2026), and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), Mobalytics Marksmanship Hunter (Dec 4, 2026), and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

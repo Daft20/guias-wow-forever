@@ -1,0 +1,848 @@
+[
+  {
+    "title": "Overview",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "WORLD OF WARCRAFT: FOREVER — Master Guide: Undead Affliction Warlock (1–60)",
+        "rich": "<b>WORLD OF WARCRAFT: FOREVER — Master Guide: Undead Affliction Warlock (1–60)</b>",
+        "bold": true,
+        "sz": 15.75
+      },
+      {
+        "type": "line",
+        "plain": "Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.",
+        "rich": "<b>Patch 1.60.1 · Official Blizzard hotfixes through December 18, 2026 · Rev. December 23, 2026.</b>",
+        "bold": true,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Exclusive master guide for Undead Affliction Warlock (DPS) (Horde), verified against official Blizzard notes (Dec 18, 2026), Mobalytics, Wowhead Forever, and MetaBot (client 1.60.1.71542). Immortal drain-tank (38/13/0): 3 simultaneous DoTs, Blight accelerating periodic damage twofold, and Drain Life buffed at low ranks.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> Exclusive master guide for <b>Undead Affliction Warlock (DPS) (Horde)</b>, verified against official <span class=\"badge-src b\">Blizzard</span> notes (Dec 18, 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b>, and <b>MetaBot</b> (client <code>1.60.1.71542</code>). Immortal drain-tank (38/13/0): 3 simultaneous DoTs, Blight accelerating periodic damage twofold, and Drain Life buffed at low ranks.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "Official Blizzard Updates (Dec 1–18, 2026)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "rich": "Verified changes that directly affect your character in WoW Forever (no new hotfixes between Dec 19 and Dec 23, 2026):",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Verified Change",
+          "Source",
+          "Impact for Undead Warlock"
+        ],
+        "rows": [
+          [
+            "<b>Drain Life buff and economy (Dec 11–18):</b> Drain Life R1–R5 gets +9–20% healing and damage (Dec 11). Elixirs last 1 hr and Flasks drop ~33% in cost.",
+            "<span class=\"badge-src b\">Blizzard Dec 11–18</span>",
+            "You barely need to drink or eat across almost your entire 1–60 route."
+          ],
+          [
+            "<b>Blight and pet rework (Dec 1):</b> Blight doubles the tick rate of Corruption, Siphon Life, and Bane of Agony. Succubus/Incubus crits fixed.",
+            "<span class=\"badge-src b\">Blizzard Dec 1</span>",
+            "Your DPS takes a huge leap starting at 40."
+          ],
+          [
+            "<b>Camp buffs (Dec 18):</b> no longer lost when receiving a similar class buff (they drop to 0 while the other buff lasts and automatically return once it ends).",
+            "<span class=\"badge-src b\">Blizzard Dec 18</span>",
+            "Your Sleeping Bag (+3% XP), Camp Chair (+2% crit), and campfire stay intact when entering dungeons or receiving party buffs."
+          ],
+          [
+            "<b>Economy & Herbalism (Dec 17):</b> Herbalism yields <b>+100% herbs per node</b> and 1–3% extra Black Lotus. Enemies drop double mana potions.",
+            "<span class=\"badge-src b\">Blizzard Dec 17</span>",
+            "Leveling Herbalism funds your level 40 mount much sooner and makes your elixirs and mana potions much cheaper."
+          ],
+          [
+            "<b>Phase 1 nerfs (Dec 16–17):</b> Barrow Deeps and Hyjal Summit boss health and damage reduced by 10% to 40% (Wild King was reduced by 40% in the Dec 17 note).",
+            "<span class=\"badge-src b\">Blizzard Dec 16–17</span>",
+            "Entering level 60 raids is significantly smoother for freshly geared Pre-BiS characters."
+          ],
+          [
+            "<b>December baseline (Dec 1–11):</b> Stamina grants <b>15 HP per point</b> above 20, food, bandages, and potions +25%, 30-min elixirs last <b>1 hour</b> (Dec 11), open-world enemies hit +20% harder, and world buffs cover all 6 capitals (Dec 9).",
+            "<span class=\"badge-src b\">Blizzard Dec 1–11</span>",
+            "Stop by your capital before heading out to farm and always prioritize some Stamina alongside your primary stats."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "1. Warlock Spec Comparison in Forever",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Here is how Affliction (DPS) performs compared to the other Warlock specs in version 1.60.1:",
+        "rich": "Here is how Affliction (DPS) performs compared to the other Warlock specs in version 1.60.1:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Tree",
+          "Leveling 1–60",
+          "Dungeons",
+          "Phase 1 Raids",
+          "Quick Summary"
+        ],
+        "rows": [
+          [
+            "<b>Affliction (DPS)</b>",
+            "S+",
+            "S",
+            "S",
+            "Zero downtime, massive multi-target damage, and super comfortable from 1 to 60."
+          ],
+          [
+            "<b>Demonology (DPS)</b>",
+            "S+",
+            "S+",
+            "S+",
+            "Great alternative after the Demonic Pact and Demonic Brand rework (Mobalytics Dec 17)."
+          ],
+          [
+            "<b>Destruction (DPS)</b>",
+            "B+",
+            "S",
+            "S",
+            "Explosive with good gear at 60, but burns too much mana before 50."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "2. Level 1–60 Roadmap (Undead · Tirisfal Glades)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Your starting zone is Tirisfal Glades and your main capital is Undercity. Key weapon masters: Archibald (Undercity: 1H/2H swords, daggers, crossbows) and Hanashi (Orgrimmar: axes, bows).",
+        "rich": "Your starting zone is <b>Tirisfal Glades</b> and your main capital is <b>Undercity</b>. Key weapon masters: Archibald (Undercity: 1H/2H swords, daggers, crossbows) and Hanashi (Orgrimmar: axes, bows).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Key Milestone",
+          "Why It Matters"
+        ],
+        "rows": [
+          [
+            "<b>1–9</b>",
+            "Immolate + wand, Corruption (4), Life Tap (6), Bane of Agony (8)",
+            "Imp quest at level 3–4."
+          ],
+          [
+            "<b>10–19</b>",
+            "Voidwalker (10), Improved Corruption 5/5 (instant), Soul Harvest 2/2, Improved Drains 3/3",
+            "Killing with Drain Soul doubles your mana regeneration for 10s."
+          ],
+          [
+            "<b>20–39</b>",
+            "Succubus in open world (20), Fel Concentration 3/3, Nightfall 2/2, Pandemic 3/3, <b>Siphon Life</b> (30), Soul Siphon 3/3",
+            "Your 3 DoTs boost Drain Life and Blight damage by up to +36%."
+          ],
+          [
+            "<b>40–60</b>",
+            "<b>Blight</b> (40) + FREE Felsteed quest (40) + 13 pts in Demonology up to Demonic Sacrifice",
+            "Exact 38/13/0 finish ready for raids."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "3. Your 4 Racial Abilities (Undead) & Synergy with Affliction (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Exact values verified in the WoW Forever client `1.60.1.71542` for Undead (Horde):",
+        "rich": "Exact values verified in the WoW Forever client `1.60.1.71542` for <b>Undead (Horde)</b>:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Racial",
+          "What It Does in Forever",
+          "Synergy in Affliction (DPS)"
+        ],
+        "rows": [
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/voluntad_de_los_renegados.jpg\" alt=\"\" loading=\"lazy\"> <b>Will of the Forsaken</b>",
+            "Removes and grants temporary immunity to Fear, Charm, and Sleep effects.",
+            "Clears Fear, Sleep, and Charm instantly so you never lose time or control on bosses or in PvP."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/canibalizar.jpg\" alt=\"\" loading=\"lazy\"> <b>Cannibalize</b>",
+            "In Forever it restores 7% health AND 7% mana every 2 s for 10 s from humanoid or undead corpses.",
+            "In Forever it heals 7% health AND 7% mana every 2 s for 10 s. Saves you a ton of food and water."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/toque_de_la_tumba.jpg\" alt=\"\" loading=\"lazy\"> <b>Touch of the Grave</b>",
+            "20% chance on hit/cast to drain 4–5% max health. In Forever it no longer breaks CC.",
+            "20% proc chance to drain 4–5% max health and it no longer breaks crowd control (CC)."
+          ],
+          [
+            "<img class=\"inline-ic\" src=\"assets/iconos/sacerdote/respiracion_subacuatica.jpg\" alt=\"\" loading=\"lazy\"> <b>Underwater Breathing</b>",
+            "Indefinite underwater breathing, super convenient in Darkshore, Swamp of Sorrows, Arathi Highlands, and flooded caves.",
+            "Total comfort on underwater quests all across Azeroth."
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "Quick comparison between the Horde races that can play Warlock:",
+        "rich": "<b>Quick comparison between the <b>Horde</b> races that can play <b>Warlock</b>:</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Race",
+          "Active Racial",
+          "Other Racials",
+          "Starting Zone"
+        ],
+        "rows": [
+          [
+            "<b>Orc</b>",
+            "Blood Fury",
+            "Blood Fury, Hardiness, Shatter Curse",
+            "Durotar"
+          ],
+          [
+            "<b>Undead (your race)</b>",
+            "Will of the Forsaken",
+            "Will of the Forsaken, Cannibalize, Touch of the Grave",
+            "Tirisfal Glades"
+          ],
+          [
+            "<b>Troll</b>",
+            "Berserking",
+            "Berserking, Rapid Regeneration, Regeneration",
+            "Durotar"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "4. What Changed in WoW Forever for Warlock Affliction (DPS)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Blight (40) doubles the tick speed of Corruption, Bane of Agony, and Siphon Life for 6s.",
+        "rich": "• <b>Blight</b> (40) doubles the tick speed of Corruption, Bane of Agony, and Siphon Life for 6s.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Pandemic allows all your DoTs and drains to critically strike with a +100% bonus.",
+        "rich": "• <b>Pandemic</b> allows all your DoTs and drains to critically strike with a +100% bonus.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Soul Siphon increases Drain Life/Drain Soul/Blight damage by up to +36% based on your 3 active DoTs.",
+        "rich": "• <b>Soul Siphon</b> increases Drain Life/Drain Soul/Blight damage by up to +36% based on your 3 active DoTs.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "5. Step-by-Step Rotation (1–60, Single Target & AoE)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "rich": "Master the exact order of your abilities from level 1 through level 60 raids:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 10–29",
+        "rich": "<b>Lvl 10–29</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Send Voidwalker → Immolate → Corruption → Bane of Agony → wand and finish with Drain Soul R1.",
+        "rich": "Send Voidwalker → Immolate → Corruption → Bane of Agony → wand and finish with Drain Soul R1.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 30–39",
+        "rich": "<b>Lvl 30–39</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Corruption → Bane of Agony → Siphon Life → channel Drain Life.",
+        "rich": "Corruption → Bane of Agony → Siphon Life → channel <b>Drain Life</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Lvl 40–60 (with Blight)",
+        "rich": "<b>Lvl 40–60 (with Blight)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "Apply all 3 DoTs (Corruption + Bane of Agony + Siphon Life) → if healthy, channel Blight (double tick speed); if your health drops, channel Drain Life. Use Life Tap and Fear on double pulls.",
+        "rich": "Apply all 3 DoTs (Corruption + Bane of Agony + Siphon Life) → if healthy, channel <b>Blight</b> (double tick speed); if your health drops, channel <b>Drain Life</b>. Use <b>Life Tap</b> and <b>Fear</b> on double pulls.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "6. Point-by-Point Talent Tree (Levels 10–60 · 51 Points)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "This table matches the N Window Calculator (Warlock) tab above 1-to-1. Move the level slider to check your exact build at each bracket.",
+        "rich": "This table matches the <b>N Window Calculator (Warlock)</b> tab above <b>1-to-1</b>. Move the level slider to check your exact build at each bracket.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Tree",
+          "Talent (pts)",
+          "What It Unlocks"
+        ],
+        "rows": [
+          [
+            "<b>10–14</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_abominationexplosion.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Corruption</b> (5/5)",
+            "Reduces Corruption cast time by 2s and boosts its damage by 10%."
+          ],
+          [
+            "<b>15–16</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/inv_elemental_primal_shadow.jpg\" alt=\"\" loading=\"lazy\"> <b>Soul Harvest</b> (2/2)",
+            "Killing a non-trivial target affected by Drain Soul increases mana regen by 100% for 10s, allowing 100% regen while casting."
+          ],
+          [
+            "<b>17–19</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_haunting.jpg\" alt=\"\" loading=\"lazy\"> <b>Improved Drains</b> (3/3)",
+            "Increases health, damage, or mana drained by Drain Life, Drain Soul, and Drain Mana by 20%."
+          ],
+          [
+            "<b>20–22</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_fingerofdeath.jpg\" alt=\"\" loading=\"lazy\"> <b>Fel Concentration</b> (3/3)",
+            "Gives Drain Life, Drain Mana, Drain Soul, and Blight a 70% chance not to lose cast time when taking damage."
+          ],
+          [
+            "<b>23–24</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_callofbone.jpg\" alt=\"\" loading=\"lazy\"> <b>Grim Reach</b> (2/2)",
+            "Increases the range of your Affliction spells by 20%."
+          ],
+          [
+            "<b>25–26</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_twilight.png\" alt=\"\" loading=\"lazy\"> <b>Nightfall</b> (2/2)",
+            "Gives Corruption, Drain Soul, Drain Life, and Blight a 4% chance to make your next Shadow Bolt instant cast."
+          ],
+          [
+            "<b>27–29</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unstableaffliction_2.jpg\" alt=\"\" loading=\"lazy\"> <b>Pandemic</b> (3/3)",
+            "Increases crit damage bonus of Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Blight by 100%."
+          ],
+          [
+            "<b>30</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_requiem.png\" alt=\"\" loading=\"lazy\"> <b>Siphon Life</b> (1/1)",
+            "Transfers 11 health from target to caster every 3s for 30s."
+          ],
+          [
+            "<b>31–33</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_lifedrain02.jpg\" alt=\"\" loading=\"lazy\"> <b>Soul Siphon</b> (3/3)",
+            "Increases Drain Life, Drain Soul, and Blight damage/healing by 12% per Corruption, Siphon Life, or Agony effect (up to 36%)."
+          ],
+          [
+            "<b>34</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_burningspirit.png\" alt=\"\" loading=\"lazy\"> <b>Improved Life Tap</b> (1/2)",
+            "Increases mana generated by Life Tap by 20%."
+          ],
+          [
+            "<b>35–39</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadetruesight.jpg\" alt=\"\" loading=\"lazy\"> <b>Shadow Mastery</b> (5/5)",
+            "Increases damage or life drained by your Shadow spells by 10%."
+          ],
+          [
+            "<b>40</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/ability_deathknight_hemorrhagicfever.jpg\" alt=\"\" loading=\"lazy\"> <b>Blight</b> (1/1)",
+            "Tears the target apart over 6s, dealing 60 Shadow damage every 1s. While channeling, Siphon Life, Corruption, and Bane of Agony tick 100% faster."
+          ],
+          [
+            "<b>41–45</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_shadowworddominate.jpg\" alt=\"\" loading=\"lazy\"> <b>Unholy Power</b> (5/5)",
+            "Increases damage dealt by your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 10%."
+          ],
+          [
+            "<b>46–47</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_felmending.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Energies</b> (2/2)",
+            "Heals your pet for 15% of spell damage dealt. Your demon gains 100% of mana restored by Life Tap."
+          ],
+          [
+            "<b>48–52</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_focusedpower.jpg\" alt=\"\" loading=\"lazy\"> <b>Malevolence</b> (5/5)",
+            "Increases critical effect chance of your Shadow spells by 5%."
+          ],
+          [
+            "<b>53–54</b>",
+            "Affliction",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_unsummonbuilding.png\" alt=\"\" loading=\"lazy\"> <b>Suppression</b> (2/5)",
+            "Increases your chance to hit by 5% and reduces threat generated by 20%."
+          ],
+          [
+            "<b>55–57</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_demonictactics.jpg\" alt=\"\" loading=\"lazy\"> <b>Fel Vitality</b> (3/3)",
+            "Increases your max mana by 15% and your demons' max health and mana by 15%."
+          ],
+          [
+            "<b>58–59</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_ragingscream.jpg\" alt=\"\" loading=\"lazy\"> <b>Demonic Aegis</b> (2/2)",
+            "Increases the effectiveness of Demon Skin and Demon Armor by 30%."
+          ],
+          [
+            "<b>60</b>",
+            "Demonology",
+            "<img class=\"inline-ic\" src=\"assets/talentos/spell_shadow_psychicscream.png\" alt=\"\" loading=\"lazy\"> <b>Demonic Sacrifice</b> (1/1)",
+            "Sacrifices your active demon for a 2h buff. Imp: +15% Shadow dmg. Voidwalker: 2% mana/4s. Succubus/Incubus: +15% Fire dmg. Felhunter: 3% HP/4s."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "7. Stats, Recommended Gear & Weapons / Pre-BiS",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Priority: Shadow / Spell Power → Stamina → Spirit (scales with Life Tap) → Intellect.",
+        "rich": "• Priority: Shadow / Spell Power → Stamina → Spirit (scales with Life Tap) → Intellect.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "rich": "• Remember to run the 34 dungeons (available in the Dungeons section of my website) to upgrade weapons, staves, and trinkets every 8–10 levels.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "8. Trainer Gold Savings (What to Train & Skip)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "rich": "Don't buy high ranks of abilities you don't use in your rotation so you reach level 40 with full riding gold:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Category",
+          "What to Do"
+        ],
+        "rows": [
+          [
+            "<b>Always train</b>",
+            "Corruption, Bane of Agony, Siphon Life, Drain Life, Life Tap, and Demon Armor."
+          ],
+          [
+            "<b>Rank 1 only</b>",
+            "Drain Soul, Fear, Health Funnel, and Curse of Weakness."
+          ],
+          [
+            "<b>Huge savings</b>",
+            "Your level 40 Felsteed is FREE from the class quest."
+          ],
+          [
+            "<b>Lvl 40 Mount</b>",
+            "Skeletal Horse in Tirisfal Glades (Lvl 40, or free mount on Paladin/Warlock)"
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "9. Professions, 1-Hour Consumables & Camp Gear",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended professions for Undead: Tailoring + Enchanting or Herbalism + Alchemy (Cannibalize already saves you half your food and water).",
+        "rich": "• <b>Recommended professions for Undead:</b> Tailoring + Enchanting or Herbalism + Alchemy (Cannibalize already saves you half your food and water).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Consumables and camp: Elixir of Shadow Power (1 hr), maxed bandages, and Sleeping bag (+3% XP).",
+        "rich": "• <b>Consumables and camp:</b> Elixir of Shadow Power (1 hr), maxed bandages, and Sleeping bag (+3% XP).",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dec 18 note: camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "rich": "• <b>Dec 18 note:</b> camp buffs are no longer lost if you receive a Blessing or Mark of the Wild. They pause at value 0 and automatically return once the class buff ends.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "10. 1–60 Zone Route — Undead (Horde)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Custom route starting from Tirisfal Glades toward Undercity, optimized to take advantage of your racials and Horde dungeons:",
+        "rich": "Custom route starting from <b>Tirisfal Glades</b> toward <b>Undercity</b>, optimized to take advantage of your racials and <b>Horde</b> dungeons:",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Level",
+          "Main Zone",
+          "What to Do & Nearby Dungeons"
+        ],
+        "rows": [
+          [
+            "<b>1–12</b>",
+            "<b>Tirisfal Glades</b>",
+            "Deathknell → Brill → Undercity. Use Cannibalize after every fight against humanoids so you never slow down."
+          ],
+          [
+            "<b>12–21</b>",
+            "<b>Silverpine Forest</b>",
+            "The Sepulcher and Shadowfang Keep (22–26). If you prefer fast groups, take the zeppelin to Orgrimmar for Wailing Caverns."
+          ],
+          [
+            "<b>21–28</b>",
+            "<b>Hillsbrad Foothills → The Barrens (south)</b>",
+            "Tarren Mill offers great quest chains and close access to Scarlet Monastery (30–40)."
+          ],
+          [
+            "<b>28–35</b>",
+            "<b>Thousand Needles → Arathi Highlands</b>",
+            "Cannibalize shines brutally well against humanoids in Arathi Highlands and the Hillsbrad Foothills farms."
+          ],
+          [
+            "<b>35–42</b>",
+            "<b>Stranglethorn Vale → Badlands / Dustwallow Marsh</b>",
+            "Alternate between Hemet Nesingwary (33–38) and elementals/humanoids for cloth."
+          ],
+          [
+            "<b>42–50</b>",
+            "<b>Tanaris → Feralas → The Hinterlands</b>",
+            "Zul'Farrak (42–48) and level 48+ quests that reward direct gold."
+          ],
+          [
+            "<b>50–60</b>",
+            "<b>Western / Eastern Plaguelands → Felwood</b>",
+            "Undercity is close to the Plaguelands, ideal for Cannibalize on undead and Pre-BiS."
+          ]
+        ],
+        "hasIconCol": false
+      }
+    ]
+  },
+  {
+    "title": "11. Copy-Ready Macros (ES / EN)",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "Type `/macro` in chat → New → select the (?) icon → toggle between ES and EN at the top right of each box depending on your game language and click Copy.",
+        "rich": "Type `/macro` in chat → <b>New</b> → select the <b>(?)</b> icon → toggle between <b>ES</b> and <b>EN</b> at the top right of each box depending on your game language and click <b>Copy</b>.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "Macro 1 — Will of the Forsaken (remove Fear/Sleep/Charm)",
+        "rich": "<b>Macro 1 — Will of the Forsaken (remove Fear/Sleep/Charm)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Will of the Forsaken",
+        "rich": "#showtooltip Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Will of the Forsaken",
+        "rich": "/cast Will of the Forsaken",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 2 — All-in-one Voidwalker (summon or Torment)",
+        "rich": "<b>Macro 2 — All-in-one Voidwalker (summon or Torment)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "/cast [pet] Torment; [nopet] Summon Voidwalker",
+        "rich": "/cast [pet] Torment; [nopet] Summon Voidwalker",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 3 — 3 DoTs + Blight in 1 button",
+        "rich": "<b>Macro 3 — 3 DoTs + Blight in 1 button</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack",
+        "rich": "/petattack",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/castsequence reset=target Corruption, Bane of Agony, Siphon Life, Blight",
+        "rich": "/castsequence reset=target Corruption, Bane of Agony, Siphon Life, Blight",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 4 — All-in-one Succubus",
+        "rich": "<b>Macro 4 — All-in-one Succubus</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip",
+        "rich": "#showtooltip",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast [nopet] Summon Succubus; [pet:Succubus] Lash of Pain",
+        "rich": "/cast [nopet] Summon Succubus; [pet:Succubus] Lash of Pain",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/petattack [pet]",
+        "rich": "/petattack [pet]",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 5 — Non-canceling Wand Shoot",
+        "rich": "<b>Macro 5 — Non-canceling Wand Shoot</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Shoot",
+        "rich": "#showtooltip Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast !Shoot",
+        "rich": "/cast !Shoot",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "Macro 6 — Cannibalize (7% health and 7% mana every 2 s)",
+        "rich": "<b>Macro 6 — Cannibalize (7% health and 7% mana every 2 s)</b>",
+        "bold": true,
+        "sz": 9.8
+      },
+      {
+        "type": "line",
+        "plain": "#showtooltip Cannibalize",
+        "rich": "#showtooltip Cannibalize",
+        "bold": false,
+        "sz": 9.0
+      },
+      {
+        "type": "line",
+        "plain": "/cast Cannibalize",
+        "rich": "/cast Cannibalize",
+        "bold": false,
+        "sz": 9.0
+      }
+    ]
+  },
+  {
+    "title": "12. Recommended Addons & Legacy Tips",
+    "blocks": [
+      {
+        "type": "line",
+        "plain": "• Recommended addons: Quartz, WeakAuras (DoT timers), ThreatClassic2, and Questie.",
+        "rich": "• <b>Recommended addons:</b> Quartz, WeakAuras (DoT timers), ThreatClassic2, and Questie.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Dungeon limit: WoW Forever enforces a 5 instance resets per hour cap.",
+        "rich": "• <b>Dungeon limit:</b> WoW Forever enforces a 5 instance resets per hour cap.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• Legacy progress & capitals: take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "rich": "• <b>Legacy progress & capitals:</b> take advantage of the world buffs available in all 6 capitals from level 20+ and your account experience bonuses.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  },
+  {
+    "title": "13. Client Spell Names (ES / EN) & Verified Sources",
+    "blocks": [
+      {
+        "type": "table",
+        "headers": [
+          "Spanish (ES client)",
+          "English (EN client)"
+        ],
+        "rows": [
+          [
+            "<b>Terror de agonía</b>",
+            "Bane of Agony"
+          ],
+          [
+            "<b>Corrupción</b>",
+            "Corruption"
+          ],
+          [
+            "<b>Succionar vida</b>",
+            "Siphon Life"
+          ],
+          [
+            "<b>Arruinar</b>",
+            "Blight"
+          ],
+          [
+            "<b>Drenar vida</b>",
+            "Drain Life"
+          ],
+          [
+            "<b>Transfusión de vida</b>",
+            "Life Tap"
+          ],
+          [
+            "<b>Voluntad de los Renegados</b>",
+            "Undead Racial (translated in the EN selector)"
+          ],
+          [
+            "<b>Canibalizar</b>",
+            "Undead Racial (translated in the EN selector)"
+          ]
+        ],
+        "hasIconCol": false
+      },
+      {
+        "type": "line",
+        "plain": "• Verified sources: Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Warlock Master Guide, and MetaBot 1.60.1.71542.",
+        "rich": "• <b>Verified sources:</b> Blizzard Hotfixes (Dec 1–18, 2026), DaftPlay Warlock Master Guide, and MetaBot 1.60.1.71542.",
+        "bold": false,
+        "sz": 9.5
+      },
+      {
+        "type": "line",
+        "plain": "• If you spot a change after a new maintenance, let me know with the Report change in this guide button at the top.",
+        "rich": "• If you spot a change after a new maintenance, let me know with the <b>Report change in this guide</b> button at the top.",
+        "bold": false,
+        "sz": 9.5
+      }
+    ]
+  }
+]

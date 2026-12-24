@@ -19,7 +19,7 @@
       {
         "type": "line",
         "plain": "Guía maestra de Gnomo Brujo Aflicción (DPS) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Drain-tank inmortal (38/13/0): 3 DoTs simultáneos, Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos.",
-        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Brujo Aflicción (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Drain-tank inmortal (38/13/0): 3 DoTs simultáneos, Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos.",
+        "rich": "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> Guía maestra exclusiva de <b>Gnomo Brujo Aflicción (DPS) (Alianza)</b>, verificada con notas oficiales de <span class=\"badge-src b\">Blizzard</span> (18 dic 2026), <b>Mobalytics</b>, <b>Wowhead Forever</b> y <b>MetaBot</b> (cliente <code>1.60.1.71542</code>). Drain-tank inmortal (38/13/0): 3 DoTs simultáneos, Arruinar acelerando el daño periódico al doble y Drenar vida reforzado en rangos bajos.",
         "bold": false,
         "sz": 9.5
       }
@@ -186,7 +186,7 @@
         ],
         "rows": [
           [
-            "<img class=\"inline-ic\" src=\"assets/iconos/_eureka_.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
+            "<img class=\"inline-ic\" src=\"assets/iconos/eureka.jpg\" alt=\"\" loading=\"lazy\"> <b>¡Eureka!</b>",
             "Activa (8 s, 2 min CD): −10 % costo de maná/ira/energía y +10 % de daño o sanación directa no periódica.",
             "Tu botón estrella en Brujo Aflicción (DPS): reduce 10 % el costo de recurso y suma +10 % daño o sanación directa no periódica durante 8 s (2 min CD)."
           ],

@@ -1,16 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261223r';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261223r';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261223r';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261223r';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261223r';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261223r';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261223r';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261223r';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261223r';
-import { renderTalentCalculator } from './talent-calc.js?v=20261223r';
-import { enrichSpells } from './data/spell-icons.js?v=20261223r';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261223r';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261223r';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261224b';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261224b';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261224b';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261224b';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261224b';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261224b';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261224b';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261224b';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261224b';
+import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261224b';
+import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261224b';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261224b';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261224b';
 import {
   CONSUMABLE_SPECS,
   CLASS_BUFF_OPTIONS,
@@ -21,9 +21,9 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261223r';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261223r';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261223r';
+} from './data/consumables.js?v=20261224b';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261224b';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261224b';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -191,6 +191,8 @@ const state = {
   calcClass: 'Mago',
   calcPreset: null,
   calcSkyborne: null,
+  guideTalentLevel: 20,
+  pendingCalcLevel: null,
   archiveExpanded: false,
   videosExpanded: false,
   tocObserver: null,
@@ -1410,7 +1412,7 @@ function resolveTooltipData(target) {
   }
   const chip = target.closest('.spell-chip, .inline-ic');
   if (!chip) return null;
-  const rawName = chip.textContent.trim().toLowerCase();
+  const rawName = (chip.dataset.es || chip.textContent).trim().toLowerCase();
   if (!rawName) return null;
   const activeCls = state.activeGuide?.clase;
   const hit = (activeCls && TALENT_TOOLTIPS_BY_CLASS.has(`${activeCls}::${rawName}`))
@@ -3012,12 +3014,13 @@ function renderTabs(guide) {
 }
 
 function maybeEnrich(richHtml) {
-  return enrichSpells(richHtml);
+  return enrichSpells(richHtml, state.lang);
 }
 
 function getSectionIcon(title = '') {
   const t = String(title).toLowerCase();
   if (/hotfix|novedad|nuevo|parche|actualiz/.test(t)) return '⚡';
+  if (/veneno|ganz[uú]a|klaven|hinott/.test(t)) return '🧪';
   if (/racial|poderes|por qué|ventaja/.test(t)) return '🧬';
   if (/talento|árbol|arbol|rama/.test(t)) return '🌳';
   if (/rotaci|combate|pull|varios enemigos|aoe|combo|habilidad/.test(t)) return '⚔';
@@ -3054,7 +3057,7 @@ function renderGuideQuickDeck(guide, sections) {
   }
   const jumpHtml = sections
     .map((s, i) => ({ i, rawTitle: s.title, title: isEn ? translateGuideHeadingEn(s.title) : s.title, ic: getSectionIcon(s.title) }))
-    .filter(x => /talento|rotaci|racial|oro|macro|consum|ruta|novedad/i.test(x.rawTitle))
+    .filter(x => /veneno|talento|rotaci|racial|oro|macro|consum|ruta|novedad/i.test(x.rawTitle))
     .slice(0, 6)
     .map(x => {
       const shortT = x.title.replace(/^\d+\.\s*/, '').split(/[:(—-]/)[0].trim().slice(0, 22);
@@ -3294,7 +3297,7 @@ function renderSectionBlocks(blocks) {
         i++;
         if (/[.:!?]$/.test(np) && para.join(' ').length > 160) break;
       }
-      out.push(`<p>${para.join(' ')}</p>`);
+      out.push(`<p>${dedupeInlineIcons(para.join(' '))}</p>`);
     }
     lineBuf = [];
   };
@@ -3302,20 +3305,60 @@ function renderSectionBlocks(blocks) {
   for (const blk of blocks) {
     if (blk.type === 'table') {
       flushLines();
-      const hasIc = blk.hasIconCol;
-      const anyIconImg = hasIc && blk.rows.some(r => r[0] && r[0].includes('<img'));
-      const headers = (hasIc && !anyIconImg) ? blk.headers.slice(1) : blk.headers;
-      const ths = headers.map((h, idx) => `<th class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${state.lang === 'en' ? translateTableHeaderEn(h) : h}</th>`).join('');
+      const iconCols = new Set();
+      blk.headers.forEach((h, idx) => {
+        if (/^iconos?$/i.test(String(h || '').trim())) iconCols.add(idx);
+      });
+      if (blk.hasIconCol) iconCols.add(0);
+      const colHasAnyImg = new Map();
+      iconCols.forEach(icIdx => {
+        colHasAnyImg.set(icIdx, blk.rows.some(r => r[icIdx] && String(r[icIdx]).includes('<img')));
+      });
+      const dropCol0 = blk.hasIconCol && iconCols.size === 1 && iconCols.has(0) && !colHasAnyImg.get(0);
+      const headers = dropCol0 ? blk.headers.slice(1) : blk.headers;
+      const shift = dropCol0 ? 1 : 0;
+      const ths = headers.map((h, idx) => {
+        const origIdx = idx + shift;
+        const isIcCell = !dropCol0 && iconCols.has(origIdx) && colHasAnyImg.get(origIdx);
+        return `<th class="${isIcCell ? 'td-ic' : ''}">${state.lang === 'en' ? translateTableHeaderEn(h) : h}</th>`;
+      }).join('');
       const trs = blk.rows.map(r => {
-        const cells = (hasIc && !anyIconImg) ? r.slice(1) : r;
-        const enriched = cells.map((c, idx) => (hasIc && anyIconImg && idx === 0) ? String(c || '') : maybeEnrich(c));
-        if (hasIc && anyIconImg && !enriched[0].includes('<img')) {
-          const restJoined = enriched.slice(1).join(' ');
-          const imgMatch = restJoined.match(/<img[^>]+src="([^"]+)"/);
-          const pickSrc = imgMatch ? imgMatch[1] : fallbackIconForRow(restJoined);
-          enriched[0] = `<img class="cell-ic" src="${pickSrc}" alt="" loading="lazy" />`;
+        const cells = dropCol0 ? r.slice(1) : r;
+        const enriched = cells.map((c, idx) => {
+          const origIdx = idx + shift;
+          if (!dropCol0 && iconCols.has(origIdx) && colHasAnyImg.get(origIdx)) {
+            return String(c || '');
+          }
+          return maybeEnrich(c);
+        });
+        if (!dropCol0) {
+          iconCols.forEach(origIdx => {
+            if (!colHasAnyImg.get(origIdx)) return;
+            if (origIdx < enriched.length && !enriched[origIdx].includes('<img')) {
+              const restJoined = enriched.filter((_, j) => j !== origIdx).join(' ');
+              const imgMatch = restJoined.match(/<img[^>]+src="([^"]+)"/);
+              const pickSrc = imgMatch ? imgMatch[1] : fallbackIconForRow(restJoined);
+              enriched[origIdx] = `<img class="cell-ic" src="${pickSrc}" alt="" loading="lazy" />`;
+            }
+          });
+          for (let idx = 1; idx < enriched.length; idx++) {
+            if (!iconCols.has(idx - 1) || !colHasAnyImg.get(idx - 1) || !enriched[idx - 1].includes('<img')) continue;
+            const hdrPlain = String(headers[idx] || '').replace(/<[^>]+>/g, '').trim();
+            if (/^(?:habilidad|talento|talentos?|poder racial|racial|hechizo(?:\s*\/\s*\S+)?|raza|objeto|consumible)/i.test(hdrPlain)) {
+              enriched[idx] = enriched[idx].replace(/<img\b[^>]*>\s*/gi, '');
+            } else {
+              enriched[idx] = enriched[idx].replace(
+                /^((?:\s*(?:<(?:b|strong|i|em)\b[^>]*>|<span class="spell-chip">)\s*)*)<img\b[^>]*>\s*/i,
+                '$1'
+              );
+            }
+          }
         }
-        return `<tr>${enriched.map((c, idx) => `<td class="${hasIc && anyIconImg && idx === 0 ? 'td-ic' : ''}">${c}</td>`).join('')}</tr>`;
+        return `<tr>${enriched.map((c, idx) => {
+          const origIdx = idx + shift;
+          const isIcCell = !dropCol0 && iconCols.has(origIdx) && colHasAnyImg.get(origIdx);
+          return `<td class="${isIcCell ? 'td-ic' : ''}">${c}</td>`;
+        }).join('')}</tr>`;
       }).join('');
       out.push(`<div class="table-scroll"><table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
     } else {
@@ -3357,12 +3400,17 @@ async function renderTabBody(guide) {
     sidebarEl.classList.remove('hidden');
     el.detailBody.innerHTML = `<p style="color:var(--muted)">${isEn ? 'Loading full master guide...' : 'Cargando guía maestra completa...'}</p>`;
     try {
-      const res = await fetch(`data/guides-full/${guide.id}.json?v=20261223r`);
+      let loadedEn = false;
+      let res = await fetch(`data/${isEn ? 'guides-full-en' : 'guides-full'}/${guide.id}.json?v=20261224b`);
+      if (res.ok && isEn) loadedEn = true;
+      if (!res.ok && isEn) {
+        res = await fetch(`data/guides-full/${guide.id}.json?v=20261224b`);
+      }
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
 
       el.sidebarToc.innerHTML = sections.map((s, i) => {
-        const sTitle = isEn ? translateGuideHeadingEn(s.title) : s.title;
+        const sTitle = (isEn && !loadedEn) ? translateGuideHeadingEn(s.title) : s.title;
         return `<button class="toc-link ${i === 0 ? 'active' : ''}" data-jump="sec-${i}" type="button">${getSectionIcon(s.title)} ${sTitle}</button>`;
       }).join('') + (guide.maps?.length ? `<button class="toc-link" data-jump="sec-maps" type="button">🗺 ${isEn ? `Marked Maps (${guide.maps.length})` : `Mapas marcados (${guide.maps.length})`}</button>` : '');
 
@@ -3372,23 +3420,61 @@ async function renderTabBody(guide) {
         });
       });
 
+      const entry = TREE_REGISTRY[guide.clase];
+      const presetOrder = entry
+        ? (entry.presets[guide.talentPreset] || (entry.defaultPreset ? entry.presets[entry.defaultPreset] : null))
+        : null;
+      let visualMountedCount = 0;
+
       const body = sections.map((s, i) => {
-        const sTitle = isEn ? translateGuideHeadingEn(s.title) : s.title;
+        const sTitle = (isEn && !loadedEn) ? translateGuideHeadingEn(s.title) : s.title;
+        const isTalSec = Boolean(presetOrder && visualMountedCount === 0 && /árbol de talentos|talent tree/i.test(s.title));
+        let blocksHtml = renderSectionBlocks(s.blocks || []);
+        let visualSlot = '';
+        if (isTalSec) {
+          visualMountedCount += 1;
+          visualSlot = `<div class="guide-talent-visual-slot" data-tal-sec="${i}"></div>`;
+          const summaryLbl = isEn ? '📋 View classic text table (Levels 10–60)' : '📋 Ver tabla clásica en texto (Niveles 10–60)';
+          blocksHtml = blocksHtml.replace(
+            /(<div class="table-scroll"><table>[\s\S]*?<\/table><\/div>)/i,
+            `<details class="tal-classic-details"><summary>${summaryLbl}</summary>$1</details>`
+          );
+        }
         return `
         <section class="full-section" id="sec-${i}">
           <h3><span class="sec-ic-badge">${getSectionIcon(s.title)}</span><span>${sTitle}</span></h3>
-          ${renderSectionBlocks(s.blocks || [])}
+          ${visualSlot}
+          ${blocksHtml}
         </section>
       `;
       }).join('');
 
       const mapsExtra = guide.maps?.length
-        ? `<section class="full-section" id="sec-maps"><h3><span class="sec-ic-badge">🗺</span><span>${isEn ? 'Marked Zone Maps (tap to zoom)' : 'Mapas de Zonas con Spots Marcados (toca para ampliar)'}</span></h3><div class="maps-grid">${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}</div></section>`
+        ? `<section class="full-section" id="sec-maps"><h3><span class="sec-ic-badge">🗺</span><span>${isEn ? 'Marked Zone Maps (tap to zoom)' : 'Mapas de Zonas con Spots Marcados (toca para ampliar)'}</span></h3><div class="maps-grid">${guide.maps.map(m => {
+          const mt = isEn ? (m.titleEn || m.title) : m.title;
+          return `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${mt}" loading="lazy" /><span>${mt}</span></div>`;
+        }).join('')}</div></section>`
         : '';
 
-      const enNotice = isEn ? `<div class="guide-callout gold" style="margin:14px 0 6px"><span class="guide-callout-ic">🌐</span><div class="guide-callout-body">${tr('en', 'guideEnNotice')}</div></div>` : '';
+      el.detailBody.innerHTML = renderGuideQuickDeck(guide, sections) + body + mapsExtra;
 
-      el.detailBody.innerHTML = renderGuideQuickDeck(guide, sections) + enNotice + body + mapsExtra;
+      el.detailBody.querySelectorAll('.guide-talent-visual-slot').forEach(slot => {
+        renderGuideTalentRoadmapWidget(slot, entry.tree, presetOrder, {
+          className: guide.clase,
+          lang: state.lang,
+          initialLevel: state.guideTalentLevel || 20,
+          onLevelChange: (lv) => { state.guideTalentLevel = lv; },
+          onOpenTree: (lv) => {
+            state.guideTalentLevel = lv;
+            state.pendingCalcLevel = lv;
+            state.activeTab = 'talentos';
+            renderTabs(guide);
+            renderTabBody(guide);
+            el.detailTabs?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+      });
+
       el.detailBody.querySelectorAll('[data-deck-jump]').forEach(btn => {
         btn.addEventListener('click', () => {
           document.getElementById(btn.dataset.deckJump)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -3422,7 +3508,7 @@ async function renderTabBody(guide) {
       el.detailBody.querySelectorAll('.map-card').forEach(c => c.addEventListener('click', () => openLightbox(c.dataset.src)));
       setupTocSpy();
     } catch {
-      el.detailBody.innerHTML = `<p>${enrichSpells(isEn ? (guide.summaryEn || guide.summary) : guide.summary)}</p>`;
+      el.detailBody.innerHTML = `<p>${enrichSpells(isEn ? (guide.summaryEn || guide.summary) : guide.summary, state.lang)}</p>`;
       markInteractiveChips();
     }
   } else {
@@ -3432,9 +3518,12 @@ async function renderTabBody(guide) {
       const entry = TREE_REGISTRY[guide.clase];
       if (entry) {
         const order = entry.presets[guide.talentPreset] || (entry.defaultPreset ? entry.presets[entry.defaultPreset] : null);
+        const startLv = state.pendingCalcLevel || null;
+        state.pendingCalcLevel = null;
         renderTalentCalculator(document.getElementById('guideCalcSlot'), entry.tree, order, {
           className: guide.clase,
           lang: state.lang,
+          initialLevel: startLv,
           skyborneFaction: guide.raza?.startsWith('Cielonato') ? guide.faction : null,
           onShare: url => navigator.clipboard.writeText(url)
         });
@@ -3444,7 +3533,10 @@ async function renderTabBody(guide) {
         <section class="full-section" style="padding-top:0">
           <h3>${isEn ? 'Marked Zone Maps' : 'Mapas de Zonas con Spots Marcados'}</h3>
           <div class="maps-grid">
-            ${guide.maps.map(m => `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${m.title}" loading="lazy" /><span>${m.title}</span></div>`).join('')}
+            ${guide.maps.map(m => {
+              const mt = isEn ? (m.titleEn || m.title) : m.title;
+              return `<div class="map-card" data-src="${m.src}"><img src="${m.src}" alt="${mt}" loading="lazy" /><span>${mt}</span></div>`;
+            }).join('')}
           </div>
         </section>
       `;
