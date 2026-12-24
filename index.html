@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261224b" />
-  <link rel="stylesheet" href="mobile.css?v=20261224b" media="(max-width: 720px)" />
+  <link rel="stylesheet" href="styles.css?v=20261224g" />
+  <link rel="stylesheet" href="mobile.css?v=20261224g" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
       c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
@@ -85,7 +85,7 @@
       <div class="nav-right">
         <div class="nav-actions">
           <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">⌂ Inicio</button>
-          <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">🧪 Consumibles (1–60)</button>
+          <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">🧪 Consumibles y Encant.</button>
           <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">⚔ Mazmorras (34)</button>
           <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">⚡ Hotfixes (21 dic)</span></button>
           <button id="openCalcBtn" class="btn-glass" type="button">
@@ -151,8 +151,8 @@
           <button class="tool-card featured" id="toolConsumesBtn" type="button">
             <img class="tool-ic" src="assets/iconos/consumibles/exact/elx_sp_47.jpg" alt="" loading="lazy" />
             <span class="tool-copy">
-              <strong data-i18n="tbConsumesTitle">Consumibles 1–60 y Acampada</strong>
-              <span data-i18n="tbConsumesDesc">Sets sin pisarse, +5 % XP y hoguera 3/5/10 huecos</span>
+              <strong data-i18n="tbConsumesTitle">Consumibles y Encantamientos 1–60</strong>
+              <span data-i18n="tbConsumesDesc">Sets +5 % XP, mejores armas, materiales y /2 Comercio</span>
             </span>
           </button>
           <button class="tool-card" id="toolCalcBtn" type="button">
@@ -327,8 +327,19 @@
       <article class="sheet-card">
         <header class="calc-hero">
           <div class="eyebrow" style="color:var(--gold-bright)" data-i18n="consumesEyebrow">Herramienta interactiva · Reglas WoW Forever 1.60.1</div>
-          <h2 data-i18n="consumesTitle">Consumibles 1–60 y Planificador de Acampada</h2>
-          <p data-i18n-html="consumesSub">Elige tu nivel, clase, rama, arma y tamaño de hoguera. Te marco la <b>mejor opción</b> con comida <b>+5 % XP</b>, elixires de <b>1 hora</b> (11 dic) y buffs de campamento que ya no se pierden (18 dic).</p>
+          <h2 data-i18n="consumesTitle">Consumibles, Encantamientos y Mejores Armas (1–60)</h2>
+          <p data-i18n-html="consumesSub">Elige tu nivel, clase y rama. Cambia entre <b>Consumibles +5 % XP y Acampada</b> o <b>Encantamientos y Mejores Armas</b> con precios reales de subasta, materiales exactos y mensajes listos para <b>/2 Comercio</b>.</p>
+          <div class="cons-mode-switch" id="consModeSwitch" role="tablist" aria-label="Modo de herramienta">
+            <button class="cons-mode-btn active" data-cmode="consumables" type="button" role="tab" aria-selected="true">
+              <span class="cmb-ic" aria-hidden="true">🧪</span>
+              <span class="cmb-txt" data-i18n="consModeConsumes">Consumibles y Hoguera (1–60)</span>
+            </button>
+            <button class="cons-mode-btn is-enchants" data-cmode="enchants" type="button" role="tab" aria-selected="false">
+              <span class="cmb-ic" aria-hidden="true">✨</span>
+              <span class="cmb-txt" data-i18n="consModeEnchants">Encantamientos y Mejores Armas</span>
+              <span class="cons-new-badge" data-i18n="consModeNewBadge">NUEVO</span>
+            </button>
+          </div>
         </header>
         <div id="consumesBody"></div>
       </article>
@@ -388,7 +399,8 @@
       <div class="detail-top">
         <button id="backBtn" class="btn-glass" type="button" data-i18n="backGuides">← Todas las guías</button>
         <div class="detail-top-right">
-          <button id="detailConsumesBtn" class="btn-glass" type="button" data-i18n="detailConsumesBtn">🧪 Consumibles de esta clase</button>
+          <button id="detailConsumesBtn" class="btn-glass" type="button" data-i18n="detailConsumesBtn">🧪 Consumibles y Encant.</button>
+          <button id="detailEnchantsBtn" class="btn-glass btn-ench-jump" type="button">✨ Encantamientos</button>
           <button id="detailReportBtn" class="btn-glass" type="button" data-i18n="detailReportBtn">Reportar cambio</button>
           <button id="detailSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">♥ Apoyar</button>
         </div>
@@ -575,6 +587,6 @@
     <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261224b"></script>
+  <script type="module" src="app.js?v=20261224g"></script>
 </body>
 </html>

@@ -1,16 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261224b';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261224b';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261224b';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261224b';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261224b';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261224b';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261224b';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261224b';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261224b';
-import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261224b';
-import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261224b';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261224b';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261224b';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261224g';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261224g';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261224g';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261224g';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261224g';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261224g';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261224g';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261224g';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261224g';
+import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261224g';
+import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261224g';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261224g';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261224g';
 import {
   CONSUMABLE_SPECS,
   CLASS_BUFF_OPTIONS,
@@ -21,9 +21,10 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261224b';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261224b';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261224b';
+} from './data/consumables.js?v=20261224g';
+import { buildEnchantPlan, buildTradeMessage } from './data/enchants.js?v=20261224g';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261224g';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261224g';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -200,11 +201,13 @@ const state = {
   theme: 'dark',
   lang: 'es',
   consumes: {
+    mode: 'consumables',
     level: 20,
     clase: 'Pícaro',
     spec: 'Combate',
     skyborneMode: 'none',
     weaponType: null,
+    enchantWeaponMode: null,
     campSlots: 3,
     ownedClassBuffs: [],
     ahMarket: 'us_pvp',
@@ -343,6 +346,9 @@ function applyLangToDom() {
     el.scrollTopBtn.title = lbl;
     el.scrollTopBtn.setAttribute('aria-label', lbl);
   }
+  if (el.detailEnchantsBtn) {
+    el.detailEnchantsBtn.textContent = lang === 'en' ? '✨ Enchants' : '✨ Encantamientos';
+  }
   updateThemeToggleUi();
   const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(btn => {
@@ -464,7 +470,9 @@ const el = {
   openConsumesBtn: document.getElementById('openConsumesBtn'),
   closeConsumesBtn: document.getElementById('closeConsumesBtn'),
   consumesBody: document.getElementById('consumesBody'),
+  consModeSwitch: document.getElementById('consModeSwitch'),
   detailConsumesBtn: document.getElementById('detailConsumesBtn'),
+  detailEnchantsBtn: document.getElementById('detailEnchantsBtn'),
   toolConsumesBtn: document.getElementById('toolConsumesBtn'),
   toolCalcBtn: document.getElementById('toolCalcBtn'),
   toolDungeonsBtn: document.getElementById('toolDungeonsBtn'),
@@ -685,8 +693,8 @@ function closeDungeonModal() {
 async function loadForeverData() {
   try {
     const [talRes, ttRes] = await Promise.all([
-      fetch('data/all-talents.json'),
-      fetch('data/spell-tooltips.json')
+      fetch('data/all-talents.json?v=20261224g'),
+      fetch('data/spell-tooltips.json?v=20261224g')
     ]);
     if (talRes.ok) {
       const allTrees = await talRes.json();
@@ -741,20 +749,33 @@ function parseCalcHash(hashStr) {
 
 function parseConsumesHash(hashStr) {
   const clean = hashStr.replace(/^#/, '');
+  if (clean.startsWith('encantamientos')) {
+    const qIdx = clean.indexOf('?');
+    const params = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(clean.slice(qIdx + 1));
+    return {
+      mode: 'enchants',
+      clase: params.get('c') || undefined,
+      spec: params.get('s') || undefined,
+      level: params.get('l') ? Number(params.get('l')) : undefined,
+      weaponMode: params.get('wm') || undefined
+    };
+  }
   if (!clean.startsWith('consumibles')) return null;
   const qIdx = clean.indexOf('?');
-  if (qIdx === -1) return {};
+  if (qIdx === -1) return { mode: 'consumables' };
   const params = new URLSearchParams(clean.slice(qIdx + 1));
   return {
+    mode: params.get('tab') === 'encantamientos' ? 'enchants' : 'consumables',
     clase: params.get('c') || undefined,
     spec: params.get('s') || undefined,
-    level: params.get('l') ? Number(params.get('l')) : undefined
+    level: params.get('l') ? Number(params.get('l')) : undefined,
+    weaponMode: params.get('wm') || undefined
   };
 }
 
 function applyRouteFromLocation() {
   const h = location.hash || '';
-  if (h.startsWith('#consumibles')) {
+  if (h.startsWith('#consumibles') || h.startsWith('#encantamientos')) {
     openConsumesView(parseConsumesHash(h) || {}, true);
   } else if (h.startsWith('#calculadora')) {
     const { cls, build } = parseCalcHash(h);
@@ -1195,12 +1216,28 @@ function bindEvents() {
   el.detailConsumesBtn?.addEventListener('click', () => {
     const g = state.activeGuide;
     openConsumesView(g ? {
+      mode: 'consumables',
       clase: g.clase,
       spec: matchConsumeSpec(g.clase, g.spec),
       skyborneMode: g.raza?.startsWith('Cielonato') ? (g.faction === 'Alianza' ? 'A' : 'H') : 'none'
-    } : {});
+    } : { mode: 'consumables' });
   });
-  el.toolConsumesBtn?.addEventListener('click', () => openConsumesView());
+  el.detailEnchantsBtn?.addEventListener('click', () => {
+    const g = state.activeGuide;
+    openConsumesView(g ? {
+      mode: 'enchants',
+      clase: g.clase,
+      spec: matchConsumeSpec(g.clase, g.spec),
+      skyborneMode: g.raza?.startsWith('Cielonato') ? (g.faction === 'Alianza' ? 'A' : 'H') : 'none'
+    } : { mode: 'enchants' });
+  });
+  el.consModeSwitch?.addEventListener('click', e => {
+    const btn = e.target.closest('[data-cmode]');
+    if (!btn) return;
+    state.consumes.mode = btn.dataset.cmode === 'enchants' ? 'enchants' : 'consumables';
+    renderConsumesView();
+  });
+  el.toolConsumesBtn?.addEventListener('click', () => openConsumesView({ mode: 'consumables' }));
   el.toolCalcBtn?.addEventListener('click', () => openStandaloneCalc(state.clase !== 'all' ? state.clase : 'Mago'));
   el.toolDungeonsBtn?.addEventListener('click', () => openDungeonsView());
   el.toolMacrosBtn?.addEventListener('click', openMacrosModalView);
@@ -2068,6 +2105,9 @@ function renderShortsCarousel() {
 function openConsumesView(opts = {}, fromPop = false) {
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   if (!state.consumes.customAh) loadSavedCustomAh();
+  if (opts.mode === 'enchants' || opts.mode === 'consumables') {
+    state.consumes.mode = opts.mode;
+  }
   if (opts.skyborneMode === 'A' || opts.skyborneMode === 'H' || opts.skyborneMode === 'none') {
     state.consumes.skyborneMode = opts.skyborneMode;
     if (opts.skyborneMode === 'A') state.consumes.ahFaction = 'A';
@@ -2079,13 +2119,17 @@ function openConsumesView(opts = {}, fromPop = false) {
       ? opts.spec
       : Object.keys(CONSUMABLE_SPECS[opts.clase])[0];
     state.consumes.weaponType = null;
+    state.consumes.enchantWeaponMode = opts.weaponMode || null;
     state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[opts.clase] || [])];
+  } else if (opts.weaponMode) {
+    state.consumes.enchantWeaponMode = opts.weaponMode;
   }
   if (state.consumes.skyborneMode === 'A' || state.consumes.skyborneMode === 'H') {
     const allowed = SKYBORNE_CLASSES_BY_FAC[state.consumes.skyborneMode];
     if (!allowed.includes(state.consumes.clase)) {
       state.consumes.clase = allowed[0];
       state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
+      state.consumes.enchantWeaponMode = null;
       state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
     }
   }
@@ -2095,7 +2139,11 @@ function openConsumesView(opts = {}, fromPop = false) {
   document.body.dataset.themeClass = state.consumes.clase;
   syncNavActive('consumes');
   stopDetailVideo();
-  const hash = `#consumibles?c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}`;
+  const tabParam = state.consumes.mode === 'enchants' ? 'tab=encantamientos&' : '';
+  const wmParam = (state.consumes.mode === 'enchants' && state.consumes.enchantWeaponMode)
+    ? `&wm=${encodeURIComponent(state.consumes.enchantWeaponMode)}`
+    : '';
+  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}${wmParam}`;
   if (!fromPop && location.hash !== hash) {
     history.pushState(null, '', hash);
   }
@@ -2108,10 +2156,228 @@ function openConsumesView(opts = {}, fromPop = false) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
+function renderEnchantsPanelHtml(ah, isEn, ePlan) {
+  const isRangedHunter = ePlan.clase === 'Cazador' && ePlan.weaponMode === 'ranged';
+  const tierLabels = isEn
+    ? {
+      eco: isRangedHunter ? 'Budget Scope' : 'Budget',
+      best: isRangedHunter ? '★ Best Scope' : '★ Best Pick',
+      max: isRangedHunter ? 'Max Scope' : 'Max Output',
+      advice: '✓ Gold Tip'
+    }
+    : {
+      eco: isRangedHunter ? 'Mira económica' : 'Económico',
+      best: isRangedHunter ? '★ Mira recomendada' : '★ Mejor opción',
+      max: isRangedHunter ? 'Mira máxima' : 'Máximo poder',
+      advice: '✓ Ahorro'
+    };
+  const matLink = m => `<a href="https://${isEn ? 'www' : 'es'}.wowhead.com/forever/item=${m.id}" target="_blank" rel="noopener">${m.qty}× ${isEn ? m.en : m.n}</a>`;
+  const wpLink = w => `<a href="https://${isEn ? 'www' : 'es'}.wowhead.com/forever/item=${w.id}" target="_blank" rel="noopener">${isEn ? w.en : w.n}</a>`;
+
+  const renderEncCard = (enc, roleKey, isBonus = false) => {
+    if (enc.isAdviceOnly) {
+      return `
+      <article class="ench-card is-advice">
+        <div class="ench-card-top">
+          <div class="ench-card-badges">
+            <span class="ench-tier-label advice">${tierLabels.advice}</span>
+          </div>
+          <div class="ench-card-head">
+            <img src="${enc.ic}" alt="" loading="lazy" />
+            <div>
+              <strong>${isEn ? enc.en : enc.n}</strong>
+              <span class="ench-en-sub">${isEn ? enc.n : enc.en}</span>
+            </div>
+          </div>
+          <p class="ench-effect">${isEn ? enc.effectEn : enc.effectEs}</p>
+        </div>
+        <div class="ench-advice-box">
+          <strong>${isEn ? '✓ 0g spent on Auction House' : '✓ 0o de gasto en Subasta'}</strong>
+          ${isEn ? 'Save your gold here instead of buying a weak or incompatible enchant.' : 'Guarda ese oro en lugar de comprar un encantamiento flojo o incompatible.'}
+        </div>
+      </article>
+      `;
+    }
+    const msgEs = buildTradeMessage(enc, 'es');
+    const msgEn = buildTradeMessage(enc, 'en');
+    const isSelf = enc.tipRange?.[1] === 0;
+    const costHtml = enc.totalCopper > 0
+      ? formatCoinsHtml(enc.totalCopper, state.lang)
+      : `<span class="coin-val">—</span>`;
+    const copyLabel = isEn
+      ? (isSelf ? '📋 Copy /2 WTB' : '📋 Copy /2 Trade')
+      : (isSelf ? '📋 Copiar /2 Compro' : '📋 Copiar /2 Comercio');
+    const shownMsg = isEn ? msgEn : msgEs;
+    return `
+      <article class="ench-card ${roleKey === 'best' ? 'is-best' : ''}">
+        <div class="ench-card-top">
+          <div class="ench-card-badges">
+            <span class="ench-tier-label ${roleKey}">${isBonus ? (isEn ? (roleKey === 'best' ? '★ Best Extra' : 'Recommended Extra') : (roleKey === 'best' ? '★ Extra clave' : 'Extra recomendado')) : (tierLabels[roleKey] || roleKey)}</span>
+            ${enc.isForeverNew ? `<span class="badge-new">✦ ${isEn ? 'New Forever' : 'Nuevo Forever'}</span>` : ''}
+          </div>
+          <div class="ench-card-head">
+            <img src="${enc.ic}" alt="" loading="lazy" />
+            <div>
+              <strong>${isEn ? enc.en : enc.n}</strong>
+              <span class="ench-en-sub">${isEn ? enc.n : enc.en}</span>
+            </div>
+          </div>
+          <p class="ench-effect">${isEn ? enc.effectEn : enc.effectEs}</p>
+          <div class="ench-meta-line">
+            ${isEn ? 'Skill' : 'Habilidad'} ${enc.skill} · ${isEn ? enc.sourceEn : enc.sourceEs}${enc.minItemLvl ? ` · <b>${isEn ? `Weapon Lvl ${enc.minItemLvl}+` : `Arma Nv. ${enc.minItemLvl}+`}</b>` : ` · ${isEn ? 'No weapon lvl req' : 'Sin nv. mín. de arma'}`}
+          </div>
+          <div class="ench-mats-box">
+            <div class="ench-mats-title">${isEn ? 'Materials to buy on AH' : 'Materiales para comprar en Subasta'}</div>
+            ${enc.mats.map(m => `
+              <div class="ench-mat-row">
+                <div class="ench-mat-left">
+                  <img src="${m.ic}" alt="" loading="lazy" />
+                  ${matLink(m)}
+                </div>
+                <span class="ench-mat-price">${m.subtotal > 0 ? formatCoinsHtml(m.subtotal, state.lang) : '—'}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+        <div style="display:grid;gap:8px">
+          <div class="ench-cost-strip">
+            <div>
+              <span>${isEn ? 'Est. AH Cost' : 'Costo est. Subasta'}</span>
+              ${costHtml}
+            </div>
+            <div>
+              <span>${isEn ? 'Suggested Tip' : 'Propina sugerida'}</span>
+              <span class="ench-tip-val">${isEn ? enc.tipEn : enc.tipEs}</span>
+            </div>
+          </div>
+          ${enc.usedFallback ? `<div class="ench-ah-fallback-note">${isEn ? '* Some Forever mats use Daft local Auctionator snapshot.' : '* Algunos materiales Forever usan el escaneo local de Auctionator.'}</div>` : ''}
+          <div class="ench-copy-row">
+            <button class="ench-copy-btn" data-ench-copy="${encodeURIComponent(shownMsg)}" data-copy-lbl="${copyLabel}" type="button">${copyLabel}</button>
+          </div>
+        </div>
+      </article>
+    `;
+  };
+
+  return `
+    <div class="ench-verdict-banner ${ePlan.verdict.tone}">
+      <span class="ench-verdict-ic" aria-hidden="true">${ePlan.verdict.ic}</span>
+      <div class="ench-verdict-copy">
+        <strong>${isEn ? ePlan.verdict.titleEn : ePlan.verdict.titleEs}</strong>
+        <p>${isEn ? ePlan.verdict.descEn : ePlan.verdict.descEs}</p>
+      </div>
+    </div>
+
+    <div class="ench-rules-stack">
+      <div class="cons-note" style="margin-bottom:0">
+        <span class="ench-stack-pill">${isRangedHunter
+          ? (isEn ? '✓ RANGED WEAPONS ONLY · ENGINEERING SCOPES (SELF-APPLIED)' : '✓ SOLO ARMA A DISTANCIA · MIRAS DE INGENIERÍA (TE LA PONES TÚ)')
+          : (isEn ? '✓ 100% STACKS WITH POISONS, STONES, OILS & IMBUES' : '✓ CONVIVE 100 % CON VENENOS, PIEDRAS, ACEITES E IMBUIR')}</span>
+        <div><strong>${trClass(state.lang, ePlan.clase)} (${trSpec(state.lang, ePlan.specName)} · ${isEn ? ePlan.activeModeMeta.labelEn : ePlan.activeModeMeta.labelEs}):</strong> ${isEn ? ePlan.rule.en : ePlan.rule.es}</div>
+      </div>
+    </div>
+
+    <section class="ench-howto-box">
+      <div class="ench-howto-head">
+        <h3>${isEn ? 'How to get Enchanted via /2 Trade (without Enchanting)' : 'Cómo pedirlo por /2 Comercio (sin tener Encantamiento)'}</h3>
+        <span>${isEn ? 'Safe 4-step workflow in any capital city' : 'Proceso seguro en 4 pasos en cualquier capital'}</span>
+      </div>
+      <div class="ench-howto-grid">
+        <div class="ench-step-card">
+          <span class="ench-step-badge">${isEn ? 'Step 1' : 'Paso 1'}</span>
+          <strong>${isEn ? 'Buy the exact mats on AH' : 'Compra los materiales en Subasta'}</strong>
+          <p>${isEn ? 'Grab the exact dusts, shards and essences listed on your chosen card below.' : 'Compra los polvos, fragmentos y esencias exactas que te marco en cada tarjeta.'}</p>
+        </div>
+        <div class="ench-step-card">
+          <span class="ench-step-badge">${isEn ? 'Step 2' : 'Paso 2'}</span>
+          <strong>${isEn ? 'Copy & paste in /2 Trade' : 'Pega el mensaje en /2 Comercio'}</strong>
+          <p>${isEn ? 'Hit the Copy button below in a capital city. Enchanters whisper you within seconds.' : 'Pulsa el botón Copiar abajo estando en una capital. Te susurran en segundos.'}</p>
+        </div>
+        <div class="ench-step-card is-safe-slot">
+          <span class="ench-step-badge">${isEn ? 'Step 3 · SAFE' : 'Paso 3 · SEGURO'}</span>
+          <strong>${isEn ? 'Use "Will Not Be Traded"' : 'Usa «No se comerciará»'}</strong>
+          <p>${isEn ? 'Put mats + tip in the top slots, and your weapon in the bottom slot so soulbound items work safely.' : 'Pon materiales + propina arriba y tu arma en la casilla de abajo para no entregarla jamás.'}</p>
+        </div>
+        <div class="ench-step-card">
+          <span class="ench-step-badge">${isEn ? 'Step 4' : 'Paso 4'}</span>
+          <strong>${isEn ? 'Check green text & tip' : 'Revisa el texto verde y propina'}</strong>
+          <p>${isEn ? 'Verify the green enchant name before hitting Trade: 30s–1g basic/mid, 2g–5g rare Lvl 60 drops.' : 'Comprueba el nombre verde antes de aceptar: 30p–1o básica/subida, 2o–5o receta rara Nv. 60.'}</p>
+        </div>
+      </div>
+      <div class="ench-trade-diagram">
+        <div class="etd-slot">
+          <strong>${isEn ? 'Top 6 Trade Slots' : '6 casillas superiores'}</strong>
+          ${isEn ? 'Enchanting materials + Tip (silver/gold)' : 'Materiales del encantamiento + Propina (plata/oro)'}
+        </div>
+        <div class="etd-arrow" aria-hidden="true">+</div>
+        <div class="etd-slot safe">
+          <strong>🛡 ${isEn ? 'Bottom Slot: "Will Not Be Traded"' : 'Casilla inferior: «No se comerciará»'}</strong>
+          ${isEn ? 'Your Weapon / Boots / Necklace stays on you!' : '¡Tu arma, botas o collar jamás sale de tu mochila!'}
+        </div>
+      </div>
+    </section>
+
+    <div class="ench-brackets-wrap">
+      ${ePlan.brackets.map(b => `
+        <section class="ench-bracket-card ${b.isCurrent ? 'is-current-bracket' : ''}">
+          <div class="ench-bracket-head">
+            <div class="ench-bracket-title-wrap">
+              <div class="ench-bracket-kicker">
+                <span class="ench-bracket-lvl">${isEn ? b.rangeLabelEn : b.rangeLabelEs}</span>
+                ${b.isCurrent ? `<span class="best-pick-pill">★ ${isEn ? 'Your current level' : 'Tu nivel actual'}</span>` : ''}
+                ${b.isSweetSpot ? `<span class="badge-new">${isEn ? 'Best Gold Value' : 'Mejor retorno de oro'}</span>` : ''}
+              </div>
+              <h3>${isEn ? b.titleEn : b.titleEs}</h3>
+              <p>${isEn ? b.whyEn : b.whyEs}</p>
+            </div>
+          </div>
+
+          <div class="ench-weapons-strip">
+            ${b.weapons.map(w => `
+              <div class="ench-wp-card ${w.epic ? 'is-epic' : ''}">
+                <img src="${w.ic}" alt="" loading="lazy" />
+                <div class="ench-wp-copy">
+                  <strong>${wpLink(w)}</strong>
+                  <div class="ench-wp-meta">
+                    <span>${isEn ? `Lvl ${w.lvl}` : `Nv. ${w.lvl}`}</span>
+                    <span>·</span>
+                    <span>${w.fac === 'Ambas' ? (isEn ? 'Both' : 'Ambas') : trFaction(state.lang, w.fac)}</span>
+                  </div>
+                  <div class="ench-wp-how">${isEn ? w.howEn : w.howEs}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="ench-tiers-grid count-${b.cards.length}">
+            ${b.cards.map(c => renderEncCard(c.data, c.role)).join('')}
+          </div>
+        </section>
+      `).join('')}
+    </div>
+
+    <section class="cons-subsec">
+      <h3>${isEn ? 'Bonus Slots: Boots +8% Speed & New Forever Enchants' : 'Extras clave: Botas +8 % Velocidad y Nuevos Encantamientos Forever'}</h3>
+      <p class="sub">${isEn ? 'Minor Speed on boots saves hours from Lvl 18 to 60. Forever also introduced Necklace and Off-Hand enchants for the first time.' : 'Velocidad menor en botas te ahorra horas del 18 al 60. Forever además añade encantamientos de Collar y Mano izquierda por primera vez.'}</p>
+      <div class="ench-bonus-grid">
+        ${ePlan.bonusCards.map((enc, idx) => renderEncCard(enc, idx === 0 ? 'best' : 'max', true)).join('')}
+      </div>
+    </section>
+  `;
+}
+
 function renderConsumesView() {
   if (!el.consumesBody) return;
   const isEn = state.lang === 'en';
   const cs = state.consumes;
+  const isEnch = cs.mode === 'enchants';
+  if (el.consModeSwitch) {
+    el.consModeSwitch.querySelectorAll('[data-cmode]').forEach(btn => {
+      const on = btn.dataset.cmode === cs.mode;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+  }
   const ah = getActiveAhSnapshot();
   const plan = buildConsumablePlan({
     level: cs.level,
@@ -2123,10 +2389,24 @@ function renderConsumesView() {
     prices: ah?.prices || null,
     inHyjal: cs.inHyjal
   });
+  const fallbackSnap = cs.ahFaction === 'A'
+    ? (AH_MARKETS.daft_pvp_a || AH_MARKETS.daft_pve_h)
+    : (AH_MARKETS.daft_pve_h || AH_MARKETS.daft_pvp_a);
+  const ePlan = isEnch ? buildEnchantPlan({
+    level: cs.level,
+    clase: cs.clase,
+    spec: cs.spec,
+    weaponMode: cs.enchantWeaponMode,
+    prices: ah?.prices || null,
+    fallbackPrices: fallbackSnap?.prices || null
+  }) : null;
+  if (ePlan) cs.enchantWeaponMode = ePlan.weaponMode;
   const classEntry = CONSUMABLE_SPECS[cs.clase] || CONSUMABLE_SPECS.Pícaro;
   const specs = Object.keys(classEntry);
-  const hash = `#consumibles?c=${encodeURIComponent(cs.clase)}&s=${encodeURIComponent(plan.specName)}&l=${plan.level}`;
-  if (location.hash.startsWith('#consumibles')) {
+  const tabParam = isEnch ? 'tab=encantamientos&' : '';
+  const wmParam = (isEnch && ePlan?.weaponMode) ? `&wm=${encodeURIComponent(ePlan.weaponMode)}` : '';
+  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(cs.clase)}&s=${encodeURIComponent(plan.specName)}&l=${plan.level}${wmParam}`;
+  if (location.hash.startsWith('#consumibles') || location.hash.startsWith('#encantamientos')) {
     history.replaceState(null, '', hash);
   }
   const bracketKey = plan.level < 20 ? 'consBracketEarly' : plan.level < 40 ? 'consBracketMid' : plan.level < 50 ? 'consBracketHigh' : 'consBracketRaid';
@@ -2310,7 +2590,18 @@ function renderConsumesView() {
         </div>
       </div>
 
-      <div class="cons-row">
+      ${isEnch && ePlan ? `<div class="cons-row">
+        <span class="cons-label"><span class="cons-step-num">04</span>${tr(state.lang, 'enchStep4')}</span>
+        <div class="ench-wpmode-grid">
+          ${ePlan.availableModes.map(m => `
+            <button class="ench-wpmode-card ${ePlan.weaponMode === m.key ? 'active' : ''}" data-ench-wpmode="${m.key}" type="button">
+              <span class="ench-wpmode-badge">${isEn ? m.badgeEn : m.badgeEs}</span>
+              <strong>${isEn ? m.labelEn : m.labelEs}</strong>
+              <span class="ench-wpmode-hint">${isEn ? m.hintEn : m.hintEs}</span>
+            </button>
+          `).join('')}
+        </div>
+      </div>` : `<div class="cons-row">
         <span class="cons-label"><span class="cons-step-num">04</span>${tr(state.lang, 'consStep4')}</span>
         <div class="cons-two-col">
           <div class="cons-subbox">
@@ -2351,10 +2642,10 @@ function renderConsumesView() {
             <span>${tr(state.lang, 'consHyjalToggle')}</span>
           </label>
         ` : ''}
-      </div>
+      </div>`}
     </div>
 
-    <div class="cons-note">
+    ${isEnch && ePlan ? renderEnchantsPanelHtml(ah, isEn, ePlan) : `<div class="cons-note">
       <strong>${tr(state.lang, 'consNotePrefix')} ${trClass(state.lang, plan.clase)} (${trSpec(state.lang, plan.specName)} · ${tr(state.lang, 'consLvlWord')} ${plan.level}):</strong> ${isEn ? plan.specNoteEn : plan.specNote}
       ${plan.skippedBuffNotes.length ? `<br /><b>${tr(state.lang, 'consSkippedPrefix')}</b> ${plan.skippedBuffNotes.join(', ')}.` : ''}
     </div>
@@ -2524,7 +2815,7 @@ function renderConsumesView() {
           </div>
         `).join('')}
       </div>
-    </section>
+    </section>`}
   `;
 
   const range = el.consumesBody.querySelector('#consLevelRange');
@@ -2622,6 +2913,7 @@ function renderConsumesView() {
         state.consumes.clase = allowed[0];
         state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
         state.consumes.weaponType = null;
+        state.consumes.enchantWeaponMode = null;
         state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
         document.body.dataset.themeClass = allowed[0];
       }
@@ -2634,6 +2926,7 @@ function renderConsumesView() {
     state.consumes.clase = nextCls;
     state.consumes.spec = Object.keys(CONSUMABLE_SPECS[nextCls])[0];
     state.consumes.weaponType = null;
+    state.consumes.enchantWeaponMode = null;
     state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[nextCls] || [])];
     document.body.dataset.themeClass = nextCls;
     renderConsumesView();
@@ -2641,6 +2934,11 @@ function renderConsumesView() {
   el.consumesBody.querySelectorAll('[data-c-spec]').forEach(b => b.addEventListener('click', () => {
     state.consumes.spec = b.dataset.cSpec;
     state.consumes.weaponType = null;
+    state.consumes.enchantWeaponMode = null;
+    renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-ench-wpmode]').forEach(b => b.addEventListener('click', () => {
+    state.consumes.enchantWeaponMode = b.dataset.enchWpmode;
     renderConsumesView();
   }));
   el.consumesBody.querySelectorAll('[data-c-wp]').forEach(b => b.addEventListener('click', () => {
@@ -2658,6 +2956,41 @@ function renderConsumesView() {
     else set.delete(id);
     state.consumes.ownedClassBuffs = [...set];
     renderConsumesView();
+  }));
+  el.consumesBody.querySelectorAll('[data-ench-copy]').forEach(btn => btn.addEventListener('click', () => {
+    const msg = decodeURIComponent(btn.dataset.enchCopy || '');
+    const orig = btn.dataset.copyLbl || btn.textContent;
+    const done = () => {
+      btn.classList.add('copied');
+      btn.textContent = isEn ? '✓ Copied for /2 Trade!' : '✓ ¡Copiado para /2 Comercio!';
+      setTimeout(() => {
+        btn.classList.remove('copied');
+        btn.textContent = orig;
+      }, 1600);
+    };
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(msg).then(done).catch(() => {
+        const ta = document.createElement('textarea');
+        ta.value = msg;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        done();
+      });
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = msg;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      ta.remove();
+      done();
+    }
   }));
 }
 
@@ -3087,6 +3420,7 @@ function renderGuideQuickDeck(guide, sections) {
           ${TREE_REGISTRY[guide.clase] ? `<button class="btn-glass" data-deck-tab="talentos" type="button">⊞ ${isEn ? 'Open Talent Tree (N)' : 'Abrir Árbol Ventana N'}</button>` : ''}
           ${guide.macros?.length ? `<button class="btn-glass" data-deck-tab="macros" type="button">⌨ ${isEn ? `Macros ES/EN (${guide.macros.length})` : `Ver ${guide.macros.length} Macros ES/EN`}</button>` : ''}
           <button class="btn-glass" data-deck-consumes="1" type="button">🧪 ${isEn ? `Consumables (${trClass('en', guide.clase)})` : `Consumibles 1–60 (${guide.clase})`}</button>
+          <button class="btn-glass btn-ench-jump" data-deck-enchants="1" type="button">✨ ${isEn ? `Enchants & Weapons (${trClass('en', guide.clase)})` : `Encantamientos y Armas (${guide.clase})`}</button>
         </div>
       </div>
       <div class="quick-deck-card">
@@ -3401,10 +3735,10 @@ async function renderTabBody(guide) {
     el.detailBody.innerHTML = `<p style="color:var(--muted)">${isEn ? 'Loading full master guide...' : 'Cargando guía maestra completa...'}</p>`;
     try {
       let loadedEn = false;
-      let res = await fetch(`data/${isEn ? 'guides-full-en' : 'guides-full'}/${guide.id}.json?v=20261224b`);
+      let res = await fetch(`data/${isEn ? 'guides-full-en' : 'guides-full'}/${guide.id}.json?v=20261224g`);
       if (res.ok && isEn) loadedEn = true;
       if (!res.ok && isEn) {
-        res = await fetch(`data/guides-full/${guide.id}.json?v=20261224b`);
+        res = await fetch(`data/guides-full/${guide.id}.json?v=20261224g`);
       }
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
@@ -3491,6 +3825,17 @@ async function renderTabBody(guide) {
       el.detailBody.querySelectorAll('[data-deck-consumes]').forEach(btn => {
         btn.addEventListener('click', () => {
           openConsumesView({
+            mode: 'consumables',
+            clase: guide.clase,
+            spec: matchConsumeSpec(guide.clase, guide.spec),
+            skyborneMode: guide.raza?.startsWith('Cielonato') ? (guide.faction === 'Alianza' ? 'A' : 'H') : 'none'
+          });
+        });
+      });
+      el.detailBody.querySelectorAll('[data-deck-enchants]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openConsumesView({
+            mode: 'enchants',
             clase: guide.clase,
             spec: matchConsumeSpec(guide.clase, guide.spec),
             skyborneMode: guide.raza?.startsWith('Cielonato') ? (guide.faction === 'Alianza' ? 'A' : 'H') : 'none'

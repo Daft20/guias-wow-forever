@@ -124,8 +124,8 @@ img { max-width: 100%; display: block; }
   border-bottom: 1px solid var(--line);
 }
 .glass-nav-inner {
-  max-width: 1420px; margin: 0 auto; padding: 9px 18px;
-  display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  max-width: 1420px; margin: 0 auto; padding: 9px 14px;
+  display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: nowrap;
 }
 .brand {
   display: inline-flex; align-items: center; gap: 10px;
@@ -134,23 +134,26 @@ img { max-width: 100%; display: block; }
 .brand-emblem { width: 34px; height: 34px; object-fit: contain; filter: drop-shadow(0 2px 8px rgba(230,184,76,0.35)); }
 .brand-name { display: block; font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: 0.08em; color: var(--fg); line-height: 1.1; }
 .brand-tag { display: block; font-size: 11px; color: var(--muted); }
-.nav-right { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-.nav-actions { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
-.nav-actions .btn-glass, .nav-actions .btn-gold-sm { padding: 7px 10.5px; font-size: 12px; gap: 5px; white-space: nowrap; }
+.nav-right { display: flex; align-items: center; gap: 4px; flex-wrap: nowrap; }
+.nav-actions { display: flex; align-items: center; gap: 4px; flex-wrap: nowrap; }
+.nav-actions .btn-glass, .nav-actions .btn-gold-sm { padding: 7px 9.5px; font-size: 11.8px; gap: 4px; white-space: nowrap; }
+@media (max-width: 1220px) {
+  .glass-nav-inner, .nav-right, .nav-actions { flex-wrap: wrap; }
+}
 @media (min-width: 721px) and (max-width: 1480px) {
   .brand-tag { display: none; }
 }
 .theme-toggle-btn {
-  padding: 8px 12px;
-  min-width: 40px;
+  padding: 7px 10px;
+  min-width: 36px;
   justify-content: center;
   font-size: 14px;
 }
 .lang-toggle-btn {
-  padding: 8px 11px;
-  font: 800 12px/1 'JetBrains Mono', monospace;
+  padding: 7px 9px;
+  font: 800 11.5px/1 'JetBrains Mono', monospace;
   letter-spacing: 0.04em;
-  min-width: 44px;
+  min-width: 40px;
   justify-content: center;
 }
 
@@ -1797,12 +1800,13 @@ html[data-theme="light"] .guide-callout.warn { background: rgba(190, 18, 60, 0.0
 .cons-row:last-child { padding-bottom: 0; border-bottom: 0; }
 .cons-label-line { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
 .cons-label {
-  display: inline-flex; align-items: center; gap: 8px;
+  display: inline-flex; align-items: flex-start; gap: 8px;
   font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--heading);
+  line-height: 1.4;
 }
 .cons-step-num {
-  display: inline-grid; place-items: center;
-  width: 24px; height: 24px; border-radius: 7px;
+  display: inline-grid; place-items: center; flex-shrink: 0;
+  width: 24px; height: 24px; border-radius: 7px; margin-top: -1px;
   background: linear-gradient(135deg, #f5b942, #e07b24);
   color: #140f04; font: 800 11px/1 'JetBrains Mono', monospace;
 }
@@ -2221,3 +2225,319 @@ html[data-theme="light"] .cnb-key-pill { color: #713f12; }
 }
 .tal-classic-details summary::-webkit-details-marker { display: none; }
 .tal-classic-details[open] summary { margin-bottom: 8px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+
+/* ---------- Selector Principal: Consumibles vs Encantamientos y Armas ---------- */
+.cons-mode-switch {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;
+  margin-top: 18px; padding: 6px; border-radius: 16px;
+  background: var(--sub-panel-bg); border: 1px solid var(--line-bright);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.04);
+}
+.cons-mode-btn {
+  position: relative; display: flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 13px 16px; border-radius: 12px; cursor: pointer;
+  border: 1px solid transparent; background: transparent;
+  color: var(--fg-soft); font: 700 14px/1.2 var(--font-sans);
+  transition: transform 0.14s var(--ease), background 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+.cons-mode-btn:hover { color: var(--heading); background: var(--glass-bg); }
+.cons-mode-btn.is-enchants:not(.active) {
+  border-color: color-mix(in srgb, var(--gold) 36%, transparent);
+  background: color-mix(in srgb, var(--gold) 6%, transparent);
+  color: var(--heading);
+}
+.cons-mode-btn.active {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--gold) 22%, var(--surface-solid)), var(--surface-solid));
+  border-color: var(--gold);
+  color: var(--gold-bright);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25), inset 0 1px 0 color-mix(in srgb, var(--gold) 40%, transparent);
+}
+.cmb-ic { font-size: 16px; line-height: 1; }
+.cons-new-badge {
+  display: inline-flex; align-items: center; padding: 2px 7px; border-radius: 999px;
+  background: linear-gradient(135deg, #f5b942, #e07b24);
+  color: #140f04; font: 800 9.5px/1.2 var(--font-sans); letter-spacing: 0.06em;
+  box-shadow: 0 2px 8px rgba(245, 185, 66, 0.45);
+}
+.btn-ench-jump {
+  border-color: color-mix(in srgb, var(--gold) 48%, transparent) !important;
+  color: var(--gold-bright) !important;
+}
+.btn-ench-jump:hover {
+  background: color-mix(in srgb, var(--gold) 16%, var(--glass-bg)) !important;
+}
+
+/* ---------- Vista Encantamientos y Mejores Armas ---------- */
+.ench-verdict-banner {
+  display: flex; align-items: flex-start; gap: 13px;
+  padding: 15px 18px; border-radius: 15px; margin-bottom: 16px;
+  border: 1px solid var(--line-bright); background: var(--surface-solid);
+  box-shadow: var(--shadow-card);
+}
+.ench-verdict-banner.skip {
+  border-color: rgba(239, 68, 68, 0.48);
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.11), var(--surface-solid));
+}
+.ench-verdict-banner.optional {
+  border-color: rgba(245, 185, 66, 0.45);
+  background: linear-gradient(135deg, rgba(245, 185, 66, 0.1), var(--surface-solid));
+}
+.ench-verdict-banner.sweet {
+  border: 2px solid var(--gold);
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.12), color-mix(in srgb, var(--gold) 12%, var(--surface-solid)));
+}
+.ench-verdict-banner.high {
+  border-color: rgba(56, 189, 248, 0.48);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), var(--surface-solid));
+}
+.ench-verdict-banner.endgame {
+  border-color: rgba(168, 85, 247, 0.52);
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.12), var(--surface-solid));
+}
+.ench-verdict-ic { font-size: 24px; line-height: 1; flex-shrink: 0; margin-top: 2px; }
+.ench-verdict-copy { display: grid; gap: 4px; }
+.ench-verdict-copy strong { font-size: 15.5px; color: var(--heading); }
+.ench-verdict-copy p { margin: 0; font-size: 13.5px; color: var(--fg-soft); line-height: 1.5; }
+
+.ench-rules-stack { display: grid; gap: 10px; margin-bottom: 22px; }
+.ench-stack-pill {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800;
+  background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.38);
+  width: fit-content; margin-bottom: 4px;
+}
+html[data-theme="light"] .ench-stack-pill { color: #166534; background: rgba(22, 163, 74, 0.12); }
+
+/* Guía visual 4 pasos /2 Comercio + Casilla No se comerciará */
+.ench-howto-box {
+  padding: 18px 20px; border-radius: 18px; margin-bottom: 26px;
+  background: var(--sub-panel-bg); border: 1px solid color-mix(in srgb, var(--gold) 38%, transparent);
+  box-shadow: var(--shadow-card);
+}
+.ench-howto-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+.ench-howto-head h3 { margin: 0; font-size: 18px; font-weight: 800; color: var(--gold-bright); }
+.ench-howto-head span { font-size: 12px; color: var(--muted); }
+.ench-howto-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; }
+.ench-step-card {
+  display: grid; gap: 7px; align-content: start;
+  padding: 13px; border-radius: 13px;
+  background: var(--surface-solid); border: 1px solid var(--line-bright);
+}
+.ench-step-card.is-safe-slot {
+  border-color: rgba(34, 197, 94, 0.5);
+  background: linear-gradient(160deg, rgba(34, 197, 94, 0.08), var(--surface-solid));
+}
+.ench-step-badge {
+  display: inline-flex; align-items: center; gap: 6px; width: fit-content;
+  font: 800 10.5px/1 'JetBrains Mono', monospace; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 999px;
+  background: linear-gradient(135deg, #f5b942, #e07b24); color: #140f04;
+}
+.ench-step-card strong { font-size: 13.5px; color: var(--heading); line-height: 1.25; }
+.ench-step-card p { margin: 0; font-size: 12.2px; color: var(--fg-soft); line-height: 1.42; }
+.ench-trade-diagram {
+  margin-top: 12px; padding: 11px 14px; border-radius: 12px;
+  background: var(--surface-solid); border: 1px dashed rgba(34, 197, 94, 0.55);
+  display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: center;
+}
+.etd-slot {
+  padding: 9px 12px; border-radius: 10px; background: var(--glass-bg);
+  border: 1px solid var(--line-bright); font-size: 12px; color: var(--fg-soft);
+}
+.etd-slot strong { display: block; color: var(--heading); margin-bottom: 2px; font-size: 12.5px; }
+.etd-slot.safe { border-color: rgba(34, 197, 94, 0.6); background: rgba(34, 197, 94, 0.09); }
+.etd-slot.safe strong { color: #4ade80; }
+html[data-theme="light"] .etd-slot.safe strong { color: #15803d; }
+.etd-arrow { font-size: 18px; color: var(--gold-bright); font-weight: 800; text-align: center; }
+
+/* Tramos de nivel y tarjetas de armas + encantamientos */
+.ench-brackets-wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; min-width: 0; }
+.ench-bracket-card {
+  position: relative; border-radius: 20px; padding: 20px;
+  background: var(--surface-solid); border: 1px solid var(--line-bright);
+  box-shadow: var(--shadow-card); display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; min-width: 0;
+}
+.ench-bracket-card.is-current-bracket {
+  border: 2px solid var(--gold);
+  background: linear-gradient(170deg, color-mix(in srgb, var(--gold) 10%, var(--surface-solid)), var(--surface-solid) 48%);
+  box-shadow: 0 20px 46px rgba(245, 185, 66, 0.16);
+}
+.ench-bracket-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; min-width: 0; }
+.ench-bracket-title-wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; min-width: 0; }
+.ench-bracket-kicker { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.ench-bracket-lvl {
+  display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px;
+  font: 800 11.5px/1.2 'JetBrains Mono', monospace;
+  background: var(--glass-bg); border: 1px solid var(--line-bright); color: var(--heading);
+}
+.ench-bracket-card.is-current-bracket .ench-bracket-lvl {
+  background: var(--gold); color: var(--gold-fg); border-color: var(--gold);
+}
+.ench-bracket-head h3 { margin: 0; font-size: 19px; font-weight: 800; color: var(--heading); }
+.ench-bracket-head p { margin: 0; font-size: 13px; color: var(--muted); line-height: 1.45; }
+
+.ench-weapons-strip {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(235px, 1fr)); gap: 10px;
+}
+.ench-wp-card {
+  display: flex; align-items: flex-start; gap: 11px;
+  padding: 11px 12px; border-radius: 12px;
+  background: var(--sub-panel-bg); border: 1px solid var(--line);
+  min-width: 0; max-width: 100%; overflow: hidden; box-sizing: border-box;
+}
+.ench-wp-card img {
+  width: 38px; height: 38px; border-radius: 8px; flex-shrink: 0;
+  border: 1px solid rgba(56, 189, 248, 0.55); background: #000;
+}
+.ench-wp-card.is-epic img { border-color: rgba(168, 85, 247, 0.72); }
+.ench-wp-copy { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 3px; flex: 1; }
+.ench-wp-copy strong { font-size: 13px; line-height: 1.25; }
+.ench-wp-copy a { color: #7dd3fc; text-decoration: none; }
+.ench-wp-card.is-epic .ench-wp-copy a { color: #d8b4fe; }
+html[data-theme="light"] .ench-wp-copy a { color: #0369a1; }
+html[data-theme="light"] .ench-wp-card.is-epic .ench-wp-copy a { color: #7e22ce; }
+.ench-wp-copy a:hover { text-decoration: underline; }
+.ench-wp-meta { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-size: 10.5px; color: var(--muted); font-weight: 700; }
+.ench-wp-how { font-size: 11.8px; color: var(--fg-soft); line-height: 1.35; }
+
+.ench-tiers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; min-width: 0; }
+.ench-tiers-grid.count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ench-tiers-grid.count-1 { grid-template-columns: minmax(0, 480px); }
+.ench-wpmode-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; min-width: 0;
+}
+.ench-wpmode-card {
+  display: grid; gap: 4px; align-content: start; text-align: left;
+  padding: 12px 14px; border-radius: 13px; cursor: pointer;
+  background: var(--surface-solid); border: 1.5px solid var(--line-bright);
+  color: var(--fg); font-family: var(--font-sans);
+  transition: border-color 0.16s ease, background 0.16s ease, transform 0.14s var(--ease), box-shadow 0.16s ease;
+}
+.ench-wpmode-card:hover {
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+  background: color-mix(in srgb, var(--gold) 6%, var(--surface-solid));
+  transform: translateY(-1px);
+}
+.ench-wpmode-card.active {
+  border-color: var(--gold);
+  background: linear-gradient(155deg, color-mix(in srgb, var(--gold) 18%, var(--surface-solid)), var(--surface-solid));
+  box-shadow: 0 10px 26px rgba(245, 185, 66, 0.16), inset 0 1px 0 color-mix(in srgb, var(--gold) 45%, transparent);
+}
+.ench-wpmode-badge {
+  display: inline-flex; align-items: center; gap: 5px; width: fit-content;
+  font: 800 10px/1.2 'JetBrains Mono', monospace; letter-spacing: 0.05em; text-transform: uppercase;
+  padding: 3px 8px; border-radius: 999px;
+  background: var(--glass-bg); border: 1px solid var(--line-bright); color: var(--muted);
+}
+.ench-wpmode-card.active .ench-wpmode-badge {
+  background: linear-gradient(135deg, #f5b942, #e07b24);
+  border-color: transparent; color: #140f04;
+}
+.ench-wpmode-card strong { font-size: 14px; color: var(--heading); line-height: 1.25; }
+.ench-wpmode-card span.ench-wpmode-hint { font-size: 11.8px; color: var(--muted); line-height: 1.35; }
+.ench-wpmode-card.active span.ench-wpmode-hint { color: var(--fg-soft); }
+.ench-card.is-advice {
+  border-style: dashed;
+  border-color: rgba(34, 197, 94, 0.45);
+  background: linear-gradient(160deg, rgba(34, 197, 94, 0.07), var(--sub-panel-bg) 65%);
+}
+.ench-tier-label.advice {
+  background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.38);
+}
+html[data-theme="light"] .ench-tier-label.advice { color: #166534; }
+.ench-advice-box {
+  padding: 12px 13px; border-radius: 10px;
+  background: var(--surface-solid); border: 1px solid rgba(34, 197, 94, 0.35);
+  font-size: 12.2px; color: var(--fg-soft); line-height: 1.42;
+}
+.ench-advice-box strong { display: block; color: #4ade80; margin-bottom: 3px; font-size: 12.5px; }
+html[data-theme="light"] .ench-advice-box strong { color: #15803d; }
+.ench-card {
+  display: flex; flex-direction: column; gap: 11px; justify-content: space-between;
+  padding: 15px; border-radius: 15px;
+  background: var(--sub-panel-bg); border: 1px solid var(--line-bright);
+  min-width: 0; max-width: 100%; overflow: hidden; box-sizing: border-box;
+}
+.ench-card.is-best {
+  border: 2px solid var(--gold);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--gold) 15%, var(--sub-panel-bg)), var(--sub-panel-bg) 62%);
+  box-shadow: 0 14px 32px rgba(245, 185, 66, 0.16);
+}
+.ench-card-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; min-width: 0; }
+.ench-card-badges { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: space-between; min-width: 0; }
+.ench-tier-label {
+  font-size: 10.5px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 999px;
+}
+.ench-tier-label.eco { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.35); }
+.ench-tier-label.best { background: linear-gradient(135deg, #f5b942, #e07b24); color: #140f04; box-shadow: 0 3px 10px rgba(245,185,66,0.35); }
+.ench-tier-label.max { background: rgba(168, 85, 247, 0.18); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.4); }
+.ench-tier-label.scope { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.38); }
+html[data-theme="light"] .ench-tier-label.eco { color: #166534; }
+html[data-theme="light"] .ench-tier-label.max { color: #6b21a8; }
+html[data-theme="light"] .ench-tier-label.scope { color: #0369a1; }
+
+.ench-card-head { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
+.ench-card-head > div { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.ench-card-head img {
+  width: 38px; height: 38px; border-radius: 9px; flex-shrink: 0;
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); background: #000;
+}
+.ench-card-head strong { display: block; font-size: 14px; color: var(--heading); line-height: 1.25; overflow-wrap: anywhere; }
+.ench-card-head .ench-en-sub { display: block; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.ench-effect { font-size: 12.6px; color: var(--fg); line-height: 1.42; margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.ench-meta-line { font-size: 11.2px; color: var(--muted); line-height: 1.38; min-width: 0; overflow-wrap: anywhere; }
+
+.ench-mats-box {
+  padding: 9px 10px; border-radius: 10px;
+  background: var(--surface-solid); border: 1px solid var(--line);
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; min-width: 0; max-width: 100%; overflow: hidden;
+}
+.ench-mats-title { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.ench-mat-row {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 8px;
+  font-size: 11.8px; color: var(--fg-soft); min-width: 0;
+}
+.ench-mat-left { display: flex; align-items: flex-start; gap: 6px; min-width: 0; }
+.ench-mat-left img { width: 20px; height: 20px; border-radius: 4px; flex-shrink: 0; border: 1px solid var(--line-bright); margin-top: 1px; }
+.ench-mat-left a { color: inherit; text-decoration: none; white-space: normal; overflow-wrap: anywhere; line-height: 1.28; min-width: 0; }
+.ench-mat-left a:hover { color: var(--gold-bright); text-decoration: underline; }
+.ench-mat-price { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--heading); white-space: nowrap; flex-shrink: 0; padding-top: 1px; }
+
+.ench-cost-strip {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px;
+  padding: 8px 10px; border-radius: 10px;
+  background: var(--glass-bg); border: 1px solid var(--line); min-width: 0;
+}
+.ench-cost-strip > div { min-width: 0; }
+.ench-cost-strip > div > span:first-child { display: block; font-size: 9.8px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+.ench-cost-strip .coin-val { display: inline-flex; font-size: 12.5px; margin-top: 2px; }
+.ench-cost-strip .coin-part { display: inline-flex; align-items: center; gap: 2px; }
+.ench-cost-strip .coin-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; }
+.ench-tip-val { font-size: 12px; font-weight: 700; color: var(--gold-bright); margin-top: 2px; display: block; }
+.ench-ah-fallback-note { font-size: 10.5px; color: var(--muted); font-style: italic; }
+
+.ench-copy-row { display: flex; gap: 6px; align-items: center; }
+.ench-copy-btn {
+  flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  padding: 8px 10px; border-radius: 10px; cursor: pointer;
+  background: color-mix(in srgb, var(--gold) 15%, var(--glass-bg));
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  color: var(--gold-bright); font: 700 12px/1.1 var(--font-sans);
+  transition: transform 0.12s var(--ease), background 0.14s ease, border-color 0.14s ease;
+}
+.ench-copy-btn:hover { background: color-mix(in srgb, var(--gold) 24%, var(--glass-bg)); border-color: var(--gold-bright); }
+.ench-copy-btn.copied { background: rgba(34, 197, 94, 0.22); border-color: rgba(34, 197, 94, 0.6); color: #4ade80; }
+html[data-theme="light"] .ench-copy-btn.copied { color: #15803d; }
+.ench-scope-block {
+  margin-top: 6px; padding-top: 14px; border-top: 1px dashed var(--line-bright);
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; min-width: 0;
+}
+.ench-scope-block h4 { margin: 0; font-size: 14px; font-weight: 800; color: #7dd3fc; display: flex; align-items: center; gap: 7px; }
+html[data-theme="light"] .ench-scope-block h4 { color: #0369a1; }
+.ench-bonus-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; min-width: 0; }
+
+@media (max-width: 1080px) {
+  .ench-howto-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ench-tiers-grid, .ench-tiers-grid.count-2, .ench-tiers-grid.count-1, .ench-bonus-grid { grid-template-columns: 1fr; }
+}

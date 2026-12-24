@@ -85,8 +85,13 @@ def cbor_read(buf: bytes, pos: int = 0):
 
 
 def extract_target_ids():
-    cons_txt = (WEB_ROOT / "data" / "consumables.js").read_text(encoding="utf-8")
-    return {int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', cons_txt)}
+    ids = set()
+    for fname in ("consumables.js", "enchants.js"):
+        fpath = WEB_ROOT / "data" / fname
+        if fpath.exists():
+            txt = fpath.read_text(encoding="utf-8")
+            ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
+    return ids
 
 
 def main():
