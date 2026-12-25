@@ -1,10 +1,67 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-22',
+    date: '17–22 dic 2026',
+    dateEn: 'Dec 17–22, 2026',
+    shortLabel: '17–22 dic 2026 (Último)',
+    shortLabelEn: 'Dec 17–22, 2026 (Latest)',
+    tag: 'Red Prefer TCP, Fallen Warden, Cosméticos & Desvío',
+    tagEn: 'Prefer TCP, Fallen Warden, Cosmetics & Deflection',
+    title: 'Hotfix de red Prefer TCP (22 dic), Fallen Warden en Barrow Deeps, gorros cosméticos y Ravasaurio',
+    titleEn: 'Prefer TCP Network Hotfix (Dec 22), Barrow Deeps Fallen Warden, Cosmetic Hats & Ravasaur',
+    items: [
+      {
+        icon: 'assets/iconos/reloj.jpg',
+        badge: 'RED · PREFER TCP · 22 DIC',
+        badgeEn: 'NETWORK · PREFER TCP · DEC 22',
+        tone: 'blue',
+        text: 'Latencia de mundo (22 dic): Blizzard añadió la casilla temporal «Prefer TCP» en Ajustes → Red (o SET useTCP "1" en Config.wtf) para corregir los picos graves de latencia de mundo y congelamientos provocados por las pruebas del modelo UDP.',
+        textEn: 'World latency (Dec 22): Blizzard added a temporary "Prefer TCP" checkbox under Settings → Network (or SET useTCP "1" in Config.wtf) to fix severe world latency spikes and rubberbanding from UDP network testing.',
+        guideId: 'orco-guerrero-armas',
+        guideLabel: 'Ver Guías 1–60',
+        guideLabelEn: 'View 1–60 Guides'
+      },
+      {
+        icon: 'assets/iconos/mazmorra.jpg',
+        badge: 'BARROW DEEPS · 17–18 DIC',
+        badgeEn: 'BARROW DEEPS · DEC 17–18',
+        tone: 'gold',
+        text: 'Barrow Deeps (17–18 dic): nuevo NPC espectral Fallen Warden cerca de la entrada de Cuna del Invierno para teletransportarte en fantasma directo a la entrada de Cima Hyjal; corregidos créditos de Del\'lynar Songwood y Sonya Darkhallow; y Gadgetzan ya no provoca fallos erráticos en hechizos.',
+        textEn: 'Barrow Deeps (Dec 17–18): added a ghostly Fallen Warden near the Winterspring entrance to teleport dead spirits directly to the Mount Hyjal entrance; fixed completion credit for Del\'lynar Songwood and Sonya Darkhallow; and resolved erratic spell behavior inside Gadgetzan.',
+        guideId: 'enano-sacerdote-disciplina',
+        guideLabel: 'Ver Bandas',
+        guideLabelEn: 'View Raids'
+      },
+      {
+        icon: 'assets/iconos/aguante.jpg',
+        badge: 'ENCANTAMIENTO · +5 DEFENSA',
+        badgeEn: 'ENCHANTING · +5 DEFENSE',
+        tone: 'green',
+        text: 'Encantamiento (17–18 dic): confirmado que Encantar brazales: desvío inferior y Encantar collar: desvío ya otorgan correctamente +5 de habilidad de Defensa (antes daban +2 por error).',
+        textEn: 'Enchanting (Dec 17–18): Enchant Bracer - Lesser Deflection and Enchant Necklace - Deflection confirmed to grant their intended +5 Defense skill (were incorrectly granting +2).',
+        guideId: 'orco-guerrero-proteccion',
+        guideLabel: 'Ver Tanques',
+        guideLabelEn: 'View Tanks'
+      },
+      {
+        icon: 'assets/iconos/cofre.jpg',
+        badge: 'FESTÍN & RAVASAURIO · 17–18 DIC',
+        badgeEn: 'WINTER VEIL & RAVASAUR · DEC 17–18',
+        tone: 'gold',
+        text: 'Cosméticos y montura (17–18 dic): el Gorro de invierno rojo y el Gorro de invierno verde pasan a ser Cosméticos (cualquier clase puede usarlos); Winter Wonderform vuelve a funcionar en Puerto Polvofundido; y el Ravasaurio pellejoveneno (Venomhide Ravasaur) deja de exigir Equitación de raptor (casteo fijado en 3 s).',
+        textEn: 'Cosmetics & mount (Dec 17–18): Red and Green Winter Hats changed from Cloth to Cosmetic (wearable by all classes); Winter Wonderform fixed in Powderfuse Port; and the Venomhide Ravasaur no longer requires Raptor Riding (summon standardized to 3s).',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Mago AoE',
+        guideLabelEn: 'View Mage AoE'
+      }
+    ]
+  },
+  {
     id: '2026-12-21',
     date: '16–21 dic 2026',
     dateEn: 'Dec 16–21, 2026',
-    shortLabel: '16–21 dic 2026 (Último)',
-    shortLabelEn: 'Dec 16–21, 2026 (Latest)',
+    shortLabel: '16–21 dic 2026',
+    shortLabelEn: 'Dec 16–21, 2026',
     tag: 'Acampada, Herboristería x2, Guerrero & Monturas 40',
     tagEn: 'Camping, 2x Herbalism, Warrior & Lvl 40 Mounts',
     title: 'Hotfixes 16–18 dic: Herboristería +100 %, Loto negro extra, Acampada protegida, Monturas nv. 40 gratis y nerfs Barrow Deeps',

@@ -1,16 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261224g';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261224g';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261224g';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261224g';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261224g';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261224g';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261224g';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261224g';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261224g';
-import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261224g';
-import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261224g';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261224g';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261224g';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261225a';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261225a';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261225a';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261225a';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261225a';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261225a';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261225a';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261225a';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261225a';
+import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261225a';
+import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261225a';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261225a';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261225a';
 import {
   CONSUMABLE_SPECS,
   CLASS_BUFF_OPTIONS,
@@ -21,10 +21,10 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261224g';
-import { buildEnchantPlan, buildTradeMessage } from './data/enchants.js?v=20261224g';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261224g';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261224g';
+} from './data/consumables.js?v=20261225a';
+import { buildEnchantPlan, buildTradeMessage } from './data/enchants.js?v=20261225a';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261225a';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261225a';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -693,8 +693,8 @@ function closeDungeonModal() {
 async function loadForeverData() {
   try {
     const [talRes, ttRes] = await Promise.all([
-      fetch('data/all-talents.json?v=20261224g'),
-      fetch('data/spell-tooltips.json?v=20261224g')
+      fetch('data/all-talents.json?v=20261225a'),
+      fetch('data/spell-tooltips.json?v=20261225a')
     ]);
     if (talRes.ok) {
       const allTrees = await talRes.json();
@@ -3735,10 +3735,10 @@ async function renderTabBody(guide) {
     el.detailBody.innerHTML = `<p style="color:var(--muted)">${isEn ? 'Loading full master guide...' : 'Cargando guía maestra completa...'}</p>`;
     try {
       let loadedEn = false;
-      let res = await fetch(`data/${isEn ? 'guides-full-en' : 'guides-full'}/${guide.id}.json?v=20261224g`);
+      let res = await fetch(`data/${isEn ? 'guides-full-en' : 'guides-full'}/${guide.id}.json?v=20261225a`);
       if (res.ok && isEn) loadedEn = true;
       if (!res.ok && isEn) {
-        res = await fetch(`data/guides-full/${guide.id}.json?v=20261224g`);
+        res = await fetch(`data/guides-full/${guide.id}.json?v=20261225a`);
       }
       if (!res.ok) throw new Error('No JSON');
       const sections = await res.json();
