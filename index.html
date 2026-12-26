@@ -58,13 +58,21 @@
   <link rel="stylesheet" href="styles.css?v=20261225a" />
   <link rel="stylesheet" href="mobile.css?v=20261225a" media="(max-width: 720px)" />
   <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zozv9k2oqk");
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
   </script>
-  <script data-goatcounter="https://daft.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
   <!-- Barra de progreso de lectura -->
@@ -450,6 +458,22 @@
         <button id="footerReportBtn" class="link-btn" type="button" data-i18n="footerReport">Reportar error o sugerir guía →</button>
         <button id="footerSupportBtn" class="link-btn" type="button" data-i18n="footerSupport">♥ Apoyar el proyecto (Binance ID: 25299180)</button>
       </div>
+      <nav class="footer-links" aria-label="Índice rápido de guías WoW Forever" style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.08);font-size:12px;flex-wrap:wrap;gap:8px 14px;">
+        <a href="guias/mago/">Guía Mago</a>
+        <a href="guias/guerrero/">Guía Guerrero</a>
+        <a href="guias/cazador/">Guía Cazador</a>
+        <a href="guias/picaro/">Guía Pícaro</a>
+        <a href="guias/paladin/">Guía Paladín</a>
+        <a href="guias/brujo/">Guía Brujo</a>
+        <a href="guias/chaman/">Guía Chamán</a>
+        <a href="guias/druida/">Guía Druida</a>
+        <a href="guias/sacerdote/">Guía Sacerdote</a>
+        <a href="consumibles/">Consumibles y Encantamientos</a>
+        <a href="mazmorras/">34 Mazmorras</a>
+        <a href="talentos/">Calculadora Talentos</a>
+        <a href="macros/">Macros ES/EN</a>
+        <a href="hotfixes/">Hotfixes 1.60.1</a>
+      </nav>
     </footer>
   </div>
 
@@ -587,6 +611,6 @@
     <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261225a"></script>
+  <script type="module" src="app.js?v=20261226b"></script>
 </body>
 </html>

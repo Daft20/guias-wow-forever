@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Orco Chamán Elemental (1–60) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11…" />
+  <meta name="keywords" content="guia chamán wow forever, orco chamán wow forever, elemental (dps) wow forever, orco chaman elem" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/orco-chaman-elem/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía Orco Chamán Elemental (1–60) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/orco-chaman-elem/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía Orco Chamán Elemental (1–60) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Orco Chamán Elemental (1–60) — Guía WoW Forever", "description": "Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).", "url": "https://daft20.github.io/guias-wow-forever/guias/orco-chaman-elem/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Chamán", "item": "https://daft20.github.io/guias-wow-forever/guias/chaman/"}, {"@type": "ListItem", "position": 3, "name": "Orco Chamán Elemental (1–60)", "item": "https://daft20.github.io/guias-wow-forever/guias/orco-chaman-elem/"}]}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../chaman/">Guía Chamán</a> › Orco Chamán Elemental (1–60)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Chamán · Elemental (DPS)</span>
+        <span class="pill">Orco · Horda</span>
+        <span class="pill">Actualizada: 14 dic 2026</span>
+      </div>
+      <h1>Orco Chamán Elemental (1–60) — Guía WoW Forever</h1>
+      <p class="lead">Ráfaga elemental con Cadena de relámpagos y Descarga de relámpagos (7 dic: Llamada del trueno reduce 50 % el maná de Descarga y Cadena de relámpagos; 11 dic: elixires 1 h).</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=orco-chaman-elem">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Chamán">🧪 Consumibles</a>
+        
+      </div>
+      <div class="note-box"><strong>Mejor elección PvP:</strong> Reciedumbre (−20 % aturdimiento) te deja lanzar tus hechizos de ráfaga bajo presión.</div>
+    </section>
+    <article class="card"><h2>Presentación</h2><p>Elemental (1–60)</p><p>Actualizada con los hotfixes del 9, 10 y 11 de noviembre de 2026: tótems en Durotar, Sobrecarga de relámpagos corregida, armas imbuidas con</p><p>tótems de arma, árbol de talentos corregido y ahorro de oro.</p><p>Guía hecha para WoW: Forever (el nuevo servidor de Blizzard), parche 1.60.1, con los hotfixes verificados hasta el 14–15 de diciembre de 2026.</p><p>El servidor abrió el 4 de noviembre (build 1.60.1.70790). Versión anterior: revisada el 7 de noviembre. Esta revisión: 15 de noviembre de 2026.</p><p>Marcas: Blizzard notas oficiales · Comunidad bases de datos o guías de la comunidad · Propuesta recomendación de DaftPlay · ⚠ por</p><p>confirmar en tu cliente. Nombres de la base de datos de WoW Forever en español (Wowhead); tabla de equivalencias al final.</p><p>Revisión web vigente: 14 de diciembre de 2026 (incluye hotfixes del 1 al 14 dic y ajustes del mantenimiento 15 dic).</p></article><article class="card"><h2>Actualización oficial de Blizzard (16 al 18 dic 2026)</h2><p>Resumen rápido de los últimos hotfixes globales aplicados después de la revisión anterior de esta guía:</p><p>18 dic — Los buffs de campamento (Saco de dormir +3 % XP, Silla +2 % crítico y fogata) ya no se borran si recibes un buff de clase similar. — Pasan a valor 0 mientras dura el otro y vuelven solos al terminar.</p><p>17 dic — Herboristería entrega +100 % hierbas por nodo (+1–3 % Loto negro) y los enemigos sueltan el doble de pociones de maná. — Sube muchísimo la rentabilidad de farmear y baja el costo de consumibles.</p><p>16–17 dic — Barrow Deeps y Cima Hyjal reducen vida y daño entre 10 % y 40 % (Wild King bajó 40 %). — Transición a bandas Fase 1 más limpia al llegar al nivel 60.</p></article><article class="card"><h2>Novedades de Diciembre (1 al 15 dic 2026)</h2><p>Resumen oficial de todo lo que cambió entre el 1 y el 15 de diciembre de 2026 para Chamán y sistemas globales de WoW Forever:</p><p>Mejora y Elemental (7 dic): Arma vorágine suma hasta +9 % golpe con hechizos y +15 % daño en Descarga de relámpagos a 5 cargas; Llamada del trueno (Elemental) reduce un 50 % el costo de maná de Descarga y Cadena de relámpagos; Maestro de relámpagos baja a 2 min CD. — Blizzard 7 dic — En Mejora fallas menos tus descargas instantáneas y en Elemental gastas la mitad de maná.</p><p>Restauración (mant. 15 dic) y Tótem Viento Furioso (1 dic): Mareas vivas baja a 8 s de reutilización, mete un tick inicial al instante y sube al +50 % su bono a Sanación en cadena; Tótem Marea de maná da +25 % maná. El Tótem Viento Furioso ya suma bien su Poder de Ataque. — Blizzard 1 y 15 dic — Restauración gana muchísima respuesta en movimiento para Barrow Deeps y Cima Hyjal.</p><p>Aguante y combate global: cada punto de Aguante sobre 20 da 15 de salud (antes 10). En contrapartida, los enemigos de mundo abierto pegan +20 % más duro y en mazmorras 50+ un +10 %. — Blizzard 1 dic — Prioriza Aguante en tu equipo de leveo y no fuerces pulls grandes sin defensa o sanación.</p><p>Consumibles y elixires 1 hora: comida, vendas y pociones restauran +25 % más; los elixires de estadísticas de 30 min ahora duran 1 hora completa; Aguardiente de Invernalia pasa a 30 min; Frascos de banda cuestan ~33 % menos (20 hierbas y 6 aceites). — Blizzard 1 y 11 dic — Lleva siempre vendas, comida y elixires al día: rinden el doble de tiempo por el mismo oro.</p><p>Beneficios de mundo y Bandas Fase 1: los World Buffs llegan a las 6 capitales pero ya no cubren zonas 1–20. Desde el 9 dic abrieron Barrow Deeps (10J), Cima Hyjal (20J) y Onyxia (40J); el lunes 14 dic llega un rework retroactivo de botín de banda. — Blizzard 9–14 dic — No vendas ni desencantes piezas de banda de semana 1 (se mejoran solas) y limpia antes el Amuleto Pirodraco para Onyxia.</p></article><article class="card"><h2>Lo nuevo de esta versión</h2><p>Sobrecarga de relámpagos ahora hace el daño correcto con Descarga de relámpagos. — Blizzard 9 nov — Tu talento clave rinde lo que debe. Sin cambios en la build.</p><p>Chamán Mejora recortado: Golpe de tormenta a 100 % del daño de arma y 8 s de reutilización; Maña mental baja a 33/66/100 %; Arma vorágine da 20 % por acumulación y se activa 6-10 veces por minuto. — Blizzard 10 nov — No afecta a Elemental. Blizzard dijo que los cambios de Choque y Descarga de relámpagos pensados para Elemental empujaban a Mejora al equipo de Intelecto: el equipo de Intelecto y Poder con Hechizos vuelve a ser sobre todo tuyo, menos competencia al repartir botín.</p><p>Ahora puedes tener a la vez un arma imbuida y un tótem de arma (por ejemplo, Arma tótem Viento Furioso y Tótem Viento Furioso). — Blizzard 10 nov — En grupo, tu Tótem Viento Furioso ya no choca con las armas imbuidas de otro chamán.</p><p>Arreglado el rango 2 de Tótem lengua de Fuego, que no funcionaba. — Blizzard 11 nov — Útil para cuerpo a cuerpo del grupo; tú no lo necesitas para subir.</p><p>Rage of the Storm (recompensa de misión de chamán; nombre en español ⚠) ahora da 16 de Fuerza (antes Intelecto) y velocidad 3,6. — Blizzard 10 nov — Ya no es arma para Elemental.</p><p>Corrección de esta guía: el orden de talentos anterior ponía Ojo de la tormenta en el nivel 24, cuando esa fila pide 15 puntos (solo tenías 14). — Comunidad árbol del servidor — Nuevo orden validado en la sección 7.</p><p>Mazmorras: +50 % de experiencia por enemigo. Misiones de nivel 48 o más: ahora dan oro. Existen Prisión de Alcaz, Terraza del Modelador y Médula Inmortal (aparecen en los hotfixes del 9 nov). — Blizzard 9 y 10 nov — Subir por mazmorras rinde más; entrega tus misiones al momento.</p></article><article class="card"><h2>Novedades del 13 y 14 de noviembre</h2><p>Mazmorras: los enemigos de una mazmorra no dan experiencia a nadie del grupo si son triviales para alguno de sus miembros. El 14 de noviembre Blizzard lo suavizó: solo se anula cuando el jugador de más nivel está más de 12 niveles por encima del enemigo. — Blizzard 13 y 14 nov — Sube mazmorras con gente de nivel parecido. Un amigo muy por encima del grupo ya no te regala niveles.</p><p>Aturdimientos: se corrigió que los jugadores no tuvieran rendimientos decrecientes contra los aturdimientos de las criaturas, ni al aturdirlas ellos. — Blizzard 13 nov — Dos aturdimientos seguidos sobre el mismo objetivo duran menos; no cuentes con encadenarlos.</p><p>Objetos corregidos: el Anillo del Canalizador (Channeler&#x27;s Ring) da poder con hechizos en vez de espíritu, y la Banda bendita de luz (Blessed Band of Light) pierde su golpe. Nombres de objetos en inglés ⚠. — Blizzard 13 nov — Puedes cambiar la Banda bendita de luz por un Anillo del Canalizador con Pix Xizzix; el cambio no se puede deshacer.</p><p>Guía rápida de tótems en Durotar</p><p>Los 4 tótems se consiguen por misiones en los niveles 4 (Tierra), 10 (Fuego), 20 (Agua) y 30 (Aire). Para subir rápido, haz las dos primeras y deja la</p><p>de Agua para cuando te convenga.</p><p>1. Tótem de Tierra (nivel 4): en el Valle de los Retos habla con Canaga Clamatierras (42, 73), mata 2 Jabalíes viles, bebe la Sapta de tierra y sigue</p><p>el camino al suroeste hasta la Roca de los Espíritus (44, 76). Desbloquea</p></article><article class="card"><h2>3. Tótem de Agua (nivel 20): la misión más larga; no es obligatoria para subir.</h2><p>Coordenadas de la guía original; Questie las marca en el mapa. El 11 nov Blizzard devolvió a la bolsa los tótems que algunos chamanes perdieron por una caída del servidor.</p></article><article class="card"><h2>1. Lo que cambió para el Chamán en Forever</h2><p>Ya no existe Ráfaga de lava (eliminada el 2 nov). El daño pasa a los relámpagos. Blizzard</p><p>Descarga de relámpagos: más daño base en todos los rangos y 2,5 s de lanzamiento base (antes 3). Blizzard</p><p>Sobrecarga de relámpagos (3/3): 30 % de probabilidad de lanzar un segundo rayo con la mitad del daño, gratis y sin amenaza. Daño</p><p>corregido el 9 nov. Blizzard</p><p>Maestría de Relámpago (talento final): 15 s con Descarga de relámpagos 0,5 s más rápida y sin reutilización en</p><p>Cadena de relámpagos;</p><p>3 min. Comunidad</p><p>Vinculado a la tierra: tu Tótem Nexo Terrestre inmoviliza a los enemigos cercanos 5 s al colocarlo.</p></article><article class="card"><h2>2. Poderes raciales de Orco</h2><p>Furia sangrienta — Activa · 15 s · 2 min — +10 % de Poder de Ataque y Poder con Hechizos, sin reducir la curación recibida Blizzard.</p><p>Trizar maldición — Activa · 3 min — Quita maldiciones y terrores; −5 % de daño mágico 8 s Comunidad.</p><p>Firmeza — Pasiva — −20 % de duración de aturdimientos Blizzard.</p><p>Ordenar (+5 % de daño a mascotas) solo afecta a Cazadores y Brujos.</p></article><article class="card"><h2>3. Catálogo de poderes</h2><p>Descarga de relámpagos — 1, 8, 14, 20, 26, 32, 38, 44, 50, 56 — Tu hechizo principal. 2,5 s de lanzamiento, menos con Prontitud elemental.</p><p>Cadena de relámpagos — 32, 40, 48, 56 — Salta entre objetivos; sin reutilización durante Maestría de Relámpago.</p><p>Choque de llamas — 10, 18, 28, 40, 52, 60 — Tu daño periódico más eficiente; dura más con Llamada de la llama.</p><p>Nova de Fuego — 12, 22, 32, 42, 52 — Hechizo propio contra grupos.</p><p>Choque de tierra — Rango 1 al nivel 4 — Interrumpe por casi 0 de maná.</p><p>Escudo de agua (talento de Restauración) — Requiere nivel 20 y 10 puntos en Restauración — 0 de maná; 2 % de maná máximo por esfera.</p><p>Maestría de Relámpago (talento final) — Nivel 40 — Ver sección 1.</p><p>Lobo fantasmal y Regreso totémico — Nivel 20 — Lobo para correr; Regreso totémico recoge tus tótems al terminar.</p></article><article class="card"><h2>4. Rotación del 1 al 60</h2><p>Niveles 1 a 20</p><p>Arma comerrocas y</p><p>Escudo de relámpagos.</p><p>2. Abre con 2</p><p>Descarga de relámpagos mientras el monstruo se acerca, luego</p><p>Choque de llamas.</p><p>3. Con dos o más enemigos, planta</p><p>Tótem abrasador y termina a golpes de arma para regenerar maná con Espíritu.</p></article><article class="card"><h2>5. Armas y escudos clave</h2><p>Mazmorras confirmadas por Blizzard: Cuevas de los Lamentos, Cavernas de Brazanegra, Sima Ígnea, Monasterio Escarlata, Zul&#x27;Farrak, Profundidades de Roca Negra y</p><p>nuevas como The Drowned City, Blackmaw Hold, Excavation Site: Wetlands, Alcaz Prison, The Shaper&#x27;s Terrace y Deathless Marrow (hotfixes del 6 y 9 nov). Krol&#x27;dok</p><p>Stronghold sigue sin confirmar ⚠.</p><p>10–17 — Bastón o maza de Orgrimmar / Los Baldíos — Misiones de Sima Ígnea.</p><p>18 — Bastón creciente (25,4 DPS) — Misión Líderes del Colmillo, Cuevas de los Lamentos.</p><p>24–27 — Rod of the Sleepwalker / escudo de Brazanegra — Cavernas de Brazanegra.</p><p>34–39 — Daga hipnótica + orbe o escudo — Monasterio Escarlata.</p><p>44–52 — Gahz&#x27;rilla Fang y armas de Zul&#x27;Farrak — Zul&#x27;Farrak.</p><p>55–60 — Armas pre-BiS — Profundidades de Roca Negra y Blackmaw Hold.</p></article><article class="card"><h2>6. Ahorro de oro: qué comprar y qué no</h2><p>Entrenar todo del 1 al 60 cuesta unos 206-207 de oro. Visita al instructor en los niveles clave (4, 6, 8, 10, 12, 14, 18, 20, 22, 26, 28, 32, 38, 40, 44, 48,</p><p>50, 52, 56 y 60).</p><p>Descarga de relámpagos, Cadena de relámpagos, Choque de llamas, Nova de Fuego — Todos los rangos — El 100 % de tu daño.</p><p>Onda de curación, Escudo de relámpagos, Tótem abrasador, Tótem Fuente de maná — Todos los rangos — Curación y maná.</p><p>Lobo fantasmal, Regreso totémico, Purgar — Rango único (Purgar: rango 1 hasta el 32) — Basta para su función.</p><p>Choque de tierra, Choque de Escarcha — Solo rango 1 — Cortar o frenar casi sin maná.</p><p>Arma comerrocas — Hasta el rango 3 (nv. 16) — Desde el 20 matas con relámpagos.</p><p>No compres: Arma tótem Viento Furioso, Arma lengua de Fuego, Arma Estigma de Escarcha, Onda inferior de curación, Tótem Garra de piedra y Tótem piel de piedra (rango 2+), Tótem centinela, Tótem muro de viento, Visión lejana — Ningún rango — Ahorras todo ese oro.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>Ráfaga (Furia sangrienta + Maestría de Relámpago)</h3><pre>#showtooltip Maestría de Relámpago
+/cast Furia sangrienta
+/cast Maestría de Relámpago</pre><h3>Corte barato</h3><pre>#showtooltip Choque de tierra
+/stopcasting
+/cast Choque de tierra(Rango 1)</pre><h3>Tótem Nexo Terrestre y Nova de Fuego</h3><pre>#showtooltip Nova de Fuego
+/castsequence reset=10 Tótem Nexo Terrestre, Nova de Fuego</pre><h3>Apertura eficiente</h3><pre>#showtooltip Choque de llamas
+/castsequence reset=6 Choque de llamas, Tótem abrasador</pre></article>
+    <h2>Otras guías de Chamán en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../enano-chaman-mejora/"><div class="item-title">Enano Chamán Mejora (1–60)</div><div class="item-meta">Enano · Mejora (DPS)</div></a><a class="item" href="../orco-chaman-mejora/"><div class="item-title">Orco Chamán Mejora (1–60)</div><div class="item-meta">Orco · Mejora (DPS)</div></a><a class="item" href="../cielonato-chaman-mejora/"><div class="item-title">Cielonato Formavientos Chamán Mejora (1–60)</div><div class="item-meta">Cielonato Formavientos · Mejora (DPS)</div></a><a class="item" href="../orco-chaman-rest/"><div class="item-title">Orco Chamán Restauración (1–60)</div><div class="item-meta">Orco · Restauración (Sanador)</div></a><a class="item" href="../enano-chaman-elem/"><div class="item-title">Enano Chamán Elemental (1–60)</div><div class="item-meta">Enano · Elemental (DPS)</div></a><a class="item" href="../enano-chaman-rest/"><div class="item-title">Enano Chamán Restauración (1–60)</div><div class="item-meta">Enano · Restauración (Sanador)</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

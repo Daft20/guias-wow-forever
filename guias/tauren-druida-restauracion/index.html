@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Tauren Druida Restauración — Sanador (1–60) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso…" />
+  <meta name="keywords" content="guia druida wow forever, tauren druida wow forever, restauración (sanador) wow forever, tauren druida restauracion" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/tauren-druida-restauracion/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía Tauren Druida Restauración — Sanador (1–60) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/tauren-druida-restauracion/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía Tauren Druida Restauración — Sanador (1–60) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Tauren Druida Restauración — Sanador (1–60) — Guía WoW Forever", "description": "Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.", "url": "https://daft20.github.io/guias-wow-forever/guias/tauren-druida-restauracion/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Druida", "item": "https://daft20.github.io/guias-wow-forever/guias/druida/"}, {"@type": "ListItem", "position": 3, "name": "Tauren Druida Restauración — Sanador (1–60)", "item": "https://daft20.github.io/guias-wow-forever/guias/tauren-druida-restauracion/"}]}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../druida/">Guía Druida</a> › Tauren Druida Restauración — Sanador (1–60)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Druida · Restauración (Sanador)</span>
+        <span class="pill">Tauren · Horda</span>
+        <span class="pill">Actualizada: 23 dic 2026</span>
+      </div>
+      <h1>Tauren Druida Restauración — Sanador (1–60) — Guía WoW Forever</h1>
+      <p class="lead">Guía maestra de Tauren Druida Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Mulgore → 60, raciales (Pisotón de guerra, Aguante), rotación paso a paso, talentos druida-restauracion sincronizados con Ventana N y 7 macros ES/EN.</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=tauren-druida-restauracion">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Druida">🧪 Consumibles</a>
+        
+      </div>
+      <div class="note-box"><strong>Mejor elección PvP:</strong> Pisotón de guerra (2 s en área) te regala el casteo libre para salvarte o escapar con +5 % vida.</div>
+    </section>
+    <article class="card"><h2>Presentación</h2><p>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Tauren Druida Restauración — Sanador (1–60)</p><p>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</p><p>Guía maestra de Tauren Druida Restauración (Sanador) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). El sanador más jugado de diciembre en WoW Forever (11/0/40): Floración, Arreglo rápido, Crecimiento salvaje y regeneración sin parar con Refracción.</p></article><article class="card"><h2>Novedades oficiales de Blizzard (1 al 18 dic 2026)</h2><p>Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):</p><p>Campamentos, Herboristería y elixires (11–18 dic): los buffs de campamento ya no se borran con Marca de lo Salvaje, las hierbas rinden x2 y los elixires de Espíritu/Intelecto duran 1 hora. — Blizzard 11–18 dic — Más Espíritu significa más sanación directa de Floración al expirar tus HoTs.</p><p>Base de diciembre (1 dic): Aguante sube a 15 HP/pto y el daño en mazmorras 50+ sube un 10 %. — Blizzard 1 dic — Crecimiento salvaje y Rejuvenecimiento preventivo brillan más que nunca en bandas.</p><p>Buffs de campamento (18 dic): ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar). — Blizzard 18 dic — Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo.</p><p>Economía y Herboristería (17 dic): Herboristería entrega +100 % hierbas por nodo y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná. — Blizzard 17 dic — Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná.</p><p>Nerfs Fase 1 (16–17 dic): Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic). — Blizzard 16–17 dic — La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS.</p><p>Base de diciembre (1–11 dic): Aguante da 15 HP por punto sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran 1 hora (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic). — Blizzard 1–11 dic — Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales.</p></article><article class="card"><h2>1. Comparativa de ramas de Druida en Forever</h2><p>Así rinde Restauración (Sanador) frente al resto de ramas de Druida en la versión 1.60.1:</p><p>Restauración (Sanador) — B (en solitario) / S (en grupo) — S+ — S+ — El rey actual de la sanación en grupo gracias a Crecimiento salvaje y Floración (Mobalytics Devil 22 dic).</p><p>Feral (Oso / Gato) — S+ — S — S — Puedes subir en Feral hasta el 40–50 y pasar a Restauración sin coste elevado, o subir directo curando mazmorras.</p><p>Equilibrio (DPS) — A — A — A — Buen daño con Eclipse y aura de +3 % crítico con hechizos.</p></article><article class="card"><h2>2. Hoja de ruta del nivel 1 al 60 (Tauren · Mulgore)</h2><p>Tu punto de partida es Mulgore y tu capital principal es Cima del Trueno. Maestros de armas clave: Ansekhwa (Cima del Trueno: mazas 1M/2M, bastones, armas de fuego) y Hanashi (Orgrimmar: hachas, arcos).</p><p>1–9 — Cólera, Fuegolunar (4), Rejuvenecimiento (4), Espinas (6), Enredaderas (8) — En niveles bajos mata con Cólera + Fuegolunar y cúrate con Rejuvenecimiento.</p><p>10–19 — Corazón de lo Salvaje 5/5 + Naturalista 5/5 — Naturalista te da +10 % daño en solitario y reduce 0.5 s el casteo de Toque de sanación y Crecimiento salvaje.</p><p>20–29 — Floración (20), Regalo de la Naturaleza (25), Arreglo rápido (26), Rejuvenecimiento mejorado (29) — Al 20 tus HoTs rematan con un estallido curativo igual al 100 % de tu Espíritu. Al 26 tienes cura instantánea masiva.</p><p>30–41 — Rapidez de la Naturaleza (30), Espíritu vivo (33), Refracción (36), Recrecimiento mejorado (41) — Nunca te quedas sin maná lanzando hechizos y Recrecimiento salta crítico más de la mitad de las veces.</p><p>42–53 — Crecimiento salvaje (42), Génesis (47), Majestuosidad (49), Brillo lunar (52), Esplendor (53) — Tu herramienta más rota de Forever: cura a todo el grupo al instante durante 7 s y Esplendor alarga tus HoTs.</p><p>54–60 — Enfoque de la naturaleza (58) + Espíritu sosegado (60) — Cierre exacto 11/0/40 de Mobalytics ( Devil, 22 dic 2026) listo para Barrow Deeps y Cima Hyjal.</p></article><article class="card"><h2>3. Tus 4 poderes raciales (Tauren) y sinergia con Restauración (Sanador)</h2><p>Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Tauren (Horda):</p><p>Pisotón de guerra — Activa (2 min CD): aturde hasta 5 enemigos en 8 m durante 2 s, ideal como corte o respiro para curar. — Aturde hasta 5 enemigos en 8 m durante 2 s. Úsalo como corte de hechizos o respiro defensivo.</p><p>Aguante — +5 % de salud total (escala enorme con el cambio a 15 HP por punto de Aguante del 1 dic). — +5 % salud total, todavía más valioso tras el cambio del 1 dic a 15 HP por punto de Aguante.</p><p>Cultivo — Te permite duplicar una hierba cercana aunque no tengas Herboristería, multiplicando ingresos. — Duplica una hierba cercana aunque no tengas Herboristería, sumado al x2 del 17 dic.</p><p>Correr planicies — Aumenta un +2 % la velocidad cada 5 s corriendo hasta +60 %, ahorrando horas antes de la montura del 40. — Sube tu velocidad de carrera hasta +60 % antes de comprar la montura del 40.</p><p>Comparativa rápida entre las razas de la Horda que pueden jugar Druida:</p><p>Tauren (tu raza) — Pisotón de guerra — Pisotón de guerra, Aguante, Cultivo — Mulgore</p><p>Cielonato Formavientos — Visión cielonata — Bendición del viento, Visión cielonata, Caminar sobre el aire — Isla de Zephras</p></article><article class="card"><h2>4. Lo que cambió en WoW Forever para Druida Restauración (Sanador)</h2><p>• Floración añade una sanación final automática igual al 100 % de tu Espíritu cuando termina Rejuvenecimiento o Recrecimiento (50 % si lo disipan).</p><p>• Crecimiento salvaje (talento final de Restauración) cura al grupo entero en 43.5 m durante 7 s con ticks decrecientes.</p><p>• Arreglo rápido consume un HoT activo para curar al instante toda su duración restante.</p><p>• Esplendor de la naturaleza en Equilibrio alarga Rejuvenecimiento (+3 s) y Recrecimiento (+6 s), multiplicando tu eficiencia.</p></article><article class="card"><h2>5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)</h2><p>Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:</p><p>Subida 1–39 (en solitario o mazmorras)</p><p>En solitario usa Cólera + Fuegolunar + Espinas (Naturalista suma +10 % daño). En mazmorras mantén Rejuvenecimiento sobre el tanque y cura picos con Recrecimiento.</p><p>Prioridad de sanación al tanque (Nv. 42–60)</p><p>Mantén Rejuvenecimiento siempre activo (activa Floración al acabar). Si recibe daño fuerte: Recrecimiento → Arreglo rápido (si baja de 40 %) → Toque de sanación R4–R6 para ahorrar maná.</p><p>Daño a grupo / banda (AoE)</p><p>Tira Crecimiento salvaje al grupo más tocado en cada enfriamiento, reparte Rejuvenecimiento en 2–3 objetivos y guarda Rapidez de la Naturaleza + Toque de sanación máximo o Tranquilidad para emergencias.</p></article><article class="card"><h2>6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)</h2><p>Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Druida) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.</p><p>10–14 — Restauración — Corazón de lo Salvaje (5/5) — Aumenta un 10% tu intelecto. Además, mientras estás en forma de oso o de oso temible, tu aguante aumenta un 20%, y mientras estás en forma felina, tu fuerza aumenta un 10%.</p><p>15–19 — Restauración — Naturalista (5/5) — Reduce 0.5 s el tiempo de lanzamiento de tu hechizo Toque de sanación y Crecimiento salvaje y aumenta un 10% todo el daño que infliges.</p><p>20 — Restauración — Floración (1/1) — Cuando finaliza la duración de tus hechizos Rejuvenecimiento o Recrecimiento, el objetivo recupera un 100% de salud equivalente de tu Espíritu. Si cualquiera de los dos hechizos se disipa, el objetivo recupera en su lugar un 50% de tu Espíritu.</p><p>21–25 — Restauración — Regalo de la Naturaleza (5/5) — Aumenta un 10% el efecto de todos tus hechizos de sanación.</p><p>26 — Restauración — Arreglo rápido (1/1) — Sana al instante a un objetivo con uno de tus efectos de Rejuvenecimiento o de Recrecimiento activos una cantidad equivalente a la duración total del efecto periódico.</p><p>27–29 — Restauración — Rejuvenecimiento mejorado (3/3) — Aumenta en un 15% el efecto de tu hechizo de Rejuvenecimiento.</p><p>30 — Restauración — Rapidez de la Naturaleza (1/1) — Tu próximo hechizo de Naturaleza se convertirá en un hechizo de lanzamiento instantáneo.</p><p>31–33 — Restauración — Espíritu vivo (3/3) — Aumenta un 15% tu espíritu.</p></article><article class="card"><h2>7. Estadísticas, equipo recomendado y armas/pre-BiS</h2><p>• Prioridad de estadísticas: Poder de sanación → Espíritu (multiplica Floración y Refracción) → Intelecto → Aguante.</p><p>• En Forever un buen Espíritu vale oro porque se transforma en sanación directa gratis cada vez que acaba Rejuvenecimiento o Recrecimiento.</p><p>• Equipo clave: telas y cueros «del Búho» o «del Invocador» al subir, piezas de Pre-BiS de Stratholme, La Masacre y Profundidades de Roca Negra al 60.</p><p>• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.</p></article><article class="card"><h2>8. Ahorro de oro en el instructor (qué entrenar y qué saltar)</h2><p>No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:</p><p>Entrenar siempre — Rejuvenecimiento, Recrecimiento, Toque de sanación (rangos medios para ahorro y máximo para picos), Marca de lo Salvaje, Estimular, Quitar maldición y Curar veneno.</p><p>Solo rango 1 — Espinas (si solo curas), Enredaderas y Fuego feérico.</p><p>Saltar al subir — Habilidades de Forma de oso o Forma felina de rango alto si ya decidiste subir curando mazmorras.</p><p>Montura Nv. 40 — Kodo en Mulgore (Nv. 40)</p></article><article class="card"><h2>9. Profesiones, consumibles de 1 hora y equipo de campamento</h2><p>• Profesiones recomendadas para Tauren: Herboristería + Alquimia (Cultivo duplica hierbas cercanas encima del x2 del 17 dic = oro rápido).</p><p>• Consumibles y campamento: Aceite de maná brillante, pociones de maná (ahora sueltan el doble desde el 17 dic), elixir de Espíritu de 1 h y comida de Espíritu/Aguante..</p><p>• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.</p></article><article class="card"><h2>10. Ruta de zonas 1–60 para Tauren (Horda)</h2><p>Ruta propia saliendo de Mulgore hacia Cima del Trueno, optimizada para aprovechar tus raciales y mazmorras de la Horda:</p><p>1–12 — Mulgore — Campamento Narache → Poblado Pezuña de Sangre → Cima del Trueno. Aprovecha Correr planicies en los tramos largos.</p><p>12–21 — Los Baldíos (norte) — El Cruce, Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22) te equipan sin salir de Kalimdor.</p><p>21–28 — Los Baldíos (sur) → Sierra Espolón / Vallefresno — Misiones encadenadas y Castillo de Colmillo Oscuro (22–26) / Brazanegra (23–25).</p><p>28–35 — Mil Agujas → Laderas de Trabalomas / Arathi — Salinas de Mil Agujas y alas de Monasterio Escarlata (30–40).</p><p>35–42 — Vega de Tuercespina → Desolace / Feralas — Recoge cada hierba extra con Cultivo para financiar tu equitación sin esfuerzo.</p><p>42–50 — Tanaris → Feralas → Tierras del Interior — Zul&#x27;Farrak (42–48) y misiones de nivel 48+ por oro directo.</p><p>50–60 — Cráter de Un&#x27;Goro → Frondavil → Tierras de la Peste — Pre-BiS en Profundidades de Roca Negra, Stratholme, Cima Hyjal y Barrow Deeps.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>Pisotón de guerra (aturdir 2 s en área 8 m)</h3><pre>#showtooltip Pisotón de guerra
+/cast Pisotón de guerra</pre><h3>Crecimiento salvaje con cursor (@mouseover)</h3><pre>#showtooltip Crecimiento salvaje
+/cast [@mouseover,help,nodead][@player] Crecimiento salvaje</pre><h3>Rejuvenecimiento con cursor</h3><pre>#showtooltip Rejuvenecimiento
+/cast [@mouseover,help,nodead][@player] Rejuvenecimiento</pre><h3>Emergencia (Rapidez de la Naturaleza + Toque curativo)</h3><pre>#showtooltip Rapidez de la Naturaleza
+/cast Rapidez de la Naturaleza
+/cast [@mouseover,help,nodead][@player] Toque de sanación</pre><h3>Arreglo rápido con cursor</h3><pre>#showtooltip Arreglo rápido
+/cast [@mouseover,help,nodead][@player] Arreglo rápido</pre><h3>Estimular propio o aliado bajo el cursor</h3><pre>#showtooltip Estimular
+/cast [@mouseover,help,nodead][@player] Estimular</pre></article>
+    <h2>Otras guías de Druida en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../tauren-druida-feral/"><div class="item-title">Tauren Druida Feral (1–60)</div><div class="item-meta">Tauren · Feral (Oso / Gato)</div></a><a class="item" href="../elfo-druida-feral/"><div class="item-title">Elfo de la Noche Druida Feral (1–60)</div><div class="item-meta">Elfo de la Noche · Feral (Oso / Gato)</div></a><a class="item" href="../cielonato-alianza-druida-feral/"><div class="item-title">Cielonato Orden Eminente Druida Feral (1–60)</div><div class="item-meta">Cielonato Orden Eminente · Feral (Oso / Gato)</div></a><a class="item" href="../cielonato-horda-druida-feral/"><div class="item-title">Cielonato Formavientos Druida Feral (1–60)</div><div class="item-meta">Cielonato Formavientos · Feral (Oso / Gato)</div></a><a class="item" href="../elfo-druida-restauracion/"><div class="item-title">Elfo de la Noche Druida Restauración — Sanador (1–60)</div><div class="item-meta">Elfo de la Noche · Restauración (Sanador)</div></a><a class="item" href="../cielonato-alianza-druida-restauracion/"><div class="item-title">Cielonato Orden Eminente Druida Restauración — Sanador (1–60)</div><div class="item-meta">Cielonato Orden Eminente · Restauración (Sanador)</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>5 Macros Obligatorias WoW Forever (ES / EN) | DaftPlay</title>
+  <meta name="description" content="Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota)." />
+  <meta name="keywords" content="macros wow forever, macros obligatorias wow forever, macros español ingles wow forever, startattack mouseover wow forever" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/macros/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="5 Macros Obligatorias WoW Forever (ES / EN) | DaftPlay" />
+  <meta property="og:description" content="Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota)." />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/macros/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="5 Macros Obligatorias WoW Forever (ES / EN) | DaftPlay" />
+  <meta name="twitter:description" content="Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota)." />
+  <link rel="icon" type="image/png" href="../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "5 Macros Obligatorias WoW Forever (ES / EN) | DaftPlay", "description": "Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota).", "url": "https://daft20.github.io/guias-wow-forever/macros/", "inLanguage": "es"}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../">
+        <img src="../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Inicio</a>
+        <a href="../consumibles/">Consumibles</a>
+        <a href="../mazmorras/">Mazmorras</a>
+        <a href="../talentos/">Talentos</a>
+        <a href="../macros/">Macros</a>
+        <a href="../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../">Inicio</a> › Macros</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">WoW Forever · Parche 1.60.1</span>
+        <span class="pill">100 % gratis en español</span>
+      </div>
+      <h1>Macros Obligatorias WoW Forever (ES / EN)</h1>
+      <p class="lead">Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota).</p>
+      <div class="cta-row">
+        <a class="cta" href="../#macros">⌨ Abrir modal interactivo y copiar en 1 clic →</a>
+        
+      </div>
+    </section>
+    <article class="card"><div class="pills"><span class="pill pill-gold">MACRO #1 · MELEE Y APERTURA</span></div><h2>Ataque automático integrado (Guerrero, Paladín, Pícaro, Chamán, Druida)</h2><p>Evita quedarte mirando al enemigo sin pegar golpes blancos cuando aún te faltan 2 puntos de ira, energía o maná. En Pícaro añade Robar automático al abrir en sigilo.</p><h3>Guerrero Armas (Golpe mortal)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Golpe mortal
+/startattack
+/cast Golpe mortal</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Mortal Strike
+/startattack
+/cast Mortal Strike</pre></div></div><h3>Pícaro (Robar en sigilo + Golpe siniestro)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Golpe siniestro
+/cast [stealth] Robar
+/startattack
+/cast Golpe siniestro</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Sinister Strike
+/cast [stealth] Pick Pocket
+/startattack
+/cast Sinister Strike</pre></div></div><h3>Paladín (Golpe Sagrado) / Chamán (Golpe de tormenta)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Golpe Sagrado
+/startattack
+/cast Golpe Sagrado</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Holy Strike
+/startattack
+/cast Holy Strike</pre></div></div></article><article class="card"><div class="pills"><span class="pill pill-gold">MACRO #2 · CURAR, ESCUDAR O CORTAR SIN SOLTAR AL JEFE</span></div><h2>Mouseover inteligente (@mouseover)</h2><p>Pasa el cursor por encima de la barra de tu aliado (para escudar o curar) o sobre otro enemigo (para cortar o provocar) sin perder jamás tu objetivo principal.</p><h3>Sacerdote / Healer (Escudo o cura al pasar el ratón)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Palabra de poder: escudo
+/cast [@mouseover,help,nodead][] Palabra de poder: escudo</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Power Word: Shield
+/cast [@mouseover,help,nodead][] Power Word: Shield</pre></div></div><h3>Cortar o Provocar al cursor (Choque de tierra / Irritar)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Choque de tierra
+/stopcasting
+/cast [@mouseover,harm,nodead][] Choque de tierra</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Earth Shock
+/stopcasting
+/cast [@mouseover,harm,nodead][] Earth Shock</pre></div></div></article><article class="card"><div class="pills"><span class="pill pill-gold">MACRO #3 · CERO TRABAS EN VARITA E INMUNIDAD</span></div><h2>Varita continua (!Disparar) y Doble Toque (/cancelaura)</h2><p>El signo ! impide que machacar la tecla apague tu varita o arco. Y /cancelaura te deja entrar y salir de Bloqueo de hielo o Escudo divino con la misma tecla.</p><h3>Mago / Sacerdote / Brujo (Varita sin cancelarse)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Disparar
+/cast !Disparar</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Shoot
+/cast !Shoot</pre></div></div><h3>Mago (Bloqueo de hielo entrar/salir) · Paladín (Escudo divino)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Bloqueo de hielo
+/cancelaura Bloqueo de hielo
+/cast Bloqueo de hielo</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Ice Block
+/cancelaura Ice Block
+/cast Ice Block</pre></div></div></article><article class="card"><div class="pills"><span class="pill pill-gold">MACRO #4 · RÁFAGA EXPLOSIVA EN 1 TECLA (0 GCD)</span></div><h2>Racial activa + Abalorio (ranura 13) + Golpe principal</h2><p>Las raciales activas de Forever (Furia sangrienta, Iracundia, Luz de Elune) y el abalorio superior (/use 13) no consumen tiempo global: se encienden todos al instante en un solo toque.</p><h3>Orco Guerrero (Furia sangrienta + Abalorio + Golpe mortal)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Golpe mortal
+/cast Furia sangrienta
+/use 13
+/cast Golpe mortal</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Mortal Strike
+/cast Blood Fury
+/use 13
+/cast Mortal Strike</pre></div></div><h3>Trol / Elfo (cambia Furia sangrienta por Iracundia o Luz de Elune)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Fogonazo
+/cast Iracundia
+/use 13
+/cast Fogonazo</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Flamestrike
+/cast Berserking
+/use 13
+/cast Flamestrike</pre></div></div></article><article class="card"><div class="pills"><span class="pill pill-gold">MACRO #5 · CONTROL DE MASCOTA Y REINICIO REAL</span></div><h2>Mascota en segundo 0 y Fingir muerte sin traición</h2><p>Manda a tu mascota al instante con tu primer disparo y frena tanto tu ataque como el de tu mascota cuando tiras Fingir muerte para que el combate se reinicie de verdad.</p><h3>Cazador / Brujo (Apertura automática con mascota)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Disparo automático
+/petattack
+/cast !Disparo automático</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Auto Shot
+/petattack
+/cast !Auto Shot</pre></div></div><h3>Cazador (Fingir muerte limpio)</h3><div class="macro-pair"><div><div class="macro-label">Español (ES)</div><pre>#showtooltip Fingir muerte
+/stopattack
+/petfollow
+/cast Fingir muerte</pre></div><div><div class="macro-label">English (EN)</div><pre>#showtooltip Feign Death
+/stopattack
+/petfollow
+/cast Feign Death</pre></div></div></article>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Trol Cazador Dominio de Bestias (1–60) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a…" />
+  <meta name="keywords" content="guia cazador wow forever, trol cazador wow forever, dominio de bestias wow forever, trol cazador bm" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/trol-cazador-bm/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía Trol Cazador Dominio de Bestias (1–60) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/trol-cazador-bm/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía Trol Cazador Dominio de Bestias (1–60) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trol Cazador Dominio de Bestias (1–60) — Guía WoW Forever", "description": "Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.", "url": "https://daft20.github.io/guias-wow-forever/guias/trol-cazador-bm/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Cazador", "item": "https://daft20.github.io/guias-wow-forever/guias/cazador/"}, {"@type": "ListItem", "position": 3, "name": "Trol Cazador Dominio de Bestias (1–60)", "item": "https://daft20.github.io/guias-wow-forever/guias/trol-cazador-bm/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Trol Cazador Dominio de Bestias (1–60) · WoW Forever | DaftPlay", "description": "Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.", "thumbnailUrl": "https://i.ytimg.com/vi/PZ137y4aLE8/hqdefault.jpg", "embedUrl": "https://www.youtube.com/embed/PZ137y4aLE8", "uploadDate": "2026-12-01"}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../cazador/">Guía Cazador</a> › Trol Cazador Dominio de Bestias (1–60)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Cazador · Dominio de Bestias</span>
+        <span class="pill">Trol · Horda</span>
+        <span class="pill">Actualizada: 23 dic 2026</span>
+      </div>
+      <h1>Trol Cazador Dominio de Bestias (1–60) — Guía WoW Forever</h1>
+      <p class="lead">Guía maestra de Trol Cazador Dominio de Bestias (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos cazador-bm sincronizados con Ventana N y 6 macros ES/EN.</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=trol-cazador-bm">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Cazador">🧪 Consumibles</a>
+        <a class="cta-sec" href="https://www.youtube.com/watch?v=PZ137y4aLE8" target="_blank" rel="noopener">▶ Video en YouTube</a>
+      </div>
+      
+    </section>
+    <article class="card"><h2>Presentación</h2><p>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Cazador Dominio de Bestias (1–60)</p><p>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</p><p>Guía maestra de Trol Cazador Dominio de Bestias (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). La clase más cómoda y rápida para subir en solitario (31/20/0): mascota tanque con +15 % vida, Invocar halcón y Cólera de las bestias.</p></article><article class="card"><h2>Novedades oficiales de Blizzard (1 al 18 dic 2026)</h2><p>Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):</p><p>Ajustes de diciembre (4–18 dic): recortes JcJ a Disparo Arcano (−30 %), Salva (30 s CD) y Halcones (−25 %), más corrección a Trampa explosiva y de escarcha (10 dic). — Blizzard 4–10 dic — En mundo abierto sigues volando gracias a tu mascota con 115 % de vida.</p><p>Base de diciembre (1–18 dic): elixires duran 1 h, comida/vendas +25 % y buffs de campamento sin pisarse. — Blizzard 1–18 dic — Vigila Aliviar mascota en pulls dobles por el +20 % daño enemigo.</p><p>Buffs de campamento (18 dic): ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar). — Blizzard 18 dic — Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo.</p><p>Economía y Herboristería (17 dic): Herboristería entrega +100 % hierbas por nodo y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná. — Blizzard 17 dic — Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná.</p><p>Nerfs Fase 1 (16–17 dic): Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic). — Blizzard 16–17 dic — La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS.</p><p>Base de diciembre (1–11 dic): Aguante da 15 HP por punto sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran 1 hora (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic). — Blizzard 1–11 dic — Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales.</p></article><article class="card"><h2>1. Comparativa de ramas de Cazador en Forever</h2><p>Así rinde Dominio de Bestias frente al resto de ramas de Cazador en la versión 1.60.1:</p><p>Dominio de Bestias — S+ — S — A+ — La subida más fácil y segura de WoW Forever del 1 al 60.</p><p>Puntería (DPS) — S — S+ — S+ — Mayor daño personal y aura de grupo en nivel 60 con Disparo de francotirador.</p><p>Supervivencia — A — A — A — Brilla en control JcJ y combate híbrido.</p></article><article class="card"><h2>2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)</h2><p>Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).</p><p>1–9 — Sube rápido hasta el 10 con auto-disparo y Picadura de serpiente — No pierdas tiempo buscando mascota antes del nivel 10.</p><p>10–19 — Cadena de Domar la bestia (10) → doma Jabalí, Felino o Ave rapaz — Entrena Aspectos letales 5/5 y Fuego enfocado 2/2.</p><p>20–29 — Aspecto del guepardo (20), Invocar halcón (28) — Mantén hasta 2 halcones en peleas largas.</p><p>30–40 — Fingir muerte (30), Intimidación (33), Cólera de las bestias (40) — Tu mascota se vuelve imparable con +50 % daño durante 18 s.</p><p>41–60 — Puntería 20 pts: Ataques letales 5/5, Afinar la puntería 5/5, Disparos mortales 5/5 — Cierre 31/20/0 con Intelecto convertido en Poder de Ataque.</p></article><article class="card"><h2>3. Tus 4 poderes raciales (Trol) y sinergia con Dominio de Bestias</h2><p>Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):</p><p>Iracundia — Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos. — +10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes.</p><p>Regeneración rápida — Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas). — Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas.</p><p>Regeneración — +20 % de regeneración de salud pasiva, con 20 % activo incluso en combate. — +20 % regeneración de vida pasiva (20 % activa incluso peleando).</p><p>Matanza de bestias — +5 % de daño infligido contra Bestias durante todo el 1–60. — +5 % daño contra Bestias durante toda tu ruta de leveo.</p><p>Comparativa rápida entre las razas de la Horda que pueden jugar Cazador:</p><p>Orco — Furia sangrienta — Furia sangrienta, Firmeza, Trizar maldición — Durotar</p><p>Tauren — Pisotón de guerra — Pisotón de guerra, Aguante, Cultivo — Mulgore</p><p>Trol (tu raza) — Iracundia — Iracundia, Regeneración rápida, Regeneración — Durotar</p><p>Cielonato Formavientos — Visión cielonata — Bendición del viento, Visión cielonata, Caminar sobre el aire — Isla de Zephras</p></article><article class="card"><h2>4. Lo que cambió en WoW Forever para Cazador Dominio de Bestias</h2><p>• Invocar halcón (28) aporta daño continuo brutal y escala con Ferocidad y Furia desatada.</p><p>• Flechas y balas ya no se ligan al recogerlas: compra las más veloces en subasta.</p><p>• Mascotas al 115 % de salud con crítico cuerpo a cuerpo corregido.</p></article><article class="card"><h2>5. Rotación paso a paso (1–60, un objetivo y grupos)</h2><p>Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:</p><p>Pull estándar (un objetivo)</p><p>Abre con la macro de mascota + Disparo automático → Picadura de serpiente tras el primer tiro → Invocar halcón en enemigos duros (o Tiro Arcano en enemigos cortos) → muévete siempre justo después de disparar.</p><p>Ráfaga y emergencias</p><p>Junta Cólera de las bestias + Fuego rápido + racial activa. Usa Aliviar mascota antes de que baje de la mitad de vida y Fingir muerte si te llevas el agro.</p></article><article class="card"><h2>6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)</h2><p>Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Cazador) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.</p><p>10–14 — Dominio de Bestias — Aspectos letales (5/5) — Mientras Aspecto del halcón está activo, Disparo automático tiene un 10% de probabilidad de aumentar la velocidad de ataque a distancia un 30% durante 12 s. Mientras Aspecto de la bestia está activo, todos los ataques automáticos cuerpo a cuerpo tienen un 10% de probabilidad de aumentar la velocidad de ataque cuerpo a cuerpo un 30% durante 12 s.</p><p>15–16 — Dominio de Bestias — Fuego enfocado (2/2) — Aumenta todo el daño que infligís tú y tu mascota un 2% mientras tu mascota está activa.</p><p>17–19 — Dominio de Bestias — Entrenamiento en aguante (3/5) — Aumenta un 15% la salud y la armadura de tus mascotas.</p><p>20 — Dominio de Bestias — Rapidez de bestias (1/1) — Aumenta un 30% la velocidad de movimiento de tus mascotas.</p><p>21–22 — Dominio de Bestias — Encontrar camino (2/2) — Aumenta en un 6% el bonus de velocidad de tu Aspecto del guepardo y de tu Aspecto de la manada.</p><p>23–24 — Dominio de Bestias — Furia desatada (2/5) — Aumenta un 15% el daño infligido por tus mascotas y halcones.</p><p>25 — Dominio de Bestias — Invocar halcón (1/1) — Ordena a un halcón que se lance contra tu enemigo objetivo, infligiendo [32 / Ferocidad: 48 / Furia desatada: 52 + (Poder de ataque a distancia * (0.05))] p. de daño físico. El ataque continúa durante 18 s. Solo puede haber 2 halcones activos a la vez. Invocar halcón comparte su tiempo de reutilización con Disparo Arcano.</p><p>26–28 — Dominio de Bestias — Furia desatada (3/5) — Aumenta un 15% el daño infligido por tus mascotas y halcones.</p></article><article class="card"><h2>7. Estadísticas, equipo recomendado y armas/pre-BiS</h2><p>• Prioridad: Agilidad → Poder de Ataque a distancia → Intelecto (da Poder de Ataque con Afinar la puntería) → Aguante.</p><p>• Actualiza tu carcaj al 10, 25, 30 y 40 y lleva siempre buena munición.</p><p>• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.</p></article><article class="card"><h2>8. Ahorro de oro en el instructor (qué entrenar y qué saltar)</h2><p>No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:</p><p>Entrenar siempre — Aspecto del halcón, Picadura de serpiente, Multidisparo, Aliviar mascota, Tiro Arcano, Guepardo, Fuego rápido y Fingir muerte.</p><p>Solo rango 1 — Cortar alas y Trampa congelante.</p><p>Saltar al subir — Mordedura de mangosta, Separación, Picadura de escorpión/víbora y Ojo de la bestia.</p><p>Montura Nv. 40 — Raptor en Durotar (Nv. 40)</p></article><article class="card"><h2>9. Profesiones, consumibles de 1 hora y equipo de campamento</h2><p>• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.</p><p>• Consumibles y campamento: Elixir de Agilidad (1 h), comida para tu mascota, vendas y Saco de dormir (+3 % XP)..</p><p>• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.</p></article><article class="card"><h2>10. Ruta de zonas 1–60 para Trol (Horda)</h2><p>Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:</p><p>1–12 — Durotar (Islas del Eco / Sen&#x27;jin) — Valle de los Retos → Poblado Sen&#x27;jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles.</p><p>12–21 — Los Baldíos (norte) — Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22).</p><p>21–28 — Los Baldíos (sur) → Sierra Espolón / Vallefresno — Cadenas cortas, pocos viajes y Brazanegra (23–25).</p><p>28–35 — Mil Agujas → Laderas de Trabalomas — Alterna misiones abiertas con Monasterio Escarlata (30–40).</p><p>35–42 — Vega de Tuercespina → Marjal Revolcafango — Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38).</p><p>42–50 — Tanaris → Feralas → Tierras del Interior — Zul&#x27;Farrak (42–48) y misiones de nivel 48+ por oro directo.</p><p>50–60 — Cráter de Un&#x27;Goro → Frondavil → Tierras de la Peste — Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</h3><pre>#showtooltip Iracundia
+/cast Iracundia</pre><h3>Apertura universal (mascota + auto-disparo)</h3><pre>#showtooltip Disparo automático
+/petattack
+/cast !Disparo automático</pre><h3>Invocar halcón + ataque mascota</h3><pre>#showtooltip Invocar halcón
+/petattack
+/cast Invocar halcón</pre><h3>Ráfaga (Cólera de las bestias + Fuego rápido)</h3><pre>#showtooltip Cólera de las bestias
+/cast Cólera de las bestias
+/cast Fuego rápido</pre><h3>Fingir muerte limpio (reinicio real)</h3><pre>#showtooltip Fingir muerte
+/stopattack
+/petfollow
+/cast Fingir muerte</pre><h3>Regeneración rápida (curar 50 % HP en 6 s)</h3><pre>#showtooltip Regeneración rápida
+/cast Regeneración rápida</pre></article>
+    <h2>Otras guías de Cazador en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../orco-cazador-bm/"><div class="item-title">Orco Cazador Dominio de Bestias (1–60)</div><div class="item-meta">Orco · Dominio de Bestias</div></a><a class="item" href="../elfo-cazador/"><div class="item-title">Elfo de la Noche Cazador (1–60)</div><div class="item-meta">Elfo de la Noche · Dominio de Bestias</div></a><a class="item" href="../humano-cazador-bm/"><div class="item-title">Humano Cazador Dominio de Bestias (1–60)</div><div class="item-meta">Humano · Dominio de Bestias</div></a><a class="item" href="../enano-cazador-bm/"><div class="item-title">Enano Cazador Dominio de Bestias (1–60)</div><div class="item-meta">Enano · Dominio de Bestias</div></a><a class="item" href="../cielonato-alianza-cazador-bm/"><div class="item-title">Cielonato Orden Eminente Cazador Dominio de Bestias (1–60)</div><div class="item-meta">Cielonato Orden Eminente · Dominio de Bestias</div></a><a class="item" href="../tauren-cazador-bm/"><div class="item-title">Tauren Cazador Dominio de Bestias (1–60)</div><div class="item-meta">Tauren · Dominio de Bestias</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

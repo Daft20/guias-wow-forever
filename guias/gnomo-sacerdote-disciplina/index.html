@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Gnomo Sacerdote Disciplina (1–60 y Bandas) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva)…" />
+  <meta name="keywords" content="guia sacerdote wow forever, gnomo sacerdote wow forever, disciplina (sanador / subida) wow forever, gnomo sacerdote disciplina" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/gnomo-sacerdote-disciplina/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía Gnomo Sacerdote Disciplina (1–60 y Bandas) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva)…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/gnomo-sacerdote-disciplina/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía Gnomo Sacerdote Disciplina (1–60 y Bandas) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva)…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Gnomo Sacerdote Disciplina (1–60 y Bandas) — Guía WoW Forever", "description": "Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.", "url": "https://daft20.github.io/guias-wow-forever/guias/gnomo-sacerdote-disciplina/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Sacerdote", "item": "https://daft20.github.io/guias-wow-forever/guias/sacerdote/"}, {"@type": "ListItem", "position": 3, "name": "Gnomo Sacerdote Disciplina (1–60 y Bandas)", "item": "https://daft20.github.io/guias-wow-forever/guias/gnomo-sacerdote-disciplina/"}]}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../sacerdote/">Guía Sacerdote</a> › Gnomo Sacerdote Disciplina (1–60 y Bandas)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Sacerdote · Disciplina (Sanador / Subida)</span>
+        <span class="pill">Gnomo · Alianza</span>
+        <span class="pill">Actualizada: 23 dic 2026</span>
+      </div>
+      <h1>Gnomo Sacerdote Disciplina (1–60 y Bandas) — Guía WoW Forever</h1>
+      <p class="lead">Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza) actualizada al 18 dic 2026: Dun Morogh → 60, raciales (¡Eureka!, Mente expansiva), rotación paso a paso, talentos sacerdote-disc-subida sincronizados con Ventana N y 7 macros ES/EN.</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=gnomo-sacerdote-disciplina">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Sacerdote">🧪 Consumibles</a>
+        
+      </div>
+      
+    </section>
+    <article class="card"><h2>Presentación</h2><p>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Gnomo Sacerdote Disciplina (1–60 y Bandas)</p><p>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</p><p>Guía maestra de Gnomo Sacerdote Disciplina (Sanador / Subida) (Alianza), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Sube casi inmortal del 1 al 60 y sana cualquier mazmorra o banda (32/14/5) con Amparo de alma, Penitencia doble e Infusión de poder 2x1.</p></article><article class="card"><h2>Novedades oficiales de Blizzard (1 al 18 dic 2026)</h2><p>Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):</p><p>Buff masivo a Disciplina (15 dic): Penitencia +100 % sanación base, Amparo de alma −60 % costo de maná en escudos e Infusión de poder se aplica SIEMPRE también a ti mismo. — Blizzard 15 dic — Cambia por completo la comodidad en subida y bandas Fase 1.</p><p>Escudo mejorado en rangos bajos (11 dic): Palabra de poder: escudo R1–R9 sube entre +7 % y +30 % su absorción. — Blizzard 11 dic — Recibes poquísimo daño real al subir del 6 al 50.</p><p>Buffs de campamento (18 dic): ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar). — Blizzard 18 dic — Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo.</p><p>Economía y Herboristería (17 dic): Herboristería entrega +100 % hierbas por nodo y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná. — Blizzard 17 dic — Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná.</p><p>Nerfs Fase 1 (16–17 dic): Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic). — Blizzard 16–17 dic — La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS.</p><p>Base de diciembre (1–11 dic): Aguante da 15 HP por punto sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran 1 hora (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic). — Blizzard 1–11 dic — Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales.</p></article><article class="card"><h2>1. Comparativa de ramas de Sacerdote en Forever</h2><p>Así rinde Disciplina (Sanador / Subida) frente al resto de ramas de Sacerdote en la versión 1.60.1:</p><p>Disciplina (Sanador / Subida) — S — S+ — S+ — Combina escudos gigantes, Penitencia ofensiva/curativa e Infusión de poder 2x1.</p><p>Sombras (DPS) — S+ — A — S — El mejor DPS constante para subir en solitario con Transfusión de espíritu y Forma de las Sombras.</p><p>Sagrado (Sanador puro) — B — S — S — Especializado en Rezo de alivio y curación de banda, aunque menos ágil que Disciplina para subir.</p></article><article class="card"><h2>2. Hoja de ruta del nivel 1 al 60 (Gnomo · Dun Morogh)</h2><p>Tu punto de partida es Dun Morogh y tu capital principal es Forjaz. Maestros de armas clave: Buliwyf (Forjaz: hachas, mazas, armas de fuego) y Woo Ping (Ventormenta: espadas, dagas, bastones).</p><p>1–9 — Punición, Palabra de las Sombras: Dolor (4), Escudo (6), Renovar (8) + Varita (5) — Compra Varita mágica menor al 5 en subasta o con Encantamiento.</p><p>10–19 — Especialización en varitas 2/2, Poder en la Luz 5/5, Disciplinas gemelas — Tu varita hace +25 % de daño y Punición pega más sobre enemigos con Dolor.</p><p>20–29 — Peste devoradora (20, gratis para todas las razas), Meditación, Enfoque interno — Enfoque interno te regala un hechizo gratis y con +25 % crítico.</p><p>30–39 — Amparo de alma (escudos baratos), Penitencia (ofensiva o curativa) — Al aprender Penitencia ya limpias enemigos y curas tanques como un camión.</p><p>40–49 — Égida divina y Esperanza renovada — Los críticos curativos dejan un escudo automático extra sobre el tanque.</p><p>50–60 — Infusión de poder (2x1 tras el 15 dic) + cierre 32/14/5 — Listo para sanar Barrow Deeps y Cima Hyjal sin resetear talentos.</p></article><article class="card"><h2>3. Tus 4 poderes raciales (Gnomo) y sinergia con Disciplina (Sanador / Subida)</h2><p>Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Gnomo (Alianza):</p><p>¡Eureka! — Activa (8 s, 2 min CD): −10 % costo de maná/ira/energía y +10 % de daño o sanación directa no periódica. — Tu botón estrella en Sacerdote Disciplina (Sanador / Subida): reduce 10 % el costo de recurso y suma +10 % daño o sanación directa no periódica durante 8 s (2 min CD).</p><p>Mente expansiva — +5 % de recurso máximo (maná, ira hasta 105 o energía hasta 105), clave para encadenar habilidades. — +5 % de recurso máximo (maná extra), ideal para encadenar combos.</p><p>Artista del escape — Elimina inmovilizaciones y frenos y otorga 3 s de inmunidad a efectos de movimiento (2 min CD). — Elimina raíces y frenos con 3 s de inmunidad extra, ideal para reposicionarte o escapar.</p><p>Especialización de ingeniería — Reduce un 20 % la probabilidad de fallo en explosivos y artefactos de Ingeniería. — −20 % fallos en bombas y artilugios de Ingeniería, la profesión más rentable para JcE y JcJ.</p><p>Comparativa rápida entre las razas de la Alianza que pueden jugar Sacerdote:</p><p>Humano — Voluntad de supervivencia — Despiadado, El espíritu humano, Voluntad de supervivencia — Bosque de Elwynn</p><p>Enano — Petraforma — Petraforma, Precisión de artesano, Caza mayor — Dun Morogh</p><p>Elfo de la Noche — Luz de Elune — Luz de Elune, Fusión de las Sombras, Presteza — Teldrassil</p><p>Gnomo (tu raza) — ¡Eureka! — ¡Eureka!, Mente expansiva, Artista del escape — Dun Morogh</p></article><article class="card"><h2>4. Lo que cambió en WoW Forever para Sacerdote Disciplina (Sanador / Subida)</h2><p>• Infusión de poder (15 dic) ahora se duplica sobre el Sacerdote aunque se la lances a un mago o brujo aliado.</p><p>• Penitencia sirve tanto para reventar a un enemigo como para levantar de golpe al tanque.</p><p>• Peste devoradora la aprenden TODAS las razas de Sacerdote al nivel 20 en WoW Forever.</p><p>• Amparo de alma y el buff a Palabra de poder: escudo te vuelven una pared casi intocable.</p></article><article class="card"><h2>5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)</h2><p>Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:</p><p>Subida 1–60 (en solitario)</p><p>Palabra de poder: escudo → Fuego Sagrado (si está listo) → Dolor → Penitencia (ofensiva) → Punición y remata con varita para activar la regla de los 5 s.</p><p>Prioridad de sanación en mazmorras</p><p>Mantén Escudo + Renovar sobre el tanque antes del pull → Penitencia en daño medio/alto → Destello curativo solo en urgencia → Sanación superior en picos grandes → Rezo de alivio si tienes acceso.</p><p>Bandas (soporte Infusión de poder)</p><p>Tira Infusión de poder a tu mejor mago o brujo (también la recibes tú) y aprovecha los 15 s para encadenar escudos y Penitencias críticas creando Égida divina.</p></article><article class="card"><h2>6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)</h2><p>Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Sacerdote) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.</p><p>10–11 — Disciplina — Especialización en varitas (2/2) — Aumenta el daño con varitas en un 25%.</p><p>12–16 — Sombras — Transfusión de espíritu (5/5) — Te da un 100% de probabilidad de aumentar tu espíritu un 100% durante 15 s después de matar a un objetivo no trivial o cuando muera un enemigo afectado por tu Abrazo vampírico. Mientras dure, el 50% de tu regeneración de maná continuará mientras lanzas hechizos.</p><p>17–19 — Disciplina — Poder en la Luz (3/5) — Tus hechizos Punición y Penitencia infligen un 10% más de daño a los objetivos afectados por tu Fuego Sagrado o Palabra de las Sombras: dolor.</p><p>20–24 — Disciplina — Fuerza mental (5/5) — Aumenta un 10% tu intelecto total.</p><p>25–27 — Disciplina — Poder de la palabra mejorado: escudo (3/3) — Aumenta la absorción de daño de tu Palabra de poder: escudo en un 20%.</p><p>28–30 — Disciplina — Meditación (3/3) — Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos.</p><p>31 — Disciplina — Amparo de alma (1/1) — Reduce 4 s el tiempo de reutilización de tu hechizo Palabra de poder: escudo y un 15% su coste de maná.</p><p>32–34 — Disciplina — Fuego interno mejorado (3/3) — Aumenta un 45% el bonus de armadura de tu hechizo Fuego interno y 12 sus cargas totales.</p></article><article class="card"><h2>7. Estadísticas, equipo recomendado y armas/pre-BiS</h2><p>• Prioridad: Poder de sanación/hechizos → Espíritu → Intelecto → Aguante.</p><p>• Varitas clave al subir: Varita mágica menor (5), Varita mágica superior (13) y Cetro de lápida (18, Brazanegra).</p><p>• No descuides el Espíritu porque Meditación + Transfusión de espíritu (5 pts en Sombras) te mantienen sin parar a beber.</p><p>• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.</p></article><article class="card"><h2>8. Ahorro de oro en el instructor (qué entrenar y qué saltar)</h2><p>No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:</p><p>Entrenar siempre — Palabra de poder: escudo, Dolor, Penitencia, Punición, Renovar, Destello curativo, Sanación superior y Palabra de poder: entereza.</p><p>Solo rango 1 — Alarido psíquico y Disipar magia ofensiva si solo curas.</p><p>Saltar al subir — Explosión mental y rangos altos de Quemar maná si te mantienes en Disciplina.</p><p>Montura Nv. 40 — Mecazancudo en Dun Morogh (Nv. 40, o corcel gratis en Brujo)</p></article><article class="card"><h2>9. Profesiones, consumibles de 1 hora y equipo de campamento</h2><p>• Profesiones recomendadas para Gnomo: Ingeniería (aprovecha −20 % fallos de Especialización de ingeniería) + Minería o Sastrería/Herboristería.</p><p>• Consumibles y campamento: Pociones de maná (ahora caen el doble), Aceite de maná menor/brillante, elixir de Espíritu de 1 h y Saco de dormir (+3 % XP)..</p><p>• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.</p></article><article class="card"><h2>10. Ruta de zonas 1–60 para Gnomo (Alianza)</h2><p>Ruta propia saliendo de Dun Morogh hacia Forjaz, optimizada para aprovechar tus raciales y mazmorras de la Alianza:</p><p>1–12 — Dun Morogh — Valle de Crestanevada → Kharanos → Forjaz. Entrena varitas o armas secundarias apenas llegues a nivel 10.</p><p>12–19 — Loch Modan → Páramos de Poniente — Usa el tren subterráneo de Forjaz a Ventormenta para entrar fácil a Minas de la Muerte (17–21).</p><p>19–26 — Montañas Crestagrana → Bosque del Ocaso — Villa Oscura te da cadenas con buena experiencia y tela de seda temprana.</p><p>26–34 — Los Humedales → Gnomeregan — Gnomeregan (29–34) y Monasterio Escarlata (30–40) te equipan entero.</p><p>34–42 — Vega de Tuercespina → Tierras Altas de Arathi — Zonas ideales para oro con paño de seda/mágica y recetas de Ingeniería.</p><p>42–50 — Tanaris → Feralas → Tierras Inhóspitas — Zul&#x27;Farrak (42–48) y misiones de nivel 48+ para asegurar oro de montura.</p><p>50–60 — Cráter de Un&#x27;Goro → Frondavil → Tierras de la Peste — Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>¡Eureka! (ráfaga +10 % daño/sanación y −10 % costo)</h3><pre>#showtooltip ¡Eureka!
+/cast ¡Eureka!</pre><h3>Escudo al cursor (o a ti mismo)</h3><pre>#showtooltip Palabra de poder: escudo
+/cast [@mouseover,help,nodead][@player] Palabra de poder: escudo</pre><h3>Penitencia inteligente (cura aliado o pega enemigo)</h3><pre>#showtooltip Penitencia
+/cast [@mouseover,exists,nodead][] Penitencia</pre><h3>Infusión de poder al cursor o a ti</h3><pre>#showtooltip Infusión de poder
+/cast [@mouseover,help,nodead][@player] Infusión de poder</pre><h3>Varita sin cancelarse</h3><pre>#showtooltip Disparar
+/cast !Disparar</pre><h3>Renovar al cursor</h3><pre>#showtooltip Renovar
+/cast [@mouseover,help,nodead][@player] Renovar</pre></article>
+    <h2>Otras guías de Sacerdote en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../enano-sacerdote-disciplina/"><div class="item-title">Enano Sacerdote Disciplina (1–60 y Bandas)</div><div class="item-meta">Enano · Disciplina (Sanador / Subida)</div></a><a class="item" href="../nomuerto-sacerdote-disciplina/"><div class="item-title">No-Muerto Sacerdote Disciplina (1–60 y Bandas)</div><div class="item-meta">No-Muerto · Disciplina (Sanador / Subida)</div></a><a class="item" href="../nomuerto-sacerdote-sombras/"><div class="item-title">No-Muerto Sacerdote Sombras (1–60)</div><div class="item-meta">No-Muerto · Sombras (DPS)</div></a><a class="item" href="../humano-sacerdote-disciplina/"><div class="item-title">Humano Sacerdote Disciplina (1–60 y Bandas)</div><div class="item-meta">Humano · Disciplina (Sanador / Subida)</div></a><a class="item" href="../elfo-sacerdote-disciplina/"><div class="item-title">Elfo de la Noche Sacerdote Disciplina (1–60 y Bandas)</div><div class="item-meta">Elfo de la Noche · Disciplina (Sanador / Subida)</div></a><a class="item" href="../trol-sacerdote-disciplina/"><div class="item-title">Trol Sacerdote Disciplina (1–60 y Bandas)</div><div class="item-meta">Trol · Disciplina (Sanador / Subida)</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotfixes y Cambios WoW Forever (Parche 1.60.1) | DaftPlay</title>
+  <meta name="description" content="Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1)." />
+  <meta name="keywords" content="hotfixes wow forever, cambios wow forever, notas parche wow forever, nerfs buffs wow forever" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/hotfixes/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Hotfixes y Cambios WoW Forever (Parche 1.60.1) | DaftPlay" />
+  <meta property="og:description" content="Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1)." />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/hotfixes/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hotfixes y Cambios WoW Forever (Parche 1.60.1) | DaftPlay" />
+  <meta name="twitter:description" content="Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1)." />
+  <link rel="icon" type="image/png" href="../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Hotfixes y Cambios WoW Forever (Parche 1.60.1) | DaftPlay", "description": "Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1).", "url": "https://daft20.github.io/guias-wow-forever/hotfixes/", "inLanguage": "es"}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../">
+        <img src="../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Inicio</a>
+        <a href="../consumibles/">Consumibles</a>
+        <a href="../mazmorras/">Mazmorras</a>
+        <a href="../talentos/">Talentos</a>
+        <a href="../macros/">Macros</a>
+        <a href="../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../">Inicio</a> › Hotfixes</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">WoW Forever · Parche 1.60.1</span>
+        <span class="pill">100 % gratis en español</span>
+      </div>
+      <h1>Hotfixes y Cambios de WoW Forever</h1>
+      <p class="lead">Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1).</p>
+      <div class="cta-row">
+        <a class="cta" href="../#hotfixes">⚡ Abrir radar interactivo de Hotfixes →</a>
+        
+      </div>
+    </section>
+    <article class="card"><div class="pills"><span class="pill pill-gold">17–22 dic 2026</span><span class="pill">Red Prefer TCP, Fallen Warden, Cosméticos &amp; Desvío</span></div><h2>Hotfix de red Prefer TCP (22 dic), Fallen Warden en Barrow Deeps, gorros cosméticos y Ravasaurio</h2><ul><li><strong>RED · PREFER TCP · 22 DIC:</strong> Latencia de mundo (22 dic): Blizzard añadió la casilla temporal «Prefer TCP» en Ajustes → Red (o SET useTCP &quot;1&quot; en Config.wtf) para corregir los picos graves de latencia de mundo y congelamientos provocados por las pruebas del modelo UDP.</li><li><strong>BARROW DEEPS · 17–18 DIC:</strong> Barrow Deeps (17–18 dic): nuevo NPC espectral Fallen Warden cerca de la entrada de Cuna del Invierno para teletransportarte en fantasma directo a la entrada de Cima Hyjal; corregidos créditos de Del&#x27;lynar Songwood y Sonya Darkhallow; y Gadgetzan ya no provoca fallos erráticos en hechizos.</li><li><strong>ENCANTAMIENTO · +5 DEFENSA:</strong> Encantamiento (17–18 dic): confirmado que Encantar brazales: desvío inferior y Encantar collar: desvío ya otorgan correctamente +5 de habilidad de Defensa (antes daban +2 por error).</li><li><strong>FESTÍN &amp; RAVASAURIO · 17–18 DIC:</strong> Cosméticos y montura (17–18 dic): el Gorro de invierno rojo y el Gorro de invierno verde pasan a ser Cosméticos (cualquier clase puede usarlos); Winter Wonderform vuelve a funcionar en Puerto Polvofundido; y el Ravasaurio pellejoveneno (Venomhide Ravasaur) deja de exigir Equitación de raptor (casteo fijado en 3 s).</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">16–21 dic 2026</span><span class="pill">Acampada, Herboristería x2, Guerrero &amp; Monturas 40</span></div><h2>Hotfixes 16–18 dic: Herboristería +100 %, Loto negro extra, Acampada protegida, Monturas nv. 40 gratis y nerfs Barrow Deeps</h2><ul><li><strong>HERBORISTERÍA +100 % · 17 DIC:</strong> Economía y profesiones (17 dic): se duplica (+100 %) la media de hierbas recogidas por nodo; hierbas de nivel alto tienen 1–3 % de dar 1 Loto negro extra; los enemigos sueltan el doble de pociones de maná; 8 recetas de Cocina y Fórmula: encantar brazales: agilidad dejan de ligarse al recogerlas.</li><li><strong>ACAMPADA &amp; SACO · 17–18 DIC:</strong> Acampada (17–18 dic): los beneficios de campamento ya NO se pierden al recibir un beneficio similar (18 dic). El Saco de dormir acogedor ya no se puede usar montado y muestra aura de descanso; Líder de la manada y Aura lechúcico lunar ya no se acumulan con la Silla de campamento.</li><li><strong>MONTURA NV. 40 GRATIS · 18 DIC:</strong> Paladín y Brujo (18 dic): si completaste tu misión de clase de nivel 40 sin recibir Equitación de Aprendiz, ya puedes aprenderla GRATIS con Lord Grayson Shadowbreaker (Ventormenta, Paladín Alianza), Danitha Morr (Bandarion Keep, Paladín Horda), Zevrost (Orgrimmar, Brujo Horda) o Ursula Deline (Ventormenta, Brujo Alianza).</li><li><strong>GUERRERO, MAGO &amp; BRUJO · 16–18 DIC:</strong> Clases: en Guerrero se corrigió el bono crítico de Enfurecer en Furia (16 dic) y la reducción de miedos/aturdimientos de Voluntad férrea (18 dic). En Mago, Cólera Arcana y Contrahechizo escalan bien con Sutileza Arcana y ¡Eureka! (17 dic). En Brujo, Lluvia de Fuego ya no escala con celeridad (17 dic).</li><li><strong>BANDAS &amp; MAZMORRAS · 16–18 DIC:</strong> Barrow Deeps e Hyjal (16–18 dic): rebajas del 10–30 % en vida y daño de enemigos y jefes (+60 s de enrage en Well of Sorrow), cofre Cache of the Wardens desbloqueado tras Sonya Darkhallow, y botín de misión grupal para todos en Bastión Faucenegra (El Relicario de Tyr) y Maraudon (Fragmentos de las Sombras).</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">12–15 dic 2026</span><span class="pill">Botín de Bandas, Guerrero, Healers &amp; JcJ</span></div><h2>Rework de botín de Bandas (14 dic) y ajustes a Guerrero, Sacerdote, Paladín y Chamán (15 dic)</h2><ul><li><strong>BANDAS · 14 DIC (HOY):</strong> Rework retroactivo de botín en Fase 1 (lunes 14 dic): mejora de estadísticas y utilidad en la primera mitad de Barrow Deeps y Cima Hyjal (menos Espíritu sobrante, más poder/amenaza/mitigación) y subida de nivel de objeto en la segunda mitad. No vendas ni desencantes tus piezas de semana 1: se actualizan solas.</li><li><strong>GUERRERO · 15 DIC:</strong> Guerrero (mant. 15 dic): Golpe con lanza (Spearing Strike) pasa a GENERAR 15 de ira (en vez de costar 15) y hace daño aumentado contra absorciones físicas (Barrera de hielo, Escudo de maná, Palabra de poder: escudo). Golpe mortal sube a 150 % de daño de arma (antes 100 %) y Enfurecer en Furia se rehace (30 % tras cualquier golpe = +2–10 % daño; 100 % tras crítico = +5–25 %).</li><li><strong>SACERDOTE · 15 DIC:</strong> Sacerdote Disciplina (mant. 15 dic): Infusión de poder ahora siempre se aplica también al propio Sacerdote además del aliado y potencia Palabra de poder: escudo; Penitencia sube +100 % su sanación base; Amparo del alma aumenta la reducción de maná del Escudo al 60 % (antes 15 %).</li><li><strong>PALADÍN SAGRADO · 15 DIC:</strong> Paladín Sagrado (mant. 15 dic): Choque Sagrado sube +100 % en sanación base; Juramento de luz deja de costar maná y escala hasta 600 al 60 (antes 345); Destello de luz e Infusión de luz reciben mejoras directas para peleas de banda con movimiento.</li><li><strong>CHAMÁN REST. · 15 DIC:</strong> Chamán Restauración (mant. 15 dic): Mareas vivas baja su reutilización a 8 s (antes 12 s), mete un tick inicial al instante al lanzarlo, sube al 20 % de poder con hechizos por tick y potencia un +50 % Sanación en cadena; Tótem Marea de maná restaura un 25 % más de maná.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">7–11 dic 2026</span><span class="pill">Pícaro, Elixires 1 h, Escudos &amp; Fase 1</span></div><h2>Buffs masivos a Pícaro/Paladín/Chamán (7 dic), Elixires de 1 hora, Escudos rangos bajos y Nerfs a Bandas</h2><ul><li><strong>PÍCARO · 7 DIC:</strong> Pícaro (7 dic): Eviscerar +11 %, Garrote y Ruptura +18 %, Veneno mortal +35 %, Veneno instantáneo +20 %, Agresión 10/20/30 %, Mutilar 100 % de daño de arma (+50 % a envenenados) y Hemorragia 145 % / 210 % con daga (+40 % a sangrados).</li><li><strong>PALADÍN &amp; DRUIDA · 7 DIC:</strong> Tanques (7 dic): Paladín Furia recta sube su amenaza total al 80 % (antes 33 %) y Choque Sagrado +20 %. Druida Feral gana esquiva en Reacción natural (2–10 %), armadura en Piel gruesa (1/2/3 por nivel) y daño en Lacerar (20 % arma), pero bajan sus multiplicadores de amenaza (Magullar 1.2, Lacerar 1.5/2.3, Mordisco primigenio 2.1).</li><li><strong>CHAMÁN · 7 DIC:</strong> Chamán (7 dic): Llamada del trueno (Elemental) reduce un 50 % el costo de maná de Descarga y Cadena de relámpagos; Arma vorágine (Mejora) suma hasta +9 % de golpe con hechizos y +15 % de daño en Descarga de relámpagos a 5 cargas.</li><li><strong>ELIXIRES 1 H &amp; FRASCOS · 11 DIC:</strong> Consumibles (11 dic): todos los elixires de estadísticas de 30 min pasan a durar 1 hora completa; Aguardiente de Invernalia sube de 20 a 30 min; y los Frascos de banda (Titanes, Sabiduría destilada, Poder supremo) bajan un ~33 % sus materiales (ej. 20 Gromsblood y 6 Aceite de escamas de piedra).</li><li><strong>MAGO, SACERDOTE &amp; BRUJO · 11 DIC:</strong> Rangos bajos reforzados (11 dic): suben entre +7 % y +30 % los valores base en rangos de leveo para Barrera de hielo (R1–R3), Escudo de maná (R1–R5), Resguardos (R1–R4), Palabra de poder: escudo (R1–R9) y Drenar vida (R1–R5).</li><li><strong>WORLD BUFFS &amp; BANDAS · 9–11 DIC:</strong> Beneficios de mundo (9 dic): llegan a las 6 capitales (incluidas Cima del Trueno, Entrañas, Forjaz y Darnassus), pero dejan de aplicarse en zonas iniciales (Durotar, Baldíos, Elwynn, Páramos, Crestagrana). En bandas (10–11 dic): rebajas de salud y daño del 10–35 % en Barrow Deeps y Cima Hyjal.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">3–4 dic 2026</span><span class="pill">Mago, Cazador, Paladín &amp; Pícaro</span></div><h2>Poder gélido disipable en JcJ, ajustes a Cazador, Paladín, Pícaro y Guía Definitiva Mago AoE</h2><ul><li><strong>MAGO · 4 DIC + GUÍA:</strong> Mago: Poder gélido pasa a ser disipable en JcJ (4 dic) y la Guía Definitiva de Farm AoE 1–60 ya queda actualizada al 100 % sin Ventisca (Arcano 10–25 + reset al 26, combo Fogonazo + Cono de frío y consumibles de Forever).</li><li><strong>CAZADOR &amp; PALADÍN · 3–4 DIC:</strong> Cazador (4 dic): 6 recortes al burst en JcJ — Disparo Arcano −30 % daño, Salva con 30 s de reutilización, menos Poder de Ataque en Marca del cazador y Aura de disparo certero, Lobo solitario baja de 20 % a 15 %, Halcones −25 % y Patada de zancudo comparte CD con Puntería y Multidisparo. En Paladín (3 dic), corregidos Ojo por ojo y Sentencias santificadas.</li><li><strong>PÍCARO · 3–4 DIC:</strong> Pícaro (3–4 dic): Ráfaga con espada ya propaga correctamente el daño de Apuñalar a un segundo objetivo; corregidos Golpes implacables y Preparación en Asesinato/Sutileza.</li><li><strong>FASE 1 · BANDAS 9 DIC:</strong> Apertura 9 dic (Barrow Deeps 10J, Cima Hyjal 20J, Onyxia 40J): solo Onyxia pide Amuleto Pirodraco; los beneficios de mundo se borran al entrar; Frasco + Elixir sí se acumulan (con 4 Frascos Naturales nuevos en Hyjal); y los Reales de Minahonda deslustrados tienen bloqueo diario por jefe.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">1 dic 2026</span><span class="pill">Aguante, Daño &amp; Clases</span></div><h2>Aguante +50 %, Consumibles +25 %, +20 % Daño Afuera, 6 Clases y Cofre Grupal en Stratholme</h2><ul><li><strong>MEJORA · +50 %:</strong> Aguante (Sistema global): cada punto por encima de 20 pasa de 10 a 15 de salud (+25 % de vida subiendo de nivel 1–59 y hasta +35 % al nivel 60 con equipo de mazmorra o honor).</li><li><strong>MEJORA · +25 %:</strong> Consumibles reforzados: las vendas, la comida, las pociones de sanación y las bebidas de maná ahora restauran un 25 % más.</li><li><strong>ALERTA · +20 % DAÑO:</strong> La compensación en PvE: para frenar el daño explosivo en JcJ, todos los enemigos de mundo abierto pegan un 20 % más duro y los de mazmorras nivel 50+ pegan un 10 % más.</li><li><strong>MAGO · CAMBIO:</strong> Mago: Dedos de Escarcha ahora tira 1 sola vez por oleada de Ventisca (ya no por cada enemigo). En Arcano, Ventisca deja de activar Lanzamiento libre en rangos bajos y Descarga de Pirofrío ya no cobra doble Explosión Arcana. En Fuego, dos Piroexplosiones seguidas no abusan de Calentamiento; Poder gélido es disipable en JcJ.</li><li><strong>CHAMÁN · MEJORA:</strong> Chamán Mejora: corregido el error del Tótem Viento Furioso que impedía sumar su poder de ataque extra en el golpe que lo activaba.</li><li><strong>BRUJO · 4 ARREGLOS:</strong> Brujo: Súcubo e Íncubo escalan bien su crítico con hechizos; ya no pierdes Sacrificio demoníaco al reconectar con Pacto demoníaco; Terror de caos deja de fallar al cambiar de objetivo; y Arruinar ya no se mete solo en tu barra de acción.</li><li><strong>SACERDOTE &amp; NO-MUERTO:</strong> Sacerdote y No-muerto: Piedra de alma ya permite revivir al terminar Espíritu de Redención; Enfoque de las Sombras aumenta bien el acierto de Quemadura de maná; y la racial Toque de la tumba ya no salta sobre Nova de Escarcha ni controles rompibles.</li><li><strong>DRUIDA &amp; PÍCARO:</strong> Druida y Pícaro: Clamor desmoralizador marca objetivos, Carga feral en gato no rompe Acechar sin camino, Pez armado acorazado no multiplica armadura en oso; Cortar y rebanar se reaplica al revivir en campos de batalla y Porrazo ya no sube habilidad de arma.</li><li><strong>6 MAZMORRAS · BOTÍN 5/5:</strong> Mazmorras: en Stratholme el cofre de Jarien y Sothos ahora reparte botín para los 5 jugadores del grupo; reapariciones corregidas en La Masacre, Scholomance y Stratholme; palanca de Dalaran arreglada; ajuste en Bastión Faucenegra y Los Humedales.</li><li><strong>OBJETOS &amp; PROFESIONES:</strong> Objetos y profesiones: Cordón del mago disponible para Sacerdotes y Brujos; Sortija de Don Rodrigo sin restricción de clase pero única con Don Julio; Cocina abaratada (especias suaves y 1 huevo); bombas de Ingeniería piden paño de lino; misiones limpias en Tanaris y Marjal.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">25 nov 2026</span><span class="pill">Mascotas &amp; Paladín</span></div><h2>Hotfix de mascotas (Cazador), Exorcismo crítico y Feralheart 4p</h2><ul><li><strong>CAZADOR · CORRECCIÓN:</strong> Cazador: corregido el error por el que las mascotas tenían 0 % de crítico cuerpo a cuerpo y ajustados los Halcones invocados.</li><li><strong>PALADÍN · CORRECCIÓN:</strong> Paladín: corregido el error que impedía que Exorcismo hiciera golpe crítico y fallos al refrescar Juicios.</li><li><strong>DRUIDA · CONJUNTO:</strong> Druida: corregido el conjunto Feralheart 4p (4 energía/s durante 5 s) tras el rework de Equilibrio.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">23–24 nov 2026</span><span class="pill">Guerrero &amp; Brujo</span></div><h2>Ajustes en libro de hechizos de Guerrero, Equilibrio e Incinerar</h2><ul><li><strong>GUERRERO · CORRECCIÓN:</strong> Guerrero: corregido el bug que permitía lanzar Golpe Mortal desde el libro de hechizos sin gastar puntos en el talento.</li><li><strong>BRUJO · DESTRUCCIÓN:</strong> Brujo: corregido Intensity en Incinerar dentro de la rama Destrucción.</li><li><strong>DRUIDA · REWORK:</strong> Druida: rework completo de la rama Equilibrio y ajuste del bono Velotormenta 3p (3 % de recuperar 18 energía).</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">13–19 nov 2026</span><span class="pill">Mazmorras &amp; Combate</span></div><h2>Límite de 5 mazmorras/hora, XP en grupo y cambios a Mago / Chamán</h2><ul><li><strong>MAZMORRAS · LÍMITE:</strong> Sistema de mazmorras: máximo 5 reinicios/entradas por hora y 0 XP si alguien del grupo supera en &gt;12 niveles al enemigo. El AoE en mundo abierto sigue siendo el rey.</li><li><strong>MAGO · CAMBIO:</strong> Mago: Nova de Escarcha ahora puede romperse con Ventisca; en Forever Ventisca ralentiza menos, así que espera al último segundo de Nova.</li><li><strong>CHAMÁN · MEJORA:</strong> Chamán: Tótem Viento Furioso pasa a ser aura de grupo (sin totem twisting) y salta con todas las habilidades cuerpo a cuerpo de mano principal.</li></ul></article><article class="card"><div class="pills"><span class="pill pill-gold">10–12 nov 2026</span><span class="pill">Mascotas, Sentencia &amp; Peste</span></div><h2>Buffs base de mascotas, Sentencia sin consumir sello y Peste devoradora</h2><ul><li><strong>BRUJO &amp; CAZADOR:</strong> Cazador y Brujo: vida base de mascotas aumentada al 115 % (10 nov) y Arruinar acelera al doble Corrupción, Succionar vida y Terror de agonía 6 s.</li><li><strong>PALADÍN · CAMBIO:</strong> Paladín: Sentencia no consume el sello en Forever y cuenta como ataque a distancia (activa efectos al impacto).</li><li><strong>SACERDOTE · MEJORA:</strong> Sacerdote: Peste devoradora es entrenable para todos al nivel 20 y Palabra de poder mejorada: escudo bajó a la fila 3 de Disciplina.</li></ul></article>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

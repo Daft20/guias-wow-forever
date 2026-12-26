@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía Trol Chamán Restauración — Sanador (1–60) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación…" />
+  <meta name="keywords" content="guia chamán wow forever, trol chamán wow forever, restauración (sanador) wow forever, trol chaman rest" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/trol-chaman-rest/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía Trol Chamán Restauración — Sanador (1–60) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/trol-chaman-rest/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía Trol Chamán Restauración — Sanador (1–60) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Trol Chamán Restauración — Sanador (1–60) — Guía WoW Forever", "description": "Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos chaman-rest sincronizados con Ventana N y 6 macros ES/EN.", "url": "https://daft20.github.io/guias-wow-forever/guias/trol-chaman-rest/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Chamán", "item": "https://daft20.github.io/guias-wow-forever/guias/chaman/"}, {"@type": "ListItem", "position": 3, "name": "Trol Chamán Restauración — Sanador (1–60)", "item": "https://daft20.github.io/guias-wow-forever/guias/trol-chaman-rest/"}]}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../chaman/">Guía Chamán</a> › Trol Chamán Restauración — Sanador (1–60)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Chamán · Restauración (Sanador)</span>
+        <span class="pill">Trol · Horda</span>
+        <span class="pill">Actualizada: 23 dic 2026</span>
+      </div>
+      <h1>Trol Chamán Restauración — Sanador (1–60) — Guía WoW Forever</h1>
+      <p class="lead">Guía maestra de Trol Chamán Restauración (Sanador) (Horda) actualizada al 18 dic 2026: Durotar → 60, raciales (Iracundia, Regeneración rápida), rotación paso a paso, talentos chaman-rest sincronizados con Ventana N y 6 macros ES/EN.</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=trol-chaman-rest">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Chamán">🧪 Consumibles</a>
+        
+      </div>
+      <div class="note-box"><strong>Mejor elección PvE:</strong> Rabiar dispara curas más rápidas en los momentos críticos de daño de banda.</div>
+    </section>
+    <article class="card"><h2>Presentación</h2><p>WORLD OF WARCRAFT: FOREVER — Guía Maestra: Trol Chamán Restauración — Sanador (1–60)</p><p>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</p><p>Guía maestra de Trol Chamán Restauración (Sanador) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Sanador grupal top en Forever (13/0/38): Mareas vivas a 8 s CD con +50 % Sanación en cadena, Escudo de agua y Tótem de marea de maná.</p></article><article class="card"><h2>Novedades oficiales de Blizzard (1 al 18 dic 2026)</h2><p>Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):</p><p>Buff masivo a Restauración (15 dic): Mareas vivas baja a 8 s CD, mete un tick inicial instantáneo y sube al +50 % su bono a Sanación en cadena. Tótem Marea de maná sube un +25 %. — Blizzard 15 dic — Convierte al Chamán Restauración en una bestia en Barrow Deeps y Cima Hyjal.</p><p>Pociones y campamento (17–18 dic): doble drop de pociones de maná y buffs de campamento protegidos. — Blizzard 17–18 dic — Recuperación de maná impecable en combates largos.</p><p>Buffs de campamento (18 dic): ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar). — Blizzard 18 dic — Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo.</p><p>Economía y Herboristería (17 dic): Herboristería entrega +100 % hierbas por nodo y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná. — Blizzard 17 dic — Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná.</p><p>Nerfs Fase 1 (16–17 dic): Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic). — Blizzard 16–17 dic — La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS.</p><p>Base de diciembre (1–11 dic): Aguante da 15 HP por punto sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran 1 hora (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic). — Blizzard 1–11 dic — Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales.</p></article><article class="card"><h2>1. Comparativa de ramas de Chamán en Forever</h2><p>Así rinde Restauración (Sanador) frente al resto de ramas de Chamán en la versión 1.60.1:</p><p>Restauración (Sanador) — B (solo) / S+ (grupo) — S+ — S+ — Imprescindible en bandas por Sanación en cadena, Tótem Viento furioso y Marea de maná.</p><p>Elemental (DPS) — A — S — S+ — Puedes subir en Elemental y cambiar sin problemas a curar en mazmorras.</p><p>Mejora (DPS) — S — S — A+ — La subida en solitario más cómoda.</p></article><article class="card"><h2>2. Hoja de ruta del nivel 1 al 60 (Trol · Durotar)</h2><p>Tu punto de partida es Durotar y tu capital principal es Orgrimmar. Maestros de armas clave: Hanashi (Orgrimmar: hachas, arcos, dagas, arrojadizas) y Sayoc (Orgrimmar).</p><p>10–20 — Onda mejorada 5/5, Enfoque de las mareas 5/5, Enfoque totémico 2/5 — Tótems más baratos y curas más rápidas.</p><p>21–32 — Escudo de agua (22), Conciencia 3/3 (50 % regeneración lanzando), Tótem de marea de maná (30) — Escudo de agua te regenera un 2 % del maná máximo en cada crítico o golpe.</p><p>33–41 — Rapidez de la Naturaleza, Forma curativa 3/3, Purificación 5/5, Mareas vivas (41) — Al 41 desbloqueas tu combo estrella Mareas vivas + Sanación en cadena (+50 %).</p><p>42–60 — Elemental 13 pts (Convección 5/5, Concusión 5/5, Prontitud 3/3) — Cierre exacto 13/0/38 para sostener maná y ayudar con daño cuando sobre tiempo.</p></article><article class="card"><h2>3. Tus 4 poderes raciales (Trol) y sinergia con Restauración (Sanador)</h2><p>Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para Trol (Horda):</p><p>Iracundia — Activa (15 s, 3 min CD): +10 % de velocidad de ataque y lanzamiento de hechizos. — +10 % velocidad de ataque y casteo durante 15 s (3 min CD), excelente en jefes y pulls grandes.</p><p>Regeneración rápida — Activa: regenera un 50 % de tu vida máxima en 6 s quieto sin recibir daño (te ahorra vendas). — Recupera 50 % de tu vida máxima en 6 s quieto sin recibir daño, ahorrándote vendas.</p><p>Regeneración — +20 % de regeneración de salud pasiva, con 20 % activo incluso en combate. — +20 % regeneración de vida pasiva (20 % activa incluso peleando).</p><p>Matanza de bestias — +5 % de daño infligido contra Bestias durante todo el 1–60. — +5 % daño contra Bestias durante toda tu ruta de leveo.</p><p>Comparativa rápida entre las razas de la Horda que pueden jugar Chamán:</p><p>Orco — Furia sangrienta — Furia sangrienta, Firmeza, Trizar maldición — Durotar</p><p>Tauren — Pisotón de guerra — Pisotón de guerra, Aguante, Cultivo — Mulgore</p><p>Trol (tu raza) — Iracundia — Iracundia, Regeneración rápida, Regeneración — Durotar</p><p>Cielonato Formavientos — Visión cielonata — Bendición del viento, Visión cielonata, Caminar sobre el aire — Isla de Zephras</p></article><article class="card"><h2>4. Lo que cambió en WoW Forever para Chamán Restauración (Sanador)</h2><p>• Mareas vivas (15 dic) baja a 8 s CD, cura un tick inicial al instante y aumenta un +50 % tu Sanación en cadena sobre ese aliado.</p><p>• Escudo de agua restaura un 2 % del maná máximo por esfera al recibir golpes o sacar críticos.</p><p>• Tótem de marea de maná devuelve un +25 % más de maná a todo tu grupo.</p></article><article class="card"><h2>5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)</h2><p>Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:</p><p>Preparación en grupo / banda</p><p>Mantén Escudo de agua activo siempre. Coloca Tótem Fuente de maná (o Marea de maná al 60 % de maná del grupo) + Tótem Viento furioso (en grupos melé) + Regreso totémico al avanzar.</p><p>Prioridad de sanación (Tanque)</p><p>Tira Mareas vivas en cada enfriamiento (8 s) → usa Onda inferior de curación en daño rápido o Onda de curación (rango medio) en golpes grandes.</p><p>Daño a grupo / banda (AoE)</p><p>Aplica Mareas vivas al aliado más herido y encadena Sanación en cadena sobre él para aprovechar el +50 % de sanación del hotfix del 15 dic. Emergencia: Rapidez de la Naturaleza + Onda de curación máxima.</p></article><article class="card"><h2>6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)</h2><p>Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Chamán) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.</p><p>10–14 — Restauración — Enfoque de las mareas (5/5) — Reduce un 5% el coste de maná de tus hechizos de sanación y aumenta un 5% la probabilidad de golpear.</p><p>15–17 — Restauración — Conciencia (3/3) — Permite que un 50% de la regeneración de maná continúe mientras lanzas hechizos.</p><p>18–19 — Restauración — Onda de curación mejorada (2/5) — Reduce 0.5 s el tiempo de lanzamiento de tu hechizo Ola de sanación.</p><p>20 — Restauración — Escudo de agua (1/1) — El taumaturgo queda rodeado por 3 esferas de agua. Cuando un hechizo o ataque cuerpo a cuerpo o a distancia golpea al taumaturgo, o cuando un hechizo del taumaturgo consigue un resultado crítico, restaura un 2% del maná máximo del taumaturgo y consume una de las esferas. Solo se activará una esfera cada varios segundos. Dura 10 min.Un chamán solo puede tener un Escudo elemental activo a la vez.</p><p>21–23 — Restauración — Enfoque curativo (3/3) — Da a tus hechizos de sanación un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño.</p><p>24 — Restauración — Curación ancestral (1/3) — Aumenta un 25% el valor de armadura de tu objetivo durante 15 s después de recibir un efecto crítico de uno de tus hechizos de sanación.</p><p>25 — Restauración — Tótem de marea de maná (1/1) — Invoca un Tótem de marea de maná con 5 p. de salud que restaura 88 p. de maná a los miembros del grupo que estén en un radio de 30 metros cada 3 segundos. Dura 12.</p><p>26–29 — Restauración — Maestría de las mareas (4/5) — Aumenta un 5% la probabilidad de efecto crítico de tus hechizos de sanación.</p></article><article class="card"><h2>7. Estadísticas, equipo recomendado y armas/pre-BiS</h2><p>• Prioridad: Poder de sanación → Crítico (activa Curación ancestral y Escudo de agua) → MP5 → Intelecto → Aguante.</p><p>• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.</p></article><article class="card"><h2>8. Ahorro de oro en el instructor (qué entrenar y qué saltar)</h2><p>No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:</p><p>Entrenar siempre — Onda de curación, Onda inferior de curación, Sanación en cadena, Escudo de agua, Tótem Fuente de maná, Purgar y Reencarnación.</p><p>Solo rango 1 — Tótems de daño y Choques si subes curando mazmorras.</p><p>Montura Nv. 40 — Raptor en Durotar (Nv. 40)</p></article><article class="card"><h2>9. Profesiones, consumibles de 1 hora y equipo de campamento</h2><p>• Profesiones recomendadas para Trol: Desuello + Herboristería (x2 desde el 17 dic) o Ingeniería/Sastrería según tu especialización.</p><p>• Consumibles y campamento: Aceite de maná brillante, pociones de maná (x2 drop), elixires de MP5/Intelecto (1 h) y Saco de dormir (+3 % XP)..</p><p>• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.</p></article><article class="card"><h2>10. Ruta de zonas 1–60 para Trol (Horda)</h2><p>Ruta propia saliendo de Durotar hacia Orgrimmar, optimizada para aprovechar tus raciales y mazmorras de la Horda:</p><p>1–12 — Durotar (Islas del Eco / Sen&#x27;jin) — Valle de los Retos → Poblado Sen&#x27;jin → Cerrotajo → Orgrimmar. Entrena rápido en tus primeros niveles.</p><p>12–21 — Los Baldíos (norte) — Bestias de El Cruce caen rapidísimo con Matanza de bestias. Sima Ígnea (13–18) y Cuevas de los Lamentos (17–22).</p><p>21–28 — Los Baldíos (sur) → Sierra Espolón / Vallefresno — Cadenas cortas, pocos viajes y Brazanegra (23–25).</p><p>28–35 — Mil Agujas → Laderas de Trabalomas — Alterna misiones abiertas con Monasterio Escarlata (30–40).</p><p>35–42 — Vega de Tuercespina → Marjal Revolcafango — Matanza de bestias (+5 %) hace volar toda la cadena de Hemet Nesingwary (33–38).</p><p>42–50 — Tanaris → Feralas → Tierras del Interior — Zul&#x27;Farrak (42–48) y misiones de nivel 48+ por oro directo.</p><p>50–60 — Cráter de Un&#x27;Goro → Frondavil → Tierras de la Peste — Pre-BiS en Profundidades de Roca Negra, Stratholme, Scholomance y bandas Fase 1.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>Iracundia (+10 % velocidad de ataque y lanzamiento 15 s)</h3><pre>#showtooltip Iracundia
+/cast Iracundia</pre><h3>Mareas vivas al cursor</h3><pre>#showtooltip Mareas vivas
+/cast [@mouseover,help,nodead][@player] Mareas vivas</pre><h3>Sanación en cadena al cursor</h3><pre>#showtooltip Sanación en cadena
+/cast [@mouseover,help,nodead][@player] Sanación en cadena</pre><h3>Emergencia (Rapidez de la Naturaleza + Onda de curación)</h3><pre>#showtooltip Rapidez de la Naturaleza
+/cast Rapidez de la Naturaleza
+/cast [@mouseover,help,nodead][@player] Onda de curación</pre><h3>Purgar enemigo al cursor</h3><pre>#showtooltip Purgar
+/cast [@mouseover,harm,nodead][] Purgar</pre><h3>Regeneración rápida (curar 50 % HP en 6 s)</h3><pre>#showtooltip Regeneración rápida
+/cast Regeneración rápida</pre></article>
+    <h2>Otras guías de Chamán en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../enano-chaman-mejora/"><div class="item-title">Enano Chamán Mejora (1–60)</div><div class="item-meta">Enano · Mejora (DPS)</div></a><a class="item" href="../orco-chaman-mejora/"><div class="item-title">Orco Chamán Mejora (1–60)</div><div class="item-meta">Orco · Mejora (DPS)</div></a><a class="item" href="../cielonato-chaman-mejora/"><div class="item-title">Cielonato Formavientos Chamán Mejora (1–60)</div><div class="item-meta">Cielonato Formavientos · Mejora (DPS)</div></a><a class="item" href="../orco-chaman-elem/"><div class="item-title">Orco Chamán Elemental (1–60)</div><div class="item-meta">Orco · Elemental (DPS)</div></a><a class="item" href="../orco-chaman-rest/"><div class="item-title">Orco Chamán Restauración (1–60)</div><div class="item-meta">Orco · Restauración (Sanador)</div></a><a class="item" href="../enano-chaman-elem/"><div class="item-title">Enano Chamán Elemental (1–60)</div><div class="item-meta">Enano · Elemental (DPS)</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

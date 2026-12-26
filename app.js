@@ -669,12 +669,23 @@ function renderModeFilters() {
 const mobileMQ = window.matchMedia('(max-width: 720px)');
 mobileMQ.addEventListener?.('change', () => renderCatalog());
 
+let lastVideosSig = '';
+let lastShortsSig = '';
+
 function openMacrosModalView() {
   renderUniversalMacrosModal();
   if (el.macrosModalVideoFrame) {
     el.macrosModalVideoFrame.src = `https://www.youtube.com/embed/${MACROS_VIDEO_ID}`;
   }
   el.macrosModal?.classList.remove('hidden');
+  trackEvent('seccion/macros', 'Abrir Macros Obligatorias');
+}
+
+function openHotfixesModalView() {
+  state.hotfixTab = '0';
+  renderChangelog();
+  el.changelogModal?.classList.remove('hidden');
+  trackEvent('seccion/hotfixes', 'Abrir Hotfixes');
 }
 
 function closeMacrosModalView() {
@@ -782,8 +793,15 @@ function applyRouteFromLocation() {
     openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
   } else if (h === '#mazmorras') {
     openDungeonsView(true);
+  } else if (h.startsWith('#mazmorra=')) {
+    const dId = decodeURIComponent(h.slice('#mazmorra='.length));
+    openDungeonsView(true);
+    const foundD = DUNGEONS.find(x => x.id === dId || x.num === dId);
+    if (foundD) openDungeonModal(foundD);
   } else if (h === '#macros') {
     openMacrosModalView();
+  } else if (h === '#hotfixes') {
+    openHotfixesModalView();
   } else if (h.startsWith('#guia=')) {
     const found = GUIDES.find(g => g.id === h.replace('#guia=', ''));
     if (found) openGuide(found, true);
@@ -830,11 +848,11 @@ async function init() {
   bindEvents();
   bindGlobalTooltips();
   renderCatalog();
-  renderShortsCarousel();
   renderDungeons();
   if (location.hash) applyRouteFromLocation();
   else saveCatalogFilterState();
   window.addEventListener('popstate', applyRouteFromLocation);
+  window.addEventListener('hashchange', applyRouteFromLocation);
 }
 
 function renderSpecFilters() {
@@ -1235,17 +1253,14 @@ function bindEvents() {
     const btn = e.target.closest('[data-cmode]');
     if (!btn) return;
     state.consumes.mode = btn.dataset.cmode === 'enchants' ? 'enchants' : 'consumables';
+    trackEvent(`seccion/consumibles/${state.consumes.mode}`, `Modo ${state.consumes.mode}`);
     renderConsumesView();
   });
   el.toolConsumesBtn?.addEventListener('click', () => openConsumesView({ mode: 'consumables' }));
   el.toolCalcBtn?.addEventListener('click', () => openStandaloneCalc(state.clase !== 'all' ? state.clase : 'Mago'));
   el.toolDungeonsBtn?.addEventListener('click', () => openDungeonsView());
   el.toolMacrosBtn?.addEventListener('click', openMacrosModalView);
-  el.toolHotfixBtn?.addEventListener('click', () => {
-    state.hotfixTab = '0';
-    renderChangelog();
-    el.changelogModal.classList.remove('hidden');
-  });
+  el.toolHotfixBtn?.addEventListener('click', openHotfixesModalView);
   el.videoMoreBtn?.addEventListener('click', () => {
     state.videosExpanded = !state.videosExpanded;
     renderTopAndRecentVideos();
@@ -1274,10 +1289,14 @@ function bindEvents() {
     renderCatalog();
   });
 
+  let searchTimer = null;
   el.searchInput.addEventListener('input', e => {
     state.search = e.target.value.trim().toLowerCase();
-    saveCatalogFilterState();
-    renderCatalog();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => {
+      saveCatalogFilterState();
+      renderCatalog();
+    }, 120);
   });
 
   el.archiveToggleBtn?.addEventListener('click', () => {
@@ -1292,6 +1311,40 @@ function bindEvents() {
   el.openAoeBtn.addEventListener('click', () => {
     const aoe = GUIDES.find(g => g.id === 'trol-mago-aoe');
     if (aoe) openGuide(aoe);
+  });
+  if (el.liveCountPill) {
+    el.liveCountPill.style.cursor = 'pointer';
+    el.liveCountPill.addEventListener('click', () => {
+      document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
+  const featHeading = document.querySelector('#featuredSection h2');
+  if (featHeading) {
+    featHeading.style.cursor = 'pointer';
+    featHeading.addEventListener('click', () => {
+      const aoe = GUIDES.find(g => g.id === 'trol-mago-aoe');
+      if (aoe) openGuide(aoe);
+    });
+  }
+  el.catalogView?.addEventListener('click', e => {
+    const openBtn = e.target.closest('[data-open]');
+    if (openBtn) {
+      const g = GUIDES.find(x => x.id === openBtn.dataset.open);
+      if (g) openGuide(g);
+      return;
+    }
+    const filterBtn = e.target.closest('[data-filter-class]');
+    if (filterBtn) {
+      state.clase = filterBtn.dataset.filterClass;
+      state.spec = 'all';
+      state.raza = 'all';
+      renderClassPickerGrid();
+      renderClassFilters();
+      renderRaceFilters();
+      saveCatalogFilterState();
+      renderCatalog();
+      document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
   });
 
   el.openDungeonsBtn.addEventListener('click', () => openDungeonsView());
@@ -1323,13 +1376,8 @@ function bindEvents() {
     if (e.target === el.dungeonModal) closeDungeonModal();
   });
 
-  const openHotfixes = () => {
-    state.hotfixTab = '0';
-    renderChangelog();
-    el.changelogModal.classList.remove('hidden');
-  };
-  el.openHotfixBtn.addEventListener('click', openHotfixes);
-  el.navHotfixBtn?.addEventListener('click', openHotfixes);
+  el.openHotfixBtn.addEventListener('click', openHotfixesModalView);
+  el.navHotfixBtn?.addEventListener('click', openHotfixesModalView);
   el.closeChangelogBtn.addEventListener('click', () => el.changelogModal.classList.add('hidden'));
   el.changelogModal.addEventListener('click', e => {
     if (e.target === el.changelogModal) el.changelogModal.classList.add('hidden');
@@ -1352,7 +1400,10 @@ function bindEvents() {
   el.openCalcBtn.addEventListener('click', () => openStandaloneCalc(state.activeGuide?.clase || 'Mago'));
   el.closeCalcBtn.addEventListener('click', () => closeToCatalogKeepFilters());
 
-  const openSupport = () => el.supportModal.classList.remove('hidden');
+  const openSupport = () => {
+    el.supportModal.classList.remove('hidden');
+    trackEvent('modal/apoyar', 'Abrir modal Apoyar');
+  };
   el.openSupportBtn.addEventListener('click', openSupport);
   el.bannerSupportBtn.addEventListener('click', openSupport);
   el.footerSupportBtn.addEventListener('click', openSupport);
@@ -1363,6 +1414,7 @@ function bindEvents() {
   });
   el.copyBinanceBtn.addEventListener('click', () => {
     navigator.clipboard.writeText('25299180');
+    trackEvent('accion/copiar-binance', 'Copiar Binance Pay ID');
     el.copyBinanceBtn.textContent = tr(state.lang, 'copyIdDone');
     setTimeout(() => (el.copyBinanceBtn.textContent = tr(state.lang, 'copyId')), 1600);
   });
@@ -1381,6 +1433,7 @@ function bindEvents() {
     el.reportStatus.textContent = '';
     el.reportGuideInput.value = state.activeGuide ? state.activeGuide.title : '';
     el.reportModal.classList.remove('hidden');
+    trackEvent('modal/reportar', 'Abrir modal Reportar');
   };
   el.openReportBtn.addEventListener('click', openReport);
   el.footerReportBtn.addEventListener('click', openReport);
@@ -1535,6 +1588,7 @@ function openDungeonsView(fromPop = false) {
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.remove('hidden');
   renderDungeons();
+  trackEvent('seccion/mazmorras', 'Abrir Mazmorras');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -1640,6 +1694,7 @@ function renderDungeons() {
 
 function openDungeonModal(d) {
   state.activeDungeon = d;
+  trackEvent(`mazmorra/${d.id || d.num}`, d.title || `Mazmorra ${d.num}`);
   const isEn = state.lang === 'en';
   const mainTitle = isEn ? (d.english || d.title) : d.title;
   const subTitle = isEn ? d.title : d.english;
@@ -1774,6 +1829,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
+  trackEvent(`seccion/calculadora/${selectedClass}`, `Calculadora ${selectedClass}`);
 
   const classes = Object.keys(TREE_REGISTRY);
   const skyActive = state.calcSkyborne;
@@ -1935,9 +1991,7 @@ function triggerMediaAction(action) {
   } else if (action.type === 'macros') {
     openMacrosModalView();
   } else if (action.type === 'hotfixes') {
-    state.hotfixTab = '0';
-    renderChangelog();
-    el.changelogModal.classList.remove('hidden');
+    openHotfixesModalView();
   } else if (action.type === 'video' && action.target) {
     window.open(`https://www.youtube.com/watch?v=${action.target}`, '_blank', 'noopener');
   }
@@ -1952,7 +2006,10 @@ function bindMediaActions(root) {
   });
 }
 
-function renderTopAndRecentVideos() {
+function renderTopAndRecentVideos(force = false) {
+  const sig = [state.lang, state.clase, state.search, state.videosExpanded ? 1 : 0, hasActiveCatalogFilters() ? 1 : 0].join('|');
+  if (!force && sig === lastVideosSig) return;
+  lastVideosSig = sig;
   const isEn = state.lang === 'en';
   if (el.newVideoPromo) {
     const showTop = !hasActiveCatalogFilters() && Boolean(TOP_VIDEO);
@@ -2059,8 +2116,11 @@ function renderTopAndRecentVideos() {
   bindMediaActions(el.videoGrid);
 }
 
-function renderShortsCarousel() {
+function renderShortsCarousel(force = false) {
   if (!el.shortsTrack) return;
+  const sig = [state.lang, state.clase, state.search].join('|');
+  if (!force && sig === lastShortsSig) return;
+  lastShortsSig = sig;
   const isEn = state.lang === 'en';
   const filtered = WOW_SHORTS.filter(s => {
     if (state.clase !== 'all' && s.clase !== state.clase) return false;
@@ -2153,6 +2213,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   el.dungeonsView.classList.add('hidden');
   el.consumesView?.classList.remove('hidden');
   renderConsumesView();
+  trackEvent(`seccion/consumibles/${state.consumes.mode || 'consumables'}`, `Consumibles ${state.consumes.clase}`);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -3202,27 +3263,6 @@ function renderCatalog() {
     el.archiveGrid.className = 'library-grid';
     el.archiveGrid.innerHTML = visibleArchive.map(renderLibCard).join('') || `<p class="sub">${state.lang === 'en' ? 'No guides match your search.' : 'No hay guías que coincidan con tu búsqueda.'}</p>`;
   }
-
-  document.querySelectorAll('[data-open]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      const g = GUIDES.find(x => x.id === btn.dataset.open);
-      if (g) openGuide(g);
-    });
-  });
-
-  document.querySelectorAll('[data-filter-class]').forEach(btn => {
-    btn.addEventListener('click', () => {
-      state.clase = btn.dataset.filterClass;
-      state.spec = 'all';
-      state.raza = 'all';
-      renderClassPickerGrid();
-      renderClassFilters();
-      renderRaceFilters();
-      saveCatalogFilterState();
-      renderCatalog();
-      document.getElementById('archiveSection')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  });
 }
 
 function openGuide(guide, fromPop = false, initialTab = 'completa') {
@@ -3241,6 +3281,7 @@ function openGuide(guide, fromPop = false, initialTab = 'completa') {
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
+  trackEvent(`guia/${guide.id}`, guide.title || guide.id);
 
   const gTitle = isEn ? (guide.titleEn || guide.title) : guide.title;
   const gSummary = isEn ? (guide.summaryEn || guide.summary) : guide.summary;

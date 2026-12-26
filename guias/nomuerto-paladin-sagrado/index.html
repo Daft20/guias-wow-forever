@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Guía No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas) · WoW Forever | DaftPlay</title>
+  <meta name="description" content="Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados…" />
+  <meta name="keywords" content="guia paladín wow forever, no-muerto paladín wow forever, sagrado (sanador) wow forever, nomuerto paladin sagrado" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/guias/nomuerto-paladin-sagrado/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Guía No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas) · WoW Forever | DaftPlay" />
+  <meta property="og:description" content="Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/guias/nomuerto-paladin-sagrado/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guía No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas) · WoW Forever | DaftPlay" />
+  <meta name="twitter:description" content="Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados…" />
+  <link rel="icon" type="image/png" href="../../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas) — Guía WoW Forever", "description": "Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos paladin-sagrado sincronizados con Ventana N y 7 macros ES/EN.", "url": "https://daft20.github.io/guias-wow-forever/guias/nomuerto-paladin-sagrado/", "inLanguage": "es", "author": {"@type": "Organization", "name": "DaftPlay"}, "publisher": {"@type": "Organization", "name": "DaftPlay"}, "dateModified": "2026-12-26"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://daft20.github.io/guias-wow-forever/"}, {"@type": "ListItem", "position": 2, "name": "Guía Paladín", "item": "https://daft20.github.io/guias-wow-forever/guias/paladin/"}, {"@type": "ListItem", "position": 3, "name": "No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)", "item": "https://daft20.github.io/guias-wow-forever/guias/nomuerto-paladin-sagrado/"}]}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../../">
+        <img src="../../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../../">Inicio</a>
+        <a href="../../consumibles/">Consumibles</a>
+        <a href="../../mazmorras/">Mazmorras</a>
+        <a href="../../talentos/">Talentos</a>
+        <a href="../../macros/">Macros</a>
+        <a href="../../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../../">Inicio</a> › <a href="../paladin/">Guía Paladín</a> › No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">Paladín · Sagrado (Sanador)</span>
+        <span class="pill">No-Muerto · Horda</span>
+        <span class="pill">Actualizada: 23 dic 2026</span>
+      </div>
+      <h1>No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas) — Guía WoW Forever</h1>
+      <p class="lead">Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda) actualizada al 18 dic 2026: Claros de Tirisfal → 60, raciales (Voluntad de los Renegados, Canibalizar), rotación paso a paso, talentos paladin-sagrado sincronizados con Ventana N y 7 macros ES/EN.</p>
+      <div class="cta-row">
+        <a class="cta" href="../../#guia=nomuerto-paladin-sagrado">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c=Paladín">🧪 Consumibles</a>
+        
+      </div>
+      <div class="note-box"><strong>Mejor elección PvE:</strong> Única raza Paladín en Horda: Voluntad de los Renegados salva curaciones ante miedos de jefes.<br /><strong>Mejor elección PvP:</strong> Voluntad de los Renegados y Canibalizar te mantienen vivo en peleas largas de JcJ.</div>
+    </section>
+    <article class="card"><h2>Presentación</h2><p>WORLD OF WARCRAFT: FOREVER — Guía Maestra: No-Muerto Paladín Sagrado — Sanador (1–60 y Bandas)</p><p>Parche 1.60.1 · Hotfixes oficiales de Blizzard hasta el 18 de diciembre de 2026 · Rev. 23 de diciembre de 2026.</p><p>Guía maestra de No-Muerto Paladín Sagrado (Sanador) (Horda), verificada con hotfixes de Blizzard hasta el 18 dic 2026, Mobalytics, Wowhead Forever y MetaBot (1.60.1.71542). Sanador principal de tanque en bandas y mazmorras (32/7/12): Juramento de luz gratis, Choque Sagrado +100 %, Infusión de Luz y Vigilia de la Luz.</p></article><article class="card"><h2>Novedades oficiales de Blizzard (1 al 18 dic 2026)</h2><p>Cambios verificados que afectan directamente a tu personaje en WoW Forever (sin hotfixes nuevos entre el 19 y el 23 dic 2026):</p><p>Buff masivo a Sagrado (15 dic): Choque Sagrado +100 % sanación, Juramento de luz cuesta 0 maná hasta +600 sanación y mejoras a Destello e Infusión de Luz. — Blizzard 15 dic — Convierte al Paladín Sagrado en una máquina incansable de curar tanques.</p><p>Pociones y campamento (17–18 dic): doble drop de pociones de maná y los buffs de campamento ya no se pierden con tus Bendiciones. — Blizzard 17–18 dic — Más maná barato para peleas largas en Barrow Deeps y Cima Hyjal.</p><p>Buffs de campamento (18 dic): ya no se pierden al recibir un buff similar de clase (pasan a 0 mientras dura el otro y vuelven solos al terminar). — Blizzard 18 dic — Tu Saco de dormir (+3 % XP), Silla de campamento (+2 % crítico) y fogata siguen intactos al entrar a mazmorras o recibir buffs de grupo.</p><p>Economía y Herboristería (17 dic): Herboristería entrega +100 % hierbas por nodo y 1–3 % de Loto negro extra. Los enemigos sueltan el doble de pociones de maná. — Blizzard 17 dic — Subir Herboristería financia mucho antes tu montura del 40 y abarata tus elixires y pociones de maná.</p><p>Nerfs Fase 1 (16–17 dic): Barrow Deeps y Cima Hyjal reducen vida y daño de jefes entre 10 % y 40 % (Wild King bajó 40 % en la nota del 17 dic). — Blizzard 16–17 dic — La entrada a bandas de nivel 60 es bastante más limpia para personajes recién equipados en Pre-BiS.</p><p>Base de diciembre (1–11 dic): Aguante da 15 HP por punto sobre 20, comida, vendas y pociones +25 %, elixires de 30 min duran 1 hora (11 dic), enemigos de mundo abierto pegan +20 % y los world buffs cubren las 6 capitales (9 dic). — Blizzard 1–11 dic — Pasa por tu capital antes de salir a farmear y prioriza siempre algo de Aguante junto a tus estadísticas principales.</p></article><article class="card"><h2>1. Comparativa de ramas de Paladín en Forever</h2><p>Así rinde Sagrado (Sanador) frente al resto de ramas de Paladín en la versión 1.60.1:</p><p>Sagrado (Sanador) — B (solo) / S (grupo) — S+ — S+ — El mejor sanador de objetivo único del servidor (Mobalytics Devil 22 dic).</p><p>Protección (Tanque) — S — S+ — S+ — Gran alternativa para tanquear en solitario/mazmorras hasta el 55 y cambiar a Sagrado.</p><p>Retribución (DPS) — S — A — A+ — Más cómodo si juegas sin grupo fijo antes del 60.</p></article><article class="card"><h2>2. Hoja de ruta del nivel 1 al 60 (No-Muerto · Claros de Tirisfal)</h2><p>Tu punto de partida es Claros de Tirisfal y tu capital principal es Entrañas. Maestros de armas clave: Archibald (Entrañas: espadas 1M/2M, dagas, ballestas) y Hanashi (Orgrimmar: hachas, arcos).</p><p>10–20 — Enfoque espiritual 5/5, Luz curativa 3/3, Reverencia 2/2, Favor divino (20) — Tus críticos garantizados con Favor divino salvan cualquier pull.</p><p>21–31 — Iluminación 5/5 (devuelve 50 % maná al critear), Juramento de luz (26), Infusión de Luz 2/2, Poder purificador 2/2, Choque Sagrado (31) — Al 26–31 llega todo el motor de Sagrado Forever.</p><p>32–41 — Luz sin límites 2/2, Precisión divina 2/2, Poder Sagrado 5/5, Vigilia de la Luz (41) — Vigilia de la Luz convierte tu próximo Choque Sagrado en una cura grupal gratis sin CD.</p><p>42–60 — Intelecto divino 5/5, Deber sagrado 2/2, Oración 5/5, Convicción 3/3, Sentencia mejorada 2/2, Búsqueda de justicia 2/2 — Cierre exacto 32/7/12 (Mobalytics Devil, 22 dic 2026).</p></article><article class="card"><h2>3. Tus 4 poderes raciales (No-Muerto) y sinergia con Sagrado (Sanador)</h2><p>Valores exactos verificados en el cliente `1.60.1.71542` de WoW Forever para No-Muerto (Horda):</p><p>Voluntad de los Renegados — Elimina y da inmunidad temporal a efectos de Miedo, Hechizo y Sueño. — Quita Miedo, Sueño y Hechizo al instante para no perder tiempo ni control en jefes o JcJ.</p><p>Canibalizar — En Forever restaura un 7 % de vida Y un 7 % de maná cada 2 s durante 10 s sobre humanoides o no-muertos. — En Forever cura 7 % vida Y 7 % maná cada 2 s durante 10 s. Te ahorra muchísima comida y agua.</p><p>Toque de la tumba — 20 % de probabilidad al atacar/lanzar de drenar 4–5 % de vida máxima. En Forever ya no rompe CC. — 20 % de proc de drenar 4–5 % vida máxima y ya no rompe efectos de control (CC).</p><p>Respiración subacuática — Respiración bajo el agua indefinida, cómoda en Costa Oscura, Pantano, Arathi y cuevas inundadas. — Comodidad total en misiones bajo el agua en todo Azeroth.</p><p>Comparativa rápida entre las razas de la Horda que pueden jugar Paladín:</p><p>No-Muerto (tu raza) — Voluntad de los Renegados — Voluntad de los Renegados, Canibalizar, Toque de la tumba — Claros de Tirisfal</p></article><article class="card"><h2>4. Lo que cambió en WoW Forever para Paladín Sagrado (Sanador)</h2><p>• Juramento de luz (26) potencia tu Luz Sagrada, Destello de Luz y Choque Sagrado sobre tu tanque objetivo durante 5 min.</p><p>• Infusión de Luz hace que tus críticos de Choque Sagrado y Destello de Luz recorten 1.0 s el casteo de tu siguiente Luz Sagrada.</p><p>• Vigilia de la Luz (41) prepara una sanación en área al grupo entero en el próximo Choque Sagrado sobre ese aliado.</p><p>• Iluminación devuelve el 50 % del costo base de maná con cada crítico curativo.</p></article><article class="card"><h2>5. Prioridad de sanación paso a paso (1–60 y Mazmorras/Bandas)</h2><p>Domina el orden exacto de tus habilidades desde nivel 1 hasta bandas de nivel 60:</p><p>Preparación en grupo / banda</p><p>Pon Juramento de luz sobre el tanque principal (5 min, dura toda la pelea). Reparte Bendición de los Reyes / Sabiduría / Poderío.</p><p>Prioridad de sanación (Tanque)</p><p>Usa Choque Sagrado al enfriamiento (crítico = Infusión de Luz). Sostén daño ligero con Destello de Luz (muy barato y rápido). Con Infusión activa o daño alto usa Luz Sagrada.</p><p>Daño a grupo / emergencias</p><p>Coloca Vigilia de la Luz sobre un aliado herido y lanza Choque Sagrado sobre él para curar al grupo entero sin consumir CD. En pánico: Favor divino + Choque Sagrado / Luz Sagrada o Imposición de manos.</p></article><article class="card"><h2>6. Árbol de talentos punto por punto (Niveles 10 al 60 · 51 puntos)</h2><p>Esta tabla coincide 1 a 1 con la pestaña Calculadora Ventana N (Paladín) de arriba. Mueve el deslizador de nivel para revisar tu build exacta en cada tramo.</p><p>10–14 — Sagrado — Enfoque espiritual (5/5) — Da a tus hechizos Destello de Luz, Luz Sagrada y Vigilia de la Luz un 70% de probabilidad de no perder tiempo de lanzamiento cuando recibes daño.</p><p>15–17 — Sagrado — Luz curativa (3/3) — Aumenta un 12% la cantidad sanada por tus hechizos Luz Sagrada, Destello de Luz y Choque Sagrado.</p><p>18–19 — Sagrado — Reverencia (2/2) — Permite que un 30% de la regeneración de maná continúe mientras lanzas hechizos.</p><p>20 — Sagrado — Favor divino (1/1) — Otorga al siguiente Destello de Luz, Luz Sagrada o hechizo de choque Sagrado una probabilidad de efecto crítico del 100%.</p><p>21–25 — Sagrado — Iluminación (5/5) — Tras haber obtenido un efecto crítico con los hechizos de sanación Destello de Luz, Luz Sagrada, Vigilia de la Luz o Choque Sagrado, tienes un 100% de probabilidad de obtener maná igual a un 50% del coste base del hechizo.</p><p>26 — Sagrado — Juramento de luz (1/1) — Haces un juramento para proteger a un aliado durante 5 min, lo que aumenta hasta 0 p. la sanación de tu Luz Sagrada, hasta 0 p. la de Destello de Luz y hasta 0 p. la de Choque Sagrado. El paladín solo puede hacer un Juramento de luz a la vez.</p><p>27–28 — Sagrado — Infusión de Luz (2/2) — Los golpes críticos de Choque Sagrado y Destello de Luz reducen 1.0 s el tiempo de lanzamiento de la siguiente Luz Sagrada que lances en 15 s.</p><p>29–30 — Sagrado — Poder purificador (2/2) — Reduce un 20% el coste de maná de tus hechizos Limpiar y Purificar, así como un 33% el tiempo de reutilización de tus hechizos Exorcismo y Cólera Sagrada.</p></article><article class="card"><h2>7. Estadísticas, equipo recomendado y armas/pre-BiS</h2><p>• Prioridad: Crítico con hechizos (activa Iluminación e Infusión de Luz) → Poder de sanación → Intelecto → MP5 → Aguante.</p><p>• No tengas miedo de equipar tela o cuero con alto crítico y sanación mientras subes, pero al 60 busca malla/placas de sanación cuando sea posible.</p><p>• Recuerda pasar por las 34 mazmorras (disponibles en la sección Mazmorras de mi web) para actualizar armas, bastones y abalorios cada 8–10 niveles.</p></article><article class="card"><h2>8. Ahorro de oro en el instructor (qué entrenar y qué saltar)</h2><p>No compres rangos altos de habilidades que no usas en tu rotación para llegar al nivel 40 con el oro de equitación completo:</p><p>Entrenar siempre — Luz Sagrada (rangos medios para ahorro y máximo para picos), Destello de Luz, Choque Sagrado, Limpiar, Purificar, Bendiciones y Escudo divino.</p><p>Ahorro gigante — Montura de nivel 40 gratis por misión de clase.</p><p>Montura Nv. 40 — Caballo esquelético en Claros de Tirisfal (Nv. 40, o corcel gratis en Paladín/Brujo)</p></article><article class="card"><h2>9. Profesiones, consumibles de 1 hora y equipo de campamento</h2><p>• Profesiones recomendadas para No-Muerto: Sastrería + Encantamiento o Herboristería + Alquimia (Canibalizar ya te ahorra la mitad de comida y agua).</p><p>• Consumibles y campamento: Elixir de Intelecto/Sabiduría (1 h), Aceite de maná brillante, pociones de maná (x2 drop) y Saco de dormir (+3 % XP)..</p><p>• Nota del 18 dic: los buffs de campamento ya no se pierden si recibes una Bendición o Marca de lo Salvaje. Se pausan a valor 0 y vuelven solos al terminar el buff de clase.</p></article><article class="card"><h2>10. Ruta de zonas 1–60 para No-Muerto (Horda)</h2><p>Ruta propia saliendo de Claros de Tirisfal hacia Entrañas, optimizada para aprovechar tus raciales y mazmorras de la Horda:</p><p>1–12 — Claros de Tirisfal — Camposanto → Rémol → Entrañas. Usa Canibalizar en cada combate contra humanoides para no frenar.</p><p>12–21 — Bosque de Argénteos — El Sepulcro y Castillo de Colmillo Oscuro (22–26). Si prefieres grupos rápidos, toma zepelín a Orgrimmar para Cuevas de los Lamentos.</p><p>21–28 — Laderas de Trabalomas → Los Baldíos (sur) — Molino Tarren te ofrece cadenas excelentes y acceso cercano a Monasterio Escarlata (30–40).</p><p>28–35 — Mil Agujas → Tierras Altas de Arathi — Canibalizar rinde brutal contra humanoides de Arathi y granjas de Trabalomas.</p><p>35–42 — Vega de Tuercespina → Tierras Inhóspitas / Marjal — Alterna entre Hemet Nesingwary (33–38) y elementales/humanoides para tela.</p><p>42–50 — Tanaris → Feralas → Tierras del Interior — Zul&#x27;Farrak (42–48) y misiones de nivel 48+ que entregan oro directo.</p><p>50–60 — Tierras de la Peste del Oeste / Este → Frondavil — Entrañas queda cerca de las Tierras de la Peste, perfectas para Canibalizar en no-muertos y Pre-BiS.</p></article><article class="card"><h2>Macros recomendadas</h2><h3>Voluntad de los Renegados (quitar Miedo/Sueño/Hechizo)</h3><pre>#showtooltip Voluntad de los Renegados
+/cast Voluntad de los Renegados</pre><h3>Choque Sagrado inteligente (cura o pega)</h3><pre>#showtooltip Choque Sagrado
+/cast [@mouseover,exists,nodead][] Choque Sagrado</pre><h3>Destello de Luz al cursor</h3><pre>#showtooltip Destello de Luz
+/cast [@mouseover,help,nodead][@player] Destello de Luz</pre><h3>Favor divino + Luz Sagrada (crítico 100 %)</h3><pre>#showtooltip Favor divino
+/cast Favor divino
+/cast [@mouseover,help,nodead][@player] Luz Sagrada</pre><h3>Juramento de luz al cursor o foco</h3><pre>#showtooltip Juramento de luz
+/cast [@mouseover,help,nodead][@player] Juramento de luz</pre><h3>Limpiar al cursor</h3><pre>#showtooltip Limpiar
+/cast [@mouseover,help,nodead][@player] Limpiar</pre></article>
+    <h2>Otras guías de Paladín en WoW Forever</h2>
+    <div class="grid"><a class="item" href="../humano-paladin-prot/"><div class="item-title">Humano Paladín Protección — Tanque (1–60)</div><div class="item-meta">Humano · Protección (Tanque)</div></a><a class="item" href="../nomuerto-paladin-ret/"><div class="item-title">No-Muerto Paladín Retribución (1–60)</div><div class="item-meta">No-Muerto · Retribución (DPS)</div></a><a class="item" href="../humano-paladin-ret/"><div class="item-title">Humano Paladín Retribución (1–60)</div><div class="item-meta">Humano · Retribución (DPS)</div></a><a class="item" href="../enano-paladin/"><div class="item-title">Enano Paladín Protección — Tanque (1–60)</div><div class="item-meta">Enano · Protección (Tanque)</div></a><a class="item" href="../nomuerto-paladin/"><div class="item-title">No-Muerto Paladín Protección — Tanque (1–60)</div><div class="item-meta">No-Muerto · Protección (Tanque)</div></a><a class="item" href="../enano-paladin-ret/"><div class="item-title">Enano Paladín Retribución (1–60)</div><div class="item-meta">Enano · Retribución (DPS)</div></a></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>
