@@ -113,11 +113,11 @@ def load_all_data() -> dict[str, Any]:
         "import { GUIDES } from './data/guides.js';"
         "import { DUNGEONS } from './data/dungeons.js';"
         "import { CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS } from './data/consumables.js';"
-        "import { ENCHANTS_CATALOG } from './data/enchants.js';"
+        "import { ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS } from './data/enchants.js';"
         "import { FOREVER_HOTFIXES } from './data/hotfixes.js';"
         "import { UNIVERSAL_MACROS } from './data/macros-bilingual.js';"
         "process.stdout.write(JSON.stringify({"
-        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_HOTFIXES, UNIVERSAL_MACROS"
+        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS, FOREVER_HOTFIXES, UNIVERSAL_MACROS"
         "}));"
     )
     proc = subprocess.run(
@@ -303,6 +303,7 @@ def render_shell(
       <div class="nav-links">
         <a href="{rel_root}">Inicio</a>
         <a href="{rel_root}consumibles/">Consumibles</a>
+        <a href="{rel_root}encantamientos/">Encantamientos</a>
         <a href="{rel_root}mazmorras/">Mazmorras</a>
         <a href="{rel_root}talentos/">Talentos</a>
         <a href="{rel_root}macros/">Macros</a>
@@ -370,6 +371,8 @@ def build() -> None:
     campfire_objects: list[dict[str, Any]] = data["CAMPFIRE_OBJECTS"]
     campfire_blueprints: list[dict[str, Any]] = data["CAMPFIRE_BLUEPRINTS"]
     enchants_catalog: dict[str, dict[str, Any]] = data["ENCHANTS_CATALOG"]
+    forever_races: dict[str, dict[str, Any]] = data["FOREVER_RACES"]
+    weapon_plans: dict[str, Any] = data["CLASS_WEAPON_ENCHANT_PLANS"]
     hotfixes: list[dict[str, Any]] = data["FOREVER_HOTFIXES"]
     universal_macros: list[dict[str, Any]] = data["UNIVERSAL_MACROS"]
 
@@ -412,6 +415,7 @@ def build() -> None:
       <div class="cta-row">
         <a class="cta" href="../../#calculadora?c={esc(cls)}">⊞ Abrir talentos de {esc(cls)} →</a>
         <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">🧪 Ver consumibles</a>
+        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">✨ Armas y encantamientos</a>
       </div>
     </section>
     <h2>Todas las guías de {esc(cls)}</h2>
@@ -517,6 +521,7 @@ def build() -> None:
       <div class="cta-row">
         <a class="cta" href="../../#guia={esc(gid)}">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
         <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">🧪 Consumibles</a>
+        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">✨ Armas y encantamientos</a>
         {yt_btn}
       </div>
       {reasons_html}
@@ -630,7 +635,10 @@ def build() -> None:
     consumibles_extra = f"""
     <article class="card">
       <h2>Encantamientos clave y exclusivos de WoW Forever ({len(ench_list)})</h2>
-      <p>Mejores encantamientos de arma, botas y collar (incluidos <em>Revelación</em>, <em>Recuperación</em>, <em>Perspicacia</em>, <em>Desvío</em> y opciones económicas 1–60), con materiales reales sincronizados con Auctionator y flujo de <code>/2 Comercio</code>.</p>
+      <p>Mejores encantamientos de arma, botas y collar (incluidos <em>Revelación</em>, <em>Recuperación</em>, <em>Perspicacia</em>, <em>Desvío</em> y opciones económicas 1–60), con materiales reales sincronizados con Auctionator y flujo de <code>/2 Trade</code>.</p>
+      <div class="cta-row" style="margin-top:12px">
+        <a class="cta-sec" href="../encantamientos/">✨ Ver guía completa de Encantamientos y Armas Azules/Épicas 1–60 y Pre-BiS →</a>
+      </div>
     </article>
     <div class="grid">{"".join(ench_cards)}</div>
     <h2>Acampada y buffs de campamento</h2>
@@ -643,6 +651,126 @@ def build() -> None:
     <div class="grid">{cons_cards}</div>
     <h2>Consumibles y guías por clase</h2>
     <div class="grid">{"".join(f'<a class="item" href="../guias/{slugify(c)}/"><div class="item-title">Consumibles y guía de {esc(c)}</div><div class="item-meta">Ver guías de {esc(c)} (1–60)</div></a>' for c in sorted(by_class.keys()))}</div>"""
+
+    # 3a-bis. Encantamientos y Mejores Armas 1–60 / Pre-BiS (0 armas verdes)
+    unique_weapons: dict[int, dict[str, Any]] = {}
+    for cls_name, specs_map in weapon_plans.items():
+        if not isinstance(specs_map, dict):
+            continue
+        for spec_obj in specs_map.values():
+            if not isinstance(spec_obj, dict):
+                continue
+            for mode_obj in (spec_obj.get("modes") or {}).values():
+                if not isinstance(mode_obj, dict):
+                    continue
+                for br in mode_obj.get("brackets") or []:
+                    if not isinstance(br, dict):
+                        continue
+                    for w in br.get("weapons") or []:
+                        if not isinstance(w, dict) or not w.get("id"):
+                            continue
+                        wid = int(w["id"])
+                        entry = unique_weapons.get(wid)
+                        if entry is None:
+                            entry = {**w, "_classes": set()}
+                            unique_weapons[wid] = entry
+                        entry["_classes"].add(cls_name)
+
+    def _weapon_card(w: dict[str, Any]) -> str:
+        quality_lbl = "Épica" if w.get("epic") else "Azul"
+        if w.get("isRaid"):
+            src_lbl = "Banda Nv. 60"
+        elif w.get("boe"):
+            src_lbl = "Subasta (BoE)"
+        elif (w.get("vendorCopper") or 0) > 0:
+            src_lbl = "Valle de Alterac"
+        else:
+            src_lbl = "Mazmorra / Misión (Gratis)"
+        fac = clean_plain_text(w.get("fac") or "Ambas")
+        cls_list = ", ".join(sorted(w.get("_classes") or []))
+        min_lv = w.get("minLvl") or w.get("lvl") or ""
+        return (
+            f'<div class="item">'
+            f'<div class="item-title">{esc(w.get("n"))} ({esc(quality_lbl)})</div>'
+            f'<div class="item-meta">{esc(w.get("en"))} · Nv. {esc(min_lv)} · {esc(src_lbl)} · {esc(fac)}</div>'
+            f'<p class="item-desc">{esc(w.get("howEs"))}</p>'
+            f'<p class="item-meta" style="margin-top:6px"><strong>Clases:</strong> {esc(cls_list)}</p>'
+            f'</div>'
+        )
+
+    all_weapons_list = list(unique_weapons.values())
+    prebis_weapons = sorted(
+        [w for w in all_weapons_list if not w.get("isRaid") and (w.get("minLvl") or 0) >= 50],
+        key=lambda w: (-int(bool(w.get("epic"))), -(w.get("minLvl") or 0), clean_plain_text(w.get("n") or "")),
+    )
+    leveling_weapons = sorted(
+        [w for w in all_weapons_list if not w.get("isRaid") and (w.get("minLvl") or 0) < 50],
+        key=lambda w: (w.get("minLvl") or 0, clean_plain_text(w.get("n") or "")),
+    )
+    raid_weapons = sorted(
+        [w for w in all_weapons_list if w.get("isRaid")],
+        key=lambda w: clean_plain_text(w.get("n") or ""),
+    )
+
+    races_cards = "".join(
+        f'<div class="item">'
+        f'<div class="item-title">{esc(r.get("n"))} ({esc(r.get("en"))})</div>'
+        f'<div class="item-meta">{esc(r.get("faction"))} · Clases: {esc(", ".join(r.get("classes") or []))}</div>'
+        f'<p class="item-desc">{esc(r.get("bonusEs"))}</p>'
+        f'</div>'
+        for r in forever_races.values()
+        if isinstance(r, dict)
+    )
+
+    enc_class_cards = "".join(
+        f'<a class="item" href="../guias/{slugify(c)}/">'
+        f'<div class="item-title">Guías y armas de {esc(c)}</div>'
+        f'<div class="item-meta">Ver ramas, talentos y mejores armas de {esc(c)} (1–60)</div>'
+        f'</a>'
+        for c in sorted(by_class.keys())
+    )
+
+    raid_block = (
+        f'<h2>Armas destacadas de Banda (Nv. 60 · Referencia Endgame)</h2>'
+        f'<div class="grid">{"".join(_weapon_card(w) for w in raid_weapons)}</div>'
+        if raid_weapons
+        else ""
+    )
+
+    encantamientos_extra = f"""
+    <article class="card">
+      <h2>Cómo encantarte sin profesión usando <code>/2 Trade</code> (4 pasos seguros)</h2>
+      <p>En WoW Forever no hace falta subir Encantamiento ni entregar tu arma a un desconocido. Los mensajes de copia rápida de la app siempre salen en <strong>inglés</strong> para pegarlos directo en el chat real del servidor:</p>
+      <ul>
+        <li><strong>1. Compra los materiales exactos en Subasta:</strong> revisa los precios actualizados por facción y reino (US/EU PvP y Normal).</li>
+        <li><strong>2. Copia y pega en <code>/2 Trade</code> (en inglés):</strong> usa <code>/2 LF Enchanter for [...], have mats + tip!</code> o <code>/2 WTB [...] — paying AH price or crafting tip!</code>.</li>
+        <li><strong>3. Usa la casilla «No se comerciará» / <code>Will Not Be Traded</code>:</strong> pon materiales y propina arriba, y tu arma/equipo abajo para que funcione con objetos ligados al alma.</li>
+        <li><strong>4. Verifica el nombre verde y deja propina:</strong> revisa el encantamiento antes de aceptar el intercambio.</li>
+      </ul>
+      <div class="note-box"><strong>Solo armas Azules y Épicas (0 verdes):</strong> esta lista reúne {len(prebis_weapons)} armas Pre-BiS (Nv. 50–60), {len(leveling_weapons)} armas de leveo (Nv. 16–49) y {len(raid_weapons)} armas de Banda Nv. 60 filtradas para las 10 razas y 29 ramas.</div>
+    </article>
+    <h2>Las 10 Razas de WoW Forever y afinidad de armas</h2>
+    <div class="grid">{races_cards}</div>
+    <h2>Mejores Armas Pre-BiS (Nv. 50–60 · Mazmorra, Misión, Alterac y Subasta)</h2>
+    <div class="grid">{"".join(_weapon_card(w) for w in prebis_weapons)}</div>
+    <h2>Mejores Armas Azules y Épicas para Subir (Nv. 16–49 · Cero verdes)</h2>
+    <div class="grid">{"".join(_weapon_card(w) for w in leveling_weapons)}</div>
+    {raid_block}
+    <h2>Catálogo completo de Encantamientos, Miras y Exclusivos de Forever ({len(ench_list)})</h2>
+    <div class="grid">{"".join(ench_cards)}</div>
+    <h2>Acceso directo por Clase (9 hubs SEO)</h2>
+    <div class="grid">{enc_class_cards}</div>"""
+
+    enc_ld_items = []
+    for idx, e in enumerate([x for x in ench_list if x.get("isForeverNew")][:12] + prebis_weapons[:12], start=1):
+        enc_ld_items.append(
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": clean_plain_text(e.get("n") or ""),
+                "url": f"{BASE_URL}/encantamientos/",
+            }
+        )
 
     # 3b. Mazmorras (34 completas con prereq + summary + enlace directo)
     dungeon_cards = []
@@ -730,10 +858,29 @@ def build() -> None:
             "Consumibles y Encantamientos WoW Forever",
             "../#consumibles",
             "🧪 Abrir calculadora de consumibles →",
-            ('<a class="cta-sec" href="../#consumibles?tab=encantamientos">✦ Ver asesor de encantamientos 1–60 →</a>'),
+            ('<a class="cta-sec" href="../encantamientos/">✨ Ver guía de Encantamientos y Armas 1–60 →</a>'),
             "consumibles wow forever, encantamientos wow forever, elixires pociones wow forever, revelacion recuperacion perspicacia wow forever, guia subasta wow forever",
             consumibles_extra,
             [],
+        ),
+        (
+            "encantamientos",
+            "Encantamientos y Mejores Armas 1–60 y Pre-BiS WoW Forever | DaftPlay",
+            "Mejores armas azules y moradas 1–60 hasta Pre-BiS y encantamientos exclusivos de WoW Forever para las 10 razas y 29 ramas, con precios de subasta en vivo y /2 Trade.",
+            "Encantamientos y Mejores Armas (1–60 y Pre-BiS) · WoW Forever",
+            "../#encantamientos",
+            "✨ Abrir recomendador interactivo 1–60 y Pre-BiS →",
+            '<a class="cta-sec" href="../consumibles/">🧪 Ver Consumibles y Acampada →</a>',
+            "encantamientos wow forever, mejores armas wow forever, pre bis wow forever, armas azules leveo wow forever, revelacion recuperacion perspicacia wow forever",
+            encantamientos_extra,
+            [
+                {
+                    "@context": "https://schema.org",
+                    "@type": "ItemList",
+                    "name": "Encantamientos exclusivos y mejores armas Pre-BiS de WoW Forever",
+                    "itemListElement": enc_ld_items,
+                }
+            ],
         ),
         (
             "mazmorras",
