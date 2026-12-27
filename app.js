@@ -2582,6 +2582,8 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
   const exactSub = isEn
     ? `Curated Pre-BiS Blue/Epic picks (0 greens, no raid drops): Dungeon/Quest option + Auction House option with live price & enchant verdict.`
     : `Selección Pre-BiS Azul/Morada (0 verdes, sin banda): dónde sacarla en Mazmorra/Misión y su alternativa en Subasta con precio real y consejo de encantamiento.`;
+  const activeBrackets = ePlan.brackets.filter(b => b.isCurrent);
+  const shownBrackets = activeBrackets.length ? activeBrackets : ePlan.brackets.slice(0, 1);
 
   return `
     <div class="ench-verdict-banner ${ePlan.verdict.tone}">
@@ -2660,7 +2662,7 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
     </section>
 
     <div class="ench-brackets-wrap">
-      ${ePlan.brackets.map(b => `
+      ${shownBrackets.map(b => `
         <section class="ench-bracket-card ${b.isCurrent ? 'is-current-bracket' : ''}">
           <div class="ench-bracket-head">
             <div class="ench-bracket-title-wrap">
@@ -2675,9 +2677,9 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
           </div>
 
           <div class="ench-wp-section-head">
-            <span>⚔ ${b.isCurrent
-              ? (isEn ? `Best weapons for your level (Lvl ${ePlan.level}) · AH Price + ★ Best Enchant` : `Mejores armas para tu nivel (Nv. ${ePlan.level}) · Precio Subasta + ★ Mejor encantamiento`)
-              : (isEn ? `Best weapons in this bracket (${b.rangeLabelEn}) · AH Price + ★ Best Enchant` : `Mejores armas del tramo (${b.rangeLabelEs}) · Precio Subasta + ★ Mejor encantamiento`)}</span>
+            <span>⚔ ${ePlan.level < 18
+              ? (isEn ? `First recommended Blue weapons (${b.rangeLabelEn}) · AH Price + ★ Best Enchant` : `Primeras armas azules recomendadas (${b.rangeLabelEs}) · Precio Subasta + ★ Mejor encantamiento`)
+              : (isEn ? `Best weapons for your level (Lvl ${ePlan.level} · ${b.rangeLabelEn}) · AH Price + ★ Best Enchant` : `Mejores armas para tu nivel (Nv. ${ePlan.level} · ${b.rangeLabelEs}) · Precio Subasta + ★ Mejor encantamiento`)}</span>
           </div>
           <div class="ench-weapons-strip">
             ${b.weapons.map(w => renderWeaponCard(w, false)).join('')}
@@ -2747,6 +2749,15 @@ function renderConsumesView() {
     history.replaceState(null, '', hash);
   }
   const bracketKey = plan.level < 20 ? 'consBracketEarly' : plan.level < 40 ? 'consBracketMid' : plan.level < 50 ? 'consBracketHigh' : 'consBracketRaid';
+  const activeEnchBracket = (isEnch && ePlan)
+    ? (ePlan.brackets.find(b => b.isCurrent) || ePlan.brackets[0] || null)
+    : null;
+  const enchQuickRanges = [
+    { id: '18-29', lv: 20, es: 'Nv. 18–29', en: 'Lvl 18–29' },
+    { id: '30-44', lv: 35, es: 'Nv. 30–44', en: 'Lvl 30–44' },
+    { id: '45-54', lv: 48, es: 'Nv. 45–54', en: 'Lvl 45–54' },
+    { id: '55-60', lv: 60, es: 'Nv. 55–60', en: 'Lvl 55–60' }
+  ];
   const slotLabels = isEn
     ? { food: 'Food', weapon: 'Weapon', elixir: 'Elixir', scroll: 'Scroll', flask: 'Flask', burst: '30s Burst', extra: 'Extra' }
     : { food: 'Comida', weapon: 'Arma', elixir: 'Elixir', scroll: 'Pergamino', flask: 'Frasco', burst: 'Ráfaga 30 s', extra: 'Extra' };
@@ -2880,7 +2891,9 @@ function renderConsumesView() {
         <div class="cons-label-line">
           <span class="cons-label"><span class="cons-step-num">01</span>${tr(state.lang, 'consStep1')}</span>
           <div class="chips">
-            ${[10, 20, 30, 40, 50, 60].map(lv => `<button class="chip ${plan.level === lv ? 'active' : ''}" data-c-lv="${lv}" type="button">${tr(state.lang, 'consLvlWord')} ${lv}</button>`).join('')}
+            ${isEnch && activeEnchBracket
+              ? enchQuickRanges.map(r => `<button class="chip ${activeEnchBracket.id === r.id ? 'active' : ''}" data-c-lv="${r.lv}" type="button">${isEn ? r.en : r.es}</button>`).join('')
+              : [10, 20, 30, 40, 50, 60].map(lv => `<button class="chip ${plan.level === lv ? 'active' : ''}" data-c-lv="${lv}" type="button">${tr(state.lang, 'consLvlWord')} ${lv}</button>`).join('')}
           </div>
         </div>
         <div class="cons-level-hero">
@@ -2892,7 +2905,7 @@ function renderConsumesView() {
             <input id="consLevelRange" type="range" min="1" max="60" value="${plan.level}" />
             <input id="consLevelNum" class="cons-level-num" type="number" min="1" max="60" value="${plan.level}" />
           </div>
-          <span class="cons-bracket-pill">${tr(state.lang, bracketKey)}</span>
+          <span class="cons-bracket-pill">${isEnch && activeEnchBracket ? (isEn ? activeEnchBracket.rangeLabelEn : activeEnchBracket.rangeLabelEs) : tr(state.lang, bracketKey)}</span>
         </div>
       </div>
 
