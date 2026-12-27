@@ -91,6 +91,9 @@ def extract_target_ids():
         if fpath.exists():
             txt = fpath.read_text(encoding="utf-8")
             ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
+            ids.update(int(x) for x in re.findall(r'\bahId["\']?\s*:\s*(\d{2,7})\b', txt))
+            if fname == "enchants.js":
+                ids.update(int(x) for x in re.findall(r'\bW\(\s*(\d{2,7})\s*,', txt))
     return ids
 
 

@@ -1,18 +1,22 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261225a';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261225a';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261225a';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261225a';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261225a';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261225a';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261225a';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261225a';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261225a';
-import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261225a';
-import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261225a';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261225a';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261225a';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261226e';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261226e';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261226e';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261226e';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261226e';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261226e';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261226e';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261226e';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261226e';
+import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261226e';
+import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261226e';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261226e';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261226e';
 import {
   CONSUMABLE_SPECS,
+  CONSUMABLE_ITEMS,
+  SITUATIONAL_ITEMS,
+  CAMPFIRE_TENT,
+  CAMPFIRE_OBJECTS,
   CLASS_BUFF_OPTIONS,
   CAMPFIRE_BLUEPRINTS,
   FOREVER_ADDONS,
@@ -21,10 +25,10 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261225a';
-import { buildEnchantPlan, buildTradeMessage } from './data/enchants.js?v=20261225a';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261226c';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261225a';
+} from './data/consumables.js?v=20261226e';
+import { FOREVER_RACES, buildEnchantPlan, buildTradeMessage, getAllTrackedEnchantAndWeaponIds } from './data/enchants.js?v=20261226e';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261226e';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261226e';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -203,6 +207,7 @@ const state = {
   consumes: {
     mode: 'consumables',
     level: 20,
+    raza: 'all',
     clase: 'Pícaro',
     spec: 'Combate',
     skyborneMode: 'none',
@@ -230,6 +235,173 @@ function loadSavedCustomAh() {
   } catch {}
 }
 
+const LIVE_AH_CACHE_KEY = 'daft-foreverah-live-v1';
+const FOREVER_AH_API = 'https://forever-ah.com/v1';
+const FOREVER_AH_HOUSES = {
+  us_pvp_a: 2,
+  us_norm_a: 3,
+  us_pvp_h: 5,
+  us_norm_h: 6,
+  eu_pvp_a: 18,
+  eu_norm_a: 19,
+  eu_pvp_h: 21,
+  eu_norm_h: 22
+};
+let liveAhBusy = false;
+let liveAhStatusMsg = '';
+let liveAhStatusTone = '';
+
+function getAllTrackedAhIds() {
+  const ids = new Set();
+  (CONSUMABLE_ITEMS || []).forEach(it => { if (it?.id) ids.add(Number(it.id)); });
+  (SITUATIONAL_ITEMS || []).forEach(it => { if (it?.id) ids.add(Number(it.id)); });
+  if (CAMPFIRE_TENT?.id) ids.add(Number(CAMPFIRE_TENT.id));
+  (CAMPFIRE_OBJECTS || []).forEach(it => { if (it?.id) ids.add(Number(it.id)); });
+  (getAllTrackedEnchantAndWeaponIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
+  return [...ids].filter(n => n > 0).sort((a, b) => a - b);
+}
+
+function mergeMarketIfNewer(key, incoming) {
+  if (!key || !incoming || !incoming.prices || typeof incoming.prices !== 'object') return false;
+  const cur = AH_MARKETS[key];
+  const inTs = Date.parse(incoming.updated || '') || 0;
+  const curTs = Date.parse(cur?.updated || '') || 0;
+  if (!cur || inTs > curTs || (inTs === curTs && Object.keys(incoming.prices).length > Object.keys(cur.prices || {}).length)) {
+    AH_MARKETS[key] = {
+      label: incoming.label || cur?.label || key,
+      updated: incoming.updated || cur?.updated || new Date().toISOString(),
+      prices: incoming.prices
+    };
+    return true;
+  }
+  return false;
+}
+
+function loadLiveAhCache() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(LIVE_AH_CACHE_KEY) || 'null');
+    if (!raw || typeof raw !== 'object' || !raw.markets) return;
+    const now = Date.now();
+    Object.entries(raw.markets).forEach(([k, entry]) => {
+      if (entry && (now - (entry.fetchedAt || 0)) <= 30 * 60 * 1000) {
+        mergeMarketIfNewer(k, entry);
+      }
+    });
+  } catch {}
+}
+
+function saveLiveAhCacheEntry(key, entry) {
+  try {
+    const raw = JSON.parse(localStorage.getItem(LIVE_AH_CACHE_KEY) || 'null') || { markets: {} };
+    if (!raw.markets || typeof raw.markets !== 'object') raw.markets = {};
+    raw.markets[key] = { ...entry, fetchedAt: Date.now() };
+    localStorage.setItem(LIVE_AH_CACHE_KEY, JSON.stringify(raw));
+  } catch {}
+}
+
+async function fetchStaticLiveAhJson(forceBust = false) {
+  try {
+    const bust = forceBust ? Date.now() : Math.floor(Date.now() / 300000);
+    const resp = await fetch(`./data/ah-live.json?t=${bust}`);
+    if (!resp.ok) return false;
+    const data = await resp.json();
+    if (!data || !data.markets) return false;
+    let changed = false;
+    Object.entries(data.markets).forEach(([k, entry]) => {
+      if (mergeMarketIfNewer(k, entry)) changed = true;
+    });
+    return changed;
+  } catch {
+    return false;
+  }
+}
+
+async function refreshActiveAhPricesLive() {
+  if (liveAhBusy) return;
+  const isEn = state.lang === 'en';
+  const cs = state.consumes;
+  if (cs.ahMarket === 'daft_local' || cs.ahMarket === 'custom') {
+    cs.ahMarket = cs.ahFaction === 'A' ? 'us_pvp' : 'us_norm';
+  }
+  const fullKey = `${cs.ahMarket}_${cs.ahFaction.toLowerCase()}`;
+  const houseKey = FOREVER_AH_HOUSES[fullKey];
+  if (!houseKey) return;
+
+  liveAhBusy = true;
+  liveAhStatusTone = 'loading';
+  liveAhStatusMsg = isEn ? '⏳ Checking latest snapshot...' : '⏳ Comprobando precios...';
+  renderConsumesView();
+
+  try {
+    await fetchStaticLiveAhJson(true);
+
+    // Si este mercado ya se refresco directo hace < 5 min, evitar golpear la API
+    let recentHit = false;
+    try {
+      const raw = JSON.parse(localStorage.getItem(LIVE_AH_CACHE_KEY) || 'null');
+      const cached = raw?.markets?.[fullKey];
+      if (cached && (Date.now() - (cached.fetchedAt || 0)) < 5 * 60 * 1000 && Object.keys(cached.prices || {}).length > 80) {
+        mergeMarketIfNewer(fullKey, cached);
+        recentHit = true;
+      }
+    } catch {}
+
+    if (!recentHit) {
+      const allIds = getAllTrackedAhIds();
+      const chunks = [];
+      for (let i = 0; i < allIds.length; i += 90) chunks.push(allIds.slice(i, i + 90));
+      const collected = {};
+      let snapUpdated = '';
+      for (let i = 0; i < chunks.length; i++) {
+        liveAhStatusMsg = isEn
+          ? `⏳ Updating ${i + 1}/${chunks.length}...`
+          : `⏳ Actualizando ${i + 1}/${chunks.length}...`;
+        renderConsumesView();
+        const url = `${FOREVER_AH_API}/houses/${houseKey}/market?ids=${chunks[i].join(',')}&limit=200`;
+        const resp = await fetch(url);
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const json = await resp.json();
+        if (!snapUpdated) snapUpdated = json?.house?.last_snapshot || json?.as_of || new Date().toISOString();
+        for (const row of (json?.rows || [])) {
+          const iid = row?.item?.item_id;
+          const minUnit = row?.current?.min_unit;
+          const qty = row?.current?.quantity;
+          if (iid && minUnit > 0) collected[String(iid)] = [Math.round(minUnit), Math.max(1, Number(qty) || 1)];
+        }
+        if (i < chunks.length - 1) await new Promise(r => setTimeout(r, 1150));
+      }
+      if (Object.keys(collected).length >= 40) {
+        const entry = {
+          label: AH_MARKETS[fullKey]?.label || `Forever AH · ${fullKey.toUpperCase()}`,
+          updated: snapUpdated || new Date().toISOString(),
+          prices: collected
+        };
+        AH_MARKETS[fullKey] = entry;
+        saveLiveAhCacheEntry(fullKey, entry);
+      }
+    }
+    liveAhStatusTone = 'ok';
+    liveAhStatusMsg = isEn ? '✓ Prices updated!' : '✓ ¡Precios al día!';
+  } catch {
+    liveAhStatusTone = 'err';
+    liveAhStatusMsg = isEn
+      ? '⚠ API busy · showing latest snapshot'
+      : '⚠ API ocupada · usando último corte';
+  } finally {
+    liveAhBusy = false;
+    renderConsumesView();
+    setTimeout(() => {
+      liveAhStatusMsg = '';
+      liveAhStatusTone = '';
+      const btn = document.getElementById('refreshLiveAhBtn');
+      if (btn && !liveAhBusy) {
+        btn.classList.remove('is-ok', 'is-err', 'is-loading');
+        btn.textContent = state.lang === 'en' ? '↻ Refresh prices' : '↻ Actualizar precios';
+      }
+    }, 3500);
+  }
+}
+
 function getActiveAhSnapshot() {
   const cs = state.consumes;
   if (cs.ahMarket === 'custom' && cs.customAh) {
@@ -238,7 +410,8 @@ function getActiveAhSnapshot() {
       label: `Auctionator · ${cs.customAhRealm}`,
       updated: cs.customAhUpdated,
       prices: cs.customAh,
-      count: Object.keys(cs.customAh).length
+      count: Object.keys(cs.customAh).length,
+      isOnline: false
     };
   }
   if (cs.ahMarket === 'daft_local') {
@@ -250,7 +423,8 @@ function getActiveAhSnapshot() {
         label: snap.label || (cs.ahFaction === 'A' ? 'Auctionator Daft · PvP Alianza' : 'Auctionator Daft · PvE Horda'),
         updated: snap.updated,
         prices: snap.prices,
-        count: Object.keys(snap.prices || {}).length
+        count: Object.keys(snap.prices || {}).length,
+        isOnline: false
       };
     }
   }
@@ -260,22 +434,23 @@ function getActiveAhSnapshot() {
   const names = state.lang === 'en'
     ? {
       us_pvp_h: 'US · PvP · Horde', us_pvp_a: 'US · PvP · Alliance',
-      us_norm_h: 'US · Normal · Horde', us_norm_a: 'US · Normal · Alliance',
+      us_norm_h: 'US · PvE · Horde', us_norm_a: 'US · PvE · Alliance',
       eu_pvp_h: 'EU · PvP · Horde', eu_pvp_a: 'EU · PvP · Alliance',
-      eu_norm_h: 'EU · Normal · Horde', eu_norm_a: 'EU · Normal · Alliance'
+      eu_norm_h: 'EU · PvE · Horde', eu_norm_a: 'EU · PvE · Alliance'
     }
     : {
       us_pvp_h: 'US · PvP · Horda', us_pvp_a: 'US · PvP · Alianza',
-      us_norm_h: 'US · Normal · Horda', us_norm_a: 'US · Normal · Alianza',
+      us_norm_h: 'US · PvE · Horda', us_norm_a: 'US · PvE · Alianza',
       eu_pvp_h: 'EU · PvP · Horda', eu_pvp_a: 'EU · PvP · Alianza',
-      eu_norm_h: 'EU · Normal · Horda', eu_norm_a: 'EU · Normal · Alianza'
+      eu_norm_h: 'EU · PvE · Horda', eu_norm_a: 'EU · PvE · Alianza'
     };
   return {
     key: fullKey,
     label: names[fullKey] || snap.label || fullKey,
     updated: snap.updated,
     prices: snap.prices,
-    count: Object.keys(snap.prices || {}).length
+    count: Object.keys(snap.prices || {}).length,
+    isOnline: true
   };
 }
 
@@ -765,6 +940,7 @@ function parseConsumesHash(hashStr) {
     const params = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(clean.slice(qIdx + 1));
     return {
       mode: 'enchants',
+      raza: params.get('r') || undefined,
       clase: params.get('c') || undefined,
       spec: params.get('s') || undefined,
       level: params.get('l') ? Number(params.get('l')) : undefined,
@@ -777,6 +953,7 @@ function parseConsumesHash(hashStr) {
   const params = new URLSearchParams(clean.slice(qIdx + 1));
   return {
     mode: params.get('tab') === 'encantamientos' ? 'enchants' : 'consumables',
+    raza: params.get('r') || undefined,
     clase: params.get('c') || undefined,
     spec: params.get('s') || undefined,
     level: params.get('l') ? Number(params.get('l')) : undefined,
@@ -838,6 +1015,7 @@ function updateDynamicCounts() {
 async function init() {
   initTheme();
   initLang();
+  loadLiveAhCache();
   restoreCatalogFilterFromHashOrSession(location.hash);
   await loadForeverData();
   updateDynamicCounts();
@@ -851,6 +1029,11 @@ async function init() {
   renderDungeons();
   if (location.hash) applyRouteFromLocation();
   else saveCatalogFilterState();
+  fetchStaticLiveAhJson(false).then(changed => {
+    if (changed && el.consumesView && !el.consumesView.classList.contains('hidden')) {
+      renderConsumesView();
+    }
+  });
   window.addEventListener('popstate', applyRouteFromLocation);
   window.addEventListener('hashchange', applyRouteFromLocation);
 }
@@ -1225,6 +1408,7 @@ function bindEvents() {
   el.langToggleBtn?.addEventListener('click', toggleLang);
   el.openConsumesBtn?.addEventListener('click', () => openConsumesView(
     state.activeGuide ? {
+      raza: state.activeGuide.raza,
       clase: state.activeGuide.clase,
       spec: matchConsumeSpec(state.activeGuide.clase, state.activeGuide.spec),
       skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
@@ -1235,6 +1419,7 @@ function bindEvents() {
     const g = state.activeGuide;
     openConsumesView(g ? {
       mode: 'consumables',
+      raza: g.raza,
       clase: g.clase,
       spec: matchConsumeSpec(g.clase, g.spec),
       skyborneMode: g.raza?.startsWith('Cielonato') ? (g.faction === 'Alianza' ? 'A' : 'H') : 'none'
@@ -1244,6 +1429,7 @@ function bindEvents() {
     const g = state.activeGuide;
     openConsumesView(g ? {
       mode: 'enchants',
+      raza: g.raza,
       clase: g.clase,
       spec: matchConsumeSpec(g.clase, g.spec),
       skyborneMode: g.raza?.startsWith('Cielonato') ? (g.faction === 'Alianza' ? 'A' : 'H') : 'none'
@@ -1354,6 +1540,7 @@ function bindEvents() {
       const k = b.dataset.mnav;
       if (k === 'home') resetToCleanHome();
       else if (k === 'consumes') openConsumesView(state.activeGuide ? {
+        raza: state.activeGuide.raza,
         clase: state.activeGuide.clase,
         spec: matchConsumeSpec(state.activeGuide.clase, state.activeGuide.spec),
         skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
@@ -2168,10 +2355,26 @@ function openConsumesView(opts = {}, fromPop = false) {
   if (opts.mode === 'enchants' || opts.mode === 'consumables') {
     state.consumes.mode = opts.mode;
   }
-  if (opts.skyborneMode === 'A' || opts.skyborneMode === 'H' || opts.skyborneMode === 'none') {
+  if (opts.raza === 'all' || (opts.raza && FOREVER_RACES[opts.raza])) {
+    state.consumes.raza = opts.raza;
+    if (opts.raza === 'all') {
+      state.consumes.skyborneMode = 'none';
+    } else {
+      const rm = FOREVER_RACES[opts.raza];
+      state.consumes.ahFaction = rm.ahFac;
+      state.consumes.skyborneMode = rm.sky || 'none';
+    }
+  } else if (opts.skyborneMode === 'A' || opts.skyborneMode === 'H' || opts.skyborneMode === 'none') {
     state.consumes.skyborneMode = opts.skyborneMode;
-    if (opts.skyborneMode === 'A') state.consumes.ahFaction = 'A';
-    if (opts.skyborneMode === 'H') state.consumes.ahFaction = 'H';
+    if (opts.skyborneMode === 'A') {
+      state.consumes.ahFaction = 'A';
+      state.consumes.raza = 'Cielonato Orden Eminente';
+    } else if (opts.skyborneMode === 'H') {
+      state.consumes.ahFaction = 'H';
+      state.consumes.raza = 'Cielonato Formavientos';
+    } else {
+      state.consumes.raza = 'all';
+    }
   }
   if (opts.clase && CONSUMABLE_SPECS[opts.clase]) {
     state.consumes.clase = opts.clase;
@@ -2184,14 +2387,13 @@ function openConsumesView(opts = {}, fromPop = false) {
   } else if (opts.weaponMode) {
     state.consumes.enchantWeaponMode = opts.weaponMode;
   }
-  if (state.consumes.skyborneMode === 'A' || state.consumes.skyborneMode === 'H') {
-    const allowed = SKYBORNE_CLASSES_BY_FAC[state.consumes.skyborneMode];
-    if (!allowed.includes(state.consumes.clase)) {
-      state.consumes.clase = allowed[0];
-      state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
-      state.consumes.enchantWeaponMode = null;
-      state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
-    }
+  const activeRaceMeta = FOREVER_RACES[state.consumes.raza] || null;
+  if (activeRaceMeta && !activeRaceMeta.classes.includes(state.consumes.clase)) {
+    const firstCls = activeRaceMeta.classes[0];
+    state.consumes.clase = firstCls;
+    state.consumes.spec = Object.keys(CONSUMABLE_SPECS[firstCls])[0];
+    state.consumes.enchantWeaponMode = null;
+    state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[firstCls] || [])];
   }
   if (opts.level && Number.isFinite(opts.level)) {
     state.consumes.level = Math.max(1, Math.min(60, Math.round(opts.level)));
@@ -2200,10 +2402,13 @@ function openConsumesView(opts = {}, fromPop = false) {
   syncNavActive('consumes');
   stopDetailVideo();
   const tabParam = state.consumes.mode === 'enchants' ? 'tab=encantamientos&' : '';
+  const rParam = (state.consumes.raza && state.consumes.raza !== 'all')
+    ? `&r=${encodeURIComponent(state.consumes.raza)}`
+    : '';
   const wmParam = (state.consumes.mode === 'enchants' && state.consumes.enchantWeaponMode)
     ? `&wm=${encodeURIComponent(state.consumes.enchantWeaponMode)}`
     : '';
-  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}${wmParam}`;
+  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(state.consumes.clase)}&s=${encodeURIComponent(state.consumes.spec)}&l=${state.consumes.level}${rParam}${wmParam}`;
   if (!fromPop && location.hash !== hash) {
     history.pushState(null, '', hash);
   }
@@ -2320,6 +2525,72 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
     `;
   };
 
+  const renderWeaponCard = (w, isExact = false) => {
+    const shortEnch = (isEn ? w.enchNameEn : w.enchNameEs).split('(')[0].trim();
+    const weaponPriceHtml = w.boe
+      ? (w.weaponCopper > 0
+        ? `${formatCoinsHtml(w.weaponCopper, state.lang)}<span class="wp-acq-sub">${w.ahNoteEs ? (isEn ? w.ahNoteEn : w.ahNoteEs) : `${w.stock} ${isEn ? 'on AH' : 'en AH'}`}</span>`
+        : `<span class="wp-acq-pill muted">${isEn ? 'No AH stock' : 'Sin stock AH'}</span>`)
+      : (w.vendorCopper > 0
+        ? `~${formatCoinsHtml(w.vendorCopper, state.lang)}<span class="wp-acq-sub">${isEn ? 'AV Vendor' : 'Vendedor AV'}</span>`
+        : `<span class="wp-acq-pill free">✓ 0o · ${isEn ? w.acqEn : w.acqEs}</span>`);
+    const comboHtml = w.enchCopper > 0
+      ? ((w.boe && w.weaponCopper <= 0)
+        ? `+<span class="wp-ench-only">${formatCoinsHtml(w.enchCopper, state.lang)}</span><span class="wp-acq-sub">${isEn ? 'enchant only' : 'solo encant.'}</span>`
+        : `${formatCoinsHtml(w.comboCopper, state.lang)}${shortEnch ? `<span class="wp-acq-sub" title="${shortEnch}">${shortEnch.slice(0, 24)}${shortEnch.length > 24 ? '…' : ''}</span>` : ''}`)
+      : `<span class="wp-acq-pill muted">—</span>`;
+    const rarityPill = w.epic
+      ? `<span class="wp-rarity-pill epic">${isEn ? 'Epic' : 'Épica'}</span>`
+      : `<span class="wp-rarity-pill rare">${isEn ? 'Blue' : 'Azul'}</span>`;
+    const rolePill = isExact && w.recLabelEs
+      ? `<span class="wp-rec-role ${w.recRole || 'dungeon'}">${isEn ? w.recLabelEn : w.recLabelEs}</span>`
+      : '';
+    const adviceTxt = isEn ? w.enchantAdviceEn : w.enchantAdviceEs;
+    return `
+      <div class="ench-wp-card ${w.epic ? 'is-epic' : ''} ${w.boe ? 'is-boe' : ''} ${isExact ? 'is-exact' : ''} ${w.isUpcoming ? 'is-upcoming' : ''}">
+        ${rolePill ? `<div class="wp-rec-top-bar">${rolePill}${rarityPill}</div>` : ''}
+        <div class="ench-wp-main-row">
+          <img src="${w.ic}" alt="" loading="lazy" />
+          <div class="ench-wp-copy">
+            <strong>${wpLink(w)}</strong>
+            <div class="ench-wp-meta">
+              <span>${isEn ? `Lvl ${w.lvl}` : `Nv. ${w.lvl}`}</span>
+              <span>·</span>
+              <span>${w.fac === 'Ambas' ? (isEn ? 'Both' : 'Ambas') : trFaction(state.lang, w.fac)}</span>
+              ${!isExact ? rarityPill : ''}
+              ${w.boe ? `<span class="wp-boe-tag">${isEn ? 'AH / BoE' : 'Subasta'}</span>` : ''}
+            </div>
+            <div class="ench-wp-how">${isEn ? w.howEn : w.howEs}</div>
+          </div>
+        </div>
+        <div class="ench-wp-price-strip">
+          <div class="wp-price-col">
+            <span class="wp-price-lbl">${w.boe ? (isEn ? 'AH Price' : 'Arma Subasta') : (isEn ? 'Obtained' : 'Obtención')}</span>
+            <div class="wp-price-val">${weaponPriceHtml}</div>
+          </div>
+          <div class="wp-price-col combo">
+            <span class="wp-price-lbl">${isEn ? 'With ★ Enchant' : 'Con ★ Encant.'}</span>
+            <div class="wp-price-val">${comboHtml}</div>
+          </div>
+        </div>
+        ${adviceTxt ? `<div class="ench-wp-upgrade-note ${w.worthTone || 'yes'}">${adviceTxt}</div>` : ''}
+      </div>
+    `;
+  };
+
+  const ex = ePlan.exactLevelRec;
+  const raceLabel = ePlan.raceMeta ? (isEn ? ePlan.raceMeta.en : ePlan.raceMeta.n) : '';
+  const exactHeading = ex.isPreBisView
+    ? (isEn ? `★ Best Pre-BiS Weapons · Level ${ex.level}` : `★ Mejores armas Pre-BiS · Nivel ${ex.level}`)
+    : (isEn ? `★ Best Weapons for Level ${ex.level}` : `★ Mejores armas para Nivel ${ex.level}`);
+  const exactSub = ex.isPreBlue
+    ? (isEn
+      ? `At Level ${ex.level} there are no equipable Blue weapons yet (save your gold, skip greens). Aim for these first 2 blue goals:`
+      : `A nivel ${ex.level} aún no existen armas azules equipables (no gastes oro ni encantes verdes). Apunta a estas 2 primeras metas azules:`)
+    : (isEn
+      ? `Only ${ex.weapons.length} curated Blue/Epic choices (0 greens): Dungeon/Quest option + Auction House option with live price & enchant verdict.`
+      : `Solo ${ex.weapons.length} opciones Azules/Moradas (0 verdes): dónde sacarla en Mazmorra/Misión y su alternativa en Subasta con precio real y consejo de encantamiento.`);
+
   return `
     <div class="ench-verdict-banner ${ePlan.verdict.tone}">
       <span class="ench-verdict-ic" aria-hidden="true">${ePlan.verdict.ic}</span>
@@ -2334,9 +2605,27 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
         <span class="ench-stack-pill">${isRangedHunter
           ? (isEn ? '✓ RANGED WEAPONS ONLY · ENGINEERING SCOPES (SELF-APPLIED)' : '✓ SOLO ARMA A DISTANCIA · MIRAS DE INGENIERÍA (TE LA PONES TÚ)')
           : (isEn ? '✓ 100% STACKS WITH POISONS, STONES, OILS & IMBUES' : '✓ CONVIVE 100 % CON VENENOS, PIEDRAS, ACEITES E IMBUIR')}</span>
-        <div><strong>${trClass(state.lang, ePlan.clase)} (${trSpec(state.lang, ePlan.specName)} · ${isEn ? ePlan.activeModeMeta.labelEn : ePlan.activeModeMeta.labelEs}):</strong> ${isEn ? ePlan.rule.en : ePlan.rule.es}</div>
+        <div><strong>${raceLabel ? `${raceLabel} · ` : ''}${trClass(state.lang, ePlan.clase)} (${trSpec(state.lang, ePlan.specName)} · ${isEn ? ePlan.activeModeMeta.labelEn : ePlan.activeModeMeta.labelEs}):</strong> ${isEn ? ePlan.rule.en : ePlan.rule.es}</div>
       </div>
     </div>
+
+    <section class="ench-exact-level-box">
+      <div class="ench-exact-head">
+        <div>
+          <h3>${exactHeading}</h3>
+          <p>${exactSub}</p>
+        </div>
+        <div class="ench-exact-chips">
+          ${raceLabel ? `<span class="fac-pill ${ePlan.raceMeta.faction}">${raceLabel}</span>` : ''}
+          <span class="best-pick-pill">${trClass(state.lang, ePlan.clase)} · ${trSpec(state.lang, ePlan.specName)}</span>
+        </div>
+      </div>
+      ${ePlan.raceMeta ? `<div class="ench-race-bonus">🧬 ${isEn ? ePlan.raceMeta.bonusEn : ePlan.raceMeta.bonusEs}</div>` : ''}
+      ${ex.isPreBlue ? `<div class="ench-preblue-alert">🛑 ${isEn ? `Level ${ex.level}: Save 0g on greens — first Blue unlocks at Level ${ex.minEquipableBlueLvl}.` : `Nivel ${ex.level}: ahorra 0o en verdes — tu primera arma azul llega a nivel ${ex.minEquipableBlueLvl}.`}</div>` : ''}
+      <div class="ench-exact-grid count-${ex.weapons.length}">
+        ${ex.weapons.map(w => renderWeaponCard(w, true)).join('')}
+      </div>
+    </section>
 
     <section class="ench-howto-box">
       <div class="ench-howto-head">
@@ -2393,21 +2682,13 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
             </div>
           </div>
 
+          <div class="ench-wp-section-head">
+            <span>⚔ ${isEn
+              ? `Top Blue/Epic picks in this bracket${b.id === '55-60' ? ' (Pre-BiS & Lvl 60)' : ''} · AH Price + ★ Best Enchant`
+              : `Mejores armas Azules/Moradas del tramo${b.id === '55-60' ? ' (Pre-BiS y Nv. 60)' : ''} · Precio Subasta + ★ Mejor encantamiento`}</span>
+          </div>
           <div class="ench-weapons-strip">
-            ${b.weapons.map(w => `
-              <div class="ench-wp-card ${w.epic ? 'is-epic' : ''}">
-                <img src="${w.ic}" alt="" loading="lazy" />
-                <div class="ench-wp-copy">
-                  <strong>${wpLink(w)}</strong>
-                  <div class="ench-wp-meta">
-                    <span>${isEn ? `Lvl ${w.lvl}` : `Nv. ${w.lvl}`}</span>
-                    <span>·</span>
-                    <span>${w.fac === 'Ambas' ? (isEn ? 'Both' : 'Ambas') : trFaction(state.lang, w.fac)}</span>
-                  </div>
-                  <div class="ench-wp-how">${isEn ? w.howEn : w.howEs}</div>
-                </div>
-              </div>
-            `).join('')}
+            ${b.weapons.map(w => renderWeaponCard(w, false)).join('')}
           </div>
 
           <div class="ench-tiers-grid count-${b.cards.length}">
@@ -2455,6 +2736,8 @@ function renderConsumesView() {
     : (AH_MARKETS.daft_pve_h || AH_MARKETS.daft_pvp_a);
   const ePlan = isEnch ? buildEnchantPlan({
     level: cs.level,
+    raza: cs.raza,
+    faction: cs.ahFaction,
     clase: cs.clase,
     spec: cs.spec,
     weaponMode: cs.enchantWeaponMode,
@@ -2465,8 +2748,9 @@ function renderConsumesView() {
   const classEntry = CONSUMABLE_SPECS[cs.clase] || CONSUMABLE_SPECS.Pícaro;
   const specs = Object.keys(classEntry);
   const tabParam = isEnch ? 'tab=encantamientos&' : '';
+  const rParam = (cs.raza && cs.raza !== 'all') ? `&r=${encodeURIComponent(cs.raza)}` : '';
   const wmParam = (isEnch && ePlan?.weaponMode) ? `&wm=${encodeURIComponent(ePlan.weaponMode)}` : '';
-  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(cs.clase)}&s=${encodeURIComponent(plan.specName)}&l=${plan.level}${wmParam}`;
+  const hash = `#consumibles?${tabParam}c=${encodeURIComponent(cs.clase)}&s=${encodeURIComponent(plan.specName)}&l=${plan.level}${rParam}${wmParam}`;
   if (location.hash.startsWith('#consumibles') || location.hash.startsWith('#encantamientos')) {
     history.replaceState(null, '', hash);
   }
@@ -2579,22 +2863,23 @@ function renderConsumesView() {
           <div class="ah-controls-line">
             <div class="chips">
               <button class="chip ${cs.ahMarket === 'us_pvp' ? 'active' : ''}" data-ah-mkt="us_pvp" type="button">US · PvP</button>
-              <button class="chip ${cs.ahMarket === 'us_norm' ? 'active' : ''}" data-ah-mkt="us_norm" type="button">US · Normal</button>
+              <button class="chip ${cs.ahMarket === 'us_norm' ? 'active' : ''}" data-ah-mkt="us_norm" type="button">US · PvE</button>
               <button class="chip ${cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-ah-mkt="eu_pvp" type="button">EU · PvP</button>
-              <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-ah-mkt="eu_norm" type="button">EU · Normal</button>
+              <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-ah-mkt="eu_norm" type="button">EU · PvE</button>
               <button class="chip ${cs.ahMarket === 'daft_local' ? 'active' : ''}" data-ah-mkt="daft_local" type="button">Auctionator Daft</button>
               ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${cs.customAhRealm}</button>` : ''}
             </div>
             <div class="chips" style="align-items:center">
               <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${tr(state.lang, 'consAhHorde')}</button>
               <button class="chip ${cs.ahFaction === 'A' ? 'active' : ''}" data-ah-fac="A" type="button">${tr(state.lang, 'consAhAlliance')}</button>
+              <button id="refreshLiveAhBtn" class="ah-refresh-btn ${liveAhBusy ? 'is-loading' : ''} ${liveAhStatusTone === 'ok' ? 'is-ok' : ''} ${liveAhStatusTone === 'err' ? 'is-err' : ''}" type="button" ${liveAhBusy ? 'disabled' : ''}>${liveAhStatusMsg || (isEn ? '↻ Refresh prices' : '↻ Actualizar precios')}</button>
               <label class="ah-upload-btn">
                 ${tr(state.lang, 'consAhUploadBtn')}
                 <input id="auctionatorFileInput" type="file" accept=".lua" style="display:none" />
               </label>
             </div>
           </div>
-          ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'item prices loaded' : 'precios cargados'}${ahUpdatedStr ? ` · ${ahUpdatedStr}` : ''}</div>` : ''}
+          ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'item prices loaded' : 'precios cargados'}${ahUpdatedStr ? ` · ${ahUpdatedStr}` : ''}${ah.isOnline ? ` · <span class="ah-credit">${isEn ? 'Source: Forever AH · Blizzard Battle.net API (auto-sync every 3h)' : 'Fuente: Forever AH · Blizzard Battle.net API (auto-sync cada 3 h)'}</span>` : ''}</div>` : ''}
           <div class="ah-formula-note">${tr(state.lang, 'consAhFormula')}</div>
         </div>
       </div>
@@ -2620,18 +2905,21 @@ function renderConsumesView() {
       </div>
 
       <div class="cons-row">
-        <span class="cons-label"><span class="cons-step-num">02</span>${tr(state.lang, 'consStep2')}</span>
+        <span class="cons-label"><span class="cons-step-num">02</span>${isEn ? 'Race (10) & Class (9)' : 'Raza (10) y Clase (9)'}</span>
         <div class="cons-race-filter">
-          <span class="cons-race-filter-label">${isEn ? 'Race filter:' : 'Raza / Filtro rápido:'}</span>
-          <button class="chip ${cs.skyborneMode === 'none' ? 'active' : ''}" data-c-sky="none" type="button">${isEn ? 'All races (9 classes)' : 'Todas las razas (9 clases)'}</button>
-          <button class="chip ${cs.skyborneMode === 'A' ? 'active' : ''}" data-c-sky="A" type="button">✦ ${isEn ? 'Skyborne Alliance (5)' : 'Cielonato Alianza · Orden Eminente (5)'}</button>
-          <button class="chip ${cs.skyborneMode === 'H' ? 'active' : ''}" data-c-sky="H" type="button">✦ ${isEn ? 'Skyborne Horde (5)' : 'Cielonato Horda · Formavientos (5)'}</button>
+          <span class="cons-race-filter-label">${isEn ? 'Race:' : 'Raza:'}</span>
+          <button class="chip ${(!cs.raza || cs.raza === 'all') ? 'active' : ''}" data-c-race="all" type="button">${isEn ? 'All races (10)' : 'Todas las razas (10)'}</button>
+          <span class="cons-race-fac-lbl ally">${isEn ? 'Alliance:' : 'Alianza:'}</span>
+          ${Object.values(FOREVER_RACES).filter(r => r.faction === 'Alianza').map(r => `<button class="chip ${cs.raza === r.id ? 'active' : ''} ${r.sky !== 'none' ? 'sky' : ''}" data-c-race="${r.id}" type="button">${r.sky !== 'none' ? '✦ ' : ''}${isEn ? r.en : r.n}</button>`).join('')}
+          <span class="cons-race-fac-lbl horde">${isEn ? 'Horde:' : 'Horda:'}</span>
+          ${Object.values(FOREVER_RACES).filter(r => r.faction === 'Horda').map(r => `<button class="chip ${cs.raza === r.id ? 'active' : ''} ${r.sky !== 'none' ? 'sky' : ''}" data-c-race="${r.id}" type="button">${r.sky !== 'none' ? '✦ ' : ''}${isEn ? r.en : r.n}</button>`).join('')}
         </div>
         <div class="chips">
           ${Object.keys(CONSUMABLE_SPECS).map(c => {
-            const allowed = cs.skyborneMode === 'none' || (SKYBORNE_CLASSES_BY_FAC[cs.skyborneMode] || []).includes(c);
-            const facLbl = cs.skyborneMode === 'A' ? 'Alianza' : 'Horda';
-            return `<button class="chip ${cs.clase === c ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-c-cls="${c}" type="button" ${!allowed ? `disabled title="${isEn ? `Skyborne ${cs.skyborneMode === 'A' ? 'Alliance' : 'Horde'} cannot play ${trClass('en', c)}` : `Cielonato ${facLbl} no puede jugar ${c}`}"` : ''}>${classCrestHtml(c)}${trClass(state.lang, c)}</button>`;
+            const raceMeta = FOREVER_RACES[cs.raza] || null;
+            const allowed = !raceMeta || raceMeta.classes.includes(c);
+            const rName = raceMeta ? (isEn ? raceMeta.en : raceMeta.n) : '';
+            return `<button class="chip ${cs.clase === c ? 'active' : ''} ${!allowed ? 'chip-disabled' : ''}" data-c-cls="${c}" type="button" ${!allowed ? `disabled title="${isEn ? `${rName} cannot play ${trClass('en', c)}` : `${rName} no puede jugar ${c}`}"` : ''}>${classCrestHtml(c)}${trClass(state.lang, c)}</button>`;
           }).join('')}
         </div>
       </div>
@@ -2932,6 +3220,9 @@ function renderConsumesView() {
     state.consumes.ahFaction = b.dataset.ahFac;
     renderConsumesView();
   }));
+  el.consumesBody.querySelector('#refreshLiveAhBtn')?.addEventListener('click', () => {
+    refreshActiveAhPricesLive();
+  });
   el.consumesBody.querySelector('#auctionatorFileInput')?.addEventListener('change', async e => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -2964,19 +3255,24 @@ function renderConsumesView() {
   });
 
   el.consumesBody.querySelectorAll('[data-c-lv]').forEach(b => b.addEventListener('click', () => applyLevel(b.dataset.cLv)));
-  el.consumesBody.querySelectorAll('[data-c-sky]').forEach(b => b.addEventListener('click', () => {
-    const mode = b.dataset.cSky;
-    state.consumes.skyborneMode = mode;
-    if (mode === 'A' || mode === 'H') {
-      state.consumes.ahFaction = mode;
-      const allowed = SKYBORNE_CLASSES_BY_FAC[mode];
-      if (!allowed.includes(state.consumes.clase)) {
-        state.consumes.clase = allowed[0];
-        state.consumes.spec = Object.keys(CONSUMABLE_SPECS[allowed[0]])[0];
+  el.consumesBody.querySelectorAll('[data-c-race]').forEach(b => b.addEventListener('click', () => {
+    const rid = b.dataset.cRace;
+    if (rid === 'all') {
+      state.consumes.raza = 'all';
+      state.consumes.skyborneMode = 'none';
+    } else if (FOREVER_RACES[rid]) {
+      const rm = FOREVER_RACES[rid];
+      state.consumes.raza = rid;
+      state.consumes.ahFaction = rm.ahFac;
+      state.consumes.skyborneMode = rm.sky || 'none';
+      if (!rm.classes.includes(state.consumes.clase)) {
+        const nextCls = rm.classes[0];
+        state.consumes.clase = nextCls;
+        state.consumes.spec = Object.keys(CONSUMABLE_SPECS[nextCls])[0];
         state.consumes.weaponType = null;
         state.consumes.enchantWeaponMode = null;
-        state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[allowed[0]] || [])];
-        document.body.dataset.themeClass = allowed[0];
+        state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[nextCls] || [])];
+        document.body.dataset.themeClass = nextCls;
       }
     }
     renderConsumesView();
@@ -3867,6 +4163,7 @@ async function renderTabBody(guide) {
         btn.addEventListener('click', () => {
           openConsumesView({
             mode: 'consumables',
+            raza: guide.raza,
             clase: guide.clase,
             spec: matchConsumeSpec(guide.clase, guide.spec),
             skyborneMode: guide.raza?.startsWith('Cielonato') ? (guide.faction === 'Alianza' ? 'A' : 'H') : 'none'
@@ -3877,6 +4174,7 @@ async function renderTabBody(guide) {
         btn.addEventListener('click', () => {
           openConsumesView({
             mode: 'enchants',
+            raza: guide.raza,
             clase: guide.clase,
             spec: matchConsumeSpec(guide.clase, guide.spec),
             skyborneMode: guide.raza?.startsWith('Cielonato') ? (guide.faction === 'Alianza' ? 'A' : 'H') : 'none'

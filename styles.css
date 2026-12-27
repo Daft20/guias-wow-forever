@@ -2541,3 +2541,147 @@ html[data-theme="light"] .ench-scope-block h4 { color: #0369a1; }
   .ench-howto-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ench-tiers-grid, .ench-tiers-grid.count-2, .ench-tiers-grid.count-1, .ench-bonus-grid { grid-template-columns: 1fr; }
 }
+
+/* Botón en vivo Actualizar Precios + Precios de Armas / Pre-BiS */
+.ah-refresh-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  cursor: pointer; padding: 7px 13px; border-radius: 999px;
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.48);
+  color: #4ade80; font: 700 12px/1 var(--font-sans);
+  transition: transform 0.14s var(--ease), border-color 0.14s ease, background 0.14s ease;
+}
+html[data-theme="light"] .ah-refresh-btn { color: #15803d; background: rgba(22, 163, 74, 0.11); }
+.ah-refresh-btn:hover:not(:disabled) { transform: translateY(-1px); border-color: #4ade80; background: rgba(34, 197, 94, 0.22); }
+.ah-refresh-btn.is-loading { opacity: 0.85; cursor: wait; border-color: var(--gold); color: var(--gold-bright); background: color-mix(in srgb, var(--gold) 14%, var(--glass-bg)); }
+.ah-refresh-btn.is-ok { border-color: #22c55e; background: rgba(34, 197, 94, 0.24); }
+.ah-refresh-btn.is-err { border-color: rgba(245, 158, 11, 0.65); color: #fbbf24; background: rgba(245, 158, 11, 0.12); }
+.ah-credit { color: var(--fg-soft); font-size: 11.5px; }
+
+.ench-wp-section-head {
+  font-size: 11.5px; font-weight: 800; letter-spacing: 0.03em; text-transform: uppercase;
+  color: var(--gold-bright); display: flex; align-items: center; gap: 6px; margin-bottom: -6px;
+}
+.ench-weapons-strip {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px;
+}
+.ench-wp-card.is-boe {
+  border-color: color-mix(in srgb, var(--gold) 36%, var(--line));
+}
+.wp-boe-tag {
+  display: inline-flex; align-items: center; padding: 1px 6px; border-radius: 999px;
+  font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+  background: color-mix(in srgb, var(--gold) 18%, transparent); color: var(--gold-bright);
+  border: 1px solid color-mix(in srgb, var(--gold) 42%, transparent);
+}
+.ench-wp-price-strip {
+  margin-top: 6px; padding-top: 7px; border-top: 1px dashed var(--line-bright);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px;
+}
+.wp-price-col { display: grid; gap: 2px; min-width: 0; align-content: start; }
+.wp-price-col.combo { border-left: 1px solid var(--line); padding-left: 8px; }
+.wp-price-lbl {
+  font-size: 9.2px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.wp-price-val {
+  display: flex; flex-direction: column; gap: 1px; font-size: 11.5px; min-width: 0;
+}
+.wp-price-val .coin-val { font-size: 11.8px; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 3px; }
+.wp-price-val .coin-part { display: inline-flex; align-items: center; gap: 2px; }
+.wp-price-val .coin-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; }
+.wp-acq-sub { font-size: 10px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.wp-acq-pill {
+  display: inline-flex; align-items: center; width: fit-content; max-width: 100%;
+  padding: 2px 7px; border-radius: 999px; font-size: 10.2px; font-weight: 700;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.wp-acq-pill.free { background: rgba(34, 197, 94, 0.14); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.36); }
+html[data-theme="light"] .wp-acq-pill.free { color: #15803d; }
+.wp-acq-pill.muted { background: var(--glass-bg); color: var(--muted); border: 1px solid var(--line); }
+.wp-ench-only { display: inline-flex; align-items: center; }
+
+/* Selector de 10 Razas y Recomendación Exacta por Nivel (1-60 hasta Pre-BiS) */
+.cons-race-fac-lbl {
+  font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em;
+  margin-left: 6px; padding: 2px 6px; border-radius: 999px;
+}
+.cons-race-fac-lbl.ally { color: #60a5fa; background: rgba(59, 130, 246, 0.14); border: 1px solid rgba(59, 130, 246, 0.35); }
+.cons-race-fac-lbl.horde { color: #f87171; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.35); }
+html[data-theme="light"] .cons-race-fac-lbl.ally { color: #1d4ed8; }
+html[data-theme="light"] .cons-race-fac-lbl.horde { color: #b91c1c; }
+
+.ench-exact-level-box {
+  padding: 20px; border-radius: 20px; margin-bottom: 24px;
+  border: 2px solid var(--gold);
+  background: linear-gradient(168deg, color-mix(in srgb, var(--gold) 13%, var(--surface-solid)), var(--surface-solid) 52%);
+  box-shadow: 0 20px 48px rgba(245, 185, 66, 0.17);
+  display: grid; gap: 14px;
+}
+.ench-exact-head {
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap;
+}
+.ench-exact-head h3 { margin: 0 0 4px; font-size: 20px; font-weight: 800; color: var(--gold-bright); }
+.ench-exact-head p { margin: 0; font-size: 13.2px; color: var(--fg-soft); line-height: 1.45; max-width: 780px; }
+.ench-exact-chips { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.ench-race-bonus {
+  padding: 8px 12px; border-radius: 10px; font-size: 12.2px; color: var(--heading);
+  background: color-mix(in srgb, var(--gold) 10%, var(--glass-bg));
+  border: 1px solid color-mix(in srgb, var(--gold) 32%, transparent);
+}
+.ench-preblue-alert {
+  padding: 10px 13px; border-radius: 11px; font-size: 12.6px; font-weight: 700;
+  color: #fde68a; background: rgba(245, 158, 11, 0.14); border: 1px solid rgba(245, 158, 11, 0.48);
+}
+html[data-theme="light"] .ench-preblue-alert { color: #92400e; background: rgba(245, 158, 11, 0.14); }
+.ench-exact-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px;
+}
+.ench-exact-grid.count-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ench-exact-grid.count-1 { grid-template-columns: minmax(0, 520px); }
+
+.ench-wp-card {
+  display: flex; flex-direction: column; justify-content: space-between; gap: 9px;
+}
+.ench-wp-card.is-exact {
+  padding: 15px; border-radius: 15px;
+  background: var(--surface-solid);
+  border: 1.5px solid color-mix(in srgb, var(--gold) 45%, var(--line-bright));
+  box-shadow: var(--shadow-card);
+}
+.ench-wp-card.is-upcoming { opacity: 0.94; border-style: dashed; }
+.ench-wp-main-row { display: flex; align-items: flex-start; gap: 11px; min-width: 0; }
+.wp-rec-top-bar { display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; }
+.wp-rec-role {
+  display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 999px;
+  font-size: 10.6px; font-weight: 800; letter-spacing: 0.03em;
+}
+.wp-rec-role.dungeon { background: rgba(34, 197, 94, 0.16); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.42); }
+.wp-rec-role.ah { background: color-mix(in srgb, var(--gold) 20%, transparent); color: var(--gold-bright); border: 1px solid color-mix(in srgb, var(--gold) 52%, transparent); }
+.wp-rec-role.secondary { background: rgba(56, 189, 248, 0.16); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.42); }
+.wp-rec-role.raid { background: rgba(168, 85, 247, 0.18); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.45); }
+html[data-theme="light"] .wp-rec-role.dungeon { color: #15803d; }
+html[data-theme="light"] .wp-rec-role.secondary { color: #0369a1; }
+html[data-theme="light"] .wp-rec-role.raid { color: #6b21a8; }
+
+.wp-rarity-pill {
+  display: inline-flex; align-items: center; padding: 1px 6px; border-radius: 999px;
+  font-size: 9.4px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.wp-rarity-pill.rare { background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.4); }
+.wp-rarity-pill.epic { background: rgba(168, 85, 247, 0.18); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.48); }
+html[data-theme="light"] .wp-rarity-pill.rare { color: #0369a1; }
+html[data-theme="light"] .wp-rarity-pill.epic { color: #6b21a8; }
+
+.ench-wp-upgrade-note {
+  padding: 7px 10px; border-radius: 9px; font-size: 11.4px; font-weight: 700; line-height: 1.35;
+}
+.ench-wp-upgrade-note.yes { background: rgba(34, 197, 94, 0.12); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.34); }
+.ench-wp-upgrade-note.optional { background: color-mix(in srgb, var(--gold) 13%, transparent); color: var(--gold-bright); border: 1px solid color-mix(in srgb, var(--gold) 38%, transparent); }
+.ench-wp-upgrade-note.wait { background: rgba(245, 158, 11, 0.12); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.38); }
+html[data-theme="light"] .ench-wp-upgrade-note.yes { color: #15803d; }
+html[data-theme="light"] .ench-wp-upgrade-note.wait { color: #92400e; }
+
+@media (max-width: 1080px) {
+  .ench-exact-grid, .ench-exact-grid.count-3, .ench-exact-grid.count-1 { grid-template-columns: 1fr; }
+}
