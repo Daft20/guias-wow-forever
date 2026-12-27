@@ -25,13 +25,13 @@ jobs:
 
       - name: Commit and push updated prices
         run: |
-          if [ -z "$(git status --porcelain data/ah-prices.js data/ah-live.json)" ]; then
+          if [ -z "$(git status --porcelain data/ah-prices.js data/ah-live.json data/ah-history-8d.json)" ]; then
             echo "Sin cambios en precios."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ah-prices.js data/ah-live.json
+          git add data/ah-prices.js data/ah-live.json data/ah-history-8d.json
           git commit -m "chore(ah): actualiza precios subasta US/EU PvP y PvE automáticamente"
           git pull --rebase origin main
           git push origin main

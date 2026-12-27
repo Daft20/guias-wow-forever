@@ -19,6 +19,8 @@ from pathlib import Path
 WEB_ROOT = Path(__file__).resolve().parent.parent
 AH_JS = WEB_ROOT / "data" / "ah-prices.js"
 AH_JSON = WEB_ROOT / "data" / "ah-live.json"
+AH_HISTORY = WEB_ROOT / "data" / "ah-history-8d.json"
+MAX_HISTORY_SNAPSHOTS = 72
 API_BASE = "https://forever-ah.com/v1"
 BATCH_SIZE = 90
 REQ_DELAY_S = 1.35
@@ -174,7 +176,50 @@ def main() -> None:
         "markets": merged_live,
     }
     AH_JSON.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"LISTO: {updated_count}/8 mercados actualizados -> {AH_JS.name} y {AH_JSON.name}")
+
+    # Registro histórico rodante (cada 3h, máx. 72 capturas ~9 días) fuera de index.html
+    hist_obj: dict = {"source": "Forever AH · Rolling 3h History", "snapshots": []}
+    if AH_HISTORY.exists():
+        try:
+            loaded = json.loads(AH_HISTORY.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict) and isinstance(loaded.get("snapshots"), list):
+                hist_obj["snapshots"] = loaded["snapshots"]
+        except Exception:
+            pass
+
+    now_iso = payload["generatedAt"]
+    snap = {
+        "t": now_iso,
+        "u": {mk: merged_live[mk].get("updated", "") for mk in merged_live},
+        "m": {mk: merged_live[mk].get("prices", {}) for mk in merged_live},
+    }
+
+    snapshots = hist_obj["snapshots"]
+    replace_last = False
+    if snapshots and isinstance(snapshots[-1], dict):
+        last = snapshots[-1]
+        last_u = (last.get("u") or {}).get("us_pvp_a", "")
+        cur_u = snap["u"].get("us_pvp_a", "")
+        try:
+            last_dt = datetime.fromisoformat(str(last.get("t", "")).replace("Z", "+00:00"))
+            cur_dt = datetime.fromisoformat(now_iso.replace("Z", "+00:00"))
+            diff_min = abs((cur_dt - last_dt).total_seconds()) / 60.0
+        except Exception:
+            diff_min = 999.0
+        if last_u == cur_u and diff_min < 20.0:
+            replace_last = True
+
+    if replace_last:
+        snapshots[-1] = snap
+    else:
+        snapshots.append(snap)
+
+    hist_obj["snapshots"] = snapshots[-MAX_HISTORY_SNAPSHOTS:]
+    AH_HISTORY.write_text(json.dumps(hist_obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(
+        f"LISTO: {updated_count}/8 mercados actualizados -> {AH_JS.name}, {AH_JSON.name} "
+        f"e historial {AH_HISTORY.name} ({len(hist_obj['snapshots'])}/{MAX_HISTORY_SNAPSHOTS} snapshots)"
+    )
 
 
 if __name__ == "__main__":
