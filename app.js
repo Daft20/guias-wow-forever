@@ -23,7 +23,7 @@ import {
   buildConsumablePlan
 } from './data/consumables.js?v=20261225a';
 import { buildEnchantPlan, buildTradeMessage } from './data/enchants.js?v=20261225a';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261225a';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261226c';
 import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261225a';
 
 const PRESETS_BY_CLASS = {
