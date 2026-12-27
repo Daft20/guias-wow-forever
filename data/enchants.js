@@ -1177,9 +1177,12 @@ const HUNTER_STAT2H_W = {
   b18: [
     W(6505, 'Bastón de la Media Luna', 'Crescent Staff', '18', 'Horda', 'wp_crescent_staff', 'Misión Cuevas de los Lamentos (stat-stick Horda Nv. 18)', 'Wailing Caverns quest (Horde Lvl 18 stat-stick)', 'staff'),
     W(2042, 'Bastón de Páramos de Poniente', 'Staff of Westfall', '18', 'Alianza', 'wp_staff_of_westfall', 'Misión Minas de la Muerte (stat-stick Alianza Nv. 18)', 'Deadmines quest (Alliance Lvl 18 stat-stick)', 'staff'),
+    W(890, 'Bastón de cantor retorcido', 'Twisted Chanter\'s Staff', '19', 'Ambas', 'wp_twisted_chanters_staff', 'Subasta · bastón azul BoE barato Nv. 19 (stat-stick)', 'AH BoE blue · cheap Lvl 19 staff stat-stick', 'staff', false, { boe: true }),
     W(13057, 'Pica sangrienta', 'Bloodpike', '23', 'Ambas', 'wp_bloodpike', 'Subasta · lanza azul BoE barata Nv. 23', 'AH BoE blue · affordable Lvl 23 polearm', 'polearm', false, { boe: true })
   ],
   b30: [
+    W(6505, 'Bastón de la Media Luna', 'Crescent Staff', '18', 'Horda', 'wp_crescent_staff', 'Misión Cuevas de los Lamentos (Horda · dura hasta 40+)', 'Wailing Caverns quest (Horde · lasts past 40)', 'staff'),
+    W(2042, 'Bastón de Páramos de Poniente', 'Staff of Westfall', '18', 'Alianza', 'wp_staff_of_westfall', 'Misión Minas de la Muerte (Alianza · dura hasta 40+)', 'Deadmines quest (Alliance · lasts past 40)', 'staff'),
     W(13054, 'Segadora siniestra', 'Grim Reaper', '35', 'Ambas', 'wp_grim_reaper', 'Subasta · lanza azul BoE Nv. 35 para +15 Agilidad', 'AH BoE blue · Lvl 35 polearm for +15 Agility', 'polearm', false, { boe: true }),
     W(13055, 'Mascahuesos', 'Bonechewer', '43', 'Ambas', 'wp_bonechewer', 'Subasta · lanza azul BoE Nv. 43 para +15/+25 Agi', 'AH BoE blue · Lvl 43 polearm for +15/+25 Agi', 'polearm', false, { boe: true })
   ],
@@ -1199,9 +1202,11 @@ const HUNTER_STATDW_W = {
   b18: [
     W(5196, 'Atracador de acometida', 'Smite\'s Reaver', '18', 'Ambas', 'wp_smites_reaver', 'Minas de la Muerte (hacha 1M azul inicial)', 'Deadmines (starter blue 1H axe)', 'axe_1h'),
     W(6504, 'Espada de ala', 'Wingblade', '18', 'Horda', 'wp_wingblade', 'Misión Cuevas de los Lamentos (espada 1M Horda)', 'Wailing Caverns quest (Horde 1H sword)', 'sword_1h'),
+    W(1482, 'Colmillo sombrío', 'Shadowfang', '19', 'Ambas', 'wp_shadowfang', 'Subasta · espada azul BoE Nv. 19 (stat-stick)', 'AH BoE blue · Lvl 19 1H sword stat-stick', 'sword_1h', false, { boe: true }),
     W(7786, 'Partecráneos', 'Headsplitter', '25', 'Ambas', 'wp_headsplitter', 'Subasta · hacha 1M azul BoE Nv. 25', 'AH BoE blue · Lvl 25 1H axe stat-stick', 'axe_1h', false, { boe: true })
   ],
   b30: [
+    W(10823, 'Espada del Vencedor', 'Vanquisher\'s Sword', '37', 'Ambas', 'wp_vanquishers_sword', 'Misión Zahúrda Rajacieno (gran stat-stick 1M gratis)', 'Razorfen Downs quest (free 1H stat-stick)', 'sword_1h'),
     W(9684, 'Potencia del hipogrifo', 'Force of the Hippogryph', '42', 'Ambas', 'wp_hippogryph_axe', 'Misión Feralas (hacha 1M de Agilidad temprana)', 'Feralas quest (early Agility 1H axe)', 'axe_1h'),
     W(2815, 'Destripador de hoja curva', 'Curve-bladed Ripper', '40', 'Ambas', 'wp_curve_bladed_ripper', 'Subasta · hacha 1M BoE económica para la espalda', 'AH BoE blue · budget 1H axe stat-stick', 'axe_1h', false, { boe: true })
   ],
@@ -1279,6 +1284,7 @@ const ROGUE_ASSASSIN_DAGGERS_W = {
   ],
   b45: [
     W(17710, 'Puñal de piedra carbonizada', 'Charstone Dirk', '49', 'Ambas', 'wp_charstone_dirk', 'Maraudon (daga rápida ideal para venenos)', 'Maraudon (fast dagger ideal for poisons)', 'dagger'),
+    W(12791, 'Cortapalos de barman', 'Barman Shanker', '50', 'Ambas', 'wp_barman_shanker', 'PRN (Plugger · top para Puñalada y venenos)', 'BRD (Plugger · great Backstab dagger)', 'dagger'),
     W(2163, 'Hoja de las Sombras', 'Shadowblade', '48', 'Ambas', 'wp_shadowblade', 'Subasta · daga BoE épica rápida con proc de Sombras', 'AH BoE epic · fast Shadow-proc dagger', 'dagger', true, { boe: true })
   ],
   b60: [
@@ -1297,9 +1303,12 @@ const ROGUE_SUBTLETY_DAGGERS_W = {
   ],
   b30: [
     W(7682, 'Atizador de tortura', 'Torturing Poker', '29', 'Ambas', 'wp_torturing_poker', 'Monasterio Escarlata (buen golpe base para Emboscada)', 'Scarlet Monastery (solid Ambush opener)', 'dagger'),
+    W(8006, 'El Ziggler', 'The Ziggler', '34', 'Ambas', 'wp_the_ziggler', 'Subasta · daga azul BoE Nv. 34 económica', 'AH BoE blue · affordable Lvl 34 dagger', 'dagger', false, { boe: true }),
+    W(10761, 'Daga de ira fría', 'Coldrage Dagger', '39', 'Ambas', 'wp_coldrage_dagger', 'Zahúrda Rajacieno (excelente mejora antes de PRN)', 'Razorfen Downs (strong upgrade before BRD)', 'dagger'),
     W(2164, 'Destripador', 'Gut Ripper', '40', 'Ambas', 'wp_gut_ripper', 'Subasta · daga BoE épica lenta (Emboscada brutal)', 'AH BoE epic · huge Ambush/Backstab dagger', 'dagger', true, { boe: true })
   ],
   b45: [
+    W(17710, 'Puñal de piedra carbonizada', 'Charstone Dirk', '49', 'Ambas', 'wp_charstone_dirk', 'Maraudon (buena daga de mano izquierda)', 'Maraudon (solid off-hand dagger)', 'dagger'),
     W(12791, 'Cortapalos de barman', 'Barman Shanker', '50', 'Ambas', 'wp_barman_shanker', 'PRN (Plugger · 2.0 s, la reina de Emboscada Pre-BiS)', 'BRD (Plugger · 2.0s Ambush Pre-BiS queen)', 'dagger'),
     W(2163, 'Hoja de las Sombras', 'Shadowblade', '48', 'Ambas', 'wp_shadowblade', 'Subasta · daga BoE épica Nv. 48 con proc de Sombras', 'AH BoE epic · Lvl 48 Shadow-proc dagger', 'dagger', true, { boe: true })
   ],
@@ -1325,6 +1334,7 @@ const WARRIOR_2H_W = {
   ],
   b45: [
     W(2291, 'Kang el Decapitador', 'Kang the Decapitator', '44', 'Ambas', 'wp_kang_decapitator', 'Subasta · hacha 2M BoE épica Nv. 44 (dura hasta 56)', 'AH BoE epic · Lvl 44 2H axe (lasts to 56)', 'axe_2h', true, { boe: true }),
+    W(19323, 'El Imparable', 'The Unstoppable Force', '55', 'Ambas', 'wp_unstoppable_force', 'Valle de Alterac (Exaltado · vendedor ~80o)', 'Alterac Valley (Exalted · vendor ~80g)', 'mace_2h', true, { vendorCopper: 800000 }),
     W(18520, 'Hoja bárbara', 'Barbarous Blade', '56', 'Ambas', 'wp_barbarous_blade', 'La Masacre Norte (Rey Gordok · Pre-BiS 2M)', 'Dire Maul North (Pre-BiS 2H)', 'sword_2h')
   ],
   b60: [
@@ -1345,10 +1355,12 @@ const PALA_2H_W = {
   b30: [
     W(6687, 'Hacedora de cadáveres', 'Corpsemaker', '29', 'Ambas', 'wp_corpsemaker', 'Horado Rajacieno (gran hacha lenta 3.8)', 'Razorfen Kraul (slow heavy swing 3.8)', 'axe_2h'),
     W(6830, 'Muerdehuesos', 'Bonebiter', '34', 'Alianza', 'wp_bonebiter', 'Misión Monasterio Escarlata (Alianza)', 'Scarlet Monastery quest (Alliance)', 'axe_2h'),
+    W(7717, 'Devastadora', 'Ravager', '37', 'Ambas', 'wp_ravager', 'Monasterio Escarlata · Armería (proc AoE brutal)', 'Scarlet Monastery Armory (spin AoE proc)', 'axe_2h'),
     W(870, 'Hacha de guerra ígnea', 'Fiery War Axe', '35', 'Ambas', 'wp_fiery_war_axe', 'Subasta · hacha 2M BoE épica con proc de Fuego', 'AH BoE epic · 2H axe with Fire proc', 'axe_2h', true, { boe: true })
   ],
   b45: [
     W(2291, 'Kang el Decapitador', 'Kang the Decapitator', '44', 'Ambas', 'wp_kang_decapitator', 'Subasta · hacha 2M BoE épica Nv. 44 (gran Sello)', 'AH BoE epic · Lvl 44 2H axe (great Seal hits)', 'axe_2h', true, { boe: true }),
+    W(19323, 'El Imparable', 'The Unstoppable Force', '55', 'Ambas', 'wp_unstoppable_force', 'Valle de Alterac (Exaltado · vendedor ~80o)', 'Alterac Valley (Exalted · vendor ~80g)', 'mace_2h', true, { vendorCopper: 800000 }),
     W(18520, 'Hoja bárbara', 'Barbarous Blade', '56', 'Ambas', 'wp_barbarous_blade', 'La Masacre Norte (espada 2M Pre-BiS accesible)', 'Dire Maul North (accessible Pre-BiS 2H sword)', 'sword_2h')
   ],
   b60: [
@@ -1425,7 +1437,8 @@ const SHAMAN_2H_W = {
   ],
   b45: [
     W(2291, 'Kang el Decapitador', 'Kang the Decapitator', '44', 'Ambas', 'wp_kang_decapitator', 'Subasta · hacha 2M BoE épica Nv. 44 (Viento Furioso)', 'AH BoE epic · Lvl 44 2H axe (Windfury)', 'axe_2h', true, { boe: true }),
-    W(19323, 'El Imparable', 'The Unstoppable Force', '55', 'Ambas', 'wp_unstoppable_force', 'Valle de Alterac (Exaltado · vendedor ~80o)', 'Alterac Valley (Exalted · vendor ~80g)', 'mace_2h', true, { vendorCopper: 800000 })
+    W(19323, 'El Imparable', 'The Unstoppable Force', '55', 'Ambas', 'wp_unstoppable_force', 'Valle de Alterac (Exaltado · vendedor ~80o)', 'Alterac Valley (Exalted · vendor ~80g)', 'mace_2h', true, { vendorCopper: 800000 }),
+    W(12784, 'Segadora de arcanita', 'Arcanite Reaper', '58', 'Ambas', 'wp_arcanite_reaper', 'Subasta / Herrería (hacha 2M icónica para Viento Furioso)', 'AH / Blacksmithing (iconic 2H axe for Windfury)', 'axe_2h', false, { boe: true })
   ],
   b60: [
     W(19323, 'El Imparable', 'The Unstoppable Force', '55', 'Ambas', 'wp_unstoppable_force', 'Valle de Alterac (Exaltado · vendedor ~80o)', 'Alterac Valley (Exalted · vendor ~80g)', 'mace_2h', true, { vendorCopper: 800000 }),
@@ -1463,11 +1476,13 @@ const FERAL_CAT_2H_W = {
   b18: [
     W(6505, 'Bastón de la Media Luna', 'Crescent Staff', '18', 'Horda', 'wp_crescent_staff', 'Misión Cuevas de los Lamentos (alto DPS + stats en forma)', 'Wailing Caverns (strong early DPS + stats in form)', 'staff'),
     W(2042, 'Bastón de Páramos de Poniente', 'Staff of Westfall', '18', 'Alianza', 'wp_staff_of_westfall', 'Misión Minas de la Muerte (Alianza · gran bastón Feral)', 'Deadmines quest (Alliance · strong Feral staff)', 'staff'),
+    W(9449, 'Demoledor manual de masas', 'Manual Crowd Pummeler', '29', 'Ambas', 'wp_manual_crowd_pummeler', 'Gnomeregan (meta Nv. 29 · arma mítica Gato/Oso)', 'Gnomeregan (Lvl 29 goal · iconic Cat/Bear mace)', 'mace_2h'),
     W(3203, 'Maza triangular densa', 'Dense Triangle Mace', '23', 'Ambas', 'wp_dense_triangle_mace', 'Subasta · maza 2M azul BoE Nv. 23 antes de Gnomeregan', 'AH BoE blue · solid 2H mace before Gnomeregan', 'mace_2h', false, { boe: true })
   ],
   b30: [
     W(9449, 'Demoledor manual de masas', 'Manual Crowd Pummeler', '29', 'Ambas', 'wp_manual_crowd_pummeler', 'Gnomeregan (maza 2M reina de DPS Gato en Forever)', 'Gnomeregan (iconic Feral Cat 2H mace)', 'mace_2h'),
-    W(1722, 'Almádena de piedra de espino', 'Thornstone Sledgehammer', '37', 'Ambas', 'wp_thornstone_sledgehammer', 'Subasta · maza 2M azul BoE Nv. 37 (gran daño en forma)', 'AH BoE blue · Lvl 37 2H mace for Cat DPS', 'mace_2h', false, { boe: true })
+    W(1722, 'Almádena de piedra de espino', 'Thornstone Sledgehammer', '37', 'Ambas', 'wp_thornstone_sledgehammer', 'Subasta · maza 2M azul BoE Nv. 37 (gran daño en forma)', 'AH BoE blue · Lvl 37 2H mace for Cat DPS', 'mace_2h', false, { boe: true }),
+    W(943, 'Bastón del Guardián', 'Warden Staff', '43', 'Ambas', 'wp_warden_staff', 'Subasta · BoE épico (muy sólido hasta Pre-BiS 57)', 'AH BoE epic (solid Feral staff until 57)', 'staff', true, { boe: true })
   ],
   b45: [
     W(943, 'Bastón del Guardián', 'Warden Staff', '43', 'Ambas', 'wp_warden_staff', 'Subasta · BoE épico (muy sólido hasta Pre-BiS 57)', 'AH BoE epic (solid Feral staff until 57)', 'staff', true, { boe: true }),
@@ -1476,6 +1491,7 @@ const FERAL_CAT_2H_W = {
   ],
   b60: [
     W(18420, 'Triturahuesos', 'Bonecrusher', '57', 'Ambas', 'wp_bonecrusher', 'La Masacre Oeste (Pre-BiS Gato con Cruzado)', 'Dire Maul West (Pre-BiS Cat maul with Crusader)', 'mace_2h'),
+    W(18531, 'Maza inflexible', 'Unyielding Maul', '57', 'Ambas', 'wp_unyielding_maul', 'La Masacre Norte (Pre-BiS Oso / Feral accesible)', 'Dire Maul North (accessible Pre-BiS maul)', 'mace_2h'),
     W(13047, 'Rama del Árbol del Mundo', 'Twig of the World Tree', '53', 'Ambas', 'wp_twig_world_tree', 'Subasta · maza 2M BoE azul Pre-BiS económica', 'AH BoE blue · budget Pre-BiS Cat 2H mace', 'mace_2h', false, { boe: true })
   ]
 };
@@ -1489,10 +1505,12 @@ const FERAL_BEAR_2H_W = {
   ],
   b45: [
     W(943, 'Bastón del Guardián', 'Warden Staff', '43', 'Ambas', 'wp_warden_staff', 'Subasta · BoE épico (armadura y defensa enormes en Oso)', 'AH BoE epic (massive Bear armor through 60)', 'staff', true, { boe: true }),
+    W(13047, 'Rama del Árbol del Mundo', 'Twig of the World Tree', '53', 'Ambas', 'wp_twig_world_tree', 'Subasta · maza 2M BoE azul Pre-BiS económica', 'AH BoE blue · budget Pre-BiS 2H mace', 'mace_2h', false, { boe: true }),
     W(18531, 'Maza inflexible', 'Unyielding Maul', '57', 'Ambas', 'wp_unyielding_maul', 'La Masacre Norte (Pre-BiS Oso accesible)', 'Dire Maul North (Pre-BiS Bear maul)', 'mace_2h')
   ],
   b60: [
     W(18531, 'Maza inflexible', 'Unyielding Maul', '57', 'Ambas', 'wp_unyielding_maul', 'La Masacre Norte (Pre-BiS Oso · +25 Agi o Cruzado)', 'Dire Maul North (Pre-BiS Bear maul · +25 Agi or Crusader)', 'mace_2h'),
+    W(18420, 'Triturahuesos', 'Bonecrusher', '57', 'Ambas', 'wp_bonecrusher', 'La Masacre Oeste (alternativa amenaza / DPS con Cruzado)', 'Dire Maul West (threat / DPS alternative)', 'mace_2h'),
     W(943, 'Bastón del Guardián', 'Warden Staff', '43', 'Ambas', 'wp_warden_staff', 'Subasta · Pre-BiS Oso por armadura masiva', 'AH BoE epic · Pre-BiS Bear armor staff', 'staff', true, { boe: true })
   ]
 };
@@ -1500,14 +1518,17 @@ const FERAL_BEAR_2H_W = {
 const FERAL_1H_W = {
   b18: [
     W(2169, 'Hoja timbre', 'Buzzer Blade', '16', 'Ambas', 'wp_buzzer_blade', 'Minas de la Muerte (daga 1M legal para Druida)', 'Deadmines (legal 1H Druid dagger)', 'dagger'),
+    W(2236, 'Colmillo negro', 'Blackfang', '20', 'Ambas', 'wp_blackfang', 'Subasta · daga azul BoE Nv. 20 económica', 'AH BoE blue · budget Lvl 20 1H dagger', 'dagger', false, { boe: true }),
     W(13048, 'Mazo amenazante', 'Looming Gavel', '26', 'Ambas', 'wp_looming_gavel', 'Subasta · maza 1M azul BoE Nv. 26', 'AH BoE blue · solid Lvl 26 1H mace', 'mace_1h', false, { boe: true })
   ],
   b30: [
+    W(7682, 'Atizador de tortura', 'Torturing Poker', '29', 'Ambas', 'wp_torturing_poker', 'Monasterio Escarlata (daga 1M temprana)', 'Scarlet Monastery (early 1H dagger)', 'dagger'),
     W(10761, 'Daga de ira fría', 'Coldrage Dagger', '39', 'Ambas', 'wp_coldrage_dagger', 'Zahúrda Rajacieno (daga 1M con buen proc)', 'Razorfen Downs (solid 1H dagger)', 'dagger'),
     W(868, 'Custodio ardiente', 'Ardent Custodian', '38', 'Ambas', 'wp_ardent_custodian', 'Subasta · maza 1M BoE épica Nv. 38 (+100 Armadura Oso)', 'AH BoE epic · Lvl 38 mace (+100 Bear armor)', 'mace_1h', true, { boe: true })
   ],
   b45: [
     W(17710, 'Puñal de piedra carbonizada', 'Charstone Dirk', '49', 'Ambas', 'wp_charstone_dirk', 'Maraudon (daga 1M para combinar con orbe/tomo)', 'Maraudon (1H dagger paired with off-hand)', 'dagger'),
+    W(18376, 'Maza desgastada por el tiempo', 'Timeworn Mace', '57', 'Ambas', 'wp_timeworn_mace', 'La Masacre Oeste (excelente maza 1M Feral)', 'Dire Maul West (great 1H Feral mace)', 'mace_1h'),
     W(810, 'Martillo del Viento del Norte', 'Hammer of the Northern Wind', '49', 'Ambas', 'wp_hammer_northern_wind', 'Subasta · maza 1M BoE épica Nv. 49', 'AH BoE epic · Lvl 49 1H mace', 'mace_1h', true, { boe: true })
   ],
   b60: [
@@ -1532,7 +1553,8 @@ const STAFF_W = {
   ],
   b45: [
     W(18534, 'Vara de los ogros magos', 'Rod of the Ogre Magi', '58', 'Ambas', 'wp_rod_ogre_magi', 'La Masacre Norte (bastón brutal para +55 SP / +100 San.)', 'Dire Maul North (prime staff for +55 SP / +100 Heal)', 'staff'),
-    W(812, 'Bastón de madera brillante', 'Glowing Brightwood Staff', '49', 'Ambas', 'wp_glowing_brightwood', 'Subasta · bastón BoE épico Pre-BiS (+29 Esp / +15 Int)', 'AH BoE epic · Pre-BiS Spirit/Int staff', 'staff', true, { boe: true })
+    W(812, 'Bastón de madera brillante', 'Glowing Brightwood Staff', '49', 'Ambas', 'wp_glowing_brightwood', 'Subasta · bastón BoE épico Pre-BiS (+29 Esp / +15 Int)', 'AH BoE epic · Pre-BiS Spirit/Int staff', 'staff', true, { boe: true }),
+    W(944, 'Bastón de mago elemental', 'Elemental Mage Staff', '56', 'Ambas', 'wp_elemental_mage_staff', 'Subasta · bastón BoE épico Pre-BiS (+36 Fuego/Escarcha)', 'AH BoE epic · Pre-BiS +36 Fire/Frost staff', 'staff', true, { boe: true })
   ],
   b60_elem_fire_frost: [
     W(18534, 'Vara de los ogros magos', 'Rod of the Ogre Magi', '58', 'Ambas', 'wp_rod_ogre_magi', 'La Masacre Norte (Pre-BiS accesible)', 'Dire Maul North (accessible Pre-BiS staff)', 'staff'),
@@ -1566,10 +1588,12 @@ const MAGE_LOCK_1H_W = {
   b18: [
     W(2169, 'Hoja timbre', 'Buzzer Blade', '16', 'Ambas', 'wp_buzzer_blade', 'Minas de la Muerte (daga 1M azul inicial)', 'Deadmines (starter blue 1H dagger)', 'dagger'),
     W(6504, 'Espada de ala', 'Wingblade', '18', 'Horda', 'wp_wingblade', 'Cuevas de los Lamentos (espada 1M Horda)', 'Wailing Caverns (Horde 1H sword)', 'sword_1h'),
-    W(2567, 'Hoja de evocador', 'Evocator\'s Blade', '18', 'Ambas', 'wp_evocators_blade', 'Subasta · daga azul BoE de caster Nv. 18 (+Int)', 'AH BoE blue · Lvl 18 caster dagger (+Int)', 'dagger', false, { boe: true })
+    W(2567, 'Hoja de evocador', 'Evocator\'s Blade', '18', 'Ambas', 'wp_evocators_blade', 'Subasta · daga azul BoE de caster Nv. 18 (+Int)', 'AH BoE blue · Lvl 18 caster dagger (+Int)', 'dagger', false, { boe: true }),
+    W(2236, 'Colmillo negro', 'Blackfang', '20', 'Ambas', 'wp_blackfang', 'Subasta · daga 1M azul BoE barata Nv. 20 (alternativa económica)', 'AH BoE blue · budget Lvl 20 1H dagger', 'dagger', false, { boe: true })
   ],
   b30: [
     W(7714, 'Daga hipnótica', 'Hypnotic Blade', '34', 'Ambas', 'wp_hypnotic_blade', 'Monasterio Escarlata · Biblioteca (+ orbe mano izq.)', 'SM Library (pair with off-hand orb)', 'dagger'),
+    W(10823, 'Espada del Vencedor', 'Vanquisher\'s Sword', '37', 'Ambas', 'wp_vanquishers_sword', 'Misión Zahúrda Rajacieno (espada 1M alternativa)', 'Razorfen Downs quest (alt 1H sword)', 'sword_1h'),
     W(8006, 'El Ziggler', 'The Ziggler', '34', 'Ambas', 'wp_the_ziggler', 'Subasta · daga 1M azul BoE económica Nv. 34', 'AH BoE blue · affordable Lvl 34 1H dagger', 'dagger', false, { boe: true })
   ],
   b45: [
@@ -1594,7 +1618,8 @@ const HYBRID_CASTER_1H_OH_W = {
   ],
   b30: [
     W(7714, 'Daga hipnótica', 'Hypnotic Blade', '34', 'Ambas', 'wp_hypnotic_blade', 'Monasterio Escarlata · Biblioteca (+ orbe mano izq.)', 'SM Library (pair with off-hand orb)', 'dagger'),
-    W(8006, 'El Ziggler', 'The Ziggler', '34', 'Ambas', 'wp_the_ziggler', 'Subasta · daga 1M azul BoE económica Nv. 34', 'AH BoE blue · affordable Lvl 34 1H dagger', 'dagger', false, { boe: true })
+    W(8006, 'El Ziggler', 'The Ziggler', '34', 'Ambas', 'wp_the_ziggler', 'Subasta · daga 1M azul BoE económica Nv. 34', 'AH BoE blue · affordable Lvl 34 1H dagger', 'dagger', false, { boe: true }),
+    W(9359, 'Lámpara de los Mares del Sur', 'Southsea Lamp', '40', 'Ambas', 'wp_southsea_lamp', 'Subasta · maza 1M azul BoE Nv. 40 (+Int / +Esp)', 'AH BoE blue · Lvl 40 1H mace (+Int/+Spi)', 'mace_1h', false, { boe: true })
   ],
   b45: [
     W(13964, 'Hoja de bruja', 'Witchblade', '57', 'Ambas', 'wp_witchblade', 'Scholomance (daga Pre-BiS + orbe)', 'Scholomance (Pre-BiS caster dagger)', 'dagger'),
@@ -1636,9 +1661,11 @@ const SHAMAN_ELE_1H_W = {
 const HEALER_1H_OH_W = {
   b18: [
     W(2169, 'Hoja timbre', 'Buzzer Blade', '16', 'Ambas', 'wp_buzzer_blade', 'Minas de la Muerte (1M inicial antes de Nv. 39)', 'Deadmines (starter 1H before Lvl 39)', 'dagger'),
+    W(2567, 'Hoja de evocador', 'Evocator\'s Blade', '18', 'Ambas', 'wp_evocators_blade', 'Subasta · daga azul BoE Nv. 18 (+Intelecto)', 'AH BoE blue · Lvl 18 dagger (+Intellect)', 'dagger', false, { boe: true }),
     W(13048, 'Mazo amenazante', 'Looming Gavel', '26', 'Ambas', 'wp_looming_gavel', 'Subasta · maza 1M azul BoE Nv. 26', 'AH BoE blue · solid Lvl 26 1H mace', 'mace_1h', false, { boe: true })
   ],
   b30: [
+    W(7714, 'Daga hipnótica', 'Hypnotic Blade', '34', 'Ambas', 'wp_hypnotic_blade', 'Monasterio Escarlata · Biblioteca (alternativa Int/Esp)', 'SM Library (Int/Spi alternative)', 'dagger'),
     W(7721, 'Mano de rectitud', 'Hand of Righteousness', '39', 'Ambas', 'wp_hand_righteousness', 'Monasterio Escarlata · Catedral (maza 1M sanador)', 'SM Cathedral (great 1H healer mace)', 'mace_1h'),
     W(9359, 'Lámpara de los Mares del Sur', 'Southsea Lamp', '40', 'Ambas', 'wp_southsea_lamp', 'Subasta · maza 1M azul BoE Nv. 40 (+Int / +Esp)', 'AH BoE blue · Lvl 40 healer mace (+Int/+Spi)', 'mace_1h', false, { boe: true })
   ],
@@ -2947,6 +2974,32 @@ function dedupeWeaponsById(list) {
   return out;
 }
 
+function tagWeaponRole(w) {
+  if (w.isRaid) {
+    return { ...w, recRole: 'raid', recLabelEs: '🔥 Banda Nv. 60', recLabelEn: '🔥 Lvl 60 Raid' };
+  }
+  if (isSecondaryWeapon(w)) {
+    return {
+      ...w,
+      recRole: 'secondary',
+      recLabelEs: w.boe ? '💰 Escudo / Off-Hand AH' : '🛡 Escudo / Mano izq.',
+      recLabelEn: w.boe ? '💰 Shield / Off-Hand AH' : '🛡 Shield / Off-Hand'
+    };
+  }
+  if (w.boe) {
+    return { ...w, recRole: 'ah', recLabelEs: '💰 Subasta', recLabelEn: '💰 Auction House' };
+  }
+  if (w.vendorCopper > 0) {
+    return { ...w, recRole: 'dungeon', recLabelEs: '⚔ Alterac', recLabelEn: '⚔ Alterac Valley' };
+  }
+  return {
+    ...w,
+    recRole: 'dungeon',
+    recLabelEs: w.acqEs === 'Misión' ? '★ Misión · Gratis' : '★ Mazmorra · Gratis',
+    recLabelEn: w.acqEn === 'Quest' ? '★ Quest · Free' : '★ Dungeon · Free'
+  };
+}
+
 function selectCompactBracketWeapons(weapons, prefKinds, activeFaction) {
   const filtered = dedupeWeaponsById(weapons.filter(w => weaponMatchesFaction(w, activeFaction)));
   const pool = filtered.length ? filtered : dedupeWeaponsById(weapons);
@@ -2957,7 +3010,7 @@ function selectCompactBracketWeapons(weapons, prefKinds, activeFaction) {
 
   const picked = [];
   const pushBest = (arr, isAh = false) => {
-    if (!arr.length) return;
+    if (!arr.length || picked.length >= 4) return;
     const avail = arr.filter(x => !picked.some(p => p.id === x.id));
     if (!avail.length) return;
     avail.sort((a, b) => scoreWeaponCandidate(b, prefKinds, b.minLvl, isAh) - scoreWeaponCandidate(a, prefKinds, a.minLvl, isAh));
@@ -2966,122 +3019,72 @@ function selectCompactBracketWeapons(weapons, prefKinds, activeFaction) {
 
   pushBest(mainFree, false);
   pushBest(mainAh, true);
-  if (picked.length < 3 && secAll.length) pushBest(secAll, false);
-  if (picked.length < 3 && mainRaid.length) pushBest(mainRaid, false);
-  if (picked.length < 2) pushBest(pool, false);
-  return picked.slice(0, 3);
+  pushBest(mainFree, false);
+  pushBest(mainAh, true);
+  if (picked.length < 4) pushBest(secAll, false);
+  if (picked.length < 4) pushBest(mainRaid, false);
+  while (picked.length < 3 && picked.length < pool.length) {
+    const before = picked.length;
+    pushBest(pool, false);
+    if (picked.length === before) break;
+  }
+  const groupRank = w => (w.isRaid ? 3 : isSecondaryWeapon(w) ? 2 : w.boe ? 1 : 0);
+  picked.sort((a, b) => (groupRank(a) - groupRank(b)) || (a.minLvl - b.minLvl));
+  return picked.slice(0, 4);
 }
 
 function buildExactLevelRecommendation({ level, activeFaction, prefKinds, hydratedAll }) {
-  const mainPool = hydratedAll.filter(w => !isSecondaryWeapon(w));
-  const secPool = hydratedAll.filter(w => isSecondaryWeapon(w));
-  const minEquipableBlueLvl = mainPool.length ? Math.min(...mainPool.map(w => w.minLvl)) : 16;
+  // La caja destacada superior es EXCLUSIVA para Pre-BiS (Nv. 55–60, cero armas de Banda MC/Onyxia).
+  const showTopPreBis = level >= 55;
+  const nonRaidAll = hydratedAll.filter(w => !w.isRaid);
+  const preBisMain = nonRaidAll.filter(w => !isSecondaryWeapon(w) && w.minLvl >= 43);
+  const preBisSec = nonRaidAll.filter(w => isSecondaryWeapon(w) && w.minLvl >= 43);
+  const mainPool = preBisMain.length ? preBisMain : nonRaidAll.filter(w => !isSecondaryWeapon(w));
+  const secPool = preBisSec.length ? preBisSec : nonRaidAll.filter(w => isSecondaryWeapon(w));
 
-  const isPreBlue = level < minEquipableBlueLvl;
-  const pickFrom = (arr, pred, fallbackSorter, isAh, role, labelEs, labelEn, upcomingFlag = false) => {
-    const valid = arr.filter(pred);
-    if (valid.length) {
-      valid.sort((a, b) => scoreWeaponCandidate(b, prefKinds, level, isAh) - scoreWeaponCandidate(a, prefKinds, level, isAh));
-      return { ...valid[0], recRole: role, recLabelEs: labelEs, recLabelEn: labelEn, isUpcoming: upcomingFlag };
-    }
-    if (fallbackSorter && arr.length) {
-      const fb = [...arr].sort(fallbackSorter)[0];
-      return {
-        ...fb,
-        recRole: role,
-        recLabelEs: `Próxima ${labelEs.replace(/^★\s*|^💰\s*|^🛡\s*/, '')} (Nv. ${fb.minLvl})`,
-        recLabelEn: `Upcoming ${labelEn.replace(/^★\s*|^💰\s*|^🛡\s*/, '')} (Lvl ${fb.minLvl})`,
-        isUpcoming: true
-      };
-    }
-    return null;
+  const pickBest = (arr, isAh, role, labelEs, labelEn) => {
+    if (!arr.length) return null;
+    const preferred = arr.filter(w => w.minLvl >= 50);
+    const source = preferred.length ? preferred : arr;
+    const sorted = [...source].sort((a, b) => scoreWeaponCandidate(b, prefKinds, 60, isAh) - scoreWeaponCandidate(a, prefKinds, 60, isAh));
+    return { ...sorted[0], recRole: role, recLabelEs: labelEs, recLabelEn: labelEn, isUpcoming: false };
   };
 
   const results = [];
-  if (isPreBlue) {
-    const dun = pickFrom(
-      mainPool.filter(w => !w.boe && !w.isRaid),
-      () => false,
-      (a, b) => (a.minLvl - b.minLvl) || (scoreWeaponCandidate(b, prefKinds, b.minLvl) - scoreWeaponCandidate(a, prefKinds, a.minLvl)),
+  if (showTopPreBis) {
+    const dun = pickBest(
+      mainPool.filter(w => !w.boe),
       false,
       'dungeon',
-      '★ Meta Mazmorra / Misión',
-      '★ Dungeon / Quest Goal',
-      true
+      '★ Pre-BiS Mazmorra / Misión',
+      '★ Pre-BiS Dungeon / Quest'
     );
-    const ah = pickFrom(
+    const ah = pickBest(
       mainPool.filter(w => w.boe),
-      () => false,
-      (a, b) => (a.minLvl - b.minLvl) || (scoreWeaponCandidate(b, prefKinds, b.minLvl, true) - scoreWeaponCandidate(a, prefKinds, a.minLvl, true)),
       true,
       'ah',
-      '💰 Meta Subasta (Azul)',
-      '💰 AH Goal (Blue)',
-      true
+      '💰 Pre-BiS en Subasta',
+      '💰 Pre-BiS on AH'
     );
     if (dun) results.push(dun);
     if (ah) results.push(ah);
-  } else {
-    const dun = pickFrom(
-      mainPool.filter(w => !w.boe && !w.isRaid),
-      w => w.minLvl <= level,
-      (a, b) => a.minLvl - b.minLvl,
-      false,
-      'dungeon',
-      level >= 55 ? '★ Pre-BiS Mazmorra / Misión' : '★ Mejor en Mazmorra / Misión',
-      level >= 55 ? '★ Pre-BiS Dungeon / Quest' : '★ Best Dungeon / Quest'
-    );
-    const ah = pickFrom(
-      mainPool.filter(w => w.boe),
-      w => w.minLvl <= level,
-      (a, b) => a.minLvl - b.minLvl,
-      true,
-      'ah',
-      level >= 55 ? '💰 Pre-BiS en Subasta' : '💰 Mejor en Subasta',
-      level >= 55 ? '💰 Pre-BiS on AH' : '💰 Best on Auction House'
-    );
-    if (dun) results.push(dun);
-    if (ah) results.push(ah);
-
     if (secPool.length && results.length < 3) {
-      const sec = pickFrom(
-        secPool,
-        w => w.minLvl <= level,
-        (a, b) => a.minLvl - b.minLvl,
-        false,
-        'secondary',
-        '🛡 Escudo / Mano izq.',
-        '🛡 Shield / Off-Hand'
-      );
+      const sec = pickBest(secPool, false, 'secondary', '🛡 Escudo / Mano izq. Pre-BiS', '🛡 Pre-BiS Shield / Off-Hand');
       if (sec && !results.some(r => r.id === sec.id)) results.push(sec);
-    } else if (level >= 55 && results.length < 3) {
-      const raid = mainPool.filter(w => w.isRaid && w.minLvl <= level);
-      if (raid.length) {
-        raid.sort((a, b) => scoreWeaponCandidate(b, prefKinds, level) - scoreWeaponCandidate(a, prefKinds, level));
-        if (!results.some(r => r.id === raid[0].id)) {
-          results.push({
-            ...raid[0],
-            recRole: 'raid',
-            recLabelEs: '🔥 Meta Banda Nv. 60',
-            recLabelEn: '🔥 Lvl 60 Raid Goal',
-            isUpcoming: false
-          });
-        }
-      }
     }
   }
 
-  // Re-evaluar consejo de encantamiento usando el nivel exacto del personaje
   const finalWeapons = results.slice(0, 3).map(w => ({
     ...w,
-    ...buildWeaponEnchantAdvice(w, w.nextUpgrade, level)
+    ...buildWeaponEnchantAdvice(w, w.nextUpgrade, Math.max(level, 55))
   }));
 
   return {
     level,
-    isPreBlue,
-    isPreBisView: level >= 55,
-    minEquipableBlueLvl,
+    showTopPreBis,
+    isPreBlue: false,
+    isPreBisView: showTopPreBis,
+    minEquipableBlueLvl: 16,
     activeFaction,
     weapons: finalWeapons
   };
@@ -3129,7 +3132,7 @@ export function buildEnchantPlan({ level, clase, spec, weaponMode, raza = null, 
 
   const brackets = baseBrackets.map(b => {
     const compact = selectCompactBracketWeapons(b.hydratedPool, prefKinds, activeFaction)
-      .map(w => byId.get(w.id) || w);
+      .map(w => tagWeaponRole(byId.get(w.id) || w));
     const { hydratedPool, ...rest } = b;
     return { ...rest, weapons: compact };
   });
@@ -3159,14 +3162,11 @@ export function buildEnchantPlan({ level, clase, spec, weaponMode, raza = null, 
   };
 }
 
-export function buildTradeMessage(enc, lang = 'es') {
+export function buildTradeMessage(enc) {
   if (!enc || enc.isAdviceOnly) return '';
+  // /2 Trade siempre en inglés (idioma real del chat del servidor), sin importar el idioma de la web
   if (enc.slot === 'ranged_scope' || (enc.slot === 'shield' && enc.key.includes('spike')) || enc.key === 'iron_counterweight') {
-    return lang === 'en'
-      ? `/2 WTB [${enc.chatEn}] — paying AH price or crafting tip!`
-      : `/2 Compro [${enc.chatEs}] por Subasta o pago materiales y propina!`;
+    return `/2 WTB [${enc.chatEn}] — paying AH price or crafting tip!`;
   }
-  return lang === 'en'
-    ? `/2 LF Enchanter for [${enc.chatEn}], have mats + tip!`
-    : `/2 Busco Encantador para [${enc.chatEs}], tengo materiales y propina!`;
+  return `/2 LF Enchanter for [${enc.chatEn}], have mats + tip!`;
 }

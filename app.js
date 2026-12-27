@@ -1,16 +1,16 @@
-import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261226e';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261226e';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261226e';
-import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261226e';
-import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261226e';
-import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261226e';
-import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261226e';
-import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261226e';
-import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261226e';
-import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261226e';
-import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261226e';
-import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261226e';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261226e';
+import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261226f';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261226f';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261226f';
+import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261226f';
+import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261226f';
+import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261226f';
+import { DRUIDA, ORDEN_PRINCIPAL as ORDEN_DRUIDA, ORDEN_DRUIDA_RESTAURACION, ORDEN_DRUIDA_EQUILIBRIO } from './data/talents-druida.js?v=20261226f';
+import { EXTRA_PRESETS } from './data/talents-presets.js?v=20261226f';
+import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, translateTableHeaderEn } from './data/talents-en.js?v=20261226f';
+import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261226f';
+import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261226f';
+import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261226f';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261226f';
 import {
   CONSUMABLE_SPECS,
   CONSUMABLE_ITEMS,
@@ -25,10 +25,10 @@ import {
   formatItemEffect,
   formatDuration,
   buildConsumablePlan
-} from './data/consumables.js?v=20261226e';
-import { FOREVER_RACES, buildEnchantPlan, buildTradeMessage, getAllTrackedEnchantAndWeaponIds } from './data/enchants.js?v=20261226e';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261226e';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261226e';
+} from './data/consumables.js?v=20261226f';
+import { FOREVER_RACES, buildEnchantPlan, buildTradeMessage, getAllTrackedEnchantAndWeaponIds } from './data/enchants.js?v=20261226f';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261226f';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261226f';
 
 const PRESETS_BY_CLASS = {
   Mago: {
@@ -2464,16 +2464,14 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
       </article>
       `;
     }
-    const msgEs = buildTradeMessage(enc, 'es');
-    const msgEn = buildTradeMessage(enc, 'en');
+    const shownMsg = buildTradeMessage(enc, 'en');
     const isSelf = enc.tipRange?.[1] === 0;
     const costHtml = enc.totalCopper > 0
       ? formatCoinsHtml(enc.totalCopper, state.lang)
       : `<span class="coin-val">—</span>`;
     const copyLabel = isEn
       ? (isSelf ? '📋 Copy /2 WTB' : '📋 Copy /2 Trade')
-      : (isSelf ? '📋 Copiar /2 Compro' : '📋 Copiar /2 Comercio');
-    const shownMsg = isEn ? msgEn : msgEs;
+      : (isSelf ? '📋 Copiar /2 WTB (EN)' : '📋 Copiar /2 Trade (EN)');
     return `
       <article class="ench-card ${roleKey === 'best' ? 'is-best' : ''}">
         <div class="ench-card-top">
@@ -2518,7 +2516,7 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
           </div>
           ${enc.usedFallback ? `<div class="ench-ah-fallback-note">${isEn ? '* Some Forever mats use Daft local Auctionator snapshot.' : '* Algunos materiales Forever usan el escaneo local de Auctionator.'}</div>` : ''}
           <div class="ench-copy-row">
-            <button class="ench-copy-btn" data-ench-copy="${encodeURIComponent(shownMsg)}" data-copy-lbl="${copyLabel}" type="button">${copyLabel}</button>
+            <button class="ench-copy-btn" data-ench-copy="${encodeURIComponent(shownMsg)}" data-copy-lbl="${copyLabel}" title="${shownMsg.replace(/"/g, '&quot;')}" type="button">${copyLabel}</button>
           </div>
         </div>
       </article>
@@ -2542,7 +2540,7 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
     const rarityPill = w.epic
       ? `<span class="wp-rarity-pill epic">${isEn ? 'Epic' : 'Épica'}</span>`
       : `<span class="wp-rarity-pill rare">${isEn ? 'Blue' : 'Azul'}</span>`;
-    const rolePill = isExact && w.recLabelEs
+    const rolePill = w.recLabelEs
       ? `<span class="wp-rec-role ${w.recRole || 'dungeon'}">${isEn ? w.recLabelEn : w.recLabelEs}</span>`
       : '';
     const adviceTxt = isEn ? w.enchantAdviceEn : w.enchantAdviceEs;
@@ -2557,7 +2555,7 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
               <span>${isEn ? `Lvl ${w.lvl}` : `Nv. ${w.lvl}`}</span>
               <span>·</span>
               <span>${w.fac === 'Ambas' ? (isEn ? 'Both' : 'Ambas') : trFaction(state.lang, w.fac)}</span>
-              ${!isExact ? rarityPill : ''}
+              ${!rolePill ? rarityPill : ''}
               ${w.boe ? `<span class="wp-boe-tag">${isEn ? 'AH / BoE' : 'Subasta'}</span>` : ''}
             </div>
             <div class="ench-wp-how">${isEn ? w.howEn : w.howEs}</div>
@@ -2580,16 +2578,10 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
 
   const ex = ePlan.exactLevelRec;
   const raceLabel = ePlan.raceMeta ? (isEn ? ePlan.raceMeta.en : ePlan.raceMeta.n) : '';
-  const exactHeading = ex.isPreBisView
-    ? (isEn ? `★ Best Pre-BiS Weapons · Level ${ex.level}` : `★ Mejores armas Pre-BiS · Nivel ${ex.level}`)
-    : (isEn ? `★ Best Weapons for Level ${ex.level}` : `★ Mejores armas para Nivel ${ex.level}`);
-  const exactSub = ex.isPreBlue
-    ? (isEn
-      ? `At Level ${ex.level} there are no equipable Blue weapons yet (save your gold, skip greens). Aim for these first 2 blue goals:`
-      : `A nivel ${ex.level} aún no existen armas azules equipables (no gastes oro ni encantes verdes). Apunta a estas 2 primeras metas azules:`)
-    : (isEn
-      ? `Only ${ex.weapons.length} curated Blue/Epic choices (0 greens): Dungeon/Quest option + Auction House option with live price & enchant verdict.`
-      : `Solo ${ex.weapons.length} opciones Azules/Moradas (0 verdes): dónde sacarla en Mazmorra/Misión y su alternativa en Subasta con precio real y consejo de encantamiento.`);
+  const exactHeading = isEn ? `★ Best Pre-BiS Weapons · Level ${ex.level}` : `★ Mejores armas Pre-BiS · Nivel ${ex.level}`;
+  const exactSub = isEn
+    ? `Curated Pre-BiS Blue/Epic picks (0 greens, no raid drops): Dungeon/Quest option + Auction House option with live price & enchant verdict.`
+    : `Selección Pre-BiS Azul/Morada (0 verdes, sin banda): dónde sacarla en Mazmorra/Misión y su alternativa en Subasta con precio real y consejo de encantamiento.`;
 
   return `
     <div class="ench-verdict-banner ${ePlan.verdict.tone}">
@@ -2607,9 +2599,10 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
           : (isEn ? '✓ 100% STACKS WITH POISONS, STONES, OILS & IMBUES' : '✓ CONVIVE 100 % CON VENENOS, PIEDRAS, ACEITES E IMBUIR')}</span>
         <div><strong>${raceLabel ? `${raceLabel} · ` : ''}${trClass(state.lang, ePlan.clase)} (${trSpec(state.lang, ePlan.specName)} · ${isEn ? ePlan.activeModeMeta.labelEn : ePlan.activeModeMeta.labelEs}):</strong> ${isEn ? ePlan.rule.en : ePlan.rule.es}</div>
       </div>
+      ${(!ex.showTopPreBis && ePlan.raceMeta) ? `<div class="ench-race-bonus">🧬 ${isEn ? ePlan.raceMeta.bonusEn : ePlan.raceMeta.bonusEs}</div>` : ''}
     </div>
 
-    <section class="ench-exact-level-box">
+    ${ex.showTopPreBis ? `<section class="ench-exact-level-box">
       <div class="ench-exact-head">
         <div>
           <h3>${exactHeading}</h3>
@@ -2621,11 +2614,10 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
         </div>
       </div>
       ${ePlan.raceMeta ? `<div class="ench-race-bonus">🧬 ${isEn ? ePlan.raceMeta.bonusEn : ePlan.raceMeta.bonusEs}</div>` : ''}
-      ${ex.isPreBlue ? `<div class="ench-preblue-alert">🛑 ${isEn ? `Level ${ex.level}: Save 0g on greens — first Blue unlocks at Level ${ex.minEquipableBlueLvl}.` : `Nivel ${ex.level}: ahorra 0o en verdes — tu primera arma azul llega a nivel ${ex.minEquipableBlueLvl}.`}</div>` : ''}
       <div class="ench-exact-grid count-${ex.weapons.length}">
         ${ex.weapons.map(w => renderWeaponCard(w, true)).join('')}
       </div>
-    </section>
+    </section>` : ''}
 
     <section class="ench-howto-box">
       <div class="ench-howto-head">
@@ -2640,8 +2632,8 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
         </div>
         <div class="ench-step-card">
           <span class="ench-step-badge">${isEn ? 'Step 2' : 'Paso 2'}</span>
-          <strong>${isEn ? 'Copy & paste in /2 Trade' : 'Pega el mensaje en /2 Comercio'}</strong>
-          <p>${isEn ? 'Hit the Copy button below in a capital city. Enchanters whisper you within seconds.' : 'Pulsa el botón Copiar abajo estando en una capital. Te susurran en segundos.'}</p>
+          <strong>${isEn ? 'Copy & paste in /2 Trade' : 'Pega el mensaje en /2 Trade (en inglés)'}</strong>
+          <p>${isEn ? 'Hit the Copy button below in a capital city. Enchanters whisper you within seconds.' : 'Pulsa Copiar abajo en una capital: se copia directo en inglés para /2 Trade.'}</p>
         </div>
         <div class="ench-step-card is-safe-slot">
           <span class="ench-step-badge">${isEn ? 'Step 3 · SAFE' : 'Paso 3 · SEGURO'}</span>
@@ -2683,9 +2675,9 @@ function renderEnchantsPanelHtml(ah, isEn, ePlan) {
           </div>
 
           <div class="ench-wp-section-head">
-            <span>⚔ ${isEn
-              ? `Top Blue/Epic picks in this bracket${b.id === '55-60' ? ' (Pre-BiS & Lvl 60)' : ''} · AH Price + ★ Best Enchant`
-              : `Mejores armas Azules/Moradas del tramo${b.id === '55-60' ? ' (Pre-BiS y Nv. 60)' : ''} · Precio Subasta + ★ Mejor encantamiento`}</span>
+            <span>⚔ ${b.isCurrent
+              ? (isEn ? `Best weapons for your level (Lvl ${ePlan.level}) · AH Price + ★ Best Enchant` : `Mejores armas para tu nivel (Nv. ${ePlan.level}) · Precio Subasta + ★ Mejor encantamiento`)
+              : (isEn ? `Best weapons in this bracket (${b.rangeLabelEn}) · AH Price + ★ Best Enchant` : `Mejores armas del tramo (${b.rangeLabelEs}) · Precio Subasta + ★ Mejor encantamiento`)}</span>
           </div>
           <div class="ench-weapons-strip">
             ${b.weapons.map(w => renderWeaponCard(w, false)).join('')}
@@ -3319,7 +3311,7 @@ function renderConsumesView() {
     const orig = btn.dataset.copyLbl || btn.textContent;
     const done = () => {
       btn.classList.add('copied');
-      btn.textContent = isEn ? '✓ Copied for /2 Trade!' : '✓ ¡Copiado para /2 Comercio!';
+      btn.textContent = isEn ? '✓ Copied for /2 Trade!' : '✓ ¡Copiado en inglés (/2 Trade)!';
       setTimeout(() => {
         btn.classList.remove('copied');
         btn.textContent = orig;
