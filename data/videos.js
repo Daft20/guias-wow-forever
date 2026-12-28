@@ -14,8 +14,8 @@ export const RECENT_VIDEOS = [
     summary: 'Por qué el nivel 49 es recién la mitad del camino y cómo aprovechar rutas reales, +50 % XP doble, mazmorras y consumibles para llegar del 40 al 60 sin estancarte.',
     summaryEn: 'Why level 49 is only the halfway mark and how to use real routes, +50% double XP, dungeons, and consumables to push from 40 to 60 without stalling.',
     actions: [
-      { type: 'consumes', label: '🧪 Consumibles 1–60 →', labelEn: '🧪 Consumables 1–60 →' },
-      { type: 'dungeons', label: '⚔ Ver las 34 Mazmorras', labelEn: '⚔ View All 34 Dungeons' }
+      { type: 'consumes', label: 'Consumibles 1–60 →', labelEn: 'Consumables 1–60 →' },
+      { type: 'dungeons', label: 'Ver las 34 Mazmorras', labelEn: 'View All 34 Dungeons' }
     ]
   },
   {
@@ -29,8 +29,8 @@ export const RECENT_VIDEOS = [
     summary: 'Análisis a fondo de la filosofía de diseño clásica que Blizzard eliminó en 2009 y cómo WoW Forever la recupera en su mundo abierto, mazmorras nuevas y progresión del 1 al 60.',
     summaryEn: 'Deep dive into the classic design philosophy Blizzard removed in 2009 and how WoW Forever brings it back through open-world leveling, new dungeons, and 1–60 progression.',
     actions: [
-      { type: 'consumes', label: '🧪 Probar Consumibles 1–60', labelEn: '🧪 Try Consumables 1–60' },
-      { type: 'dungeons', label: '⚔ Ver las 34 Mazmorras', labelEn: '⚔ View All 34 Dungeons' }
+      { type: 'consumes', label: 'Probar Consumibles 1–60', labelEn: 'Try Consumables 1–60' },
+      { type: 'dungeons', label: 'Ver las 34 Mazmorras', labelEn: 'View All 34 Dungeons' }
     ]
   },
   {
@@ -62,7 +62,7 @@ export const RECENT_VIDEOS = [
     summary: 'Qué rompe las macros cuando las copias en otro idioma y cómo dejar listas las 5 macros universales en español o inglés en un solo clic.',
     summaryEn: 'What breaks copied macros across client languages and how to grab all 5 universal macros in Spanish or English with one click.',
     actions: [
-      { type: 'macros', label: '⌨ Copiar 5 Macros ES/EN →', labelEn: '⌨ Copy 5 Macros ES/EN →' }
+      { type: 'macros', label: 'Copiar 5 Macros ES/EN →', labelEn: 'Copy 5 Macros ES/EN →' }
     ]
   },
   {
@@ -94,7 +94,7 @@ export const RECENT_VIDEOS = [
     summary: 'Qué está pasando con la población real, la economía y el ritmo de juego de WoW Forever frente al WoW moderno.',
     summaryEn: 'Breakdown of the real player population, economy, and pacing of WoW Forever compared to modern retail WoW.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Ver cambios de Forever →', labelEn: '⚡ View Forever Changes →' }
+      { type: 'hotfixes', label: 'Ver cambios de Forever →', labelEn: 'View Forever Changes →' }
     ]
   },
   {
@@ -127,7 +127,7 @@ export const RECENT_VIDEOS = [
     summary: 'Cómo preparar consumibles, elixires de 1 hora y muebles de acampada sin quemar tu oro antes de entrar a banda.',
     summaryEn: 'How to prep consumables, 1-hour elixirs, and campfire gear without draining your gold before raid night.',
     actions: [
-      { type: 'consumes', label: '🧪 Calculadora Consumibles →', labelEn: '🧪 Consumables Tool →' }
+      { type: 'consumes', label: 'Calculadora Consumibles →', labelEn: 'Consumables Tool →' }
     ]
   },
   {
@@ -158,7 +158,7 @@ export const RECENT_VIDEOS = [
     summary: 'Resumen completo de los cambios grandes del 1 de diciembre: ajuste de clases, pociones de sanación al +25 % y cambios en mazmorras.',
     summaryEn: 'Complete recap of the major December 1 changes: class tuning, +25% healing potions, and dungeon loot updates.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Ver cambios →', labelEn: '⚡ View Changes →' }
+      { type: 'hotfixes', label: 'Ver cambios →', labelEn: 'View Changes →' }
     ]
   },
   {
@@ -277,7 +277,7 @@ export const RECENT_VIDEOS = [
     summary: 'Repaso rápido de uno de los primeros ajustes de balance en Chamán, Brujo y Cazador.',
     summaryEn: 'Quick rundown of one of the first major balance passes for Shaman, Warlock, and Hunter.',
     actions: [
-      { type: 'hotfixes', label: '⚡ Ver historial →', labelEn: '⚡ View History →' }
+      { type: 'hotfixes', label: 'Ver historial →', labelEn: 'View History →' }
     ]
   },
   {

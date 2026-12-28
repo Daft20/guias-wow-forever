@@ -1855,7 +1855,7 @@ const makeHunterModes = (specNoteEs, specNoteEn) => ({
   modes: {
     ranged: mkMode(
       'ranged',
-      '🎯 ARMA PRINCIPAL', '🎯 MAIN WEAPON',
+      'ARMA PRINCIPAL', 'MAIN WEAPON',
       'Arco / Rifle / Ballesta', 'Bow / Gun / Crossbow',
       'Solo Miras de Ingeniería (cero encantamientos melé)', 'Engineering Scopes only (zero melee enchants)',
       { es: specNoteEs, en: specNoteEn },
@@ -1864,7 +1864,7 @@ const makeHunterModes = (specNoteEs, specNoteEn) => ({
     ),
     stat_2h: mkMode(
       'stat_2h',
-      '🪓 ESPALDA · 2M', '🪓 BACK · 2H',
+      'ESPALDA · 2M', 'BACK · 2H',
       'Arma 2M en la espalda', '2H Back Stat-Stick',
       'Bastón / Lanza / Espada 2M (+Agilidad pasiva al disparar)', 'Staff / Polearm / 2H Sword (+passive Agility while shooting)',
       {
@@ -1876,7 +1876,7 @@ const makeHunterModes = (specNoteEs, specNoteEn) => ({
     ),
     stat_dw: mkMode(
       'stat_dw',
-      '🗡🗡 ESPALDA · 2× 1M', '🗡🗡 BACK · DUAL 1H',
+      'ESPALDA · 2× 1M', 'BACK · DUAL 1H',
       'Doble Arma 1M en la espalda', 'Dual-Wield 1H Stat-Sticks',
       '2 Hachas / Espadas / Dagas (hasta +30 Agilidad pasiva)', '2 Axes / Swords / Daggers (up to +30 passive Agility)',
       {
@@ -2298,7 +2298,7 @@ const makeCasterModes = (defaultMode, isDot, w60Staff, w1hSet, shieldMode = fals
   modes: {
     caster_staff: mkMode(
       'caster_staff',
-      '🪄 2 MANOS', '🪄 2-HANDED',
+      '2 MANOS', '2-HANDED',
       'Bastón de 2 manos', '2H Staff',
       'Desbloquea 2M: Poder con hechizos (+55)', 'Unlocks 2H: Mighty Spell Power (+55)',
       CASTER_STAFF_RULE,
@@ -2307,8 +2307,8 @@ const makeCasterModes = (defaultMode, isDot, w60Staff, w1hSet, shieldMode = fals
     ),
     [shieldMode ? 'caster_1h_shield' : 'caster_1h_oh']: mkMode(
       shieldMode ? 'caster_1h_shield' : 'caster_1h_oh',
-      shieldMode ? '🛡 1M + ESCUDO' : '🗡 1M + ORBE',
-      shieldMode ? '🛡 1H + SHIELD' : '🗡 1H + OFF-HAND',
+      shieldMode ? '1M + ESCUDO' : '1M + ORBE',
+      shieldMode ? '1H + SHIELD' : '1H + OFF-HAND',
       shieldMode ? 'Daga / Maza 1M + Escudo' : (w1hSet === MAGE_LOCK_1H_W ? 'Espada / Daga 1M + Mano izq.' : 'Daga / Maza 1M + Mano izq.'),
       shieldMode ? '1H Dagger / Mace + Shield' : (w1hSet === MAGE_LOCK_1H_W ? '1H Sword / Dagger + Off-Hand' : '1H Dagger / Mace + Off-Hand'),
       'Solo encantamientos 1M (hasta +30 SP)', '1H enchants only (up to +30 SP)',
@@ -2324,8 +2324,8 @@ const makeHealerModes = (defaultMode, w60Staff, shieldMode = false) => ({
   modes: {
     [shieldMode ? 'healer_1h_shield' : 'healer_1h_oh']: mkMode(
       shieldMode ? 'healer_1h_shield' : 'healer_1h_oh',
-      shieldMode ? '🛡 1M + ESCUDO' : '🔨 1M + ORBE',
-      shieldMode ? '🛡 1H + SHIELD' : '🔨 1H + OFF-HAND',
+      shieldMode ? '1M + ESCUDO' : '1M + ORBE',
+      shieldMode ? '1H + SHIELD' : '1H + OFF-HAND',
       shieldMode ? 'Maza 1M + Escudo' : 'Maza 1M + Mano izquierda',
       shieldMode ? '1H Mace + Shield' : '1H Mace + Off-Hand',
       'Solo encantamientos 1M (hasta +55 San.)', '1H enchants only (up to +55 Heal)',
@@ -2335,7 +2335,7 @@ const makeHealerModes = (defaultMode, w60Staff, shieldMode = false) => ({
     ),
     healer_staff: mkMode(
       'healer_staff',
-      '🪄 2 MANOS', '🪄 2-HANDED',
+      '2 MANOS', '2-HANDED',
       'Bastón de 2 manos', '2H Staff',
       'Desbloquea 2M: Sanación poderosa (+100)', 'Unlocks 2H: Mighty Healing (+100)',
       CASTER_STAFF_RULE,
@@ -2368,7 +2368,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         swords_maces: mkMode(
           'swords_maces',
-          '⚔ 1M · ESPADAS', '⚔ 1H · SWORDS',
+          '1M · ESPADAS', '1H · SWORDS',
           'Espadas / Mazas / Puños 1M', '1H Swords / Maces / Fists',
           'Cruzado en derecha + +15 Agilidad en izquierda', 'Crusader MH + +15 Agility OH',
           MELEE_STACK_NOTE,
@@ -2377,7 +2377,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         daggers: mkMode(
           'daggers',
-          '🗡 1M · DAGAS', '🗡 1H · DAGGERS',
+          '1M · DAGAS', '1H · DAGGERS',
           'Dagas 1M (Venenos / Puñalada)', '1H Daggers (Poisons / Backstab)',
           'Dagas rápidas + +5 daño plano MH', 'Fast daggers + +5 flat dmg MH',
           {
@@ -2394,7 +2394,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         daggers: mkMode(
           'daggers',
-          '🗡 1M · DAGAS', '🗡 1H · DAGGERS',
+          '1M · DAGAS', '1H · DAGGERS',
           'Dagas 1M (Venenos / Puñalada)', '1H Daggers (Poisons / Backstab)',
           'Velocidad para venenos + +5 daño plano MH', 'Fast venom procs + +5 flat dmg MH',
           {
@@ -2406,7 +2406,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         swords_maces: mkMode(
           'swords_maces',
-          '⚔ 1M · ESPADAS', '⚔ 1H · SWORDS',
+          '1M · ESPADAS', '1H · SWORDS',
           'Espadas / Mazas 1M (Subida)', '1H Swords / Maces (Leveling)',
           'Si todavía no tienes dagas buenas', 'When leveling without strong daggers',
           MELEE_STACK_NOTE,
@@ -2420,7 +2420,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         daggers: mkMode(
           'daggers',
-          '🗡 1M · DAGAS', '🗡 1H · DAGGERS',
+          '1M · DAGAS', '1H · DAGGERS',
           'Dagas 1M (Emboscada / Sigilo)', '1H Daggers (Ambush / Stealth)',
           'Golpe máximo lento (1.8–2.0 s) desde sigilo', 'Slow high top-end (1.8–2.0s) stealth burst',
           {
@@ -2432,7 +2432,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         swords_maces: mkMode(
           'swords_maces',
-          '⚔ 1M · ESPADAS', '⚔ 1H · SWORDS',
+          '1M · ESPADAS', '1H · SWORDS',
           'Espadas / Mazas 1M (Hemo / Combate)', '1H Swords / Maces (Hemo / Leveling)',
           'Ideal para builds de Hemorragia', 'Great for Hemorrhage builds',
           MELEE_STACK_NOTE,
@@ -2449,7 +2449,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         melee_2h: mkMode(
           'melee_2h',
-          '🪓 2 MANOS', '🪓 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Arma de 2 manos', '2H Weapon',
           'Hacha Torbellino, Hoja bárbara, El Imparable', 'Whirlwind Axe, Barbarous Blade, Unstoppable Force',
           MELEE_STACK_NOTE,
@@ -2458,7 +2458,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         melee_dw: mkMode(
           'melee_dw',
-          '⚔ 2× 1M', '⚔ DUAL 1H',
+          '2× 1M', 'DUAL 1H',
           'Doble Arma 1M (Hachas / Espadas)', 'Dual-Wield 1H (Axes / Swords)',
           'Solo encantamientos compatibles con 1M', '1H-compatible enchants only',
           MELEE_STACK_NOTE,
@@ -2472,7 +2472,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         melee_dw: mkMode(
           'melee_dw',
-          '⚔ 2× 1M', '⚔ DUAL 1H',
+          '2× 1M', 'DUAL 1H',
           'Doble Arma 1M (Hachas / Espadas)', 'Dual-Wield 1H (Axes / Swords)',
           'Dal\'Rend / Hacha Bosque + doble Cruzado', 'Dal\'Rend / Deep Woods + dual Crusader',
           MELEE_STACK_NOTE,
@@ -2481,7 +2481,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         melee_2h: mkMode(
           'melee_2h',
-          '🪓 2 MANOS', '🪓 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Arma de 2 manos (Subida)', '2H Weapon (Leveling)',
           'Subiendo antes del índice de golpe de Nv. 60', 'Leveling before Lvl 60 hit cap',
           MELEE_STACK_NOTE,
@@ -2495,7 +2495,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         tank_1h_shield: mkMode(
           'tank_1h_shield',
-          '🛡 1M + ESCUDO', '🛡 1H + SHIELD',
+          '1M + ESCUDO', '1H + SHIELD',
           'Arma 1M + Escudo (Tanque)', '1H Weapon + Shield (Tank)',
           'Recuperación 18–44 · Cruzado 45+ · Punta de escudo', 'Recovery 18–44 · Crusader 45+ · Shield Spike',
           {
@@ -2515,7 +2515,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         melee_2h: mkMode(
           'melee_2h',
-          '🔨 2 MANOS', '🔨 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Arma de 2 manos', '2H Weapon',
           'Puño de Verigan, Segadora, El Imparable', 'Verigan\'s Fist, Reaper, Unstoppable Force',
           MELEE_STACK_NOTE,
@@ -2524,7 +2524,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         melee_1h_shield: mkMode(
           'melee_1h_shield',
-          '🛡 1M + ESCUDO', '🛡 1H + SHIELD',
+          '1M + ESCUDO', '1H + SHIELD',
           'Arma 1M + Escudo (Sello de rectitud)', '1H Weapon + Shield (Seal of Righteousness)',
           'Solo encantamientos 1M (cero fórmulas 2M)', '1H enchants only (zero 2H formulas)',
           MELEE_STACK_NOTE,
@@ -2538,7 +2538,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         tank_1h_shield: mkMode(
           'tank_1h_shield',
-          '🛡 1M + ESCUDO', '🛡 1H + SHIELD',
+          '1M + ESCUDO', '1H + SHIELD',
           'Arma 1M + Escudo (Tanque)', '1H Weapon + Shield (Tank)',
           'Punta de escudo multiplica tu amenaza en AoE', 'Shield Spike multiplies AoE threat',
           {
@@ -2555,7 +2555,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         healer_1h_shield: mkMode(
           'healer_1h_shield',
-          '🛡 1M + ESCUDO', '🛡 1H + SHIELD',
+          '1M + ESCUDO', '1H + SHIELD',
           'Maza / Espada 1M + Escudo', '1H Mace / Sword + Shield',
           'Sin bastones · +22 Int o +55 Sanación (1M)', 'No staves · +22 Int or +55 Healing (1H)',
           {
@@ -2575,7 +2575,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         melee_2h: mkMode(
           'melee_2h',
-          '🪓 2 MANOS', '🪓 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Hacha / Maza de 2 manos', '2H Axe / Mace',
           'Sin espadas · Máximo burst con Viento Furioso', 'No swords · Huge Windfury burst',
           {
@@ -2587,7 +2587,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         melee_1h_shield: mkMode(
           'melee_1h_shield',
-          '🛡 1M + ESCUDO', '🛡 1H + SHIELD',
+          '1M + ESCUDO', '1H + SHIELD',
           'Hacha / Maza 1M + Escudo', '1H Axe / Mace + Shield',
           'Sin espadas · Solo encantamientos 1M', 'No swords · 1H enchants only',
           {
@@ -2609,7 +2609,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         feral_2h: mkMode(
           'feral_2h',
-          '🔨 2 MANOS', '🔨 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Maza o Bastón de 2 manos', '2H Mace or Staff',
           'Contrapeso +3 %, +15/+25 Agi o Cruzado (sí salta)', 'Counterweight +3%, +15/+25 Agi or Crusader (works)',
           {
@@ -2621,7 +2621,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         feral_1h: mkMode(
           'feral_1h',
-          '🐾 1M + ORBE', '🐾 1H + OFF-HAND',
+          '1M + ORBE', '1H + OFF-HAND',
           'Maza / Daga 1M + Mano izquierda', '1H Mace / Dagger + Off-Hand',
           'Sin Contrapeso 2M · Arma ígnea, +15 Agi o Cruzado', 'No 2H Counterweight · Fiery, +15 Agi or Crusader',
           {
@@ -2638,7 +2638,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
       modes: {
         feral_2h: mkMode(
           'feral_2h',
-          '🔨 2 MANOS', '🔨 2-HANDED',
+          '2 MANOS', '2-HANDED',
           'Maza o Bastón de 2 manos', '2H Mace or Staff',
           'Bastón del Guardián, Maza inflexible, Pummeler', 'Warden Staff, Unyielding Maul, Pummeler',
           {
@@ -2650,7 +2650,7 @@ export const CLASS_WEAPON_ENCHANT_PLANS = {
         ),
         feral_1h: mkMode(
           'feral_1h',
-          '🐾 1M + ORBE', '🐾 1H + OFF-HAND',
+          '1M + ORBE', '1H + OFF-HAND',
           'Maza / Daga 1M + Mano izquierda', '1H Mace / Dagger + Off-Hand',
           'Solo encantamientos 1M (esquiva y amenaza)', '1H enchants only (dodge & threat)',
           {
@@ -2729,7 +2729,7 @@ export function getEnchantVerdictForLevel(level) {
   if (level <= 17) {
     return {
       tone: 'skip',
-      ic: '🛑',
+      ic: 'skip',
       titleEs: `Nivel ${level}: NO gastes oro en encantamientos de arma todavía`,
       titleEn: `Level ${level}: Skip weapon enchants for now`,
       descEs: 'A este nivel cambias de arma verde cada 2 a 4 niveles. Guarda tu oro para bolsas, habilidades y montura. Solo los Cazadores ganan con una Mira rudimentaria barata (+1).',
@@ -2739,7 +2739,7 @@ export function getEnchantVerdictForLevel(level) {
   if (level <= 29) {
     return {
       tone: 'optional',
-      ic: '🟡',
+      ic: 'optional',
       titleEs: `Nivel ${level}: Solo si tienes un arma azul duradera (prioriza Botas +8 %)`,
       titleEn: `Level ${level}: Optional — blue weapons only (Boots +8% first)`,
       descEs: 'Tu mejor inversión global ahora son las Botas: Velocidad menor (+8 % de velocidad). En armas solo encanta joyas duraderas como Púa cruel, Puño de Verigan, Bastón de la Media Luna o tu arco con Mira estándar/precisa.',
@@ -2749,7 +2749,7 @@ export function getEnchantVerdictForLevel(level) {
   if (level <= 44) {
     return {
       tone: 'sweet',
-      ic: '★',
+      ic: 'sweet',
       titleEs: `Nivel ${level}: ¡PUNTO DULCE! Ahora SÍ compensa encantar tu arma`,
       titleEn: `Level ${level}: SWEET SPOT! Prime bracket to enchant`,
       descEs: 'Tenía razón tu amigo: aquí llegan las armas azules de misión y mazmorra que duran 10 a 15 niveles (Hacha Torbellino, Espada del Augurio/Vencedor, Vara ilusoria, Manual Crowd Pummeler, Arco de buscaverdades). El retorno por cada moneda es brutal.',
@@ -2759,7 +2759,7 @@ export function getEnchantVerdictForLevel(level) {
   if (level <= 54) {
     return {
       tone: 'high',
-      ic: '🔷',
+      ic: 'high',
       titleEs: `Nivel ${level}: Tramo de armas de largo recorrido hacia 60`,
       titleEn: `Level ${level}: High-value climb to 60`,
       descEs: 'Armas como Zumbaespada (Maraudon), Buscasangre (Alterac) o Martillo de Gracia (PRN) te acompañan hasta el nivel 60. Vale la pena poner Cruzado, +25 Agilidad, Mira de francotirador o ir preparando +30/+55 SP o +55/+100 Sanación.',
@@ -2768,7 +2768,7 @@ export function getEnchantVerdictForLevel(level) {
   }
   return {
     tone: 'endgame',
-    ic: '🟣',
+    ic: 'endgame',
     titleEs: `Nivel ${level}: Pre-BiS y Bandas — Invierte en lo definitivo`,
     titleEn: `Level ${level}: Pre-BiS & Raids — Go endgame BiS`,
     descEs: 'Ya conservas tus armas semanas o meses. Prioriza Cruzado, +15/+25 Agilidad (o doble +15), +30/+55 Poder con hechizos o +55/+100 Sanación, más los nuevos encantamientos de Collar y Mano izquierda de Forever.',
@@ -2936,14 +2936,14 @@ function buildWeaponEnchantAdvice(w, next, refLevel) {
     if (gap >= 4) {
       return {
         worthTone: 'optional',
-        enchantAdviceEs: `💡 Encantamiento económico (~${gap} nv.) · Siguiente mejora: ${next.n} (Nv. ${next.minLvl}).`,
-        enchantAdviceEn: `💡 Budget enchant (~${gap} lvls) · Next upgrade: ${next.en} (Lvl ${next.minLvl}).`
+        enchantAdviceEs: `◆ Encantamiento económico (~${gap} nv.) · Siguiente mejora: ${next.n} (Nv. ${next.minLvl}).`,
+        enchantAdviceEn: `◆ Budget enchant (~${gap} lvls) · Next upgrade: ${next.en} (Lvl ${next.minLvl}).`
       };
     }
     return {
       worthTone: 'wait',
-      enchantAdviceEs: `⚠ Ahorra el encantamiento: en ${gap === 0 ? 'muy poco' : `${gap} nv.`} desbloqueas ${next.n} (Nv. ${next.minLvl}).`,
-      enchantAdviceEn: `⚠ Save your enchant: in ${gap === 0 ? 'a moment' : `${gap} lvls`} you unlock ${next.en} (Lvl ${next.minLvl}).`
+      enchantAdviceEs: `▲ Ahorra el encantamiento: en ${gap === 0 ? 'muy poco' : `${gap} nv.`} desbloqueas ${next.n} (Nv. ${next.minLvl}).`,
+      enchantAdviceEn: `▲ Save your enchant: in ${gap === 0 ? 'a moment' : `${gap} lvls`} you unlock ${next.en} (Lvl ${next.minLvl}).`
     };
   }
   return {
@@ -2976,21 +2976,21 @@ function dedupeWeaponsById(list) {
 
 function tagWeaponRole(w) {
   if (w.isRaid) {
-    return { ...w, recRole: 'raid', recLabelEs: '🔥 Banda Nv. 60', recLabelEn: '🔥 Lvl 60 Raid' };
+    return { ...w, recRole: 'raid', recLabelEs: 'Banda Nv. 60', recLabelEn: 'Lvl 60 Raid' };
   }
   if (isSecondaryWeapon(w)) {
     return {
       ...w,
       recRole: 'secondary',
-      recLabelEs: w.boe ? '💰 Escudo / Off-Hand AH' : '🛡 Escudo / Mano izq.',
-      recLabelEn: w.boe ? '💰 Shield / Off-Hand AH' : '🛡 Shield / Off-Hand'
+      recLabelEs: w.boe ? 'Escudo / Off-Hand AH' : 'Escudo / Mano izq.',
+      recLabelEn: w.boe ? 'Shield / Off-Hand AH' : 'Shield / Off-Hand'
     };
   }
   if (w.boe) {
-    return { ...w, recRole: 'ah', recLabelEs: '💰 Subasta', recLabelEn: '💰 Auction House' };
+    return { ...w, recRole: 'ah', recLabelEs: 'Subasta', recLabelEn: 'Auction House' };
   }
   if (w.vendorCopper > 0) {
-    return { ...w, recRole: 'dungeon', recLabelEs: '⚔ Alterac', recLabelEn: '⚔ Alterac Valley' };
+    return { ...w, recRole: 'dungeon', recLabelEs: 'Alterac', recLabelEn: 'Alterac Valley' };
   }
   return {
     ...w,
@@ -3063,13 +3063,13 @@ function buildExactLevelRecommendation({ level, activeFaction, prefKinds, hydrat
       mainPool.filter(w => w.boe),
       true,
       'ah',
-      '💰 Pre-BiS en Subasta',
-      '💰 Pre-BiS on AH'
+      'Pre-BiS en Subasta',
+      'Pre-BiS on AH'
     );
     if (dun) results.push(dun);
     if (ah) results.push(ah);
     if (secPool.length && results.length < 3) {
-      const sec = pickBest(secPool, false, 'secondary', '🛡 Escudo / Mano izq. Pre-BiS', '🛡 Pre-BiS Shield / Off-Hand');
+      const sec = pickBest(secPool, false, 'secondary', 'Escudo / Mano izq. Pre-BiS', 'Pre-BiS Shield / Off-Hand');
       if (sec && !results.some(r => r.id === sec.id)) results.push(sec);
     }
   }

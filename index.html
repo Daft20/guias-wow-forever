@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261226f" />
-  <link rel="stylesheet" href="mobile.css?v=20261226f" media="(max-width: 720px)" />
+  <link rel="stylesheet" href="styles.css?v=20261228k" />
+  <link rel="stylesheet" href="mobile.css?v=20261228j" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function () {
       var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
@@ -92,19 +92,20 @@
 
       <div class="nav-right">
         <div class="nav-actions">
-          <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">⌂ Inicio</button>
-          <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">🧪 Consumibles y Encant.</button>
-          <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">⚔ Mazmorras (34)</button>
-          <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">⚡ Hotfixes (21 dic)</span></button>
-          <button id="openCalcBtn" class="btn-glass" type="button">
-            <span>⊞</span> <span data-i18n="navCalc">Talentos (Ventana N)</span>
-          </button>
-          <button id="openMacrosBtn" class="btn-glass" type="button" data-i18n="navMacros">⌨ Macros (ES/EN)</button>
+          <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">Inicio</button>
+          <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">Consumibles</button>
+          <button id="openGoldBtn" class="btn-glass btn-gold-nav" type="button" data-i18n="navGold">Oro 60</button>
+          <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">Mazmorras (34)</button>
+          <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">Hotfixes</span></button>
+          <button id="openCalcBtn" class="btn-glass" type="button" data-i18n="navCalc">Talentos</button>
+          <button id="openMacrosBtn" class="btn-glass" type="button" data-i18n="navMacros">Macros</button>
           <button id="openReportBtn" class="btn-glass" type="button" data-i18n="navReport">Reportar</button>
-          <button id="openSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">♥ Apoyar</button>
         </div>
-        <button id="langToggleBtn" class="btn-glass lang-toggle-btn" type="button" aria-label="Switch language ES / EN" title="Cambiar idioma ES / EN">EN</button>
-        <button id="themeToggleBtn" class="btn-glass theme-toggle-btn" type="button" aria-label="Cambiar entre modo oscuro y modo claro" title="Cambiar modo oscuro / claro">☀</button>
+        <div class="nav-utils">
+          <button id="openSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">Apoyar</button>
+          <button id="langToggleBtn" class="btn-glass lang-toggle-btn" type="button" aria-label="Switch language ES / EN" title="Cambiar idioma ES / EN">EN</button>
+          <button id="themeToggleBtn" class="btn-glass theme-toggle-btn" type="button" aria-label="Cambiar entre modo oscuro y modo claro" title="Cambiar modo oscuro / claro"></button>
+        </div>
       </div>
     </div>
   </nav>
@@ -117,8 +118,8 @@
         <div class="hero-inner">
           <div class="hero-badge-row">
             <span id="liveCountPill" class="pill-live"><span class="pulse"></span> 127 Guías · 10 Razas y 9 Clases · Parche 1.60.1</span>
-            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button" data-i18n="heroHotfixBtn">🔥 Hotfixes al 21 dic 2026 · Ver cambios →</button>
-            <button id="heroMacrosBtn" class="pill-subtle pill-btn" type="button" data-i18n="heroMacrosBtn">⌨ 5 Macros Obligatorias (ES / EN + Video) →</button>
+            <button id="openHotfixBtn" class="pill-subtle pill-btn" type="button"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg><span data-i18n="heroHotfixBtn">Hotfixes 21 dic · Ver cambios →</span></button>
+            <button id="heroMacrosBtn" class="pill-subtle pill-btn" type="button"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg><span data-i18n="heroMacrosBtn">5 Macros ES / EN + Video →</span></button>
           </div>
 
           <h1 data-i18n-html="heroTitle">Guías Maestras para subir del <em>1 al 60</em> en Forever.</h1>
@@ -163,6 +164,13 @@
               <span data-i18n="tbConsumesDesc">Sets +5 % XP, mejores armas, materiales y /2 Comercio</span>
             </span>
           </button>
+          <button class="tool-card featured-gold" id="toolGoldBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/farmeo/coin_gold.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbGoldTitle">Farmeo de Oro 60 (Por Clase)</strong>
+              <span data-i18n="tbGoldDesc">Oro neto en vivo, esfuerzo, ropa y build fija en 1 clic</span>
+            </span>
+          </button>
           <button class="tool-card" id="toolCalcBtn" type="button">
             <img class="tool-ic" src="assets/iconos/consumibles/exact/scr_str_1.jpg" alt="" loading="lazy" />
             <span class="tool-copy">
@@ -171,21 +179,21 @@
             </span>
           </button>
           <button class="tool-card" id="toolDungeonsBtn" type="button">
-            <img class="tool-ic" src="assets/iconos/consumibles/hoguera.jpg" alt="" loading="lazy" />
+            <img class="tool-ic" src="assets/iconos/mazmorra.jpg" alt="" loading="lazy" />
             <span class="tool-copy">
               <strong data-i18n="tbDungeonsTitle">Las 34 Mazmorras</strong>
               <span data-i18n="tbDungeonsDesc">Prequests, mapas, llaves y 9 nuevas</span>
             </span>
           </button>
           <button class="tool-card" id="toolMacrosBtn" type="button">
-            <span class="tool-ic-emoji">⌨</span>
+            <img class="tool-ic" src="assets/iconos/especializacion_de_ingenieria.jpg" alt="" loading="lazy" />
             <span class="tool-copy">
               <strong data-i18n="tbMacrosTitle">5 Macros ES / EN</strong>
               <span data-i18n="tbMacrosDesc">Copia en 1 clic según tu idioma</span>
             </span>
           </button>
           <button class="tool-card" id="toolHotfixBtn" type="button">
-            <span class="tool-ic-emoji">⚡</span>
+            <img class="tool-ic" src="assets/iconos/mision.jpg" alt="" loading="lazy" />
             <span class="tool-copy">
               <strong data-i18n="tbHotfixTitle">Radar de Hotfixes</strong>
               <span data-i18n="tbHotfixDesc">Cambios oficiales hasta el 21 dic 2026</span>
@@ -198,7 +206,10 @@
       <section class="class-picker-sec" aria-label="Elegir clase rápidamente">
         <div class="class-picker-head">
           <h2 data-i18n="pickClassTitle">Elige tu clase</h2>
-          <span class="sub" data-i18n="pickClassSub">Pulsa un emblema para filtrar guías, videos y ramas</span>
+          <div class="class-picker-head-right">
+            <span class="sub" data-i18n="pickClassSub">Pulsa un emblema para filtrar guías, videos y ramas</span>
+            <button id="classPickerResetBtn" class="class-reset-pill hidden" type="button">↺ Ver todas (127)</button>
+          </div>
         </div>
         <div id="classPickerGrid" class="class-picker-grid"></div>
       </section>
@@ -206,7 +217,7 @@
       <!-- Barra de búsqueda y filtros -->
       <section class="filter-dock" aria-label="Filtrar guías">
         <div class="search-wrap">
-          <span class="search-ic">⌕</span>
+          <span class="search-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
           <input id="searchInput" class="search" type="search" placeholder="Buscar clase, raza, especialización o AoE..." />
         </div>
         <div class="chips" id="factionFilters">
@@ -217,7 +228,7 @@
         <div class="chips" id="modeFilters" aria-label="Modo de juego PvE o PvP">
           <button class="chip active" data-mode="all" type="button">Todo (PvE + PvP)</button>
           <button class="chip" data-mode="pve" type="button">★ Mejor Raza PvE</button>
-          <button class="chip" data-mode="pvp" type="button">⚔ Mejor Raza PvP</button>
+          <button class="chip" data-mode="pvp" type="button">Mejor Raza PvP</button>
         </div>
         <button id="clearFiltersBtn" class="clear-filters-btn hidden" type="button" data-i18n="clearFilters">↺ Quitar filtros · Ir al inicio</button>
         <div class="chips" id="classFilters"></div>
@@ -243,7 +254,7 @@
       <!-- Destacado Nuevo: Trol Mago AoE -->
       <section class="featured-card" id="featuredSection">
         <div class="featured-copy">
-          <div class="eyebrow" style="color:var(--theme-accent)" data-i18n="featEyebrow">★ Guía Definitiva · Horda · 6 dic</div>
+          <div class="eyebrow" style="color:var(--gold-bright)" data-i18n="featEyebrow">★ Guía Definitiva · Horda · 6 dic</div>
           <h2 data-i18n="featTitle">Trol Mago Farm AoE — Sin Ventisca (1–60)</h2>
           <p data-i18n-html="featDesc">
             Ruta probada en cliente real para subir 1–60 en mundo abierto sin Ventisca: Arcano 10–25 + reset al 26 a
@@ -252,7 +263,7 @@
           <div class="featured-actions">
             <button id="openAoeBtn" class="cta" type="button" data-i18n="featBtn">Leer guía completa y ver mapas →</button>
             <a class="link-btn" href="https://www.youtube.com/watch?v=To8wDXnnwDs" target="_blank" rel="noopener" data-i18n="featYt">▶ Video YouTube</a>
-            <a class="link-btn" href="https://vt.tiktok.com/ZSsvW7Vux/" target="_blank" rel="noopener">♪ TikTok</a>
+            <a class="link-btn" href="https://vt.tiktok.com/ZSsvW7Vux/" target="_blank" rel="noopener">TikTok ↗</a>
           </div>
         </div>
         <div class="featured-maps">
@@ -309,7 +320,7 @@
       <!-- Acceso rápido a Mazmorras -->
       <section class="dungeon-teaser">
         <div class="support-copy">
-          <div class="eyebrow" style="color:#3FC7EB" data-i18n="dngTeaserEyebrow">Serie completa · Límite 5 resets/hora</div>
+          <div class="eyebrow" style="color:var(--gold-bright)" data-i18n="dngTeaserEyebrow">Serie completa · Límite 5 resets/hora</div>
           <h3 data-i18n="dngTeaserTitle">Guías de Mazmorras y Prequests (34 completas · Ruta 1–60)</h3>
           <p data-i18n="dngTeaserDesc">Todas las mazmorras del 1 al 60 desde Sima Ígnea hasta Stratholme, incluyendo las 9 instancias nuevas exclusivas de WoW Forever con sus mapas marcados por coordenadas.</p>
         </div>
@@ -323,7 +334,7 @@
           <h3 data-i18n="supBannerTitle">¿Te sirvieron estas guías para subir tu personaje?</h3>
           <p data-i18n="supBannerDesc">Todas las guías, mapas y calculadoras son 100 % gratuitas. Si quieres apoyar a DaftPlay para seguir actualizando cada parche, puedes invitarme un café en Ko-fi, colaborar por Binance Pay o seguir mis canales.</p>
         </div>
-        <button id="bannerSupportBtn" class="cta" type="button" data-i18n="supBannerBtn">♥ Apoyar (Ko-fi / Binance)</button>
+        <button id="bannerSupportBtn" class="cta" type="button"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg><span data-i18n="supBannerBtn">Apoyar (Ko-fi / Binance)</span></button>
       </section>
     </div>
 
@@ -339,11 +350,11 @@
           <p data-i18n-html="consumesSub">Elige tu nivel, clase y rama. Cambia entre <b>Consumibles +5 % XP y Acampada</b> o <b>Encantamientos y Mejores Armas</b> con precios reales de subasta, materiales exactos y mensajes listos para <b>/2 Comercio</b>.</p>
           <div class="cons-mode-switch" id="consModeSwitch" role="tablist" aria-label="Modo de herramienta">
             <button class="cons-mode-btn active" data-cmode="consumables" type="button" role="tab" aria-selected="true">
-              <span class="cmb-ic" aria-hidden="true">🧪</span>
+              <img class="cmb-ic-img" src="assets/iconos/consumibles/exact/elx_sp_47.jpg" alt="" />
               <span class="cmb-txt" data-i18n="consModeConsumes">Consumibles y Hoguera (1–60)</span>
             </button>
             <button class="cons-mode-btn is-enchants" data-cmode="enchants" type="button" role="tab" aria-selected="false">
-              <span class="cmb-ic" aria-hidden="true">✨</span>
+              <img class="cmb-ic-img" src="assets/iconos/encantamientos/enc_fiery.jpg" alt="" />
               <span class="cmb-txt" data-i18n="consModeEnchants">Encantamientos y Mejores Armas</span>
               <span class="cons-new-badge" data-i18n="consModeNewBadge">NUEVO</span>
             </button>
@@ -351,6 +362,14 @@
         </header>
         <div id="consumesBody"></div>
       </article>
+    </section>
+
+    <!-- ================= VISTA FARMEO DE ORO 60 (1 CLIC) ================= -->
+    <section id="goldFarmsView" class="hidden view-enter">
+      <div class="detail-top">
+        <button id="closeGoldBtn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+      </div>
+      <div id="goldFarmsBody"></div>
     </section>
 
     <!-- ================= VISTA CALCULADORA LIBRE ================= -->
@@ -378,7 +397,7 @@
       </div>
       <article class="sheet-card dungeons-sheet">
         <header class="calc-hero dungeons-hero-head">
-          <div class="eyebrow" style="color:#3FC7EB" data-i18n="dngEyebrow">Serie de Mazmorras y Prequests · Parche 1.60.1</div>
+          <div class="eyebrow" style="color:var(--gold-bright)" data-i18n="dngEyebrow">Serie de Mazmorras y Prequests · Parche 1.60.1</div>
           <h2 data-i18n="dngTitle">Las 34 Guías de Mazmorras (1–60) · Límite 5 resets/hora</h2>
           <p data-i18n="dngSub">Ruta completa de prequests del 1 al 60 con orden de recogida, NPCs, mapas marcados por coordenadas, llaves obligatorias y acceso a las 9 instancias nuevas de WoW Forever.</p>
           <div id="dungeonFilters" class="chips dungeons-filter-bar">
@@ -394,7 +413,7 @@
         <div class="sheet-pad dungeons-pad">
           <div id="dungeonsGrid" class="dungeons-grid"></div>
           <div class="upcoming-wrap">
-            <h3 data-i18n="dngKeysTitle">🔑 Tabla Maestra de Llaves y Requisitos de Acceso (1–60)</h3>
+            <h3 class="heading-with-ic"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg><span data-i18n="dngKeysTitle">Tabla Maestra de Llaves y Requisitos de Acceso (1–60)</span></h3>
             <p class="sub" style="margin:6px 0 16px" data-i18n="dngKeysSub">Todas las llaves clave para no quedarte frente a una puerta cerrada y sus alternativas con Ganzúa.</p>
             <div id="upcomingDungeonsTable" class="table-scroll"></div>
           </div>
@@ -407,10 +426,10 @@
       <div class="detail-top">
         <button id="backBtn" class="btn-glass" type="button" data-i18n="backGuides">← Todas las guías</button>
         <div class="detail-top-right">
-          <button id="detailConsumesBtn" class="btn-glass" type="button" data-i18n="detailConsumesBtn">🧪 Consumibles y Encant.</button>
-          <button id="detailEnchantsBtn" class="btn-glass btn-ench-jump" type="button">✨ Encantamientos</button>
+          <button id="detailConsumesBtn" class="btn-glass" type="button"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31L4.6 18.2A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.8L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg><span data-i18n="detailConsumesBtn">Consumibles y Encant.</span></button>
+          <button id="detailEnchantsBtn" class="btn-glass btn-ench-jump" type="button"><svg class="ui-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/></svg><span class="det-ench-lbl">Encantamientos</span></button>
           <button id="detailReportBtn" class="btn-glass" type="button" data-i18n="detailReportBtn">Reportar cambio</button>
-          <button id="detailSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">♥ Apoyar</button>
+          <button id="detailSupportBtn" class="btn-gold-sm" type="button" data-i18n="navSupport">Apoyar</button>
         </div>
       </div>
 
@@ -456,7 +475,7 @@
       </div>
       <div class="footer-actions">
         <button id="footerReportBtn" class="link-btn" type="button" data-i18n="footerReport">Reportar error o sugerir guía →</button>
-        <button id="footerSupportBtn" class="link-btn" type="button" data-i18n="footerSupport">♥ Apoyar el proyecto (Binance ID: 25299180)</button>
+        <button id="footerSupportBtn" class="link-btn" type="button" data-i18n="footerSupport">Apoyar el proyecto (Binance ID: 25299180)</button>
       </div>
       <nav class="footer-links" aria-label="Índice rápido de guías WoW Forever" style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.08);font-size:12px;flex-wrap:wrap;gap:8px 14px;">
         <a href="guias/mago/">Guía Mago</a>
@@ -488,7 +507,7 @@
   <div id="supportModal" class="lightbox hidden" role="dialog" aria-modal="true">
     <div class="report-card">
       <div class="report-head">
-        <h3 data-i18n="supModalTitle">Apoyar a DaftPlay ♥</h3>
+        <h3 data-i18n="supModalTitle">Apoyar a DaftPlay</h3>
         <button id="closeSupportBtn" class="link-btn" type="button" data-i18n="closeBtn">Cerrar ✕</button>
       </div>
       <p class="report-sub" data-i18n-html="supModalDesc">
@@ -496,7 +515,7 @@
         Si te ayudaron a subir tu personaje, puedes apoyar el proyecto por <b>Ko-fi</b> o <b>Binance Pay</b>:
       </p>
       <div class="support-options" style="margin-bottom: 14px;">
-        <a class="cta" href="https://ko-fi.com/daftplay" target="_blank" rel="noopener" data-i18n="supKofi">☕ Apoyar en Ko-fi (ko-fi.com/daftplay)</a>
+        <a class="cta" href="https://ko-fi.com/daftplay" target="_blank" rel="noopener" data-i18n="supKofi">Apoyar en Ko-fi (ko-fi.com/daftplay)</a>
       </div>
       <div class="binance-box">
         <img src="assets/binance-qr.png" alt="QR Binance Pay DaftPlay" class="binance-qr" />
@@ -554,7 +573,7 @@
   <div id="changelogModal" class="lightbox hidden" role="dialog" aria-modal="true">
     <div class="report-card modal-wide modal-hotfix-wide">
       <div class="report-head">
-        <h3 data-i18n="chgModalTitle">🔥 Hotfixes Oficiales de WoW Forever</h3>
+        <h3 data-i18n="chgModalTitle">Hotfixes Oficiales de WoW Forever</h3>
         <button id="closeChangelogBtn" class="link-btn" type="button" data-i18n="closeBtn">Cerrar ✕</button>
       </div>
       <p class="report-sub" data-i18n="chgModalDesc">Elige la fecha para revisar los cambios nuevos o los anteriores con sus iconos, o mira el video resumen del Update.</p>
@@ -568,7 +587,7 @@
   <div id="macrosModal" class="lightbox hidden" role="dialog" aria-modal="true">
     <div class="report-card modal-wide modal-hotfix-wide">
       <div class="report-head">
-        <h3 data-i18n="macModalTitle">⌨ Las 5 Macros Obligatorias de WoW Forever (ES / EN)</h3>
+        <h3 data-i18n="macModalTitle">Las 5 Macros Obligatorias de WoW Forever (ES / EN)</h3>
         <button id="closeMacrosBtn" class="link-btn" type="button" data-i18n="closeBtn">Cerrar ✕</button>
       </div>
       <div class="macros-video-card">
@@ -592,6 +611,17 @@
     </div>
   </div>
 
+  <!-- Modal Árbol de Talentos de Farmeo (Ventana N en 1 clic) -->
+  <div id="goldTalentModal" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="report-card modal-wide modal-gold-tal-wide">
+      <div class="report-head">
+        <h3 id="goldTalentModalTitle">⊞ Build de Farmeo (Ventana N)</h3>
+        <button id="closeGoldTalentBtn" class="link-btn" type="button" data-i18n="closeBtn">Cerrar ✕</button>
+      </div>
+      <div id="goldTalentModalBody"></div>
+    </div>
+  </div>
+
   <!-- Modal Detalle de Mazmorra -->
   <div id="dungeonModal" class="lightbox hidden" role="dialog" aria-modal="true">
     <div class="report-card modal-wide modal-dungeon-wide" id="dungeonModalCard"></div>
@@ -605,13 +635,14 @@
 
   <!-- Navegación inferior (solo teléfono, ver mobile.css) -->
   <nav class="mobile-nav" aria-label="Navegación principal móvil">
-    <button type="button" data-mnav="home" class="active"><span class="mn-ic">⌂</span>Inicio</button>
-    <button type="button" data-mnav="consumes"><span class="mn-ic">🧪</span>Consum.</button>
-    <button type="button" data-mnav="dungeons"><span class="mn-ic">⚔</span>Mazmorras</button>
-    <button type="button" data-mnav="calc"><span class="mn-ic">⊞</span>Talentos</button>
-    <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic">♥</span>Apoyar</button>
+    <button type="button" data-mnav="home" class="active"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg></span>Inicio</button>
+    <button type="button" data-mnav="consumes"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31L4.6 18.2A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.8L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg></span>Consum.</button>
+    <button type="button" data-mnav="gold" class="mn-gold"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="10" r="5"/><path d="M15.2 9.2A5 5 0 1 1 11 18.8"/></svg></span>Oro 60</button>
+    <button type="button" data-mnav="dungeons"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg></span>Mazmorras</button>
+    <button type="button" data-mnav="calc"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg></span>Talentos</button>
+    <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg></span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261228a"></script>
+  <script type="module" src="app.js?v=20261228j"></script>
 </body>
 </html>

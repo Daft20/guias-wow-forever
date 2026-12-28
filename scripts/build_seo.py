@@ -116,8 +116,9 @@ def load_all_data() -> dict[str, Any]:
         "import { ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS } from './data/enchants.js';"
         "import { FOREVER_HOTFIXES } from './data/hotfixes.js';"
         "import { UNIVERSAL_MACROS } from './data/macros-bilingual.js';"
+        "import { GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS } from './data/gold-farms.js';"
         "process.stdout.write(JSON.stringify({"
-        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS, FOREVER_HOTFIXES, UNIVERSAL_MACROS"
+        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS, FOREVER_HOTFIXES, UNIVERSAL_MACROS, GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS"
         "}));"
     )
     proc = subprocess.run(
@@ -302,6 +303,7 @@ def render_shell(
       </a>
       <div class="nav-links">
         <a href="{rel_root}">Inicio</a>
+        <a href="{rel_root}oro-60/">Oro Nv. 60</a>
         <a href="{rel_root}consumibles/">Consumibles</a>
         <a href="{rel_root}encantamientos/">Encantamientos</a>
         <a href="{rel_root}mazmorras/">Mazmorras</a>
@@ -375,6 +377,10 @@ def build() -> None:
     weapon_plans: dict[str, Any] = data["CLASS_WEAPON_ENCHANT_PLANS"]
     hotfixes: list[dict[str, Any]] = data["FOREVER_HOTFIXES"]
     universal_macros: list[dict[str, Any]] = data["UNIVERSAL_MACROS"]
+    gold_farm_order: list[str] = data["GOLD_FARM_ORDER"]
+    gold_farm_classes: dict[str, dict[str, Any]] = data["GOLD_FARM_CLASSES"]
+    classic_myths: list[dict[str, Any]] = data["CLASSIC_MYTHS"]
+    lockout_fillers: list[dict[str, Any]] = data["LOCKOUT_FILLERS"]
 
     sitemap_urls: list[tuple[str, str, str]] = [
         (f"{BASE_URL}/", "daily", "1.0"),
@@ -413,9 +419,9 @@ def build() -> None:
       <h1>Guía {esc(cls)} WoW Forever (1–60)</h1>
       <p class="lead">Todas las guías de <strong>{esc(cls)}</strong> en WoW Forever separadas por raza y especialización ({esc(", ".join(specs))}). Incluye talentos Ventana N, rotaciones, macros ES/EN, consumibles y videos.</p>
       <div class="cta-row">
-        <a class="cta" href="../../#calculadora?c={esc(cls)}">⊞ Abrir talentos de {esc(cls)} →</a>
-        <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">🧪 Ver consumibles</a>
-        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">✨ Armas y encantamientos</a>
+        <a class="cta" href="../../#calculadora?c={esc(cls)}">Abrir talentos de {esc(cls)} →</a>
+        <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">Ver consumibles</a>
+        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">Armas y encantamientos</a>
       </div>
     </section>
     <h2>Todas las guías de {esc(cls)}</h2>
@@ -519,9 +525,9 @@ def build() -> None:
       <h1>{esc(g_title)} — Guía WoW Forever</h1>
       <p class="lead">{esc(summary)}</p>
       <div class="cta-row">
-        <a class="cta" href="../../#guia={esc(gid)}">⊞ Abrir guía interactiva completa (talentos, mapas y video) →</a>
-        <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">🧪 Consumibles</a>
-        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">✨ Armas y encantamientos</a>
+        <a class="cta" href="../../#guia={esc(gid)}">Abrir guía interactiva completa (talentos, mapas y video) →</a>
+        <a class="cta-sec" href="../../#consumibles?c={esc(cls)}">Consumibles</a>
+        <a class="cta-sec" href="../../#encantamientos?c={esc(cls)}">Armas y encantamientos</a>
         {yt_btn}
       </div>
       {reasons_html}
@@ -637,7 +643,7 @@ def build() -> None:
       <h2>Encantamientos clave y exclusivos de WoW Forever ({len(ench_list)})</h2>
       <p>Mejores encantamientos de arma, botas y collar (incluidos <em>Revelación</em>, <em>Recuperación</em>, <em>Perspicacia</em>, <em>Desvío</em> y opciones económicas 1–60), con materiales reales sincronizados con Auctionator y flujo de <code>/2 Trade</code>.</p>
       <div class="cta-row" style="margin-top:12px">
-        <a class="cta-sec" href="../encantamientos/">✨ Ver guía completa de Encantamientos y Armas Azules/Épicas 1–60 y Pre-BiS →</a>
+        <a class="cta-sec" href="../encantamientos/">Ver guía completa de Encantamientos y Armas Azules/Épicas 1–60 y Pre-BiS →</a>
       </div>
     </article>
     <div class="grid">{"".join(ench_cards)}</div>
@@ -850,15 +856,115 @@ def build() -> None:
         )
     hotfixes_extra = "".join(hotfix_blocks)
 
+    # 3f. Oro Nv. 60 — Hub en 1 clic (9 clases, 14 rutas, mitos Classic y rellenos de bloqueo 5/h)
+    def _fmt_gold_c(copper: Any) -> str:
+        c = int(copper or 0)
+        g = c // 10000
+        s = (c % 10000) // 100
+        if g > 0 and s > 0:
+            return f"{g}o {s}p"
+        if g > 0:
+            return f"{g}o"
+        return f"{s}p"
+
+    gold_route_cards = []
+    gold_ld_items = []
+    ld_pos = 1
+    for cls_name in gold_farm_order:
+        c_obj = gold_farm_classes.get(cls_name) or {}
+        for r in c_obj.get("routes") or []:
+            cons_fb = sum(int(x.get("fallbackCopper") or 0) * int(x.get("qty") or 1) for x in (r.get("consumables") or []))
+            rep_c = int(r.get("repairPerHourCopper") or 0)
+            net_min = int(r.get("grossBaseCopper") or 0) - cons_fb - rep_c
+            net_max = int(r.get("grossMaxCopper") or 0) - cons_fb - rep_c
+            gear_li = "".join(f'<li><strong>{esc(gr.get("tagEs"))}:</strong> {esc(gr.get("nameEs"))}</li>' for gr in (r.get("gearReq") or []))
+            ench_li = "".join(
+                f'<li><strong>{esc(en_item.get("slotEs"))}:</strong> {esc((enchants_catalog.get(en_item.get("key") or "") or {}).get("n") or en_item.get("key"))} — {esc(en_item.get("whyEs"))}</li>'
+                for en_item in (r.get("enchants") or [])
+            )
+            effort_lbl = clean_plain_text(r.get("effortEs") or f"{r.get('effort')}/3")
+            trap_obj = r.get("trap") or {}
+            gold_route_cards.append(
+                f'<article class="card">'
+                f'<div class="pills">'
+                f'<span class="pill pill-gold">{esc(cls_name)} · {esc(r.get("badgeEs"))}</span>'
+                f'<span class="pill">Esfuerzo {esc(r.get("effort"))}/3 · {esc(effort_lbl)}</span>'
+                f'<span class="pill">Neto base: {esc(_fmt_gold_c(net_min))}–{esc(_fmt_gold_c(net_max))}/h</span>'
+                f'</div>'
+                f'<h2>{esc(cls_name)}: {esc(r.get("titleEs"))} ({esc(r.get("titleEn"))})</h2>'
+                f'<p><strong>Zona:</strong> {esc(r.get("zoneEs"))} · <strong>Bruto base:</strong> {esc(_fmt_gold_c(r.get("grossBaseCopper")))}–{esc(_fmt_gold_c(r.get("grossMaxCopper")))}/h · <strong>Reparación aprox.:</strong> {esc(_fmt_gold_c(rep_c))}/h · <strong>Máx. {esc(r.get("runsPerHour"))}/h</strong></p>'
+                f'<p>{esc(r.get("whyThisRouteEs"))}</p>'
+                f'<h3>01. Ropa, Arma y Llaves</h3><ul>{gear_li}</ul>'
+                f'<h3>02. Encantamientos Clave (<code>/2 Trade</code> en inglés)</h3><ul>{ench_li}</ul>'
+                f'<h3>03. Build fija 51/51 (Ventana N)</h3><p><strong>{esc(r.get("buildLabelEs"))}:</strong> {esc(r.get("buildNoteEs"))}</p>'
+                f'<div class="note-box"><strong>{esc(trap_obj.get("nameEs"))}:</strong> {esc(trap_obj.get("noteEs"))}</div>'
+                f'</article>'
+            )
+            gold_ld_items.append(
+                {
+                    "@type": "ListItem",
+                    "position": ld_pos,
+                    "name": f"{cls_name}: {clean_plain_text(r.get('titleEs'))} ({_fmt_gold_c(net_min)}-{_fmt_gold_c(net_max)}/h neto)",
+                    "url": f"{BASE_URL}/#oro60",
+                }
+            )
+            ld_pos += 1
+
+    myths_cards = "".join(
+        f'<div class="item">'
+        f'<div class="item-title">{esc(m.get("titleEs"))}</div>'
+        f'<div class="item-meta">Ref. base: {esc(_fmt_gold_c(m.get("fallbackCopper")))} vs {esc(m.get("compareLabelEs"))}: {esc(_fmt_gold_c(m.get("compareFallbackCopper")))}</div>'
+        f'<p class="item-desc">{esc(m.get("textEs"))}</p>'
+        f'</div>'
+        for m in classic_myths
+    )
+    fillers_cards = "".join(
+        f'<div class="item">'
+        f'<div class="item-title">{esc(f.get("titleEs"))}</div>'
+        f'<div class="item-meta">Ref. subasta: {esc(_fmt_gold_c(f.get("priceId") and f.get("fallbackCopper")))}</div>'
+        f'<p class="item-desc">{esc(f.get("textEs"))}</p>'
+        f'</div>'
+        for f in lockout_fillers
+    )
+    oro60_extra = f"""
+    <article class="card">
+      <h2>Cómo se calcula el Oro Neto Real por hora</h2>
+      <p>Cada ruta descuenta la factura real de consumibles y el desgaste medio de reparación sobre un máximo de <strong>5 instancias por hora</strong>. Los drops raros RNG (BoEs épicos, recetas de lotería o libros) van aparte y jamás inflan el promedio base.</p>
+    </article>
+    {"".join(gold_route_cards)}
+    <h2>3 Mitos de Classic que hoy te hacen perder oro en WoW Forever</h2>
+    <div class="grid">{myths_cards}</div>
+    <h2>Qué hacer durante el bloqueo de 5 instancias por hora</h2>
+    <div class="grid">{fillers_cards}</div>"""
+
     section_pages = [
+        (
+            "oro-60",
+            "Oro Neto Real por Clase al Nv. 60 en WoW Forever (14 Rutas) | DaftPlay",
+            "Cuánto oro neto real por hora saca cada una de las 9 clases al nivel 60 en WoW Forever: ropa, arma, encantamientos con /2 Trade, build fija 51/51 y trampas.",
+            "Oro Neto Real por Clase al Nivel 60 (WoW Forever)",
+            "../#oro60",
+            "Abrir hub interactivo de Oro Nv. 60 (precios en vivo) →",
+            '<a class="cta-sec" href="../encantamientos/">Ver Encantamientos y Armas Pre-BiS →</a>',
+            "oro wow forever, como farmear oro wow forever, mejor clase para hacer oro wow forever, oro por hora nivel 60 wow forever, bancal del creador mago, tributo dire maul cazador",
+            oro60_extra,
+            [
+                {
+                    "@context": "https://schema.org",
+                    "@type": "ItemList",
+                    "name": "14 Rutas de Oro Neto Real por Clase al Nv. 60 en WoW Forever",
+                    "itemListElement": gold_ld_items,
+                }
+            ],
+        ),
         (
             "consumibles",
             "Consumibles y Encantamientos WoW Forever (1–60) | DaftPlay",
             "Calculadora de consumibles 1–60, acampada y mejores encantamientos exclusivos de WoW Forever (Revelación, Recuperación, Perspicacia) con precios de Auctionator.",
             "Consumibles y Encantamientos WoW Forever",
             "../#consumibles",
-            "🧪 Abrir calculadora de consumibles →",
-            ('<a class="cta-sec" href="../encantamientos/">✨ Ver guía de Encantamientos y Armas 1–60 →</a>'),
+            "Abrir calculadora de consumibles →",
+            ('<a class="cta-sec" href="../encantamientos/">Ver guía de Encantamientos y Armas 1–60 →</a>'),
             "consumibles wow forever, encantamientos wow forever, elixires pociones wow forever, revelacion recuperacion perspicacia wow forever, guia subasta wow forever",
             consumibles_extra,
             [],
@@ -869,8 +975,8 @@ def build() -> None:
             "Mejores armas azules y moradas 1–60 hasta Pre-BiS y encantamientos exclusivos de WoW Forever para las 10 razas y 29 ramas, con precios de subasta en vivo y /2 Trade.",
             "Encantamientos y Mejores Armas (1–60 y Pre-BiS) · WoW Forever",
             "../#encantamientos",
-            "✨ Abrir recomendador interactivo 1–60 y Pre-BiS →",
-            '<a class="cta-sec" href="../consumibles/">🧪 Ver Consumibles y Acampada →</a>',
+            "Abrir recomendador interactivo 1–60 y Pre-BiS →",
+            '<a class="cta-sec" href="../consumibles/">Ver Consumibles y Acampada →</a>',
             "encantamientos wow forever, mejores armas wow forever, pre bis wow forever, armas azules leveo wow forever, revelacion recuperacion perspicacia wow forever",
             encantamientos_extra,
             [
@@ -888,7 +994,7 @@ def build() -> None:
             f"Lista completa de las {len(dungeons)} mazmorras de WoW Forever: nivel recomendado, facción, zona, requisitos, llaves, mapas y resumen en español.",
             f"Las {len(dungeons)} Mazmorras de WoW Forever",
             "../#mazmorras",
-            "⚔ Abrir buscador interactivo de mazmorras →",
+            "Abrir buscador interactivo de mazmorras →",
             "",
             "mazmorras wow forever, guia mazmorras wow forever, prequests mazmorras wow forever, dungeons wow forever",
             mazmorras_extra,
@@ -907,7 +1013,7 @@ def build() -> None:
             "Calculadora interactiva de talentos de WoW Forever (parche 1.60.1) con las 9 clases y builds recomendadas listas para copiar y compartir.",
             "Calculadora de Talentos WoW Forever (Ventana N)",
             "../#calculadora",
-            "⊞ Abrir calculadora de talentos →",
+            "Abrir calculadora de talentos →",
             "",
             "calculadora talentos wow forever, builds wow forever, talentos mago wow forever, talentos picaro wow forever",
             talentos_extra,
@@ -919,7 +1025,7 @@ def build() -> None:
             "Las 5 macros esenciales de WoW Forever listas para copiar en español e inglés (/startattack, @mouseover, !Disparar, burst 0 GCD y mascota).",
             "Macros Obligatorias WoW Forever (ES / EN)",
             "../#macros",
-            "⌨ Abrir modal interactivo y copiar en 1 clic →",
+            "Abrir modal interactivo y copiar en 1 clic →",
             "",
             "macros wow forever, macros obligatorias wow forever, macros español ingles wow forever, startattack mouseover wow forever",
             macros_extra,
@@ -931,7 +1037,7 @@ def build() -> None:
             "Registro actualizado en español de los últimos hotfixes, nerfs, buffs y cambios oficiales de Blizzard en WoW Forever (parche 1.60.1).",
             "Hotfixes y Cambios de WoW Forever",
             "../#hotfixes",
-            "⚡ Abrir radar interactivo de Hotfixes →",
+            "Abrir radar interactivo de Hotfixes →",
             "",
             "hotfixes wow forever, cambios wow forever, notas parche wow forever, nerfs buffs wow forever",
             hotfixes_extra,
