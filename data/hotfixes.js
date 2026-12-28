@@ -1,10 +1,45 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-23',
+    date: '22–23 dic 2026',
+    dateEn: 'Dec 22–23, 2026',
+    shortLabel: '22–23 dic 2026 (Último)',
+    shortLabelEn: 'Dec 22–23, 2026 (Latest)',
+    tag: 'Parche 1.60.1 · Mago Fuego y Arcano',
+    tagEn: 'Patch 1.60.1 · Fire & Arcane Mage',
+    title: 'Mantenimiento 22–23 dic (Parche 1.60.1): buffs de daño base (+9 % a +19 %) para Mago Arcano y Fuego',
+    titleEn: 'Dec 22–23 Maintenance (Patch 1.60.1): +9% to +19% Base Damage Buffs for Arcane & Fire Mage',
+    items: [
+      {
+        icon: 'assets/iconos/dedos_de_escarcha.jpg',
+        badge: 'MAGO ARCANO · +13 % A +19 %',
+        badgeEn: 'ARCANE MAGE · +13% TO +19%',
+        tone: 'blue',
+        text: 'Mago Arcano (mantenimiento 22–23 dic, build 1.60.1): sube el daño base de Cólera Arcana (+19 %), Explosión Arcana (+14 %) y Misiles Arcanos (+13 %). No cambia el escalado con poder de hechizos; el empuje se nota más en subida de nivel y equipo de Fase 1.',
+        textEn: 'Arcane Mage (Dec 22–23 maint., build 1.60.1): base damage increased for Arcane Wrath (+19%), Arcane Blast (+14%), and Arcane Missiles (+13%). Spell power scaling is unchanged, so the boost is strongest while leveling and in Phase 1 gear.',
+        guideId: 'gnomo-mago-escarcha',
+        guideLabel: 'Ver Guías Mago',
+        guideLabelEn: 'View Mage Guides'
+      },
+      {
+        icon: 'assets/talentos/spell_fire_fireball02.png',
+        badge: 'MAGO FUEGO · +9 % A +13 %',
+        badgeEn: 'FIRE MAGE · +9% TO +13%',
+        tone: 'gold',
+        text: 'Mago Fuego (mantenimiento 22–23 dic, build 1.60.1): sube el daño base directo de Bola de fuego (+13 %, DoT sin cambios), Agostar (+12 %), Piroexplosión (+11 %, DoT sin cambios) y Explosión de fuego (+9 %). Escarcha no recibió cambios y Blizzard adelantó más ajustes en enero de 2027.',
+        textEn: 'Fire Mage (Dec 22–23 maint., build 1.60.1): direct base damage increased for Fireball (+13%, DoT unchanged), Scorch (+12%), Pyroblast (+11%, DoT unchanged), and Fire Blast (+9%). Frost was left untouched and Blizzard noted more class tuning is planned for January 2027.',
+        guideId: 'trol-mago-aoe',
+        guideLabel: 'Ver Mago AoE',
+        guideLabelEn: 'View Mage AoE'
+      }
+    ]
+  },
+  {
     id: '2026-12-22',
     date: '17–22 dic 2026',
     dateEn: 'Dec 17–22, 2026',
-    shortLabel: '17–22 dic 2026 (Último)',
-    shortLabelEn: 'Dec 17–22, 2026 (Latest)',
+    shortLabel: '17–22 dic 2026',
+    shortLabelEn: 'Dec 17–22, 2026',
     tag: 'Red Prefer TCP, Fallen Warden, Cosméticos & Desvío',
     tagEn: 'Prefer TCP, Fallen Warden, Cosmetics & Deflection',
     title: 'Hotfix de red Prefer TCP (22 dic), Fallen Warden en Barrow Deeps, gorros cosméticos y Ravasaurio',

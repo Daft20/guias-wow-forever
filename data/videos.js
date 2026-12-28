@@ -3,14 +3,29 @@
 
 export const RECENT_VIDEOS = [
   {
+    youtubeId: 'vBOSNfzZdbU',
+    title: '¿ATASCADO en el nivel 40? Cómo SUBIR a 60 en WoW Forever',
+    titleEn: 'STUCK at Level 40? How to Level to 60 in WoW Forever',
+    publishedLabel: 'Hace 1 día · 2.5K vistas',
+    publishedLabelEn: '1 day ago · 2.5K views',
+    category: 'Guía 40–60',
+    categoryEn: '40–60 Guide',
+    isTop: true,
+    summary: 'Por qué el nivel 49 es recién la mitad del camino y cómo aprovechar rutas reales, +50 % XP doble, mazmorras y consumibles para llegar del 40 al 60 sin estancarte.',
+    summaryEn: 'Why level 49 is only the halfway mark and how to use real routes, +50% double XP, dungeons, and consumables to push from 40 to 60 without stalling.',
+    actions: [
+      { type: 'consumes', label: '🧪 Consumibles 1–60 →', labelEn: '🧪 Consumables 1–60 →' },
+      { type: 'dungeons', label: '⚔ Ver las 34 Mazmorras', labelEn: '⚔ View All 34 Dungeons' }
+    ]
+  },
+  {
     youtubeId: 'zThXCgg2URk',
     title: 'Esto es lo que Blizzard DESTRUYÓ en 2009... y WoW Forever lo trae de VUELTA',
     titleEn: 'What Blizzard DESTROYED in 2009... and WoW Forever Brings BACK',
-    publishedLabel: 'Hace 2 días · 1.8K vistas',
-    publishedLabelEn: '2 days ago · 1.8K views',
+    publishedLabel: 'Hace 5 días · 2K vistas',
+    publishedLabelEn: '5 days ago · 2K views',
     category: 'Especial WoW Forever',
     categoryEn: 'WoW Forever Special',
-    isTop: true,
     summary: 'Análisis a fondo de la filosofía de diseño clásica que Blizzard eliminó en 2009 y cómo WoW Forever la recupera en su mundo abierto, mazmorras nuevas y progresión del 1 al 60.',
     summaryEn: 'Deep dive into the classic design philosophy Blizzard removed in 2009 and how WoW Forever brings it back through open-world leveling, new dungeons, and 1–60 progression.',
     actions: [
@@ -69,10 +84,10 @@ export const RECENT_VIDEOS = [
   },
   {
     youtubeId: 'SMzyu6Qf8os',
-    title: 'WoW Está Viviendo EXACTAMENTE Lo que Temía BLIZZARD',
-    titleEn: 'WoW Is Experiencing EXACTLY What BLIZZARD Feared',
-    publishedLabel: 'Hace 9 días · 9.9K vistas',
-    publishedLabelEn: '9 days ago · 9.9K views',
+    title: 'El ERROR histórico que está DESTRUYENDO a World of Warcraft',
+    titleEn: 'The Historic MISTAKE That Is DESTROYING World of Warcraft',
+    publishedLabel: 'Hace 12 días · 10K vistas',
+    publishedLabelEn: '12 days ago · 10K views',
     category: 'Análisis WoW Forever',
     categoryEn: 'WoW Forever Analysis',
     tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7719631685603708181',
@@ -286,11 +301,28 @@ export const TOP_VIDEO = RECENT_VIDEOS[0];
 
 export const WOW_SHORTS = [
   {
+    youtubeId: '7w2yRAxrhiE',
+    title: 'El nivel 49 es recién la MITAD en WoW Forever (+50% XP doble)',
+    titleEn: 'Level 49 Is Only HALFWAY in WoW Forever (+50% Double XP)',
+    tag: 'Nuevo Short',
+    tagEn: 'New Short',
+    action: { type: 'video', target: 'vBOSNfzZdbU', label: 'Ver video completo →', labelEn: 'Watch Full Video →' }
+  },
+  {
+    youtubeId: 'xsNtW_RMadM',
+    title: 'NEW WORLD cometió EXACTAMENTE el mismo error que BLIZZARD',
+    titleEn: 'NEW WORLD Made the EXACT Same Mistake as BLIZZARD',
+    tag: 'Nuevo Short',
+    tagEn: 'New Short',
+    tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7722890106817776917',
+    action: { type: 'video', target: 'zThXCgg2URk', label: 'Ver ensayo completo →', labelEn: 'Watch Full Essay →' }
+  },
+  {
     youtubeId: 'xY1V9GYHUAk',
     title: 'El EXPERIMENTO que PREDIJO lo que le pasó a WoW',
     titleEn: 'The EXPERIMENT That PREDICTED What Happened to WoW',
-    tag: 'Nuevo Short',
-    tagEn: 'New Short',
+    tag: 'Análisis',
+    tagEn: 'Analysis',
     tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7722889190437866804',
     action: { type: 'video', target: 'zThXCgg2URk', label: 'Ver video completo →', labelEn: 'Watch Full Video →' }
   },
@@ -298,8 +330,8 @@ export const WOW_SHORTS = [
     youtubeId: 'scIFCg3SQC8',
     title: 'Pasé mi WEB de WoW Forever de 30 a 127 GUÍAS por este COMENTARIO',
     titleEn: 'I Upgraded My WoW Forever SITE from 30 to 127 GUIDES Because of This Comment',
-    tag: 'Nuevo Short',
-    tagEn: 'New Short',
+    tag: 'Web DaftPlay',
+    tagEn: 'DaftPlay Site',
     tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7722645058146536725',
     action: { type: 'consumes', label: 'Consumibles 1–60 →', labelEn: 'Consumables 1–60 →' }
   },
@@ -326,7 +358,8 @@ export const WOW_SHORTS = [
     title: 'El juego VIEJO destruyó al MODERNO… y Blizzard lo vio',
     titleEn: 'The OLD Game Destroyed MODERN WoW… and Blizzard Saw It',
     tag: 'Análisis',
-    tagEn: 'Analysis'
+    tagEn: 'Analysis',
+    tiktokUrl: 'https://www.tiktok.com/@daftplay/video/7720775800202530069'
   },
   {
     youtubeId: '1XtjAamtRFA',
