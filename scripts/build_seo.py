@@ -117,8 +117,9 @@ def load_all_data() -> dict[str, Any]:
         "import { FOREVER_HOTFIXES } from './data/hotfixes.js';"
         "import { UNIVERSAL_MACROS } from './data/macros-bilingual.js';"
         "import { GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS } from './data/gold-farms.js';"
+        "import { LEGACY_TREES, LEGACY_PRESETS, LEGACY_FAST_STEPS, LEGACY_REWARD_TRACK } from './data/legacy.js';"
         "process.stdout.write(JSON.stringify({"
-        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS, FOREVER_HOTFIXES, UNIVERSAL_MACROS, GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS"
+        "GUIDES, DUNGEONS, CONSUMABLE_ITEMS, CAMPFIRE_TENT, CAMPFIRE_OBJECTS, CAMPFIRE_BLUEPRINTS, ENCHANTS_CATALOG, FOREVER_RACES, CLASS_WEAPON_ENCHANT_PLANS, FOREVER_HOTFIXES, UNIVERSAL_MACROS, GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS, LEGACY_TREES, LEGACY_PRESETS, LEGACY_FAST_STEPS, LEGACY_REWARD_TRACK"
         "}));"
     )
     proc = subprocess.run(
@@ -304,6 +305,7 @@ def render_shell(
       <div class="nav-links">
         <a href="{rel_root}">Inicio</a>
         <a href="{rel_root}oro-60/">Oro Nv. 60</a>
+        <a href="{rel_root}legado/">Legado (16)</a>
         <a href="{rel_root}consumibles/">Consumibles</a>
         <a href="{rel_root}encantamientos/">Encantamientos</a>
         <a href="{rel_root}mazmorras/">Mazmorras</a>
@@ -937,7 +939,47 @@ def build() -> None:
     <h2>Qué hacer durante el bloqueo de 5 instancias por hora</h2>
     <div class="grid">{fillers_cards}</div>"""
 
+    legacy_presets = data.get("LEGACY_PRESETS") or []
+    legacy_fast = data.get("LEGACY_FAST_STEPS") or []
+    legacy_rewards = data.get("LEGACY_REWARD_TRACK") or []
+    leg_presets_html = "".join(
+        f'<div class="item"><div class="item-title">{esc(p.get("nameEs"))} (16/16)</div>'
+        f'<div class="item-meta">{esc(p.get("badgeEs"))}</div>'
+        f'<p class="item-desc">{esc(p.get("summaryEs"))}</p></div>'
+        for p in legacy_presets
+    )
+    leg_fast_html = "".join(
+        f'<div class="item"><div class="item-title">{esc(st.get("titleEs"))} (+{esc(st.get("pts"))} pts)</div>'
+        f'<div class="item-meta">{esc(st.get("tagEs"))}</div>'
+        f'<p class="item-desc">{esc(st.get("descEs"))}</p></div>'
+        for st in legacy_fast
+    )
+    leg_rew_html = "".join(
+        f'<div class="item"><div class="item-title">{esc(rw.get("pts"))} pts · {esc(rw.get("nameEs"))}</div>'
+        f'<p class="item-desc">{esc(rw.get("typeEs"))} (Tabernero Wiley, Trinquete)</p></div>'
+        for rw in legacy_rewards
+    )
+    legado_extra = f"""
+    <h2>5 Builds Oficiales de 16 Puntos de Legado (en 1 clic)</h2>
+    <div class="grid">{leg_presets_html}</div>
+    <h2>Ruta Rápida: Cómo sacar tus primeros 16 Puntos de Legado sin raidear</h2>
+    <div class="grid">{leg_fast_html}</div>
+    <h2>Senda del Oso Espectral (15, 25, 40 y 55 Puntos)</h2>
+    <div class="grid">{leg_rew_html}</div>"""
+
     section_pages = [
+        (
+            "legado",
+            "Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay",
+            "Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida sin trampas y Oso Espectral.",
+            "Puntos de Legado en WoW Forever (Calculadora 16 Puntos y Ruta Rápida)",
+            "../#legado",
+            "Abrir calculadora interactiva de Legado (16/16) →",
+            '<a class="cta-sec" href="../oro-60/">Ver Oro Neto por Clase Nv. 60 →</a>',
+            "puntos de legado wow forever, wow forever legacy points, calculadora legado wow forever, mejores ventajas legado wow forever, oso espectral wow forever",
+            legado_extra,
+            [],
+        ),
         (
             "oro-60",
             "Oro Neto Real por Clase al Nv. 60 en WoW Forever (14 Rutas) | DaftPlay",

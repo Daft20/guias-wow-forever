@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261228k" />
-  <link rel="stylesheet" href="mobile.css?v=20261228j" media="(max-width: 720px)" />
+  <link rel="stylesheet" href="styles.css?v=20261229b" />
+  <link rel="stylesheet" href="mobile.css?v=20261229b" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function () {
       var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
@@ -95,6 +95,7 @@
           <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">Inicio</button>
           <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">Consumibles</button>
           <button id="openGoldBtn" class="btn-glass btn-gold-nav" type="button" data-i18n="navGold">Oro 60</button>
+          <button id="openLegacyBtn" class="btn-glass btn-legacy-nav" type="button" data-i18n="navLegacy">Legado (16)</button>
           <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">Mazmorras (34)</button>
           <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">Hotfixes</span></button>
           <button id="openCalcBtn" class="btn-glass" type="button" data-i18n="navCalc">Talentos</button>
@@ -169,6 +170,13 @@
             <span class="tool-copy">
               <strong data-i18n="tbGoldTitle">Farmeo de Oro 60 (Por Clase)</strong>
               <span data-i18n="tbGoldDesc">Oro neto en vivo, esfuerzo, ropa y build fija en 1 clic</span>
+            </span>
+          </button>
+          <button class="tool-card featured-legacy" id="toolLegacyBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/legado/rew_55_bear.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbLegacyTitle">Puntos de Legado (Ventana Y)</strong>
+              <span data-i18n="tbLegacyDesc">5 builds 16/16 en 1 clic, ruta rápida y Oso Espectral</span>
             </span>
           </button>
           <button class="tool-card" id="toolCalcBtn" type="button">
@@ -372,6 +380,14 @@
       <div id="goldFarmsBody"></div>
     </section>
 
+    <!-- ================= VISTA SISTEMA DE LEGADO (VENTANA Y · 16 PUNTOS) ================= -->
+    <section id="legacyView" class="hidden view-enter">
+      <div class="detail-top">
+        <button id="closeLegacyBtn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+      </div>
+      <div id="legacyBody"></div>
+    </section>
+
     <!-- ================= VISTA CALCULADORA LIBRE ================= -->
     <section id="calcView" class="hidden view-enter">
       <div class="detail-top">
@@ -488,6 +504,8 @@
         <a href="guias/druida/">Guía Druida</a>
         <a href="guias/sacerdote/">Guía Sacerdote</a>
         <a href="consumibles/">Consumibles y Acampada</a>
+        <a href="oro-60/">Oro Neto Nv. 60</a>
+        <a href="legado/">Puntos de Legado (16)</a>
         <a href="encantamientos/">Encantamientos y Armas 1–60</a>
         <a href="mazmorras/">34 Mazmorras</a>
         <a href="talentos/">Calculadora Talentos</a>
@@ -638,11 +656,11 @@
     <button type="button" data-mnav="home" class="active"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg></span>Inicio</button>
     <button type="button" data-mnav="consumes"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.31L4.6 18.2A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.8L14 9.31V2"/><path d="M8.5 2h7"/><path d="M7 15h10"/></svg></span>Consum.</button>
     <button type="button" data-mnav="gold" class="mn-gold"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="10" r="5"/><path d="M15.2 9.2A5 5 0 1 1 11 18.8"/></svg></span>Oro 60</button>
+    <button type="button" data-mnav="legacy"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V5l-8-3Z"/></svg></span>Legado</button>
     <button type="button" data-mnav="dungeons"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5 3 6V3h3l11.5 11.5"/><path d="m13 19 6-6"/><path d="m16 16 4 4"/><path d="m19 21 2-2"/><path d="M14.5 6.5 18 3h3v3l-3.5 3.5"/><path d="m5 14 4 4"/><path d="m7 17-3 3"/><path d="m3 19 2 2"/></svg></span>Mazmorras</button>
     <button type="button" data-mnav="calc"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg></span>Talentos</button>
-    <button type="button" data-mnav="support" class="mn-gold"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg></span>Apoyar</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261228j"></script>
+  <script type="module" src="app.js?v=20261229b"></script>
 </body>
 </html>

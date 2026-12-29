@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay</title>
+  <meta name="description" content="Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida…" />
+  <meta name="keywords" content="puntos de legado wow forever, wow forever legacy points, calculadora legado wow forever, mejores ventajas legado wow forever, oso espectral wow forever" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="DaftPlay" />
+  <link rel="canonical" href="https://daft20.github.io/guias-wow-forever/legado/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:site_name" content="DaftPlay · Guías WoW Forever" />
+  <meta property="og:title" content="Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay" />
+  <meta property="og:description" content="Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida…" />
+  <meta property="og:url" content="https://daft20.github.io/guias-wow-forever/legado/" />
+  <meta property="og:image" content="https://daft20.github.io/guias-wow-forever/assets/arte/masthead.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay" />
+  <meta name="twitter:description" content="Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida…" />
+  <link rel="icon" type="image/png" href="../assets/arte/forever-emblema.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay", "description": "Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida sin trampas y Oso Espectral.", "url": "https://daft20.github.io/guias-wow-forever/legado/", "inLanguage": "es"}</script>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --border: rgba(255,255,255,0.10);
+      --text: #e8eef7;
+      --muted: #9aa7bc;
+      --gold: #f5b942;
+      --accent: #3fc7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #101b2e 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(7,11,18,0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      max-width: 1040px; margin: 0 auto; padding: 12px 18px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: "Cinzel", serif; font-weight: 800; color: #fff; font-size: 16px;
+    }
+    .brand img { width: 28px; height: 28px; border-radius: 6px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: #fff; text-decoration: none; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 28px 18px 60px; }
+    .crumbs { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px; margin-bottom: 24px;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border); color: #dbe7f5;
+    }
+    .pill-gold { background: rgba(245,185,66,0.14); border-color: rgba(245,185,66,0.35); color: var(--gold); }
+    h1 { font-family: "Cinzel", serif; font-size: clamp(24px, 3.6vw, 38px); line-height: 1.18; margin: 6px 0 12px; }
+    h2 { font-family: "Cinzel", serif; font-size: 21px; margin: 26px 0 10px; color: #fff; }
+    h3 { font-size: 16px; margin: 16px 0 6px; color: #e2ecf8; }
+    .lead { font-size: 16px; color: #c7d4e6; margin: 0 0 18px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(135deg, #f5b942, #d8901d);
+      color: #141008; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(245,185,66,0.22);
+    }
+    .cta:hover { text-decoration: none; filter: brightness(1.06); }
+    .cta-sec {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: #fff; font-weight: 700; font-size: 14px;
+      padding: 12px 16px; border-radius: 12px;
+    }
+    .cta-sec:hover { border-color: var(--accent); text-decoration: none; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 14px;
+    }
+    .card h2 { margin-top: 0; font-size: 19px; }
+    .card ul { margin: 8px 0 0; padding-left: 18px; }
+    .card li { margin-bottom: 8px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px;
+    }
+    .grid a.item, .grid div.item {
+      display: block; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px; color: var(--text);
+    }
+    .grid a.item:hover { border-color: var(--gold); text-decoration: none; }
+    .item-title { font-weight: 800; font-size: 15px; margin-bottom: 4px; color: #fff; }
+    .item-meta { font-size: 12px; color: var(--muted); }
+    .item-desc { font-size: 13px; color: #c9d5e6; margin: 6px 0 0; }
+    .macro-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+    .macro-label { font-size: 12px; font-weight: 700; color: var(--gold); margin: 4px 0; }
+    pre {
+      background: #0a101a; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px; overflow-x: auto; font-size: 13px; color: #d6e4f7; margin: 0 0 10px;
+    }
+    .note-box {
+      border-left: 3px solid var(--gold); padding: 10px 14px; margin: 10px 0 0;
+      background: rgba(245,185,66,0.08); border-radius: 8px; font-size: 14px; color: #f6e7c4;
+    }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 40px; padding-top: 18px;
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px;
+    }
+  </style>
+  <script type="text/javascript">
+    (function () {
+      var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
+      if (isLocal) return;
+      (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "zozv9k2oqk");
+      var gc = document.createElement('script');
+      gc.setAttribute('data-goatcounter', 'https://daft.goatcounter.com/count');
+      gc.async = true;
+      gc.src = '//gc.zgo.at/count.js';
+      document.head.appendChild(gc);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="../">
+        <img src="../assets/arte/forever-emblema.png" alt="DaftPlay" />
+        <span>DAFTPLAY · WoW Forever</span>
+      </a>
+      <div class="nav-links">
+        <a href="../">Inicio</a>
+        <a href="../oro-60/">Oro Nv. 60</a>
+        <a href="../legado/">Legado (16)</a>
+        <a href="../consumibles/">Consumibles</a>
+        <a href="../encantamientos/">Encantamientos</a>
+        <a href="../mazmorras/">Mazmorras</a>
+        <a href="../talentos/">Talentos</a>
+        <a href="../macros/">Macros</a>
+        <a href="../hotfixes/">Hotfixes</a>
+      </div>
+    </div>
+  </nav>
+  <main class="wrap">
+    <div class="crumbs"><a href="../">Inicio</a> › Legado</div>
+    <section class="hero">
+      <div class="pills">
+        <span class="pill pill-gold">WoW Forever · Parche 1.60.1</span>
+        <span class="pill">100 % gratis en español</span>
+      </div>
+      <h1>Puntos de Legado en WoW Forever (Calculadora 16 Puntos y Ruta Rápida)</h1>
+      <p class="lead">Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida sin trampas y Oso Espectral.</p>
+      <div class="cta-row">
+        <a class="cta" href="../#legado">Abrir calculadora interactiva de Legado (16/16) →</a>
+        <a class="cta-sec" href="../oro-60/">Ver Oro Neto por Clase Nv. 60 →</a>
+      </div>
+    </section>
+    
+    <h2>5 Builds Oficiales de 16 Puntos de Legado (en 1 clic)</h2>
+    <div class="grid"><div class="item"><div class="item-title">Subir 1–60 y Alts Turbo (16/16)</div><div class="item-meta">1–60 · Más usada</div><p class="item-desc">Talentos desde nivel 5, +20 % descanso, vuelos a mitad de precio (+20 % rápidos) y -16 % reparación.</p></div><div class="item"><div class="item-title">Farmeo de Oro y Recolección (16/16)</div><div class="item-meta">Economía · #oro60</div><p class="item-desc">+100 % materiales raros (Loto/Cristales), -10 % en vendedores, Esencias diarias gratis al 300 y -40 % desgaste al morir.</p></div><div class="item"><div class="item-title">Raids y Mazmorras Nv. 60 (16/16)</div><div class="item-meta">Bandas · Nv. 60</div><p class="item-desc">Comida y buffs de banda al doble de duración (+100 %), 0 gasto en velas/polvos, re-buffeo gratis tras wipe y -40 % reparación.</p></div><div class="item"><div class="item-title">PvP y Campos de Batalla (16/16)</div><div class="item-meta">Rango 14 · BGs</div><p class="item-desc">+10 % Honor ganado, +8 % reputación de BGs y resurrección rápida en cementerio con 2 min de buffs sin gastar maná.</p></div><div class="item"><div class="item-title">Hardcore · Supervivencia (16/16)</div><div class="item-meta">4 Feb · Cero Muertes</div><p class="item-desc">Cero puntos desperdiciados en morir: +5 % vida/maná al matar, vendas cada 50 s, +2 niveles anti-sigilo y comida +67 %.</p></div></div>
+    <h2>Ruta Rápida: Cómo sacar tus primeros 16 Puntos de Legado sin raidear</h2>
+    <div class="grid"><div class="item"><div class="item-title">Tu primera clase al Nv. 25, 45 y 60 (+3 pts)</div><div class="item-meta">Paso 1 · Tu personaje principal</div><p class="item-desc">Cada una de las 9 clases da 1 punto al llegar por primera vez a 25, otro al 45 y otro al 60 (3 puntos automáticos en tu main).</p></div><div class="item"><div class="item-title">2 Profesiones de Fabricación a 150, 225 y 300 (+6 pts)</div><div class="item-meta">Paso 2 · Ojo a la trampa #1</div><p class="item-desc">Minería, Herboristería y Desuello NO dan puntos de Legado. Solo cuentan las 6 de creación (Alquimia, Herrería, Encantamiento, Ingeniería, Peletería y Sastrería): 3 puntos cada una = +6 puntos.</p></div><div class="item"><div class="item-title">Exploración de mapas y hitos de Mazmorras / Aventura (+3 pts)</div><div class="item-meta">Paso 3 · Sin crear alters todavía</div><p class="item-desc">Mientras subes al 60 y haces tus mazmorras base completas de golpe entre 2 y 3 desafíos de la pestaña Aventura/Mazmorras (ya vas en 12 puntos).</p></div><div class="item"><div class="item-title">2 alters rápidos al Nv. 25 + Sastrería / Peletería a 150 (+4 pts)</div><div class="item-meta">Paso 4 · El acelerador final a 16/16</div><p class="item-desc">Subir una clase distinta a Nv. 25 con Bien descansado toma pocas horas (+1 pt por clase) y llevar Sastrería o Peletería barata solo hasta 150 te da +1 pt instantáneo por oficio hasta cerrar tus 16/16.</p></div></div>
+    <h2>Senda del Oso Espectral (15, 25, 40 y 55 Puntos)</h2>
+    <div class="grid"><div class="item"><div class="item-title">15 pts · Rifle de aire réplica de Forjaz</div><p class="item-desc">Juguete cosmético de cuenta (Tabernero Wiley, Trinquete)</p></div><div class="item"><div class="item-title">25 pts · Osezno espectral</div><p class="item-desc">Mascota acompañante (Tabernero Wiley, Trinquete)</p></div><div class="item"><div class="item-title">40 pts · Tabardo del Oso Espectral</div><p class="item-desc">Tabardo exclusivo de cuenta (Tabernero Wiley, Trinquete)</p></div><div class="item"><div class="item-title">55 pts · Riendas del Oso Espectral</div><p class="item-desc">Montura épica Nv. 60 (puedes saltarte 10 de los 65 desafíos) (Tabernero Wiley, Trinquete)</p></div></div>
+    <footer>
+      <span>Guías WoW Forever en Español · DaftPlay · Parche 1.60.1</span>
+      <span><a href="../">Ver app interactiva completa</a> · <a href="https://www.youtube.com/@daftplay-1" rel="noopener">YouTube</a></span>
+    </footer>
+  </main>
+</body>
+</html>

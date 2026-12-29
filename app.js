@@ -28,8 +28,17 @@ import {
 } from './data/consumables.js?v=20261226f';
 import { FOREVER_RACES, buildEnchantPlan, buildTradeMessage, getAllTrackedEnchantAndWeaponIds, hydrateEnchant } from './data/enchants.js?v=20261228i';
 import { GOLD_FARM_ORDER, GOLD_FARM_CLASSES, CLASSIC_MYTHS, LOCKOUT_FILLERS, getAllGoldFarmAhIds } from './data/gold-farms.js?v=20261228i';
+import {
+  LEGACY_MAX_ACTIVE,
+  LEGACY_TOTAL_CHALLENGES,
+  LEGACY_TREES,
+  LEGACY_PRESETS,
+  LEGACY_FAST_STEPS,
+  LEGACY_CHALLENGE_GROUPS,
+  LEGACY_REWARD_TRACK
+} from './data/legacy.js?v=20261229a';
 import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261228a';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261228j';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261229a';
 
 // Sistema vectorial monocromo propio (cero emojis genéricos de Windows/WhatsApp)
 const UI_SVG = {
@@ -247,6 +256,12 @@ const state = {
     clase: 'Mago',
     routeId: 'mago-bancal-creador'
   },
+  legacy: {
+    presetId: 'leveo-alts',
+    points: { ...LEGACY_PRESETS[0].points },
+    doneSteps: {},
+    acctBuckets: { classes_27: 3, crafts_18: 6, pvp_12: 0, adv_raids_8: 3 }
+  },
   consumes: {
     mode: 'consumables',
     level: 20,
@@ -376,6 +391,7 @@ async function refreshActiveAhPricesLive() {
   liveAhStatusMsg = isEn ? 'Checking latest snapshot...' : 'Comprobando precios...';
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
 
   try {
     await fetchStaticLiveAhJson(true);
@@ -617,6 +633,7 @@ function toggleLang() {
   if (state.activeDungeon && !el.dungeonModal?.classList.contains('hidden')) openDungeonModal(state.activeDungeon);
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
   if (!el.calcView?.classList.contains('hidden')) {
     const curHash = location.hash || '';
     const parsed = curHash.startsWith('#calculadora') ? parseCalcHash(curHash) : null;
@@ -645,6 +662,7 @@ function toggleTheme() {
   renderCatalog();
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
 }
 
 function matchConsumeSpec(clase, rawSpec = '') {
@@ -696,6 +714,8 @@ const el = {
   consumesView: document.getElementById('consumesView'),
   goldFarmsView: document.getElementById('goldFarmsView'),
   goldFarmsBody: document.getElementById('goldFarmsBody'),
+  legacyView: document.getElementById('legacyView'),
+  legacyBody: document.getElementById('legacyBody'),
   calcView: document.getElementById('calcView'),
   dungeonsView: document.getElementById('dungeonsView'),
   detailView: document.getElementById('detailView'),
@@ -705,6 +725,8 @@ const el = {
   openConsumesBtn: document.getElementById('openConsumesBtn'),
   openGoldBtn: document.getElementById('openGoldBtn'),
   closeGoldBtn: document.getElementById('closeGoldBtn'),
+  openLegacyBtn: document.getElementById('openLegacyBtn'),
+  closeLegacyBtn: document.getElementById('closeLegacyBtn'),
   closeConsumesBtn: document.getElementById('closeConsumesBtn'),
   consumesBody: document.getElementById('consumesBody'),
   consModeSwitch: document.getElementById('consModeSwitch'),
@@ -712,6 +734,7 @@ const el = {
   detailEnchantsBtn: document.getElementById('detailEnchantsBtn'),
   toolConsumesBtn: document.getElementById('toolConsumesBtn'),
   toolGoldBtn: document.getElementById('toolGoldBtn'),
+  toolLegacyBtn: document.getElementById('toolLegacyBtn'),
   goldTalentModal: document.getElementById('goldTalentModal'),
   goldTalentModalTitle: document.getElementById('goldTalentModalTitle'),
   goldTalentModalBody: document.getElementById('goldTalentModalBody'),
@@ -807,6 +830,7 @@ function syncNavActive(mode) {
   el.navHomeBtn?.classList.toggle('active', mode === 'home' && !hasActiveCatalogFilters());
   el.openConsumesBtn?.classList.toggle('active', mode === 'consumes');
   el.openGoldBtn?.classList.toggle('active', mode === 'gold');
+  el.openLegacyBtn?.classList.toggle('active', mode === 'legacy');
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
   el.openCalcBtn?.classList.toggle('active', mode === 'calc');
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
@@ -814,6 +838,7 @@ function syncNavActive(mode) {
     const on = (key === 'home' && (mode === 'home' || mode === 'guide'))
       || (key === 'consumes' && mode === 'consumes')
       || (key === 'gold' && mode === 'gold')
+      || (key === 'legacy' && mode === 'legacy')
       || (key === 'dungeons' && mode === 'dungeons')
       || (key === 'calc' && mode === 'calc');
     b.classList.toggle('active', on);
@@ -1038,6 +1063,10 @@ function applyRouteFromLocation() {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
     openGoldFarmsView({ clase: p.get('c') || undefined, routeId: p.get('r') || undefined }, true);
+  } else if (h.startsWith('#legado')) {
+    const qIdx = h.indexOf('?');
+    const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
+    openLegacyView({ presetId: p.get('p') || undefined, buildCode: p.get('b') || undefined }, true);
   } else if (h.startsWith('#calculadora')) {
     const { cls, build } = parseCalcHash(h);
     openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
@@ -1538,6 +1567,9 @@ function bindEvents() {
   el.openGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
   el.toolGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.clase !== 'all' ? { clase: state.clase } : {}));
   el.closeGoldBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.openLegacyBtn?.addEventListener('click', () => openLegacyView({}));
+  el.toolLegacyBtn?.addEventListener('click', () => openLegacyView({}));
+  el.closeLegacyBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
   el.closeGoldTalentBtn?.addEventListener('click', () => el.goldTalentModal?.classList.add('hidden'));
   el.goldTalentModal?.addEventListener('click', e => {
     if (e.target === el.goldTalentModal) el.goldTalentModal.classList.add('hidden');
@@ -1645,6 +1677,7 @@ function bindEvents() {
         skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
       } : {});
       else if (k === 'gold') openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {});
+      else if (k === 'legacy') openLegacyView({});
       else if (k === 'dungeons') openDungeonsView();
       else if (k === 'calc') openStandaloneCalc(state.activeGuide?.clase || 'Mago');
       else if (k === 'support') el.openSupportBtn.click();
@@ -1872,6 +1905,7 @@ function openDungeonsView(fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.remove('hidden');
@@ -2115,6 +2149,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
@@ -2217,6 +2252,7 @@ function closeToCatalogKeepFilters(fromPop = false) {
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
@@ -2251,6 +2287,7 @@ function resetToCleanHome(fromPop = false) {
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
@@ -2499,6 +2536,7 @@ function openGoldFarmsView(opts = {}, fromPop = false) {
   }
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -2506,6 +2544,532 @@ function openGoldFarmsView(opts = {}, fromPop = false) {
   renderGoldFarmsView();
   trackEvent(`seccion/oro60/${nextCls}`, `Oro 60 ${nextCls}`);
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+const LEGACY_STORAGE_KEY = 'daft-legacy-progress-v1';
+
+function loadLegacySavedProgress() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(LEGACY_STORAGE_KEY) || 'null');
+    if (raw && typeof raw === 'object') {
+      if (raw.doneSteps && typeof raw.doneSteps === 'object') state.legacy.doneSteps = raw.doneSteps;
+      if (raw.acctBuckets && typeof raw.acctBuckets === 'object') {
+        state.legacy.acctBuckets = { ...state.legacy.acctBuckets, ...raw.acctBuckets };
+      }
+    }
+  } catch {}
+}
+
+function saveLegacyProgress() {
+  try {
+    localStorage.setItem(LEGACY_STORAGE_KEY, JSON.stringify({
+      doneSteps: state.legacy.doneSteps,
+      acctBuckets: state.legacy.acctBuckets
+    }));
+  } catch {}
+}
+
+function encodeLegacyBuild(pointsMap) {
+  return LEGACY_TREES.map(t => t.perks.map(p => Math.max(0, Math.min(p.maxRanks, Number(pointsMap[p.id]) || 0))).join('')).join('-');
+}
+
+function decodeLegacyBuild(code) {
+  if (!code || typeof code !== 'string') return null;
+  const parts = code.split('-');
+  if (parts.length !== LEGACY_TREES.length) return null;
+  const out = {};
+  let total = 0;
+  for (let ti = 0; ti < LEGACY_TREES.length; ti++) {
+    const t = LEGACY_TREES[ti];
+    const seg = parts[ti] || '';
+    for (let pi = 0; pi < t.perks.length; pi++) {
+      const pk = t.perks[pi];
+      const v = Math.max(0, Math.min(pk.maxRanks, Number(seg[pi]) || 0));
+      if (v > 0 && total + v <= LEGACY_MAX_ACTIVE) {
+        out[pk.id] = v;
+        total += v;
+      }
+    }
+  }
+  return out;
+}
+
+function getLegacyTreeSpent(tree, pts) {
+  return tree.perks.reduce((acc, p) => acc + (Number(pts[p.id]) || 0), 0);
+}
+
+function getLegacyTotalSpent(pts) {
+  return LEGACY_TREES.reduce((acc, t) => acc + getLegacyTreeSpent(t, pts), 0);
+}
+
+function canAddLegacyPoint(tree, perk, pts) {
+  const cur = Number(pts[perk.id]) || 0;
+  if (cur >= perk.maxRanks) return false;
+  if (getLegacyTotalSpent(pts) >= LEGACY_MAX_ACTIVE) return false;
+  if (getLegacyTreeSpent(tree, pts) < perk.reqTreePts) return false;
+  if (perk.reqParent && (Number(pts[perk.reqParent.id]) || 0) < perk.reqParent.ranks) return false;
+  return true;
+}
+
+function canRemoveLegacyPoint(tree, perk, pts) {
+  const cur = Number(pts[perk.id]) || 0;
+  if (cur <= 0) return false;
+  const next = { ...pts, [perk.id]: cur - 1 };
+  if (next[perk.id] <= 0) delete next[perk.id];
+  // Verificar que ningun nodo hijo o requisito de fila quede invalido
+  for (const p of tree.perks) {
+    const pv = Number(next[p.id]) || 0;
+    if (pv <= 0) continue;
+    if (p.reqParent && p.reqParent.id === perk.id && (Number(next[perk.id]) || 0) < p.reqParent.ranks) {
+      return false;
+    }
+    if (p.reqTreePts > 0) {
+      const pointsBelowTier = tree.perks
+        .filter(x => x.reqTreePts < p.reqTreePts)
+        .reduce((s, x) => s + (Number(next[x.id]) || 0), 0);
+      if (pointsBelowTier < p.reqTreePts) return false;
+    }
+  }
+  return true;
+}
+
+function syncLegacyHash(replaceOnly = true) {
+  const lg = state.legacy;
+  const hash = lg.presetId
+    ? `#legado?p=${encodeURIComponent(lg.presetId)}`
+    : `#legado?b=${encodeLegacyBuild(lg.points)}`;
+  if (location.hash !== hash) {
+    if (replaceOnly) history.replaceState(null, '', hash);
+    else history.pushState(null, '', hash);
+  }
+  return hash;
+}
+
+function openLegacyView(opts = {}, fromPop = false) {
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  loadLegacySavedProgress();
+  delete document.body.dataset.themeClass;
+  if (opts.buildCode) {
+    const decoded = decodeLegacyBuild(opts.buildCode);
+    if (decoded) {
+      state.legacy.points = decoded;
+      state.legacy.presetId = null;
+    }
+  } else if (opts.presetId) {
+    const found = LEGACY_PRESETS.find(x => x.id === opts.presetId);
+    if (found) {
+      state.legacy.presetId = found.id;
+      state.legacy.points = { ...found.points };
+    }
+  }
+  syncNavActive('legacy');
+  stopDetailVideo();
+  if (!fromPop) syncLegacyHash(false);
+  el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
+  el.goldFarmsView?.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.legacyView?.classList.remove('hidden');
+  renderLegacyView();
+  trackEvent('seccion/legado', 'Abrir Sistema de Legado');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderLegacyView() {
+  if (!el.legacyBody) return;
+  const isEn = state.lang === 'en';
+  const lg = state.legacy;
+  const pts = lg.points || {};
+  const totalSpent = getLegacyTotalSpent(pts);
+  const activePreset = LEGACY_PRESETS.find(p => p.id === lg.presetId) || null;
+
+  const findPerkById = (id) => {
+    for (const t of LEGACY_TREES) {
+      const f = t.perks.find(x => x.id === id);
+      if (f) return f;
+    }
+    return null;
+  };
+
+  const presetsHtml = LEGACY_PRESETS.map(pr => {
+    const splitChips = LEGACY_TREES.map(t => {
+      const c = getLegacyTreeSpent(t, pr.points);
+      const shortName = isEn ? t.nameEn.slice(0, 3) : t.nameEs.slice(0, 3);
+      return `<span class="leg-split-dot ${c > 0 ? 'has-pts' : ''}" style="--dot-col:${t.accent}">${shortName} ${c}</span>`;
+    }).join('');
+    return `
+      <button type="button" class="leg-preset-btn ${lg.presetId === pr.id ? 'active' : ''}" data-leg-preset="${pr.id}">
+        <div class="leg-preset-top">
+          <img class="leg-preset-ic" src="${pr.icon}" alt="" />
+          <div>
+            <span class="leg-preset-tag">${isEn ? pr.badgeEn : pr.badgeEs}</span>
+            <span class="leg-preset-name">${isEn ? pr.nameEn : pr.nameEs}</span>
+          </div>
+        </div>
+        <div class="leg-preset-split">${splitChips}</div>
+      </button>
+    `;
+  }).join('');
+
+  const treesHtml = LEGACY_TREES.map(tree => {
+    const tSpent = getLegacyTreeSpent(tree, pts);
+    const rows = [1, 2, 3];
+    const rowsHtml = rows.map(rNum => {
+      const rowPerks = tree.perks.filter(p => p.row === rNum);
+      if (!rowPerks.length) return '';
+      const reqT = rNum === 1 ? 0 : (rNum === 2 ? 5 : 10);
+      const tierMet = tSpent >= reqT;
+      const tierLabel = reqT === 0
+        ? (isEn ? 'Tier 1 · Open from start' : 'Fila 1 · Abierta desde 0 pts')
+        : (isEn ? `Tier ${rNum} · Requires ${reqT} pts in ${tree.nameEn}` : `Fila ${rNum} · Requiere ${reqT} pts en ${tree.nameEs}`);
+
+      const cards = rowPerks.map(pk => {
+        const cur = Number(pts[pk.id]) || 0;
+        const canPlus = canAddLegacyPoint(tree, pk, pts);
+        const canMinus = canRemoveLegacyPoint(tree, pk, pts);
+        const isInv = cur > 0;
+        const isMax = cur >= pk.maxRanks;
+        const isLocked = !isInv && !canPlus;
+        const valIdx = cur > 0 ? cur - 1 : 0;
+        const valArr = (isEn && pk.valuesEn) ? pk.valuesEn : pk.values;
+        const valStr = valArr[valIdx] || valArr[0];
+        const shortFn = isEn ? (pk.shortEn || pk.descEn) : (pk.shortEs || pk.descEs);
+        const descStr = shortFn(valStr);
+
+        let chainPill = '';
+        if (pk.reqParent) {
+          const par = findPerkById(pk.reqParent.id);
+          const parCur = Number(pts[pk.reqParent.id]) || 0;
+          if (par) {
+            const met = parCur >= pk.reqParent.ranks;
+            const pName = isEn ? par.nameEn : par.nameEs;
+            chainPill = `<span class="leg-chain-pill ${met ? 'is-ok' : ''}">↳ ${pName} ${pk.reqParent.ranks}/${par.maxRanks}</span>`;
+          }
+        }
+
+        return `
+          <div class="leg-perk-card ${isInv ? 'is-invested' : ''} ${isMax ? 'is-maxed' : ''} ${isLocked ? 'is-locked' : ''}"
+               data-leg-perk="${pk.id}" data-leg-tree="${tree.id}">
+            <div class="leg-perk-ic-wrap">
+              <img class="leg-perk-ic" src="${pk.icon}" alt="" />
+              <span class="leg-perk-rank">${cur}/${pk.maxRanks}</span>
+            </div>
+            <div class="leg-perk-info">
+              <div class="leg-perk-top">
+                <span class="leg-perk-name">${isEn ? pk.nameEn : pk.nameEs}</span>
+                <span class="leg-perk-steppers">
+                  <button type="button" class="leg-step-btn" data-leg-minus="${pk.id}" ${!canMinus ? 'disabled' : ''} aria-label="-1">−</button>
+                  <button type="button" class="leg-step-btn" data-leg-plus="${pk.id}" ${!canPlus ? 'disabled' : ''} aria-label="+1">+</button>
+                </span>
+              </div>
+              <div class="leg-perk-fx">${descStr}</div>
+              ${chainPill}
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div>
+          <div class="leg-tier-lbl">
+            <span>${tierLabel}</span>
+            <span class="${tierMet ? 'is-met' : ''}">${tierMet ? '✓' : `${tSpent}/${reqT}`}</span>
+          </div>
+          <div class="leg-perks-stack" style="margin-top:6px">${cards}</div>
+        </div>
+      `;
+    }).join('');
+
+    const pctTree = Math.min(100, Math.round((tSpent / LEGACY_MAX_ACTIVE) * 100));
+    return `
+      <div class="leg-tree-col" style="--tree-col:${tree.accent}">
+        <div class="leg-tree-head">
+          <div class="leg-tree-head-top">
+            <div>
+              <h3>${isEn ? tree.nameEn : tree.nameEs}</h3>
+              <p>${isEn ? tree.subEn : tree.subEs}</p>
+            </div>
+            <span class="leg-tree-pts">${tSpent} / ${LEGACY_MAX_ACTIVE}</span>
+          </div>
+          <div class="leg-tree-bar"><div class="leg-tree-bar-fill" style="width:${pctTree}%"></div></div>
+        </div>
+        <div class="leg-tree-body">${rowsHtml}</div>
+      </div>
+    `;
+  }).join('');
+
+  const fastTotal = LEGACY_FAST_STEPS.reduce((s, st) => s + (lg.doneSteps[st.id] ? st.pts : 0), 0);
+  const fastPct = Math.min(100, Math.round((fastTotal / LEGACY_MAX_ACTIVE) * 100));
+  const fastHtml = LEGACY_FAST_STEPS.map((st, idx) => {
+    const done = Boolean(lg.doneSteps[st.id]);
+    return `
+      <div class="leg-fast-card ${done ? 'is-done' : ''}" data-leg-step="${st.id}">
+        <span class="leg-fast-num">${done ? '✓' : `0${idx + 1}`}</span>
+        <div style="flex:1;min-width:0">
+          <div class="leg-fast-tag">${isEn ? st.tagEn : st.tagEs}</div>
+          <div class="leg-fast-title">${isEn ? st.titleEn : st.titleEs}</div>
+          <div class="leg-fast-desc">${isEn ? (st.descEn || st.descEs) : st.descEs}</div>
+        </div>
+        <span class="leg-fast-pts">+${st.pts} pts</span>
+      </div>
+    `;
+  }).join('');
+
+  const acctTotal = LEGACY_CHALLENGE_GROUPS.reduce((s, g) => s + Math.max(0, Math.min(g.maxPts, Number(lg.acctBuckets[g.id]) || 0)), 0);
+  const bearPct = Math.min(100, Math.round((acctTotal / 55) * 100));
+  const slidersHtml = LEGACY_CHALLENGE_GROUPS.map(g => {
+    const val = Math.max(0, Math.min(g.maxPts, Number(lg.acctBuckets[g.id]) || 0));
+    return `
+      <div class="leg-acct-row">
+        <div class="leg-acct-top">
+          <strong>${isEn ? g.nameEn : g.nameEs}</strong>
+          <span class="leg-acct-val" data-leg-bval="${g.id}">${val} / ${g.maxPts} pts</span>
+        </div>
+        <input type="range" class="leg-acct-range" min="0" max="${g.maxPts}" value="${val}" data-leg-bucket="${g.id}" />
+        <div class="leg-acct-note">${isEn ? (g.noteEn || g.noteEs) : g.noteEs}</div>
+      </div>
+    `;
+  }).join('');
+
+  const rewardsHtml = LEGACY_REWARD_TRACK.map(rw => {
+    const unlocked = acctTotal >= rw.pts;
+    return `
+      <div class="leg-rew-card ${unlocked ? 'is-unlocked' : ''}" data-leg-rew-pts="${rw.pts}">
+        <img src="${rw.icon}" alt="" />
+        <div>
+          <div class="leg-rew-pts">${unlocked ? '✓ ' : ''}${rw.pts} ${isEn ? 'POINTS' : 'PUNTOS'}</div>
+          <div class="leg-rew-name">${isEn ? rw.nameEn : rw.nameEs}</div>
+          <div class="leg-rew-type">${isEn ? rw.typeEn : rw.typeEs}</div>
+        </div>
+      </div>
+    `;
+  }).join('');
+
+  el.legacyBody.innerHTML = `
+    <article class="leg-shell">
+      <header class="leg-top">
+        <div>
+          <div class="leg-eyebrow">${isEn ? 'Interactive Planner · Hotkey Y · Patch 1.60.1 / 1.60.2' : 'Calculadora Interactiva · Tecla Y · Parche 1.60.1 / 1.60.2'}</div>
+          <h2 class="leg-title">${isEn ? 'Legacy Points: Best 16-Point Builds & Fast-Track Route' : 'Puntos de Legado: Mejores Builds de 16 Puntos y Ruta Rápida'}</h2>
+          <p class="leg-lead">${isEn
+            ? 'Your account can earn up to 65 Legacy Points, but each character can equip at most <b>16 active points</b>. Pick your goal in 1 click below or customize node by node.'
+            : 'Tu cuenta puede desbloquear hasta 65 Puntos de Legado, pero cada personaje solo puede equipar <b>16 puntos activos</b> a la vez. Elige tu objetivo en 1 clic o ajusta nodo por nodo.'}</p>
+        </div>
+        <div class="leg-counter-box">
+          <div class="leg-counter-main">
+            <span class="leg-counter-num ${totalSpent === LEGACY_MAX_ACTIVE ? 'is-full' : ''}">${totalSpent} / ${LEGACY_MAX_ACTIVE}</span>
+            <span class="leg-counter-lbl">${isEn ? 'Active points' : 'Puntos activos'}</span>
+          </div>
+          <div class="leg-counter-actions">
+            <button type="button" class="leg-act-btn is-gold" id="legCopyBuildBtn">${svgIc('copy', 13)} ${isEn ? 'Copy build link' : 'Copiar enlace'}</button>
+            <button type="button" class="leg-act-btn" id="legResetTreeBtn">${svgIc('refresh', 13)} ${isEn ? 'Clear' : 'Vaciar'}</button>
+          </div>
+        </div>
+      </header>
+
+      <div>
+        <div class="gold-subsec-head" style="margin-bottom:8px">
+          <span>${isEn ? '01 · Pick an official 16/16 build in 1 click (or click any perk below to customize)' : '01 · Elige una build oficial 16/16 en 1 clic (o pulsa cualquier nodo abajo para personalizar)'}</span>
+        </div>
+        <div class="leg-presets-grid">${presetsHtml}</div>
+      </div>
+
+      <div class="leg-verdict-bar">
+        <div>
+          <strong>${activePreset ? (isEn ? activePreset.nameEn : activePreset.nameEs) : (isEn ? 'Custom Legacy Build' : 'Build de Legado Personalizada')}:</strong>
+          ${activePreset
+            ? (isEn ? activePreset.summaryEn : activePreset.summaryEs)
+            : (isEn ? 'Left-click (or +) to invest · Right-click (or −) to refund.' : 'Clic izquierdo (o +) para sumar · Clic derecho (o −) para quitar puntos.')}
+        </div>
+        <span class="leg-reset-pill">${svgIc('alert', 13)} ${isEn ? 'Trainer respec: 10g → 20g (7d cooldown)' : 'Reset en instructor: 10o → 20o (baja tras 7 días)'}</span>
+      </div>
+
+      <div class="leg-trees-grid">${treesHtml}</div>
+
+      <div class="leg-bottom-grid">
+        <section class="leg-panel">
+          <div class="leg-panel-head">
+            <div class="gold-panel-kicker">${isEn ? 'FAST-TRACK TO 16/16 · CLICK TO CHECK OFF' : 'RUTA RÁPIDA A TUS PRIMEROS 16/16 · MARCA TU AVANCE'}</div>
+            <h3>${isEn ? `Fastest 16 Legacy Points Without Raiding (${fastTotal}/16 checked)` : `Cómo sacar tus primeros 16 puntos rápido (${fastTotal}/16 marcados)`}</h3>
+            <p>${isEn
+              ? 'Avoid Trap #1: Mining, Herbalism, and Skinning award ZERO Legacy Points. Focus on class levels (25/45/60) and the 6 crafting professions (150/225/300).'
+              : 'Evita la Trampa #1: Minería, Herboristería y Desuello dan CERO Puntos de Legado. Combina hitos de clase (25/45/60) con las 6 profesiones de fabricación (150/225/300).'}</p>
+          </div>
+          <div class="leg-track-rail-wrap">
+            <div class="leg-track-rail-top">
+              <span>${isEn ? 'Fast-track progress (click steps below)' : 'Progreso de tu ruta rápida (pulsa cada paso)'}</span>
+              <strong>${fastTotal} / 16 pts</strong>
+            </div>
+            <div class="leg-track-rail"><div class="leg-track-rail-fill" style="width:${fastPct}%"></div></div>
+          </div>
+          <div class="leg-steps-list">${fastHtml}</div>
+        </section>
+
+        <section class="leg-panel">
+          <div class="leg-panel-head">
+            <div class="gold-panel-kicker">${isEn ? 'ACCOUNT PROGRESS (65 CHALLENGES) · SPECTRAL BEAR' : 'PROGRESO DE CUENTA (65 DESAFÍOS) · OSO ESPECTRAL'}</div>
+            <h3 id="legAcctHeading">${isEn ? `Account Total: ${acctTotal} / ${LEGACY_TOTAL_CHALLENGES} Points` : `Total en tu cuenta: ${acctTotal} / ${LEGACY_TOTAL_CHALLENGES} Puntos`}</h3>
+            <p>${isEn
+              ? 'Spending your 16 points on perks NEVER subtracts from this reward track. Claim unlocked rewards from Innkeeper Wiley in Ratchet (The Barrens).'
+              : 'Gastar tus 16 puntos en el árbol NO te resta progreso aquí. Reclama tus premios con el Tabernero Wiley en Trinquete (Los Baldíos).'}</p>
+          </div>
+          <div class="leg-track-rail-wrap">
+            <div class="leg-track-rail-top">
+              <span>${isEn ? 'Spectral Bear Mount Track (55 pts)' : 'Senda hacia el Oso Espectral (55 pts)'}</span>
+              <strong id="legBearPctLbl">${Math.min(acctTotal, 55)} / 55 pts (${bearPct}%)</strong>
+            </div>
+            <div class="leg-track-rail"><div class="leg-track-rail-fill" id="legBearRailFill" style="width:${bearPct}%"></div></div>
+          </div>
+          <div class="leg-acct-sliders">${slidersHtml}</div>
+          <div class="leg-rewards-grid" id="legRewardsGrid">${rewardsHtml}</div>
+        </section>
+      </div>
+    </article>
+  `;
+
+  el.legacyBody.querySelectorAll('[data-leg-preset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const pr = LEGACY_PRESETS.find(x => x.id === btn.dataset.legPreset);
+      if (!pr) return;
+      state.legacy.presetId = pr.id;
+      state.legacy.points = { ...pr.points };
+      syncLegacyHash(true);
+      renderLegacyView();
+    });
+  });
+
+  el.legacyBody.querySelector('#legResetTreeBtn')?.addEventListener('click', () => {
+    state.legacy.presetId = null;
+    state.legacy.points = {};
+    syncLegacyHash(true);
+    renderLegacyView();
+  });
+
+  el.legacyBody.querySelector('#legCopyBuildBtn')?.addEventListener('click', e => {
+    const btn = e.currentTarget;
+    const hash = syncLegacyHash(true);
+    const fullUrl = `${location.origin}${location.pathname}${hash}`;
+    navigator.clipboard?.writeText(fullUrl);
+    const oldHtml = btn.innerHTML;
+    btn.textContent = isEn ? '✓ Link copied!' : '✓ ¡Enlace copiado!';
+    setTimeout(() => { btn.innerHTML = oldHtml; }, 1500);
+  });
+
+  const modifyPerk = (perkId, delta) => {
+    let targetTree = null;
+    let targetPerk = null;
+    for (const t of LEGACY_TREES) {
+      const p = t.perks.find(x => x.id === perkId);
+      if (p) { targetTree = t; targetPerk = p; break; }
+    }
+    if (!targetTree || !targetPerk) return;
+    if (delta > 0 && canAddLegacyPoint(targetTree, targetPerk, state.legacy.points)) {
+      state.legacy.points[perkId] = (Number(state.legacy.points[perkId]) || 0) + 1;
+      state.legacy.presetId = null;
+      hideWowTooltip();
+      syncLegacyHash(true);
+      renderLegacyView();
+    } else if (delta < 0 && canRemoveLegacyPoint(targetTree, targetPerk, state.legacy.points)) {
+      const nxt = (Number(state.legacy.points[perkId]) || 0) - 1;
+      if (nxt <= 0) delete state.legacy.points[perkId];
+      else state.legacy.points[perkId] = nxt;
+      state.legacy.presetId = null;
+      hideWowTooltip();
+      syncLegacyHash(true);
+      renderLegacyView();
+    }
+  };
+
+  el.legacyBody.querySelectorAll('[data-leg-plus]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      modifyPerk(btn.dataset.legPlus, 1);
+    });
+  });
+  el.legacyBody.querySelectorAll('[data-leg-minus]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.stopPropagation();
+      modifyPerk(btn.dataset.legMinus, -1);
+    });
+  });
+
+  el.legacyBody.querySelectorAll('[data-leg-perk]').forEach(card => {
+    const perkId = card.dataset.legPerk;
+    card.addEventListener('click', () => modifyPerk(perkId, 1));
+    card.addEventListener('contextmenu', e => {
+      e.preventDefault();
+      modifyPerk(perkId, -1);
+    });
+    card.addEventListener('mouseenter', e => {
+      const pk = findPerkById(perkId);
+      if (!pk || !el.wowTooltip) return;
+      const cur = Number(state.legacy.points[perkId]) || 0;
+      const valArr = (isEn && pk.valuesEn) ? pk.valuesEn : pk.values;
+      const curText = cur > 0
+        ? (isEn ? pk.descEn(valArr[cur - 1]) : pk.descEs(valArr[cur - 1]))
+        : (isEn ? 'Not invested yet (0 ranks).' : 'Sin puntos asignados todavía.');
+      const nextText = cur < pk.maxRanks
+        ? (isEn ? `Next rank (${cur + 1}/${pk.maxRanks}): ${pk.descEn(valArr[cur])}` : `Siguiente rango (${cur + 1}/${pk.maxRanks}): ${pk.descEs(valArr[cur])}`)
+        : (isEn ? 'Maximum rank reached.' : 'Rango máximo alcanzado.');
+      el.wowTooltip.innerHTML = `
+        <div class="tt-head">
+          <img class="tt-ic" src="${pk.icon}" alt="" />
+          <div>
+            <div class="tt-title">${isEn ? pk.nameEn : pk.nameEs}</div>
+            <div class="tt-meta">${isEn ? 'Rank' : 'Rango'} ${cur}/${pk.maxRanks}</div>
+          </div>
+        </div>
+        <div class="tt-desc">${curText}</div>
+        ${cur < pk.maxRanks ? `<div class="tt-desc" style="margin-top:6px;color:var(--gold-bright)">${nextText}</div>` : ''}
+        <div class="tt-desc" style="margin-top:6px;opacity:0.85">★ ${pk.tipEs}</div>
+      `;
+      el.wowTooltip.classList.remove('hidden');
+      positionWowTooltip(e.clientX, e.clientY);
+    });
+    card.addEventListener('mousemove', e => positionWowTooltip(e.clientX, e.clientY));
+    card.addEventListener('mouseleave', hideWowTooltip);
+  });
+
+  el.legacyBody.querySelectorAll('[data-leg-step]').forEach(card => {
+    card.addEventListener('click', () => {
+      const sid = card.dataset.legStep;
+      state.legacy.doneSteps[sid] = !state.legacy.doneSteps[sid];
+      saveLegacyProgress();
+      renderLegacyView();
+    });
+  });
+
+  el.legacyBody.querySelectorAll('[data-leg-bucket]').forEach(inp => {
+    const syncSlider = () => {
+      const bid = inp.dataset.legBucket;
+      const g = LEGACY_CHALLENGE_GROUPS.find(x => x.id === bid);
+      if (!g) return;
+      const v = Math.max(0, Math.min(g.maxPts, Number(inp.value) || 0));
+      state.legacy.acctBuckets[bid] = v;
+      saveLegacyProgress();
+      const lbl = el.legacyBody.querySelector(`[data-leg-bval="${bid}"]`);
+      if (lbl) lbl.textContent = `${v} / ${g.maxPts} pts`;
+      const sum = LEGACY_CHALLENGE_GROUPS.reduce((s, x) => s + Math.max(0, Math.min(x.maxPts, Number(state.legacy.acctBuckets[x.id]) || 0)), 0);
+      const hd = el.legacyBody.querySelector('#legAcctHeading');
+      if (hd) hd.textContent = isEn ? `Account Total: ${sum} / ${LEGACY_TOTAL_CHALLENGES} Points` : `Total en tu cuenta: ${sum} / ${LEGACY_TOTAL_CHALLENGES} Puntos`;
+      const bp = Math.min(100, Math.round((sum / 55) * 100));
+      const bLbl = el.legacyBody.querySelector('#legBearPctLbl');
+      if (bLbl) bLbl.textContent = `${Math.min(sum, 55)} / 55 pts (${bp}%)`;
+      const bFill = el.legacyBody.querySelector('#legBearRailFill');
+      if (bFill) bFill.style.width = `${bp}%`;
+      el.legacyBody.querySelectorAll('[data-leg-rew-pts]').forEach(rc => {
+        const req = Number(rc.dataset.legRewPts) || 0;
+        const ok = sum >= req;
+        rc.classList.toggle('is-unlocked', ok);
+        const ptEl = rc.querySelector('.leg-rew-pts');
+        if (ptEl) ptEl.textContent = `${ok ? '✓ ' : ''}${req} ${isEn ? 'POINTS' : 'PUNTOS'}`;
+      });
+    };
+    inp.addEventListener('input', syncSlider);
+    inp.addEventListener('change', syncSlider);
+  });
 }
 
 function openGoldTalentModal(cls, route) {
@@ -3039,6 +3603,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   }
   el.catalogView.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -4220,6 +4785,8 @@ function openGuide(guide, fromPop = false, initialTab = 'completa') {
 
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
+  el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');
