@@ -42,8 +42,8 @@ import {
   PROFESSION_COOLDOWNS,
   PROFESSION_EXTRA_AH_IDS,
   PROFESSIONS_CATALOG
-} from './data/professions.js?v=20261230a';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261228a';
+} from './data/professions.js?v=20261230b';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261230b';
 import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261229a';
 
 // Sistema vectorial monocromo propio (cero emojis genéricos de Windows/WhatsApp)
