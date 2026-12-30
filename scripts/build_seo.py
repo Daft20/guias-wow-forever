@@ -969,6 +969,18 @@ def build() -> None:
 
     section_pages = [
         (
+            "profesiones",
+            "Qué Profesión Da Más Oro en WoW Forever (Ganancias vs Trampas AH) | DaftPlay",
+            "Calculadora en vivo de profesiones en WoW Forever: enfriamientos de 1 clic (Tela lunar, Tierra a Vida, Arcanita, Sal refinada), qué recetas ganan oro y cuáles dan pérdidas con precios reales de subasta y Auctionator.",
+            "Profesiones y Oro Real en WoW Forever (Ganancias vs Trampas AH)",
+            "../#profesiones",
+            "Abrir calculadora de Profesiones en vivo (8 reinos + Auctionator) →",
+            '<a class="cta-sec" href="../oro-60/">Ver Oro Neto por Clase Nv. 60 →</a>',
+            "profesiones wow forever, mejor profesion oro wow forever, tela lunar arcanita wow forever, sal refinada peleteria wow forever, subasta wow forever, calculadora profesiones wow forever",
+            '<div class="card"><h2>Enfriamientos de 1 Clic y Trampas Actuales</h2><p>Compara el coste real de materiales frente a la venta neta menos el 5 % de comisión de la Casa de Subastas en los 8 reinos en vivo o subiendo tu propio Auctionator.lua.</p><ul><li><b>Sastrería:</b> Tela lunar (CD 96 h) + Bolsa de tela lunar 16 casillas.</li><li><b>Alquimia:</b> Tierra a Vida (CD 24 h) y Arcanita (CD 48 h); cuidado con Frascos y Poción de Maná Mayor.</li><li><b>Peletería:</b> Vende tu Sal refinada CRUDA (CD 72 h); convertirla en Pellejo curado o Demosaurio hoy da pérdidas.</li><li><b>Minería y Herboristería:</b> Cosecha abundante 5/5 duplica Cristales arcanos y procs de Loto negro.</li></ul></div>',
+            [],
+        ),
+        (
             "legado",
             "Puntos de Legado en WoW Forever: Calculadora 16 Puntos y Ruta Rápida | DaftPlay",
             "Calculadora interactiva de Puntos de Legado (Ventana Y) en WoW Forever: 5 builds oficiales 16/16 en 1 clic (Leveo, Oro, Raids, PvP, Hardcore), ruta rápida sin trampas y Oso Espectral.",

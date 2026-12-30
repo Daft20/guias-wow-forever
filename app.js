@@ -37,6 +37,12 @@ import {
   LEGACY_CHALLENGE_GROUPS,
   LEGACY_REWARD_TRACK
 } from './data/legacy.js?v=20261229a';
+import {
+  PROFESSION_ORDER,
+  PROFESSION_COOLDOWNS,
+  PROFESSION_EXTRA_AH_IDS,
+  PROFESSIONS_CATALOG
+} from './data/professions.js?v=20261230a';
 import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261228a';
 import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261229a';
 
@@ -256,6 +262,10 @@ const state = {
     clase: 'Mago',
     routeId: 'mago-bancal-creador'
   },
+  professions: {
+    selected: 'Sastrería',
+    useLegacy: true
+  },
   legacy: {
     presetId: 'leveo-alts',
     points: { ...LEGACY_PRESETS[0].points },
@@ -317,6 +327,7 @@ function getAllTrackedAhIds() {
   (CAMPFIRE_OBJECTS || []).forEach(it => { if (it?.id) ids.add(Number(it.id)); });
   (getAllTrackedEnchantAndWeaponIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
   (getAllGoldFarmAhIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
+  (PROFESSION_EXTRA_AH_IDS || []).forEach(id => { if (id) ids.add(Number(id)); });
   return [...ids].filter(n => n > 0).sort((a, b) => a - b);
 }
 
@@ -391,6 +402,7 @@ async function refreshActiveAhPricesLive() {
   liveAhStatusMsg = isEn ? 'Checking latest snapshot...' : 'Comprobando precios...';
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
 
   try {
@@ -419,6 +431,7 @@ async function refreshActiveAhPricesLive() {
           : `Actualizando ${i + 1}/${chunks.length}...`;
         if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
         if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+        if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
         const url = `${FOREVER_AH_API}/houses/${houseKey}/market?ids=${chunks[i].join(',')}&limit=200`;
         const resp = await fetch(url);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -453,11 +466,13 @@ async function refreshActiveAhPricesLive() {
     liveAhBusy = false;
     if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
     if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+    if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
     setTimeout(() => {
       liveAhStatusMsg = '';
       liveAhStatusTone = '';
       const btn = document.getElementById('refreshLiveAhBtn');
       const gbtn = document.getElementById('goldRefreshAhBtn');
+      const pbtn = document.getElementById('profRefreshAhBtn');
       if (btn && !liveAhBusy) {
         btn.classList.remove('is-ok', 'is-err', 'is-loading');
         btn.textContent = state.lang === 'en' ? '↻ Refresh prices' : '↻ Actualizar precios';
@@ -465,6 +480,10 @@ async function refreshActiveAhPricesLive() {
       if (gbtn && !liveAhBusy) {
         gbtn.classList.remove('is-ok', 'is-err', 'is-loading');
         gbtn.textContent = state.lang === 'en' ? '↻ Refresh AH' : '↻ Actualizar AH';
+      }
+      if (pbtn && !liveAhBusy) {
+        pbtn.classList.remove('is-ok', 'is-err', 'is-loading');
+        pbtn.textContent = state.lang === 'en' ? '↻ Refresh AH' : '↻ Actualizar AH';
       }
     }, 3500);
   }
@@ -633,6 +652,7 @@ function toggleLang() {
   if (state.activeDungeon && !el.dungeonModal?.classList.contains('hidden')) openDungeonModal(state.activeDungeon);
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
   if (!el.calcView?.classList.contains('hidden')) {
     const curHash = location.hash || '';
@@ -662,6 +682,7 @@ function toggleTheme() {
   renderCatalog();
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
+  if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
 }
 
@@ -714,6 +735,8 @@ const el = {
   consumesView: document.getElementById('consumesView'),
   goldFarmsView: document.getElementById('goldFarmsView'),
   goldFarmsBody: document.getElementById('goldFarmsBody'),
+  professionsView: document.getElementById('professionsView'),
+  professionsBody: document.getElementById('professionsBody'),
   legacyView: document.getElementById('legacyView'),
   legacyBody: document.getElementById('legacyBody'),
   calcView: document.getElementById('calcView'),
@@ -725,6 +748,10 @@ const el = {
   openConsumesBtn: document.getElementById('openConsumesBtn'),
   openGoldBtn: document.getElementById('openGoldBtn'),
   closeGoldBtn: document.getElementById('closeGoldBtn'),
+  openProfessionsBtn: document.getElementById('openProfessionsBtn'),
+  closeProfessionsBtn: document.getElementById('closeProfessionsBtn'),
+  switchGoldToProfBtn: document.getElementById('switchGoldToProfBtn'),
+  switchProfToGoldBtn: document.getElementById('switchProfToGoldBtn'),
   openLegacyBtn: document.getElementById('openLegacyBtn'),
   closeLegacyBtn: document.getElementById('closeLegacyBtn'),
   closeConsumesBtn: document.getElementById('closeConsumesBtn'),
@@ -734,6 +761,7 @@ const el = {
   detailEnchantsBtn: document.getElementById('detailEnchantsBtn'),
   toolConsumesBtn: document.getElementById('toolConsumesBtn'),
   toolGoldBtn: document.getElementById('toolGoldBtn'),
+  toolProfessionsBtn: document.getElementById('toolProfessionsBtn'),
   toolLegacyBtn: document.getElementById('toolLegacyBtn'),
   goldTalentModal: document.getElementById('goldTalentModal'),
   goldTalentModalTitle: document.getElementById('goldTalentModalTitle'),
@@ -830,6 +858,7 @@ function syncNavActive(mode) {
   el.navHomeBtn?.classList.toggle('active', mode === 'home' && !hasActiveCatalogFilters());
   el.openConsumesBtn?.classList.toggle('active', mode === 'consumes');
   el.openGoldBtn?.classList.toggle('active', mode === 'gold');
+  el.openProfessionsBtn?.classList.toggle('active', mode === 'professions');
   el.openLegacyBtn?.classList.toggle('active', mode === 'legacy');
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
   el.openCalcBtn?.classList.toggle('active', mode === 'calc');
@@ -837,7 +866,7 @@ function syncNavActive(mode) {
     const key = b.dataset.mnav;
     const on = (key === 'home' && (mode === 'home' || mode === 'guide'))
       || (key === 'consumes' && mode === 'consumes')
-      || (key === 'gold' && mode === 'gold')
+      || (key === 'gold' && (mode === 'gold' || mode === 'professions'))
       || (key === 'legacy' && mode === 'legacy')
       || (key === 'dungeons' && mode === 'dungeons')
       || (key === 'calc' && mode === 'calc');
@@ -1063,6 +1092,10 @@ function applyRouteFromLocation() {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
     openGoldFarmsView({ clase: p.get('c') || undefined, routeId: p.get('r') || undefined }, true);
+  } else if (h.startsWith('#profesiones')) {
+    const qIdx = h.indexOf('?');
+    const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
+    openProfessionsView({ prof: p.get('p') || undefined }, true);
   } else if (h.startsWith('#legado')) {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
@@ -1132,9 +1165,10 @@ async function init() {
   if (location.hash) applyRouteFromLocation();
   else saveCatalogFilterState();
   fetchStaticLiveAhJson(false).then(changed => {
-    if (changed && el.consumesView && !el.consumesView.classList.contains('hidden')) {
-      renderConsumesView();
-    }
+    if (!changed) return;
+    if (el.consumesView && !el.consumesView.classList.contains('hidden')) renderConsumesView();
+    if (el.goldFarmsView && !el.goldFarmsView.classList.contains('hidden')) renderGoldFarmsView();
+    if (el.professionsView && !el.professionsView.classList.contains('hidden')) renderProfessionsView();
   });
   window.addEventListener('popstate', applyRouteFromLocation);
   window.addEventListener('hashchange', applyRouteFromLocation);
@@ -1567,6 +1601,11 @@ function bindEvents() {
   el.openGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
   el.toolGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.clase !== 'all' ? { clase: state.clase } : {}));
   el.closeGoldBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.openProfessionsBtn?.addEventListener('click', () => openProfessionsView({}));
+  el.toolProfessionsBtn?.addEventListener('click', () => openProfessionsView({}));
+  el.closeProfessionsBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.switchGoldToProfBtn?.addEventListener('click', () => openProfessionsView({}));
+  el.switchProfToGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
   el.openLegacyBtn?.addEventListener('click', () => openLegacyView({}));
   el.toolLegacyBtn?.addEventListener('click', () => openLegacyView({}));
   el.closeLegacyBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
@@ -1905,6 +1944,7 @@ function openDungeonsView(fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -2149,6 +2189,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -2252,6 +2293,7 @@ function closeToCatalogKeepFilters(fromPop = false) {
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -2287,6 +2329,7 @@ function resetToCleanHome(fromPop = false) {
   el.detailView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -2517,6 +2560,312 @@ function calcGoldRouteEconomy(route, prices) {
   return { consRows, consCopper, repairCopper, netBaseCopper, netMaxCopper, mountHours, trapInfo };
 }
 
+function openProfessionsView(opts = {}, fromPop = false) {
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  if (!state.consumes.customAh) loadSavedCustomAh();
+  const pick = opts.prof && PROFESSIONS_CATALOG[opts.prof]
+    ? opts.prof
+    : (Object.keys(PROFESSIONS_CATALOG).find(k => PROFESSIONS_CATALOG[k].id === opts.prof) || state.professions.selected || 'Sastrería');
+  state.professions.selected = PROFESSIONS_CATALOG[pick] ? pick : 'Sastrería';
+  document.body.dataset.themeClass = '';
+  syncNavActive('professions');
+  stopDetailVideo();
+  const hash = `#profesiones?p=${encodeURIComponent(PROFESSIONS_CATALOG[state.professions.selected].id)}`;
+  if (!fromPop && location.hash !== hash) history.pushState(null, '', hash);
+  el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
+  el.goldFarmsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.professionsView?.classList.remove('hidden');
+  renderProfessionsView();
+  trackEvent(`seccion/profesiones/${PROFESSIONS_CATALOG[state.professions.selected].id}`, `Profesiones ${state.professions.selected}`);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function getProfPrice(ahPrices, fallbackPrices, id, fallback = 0) {
+  if (!id) return { copper: fallback, live: false };
+  const k = String(id);
+  const hit = ahPrices?.[k];
+  if (Array.isArray(hit) && hit[0] > 0) return { copper: Number(hit[0]), live: true };
+  if (typeof hit === 'number' && hit > 0) return { copper: Number(hit), live: true };
+  const fb = fallbackPrices?.[k];
+  if (Array.isArray(fb) && fb[0] > 0) return { copper: Number(fb[0]), live: false };
+  return { copper: fallback, live: false };
+}
+
+function formatSignedCoins(netCopper, lang = 'es') {
+  const sign = netCopper >= 0 ? '+ ' : '− ';
+  return `${sign}${formatCoinsHtml(Math.abs(Math.round(netCopper)), lang)}`;
+}
+
+function renderProfessionsView() {
+  if (!el.professionsBody) return;
+  const isEn = state.lang === 'en';
+  const lang = state.lang;
+  const cs = state.consumes;
+  const ah = getActiveAhSnapshot();
+  const prices = ah?.prices || {};
+  const fbPrices = cs.ahFaction === 'A'
+    ? (AH_MARKETS.us_pvp_a?.prices || AH_MARKETS.daft_pvp_a?.prices || {})
+    : (AH_MARKETS.us_pvp_h?.prices || AH_MARKETS.daft_pve_h?.prices || {});
+  const useLeg = !!state.professions.useLegacy;
+  const selectedKey = PROFESSIONS_CATALOG[state.professions.selected] ? state.professions.selected : 'Sastrería';
+  const prof = PROFESSIONS_CATALOG[selectedKey];
+  const ahUpdated = ah?.updated ? ah.updated.slice(0, 10) : '';
+
+  // Calcular Radar "Oro por 1 Clic" en vivo
+  const cdCardsData = PROFESSION_COOLDOWNS.map(cd => {
+    if (cd.isEssenceAvg) {
+      const vals = cd.essenceIds.map(eid => getProfPrice(prices, fbPrices, eid, 25000).copper).filter(v => v > 0);
+      const avg = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : 30000;
+      const net = avg * 3 * 0.95; // 2 a 4 -> media 3 esencias
+      return { cd, net, perDay: net * (24 / cd.cdHours), cost: 0, sale: avg * 3, trapDiff: null, isDisabledLegacy: !useLeg };
+    }
+    const sale = getProfPrice(prices, fbPrices, cd.outputId, cd.fallbackSale || 0).copper * (cd.outputQty || 1);
+    const cost = (cd.vendorCopper || 0) + (cd.mats || []).reduce((acc, m) => acc + getProfPrice(prices, fbPrices, m.id, m.fallback || 0).copper * (m.qty || 1), 0);
+    const net = sale * 0.95 - cost;
+    let trapDiff = null;
+    if (cd.trapCompareId) {
+      const trapSale = getProfPrice(prices, fbPrices, cd.trapCompareId, cd.fallbackTrapSale || 0).copper;
+      trapDiff = trapSale * 0.95 - sale * 0.95;
+    }
+    return { cd, net, perDay: net * (24 / cd.cdHours), cost, sale, trapDiff, isDisabledLegacy: false };
+  }).sort((a, b) => b.perDay - a.perDay);
+
+  const cdHtml = cdCardsData.map((row, idx) => {
+    const { cd, net, perDay, trapDiff, isDisabledLegacy } = row;
+    const isBest = idx === 0 && !isDisabledLegacy;
+    return `
+      <div class="prof-cd-card ${isBest ? 'is-best' : ''}" style="${isDisabledLegacy ? 'opacity:0.52' : ''}">
+        <div class="prof-cd-top">
+          <img src="${cd.icon}" alt="" loading="lazy" />
+          <div style="min-width:0">
+            <div class="prof-cd-name">${isEn ? cd.nameEn : cd.nameEs}</div>
+            <div class="prof-cd-meta">${isEn ? cd.cdLabelEn : cd.cdLabelEs} · ${cd.prof}</div>
+          </div>
+        </div>
+        <div class="prof-cd-net ${net < 0 ? 'is-neg' : ''}">${isDisabledLegacy ? (isEn ? 'Legacy OFF' : 'Legado OFF') : formatSignedCoins(net, lang)}</div>
+        <div class="prof-cd-day">${isDisabledLegacy ? (isEn ? 'Enable Y-perks above' : 'Activa Legado arriba') : `~${formatCoinsHtml(Math.round(perDay), lang)} / ${isEn ? 'day' : 'día'}`}</div>
+        ${trapDiff !== null ? `<div class="prof-cd-trap">✕ ${isEn ? cd.trapCompareNameEn : cd.trapCompareNameEs}: ${trapDiff < 0 ? '−' : '+'}${isEn ? Math.abs(trapDiff / 10000).toFixed(1) : Math.abs(trapDiff / 10000).toFixed(1).replace('.', ',')}${isEn ? 'g' : 'o'}</div>` : ''}
+        <div class="prof-cd-note">${isEn ? cd.noteEn : cd.noteEs}</div>
+      </div>
+    `;
+  }).join('');
+
+  const pickerHtml = PROFESSION_ORDER.map(k => {
+    const p = PROFESSIONS_CATALOG[k];
+    const active = k === selectedKey;
+    return `
+      <button class="prof-tab ${active ? 'active' : ''}" data-prof-pick="${k}" type="button" role="tab" aria-selected="${active}">
+        <img src="${p.icon}" alt="" loading="lazy" />
+        <span class="prof-tab-copy">
+          <strong>${isEn ? p.nameEn : p.nameEs}</strong>
+          <span class="prof-tier-badge t-${p.tier}">${isEn ? p.tierLabelEn : p.tierLabelEs}</span>
+        </span>
+      </button>
+    `;
+  }).join('');
+
+  const renderRecList = (items, kind) => (items || []).map(it => {
+    if (it.customNetTextEs) {
+      const hasPrice = !!it.outputId;
+      const sale = hasPrice ? getProfPrice(prices, fbPrices, it.outputId, it.fallbackSale || 0).copper : 0;
+      return `
+        <div class="prof-rec-card">
+          <div class="prof-rec-top">
+            <div class="prof-rec-left">
+              <img src="${it.icon}" alt="" loading="lazy" />
+              <div style="min-width:0">
+                <div class="prof-rec-name">${isEn ? it.nameEn : it.nameEs}</div>
+                <div class="prof-rec-mats">${isEn ? it.customSubEn : it.customSubEs}</div>
+              </div>
+            </div>
+            <span class="prof-rec-net ${kind === 'bad' ? 'is-neg' : 'is-info'}">${isEn ? it.customNetTextEn : it.customNetTextEs}</span>
+          </div>
+          ${hasPrice ? `<div class="prof-math-strip"><span>${isEn ? 'Unit AH:' : 'Precio AH:'} <strong>${formatCoinsHtml(sale, lang)}</strong></span></div>` : ''}
+          <p class="prof-rec-note">${isEn ? it.noteEn : it.noteEs}</p>
+        </div>
+      `;
+    }
+    const mult = (useLeg && it.legacyFactor) ? it.legacyFactor : 1;
+    const rawSale = getProfPrice(prices, fbPrices, it.outputId, it.fallbackSale || 0).copper * (it.outputQty || 1);
+    const sale = rawSale * mult;
+    const matCost = (it.mats || []).reduce((acc, m) => acc + getProfPrice(prices, fbPrices, m.id, m.fallback || 0).copper * (m.qty || 1), 0);
+    const totalCost = matCost + (it.vendorCopper || 0);
+    const net = (it.mats && it.mats.length > 0) || (it.vendorCopper || 0) > 0
+      ? (sale * 0.95 - totalCost)
+      : sale * 0.95;
+    const matSummary = (it.mats || []).length
+      ? (it.mats || []).map(m => isEn ? m.labelEn : m.labelEs).join(' + ')
+      : (isEn ? 'Direct drop / gather (0 mat cost)' : 'Recolección o desencantado directo (coste 0)');
+    const negCls = net >= 0 ? 'is-pos' : 'is-neg';
+    return `
+      <div class="prof-rec-card">
+        <div class="prof-rec-top">
+          <div class="prof-rec-left">
+            <img src="${it.icon}" alt="" loading="lazy" />
+            <div style="min-width:0">
+              <div class="prof-rec-name">${isEn ? it.nameEn : it.nameEs}</div>
+              <div class="prof-rec-mats">${matSummary}</div>
+            </div>
+          </div>
+          <span class="prof-rec-net ${negCls}">${formatSignedCoins(net, lang)}</span>
+        </div>
+        <div class="prof-math-strip">
+          ${totalCost > 0 ? `<span>${isEn ? 'Cost:' : 'Coste:'} <strong>${formatCoinsHtml(Math.round(totalCost), lang)}</strong></span>` : ''}
+          <span>${isEn ? 'Sale (−5%):' : 'Venta (−5%):'} <strong>${formatCoinsHtml(Math.round(sale * 0.95), lang)}</strong></span>
+          ${useLeg && it.legacyFactor ? `<span style="color:#7dd3fc">×${it.legacyFactor} ${isEn ? 'Legacy' : 'Legado'}</span>` : ''}
+        </div>
+        <p class="prof-rec-note">${isEn ? it.noteEn : it.noteEs}</p>
+      </div>
+    `;
+  }).join('');
+
+  el.professionsBody.innerHTML = `
+    <article class="prof-shell">
+      <header class="prof-hero">
+        <div>
+          <div class="eyebrow" style="color:#34d399">${isEn ? 'Live Auction House Economy · WoW Forever 1.60.1' : 'Economía Real de Subasta · WoW Forever 1.60.1'}</div>
+          <h2>${isEn ? 'Professions & Real Profit Calculator (vs Traps)' : 'Profesiones y Oro Real (Ganancias vs Trampas)'}</h2>
+          <p>${isEn
+            ? 'Checks real material costs against auction sale prices minus the 5% AH cut. Switch between all 8 live realms, Daft local Auctionator scans, or upload your own Auctionator.lua.'
+            : 'Compara el coste real de materiales frente a la venta neta menos el 5 % de comisión. Cambia en 1 clic entre los 8 reinos en vivo, nuestro Auctionator Daft o sube tu propio Auctionator.lua.'}</p>
+        </div>
+        <button id="profLegacyToggleBtn" class="prof-legacy-toggle ${useLeg ? 'is-on' : ''}" type="button">
+          <span class="prof-legacy-dot"></span>
+          <span>${isEn ? 'Legacy Perks (Y):' : 'Legado (Tecla Y):'} ${useLeg ? 'ON' : 'OFF'}</span>
+        </button>
+      </header>
+
+      <div class="prof-ah-dock">
+        <div class="prof-ah-row">
+          <div class="prof-ah-group">
+            <button class="chip ${cs.ahMarket === 'us_pvp' ? 'active' : ''}" data-prof-mkt="us_pvp" type="button">US · PvP</button>
+            <button class="chip ${cs.ahMarket === 'us_norm' ? 'active' : ''}" data-prof-mkt="us_norm" type="button">US · PvE</button>
+            <button class="chip ${cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-prof-mkt="eu_pvp" type="button">EU · PvP</button>
+            <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-prof-mkt="eu_norm" type="button">EU · PvE</button>
+            <button class="chip ${cs.ahMarket === 'daft_local' ? 'active' : ''}" data-prof-mkt="daft_local" type="button">Auctionator Daft</button>
+            ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-prof-mkt="custom" type="button">✓ ${cs.customAhRealm}</button>` : ''}
+          </div>
+          <div class="prof-ah-group">
+            <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-prof-fac="H" type="button">${isEn ? 'Horde' : 'Horda'}</button>
+            <button class="chip ${cs.ahFaction === 'A' ? 'active' : ''}" data-prof-fac="A" type="button">${isEn ? 'Alliance' : 'Alianza'}</button>
+            <button id="profRefreshAhBtn" class="ah-refresh-btn ${liveAhBusy ? 'is-loading' : ''} ${liveAhStatusTone === 'ok' ? 'is-ok' : ''} ${liveAhStatusTone === 'err' ? 'is-err' : ''}" type="button" ${liveAhBusy ? 'disabled' : ''}>${liveAhStatusMsg || (isEn ? '↻ Refresh AH' : '↻ Actualizar AH')}</button>
+            <label class="ah-upload-btn">
+              ${svgIc('upload', 13)}<span>${isEn ? 'Upload Auctionator.lua' : 'Subir Auctionator.lua'}</span>
+              <input id="profAuctionatorInput" type="file" accept=".lua" style="display:none" />
+            </label>
+          </div>
+        </div>
+        ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'prices loaded' : 'precios cargados'}${ahUpdated ? ` · ${ahUpdated}` : ''} · ${isEn ? 'Formula: (Sale × 0.95) − Mats − NPC' : 'Fórmula: (Venta × 0,95) − Materiales − NPC'}</div>` : ''}
+      </div>
+
+      <section style="display:flex;flex-direction:column;gap:10px">
+        <div class="prof-sec-head">
+          <h3>${isEn ? '1-Click Cooldown Radar (Sorted by Gold / Day)' : 'Radar «Oro por 1 Clic» (Ordenado por Oro / Día)'}</h3>
+          <span>${isEn ? 'Zero farming required · Log in, click, list' : 'Sin farmear horas · Entras, haces clic y publicas'}</span>
+        </div>
+        <div class="prof-cd-grid">${cdHtml}</div>
+      </section>
+
+      <section style="display:flex;flex-direction:column;gap:12px">
+        <div class="prof-sec-head">
+          <h3>${isEn ? 'Inspect Any Profession in 1 Click' : 'Revisa Cada Profesión en 1 Clic'}</h3>
+          <span>${isEn ? 'Green = real profit · Red = classic traps losing gold today' : 'Verde = margen real · Rojo = recetas trampa que pierden oro hoy'}</span>
+        </div>
+        <div class="prof-picker" role="tablist">${pickerHtml}</div>
+
+        <div class="prof-detail-head">
+          <div class="prof-detail-id">
+            <img src="${prof.icon}" alt="" />
+            <div>
+              <h3>${isEn ? prof.nameEn : prof.nameEs}</h3>
+              <p>${isEn ? prof.verdictEn : prof.verdictEs}</p>
+            </div>
+          </div>
+          <span class="prof-mode-chip">${isEn ? prof.modeEn : prof.modeEs}</span>
+        </div>
+
+        <div class="prof-compare-grid">
+          <div class="prof-col is-good">
+            <div class="prof-col-title">${svgIc('trendingUp', 14)}<span>${isEn ? 'What Makes Real Gold Today' : 'Lo Que Sí Da Oro Hoy'}</span></div>
+            ${renderRecList(prof.profitable, 'good')}
+          </div>
+          <div class="prof-col is-bad">
+            <div class="prof-col-title">${svgIc('alert', 14)}<span>${isEn ? 'Traps Losing Gold Right Now' : 'La Trampa Que Da Pérdidas'}</span></div>
+            ${renderRecList(prof.traps, 'bad')}
+          </div>
+        </div>
+
+        <div class="prof-meta-foot">
+          <div class="prof-meta-box">
+            <small>${isEn ? 'Best Pairing' : 'Mejor Pareja Recomendada'}</small>
+            <strong>${isEn ? prof.bestPairEn : prof.bestPairEs}</strong>
+          </div>
+          <div class="prof-meta-box">
+            <small>${isEn ? 'Forever 1.60 Camp / Bonus' : 'Campamento / Bono Forever 1.60'}</small>
+            <strong>${isEn ? prof.campEn : prof.campEs}</strong>
+          </div>
+        </div>
+      </section>
+    </article>
+  `;
+
+  el.professionsBody.querySelector('#profLegacyToggleBtn')?.addEventListener('click', () => {
+    state.professions.useLegacy = !state.professions.useLegacy;
+    renderProfessionsView();
+  });
+  el.professionsBody.querySelectorAll('[data-prof-mkt]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.consumes.ahMarket = btn.dataset.profMkt;
+      renderProfessionsView();
+    });
+  });
+  el.professionsBody.querySelectorAll('[data-prof-fac]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.consumes.ahFaction = btn.dataset.profFac;
+      renderProfessionsView();
+    });
+  });
+  el.professionsBody.querySelector('#profRefreshAhBtn')?.addEventListener('click', () => {
+    refreshActiveAhPricesLive();
+  });
+  el.professionsBody.querySelector('#profAuctionatorInput')?.addEventListener('change', async e => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const txt = await file.text();
+      const parsed = parseAuctionatorLua(txt, getAllTrackedAhIds());
+      if (parsed && parsed.prices && Object.keys(parsed.prices).length > 0) {
+        state.consumes.customAh = parsed.prices;
+        state.consumes.customAhRealm = parsed.realm || 'Auctionator';
+        state.consumes.customAhUpdated = new Date().toISOString();
+        state.consumes.ahMarket = 'custom';
+        try {
+          localStorage.setItem('daft-custom-ah', JSON.stringify({
+            prices: parsed.prices,
+            realm: state.consumes.customAhRealm,
+            updated: state.consumes.customAhUpdated
+          }));
+        } catch {}
+        renderProfessionsView();
+      }
+    } catch {}
+  });
+  el.professionsBody.querySelectorAll('[data-prof-pick]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const pk = btn.dataset.profPick;
+      if (!PROFESSIONS_CATALOG[pk]) return;
+      state.professions.selected = pk;
+      history.replaceState(null, '', `#profesiones?p=${encodeURIComponent(PROFESSIONS_CATALOG[pk].id)}`);
+      renderProfessionsView();
+    });
+  });
+}
+
 function openGoldFarmsView(opts = {}, fromPop = false) {
   if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
   if (!state.consumes.customAh) loadSavedCustomAh();
@@ -2540,6 +2889,7 @@ function openGoldFarmsView(opts = {}, fromPop = false) {
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.goldFarmsView?.classList.remove('hidden');
   renderGoldFarmsView();
   trackEvent(`seccion/oro60/${nextCls}`, `Oro 60 ${nextCls}`);
@@ -2668,6 +3018,7 @@ function openLegacyView(opts = {}, fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -3603,6 +3954,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   }
   el.catalogView.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -4786,6 +5138,7 @@ function openGuide(guide, fromPop = false, initialTab = 'completa') {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');

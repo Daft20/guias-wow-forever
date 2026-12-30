@@ -55,8 +55,8 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261229b" />
-  <link rel="stylesheet" href="mobile.css?v=20261229b" media="(max-width: 720px)" />
+  <link rel="stylesheet" href="styles.css?v=20261230a" />
+  <link rel="stylesheet" href="mobile.css?v=20261230a" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function () {
       var isLocal = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) || location.protocol === 'file:';
@@ -95,6 +95,7 @@
           <button id="navHomeBtn" class="btn-glass" type="button" data-i18n="navHome">Inicio</button>
           <button id="openConsumesBtn" class="btn-glass" type="button" data-i18n="navConsumes">Consumibles</button>
           <button id="openGoldBtn" class="btn-glass btn-gold-nav" type="button" data-i18n="navGold">Oro 60</button>
+          <button id="openProfessionsBtn" class="btn-glass btn-prof-nav" type="button" data-i18n="navProfessions">Profesiones</button>
           <button id="openLegacyBtn" class="btn-glass btn-legacy-nav" type="button" data-i18n="navLegacy">Legado (16)</button>
           <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">Mazmorras (34)</button>
           <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">Hotfixes</span></button>
@@ -170,6 +171,13 @@
             <span class="tool-copy">
               <strong data-i18n="tbGoldTitle">Farmeo de Oro 60 (Por Clase)</strong>
               <span data-i18n="tbGoldDesc">Oro neto en vivo, esfuerzo, ropa y build fija en 1 clic</span>
+            </span>
+          </button>
+          <button class="tool-card featured-prof" id="toolProfessionsBtn" type="button">
+            <img class="tool-ic" src="assets/iconos/profesiones/mat_mooncloth.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbProfTitle">Profesiones y Oro Real (AH)</strong>
+              <span data-i18n="tbProfDesc">Qué da oro hoy vs trampas en vivo + tu Auctionator</span>
             </span>
           </button>
           <button class="tool-card featured-legacy" id="toolLegacyBtn" type="button">
@@ -374,10 +382,26 @@
 
     <!-- ================= VISTA FARMEO DE ORO 60 (1 CLIC) ================= -->
     <section id="goldFarmsView" class="hidden view-enter">
-      <div class="detail-top">
+      <div class="detail-top gold-hub-top">
         <button id="closeGoldBtn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+        <div class="gold-mode-switch" role="tablist" aria-label="Calculadoras de Oro">
+          <button class="btn-glass active" type="button" aria-selected="true" data-i18n="goldModeClass">Oro por Clase (Mazmorras)</button>
+          <button id="switchGoldToProfBtn" class="btn-glass" type="button" aria-selected="false" data-i18n="goldModeProf">Profesiones y Subasta →</button>
+        </div>
       </div>
       <div id="goldFarmsBody"></div>
+    </section>
+
+    <!-- ================= VISTA PROFESIONES Y ORO REAL (AH EN VIVO + AUCTIONATOR) ================= -->
+    <section id="professionsView" class="hidden view-enter">
+      <div class="detail-top gold-hub-top">
+        <button id="closeProfessionsBtn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+        <div class="gold-mode-switch" role="tablist" aria-label="Calculadoras de Oro">
+          <button id="switchProfToGoldBtn" class="btn-glass" type="button" aria-selected="false" data-i18n="goldModeClassLink">← Oro por Clase (Mazmorras)</button>
+          <button class="btn-glass active" type="button" aria-selected="true" data-i18n="goldModeProfActive">Profesiones y Subasta</button>
+        </div>
+      </div>
+      <div id="professionsBody"></div>
     </section>
 
     <!-- ================= VISTA SISTEMA DE LEGADO (VENTANA Y · 16 PUNTOS) ================= -->
@@ -505,6 +529,7 @@
         <a href="guias/sacerdote/">Guía Sacerdote</a>
         <a href="consumibles/">Consumibles y Acampada</a>
         <a href="oro-60/">Oro Neto Nv. 60</a>
+        <a href="profesiones/">Profesiones y Subasta</a>
         <a href="legado/">Puntos de Legado (16)</a>
         <a href="encantamientos/">Encantamientos y Armas 1–60</a>
         <a href="mazmorras/">34 Mazmorras</a>
@@ -661,6 +686,6 @@
     <button type="button" data-mnav="calc"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg></span>Talentos</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261229b"></script>
+  <script type="module" src="app.js?v=20261230b"></script>
 </body>
 </html>

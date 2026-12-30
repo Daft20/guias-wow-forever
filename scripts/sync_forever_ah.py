@@ -60,6 +60,19 @@ def extract_target_ids() -> list[int]:
                     ids.add(int(am.group(1)))
                 elif wm:
                     ids.add(int(wm.group(1)))
+    ppath = WEB_ROOT / "data" / "professions.js"
+    if ppath.exists():
+        txt = ppath.read_text(encoding="utf-8")
+        pm = re.search(r"export const PROFESSION_EXTRA_AH_IDS = \[(.*?)\];", txt, re.S)
+        if pm:
+            ids.update(int(x) for x in re.findall(r"\b(\d{2,7})\b", pm.group(1)))
+        ids.update(int(x) for x in re.findall(r'\boutputId["\']?\s*:\s*(\d{2,7})\b', txt))
+        ids.update(int(x) for x in re.findall(r'\btrapCompareId["\']?\s*:\s*(\d{2,7})\b', txt))
+        ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
+    gpath = WEB_ROOT / "data" / "gold-farms.js"
+    if gpath.exists():
+        txt = gpath.read_text(encoding="utf-8")
+        ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
     return sorted(ids)
 
 

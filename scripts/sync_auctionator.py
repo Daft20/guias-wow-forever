@@ -86,14 +86,20 @@ def cbor_read(buf: bytes, pos: int = 0):
 
 def extract_target_ids():
     ids = set()
-    for fname in ("consumables.js", "enchants.js"):
+    for fname in ("consumables.js", "enchants.js", "professions.js", "gold-farms.js"):
         fpath = WEB_ROOT / "data" / fname
         if fpath.exists():
             txt = fpath.read_text(encoding="utf-8")
             ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
             ids.update(int(x) for x in re.findall(r'\bahId["\']?\s*:\s*(\d{2,7})\b', txt))
+            ids.update(int(x) for x in re.findall(r'\boutputId["\']?\s*:\s*(\d{2,7})\b', txt))
+            ids.update(int(x) for x in re.findall(r'\btrapCompareId["\']?\s*:\s*(\d{2,7})\b', txt))
             if fname == "enchants.js":
                 ids.update(int(x) for x in re.findall(r'\bW\(\s*(\d{2,7})\s*,', txt))
+            if fname == "professions.js":
+                pm = re.search(r"export const PROFESSION_EXTRA_AH_IDS = \[(.*?)\];", txt, re.S)
+                if pm:
+                    ids.update(int(x) for x in re.findall(r"\b(\d{2,7})\b", pm.group(1)))
     return ids
 
 
