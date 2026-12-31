@@ -44,7 +44,23 @@ import {
   PROFESSIONS_CATALOG
 } from './data/professions.js?v=20261230b';
 import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261230b';
-import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261229a';
+import {
+  RUTA60_REALS_CAP,
+  RUTA60_REALS_KEY,
+  RUTA60_STEPS_KEY,
+  RUTA60_T05_KEY,
+  RUTA60_QUICK_OPENERS,
+  RUTA60_ONYXIA_BRIDGE,
+  RUTA60_DAILY_REALS_DUNGEONS,
+  RUTA60_PIX_PRICES,
+  RUTA60_T05_STAGES,
+  RUTA60_GOLD_ENGINES,
+  RUTA60_CLASSES,
+  RUTA60_PHASE1_RAIDS,
+  RUTA60_RAID_RULES,
+  getAllRuta60AhIds
+} from './data/ruta60.js?v=20261231d';
+import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261231a';
 
 // Sistema vectorial monocromo propio (cero emojis genéricos de Windows/WhatsApp)
 const UI_SVG = {
@@ -272,6 +288,17 @@ const state = {
     doneSteps: {},
     acctBuckets: { classes_27: 3, crafts_18: 6, pvp_12: 0, adv_raids_8: 3 }
   },
+  ruta60: {
+    clase: 'Mago',
+    stage: 'etapa1',
+    carouselIdx: 0,
+    sourceFilter: 'all',
+    walletReals: 0,
+    doneReals: {},
+    doneSteps: {},
+    doneT05: {},
+    loaded: false
+  },
   consumes: {
     mode: 'consumables',
     level: 20,
@@ -328,6 +355,7 @@ function getAllTrackedAhIds() {
   (getAllTrackedEnchantAndWeaponIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
   (getAllGoldFarmAhIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
   (PROFESSION_EXTRA_AH_IDS || []).forEach(id => { if (id) ids.add(Number(id)); });
+  (getAllRuta60AhIds() || []).forEach(id => { if (id) ids.add(Number(id)); });
   return [...ids].filter(n => n > 0).sort((a, b) => a - b);
 }
 
@@ -404,6 +432,7 @@ async function refreshActiveAhPricesLive() {
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
+  if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
 
   try {
     await fetchStaticLiveAhJson(true);
@@ -654,6 +683,7 @@ function toggleLang() {
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
+  if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
   if (!el.calcView?.classList.contains('hidden')) {
     const curHash = location.hash || '';
     const parsed = curHash.startsWith('#calculadora') ? parseCalcHash(curHash) : null;
@@ -684,6 +714,7 @@ function toggleTheme() {
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
+  if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
 }
 
 function matchConsumeSpec(clase, rawSpec = '') {
@@ -739,6 +770,8 @@ const el = {
   professionsBody: document.getElementById('professionsBody'),
   legacyView: document.getElementById('legacyView'),
   legacyBody: document.getElementById('legacyBody'),
+  ruta60View: document.getElementById('ruta60View'),
+  ruta60Body: document.getElementById('ruta60Body'),
   calcView: document.getElementById('calcView'),
   dungeonsView: document.getElementById('dungeonsView'),
   detailView: document.getElementById('detailView'),
@@ -754,6 +787,8 @@ const el = {
   switchProfToGoldBtn: document.getElementById('switchProfToGoldBtn'),
   openLegacyBtn: document.getElementById('openLegacyBtn'),
   closeLegacyBtn: document.getElementById('closeLegacyBtn'),
+  openRuta60Btn: document.getElementById('openRuta60Btn'),
+  closeRuta60Btn: document.getElementById('closeRuta60Btn'),
   closeConsumesBtn: document.getElementById('closeConsumesBtn'),
   consumesBody: document.getElementById('consumesBody'),
   consModeSwitch: document.getElementById('consModeSwitch'),
@@ -763,6 +798,7 @@ const el = {
   toolGoldBtn: document.getElementById('toolGoldBtn'),
   toolProfessionsBtn: document.getElementById('toolProfessionsBtn'),
   toolLegacyBtn: document.getElementById('toolLegacyBtn'),
+  toolRuta60Btn: document.getElementById('toolRuta60Btn'),
   goldTalentModal: document.getElementById('goldTalentModal'),
   goldTalentModalTitle: document.getElementById('goldTalentModalTitle'),
   goldTalentModalBody: document.getElementById('goldTalentModalBody'),
@@ -860,6 +896,7 @@ function syncNavActive(mode) {
   el.openGoldBtn?.classList.toggle('active', mode === 'gold');
   el.openProfessionsBtn?.classList.toggle('active', mode === 'professions');
   el.openLegacyBtn?.classList.toggle('active', mode === 'legacy');
+  el.openRuta60Btn?.classList.toggle('active', mode === 'ruta60');
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
   el.openCalcBtn?.classList.toggle('active', mode === 'calc');
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(b => {
@@ -1100,6 +1137,10 @@ function applyRouteFromLocation() {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
     openLegacyView({ presetId: p.get('p') || undefined, buildCode: p.get('b') || undefined }, true);
+  } else if (h.startsWith('#ruta60')) {
+    const qIdx = h.indexOf('?');
+    const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
+    openRuta60View({ clase: p.get('c') || undefined, stage: p.get('s') || undefined }, true);
   } else if (h.startsWith('#calculadora')) {
     const { cls, build } = parseCalcHash(h);
     openStandaloneCalc(TREE_REGISTRY[cls] ? cls : 'Mago', build, null, true);
@@ -1609,6 +1650,9 @@ function bindEvents() {
   el.openLegacyBtn?.addEventListener('click', () => openLegacyView({}));
   el.toolLegacyBtn?.addEventListener('click', () => openLegacyView({}));
   el.closeLegacyBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.openRuta60Btn?.addEventListener('click', () => openRuta60View(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
+  el.toolRuta60Btn?.addEventListener('click', () => openRuta60View(state.clase !== 'all' ? { clase: state.clase } : {}));
+  el.closeRuta60Btn?.addEventListener('click', () => closeToCatalogKeepFilters());
   el.closeGoldTalentBtn?.addEventListener('click', () => el.goldTalentModal?.classList.add('hidden'));
   el.goldTalentModal?.addEventListener('click', e => {
     if (e.target === el.goldTalentModal) el.goldTalentModal.classList.add('hidden');
@@ -1946,6 +1990,7 @@ function openDungeonsView(fromPop = false) {
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.remove('hidden');
@@ -2069,6 +2114,20 @@ function openDungeonModal(d) {
     ? (d.isShort ? `https://www.youtube.com/shorts/${d.youtubeId}` : `https://www.youtube.com/watch?v=${d.youtubeId}`)
     : null;
   const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
+  const realEntries = RUTA60_DAILY_REALS_DUNGEONS.filter(x => x.dungeonId === d.id);
+  const keyIcon = realEntries[0]?.icon || null;
+  const totalRealsEst = realEntries.reduce((a, x) => a + x.realsEst, 0);
+  const maxParty = (d.id === '28-cumbre-de-roca-negra-superior') ? (isEn ? '10 players · 5/h' : '10 jug. · 5/h') : (isEn ? '5 players · 5/h' : '5 jug. · 5/h');
+  const activeClsKey = (!el.ruta60View?.classList.contains('hidden') && RUTA60_CLASSES[state.ruta60.clase])
+    ? state.ruta60.clase
+    : (RUTA60_CLASSES[state.clase] ? state.clase : null);
+  const clsDrops = activeClsKey
+    ? (RUTA60_CLASSES[activeClsKey].sources || []).filter(s => !s.isAuction && s.dungeonId === d.id).flatMap(s => s.loot || [])
+    : [];
+  const maps = d.maps || [];
+  const firstMapSrc = maps[0]?.src || '';
+  const firstMapTitle = maps[0] ? (isEn ? (maps[0].titleEn || maps[0].title) : maps[0].title) : '';
+
   el.dungeonModalCard.innerHTML = `
     <div class="report-head dungeon-modal-head">
       <div class="dungeon-modal-title-wrap">
@@ -2088,39 +2147,84 @@ function openDungeonModal(d) {
       ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason dungeon-modal-reason">★ ${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
       <p class="dungeon-modal-lead">${dSummary}</p>
 
-      <div class="dungeon-info-grid">
-        <div class="dungeon-info-card">
-          <span class="dungeon-info-kicker">${svgIc('pin', 13)}${isEn ? 'Zone & Entrance' : 'Zona y entrada'}</span>
-          <p>${dZone}</p>
+      <div class="dng-facts-grid">
+        <div class="dng-fact-card">
+          <span class="dng-fact-ic">${svgIc('pin', 16)}</span>
+          <div class="dng-fact-copy">
+            <small>${isEn ? 'Zone & Entrance' : 'Zona y entrada'}</small>
+            <strong>${dZone}</strong>
+          </div>
         </div>
-        <div class="dungeon-info-card">
-          <span class="dungeon-info-kicker">${svgIc('key', 13)}${isEn ? 'Key / Prerequisite' : 'Llave / Prerrequisito'}</span>
-          <p>${dPrereq}</p>
+        <div class="dng-fact-card">
+          ${keyIcon
+            ? `<img src="${keyIcon}" alt="" class="dng-fact-img" />`
+            : `<span class="dng-fact-ic">${svgIc('key', 16)}</span>`}
+          <div class="dng-fact-copy">
+            <small>${isEn ? 'Key / Access' : 'Llave / Acceso'}</small>
+            <strong>${dPrereq}</strong>
+          </div>
+        </div>
+        <div class="dng-fact-card is-blue">
+          <img src="assets/iconos/ruta60/real_coin.jpg" alt="" class="dng-fact-img" />
+          <div class="dng-fact-copy">
+            <small>${isEn ? 'Daily Reals (52+)' : 'Reales diarios (52+)'}</small>
+            <strong>${totalRealsEst > 0 ? `+${totalRealsEst} ${isEn ? 'Reals / day' : 'Reales / día'}` : (isEn ? 'Leveling dungeon' : 'Mazmorra de subida')}</strong>
+          </div>
+        </div>
+        <div class="dng-fact-card">
+          <span class="dng-fact-ic">${svgIc('shield', 16)}</span>
+          <div class="dng-fact-copy">
+            <small>${isEn ? 'Party & Reset Cap' : 'Grupo y límite'}</small>
+            <strong>${maxParty}</strong>
+          </div>
         </div>
       </div>
 
-      ${d.maps?.length ? `
+      ${clsDrops.length ? `
+        <section class="dungeon-sec-block dng-cls-loot-box">
+          <div class="dungeon-sec-head">
+            <h4>${svgIc('star', 15)}${isEn ? `Key Drops Here for ${trClass(state.lang, activeClsKey)}` : `Botín clave aquí para ${trClass(state.lang, activeClsKey)}`}</h4>
+          </div>
+          <div class="dng-loot-strip">
+            ${clsDrops.map(it => `
+              <div class="dng-loot-pill">
+                <img src="${it.icon}" alt="" class="r60-it-ic is-${it.rarity || 'rare'}" />
+                <div>
+                  <strong class="is-${it.rarity || 'rare'}">${isEn ? it.nameEn : it.nameEs}</strong>
+                  <span>${isEn ? it.slotEn : it.slotEs}</span>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+      ` : ''}
+
+      ${maps.length ? `
         <section class="dungeon-sec-block">
           <div class="dungeon-sec-head">
-            <h4>${svgIc('map', 16)}${isEn ? 'Marked Maps & Visual References' : 'Mapas marcados y referencias visuales'}</h4>
-            <span>${isEn ? 'Tap any image to zoom full-screen' : 'Toca cualquier imagen para ampliar'}</span>
+            <h4>${svgIc('map', 16)}${isEn ? 'HD Interactive Map Viewer' : 'Visor HD de Mapas y Referencias'}</h4>
+            <span>${isEn ? 'Tap map to zoom full-screen' : 'Pulsa el mapa para ampliar en pantalla completa'}</span>
           </div>
-          <div class="dungeon-maps-grid ${d.maps.length === 1 ? 'single' : ''}">
-            ${d.maps.map(m => {
-              const mTitle = isEn ? (m.titleEn || m.title) : m.title;
-              return `
-              <button class="dungeon-map-card" data-src="${m.src}" type="button">
-                <div class="dungeon-map-stage">
-                  <img src="${m.src}" alt="${mTitle}" />
-                </div>
-                <div class="dungeon-map-caption">
-                  <span>${mTitle}</span>
-                  <em>${svgIc('zoom', 13)}${isEn ? 'Zoom' : 'Ampliar'}</em>
-                </div>
-              </button>
-            `;
-            }).join('')}
-          </div>
+          ${maps.length > 1 ? `
+            <div class="dng-map-tabs" role="tablist">
+              ${maps.map((m, idx) => {
+                const mT = isEn ? (m.titleEn || m.title) : m.title;
+                const shortT = mT.split('·')[0].trim();
+                return `<button type="button" class="dng-map-tab ${idx === 0 ? 'active' : ''}" data-dmap-idx="${idx}" data-src="${m.src}" data-title="${mT.replace(/"/g, '&quot;')}">
+                  <span>${idx + 1}</span>${shortT}
+                </button>`;
+              }).join('')}
+            </div>
+          ` : ''}
+          <button class="dungeon-map-card dng-hd-viewer" id="dngActiveMapBtn" data-src="${firstMapSrc}" type="button">
+            <div class="dungeon-map-stage dng-hd-stage">
+              <img id="dngActiveMapImg" src="${firstMapSrc}" alt="${firstMapTitle}" />
+            </div>
+            <div class="dungeon-map-caption">
+              <span id="dngActiveMapCap">${firstMapTitle}</span>
+              <em>${svgIc('zoom', 13)}${isEn ? 'Full screen HD' : 'Ampliar HD'}</em>
+            </div>
+          </button>
         </section>
       ` : ''}
 
@@ -2133,7 +2237,10 @@ function openDungeonModal(d) {
             <div class="d-step">
               <span class="d-step-num">${idx + 1}</span>
               <div class="d-step-body">
-                <strong>${isEn ? (s.whereEn || s.where) : s.where} · <em>${isEn ? (s.npcEn || s.npc) : s.npc}</em></strong>
+                <div class="d-step-pills">
+                  <span class="d-loc-pill">${isEn ? (s.whereEn || s.where) : s.where}</span>
+                  <span class="d-npc-pill">${isEn ? (s.npcEn || s.npc) : s.npc}</span>
+                </div>
                 <p>${isEn ? (s.textEn || s.text) : s.text}</p>
               </div>
             </div>
@@ -2169,8 +2276,22 @@ function openDungeonModal(d) {
     </div>
   `;
   el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', closeDungeonModal);
-  el.dungeonModalCard.querySelectorAll('.dungeon-map-card').forEach(c => {
-    c.addEventListener('click', () => openLightbox(c.dataset.src));
+  el.dungeonModalCard.querySelector('#dngActiveMapBtn')?.addEventListener('click', e => {
+    openLightbox(e.currentTarget.dataset.src);
+  });
+  el.dungeonModalCard.querySelectorAll('.dng-map-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      el.dungeonModalCard.querySelectorAll('.dng-map-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const src = tab.dataset.src;
+      const ttl = tab.dataset.title;
+      const img = el.dungeonModalCard.querySelector('#dngActiveMapImg');
+      const cap = el.dungeonModalCard.querySelector('#dngActiveMapCap');
+      const btn = el.dungeonModalCard.querySelector('#dngActiveMapBtn');
+      if (img) { img.src = src; img.alt = ttl; }
+      if (cap) cap.textContent = ttl;
+      if (btn) btn.dataset.src = src;
+    });
   });
   el.dungeonModal.classList.remove('hidden');
 }
@@ -2191,6 +2312,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.calcView.classList.remove('hidden');
@@ -2295,6 +2417,7 @@ function closeToCatalogKeepFilters(fromPop = false) {
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
@@ -2331,6 +2454,7 @@ function resetToCleanHome(fromPop = false) {
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.catalogView.classList.remove('hidden');
@@ -2576,6 +2700,7 @@ function openProfessionsView(opts = {}, fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -2886,6 +3011,7 @@ function openGoldFarmsView(opts = {}, fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -3022,10 +3148,742 @@ function openLegacyView(opts = {}, fromPop = false) {
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.legacyView?.classList.remove('hidden');
   renderLegacyView();
   trackEvent('seccion/legado', 'Abrir Sistema de Legado');
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function loadRuta60Progress() {
+  if (state.ruta60.loaded) return;
+  try {
+    const r = JSON.parse(localStorage.getItem(RUTA60_REALS_KEY) || 'null');
+    if (r && typeof r === 'object') {
+      state.ruta60.walletReals = Math.max(0, Math.min(RUTA60_REALS_CAP, Number(r.wallet) || 0));
+      state.ruta60.doneReals = (r.done && typeof r.done === 'object') ? r.done : {};
+    }
+    const s = JSON.parse(localStorage.getItem(RUTA60_STEPS_KEY) || 'null');
+    if (s && typeof s === 'object') state.ruta60.doneSteps = s;
+    const t = JSON.parse(localStorage.getItem(RUTA60_T05_KEY) || 'null');
+    if (t && typeof t === 'object') state.ruta60.doneT05 = t;
+  } catch {}
+  state.ruta60.loaded = true;
+}
+
+function saveRuta60Progress() {
+  try {
+    localStorage.setItem(RUTA60_REALS_KEY, JSON.stringify({ wallet: state.ruta60.walletReals, done: state.ruta60.doneReals }));
+    localStorage.setItem(RUTA60_STEPS_KEY, JSON.stringify(state.ruta60.doneSteps));
+    localStorage.setItem(RUTA60_T05_KEY, JSON.stringify(state.ruta60.doneT05));
+  } catch {}
+}
+
+function openRuta60View(opts = {}, fromPop = false) {
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  loadRuta60Progress();
+  if (!state.consumes.customAh) loadSavedCustomAh();
+  const nextCls = opts.clase && RUTA60_CLASSES[opts.clase] ? opts.clase : (RUTA60_CLASSES[state.ruta60.clase] ? state.ruta60.clase : 'Mago');
+  const validStages = ['etapa1', 'etapa2', 'etapa3'];
+  const nextStage = opts.stage && validStages.includes(opts.stage)
+    ? opts.stage
+    : (validStages.includes(state.ruta60.stage) ? state.ruta60.stage : 'etapa1');
+  state.ruta60.clase = nextCls;
+  state.ruta60.stage = nextStage;
+  document.body.dataset.themeClass = nextCls;
+  syncNavActive('ruta60');
+  stopDetailVideo();
+  const hash = nextStage === 'etapa1'
+    ? `#ruta60?c=${encodeURIComponent(nextCls)}`
+    : `#ruta60?c=${encodeURIComponent(nextCls)}&s=${nextStage}`;
+  if (!fromPop && location.hash !== hash) history.pushState(null, '', hash);
+  el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
+  el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.ruta60View?.classList.remove('hidden');
+  renderRuta60View();
+  trackEvent(`seccion/ruta60/${nextCls}/${nextStage}`, `Ruta 60 ${nextCls} ${nextStage}`);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderRuta60View() {
+  if (!el.ruta60Body) return;
+  const isEn = state.lang === 'en';
+  const lang = state.lang;
+  const rs = state.ruta60;
+  const cs = state.consumes;
+  const cls = RUTA60_CLASSES[rs.clase] ? rs.clase : 'Mago';
+  const clsInfo = RUTA60_CLASSES[cls];
+  const activeStage = ['etapa1', 'etapa2', 'etapa3'].includes(rs.stage) ? rs.stage : 'etapa1';
+  const ah = getActiveAhSnapshot();
+  const prices = ah?.prices || {};
+  const fbPrices = cs.ahFaction === 'A'
+    ? (AH_MARKETS.us_pvp_a?.prices || AH_MARKETS.daft_pvp_a?.prices || {})
+    : (AH_MARKETS.us_pvp_h?.prices || AH_MARKETS.daft_pve_h?.prices || {});
+
+  const doneT05Count = RUTA60_T05_STAGES.filter(st => !!rs.doneT05[st.id]).length;
+  const dailyDoneIds = Object.keys(rs.doneReals).filter(k => rs.doneReals[k]);
+  const dailyEarnedEst = RUTA60_DAILY_REALS_DUNGEONS.reduce((acc, d) => acc + (rs.doneReals[d.id] ? d.realsEst : 0), 0);
+  const walletPct = Math.min(100, Math.round((rs.walletReals / RUTA60_REALS_CAP) * 100));
+  const nearCap = rs.walletReals >= 140;
+
+  let t05NpcTotal = 0;
+  let t05AhTotal = 0;
+  let t05NpcRem = 0;
+  let t05AhRem = 0;
+  const t05Rows = RUTA60_T05_STAGES.map(st => {
+    const npcC = st.npcGold * 10000;
+    const matDetails = st.mats.map(m => {
+      if (m.freeFarm) {
+        return { ...m, unitCopper: 0, lineCopper: 0, live: false, freeFarm: true };
+      }
+      let pInfo = getProfPrice(prices, fbPrices, m.id, m.fallbackCopper);
+      if (!pInfo.live && m.fallbackId) {
+        const altInfo = getProfPrice(prices, fbPrices, m.fallbackId, m.fallbackCopper);
+        if (altInfo.live || altInfo.copper !== m.fallbackCopper) pInfo = altInfo;
+      }
+      const lineC = pInfo.copper * m.qty;
+      return { ...m, unitCopper: pInfo.copper, lineCopper: lineC, live: pInfo.live, freeFarm: false };
+    });
+    const matsC = matDetails.reduce((a, x) => a + x.lineCopper, 0);
+    const done = !!rs.doneT05[st.id];
+    t05NpcTotal += npcC;
+    t05AhTotal += matsC;
+    if (!done) {
+      t05NpcRem += npcC;
+      t05AhRem += matsC;
+    }
+    return { ...st, npcC, matsC, totalC: npcC + matsC, matDetails, done };
+  });
+  const t05Grand = t05NpcTotal + t05AhTotal;
+  const t05Rem = t05NpcRem + t05AhRem;
+
+  const t05RemG = Math.floor(t05Rem / 10000);
+  const t05RemS = Math.floor((t05Rem % 10000) / 100);
+  const t05RemLabel = t05Rem === 0
+    ? (isEn ? '0 gold' : '0 oro')
+    : `${t05RemG} ${isEn ? 'gold' : 'oro'}`;
+
+  const classBtns = Object.keys(RUTA60_CLASSES).map(c => {
+    const active = c === cls ? 'active' : '';
+    return `<button class="r60-cls-btn ${active}" type="button" data-r60cls="${c}" aria-pressed="${c === cls ? 'true' : 'false'}">
+      <img src="${CLASS_ICONS[c]}" alt="" />
+      <span>${trClass(lang, c)}</span>
+    </button>`;
+  }).join('');
+
+  const set8StripHtml = (clsInfo.set8 || []).map(piece => `
+    <div class="r60-s8-slot ${piece.isBoe ? 'is-boe' : ''}" title="${isEn ? piece.nameEn : piece.nameEs} — ${isEn ? piece.whereEn : piece.whereEs}">
+      <img src="${piece.icon}" alt="${isEn ? piece.nameEn : piece.nameEs}" class="r60-it-ic is-rare" />
+      <div class="r60-s8-copy">
+        <span class="r60-s8-slot-lbl">${isEn ? piece.slotEn : piece.slotEs}</span>
+        <small class="${piece.isBoe ? 'is-ah' : ''}">${isEn ? piece.whereEn : piece.whereEs}</small>
+      </div>
+    </div>
+  `).join('');
+
+  const setEvoHtml = `
+    <div class="r60-set-evo-wrap">
+      <div class="r60-set-evo">
+        <div class="r60-evo-identity">
+          <img src="${CLASS_ICONS[cls]}" alt="" class="r60-evo-crest" />
+          <div>
+            <strong>${trClass(lang, cls)}</strong>
+            <span>${isEn ? clsInfo.roleEn : clsInfo.roleEs}</span>
+          </div>
+        </div>
+        <div class="r60-evo-sets">
+          <div class="r60-set-group">
+            <div class="r60-set-icons">
+              ${clsInfo.setPreview.t0.map(it => `<img src="${it.icon}" alt="${isEn ? it.nameEn : it.nameEs}" title="${isEn ? it.nameEn : it.nameEs}" class="r60-it-ic is-rare" />`).join('')}
+            </div>
+            <div class="r60-set-meta">
+              <small class="is-rare">${isEn ? 'TIER 0 · 8/8 BLUE' : 'SET 0 · 8/8 AZUL'}</small>
+              <strong>${isEn ? clsInfo.set0En : clsInfo.set0Es}</strong>
+            </div>
+          </div>
+          <span class="r60-evo-arrow" aria-hidden="true">→</span>
+          <div class="r60-set-group">
+            <div class="r60-set-icons">
+              ${clsInfo.setPreview.t05.map(it => `<img src="${it.icon}" alt="${isEn ? it.nameEn : it.nameEs}" title="${isEn ? it.nameEn : it.nameEs}" class="r60-it-ic is-epic" />`).join('')}
+            </div>
+            <div class="r60-set-meta">
+              <small class="is-epic">${isEn ? 'TIER 0.5 · EPIC' : 'SET 0.5 · ÉPICO'}</small>
+              <strong>${isEn ? clsInfo.set05En : clsInfo.set05Es}</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="r60-set8-wrap">
+        <div class="r60-set8-head">
+          <span class="r60-micro-lbl">${isEn ? 'Complete 8/8 Set 0 Map (5 Dungeon BoP + 3 Auction House BoE)' : 'Mapa completo 8/8 del Set 0 (5 de mazmorra BoP + 3 de Subasta BoE)'}</span>
+        </div>
+        <div class="r60-set8-strip">${set8StripHtml}</div>
+      </div>
+    </div>
+  `;
+
+  const stageTabs = [
+    {
+      id: 'etapa1',
+      num: '1',
+      titleEs: 'Azules y Reales',
+      titleEn: 'Blues & Reals',
+      subEs: 'Días 1–3 · Set 8/8, Subasta y Onyxia',
+      subEn: 'Days 1–3 · Set 8/8, AH & Onyxia'
+    },
+    {
+      id: 'etapa2',
+      num: '2',
+      titleEs: 'Set 0.5 y 500–600o',
+      titleEn: 'Tier 0.5 & 500–600g',
+      subEs: 'Días 4–10 · Factura real y oro',
+      subEn: 'Days 4–10 · Live AH bill & gold'
+    },
+    {
+      id: 'etapa3',
+      num: '3',
+      titleEs: 'Bandas Fase 1',
+      titleEn: 'Phase 1 Raids',
+      subEs: 'Punto dulce · 3 bandas y reglas',
+      subEn: 'Sweet spot · 3 raids & rules'
+    }
+  ].map(t => `
+    <button type="button" role="tab" aria-selected="${activeStage === t.id ? 'true' : 'false'}"
+      class="r60-stage-tab ${activeStage === t.id ? 'active' : ''}" data-r60stage="${t.id}">
+      <span class="r60-stage-num">${t.num}</span>
+      <span class="r60-stage-copy">
+        <strong>${isEn ? t.titleEn : t.titleEs}</strong>
+        <small>${isEn ? t.subEn : t.subEs}</small>
+      </span>
+    </button>
+  `).join('');
+
+  let stageContentHtml = '';
+
+  if (activeStage === 'etapa1') {
+    const openersHtml = RUTA60_QUICK_OPENERS.map(op => `
+      <div class="r60-opener-card">
+        <img src="${op.icon}" alt="" class="r60-it-ic is-gold" />
+        <div class="r60-opener-copy">
+          <small>${isEn ? op.tagEn : op.tagEs}</small>
+          <strong>${isEn ? op.titleEn : op.titleEs}</strong>
+          <p>${isEn ? op.descEn : op.descEs}</p>
+        </div>
+        <button class="btn-glass r60-opener-btn" type="button" data-r60jump="${op.ctaAction}">${isEn ? op.ctaLabelEn : op.ctaLabelEs} ›</button>
+      </div>
+    `).join('');
+
+    const allSources = clsInfo.sources || [];
+    const srcFilter = ['all', 'prio', 'ah'].includes(rs.sourceFilter) ? rs.sourceFilter : 'all';
+    const filteredSources = srcFilter === 'prio'
+      ? allSources.filter(s => !!s.priorityRank)
+      : (srcFilter === 'ah' ? allSources.filter(s => !!s.isAuction) : allSources);
+
+    const perPage = 3;
+    const maxIdx = Math.max(0, filteredSources.length - perPage);
+    const carIdx = Math.max(0, Math.min(maxIdx, Number(rs.carouselIdx) || 0));
+    rs.carouselIdx = carIdx;
+    const visibleSources = filteredSources.slice(carIdx, carIdx + perPage);
+    const rangeTxt = filteredSources.length
+      ? `${carIdx + 1}–${Math.min(filteredSources.length, carIdx + perPage)} / ${filteredSources.length}`
+      : '0';
+
+    const srcFilterBtns = [
+      ['all', isEn ? `Full Set (${allSources.length})` : `Todo el Set (${allSources.length})`],
+      ['prio', isEn ? '★ Priority First' : '★ Prioridad primero'],
+      ['ah', isEn ? 'Auction House (BoE)' : 'Subasta (BoE)']
+    ].map(([k, lbl]) => `
+      <button type="button" class="r60-src-pill ${srcFilter === k ? 'active' : ''}" data-r60sf="${k}">${lbl}</button>
+    `).join('');
+
+    const dngCardsHtml = visibleSources.map(d => {
+      if (d.isAuction) {
+        return `<article class="r60-dng-card is-auction">
+          <div class="r60-dng-banner is-ah-banner" style="background-image:url('${d.banner}')">
+            <div class="r60-dng-badges">
+              <span class="r60-ah-pill">✦ ${isEn ? 'AUCTION HOUSE · BoE' : 'CASA DE SUBASTAS · BoE'}</span>
+            </div>
+            <div class="r60-dng-banner-title">
+              <small>${isEn ? d.tagEn : d.tagEs}</small>
+              <h4>${isEn ? d.labelEn : d.labelEs}</h4>
+            </div>
+          </div>
+          <div class="r60-dng-loot">
+            ${d.loot.map(it => {
+              const pInfo = getProfPrice(prices, fbPrices, it.ahId, it.fallbackCopper);
+              return `<div class="r60-loot-chip is-ah-chip">
+                <img src="${it.icon}" alt="" class="r60-it-ic is-${it.rarity || 'rare'}" />
+                <div class="r60-loot-info">
+                  <strong class="is-${it.rarity || 'rare'}">${isEn ? it.nameEn : it.nameEs}</strong>
+                  <span>${isEn ? it.slotEn : it.slotEs}</span>
+                </div>
+                <div class="r60-ah-price-col ${pInfo.live ? 'is-live' : 'is-est'}">
+                  ${formatCoinsHtml(pInfo.copper, lang)}
+                  <small>${pInfo.live ? (isEn ? 'Live' : 'Vivo') : (isEn ? 'Est.' : 'Est.')}</small>
+                </div>
+              </div>`;
+            }).join('')}
+          </div>
+          <button class="r60-dng-cta is-ah-cta" type="button" data-r60stage="etapa2">
+            <span>${isEn ? 'Compare realms in Stage 2' : 'Ver precios por reino (Etapa 2)'}</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </article>`;
+      }
+
+      const isPrio = !!d.priorityRank;
+      const prioLabel = isEn ? `★ PRIORITY #${d.priorityRank}` : `★ PRIORIDAD #${d.priorityRank}`;
+      return `<article class="r60-dng-card ${isPrio ? 'is-priority' : ''}">
+        <div class="r60-dng-banner" style="background-image:url('${d.banner}')">
+          <div class="r60-dng-badges">
+            ${isPrio ? `<span class="best-pick-pill r60-prio-pill">${prioLabel}</span>` : ''}
+            <span class="r60-dng-lvl">${d.lvl}</span>
+            ${d.isNew ? `<span class="r60-dng-new">${isEn ? 'NEW' : 'NUEVA'}</span>` : ''}
+          </div>
+          <div class="r60-dng-banner-title">
+            <small>${isEn ? d.tagEn : d.tagEs}</small>
+            <h4>${isEn ? d.labelEn : d.labelEs}</h4>
+          </div>
+        </div>
+        <div class="r60-dng-loot">
+          ${d.loot.map(it => `
+            <div class="r60-loot-chip">
+              <img src="${it.icon}" alt="" class="r60-it-ic is-${it.rarity || 'rare'}" />
+              <div class="r60-loot-info">
+                <strong class="is-${it.rarity || 'rare'}">${isEn ? it.nameEn : it.nameEs}</strong>
+                <span>${isEn ? it.slotEn : it.slotEs}</span>
+              </div>
+            </div>
+          `).join('')}
+        </div>
+        <button class="r60-dng-cta" type="button" data-r60dng="${d.dungeonId}">
+          <span>${isEn ? 'Open map & route (HD)' : 'Ver mapa y ruta (HD)'}</span>
+          <span aria-hidden="true">→</span>
+        </button>
+      </article>`;
+    }).join('');
+
+    const onyBridgeHtml = `
+      <div class="r60-onyxia-bridge">
+        <div class="r60-ony-icons">
+          <img src="${RUTA60_ONYXIA_BRIDGE.icon}" alt="" class="r60-it-ic is-gold" />
+          <img src="${RUTA60_ONYXIA_BRIDGE.headIcon}" alt="" class="r60-it-ic is-epic" />
+        </div>
+        <div class="r60-ony-copy">
+          <small>${isEn ? RUTA60_ONYXIA_BRIDGE.tagEn : RUTA60_ONYXIA_BRIDGE.tagEs}</small>
+          <strong>${isEn ? RUTA60_ONYXIA_BRIDGE.titleEn : RUTA60_ONYXIA_BRIDGE.titleEs}</strong>
+          <p>${isEn ? RUTA60_ONYXIA_BRIDGE.descEn : RUTA60_ONYXIA_BRIDGE.descEs}</p>
+        </div>
+        <button class="btn-glass r60-opener-btn" type="button" data-r60dng="${RUTA60_ONYXIA_BRIDGE.dungeonId}">${isEn ? 'Open UBRS Route' : 'Ver ruta UBRS'} →</button>
+      </div>
+    `;
+
+    const pixClassHtml = clsInfo.pix.map(p => `
+      <div class="r60-pix-item">
+        <img src="${p.icon}" alt="" class="r60-it-ic is-${p.rarity || 'rare'}" />
+        <div class="r60-pix-copy">
+          <strong class="is-${p.rarity || 'rare'}">${isEn ? p.itemEn : p.itemEs}</strong>
+          <span>${isEn ? p.slotEn : p.slotEs}</span>
+        </div>
+        <span class="r60-real-pill">
+          <img src="assets/iconos/ruta60/real_coin.jpg" alt="" />
+          ${p.cost}
+        </span>
+      </div>
+    `).join('');
+
+    const pixTiersHtml = RUTA60_PIX_PRICES.map(p => `
+      <div class="r60-pix-tier">
+        <img src="${p.icon}" alt="" class="r60-mini-ic is-${p.rarity || 'mat'}" />
+        <span class="r60-tier-cost">${p.cost}</span>
+        <span class="r60-tier-lbl">${isEn ? p.labelEn : p.labelEs}</span>
+      </div>
+    `).join('');
+
+    const realsGridHtml = RUTA60_DAILY_REALS_DUNGEONS.map(d => {
+      const done = !!rs.doneReals[d.id];
+      return `<button type="button" class="r60-real-row ${done ? 'is-done' : ''}" data-r60real="${d.id}" data-r60est="${d.realsEst}" aria-pressed="${done ? 'true' : 'false'}">
+        <span class="r60-check-pill" aria-hidden="true">${done ? '✓' : ''}</span>
+        <img src="${d.icon}" alt="" class="r60-real-ic" />
+        <span class="r60-real-copy">
+          <strong>${isEn ? d.nameEn : d.nameEs}</strong>
+          <span>${d.lvl} · ${isEn ? d.keyEn : d.keyEs}</span>
+        </span>
+        <span class="r60-real-badge">+${d.realsEst}</span>
+      </button>`;
+    }).join('');
+
+    stageContentHtml = `
+      <div class="r60-openers-grid">${openersHtml}</div>
+
+      <section class="r60-block">
+        <div class="r60-block-head">
+          <div>
+            <h3>${isEn ? `Where to Get Your Full Set (${trClass(lang, cls)})` : `Dónde conseguir todo tu Set (${trClass(lang, cls)})`}</h3>
+            <p>${isEn ? 'Start with the gold-framed Priority dungeons first, or use the arrows to check the Auction House (BoE) and remaining pieces.' : 'Empieza primero por las mazmorras en dorado (Prioridad #1 y #2). Usa las flechas para ver Subasta (BoE) y el resto del set.'}</p>
+          </div>
+          <div class="r60-car-controls">
+            <div class="r60-src-filters">${srcFilterBtns}</div>
+            ${filteredSources.length > perPage ? `
+              <div class="r60-car-nav">
+                <button type="button" class="r60-car-arrow" data-r60car="-1" ${carIdx === 0 ? 'disabled' : ''} aria-label="${isEn ? 'Previous cards' : 'Anterior'}">←</button>
+                <span class="r60-car-count">${rangeTxt}</span>
+                <button type="button" class="r60-car-arrow" data-r60car="1" ${carIdx >= maxIdx ? 'disabled' : ''} aria-label="${isEn ? 'Next cards' : 'Siguiente'}">→</button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+        <div class="r60-dng-grid">${dngCardsHtml}</div>
+        ${onyBridgeHtml}
+      </section>
+
+      <div class="r60-split-grid">
+        <section class="r60-panel">
+          <div class="r60-panel-head">
+            <img src="assets/iconos/ruta60/real_coin.jpg" alt="" class="r60-it-ic is-gold" />
+            <div>
+              <h3>${isEn ? 'Pix Xizzix Priorities' : 'Prioridad en Pix Xizzix'}</h3>
+              <p>${isEn ? 'Booty Bay (28.4, 75.8) · Spend before hitting 165' : 'Bahía del Botín (28.4, 75.8) · Gasta antes de 165'}</p>
+            </div>
+          </div>
+          <div class="r60-pix-list">${pixClassHtml}</div>
+          <div class="r60-pix-tiers-wrap">
+            <small class="r60-micro-lbl">${isEn ? 'Full vendor price tiers' : 'Escala de precios del vendedor'}</small>
+            <div class="r60-pix-tiers">${pixTiersHtml}</div>
+          </div>
+        </section>
+
+        <section class="r60-panel">
+          <div class="r60-wallet-head">
+            <div>
+              <h3>${isEn ? 'Daily Reals Tracker (Lvl 52+)' : 'Rastreador diario de Reales (Nv. 52+)'}</h3>
+              <p>${nearCap
+                ? (isEn ? 'Near the 165 cap: spend soon in Booty Bay.' : 'Cerca del tope de 165: gasta pronto en Bahía del Botín.')
+                : (isEn ? '1 per boss · 3 final boss · 0 on same-day repeats' : '1 por jefe · 3 el final · 0 si repites hoy')}</p>
+            </div>
+            <button class="btn-glass r60-mini-btn" type="button" id="r60ResetDailyBtn">${isEn ? 'Reset day' : 'Reiniciar día'}</button>
+          </div>
+
+          <div class="r60-wallet-box ${nearCap ? 'is-warn' : ''}">
+            <div class="r60-wallet-top">
+              <div class="r60-wallet-num">
+                <img src="assets/iconos/ruta60/real_coin.jpg" alt="" />
+                <strong>${rs.walletReals}</strong>
+                <span>/ ${RUTA60_REALS_CAP}</span>
+                <small>${isEn ? `Today: +${dailyEarnedEst}` : `Hoy: +${dailyEarnedEst}`}</small>
+              </div>
+              <div class="r60-wallet-btns">
+                <button class="r60-step-btn" type="button" data-r60w="-5">−5</button>
+                <button class="r60-step-btn" type="button" data-r60w="1">+1</button>
+                <button class="r60-step-btn" type="button" data-r60w="5">+5</button>
+                <button class="r60-step-btn" type="button" data-r60w="reset">0</button>
+              </div>
+            </div>
+            <div class="r60-bar"><div class="r60-bar-fill" style="width:${walletPct}%"></div></div>
+          </div>
+
+          <div class="r60-reals-grid">${realsGridHtml}</div>
+        </section>
+      </div>
+    `;
+  } else if (activeStage === 'etapa2') {
+    const ahLabel = ah?.label || 'Auctionator Local';
+    const ahMarketOptions = [
+      ['daft_local', isEn ? 'Local Auctionator (Daft)' : 'Auctionator Local (Daft)'],
+      ['us_pvp', 'US PvP (Forever AH)'],
+      ['us_norm', 'US PvE (Forever AH)'],
+      ['eu_pvp', 'EU PvP (Forever AH)'],
+      ['eu_norm', 'EU PvE (Forever AH)']
+    ].map(([k, lbl]) => `<option value="${k}" ${cs.ahMarket === k ? 'selected' : ''}>${lbl}</option>`).join('');
+
+    const t05Html = t05Rows.map(st => {
+      const matsHtml = st.matDetails.map(m => `
+        <div class="r60-mat-row ${m.freeFarm ? 'is-farm' : (m.live ? 'is-live' : 'is-est')}">
+          <img src="${m.icon}" alt="" class="r60-mini-ic is-mat" />
+          <span class="r60-mat-name"><b>${m.qty}×</b> ${isEn ? m.nameEn : m.nameEs}</span>
+          <strong class="r60-mat-price">${m.freeFarm ? (isEn ? 'Drop' : 'Campo') : formatCoinsHtml(m.lineCopper, lang)}</strong>
+        </div>
+      `).join('');
+
+      return `<article class="r60-t05-stage ${st.done ? 'is-done' : ''}">
+        <div class="r60-t05-head">
+          <button type="button" class="r60-t05-toggle" data-r60t05="${st.id}" aria-pressed="${st.done ? 'true' : 'false'}">
+            <span class="r60-check-pill" aria-hidden="true">${st.done ? '✓' : ''}</span>
+            <img src="${st.slotIcon}" alt="" class="r60-it-ic is-epic" />
+            <span class="r60-t05-copy">
+              <small>${isEn ? `Stage ${st.stage}` : `Etapa ${st.stage}`}</small>
+              <strong>${isEn ? st.piecesEn : st.piecesEs}</strong>
+            </span>
+          </button>
+          <div class="r60-t05-sum">${formatCoinsHtml(st.totalC, lang)}</div>
+        </div>
+        <p class="r60-t05-note">${isEn ? st.noteEn : st.noteEs} ${st.npcGold > 0 ? `<span class="r60-npc-pill">NPC ${st.npcGold}${isEn ? 'g' : 'o'}</span>` : ''}</p>
+        <div class="r60-t05-mats">${matsHtml}</div>
+      </article>`;
+    }).join('');
+
+    const enginesHtml = RUTA60_GOLD_ENGINES.map(g => `
+      <article class="r60-engine-card">
+        <div class="r60-engine-top">
+          <img src="${g.icon}" alt="" class="r60-it-ic is-gold" />
+          <span class="r60-engine-stat">${isEn ? g.statEn : g.statEs}</span>
+        </div>
+        <strong>${isEn ? g.titleEn : g.titleEs}</strong>
+        <p>${isEn ? g.descEn : g.descEs}</p>
+        ${g.ctaAction ? `<button class="btn-glass r60-mini-btn" type="button" data-r60jump="${g.ctaAction}">${isEn ? 'Open Gold Tool →' : 'Abrir Oro 60 →'}</button>` : ''}
+      </article>
+    `).join('');
+
+    const enchHtml = clsInfo.enchants.map(e => `
+      <div class="r60-enc-card">
+        <img src="${e.icon}" alt="" class="r60-it-ic is-rare" />
+        <div class="r60-enc-copy">
+          <small>${isEn ? e.slotEn : e.slotEs}</small>
+          <strong>${isEn ? e.labelEn : e.labelEs}</strong>
+        </div>
+      </div>
+    `).join('');
+
+    stageContentHtml = `
+      <section class="r60-block">
+        <div class="r60-block-head">
+          <div>
+            <h3>${isEn ? 'Real Tier 0.5 Bill (Why It Is 500–600g, Not 223g)' : 'Factura real del Set 0.5 (por qué son 500–600o, no 223o)'}</h3>
+            <p>${isEn ? `Market: ${ahLabel} · Deliana / Mokvar fees + live Auction House materials` : `Mercado: ${ahLabel} · Cuotas Deliana / Mokvar + materiales de Subasta`}</p>
+          </div>
+          <div class="r60-ah-switch">
+            <select id="r60MarketSel" class="cons-select" aria-label="Mercado Subasta">${ahMarketOptions}</select>
+            <button class="btn-glass r60-mini-btn ${cs.ahFaction === 'H' ? 'active' : ''}" type="button" data-r60fac="H">${isEn ? 'Horde' : 'Horda'}</button>
+            <button class="btn-glass r60-mini-btn ${cs.ahFaction === 'A' ? 'active' : ''}" type="button" data-r60fac="A">${isEn ? 'Alliance' : 'Alianza'}</button>
+          </div>
+        </div>
+
+        <div class="r60-t05-summary">
+          <div class="r60-sum-card">
+            <span>${isEn ? 'Fixed NPC fees' : 'Cuotas fijas NPC'}</span>
+            <strong>${formatCoinsHtml(t05NpcTotal, lang)}</strong>
+          </div>
+          <div class="r60-sum-card">
+            <span>${isEn ? 'Auction House mats' : 'Materiales Subasta'}</span>
+            <strong>${formatCoinsHtml(t05AhTotal, lang)}</strong>
+          </div>
+          <div class="r60-sum-card is-gold">
+            <span>${isEn ? 'Real Total Bill' : 'Factura Real Total'}</span>
+            <strong>${formatCoinsHtml(t05Grand, lang)}</strong>
+          </div>
+        </div>
+
+        <div class="r60-t05-grid">${t05Html}</div>
+        <p class="r60-footnote">${isEn
+          ? 'Amber rows use conservative estimates when an item is out of stock in this scan. Switching realms or uploading Auctionator.lua updates live prices immediately.'
+          : 'Las filas en ámbar estiman ítems sin stock en este escaneo puntual; al cambiar de reino o subir tu Auctionator.lua se recalculan al instante.'}</p>
+      </section>
+
+      <section class="r60-block">
+        <div class="r60-block-head">
+          <div>
+            <h3>${isEn ? '4 Gold Engines to Clear the 500–600g Wall' : 'Las 4 vías para juntar las 500–600o'}</h3>
+            <p>${isEn ? '7–10 days at 8–10 h/day (2–3 weeks playing casually).' : '7–10 días jugando 8–10 h/día (2–3 semanas a ritmo normal).'}</p>
+          </div>
+        </div>
+        <div class="r60-engines-grid">${enginesHtml}</div>
+      </section>
+
+      <section class="r60-panel">
+        <div class="r60-block-head">
+          <div>
+            <h3>${isEn ? `Smart /2 Trade Enchants for ${trClass(lang, cls)} (0% AH Cut)` : `Encantamientos /2 Comercio para ${trClass(lang, cls)} (0 % comisión)`}</h3>
+            <p>${isEn ? 'Always place gear in the "Will not be traded" slot.' : 'Usa siempre la casilla «No se comerciará» antes de pagar propina.'}</p>
+          </div>
+          <button class="btn-glass r60-mini-btn" type="button" data-r60jump="enchants">${isEn ? 'Open Enchants →' : 'Ver Encantamientos →'}</button>
+        </div>
+        <div class="r60-enc-grid">${enchHtml}</div>
+      </section>
+    `;
+  } else {
+    const raidsHtml = RUTA60_PHASE1_RAIDS.map(r => `
+      <article class="r60-raid-card is-${r.tone}">
+        <div class="r60-raid-head">
+          <img src="${r.icon}" alt="" class="r60-it-ic ${r.tone === 'gold' ? 'is-gold' : 'is-epic'}" />
+          <div class="r60-raid-title">
+            <strong>${isEn ? r.nameEn : r.nameEs}</strong>
+            <span>${isEn ? r.sizeEn : r.sizeEs}</span>
+          </div>
+        </div>
+        <div class="r60-raid-badge-row">
+          <span class="r60-raid-badge">${isEn ? r.badgeEn : r.badgeEs}</span>
+          ${r.keyIcon ? `<img src="${r.keyIcon}" alt="" class="r60-mini-ic is-rare" title="${isEn ? 'Drakefire Amulet' : 'Amuleto Pirodraco'}" />` : ''}
+        </div>
+        <p>${isEn ? r.noteEn : r.noteEs}</p>
+      </article>
+    `).join('');
+
+    const rulesHtml = RUTA60_RAID_RULES.map(rule => `
+      <article class="r60-rule-card">
+        <img src="${rule.icon}" alt="" class="r60-it-ic is-gold" />
+        <div class="r60-rule-copy">
+          <small>${isEn ? rule.badgeEn : rule.badgeEs}</small>
+          <strong>${isEn ? rule.titleEn : rule.titleEs}</strong>
+          <p>${isEn ? rule.descEn : rule.descEs}</p>
+          <button class="btn-glass r60-mini-btn" type="button" data-r60jump="${rule.ctaAction}">${isEn ? rule.ctaLabelEn : rule.ctaLabelEs} →</button>
+        </div>
+      </article>
+    `).join('');
+
+    stageContentHtml = `
+      <section class="r60-block">
+        <div class="r60-block-head">
+          <div>
+            <h3>${isEn ? 'The 3 Real Phase 1 Raids (No Molten Core Yet)' : 'Las 3 bandas reales de Fase 1 (sin Núcleo de Magma)'}</h3>
+            <p>${isEn ? 'Step into raid night once your Set 0.5 and key enchants are locked in.' : 'Entra al punto dulce cuando tengas tu ropa azul firme o Set 0.5 encantado.'}</p>
+          </div>
+        </div>
+        <div class="r60-raids-grid">${raidsHtml}</div>
+      </section>
+      <div class="r60-rules-grid">${rulesHtml}</div>
+    `;
+  }
+
+  el.ruta60Body.innerHTML = `
+    <article class="sheet-card r60-shell">
+      <header class="r60-hero">
+        <div class="r60-hero-copy">
+          <div class="r60-eyebrow">${isEn ? 'Interactive Level 60 Board · WoW Forever 1.60.1' : 'Tablero interactivo nivel 60 · WoW Forever 1.60.1'}</div>
+          <h2>${isEn ? 'Road to 60+: What to Do First' : 'Ruta Sesenta: qué hacer primero'}</h2>
+          <p>${isEn
+            ? 'Built from Daft\'s real Mage climb to 60 and live Auction House prices. Pick your class and work one clean stage at a time.'
+            : 'Basado en la ruta real de mi Mago al 60 y precios reales de Subasta. Elige tu clase y avanza una etapa limpia a la vez.'}</p>
+        </div>
+        <div class="r60-kpi-strip">
+          <div class="r60-kpi">
+            <span class="r60-kpi-lbl">${isEn ? 'Set 0.5 Progress' : 'Avance Set 0.5'}</span>
+            <strong>${doneT05Count} / ${RUTA60_T05_STAGES.length}</strong>
+            <small class="r60-kpi-sub">${isEn ? 'Quest stages done' : 'Etapas listas'}</small>
+          </div>
+          <div class="r60-kpi ${nearCap ? 'is-warn' : ''}">
+            <span class="r60-kpi-lbl">${isEn ? 'Reals Wallet' : 'Cartera de Reales'}</span>
+            <strong>${rs.walletReals} / ${RUTA60_REALS_CAP}</strong>
+            <small class="r60-kpi-sub">${isEn ? 'Daily coins (52+)' : 'Monedas diarias (52+)'}</small>
+          </div>
+          <div class="r60-kpi is-gold">
+            <span class="r60-kpi-lbl">${isEn ? 'Left for Set 0.5' : 'Falta para Set 0.5'}</span>
+            <strong>${t05RemLabel}</strong>
+            <small class="r60-kpi-sub">${t05Rem > 0 ? (isEn ? `+${t05RemS}s · 223g NPC + AH` : `+${t05RemS}p · 223o NPC + AH`) : (isEn ? 'All 4 stages ready' : '4/4 etapas completas')}</small>
+          </div>
+        </div>
+      </header>
+
+      <div class="r60-cls-bar" role="group" aria-label="${isEn ? 'Class selector' : 'Selector de clase'}">${classBtns}</div>
+      ${setEvoHtml}
+
+      <nav class="r60-stage-tabs" role="tablist" aria-label="${isEn ? 'Level 60 stages' : 'Etapas nivel 60'}">${stageTabs}</nav>
+
+      <div class="r60-stage-body">${stageContentHtml}</div>
+    </article>
+  `;
+
+  el.ruta60Body.querySelectorAll('[data-r60cls]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      rs.clase = btn.dataset.r60cls;
+      rs.carouselIdx = 0;
+      document.body.dataset.themeClass = rs.clase;
+      const hash = activeStage === 'etapa1'
+        ? `#ruta60?c=${encodeURIComponent(rs.clase)}`
+        : `#ruta60?c=${encodeURIComponent(rs.clase)}&s=${activeStage}`;
+      history.replaceState(null, '', hash);
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60sf]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      rs.sourceFilter = btn.dataset.r60sf;
+      rs.carouselIdx = 0;
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60car]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const delta = Number(btn.dataset.r60car) || 0;
+      rs.carouselIdx = Math.max(0, (Number(rs.carouselIdx) || 0) + delta);
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60stage]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      rs.stage = btn.dataset.r60stage;
+      const hash = rs.stage === 'etapa1'
+        ? `#ruta60?c=${encodeURIComponent(cls)}`
+        : `#ruta60?c=${encodeURIComponent(cls)}&s=${rs.stage}`;
+      history.replaceState(null, '', hash);
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60jump]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const k = btn.dataset.r60jump;
+      if (k === 'legacy') openLegacyView({});
+      else if (k === 'dungeons') openDungeonsView();
+      else if (k === 'gold') openGoldFarmsView({ clase: rs.clase });
+      else if (k === 'enchants') openConsumesView({ mode: 'enchants', clase: rs.clase, level: 60 });
+      else if (k === 'professions') openProfessionsView({ prof: 'Alquimia' });
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60dng]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const foundD = DUNGEONS.find(x => x.id === btn.dataset.r60dng);
+      if (foundD) openDungeonModal(foundD);
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60real]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.r60real;
+      const est = Number(btn.dataset.r60est) || 0;
+      const next = !rs.doneReals[id];
+      rs.doneReals[id] = next;
+      if (next) rs.walletReals = Math.min(RUTA60_REALS_CAP, rs.walletReals + est);
+      else rs.walletReals = Math.max(0, rs.walletReals - est);
+      saveRuta60Progress();
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelector('#r60ResetDailyBtn')?.addEventListener('click', () => {
+    rs.doneReals = {};
+    saveRuta60Progress();
+    renderRuta60View();
+  });
+  el.ruta60Body.querySelectorAll('[data-r60w]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const v = btn.dataset.r60w;
+      if (v === 'reset') rs.walletReals = 0;
+      else rs.walletReals = Math.max(0, Math.min(RUTA60_REALS_CAP, rs.walletReals + Number(v)));
+      saveRuta60Progress();
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelectorAll('[data-r60t05]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.r60t05;
+      rs.doneT05[id] = !rs.doneT05[id];
+      saveRuta60Progress();
+      renderRuta60View();
+    });
+  });
+  el.ruta60Body.querySelector('#r60MarketSel')?.addEventListener('change', e => {
+    cs.ahMarket = e.target.value;
+    renderRuta60View();
+  });
+  el.ruta60Body.querySelectorAll('[data-r60fac]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      cs.ahFaction = btn.dataset.r60fac;
+      renderRuta60View();
+    });
+  });
 }
 
 function renderLegacyView() {
@@ -3956,6 +4814,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -5140,6 +5999,7 @@ function openGuide(guide, fromPop = false, initialTab = 'completa') {
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.detailView.classList.remove('hidden');

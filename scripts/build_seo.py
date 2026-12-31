@@ -969,6 +969,18 @@ def build() -> None:
 
     section_pages = [
         (
+            "ruta-60",
+            "Qué Hacer al Llegar a 60 en WoW Forever (Ruta 60, Reales y Set 0.5) | DaftPlay",
+            "Tablero interactivo gratuito para nivel 60 en WoW Forever 1.60.1: Set 0 completo (8/8 piezas y Subasta BoE), mazmorras prioritarias por clase con mapas HD, rastreador 0/165 Reales y calculadora en vivo del Set 0.5.",
+            "Qué Hacer al Llegar a 60 en WoW Forever (Ruta 60, Reales y Set 0.5)",
+            "../#ruta60",
+            "Abrir tablero interactivo Ruta 60 (9 clases + Subasta en vivo) →",
+            '<a class="cta-sec" href="../legado/">Ver Puntos de Legado (Y) →</a>',
+            "que hacer al 60 wow forever, wow forever nivel 60, pre bis wow forever, set 0 wow forever, reales de minahonda, pix xizzix, set 0.5 wow forever, barrow deeps, cima hyjal, daftplay",
+            '<div class="card"><h2>Escalera Real en 3 Etapas (Parche 1.60.1)</h2><ul><li><b>Etapa 1 · Azules, Set 0 (8/8) y Reales diarios (Nv. 52+):</b> mazmorras prioritarias marcadas en dorado por cada una de las 9 clases, pestaña de Subasta para las 3 piezas BoE del Set 0 (brazales, guantes y cinturón), mapas mejorados en alta definición (1952×1388), puente de acceso a Onyxia (Amuleto Pirodraco) y rastreador 0/165 Reales de Minahonda para Pix Xizzix en Bahía del Botín.</li><li><b>Etapa 2 · Set 0.5 (500–600o reales en Subasta):</b> desglose completo de las 223o en cuotas fijas NPC más materiales reales de Subasta en vivo, desencantar BoP viejos con 0 de Encantamiento y misiones 48+ con oro base aumentado.</li><li><b>Etapa 3 · Bandas Fase 1:</b> Profundidades del Túmulo (10J) y Cima Hyjal (20J) sin cadena de acceso, más Guarida de Onyxia (40J). Sin World Buffs; Frasco Natural + Elixires acumulables.</li></ul></div>',
+            [],
+        ),
+        (
             "profesiones",
             "Qué Profesión Da Más Oro en WoW Forever (Ganancias vs Trampas AH) | DaftPlay",
             "Calculadora en vivo de profesiones en WoW Forever: enfriamientos de 1 clic (Tela lunar, Tierra a Vida, Arcanita, Sal refinada), qué recetas ganan oro y cuáles dan pérdidas con precios reales de subasta y Auctionator.",

@@ -73,6 +73,12 @@ def extract_target_ids() -> list[int]:
     if gpath.exists():
         txt = gpath.read_text(encoding="utf-8")
         ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
+    rpath = WEB_ROOT / "data" / "ruta60.js"
+    if rpath.exists():
+        txt = rpath.read_text(encoding="utf-8")
+        ids.update(int(x) for x in re.findall(r'\bid["\']?\s*:\s*(\d{2,7})\b', txt))
+        ids.update(int(x) for x in re.findall(r'\bfallbackId["\']?\s*:\s*(\d{2,7})\b', txt))
+        ids.update(int(x) for x in re.findall(r'\bahId["\']?\s*:\s*(\d{2,7})\b', txt))
     return sorted(ids)
 
 

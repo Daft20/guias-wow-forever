@@ -55,7 +55,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261230b" />
+  <link rel="stylesheet" href="styles.css?v=20261231d" />
   <link rel="stylesheet" href="mobile.css?v=20261230a" media="(max-width: 720px)" />
   <script type="text/javascript">
     (function () {
@@ -97,6 +97,7 @@
           <button id="openGoldBtn" class="btn-glass btn-gold-nav" type="button" data-i18n="navGold">Oro 60</button>
           <button id="openProfessionsBtn" class="btn-glass btn-prof-nav" type="button" data-i18n="navProfessions">Profesiones</button>
           <button id="openLegacyBtn" class="btn-glass btn-legacy-nav" type="button" data-i18n="navLegacy">Legado (16)</button>
+          <button id="openRuta60Btn" class="btn-glass btn-ruta60-nav" type="button" data-i18n="navRuta60">Ruta 60</button>
           <button id="openDungeonsBtn" class="btn-glass" type="button" data-i18n="navDungeons">Mazmorras (34)</button>
           <button id="navHotfixBtn" class="btn-glass btn-hotfix-nav" type="button"><span class="hf-dot"></span> <span data-i18n="navHotfix">Hotfixes</span></button>
           <button id="openCalcBtn" class="btn-glass" type="button" data-i18n="navCalc">Talentos</button>
@@ -185,6 +186,13 @@
             <span class="tool-copy">
               <strong data-i18n="tbLegacyTitle">Puntos de Legado (Ventana Y)</strong>
               <span data-i18n="tbLegacyDesc">5 builds 16/16 en 1 clic, ruta rápida y Oso Espectral</span>
+            </span>
+          </button>
+          <button class="tool-card featured-ruta60" id="toolRuta60Btn" type="button">
+            <img class="tool-ic" src="assets/iconos/ruta60/icon_ruta60_hub.jpg" alt="" loading="lazy" />
+            <span class="tool-copy">
+              <strong data-i18n="tbRuta60Title">Ruta Nivel 60 (Reales + Set 0.5)</strong>
+              <span data-i18n="tbRuta60Desc">Mazmorra hogar por clase, tope 165 y costo real AH</span>
             </span>
           </button>
           <button class="tool-card" id="toolCalcBtn" type="button">
@@ -412,6 +420,14 @@
       <div id="legacyBody"></div>
     </section>
 
+    <!-- ================= VISTA RUTA NIVEL 60 (REALES 0/165 + SET 0.5 EN VIVO) ================= -->
+    <section id="ruta60View" class="hidden view-enter">
+      <div class="detail-top">
+        <button id="closeRuta60Btn" class="btn-glass" type="button" data-i18n="backCatalog">← Volver al catálogo</button>
+      </div>
+      <div id="ruta60Body"></div>
+    </section>
+
     <!-- ================= VISTA CALCULADORA LIBRE ================= -->
     <section id="calcView" class="hidden view-enter">
       <div class="detail-top">
@@ -531,6 +547,7 @@
         <a href="oro-60/">Oro Neto Nv. 60</a>
         <a href="profesiones/">Profesiones y Subasta</a>
         <a href="legado/">Puntos de Legado (16)</a>
+        <a href="ruta-60/">Ruta Nivel 60</a>
         <a href="encantamientos/">Encantamientos y Armas 1–60</a>
         <a href="mazmorras/">34 Mazmorras</a>
         <a href="talentos/">Calculadora Talentos</a>
@@ -686,6 +703,6 @@
     <button type="button" data-mnav="calc"><span class="mn-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg></span>Talentos</button>
   </nav>
 
-  <script type="module" src="app.js?v=20261230c"></script>
+  <script type="module" src="app.js?v=20261231d"></script>
 </body>
 </html>
