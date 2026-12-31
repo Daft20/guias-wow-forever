@@ -1,5 +1,5 @@
 import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261226f';
-import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261226f';
+import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261231f';
 import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261231a';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261226f';
 import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261226f';
@@ -59,7 +59,7 @@ import {
   RUTA60_PHASE1_RAIDS,
   RUTA60_RAID_RULES,
   getAllRuta60AhIds
-} from './data/ruta60.js?v=20261231d';
+} from './data/ruta60.js?v=20261231f';
 import { tr, trClass, trRace, trSpec, trFaction } from './data/i18n.js?v=20261231a';
 
 // Sistema vectorial monocromo propio (cero emojis genéricos de Windows/WhatsApp)
@@ -250,6 +250,11 @@ function getGuideHeroBg(guide) {
 }
 
 const CATALOG_FILTER_KEY = 'daft-catalog-filter';
+const MAP_ASSET_VER = '20261231hd';
+function mapVer(src) {
+  if (!src) return '';
+  return src.includes('?') ? src : `${src}?v=${MAP_ASSET_VER}`;
+}
 
 const state = {
   faction: 'all',
@@ -260,6 +265,7 @@ const state = {
   hotfixTab: '0',
   search: '',
   dungeonFilter: 'all',
+  dungeonClass: 'all',
   activeTab: 'completa',
   activeGuide: null,
   activeDungeon: null,
@@ -645,7 +651,7 @@ function applyLangToDom() {
     else el.detailEnchantsBtn.innerHTML = `${svgIc('spark', 14)}<span class="det-ench-lbl">${lang === 'en' ? 'Enchants' : 'Encantamientos'}</span>`;
   }
   updateThemeToggleUi();
-  const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', gold: 'mnavGold', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
+  const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', gold: 'mnavGold', ruta60: 'navRuta60', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(btn => {
     const ic = btn.querySelector('.mn-ic')?.outerHTML || '';
     const key = mnavMap[btn.dataset.mnav];
@@ -905,6 +911,7 @@ function syncNavActive(mode) {
       || (key === 'consumes' && mode === 'consumes')
       || (key === 'gold' && (mode === 'gold' || mode === 'professions'))
       || (key === 'legacy' && mode === 'legacy')
+      || (key === 'ruta60' && mode === 'ruta60')
       || (key === 'dungeons' && mode === 'dungeons')
       || (key === 'calc' && mode === 'calc');
     b.classList.toggle('active', on);
@@ -1761,6 +1768,7 @@ function bindEvents() {
       } : {});
       else if (k === 'gold') openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {});
       else if (k === 'legacy') openLegacyView({});
+      else if (k === 'ruta60') openRuta60View(state.activeGuide ? { clase: state.activeGuide.clase } : {});
       else if (k === 'dungeons') openDungeonsView();
       else if (k === 'calc') openStandaloneCalc(state.activeGuide?.clase || 'Mago');
       else if (k === 'support') el.openSupportBtn.click();
@@ -1973,7 +1981,7 @@ function bindGlobalTooltips() {
 }
 
 function openLightbox(src) {
-  el.modalImg.src = src;
+  el.modalImg.src = mapVer(src);
   el.lightbox.classList.remove('hidden');
 }
 
@@ -2001,9 +2009,26 @@ function openDungeonsView(fromPop = false) {
 
 function renderDungeons() {
   const isEn = state.lang === 'en';
+  const r60Keys = Object.keys(RUTA60_CLASSES);
+  const realsByDng = new Map();
+  RUTA60_DAILY_REALS_DUNGEONS.forEach(x => {
+    realsByDng.set(x.dungeonId, (realsByDng.get(x.dungeonId) || 0) + x.realsEst);
+  });
+  const getHomeClassesFor = (dngId) => r60Keys.filter(ck => {
+    const srcs = (RUTA60_CLASSES[ck].sources || []).filter(s => !s.isAuction);
+    return srcs.slice(0, 3).some(s => s.dungeonId === dngId && (s.priorityRank || srcs.indexOf(s) < 2));
+  });
+  const getClassSourceInfo = (ck, dngId) => {
+    if (!ck || !RUTA60_CLASSES[ck]) return null;
+    const srcs = (RUTA60_CLASSES[ck].sources || []).filter(s => !s.isAuction);
+    return srcs.find(s => s.dungeonId === dngId) || null;
+  };
+  const isLvl60Dng = d => realsByDng.has(d.id) || Number(d.minLevel || 0) >= 48 || Number(d.num || 0) >= 24;
+
   if (el.dungeonFilters) {
     const recCnt = DUNGEONS.filter(d => d.isRecommended).length;
     const directCnt = DUNGEONS.filter(d => d.prequestTier === 'directa').length;
+    const lvl60Cnt = DUNGEONS.filter(isLvl60Dng).length;
     const hordeCnt = DUNGEONS.filter(d => d.faction === 'Horda').length;
     const allianceCnt = DUNGEONS.filter(d => d.faction === 'Alianza').length;
     const newCnt = DUNGEONS.filter(d => d.isNew).length;
@@ -2011,6 +2036,7 @@ function renderDungeons() {
       all: isEn ? `All (${DUNGEONS.length})` : `Todas (${DUNGEONS.length})`,
       rec: isEn ? `★ Recommended · Few prequests (${recCnt})` : `★ Recomendadas · Menos prequests (${recCnt})`,
       directa: isEn ? `● No key / Direct entry (${directCnt})` : `● Sin llave / Entrada directa (${directCnt})`,
+      lvl60: isEn ? `★ Level 60 · Pre-BiS & Reals (${lvl60Cnt})` : `★ Nivel 60 · Pre-BiS y Reales (${lvl60Cnt})`,
       Horda: isEn ? `Horde (${hordeCnt})` : `Horda (${hordeCnt})`,
       Alianza: isEn ? `Alliance (${allianceCnt})` : `Alianza (${allianceCnt})`,
       new: isEn ? `★ New in Forever (${newCnt})` : `★ Nuevas en Forever (${newCnt})`
@@ -2019,13 +2045,59 @@ function renderDungeons() {
       if (labels[btn.dataset.df]) btn.textContent = labels[btn.dataset.df];
     });
   }
-  const list = DUNGEONS.filter(d => {
+
+  // Barra puente Nivel 60 (Mazmorras Hogar por Clase -> Tablero Ruta 60)
+  let bridgeEl = document.getElementById('dungeonRuta60Bridge');
+  if (!bridgeEl && el.dungeonsGrid?.parentNode) {
+    bridgeEl = document.createElement('div');
+    bridgeEl.id = 'dungeonRuta60Bridge';
+    bridgeEl.className = 'dng-r60-bridge';
+    el.dungeonsGrid.parentNode.insertBefore(bridgeEl, el.dungeonsGrid);
+  }
+  if (bridgeEl) {
+    bridgeEl.innerHTML = `
+      <div class="dng-r60-bridge-head">
+        <div>
+          <strong>${isEn ? 'Level 60 · Home Dungeons by Class, Set 0 (8/8) & Daily Reals' : 'Nivel 60 · Mazmorras Hogar por Clase, Set 0 (8/8) y Reales Diarios'}</strong>
+          <small>${isEn ? 'Pick a class to highlight where to farm first and preview its Set 0 / Pre-BiS drops inside every dungeon.' : 'Elige tu clase para destacar dónde farmear primero y ver el botín clave de Set 0 / Pre-BiS en cada mazmorra.'}</small>
+        </div>
+        <button type="button" class="dng-r60-bridge-cta" id="dngOpenRuta60BridgeBtn">${isEn ? 'Open Full Ruta 60 Board (Set 0 + AH BoE + 0.5) →' : 'Abrir Tablero Ruta 60 Completo (Set 0 + Subasta BoE + Set 0.5) →'}</button>
+      </div>
+      <div class="dng-r60-cls-chips">
+        <button type="button" class="chip ${state.dungeonClass === 'all' ? 'active' : ''}" data-dcls="all">${isEn ? 'All Classes' : 'Todas'}</button>
+        ${r60Keys.map(ck => `<button type="button" class="chip ${state.dungeonClass === ck ? 'active' : ''}" data-dcls="${ck}">${trClass(state.lang, ck)}</button>`).join('')}
+      </div>
+    `;
+    bridgeEl.querySelectorAll('[data-dcls]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.dungeonClass = btn.dataset.dcls;
+        renderDungeons();
+      });
+    });
+    bridgeEl.querySelector('#dngOpenRuta60BridgeBtn')?.addEventListener('click', () => {
+      openRuta60View(state.dungeonClass !== 'all' ? { clase: state.dungeonClass } : {});
+    });
+  }
+
+  let list = DUNGEONS.filter(d => {
     if (state.dungeonFilter === 'new') return d.isNew;
     if (state.dungeonFilter === 'rec') return d.isRecommended;
     if (state.dungeonFilter === 'directa') return d.prequestTier === 'directa';
+    if (state.dungeonFilter === 'lvl60') return isLvl60Dng(d);
     if (state.dungeonFilter !== 'all') return d.faction === state.dungeonFilter;
     return true;
   });
+
+  if (state.dungeonClass !== 'all') {
+    list = [...list].sort((a, b) => {
+      const sa = getClassSourceInfo(state.dungeonClass, a.id);
+      const sb = getClassSourceInfo(state.dungeonClass, b.id);
+      const ra = sa ? (sa.priorityRank || 5) : 99;
+      const rb = sb ? (sb.priorityRank || 5) : 99;
+      if (ra !== rb) return ra - rb;
+      return Number(a.num) - Number(b.num);
+    });
+  }
 
   const tierDot = t => (t === 'directa' ? '●' : t === 'media' ? '◐' : '▲');
   el.dungeonsGrid.innerHTML = list.map(d => {
@@ -2038,12 +2110,22 @@ function renderDungeons() {
     const dZone = isEn ? (d.zoneEn || d.zone) : d.zone;
     const dSummary = isEn ? (d.summaryEn || d.summary) : d.summary;
     const leadAlt = leadMap ? (isEn ? (leadMap.titleEn || leadMap.title || mainTitle) : (leadMap.title || mainTitle)) : mainTitle;
+    const realsEst = realsByDng.get(d.id) || 0;
+    const homeCls = getHomeClassesFor(d.id);
+    const clsSrc = state.dungeonClass !== 'all' ? getClassSourceInfo(state.dungeonClass, d.id) : null;
+    const clsPrio = Boolean(clsSrc && clsSrc.priorityRank);
+    const clsBadgeText = clsSrc
+      ? (clsPrio
+          ? `★ ${isEn ? `PRIORITY #${clsSrc.priorityRank}` : `PRIORIDAD #${clsSrc.priorityRank}`} · ${trClass(state.lang, state.dungeonClass).toUpperCase()}`
+          : `${isEn ? 'Set 0 / Pre-BiS' : 'Remate Set 0 / Pre-BiS'} · ${trClass(state.lang, state.dungeonClass)}`)
+      : (homeCls.length ? `★ ${isEn ? 'Home:' : 'Hogar:'} ${homeCls.slice(0, 4).map(c => trClass(state.lang, c)).join(' · ')}` : '');
+    const miniLoot = clsSrc && Array.isArray(clsSrc.loot) ? clsSrc.loot.slice(0, 3) : [];
     return `
-    <button class="dungeon-card ${d.isRecommended ? 'best-pick' : ''}" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
+    <button class="dungeon-card ${d.isRecommended ? 'best-pick' : ''} ${clsPrio ? 'is-cls-home' : ''}" style="--cls-color:${d.faction === 'Horda' ? '#ff6b6b' : '#4dabf7'}" data-dungeon="${d.id}" type="button">
       ${leadMap ? `
         <div class="dungeon-card-media ${isPhoto ? 'is-photo' : 'is-map'}">
           <div class="dungeon-card-stage">
-            <img src="${leadMap.src}" alt="${leadAlt}" loading="lazy" />
+            <img src="${mapVer(leadMap.src)}" alt="${leadAlt}" loading="lazy" />
             <div class="dungeon-hero-plate">
               <div class="dungeon-plate-kicker">
                 <span class="dungeon-plate-fac ${d.faction}">#${d.num} · ${trFaction(state.lang, d.faction)}</span>
@@ -2058,12 +2140,15 @@ function renderDungeons() {
       <div class="dungeon-card-body">
         <div class="dungeon-card-pills">
           ${d.prequestLabel ? `<span class="preq-pill ${d.prequestTier || 'media'}">${tierDot(d.prequestTier)} ${isEn ? (d.prequestLabelEn || d.prequestLabel) : d.prequestLabel}</span>` : ''}
-          ${d.isRecommended ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick' : 'Mejor opción'}</span>` : ''}
+          ${realsEst > 0 ? `<span class="dng-reals-pill"><img src="assets/iconos/ruta60/real_coin.jpg" alt="" />+${realsEst} ${isEn ? 'Reals/day' : 'Reales/día'}</span>` : ''}
+          ${clsBadgeText ? `<span class="dng-home-cls-pill">${clsBadgeText}</span>` : ''}
+          ${d.isRecommended && !clsPrio ? `<span class="best-guide-pill">★ ${isEn ? 'Best pick' : 'Mejor opción'}</span>` : ''}
           ${d.isNew ? `<span class="badge-new">✦ ${isEn ? 'New Forever' : 'Nueva Forever'}</span>` : ''}
         </div>
         <div class="dungeon-card-zone">${svgIc('pin', 13)}<span>${dZone}</span></div>
         <p class="dungeon-card-sub">${dSummary}</p>
-        ${d.isRecommended && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
+        ${miniLoot.length ? `<div class="dng-card-loot-mini">${miniLoot.map(it => `<span class="dng-card-loot-tag"><img src="${it.icon}" alt="" />${isEn ? it.nameEn : it.nameEs}</span>`).join('')}</div>` : ''}
+        ${d.isRecommended && !clsSrc && (d.recReason || d.recReasonEn) ? `<div class="best-guide-reason">${isEn ? (d.recReasonEn || d.recReason) : d.recReason}</div>` : ''}
         <div class="dungeon-card-foot">
           <span class="dungeon-card-meta">${svgIc('map', 13)}${mapCnt} ${isEn ? (mapCnt === 1 ? 'map' : 'maps') : (mapCnt === 1 ? 'mapa' : 'mapas')} · ${d.steps.length} ${isEn ? 'steps' : 'pasos'}${d.youtubeId ? ` · ▶ ${d.isShort ? 'Short' : 'Video'}` : ''}</span>
           <span class="dungeon-card-cta">${isEn ? 'Open route & maps →' : 'Ver ruta y mapas →'}</span>
@@ -2121,11 +2206,23 @@ function openDungeonModal(d) {
   const activeClsKey = (!el.ruta60View?.classList.contains('hidden') && RUTA60_CLASSES[state.ruta60.clase])
     ? state.ruta60.clase
     : (RUTA60_CLASSES[state.clase] ? state.clase : null);
-  const clsDrops = activeClsKey
-    ? (RUTA60_CLASSES[activeClsKey].sources || []).filter(s => !s.isAuction && s.dungeonId === d.id).flatMap(s => s.loot || [])
+  const clsWithLoot = Object.keys(RUTA60_CLASSES).filter(ck =>
+    (RUTA60_CLASSES[ck].sources || []).some(s => !s.isAuction && s.dungeonId === d.id)
+  );
+  const modalCls = clsWithLoot.length
+    ? ((d._modalCls && clsWithLoot.includes(d._modalCls)) ? d._modalCls
+        : (state.dungeonClass !== 'all' && clsWithLoot.includes(state.dungeonClass)) ? state.dungeonClass
+        : (activeClsKey && clsWithLoot.includes(activeClsKey)) ? activeClsKey
+        : (state.ruta60?.clase && clsWithLoot.includes(state.ruta60.clase)) ? state.ruta60.clase
+        : clsWithLoot[0])
+    : null;
+  const modalSrcs = modalCls
+    ? (RUTA60_CLASSES[modalCls].sources || []).filter(s => !s.isAuction && s.dungeonId === d.id)
     : [];
+  const modalIsPrio = modalSrcs.some(s => Boolean(s.priorityRank));
+  const clsDrops = modalSrcs.flatMap(s => s.loot || []);
   const maps = d.maps || [];
-  const firstMapSrc = maps[0]?.src || '';
+  const firstMapSrc = mapVer(maps[0]?.src || '');
   const firstMapTitle = maps[0] ? (isEn ? (maps[0].titleEn || maps[0].title) : maps[0].title) : '';
 
   el.dungeonModalCard.innerHTML = `
@@ -2183,8 +2280,14 @@ function openDungeonModal(d) {
       ${clsDrops.length ? `
         <section class="dungeon-sec-block dng-cls-loot-box">
           <div class="dungeon-sec-head">
-            <h4>${svgIc('star', 15)}${isEn ? `Key Drops Here for ${trClass(state.lang, activeClsKey)}` : `Botín clave aquí para ${trClass(state.lang, activeClsKey)}`}</h4>
+            <h4>${svgIc('star', 15)}${isEn ? 'Key Level 60 & Set 0 Loot in This Dungeon' : 'Botín Clave Nivel 60 y Set 0 en esta Mazmorra'}</h4>
+            ${modalIsPrio ? `<span class="dng-home-cls-pill">★ ${isEn ? 'Priority Home Dungeon' : 'Mazmorra Hogar Prioritaria'}</span>` : ''}
           </div>
+          ${clsWithLoot.length > 1 ? `
+            <div class="dng-modal-cls-tabs">
+              ${clsWithLoot.map(ck => `<button type="button" class="dng-modal-cls-tab ${ck === modalCls ? 'active' : ''}" data-dmcls="${ck}">${trClass(state.lang, ck)}</button>`).join('')}
+            </div>
+          ` : ''}
           <div class="dng-loot-strip">
             ${clsDrops.map(it => `
               <div class="dng-loot-pill">
@@ -2195,6 +2298,10 @@ function openDungeonModal(d) {
                 </div>
               </div>
             `).join('')}
+          </div>
+          <div class="dng-modal-r60-row">
+            <span class="sub" style="font-size:12px">${isEn ? `Viewing drops for ${trClass(state.lang, modalCls)}` : `Viendo botín para ${trClass(state.lang, modalCls)}`}</span>
+            <button type="button" class="dng-r60-bridge-cta" id="dngModalToRuta60Btn">${isEn ? `See all 8/8 Set 0 & AH BoE for ${trClass(state.lang, modalCls)} in Ruta 60 →` : `Ver las 8/8 piezas Set 0 y Subasta BoE de ${trClass(state.lang, modalCls)} en Ruta 60 →`}</button>
           </div>
         </section>
       ` : ''}
@@ -2210,7 +2317,7 @@ function openDungeonModal(d) {
               ${maps.map((m, idx) => {
                 const mT = isEn ? (m.titleEn || m.title) : m.title;
                 const shortT = mT.split('·')[0].trim();
-                return `<button type="button" class="dng-map-tab ${idx === 0 ? 'active' : ''}" data-dmap-idx="${idx}" data-src="${m.src}" data-title="${mT.replace(/"/g, '&quot;')}">
+                return `<button type="button" class="dng-map-tab ${idx === 0 ? 'active' : ''}" data-dmap-idx="${idx}" data-src="${mapVer(m.src)}" data-title="${mT.replace(/"/g, '&quot;')}">
                   <span>${idx + 1}</span>${shortT}
                 </button>`;
               }).join('')}
@@ -2276,6 +2383,16 @@ function openDungeonModal(d) {
     </div>
   `;
   el.dungeonModalCard.querySelector('#closeDungeonModalBtn').addEventListener('click', closeDungeonModal);
+  el.dungeonModalCard.querySelectorAll('[data-dmcls]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      d._modalCls = btn.dataset.dmcls;
+      openDungeonModal(d);
+    });
+  });
+  el.dungeonModalCard.querySelector('#dngModalToRuta60Btn')?.addEventListener('click', () => {
+    closeDungeonModal();
+    openRuta60View({ clase: modalCls || 'Mago', stage: 'etapa1' });
+  });
   el.dungeonModalCard.querySelector('#dngActiveMapBtn')?.addEventListener('click', e => {
     openLightbox(e.currentTarget.dataset.src);
   });
@@ -3405,7 +3522,7 @@ function renderRuta60View() {
     const dngCardsHtml = visibleSources.map(d => {
       if (d.isAuction) {
         return `<article class="r60-dng-card is-auction">
-          <div class="r60-dng-banner is-ah-banner" style="background-image:url('${d.banner}')">
+          <div class="r60-dng-banner is-ah-banner" style="background-image:url('${mapVer(d.banner)}')">
             <div class="r60-dng-badges">
               <span class="r60-ah-pill">✦ ${isEn ? 'AUCTION HOUSE · BoE' : 'CASA DE SUBASTAS · BoE'}</span>
             </div>
@@ -3440,7 +3557,7 @@ function renderRuta60View() {
       const isPrio = !!d.priorityRank;
       const prioLabel = isEn ? `★ PRIORITY #${d.priorityRank}` : `★ PRIORIDAD #${d.priorityRank}`;
       return `<article class="r60-dng-card ${isPrio ? 'is-priority' : ''}">
-        <div class="r60-dng-banner" style="background-image:url('${d.banner}')">
+        <div class="r60-dng-banner" style="background-image:url('${mapVer(d.banner)}')">
           <div class="r60-dng-badges">
             ${isPrio ? `<span class="best-pick-pill r60-prio-pill">${prioLabel}</span>` : ''}
             <span class="r60-dng-lvl">${d.lvl}</span>
