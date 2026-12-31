@@ -1,10 +1,53 @@
 export const FOREVER_HOTFIXES = [
   {
+    id: '2026-12-31',
+    date: '24–31 dic 2026',
+    dateEn: 'Dec 24–31, 2026',
+    shortLabel: '24–31 dic 2026 (Último)',
+    shortLabelEn: 'Dec 24–31, 2026 (Latest)',
+    tag: 'Estado 1.60.1 · 1.60.2 PTR Hardcore · Login NA',
+    tagEn: 'Patch 1.60.1 Status · 1.60.2 PTR Hardcore · NA Login',
+    title: 'Pausa navideña sin nuevos hotfixes de clases, PTR 1.60.2 Hardcore (4 feb) e incidencia WOW51900123/127/128',
+    titleEn: 'Holiday Break (No New Class Hotfixes), 1.60.2 PTR Hardcore (Feb 4) & WOW51900123/127/128 Reports',
+    items: [
+      {
+        icon: 'assets/talentos/ability_townwatch.jpg',
+        badge: 'SIN CAMBIOS DE CLASES · 24–30 DIC',
+        badgeEn: 'NO CLASS CHANGES · DEC 24–30',
+        tone: 'blue',
+        text: 'Pausa de fin de año en Blizzard: entre el 24 y el 30 de diciembre no se publicaron nuevos hotfixes de clases, bandas ni encantamientos. Las guías y valores actuales siguen alineados al último parche de balance (build 1.60.1 del 22–23 dic).',
+        textEn: 'Year-end break at Blizzard: no new class, raid, or enchant hotfixes were posted between December 24 and 30. All guides and numbers remain aligned with the latest live balance update (build 1.60.1, Dec 22–23).',
+        guideId: 'gnomo-mago-escarcha',
+        guideLabel: 'Ver Guías 1–60',
+        guideLabelEn: 'View 1–60 Guides'
+      },
+      {
+        icon: 'assets/talentos/spell_shadow_callofbone.jpg',
+        badge: 'PTR 1.60.2 · HARDCORE (4 FEB 2027)',
+        badgeEn: 'PTR 1.60.2 · HARDCORE (FEB 4, 2027)',
+        tone: 'gold',
+        text: 'El reino de pruebas PTR 1.60.2 (abierto desde el 16 dic) sigue probando el modo Hardcore oficial, previsto para el 4 de febrero de 2027: muerte permanente, modo Self-Found, Duelos a Muerte, títulos de Legado (the Undying / the Lone Survivor), Streamer Mode y la fusión dataminada de Hender/Exponer armadura (Sundered Armor).',
+        textEn: 'The 1.60.2 PTR (open since Dec 16) continues testing the official Hardcore ruleset, slated for February 4, 2027: permanent death, Self-Found mode, Duels to the Death, Hardcore Legacy titles (the Undying / the Lone Survivor), Streamer Mode, and the datamined Sunder/Expose Armor merge (Sundered Armor).',
+        guideId: 'orco-guerrero-armas',
+        guideLabel: 'Ver Guerrero DPS',
+        guideLabelEn: 'View Warrior DPS'
+      },
+      {
+        icon: 'assets/talentos/ability_paladin_judgementred.jpg',
+        badge: 'INCIDENCIA LOGIN NA · 31 DIC',
+        badgeEn: 'NA LOGIN ISSUE · DEC 31',
+        tone: 'red',
+        text: 'Reportes en foros oficiales de desconexiones WOW51900123, WOW51900127 y WOW51900128 al quedarse en "Logging into game server" en reinos de América (NA). No afecta a la instalación local; los jugadores reportan éxito reintentando conexión o limpiando Cache/WTF y ejecutando ipconfig /flushdns.',
+        textEn: 'Official forum reports highlight WOW51900123, WOW51900127, and WOW51900128 disconnects stalling at "Logging into game server" on NA realms. It appears server-side rather than a broken install; affected players report varying success retrying login, clearing Cache/WTF, and running ipconfig /flushdns.'
+      }
+    ]
+  },
+  {
     id: '2026-12-23',
     date: '22–23 dic 2026',
     dateEn: 'Dec 22–23, 2026',
-    shortLabel: '22–23 dic 2026 (Último)',
-    shortLabelEn: 'Dec 22–23, 2026 (Latest)',
+    shortLabel: '22–23 dic 2026',
+    shortLabelEn: 'Dec 22–23, 2026',
     tag: 'Parche 1.60.1 · Mago Fuego y Arcano',
     tagEn: 'Patch 1.60.1 · Fire & Arcane Mage',
     title: 'Mantenimiento 22–23 dic (Parche 1.60.1): buffs de daño base (+9 % a +19 %) para Mago Arcano y Fuego',

@@ -1,6 +1,6 @@
 import { GUIDES, CLASS_COLORS, CLASS_ICONS, CLASS_LIGHT_COLORS } from './data/guides.js?v=20261226f';
 import { DUNGEONS, DUNGEON_KEYS } from './data/dungeons.js?v=20261226f';
-import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261228a';
+import { FOREVER_HOTFIXES } from './data/hotfixes.js?v=20261231a';
 import { MAGE_TREES, ORDER_MAGO_AOE, ORDER_MAGO_ARCANO_EARLY, ORDER_MAGO_MISIONES, ORDER_MAGO_FUEGO, ORDER_MAGO_ARCANO } from './data/talents-mago.js?v=20261226f';
 import { GUERRERO, ORDEN_GUERRERO_PROT, ORDEN_GUERRERO_ARMAS_2H, ORDEN_GUERRERO_FURIA_DW } from './data/talents-guerrero.js?v=20261226f';
 import { SACERDOTE, ORDEN_PRINCIPAL as ORDEN_SACERDOTE, ORDEN_SACERDOTE_DISC_SUBIDA, ORDEN_SACERDOTE_DISC_BANDAS } from './data/talents-sacerdote.js?v=20261226f';
@@ -10,7 +10,7 @@ import { TREE_NAME_EN, PRESET_LABEL_EN, TALENT_EN, translateGuideHeadingEn, tran
 import { renderTalentCalculator, renderGuideTalentRoadmapWidget } from './talent-calc.js?v=20261226f';
 import { enrichSpells, dedupeInlineIcons } from './data/spell-icons.js?v=20261226f';
 import { UNIVERSAL_MACROS, translateMacroToEnglish } from './data/macros-bilingual.js?v=20261226f';
-import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261228i';
+import { TOP_VIDEO, RECENT_VIDEOS, WOW_SHORTS } from './data/videos.js?v=20261231a';
 import {
   CONSUMABLE_SPECS,
   CONSUMABLE_ITEMS,
@@ -43,7 +43,7 @@ import {
   PROFESSION_EXTRA_AH_IDS,
   PROFESSIONS_CATALOG
 } from './data/professions.js?v=20261230b';
-import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261230b';
+import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261231a';
 import {
   RUTA60_REALS_CAP,
   RUTA60_REALS_KEY,
