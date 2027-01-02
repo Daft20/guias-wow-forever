@@ -605,7 +605,7 @@ function formatCoinsHtml(copper, lang = 'es') {
   const sLbl = 's';
   const parts = [];
   if (g > 0) parts.push(`<span class="coin-part">${g}${gLbl}<span class="coin-dot g"></span></span>`);
-  if (s > 0 || (g > 0 && c > 0)) parts.push(`<span class="coin-part">${s}${sLbl}<span class="coin-dot s"></span></span>`);
+  if (s > 0 || (g > 0 && c > 0 && g < 10)) parts.push(`<span class="coin-part">${s}${sLbl}<span class="coin-dot s"></span></span>`);
   if (c > 0 && g < 10) parts.push(`<span class="coin-part">${c}c<span class="coin-dot c"></span></span>`);
   if (!parts.length) parts.push('<span class="coin-part">0c<span class="coin-dot c"></span></span>');
   return `<span class="coin-val">${parts.join('')}</span>`;
@@ -3531,8 +3531,8 @@ function renderAuctionView() {
             ${cs.customAh ? `<button class="chip ${!isMedian8 && cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${escAhAttr(cs.customAhRealm)}</button>` : ''}
           </div>
           <div class="prof-ah-group">
-            <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${isEn ? 'Horde' : 'Horda'}</button>
-            <button class="chip ${cs.ahFaction === 'A' ? 'active' : ''}" data-ah-fac="A" type="button">${isEn ? 'Alliance' : 'Alianza'}</button>
+            <button class="chip ${!isMedian8 && cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${isEn ? 'Horde' : 'Horda'}</button>
+            <button class="chip ${!isMedian8 && cs.ahFaction === 'A' ? 'active' : ''}" data-ah-fac="A" type="button">${isEn ? 'Alliance' : 'Alianza'}</button>
             <button id="ahRefreshBtn" class="ah-refresh-btn ${liveAhBusy ? 'is-loading' : ''} ${liveAhStatusTone === 'ok' ? 'is-ok' : ''} ${liveAhStatusTone === 'err' ? 'is-err' : ''}" type="button" ${liveAhBusy ? 'disabled' : ''}>${liveAhStatusMsg || (isEn ? '↻ Refresh AH' : '↻ Actualizar AH')}</button>
             <label class="ah-upload-btn">
               ${svgIc('upload', 13)}<span>${isEn ? 'Upload Auctionator.lua' : 'Subir Auctionator.lua'}</span>
@@ -3624,6 +3624,7 @@ function renderAuctionView() {
     const file = e.target.files?.[0];
     if (!file) return;
     const ok = await applyUploadedAuctionatorFile(file, isEn);
+    e.target.value = '';
     if (ok) {
       state.auction.mode = 'realm';
       syncAuctionUrlHash();
@@ -4237,7 +4238,7 @@ function renderRuta60View() {
       </div>
     `;
   } else if (activeStage === 'etapa2') {
-    const ahLabel = ah?.label || 'Auctionator Local';
+    const ahLabel = escAhAttr(ah?.label || 'Auctionator Local');
     const ahMarketOptions = [
       ['daft_local', isEn ? 'Local Auctionator (Daft)' : 'Auctionator Local (Daft)'],
       ['us_pvp', 'US PvP (Forever AH)'],
@@ -5167,7 +5168,7 @@ function renderGoldFarmsView() {
             : 'Elige tu clase y obtienes al instante su ruta fija recomendada, el nivel de esfuerzo real, la ropa y estadísticas exactas, su build de 51 pts y la factura real de consumibles restada del oro bruto.'}</p>
         </div>
         <div class="gold-server-box">
-          <span class="gold-server-lbl">${isEn ? 'Live Server Prices' : 'Servidor en Vivo'} · ${ah?.label || 'US'}</span>
+          <span class="gold-server-lbl">${isEn ? 'Live Server Prices' : 'Servidor en Vivo'} · ${escAhAttr(ah?.label || 'US')}</span>
           <div class="gold-server-row">
             <button class="gold-sv-btn ${activeSv === 'us_pvp' ? 'active' : ''}" data-gsv="us_pvp" type="button">US PvP</button>
             <button class="gold-sv-btn ${activeSv === 'us_norm' ? 'active' : ''}" data-gsv="us_norm" type="button">US PvE</button>
@@ -5304,7 +5305,7 @@ function renderGoldFarmsView() {
         <div class="gold-panel-head">
           <div>
             <span class="gold-panel-kicker">${isEn ? 'Quick Class Leaderboard' : 'Tabla Rápida · Ordenada por Oro Neto'}</span>
-            <h3>${isEn ? 'Best Route per Class Right Now' : 'Mejor Ruta de Cada Clase Hoy'} (${ah?.label || 'US'})</h3>
+            <h3>${isEn ? 'Best Route per Class Right Now' : 'Mejor Ruta de Cada Clase Hoy'} (${escAhAttr(ah?.label || 'US')})</h3>
           </div>
         </div>
         <div class="table-scroll">
