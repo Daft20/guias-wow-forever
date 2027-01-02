@@ -44,6 +44,7 @@ import {
   PROFESSIONS_CATALOG
 } from './data/professions.js?v=20261230b';
 import { AH_MARKETS, parseAuctionatorLua } from './data/ah-prices.js?v=20261231a';
+import { AH_CATALOG, AH_CATEGORIES, AH_PRESETS, AH_TREND_8D } from './data/ah-catalog.js?v=20270102a';
 import {
   RUTA60_REALS_CAP,
   RUTA60_REALS_KEY,
@@ -288,6 +289,16 @@ const state = {
     selected: 'Sastrería',
     useLegacy: true
   },
+  auction: {
+    query: '',
+    category: 'all',
+    preset: '',
+    mode: 'median8',
+    sortBy: 'supply',
+    sortDir: 'desc',
+    expandedId: null,
+    limit: 40
+  },
   legacy: {
     presetId: 'leveo-alts',
     points: { ...LEGACY_PRESETS[0].points },
@@ -437,6 +448,7 @@ async function refreshActiveAhPricesLive() {
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
+  if (!el.auctionView?.classList.contains('hidden')) renderAuctionView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
   if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
 
@@ -467,6 +479,7 @@ async function refreshActiveAhPricesLive() {
         if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
         if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
         if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
+        if (!el.auctionView?.classList.contains('hidden')) renderAuctionView();
         const url = `${FOREVER_AH_API}/houses/${houseKey}/market?ids=${chunks[i].join(',')}&limit=200`;
         const resp = await fetch(url);
         if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -502,12 +515,14 @@ async function refreshActiveAhPricesLive() {
     if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
     if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
     if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
+    if (!el.auctionView?.classList.contains('hidden')) renderAuctionView();
     setTimeout(() => {
       liveAhStatusMsg = '';
       liveAhStatusTone = '';
       const btn = document.getElementById('refreshLiveAhBtn');
       const gbtn = document.getElementById('goldRefreshAhBtn');
       const pbtn = document.getElementById('profRefreshAhBtn');
+      const abtn = document.getElementById('ahRefreshBtn');
       if (btn && !liveAhBusy) {
         btn.classList.remove('is-ok', 'is-err', 'is-loading');
         btn.textContent = state.lang === 'en' ? '↻ Refresh prices' : '↻ Actualizar precios';
@@ -519,6 +534,10 @@ async function refreshActiveAhPricesLive() {
       if (pbtn && !liveAhBusy) {
         pbtn.classList.remove('is-ok', 'is-err', 'is-loading');
         pbtn.textContent = state.lang === 'en' ? '↻ Refresh AH' : '↻ Actualizar AH';
+      }
+      if (abtn && !liveAhBusy) {
+        abtn.classList.remove('is-ok', 'is-err', 'is-loading');
+        abtn.textContent = state.lang === 'en' ? '↻ Refresh AH' : '↻ Actualizar AH';
       }
     }, 3500);
   }
@@ -582,8 +601,8 @@ function formatCoinsHtml(copper, lang = 'es') {
   const g = Math.floor(cTotal / 10000);
   const s = Math.floor((cTotal % 10000) / 100);
   const c = cTotal % 100;
-  const gLbl = lang === 'en' ? 'g' : 'o';
-  const sLbl = lang === 'en' ? 's' : 'p';
+  const gLbl = 'g';
+  const sLbl = 's';
   const parts = [];
   if (g > 0) parts.push(`<span class="coin-part">${g}${gLbl}<span class="coin-dot g"></span></span>`);
   if (s > 0 || (g > 0 && c > 0)) parts.push(`<span class="coin-part">${s}${sLbl}<span class="coin-dot s"></span></span>`);
@@ -651,7 +670,7 @@ function applyLangToDom() {
     else el.detailEnchantsBtn.innerHTML = `${svgIc('spark', 14)}<span class="det-ench-lbl">${lang === 'en' ? 'Enchants' : 'Encantamientos'}</span>`;
   }
   updateThemeToggleUi();
-  const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', gold: 'mnavGold', ruta60: 'navRuta60', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
+  const mnavMap = { home: 'mnavHome', consumes: 'mnavConsumes', gold: 'mnavGold', auction: 'mnavAuction', ruta60: 'navRuta60', dungeons: 'mnavDungeons', calc: 'mnavCalc', support: 'mnavSupport' };
   document.querySelectorAll('.mobile-nav [data-mnav]').forEach(btn => {
     const ic = btn.querySelector('.mn-ic')?.outerHTML || '';
     const key = mnavMap[btn.dataset.mnav];
@@ -688,6 +707,7 @@ function toggleLang() {
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
+  if (!el.auctionView?.classList.contains('hidden')) renderAuctionView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
   if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
   if (!el.calcView?.classList.contains('hidden')) {
@@ -719,6 +739,7 @@ function toggleTheme() {
   if (!el.consumesView?.classList.contains('hidden')) renderConsumesView();
   if (!el.goldFarmsView?.classList.contains('hidden')) renderGoldFarmsView();
   if (!el.professionsView?.classList.contains('hidden')) renderProfessionsView();
+  if (!el.auctionView?.classList.contains('hidden')) renderAuctionView();
   if (!el.legacyView?.classList.contains('hidden')) renderLegacyView();
   if (!el.ruta60View?.classList.contains('hidden')) renderRuta60View();
 }
@@ -774,6 +795,8 @@ const el = {
   goldFarmsBody: document.getElementById('goldFarmsBody'),
   professionsView: document.getElementById('professionsView'),
   professionsBody: document.getElementById('professionsBody'),
+  auctionView: document.getElementById('auctionView'),
+  auctionBody: document.getElementById('auctionBody'),
   legacyView: document.getElementById('legacyView'),
   legacyBody: document.getElementById('legacyBody'),
   ruta60View: document.getElementById('ruta60View'),
@@ -789,6 +812,10 @@ const el = {
   closeGoldBtn: document.getElementById('closeGoldBtn'),
   openProfessionsBtn: document.getElementById('openProfessionsBtn'),
   closeProfessionsBtn: document.getElementById('closeProfessionsBtn'),
+  openAuctionBtn: document.getElementById('openAuctionBtn'),
+  closeAuctionBtn: document.getElementById('closeAuctionBtn'),
+  switchAuctionToProfBtn: document.getElementById('switchAuctionToProfBtn'),
+  switchAuctionToGoldBtn: document.getElementById('switchAuctionToGoldBtn'),
   switchGoldToProfBtn: document.getElementById('switchGoldToProfBtn'),
   switchProfToGoldBtn: document.getElementById('switchProfToGoldBtn'),
   openLegacyBtn: document.getElementById('openLegacyBtn'),
@@ -803,6 +830,7 @@ const el = {
   toolConsumesBtn: document.getElementById('toolConsumesBtn'),
   toolGoldBtn: document.getElementById('toolGoldBtn'),
   toolProfessionsBtn: document.getElementById('toolProfessionsBtn'),
+  toolAuctionBtn: document.getElementById('toolAuctionBtn'),
   toolLegacyBtn: document.getElementById('toolLegacyBtn'),
   toolRuta60Btn: document.getElementById('toolRuta60Btn'),
   goldTalentModal: document.getElementById('goldTalentModal'),
@@ -901,6 +929,7 @@ function syncNavActive(mode) {
   el.openConsumesBtn?.classList.toggle('active', mode === 'consumes');
   el.openGoldBtn?.classList.toggle('active', mode === 'gold');
   el.openProfessionsBtn?.classList.toggle('active', mode === 'professions');
+  el.openAuctionBtn?.classList.toggle('active', mode === 'auction');
   el.openLegacyBtn?.classList.toggle('active', mode === 'legacy');
   el.openRuta60Btn?.classList.toggle('active', mode === 'ruta60');
   el.openDungeonsBtn?.classList.toggle('active', mode === 'dungeons');
@@ -910,6 +939,7 @@ function syncNavActive(mode) {
     const on = (key === 'home' && (mode === 'home' || mode === 'guide'))
       || (key === 'consumes' && mode === 'consumes')
       || (key === 'gold' && (mode === 'gold' || mode === 'professions'))
+      || (key === 'auction' && mode === 'auction')
       || (key === 'legacy' && mode === 'legacy')
       || (key === 'ruta60' && mode === 'ruta60')
       || (key === 'dungeons' && mode === 'dungeons')
@@ -1140,6 +1170,15 @@ function applyRouteFromLocation() {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
     openProfessionsView({ prof: p.get('p') || undefined }, true);
+  } else if (h.startsWith('#subasta')) {
+    const qIdx = h.indexOf('?');
+    const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
+    openAuctionView({
+      query: p.get('q') ?? '',
+      category: p.get('cat') || 'all',
+      preset: p.get('p') ?? '',
+      mode: p.get('m') || 'median8'
+    }, true);
   } else if (h.startsWith('#legado')) {
     const qIdx = h.indexOf('?');
     const p = qIdx === -1 ? new URLSearchParams() : new URLSearchParams(h.slice(qIdx + 1));
@@ -1217,6 +1256,7 @@ async function init() {
     if (el.consumesView && !el.consumesView.classList.contains('hidden')) renderConsumesView();
     if (el.goldFarmsView && !el.goldFarmsView.classList.contains('hidden')) renderGoldFarmsView();
     if (el.professionsView && !el.professionsView.classList.contains('hidden')) renderProfessionsView();
+    if (el.auctionView && !el.auctionView.classList.contains('hidden')) renderAuctionView();
   });
   window.addEventListener('popstate', applyRouteFromLocation);
   window.addEventListener('hashchange', applyRouteFromLocation);
@@ -1652,6 +1692,11 @@ function bindEvents() {
   el.openProfessionsBtn?.addEventListener('click', () => openProfessionsView({}));
   el.toolProfessionsBtn?.addEventListener('click', () => openProfessionsView({}));
   el.closeProfessionsBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.openAuctionBtn?.addEventListener('click', () => openAuctionView({}));
+  el.toolAuctionBtn?.addEventListener('click', () => openAuctionView({}));
+  el.closeAuctionBtn?.addEventListener('click', () => closeToCatalogKeepFilters());
+  el.switchAuctionToProfBtn?.addEventListener('click', () => openProfessionsView({}));
+  el.switchAuctionToGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
   el.switchGoldToProfBtn?.addEventListener('click', () => openProfessionsView({}));
   el.switchProfToGoldBtn?.addEventListener('click', () => openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {}));
   el.openLegacyBtn?.addEventListener('click', () => openLegacyView({}));
@@ -1767,6 +1812,7 @@ function bindEvents() {
         skyborneMode: state.activeGuide.raza?.startsWith('Cielonato') ? (state.activeGuide.faction === 'Alianza' ? 'A' : 'H') : 'none'
       } : {});
       else if (k === 'gold') openGoldFarmsView(state.activeGuide ? { clase: state.activeGuide.clase } : {});
+      else if (k === 'auction') openAuctionView({});
       else if (k === 'legacy') openLegacyView({});
       else if (k === 'ruta60') openRuta60View(state.activeGuide ? { clase: state.activeGuide.clase } : {});
       else if (k === 'dungeons') openDungeonsView();
@@ -1997,6 +2043,7 @@ function openDungeonsView(fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
@@ -2428,6 +2475,7 @@ function openStandaloneCalc(selectedClass = 'Mago', initialCode = null, selected
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
@@ -2533,6 +2581,7 @@ function closeToCatalogKeepFilters(fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -2570,6 +2619,7 @@ function resetToCleanHome(fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -2816,6 +2866,7 @@ function openProfessionsView(opts = {}, fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
@@ -2973,8 +3024,8 @@ function renderProfessionsView() {
           <div class="eyebrow" style="color:#34d399">${isEn ? 'Live Auction House Economy · WoW Forever 1.60.1' : 'Economía Real de Subasta · WoW Forever 1.60.1'}</div>
           <h2>${isEn ? 'Professions & Real Profit Calculator (vs Traps)' : 'Profesiones y Oro Real (Ganancias vs Trampas)'}</h2>
           <p>${isEn
-            ? 'Checks real material costs against auction sale prices minus the 5% AH cut. Switch between all 8 live realms, Daft local Auctionator scans, or upload your own Auctionator.lua.'
-            : 'Compara el coste real de materiales frente a la venta neta menos el 5 % de comisión. Cambia en 1 clic entre los 8 reinos en vivo, nuestro Auctionator Daft o sube tu propio Auctionator.lua.'}</p>
+            ? 'Checks real material costs against auction sale prices minus the 5% AH cut. Switch between all 8 live Server Auction Houses, Daft local Auctionator scans, or upload your own Auctionator.lua.'
+            : 'Compara el coste real de materiales frente a la venta neta menos el 5 % de comisión. Cambia en 1 clic entre las 8 Casas de Subastas de los servidores en vivo, nuestro Auctionator Daft o sube tu propio Auctionator.lua.'}</p>
         </div>
         <button id="profLegacyToggleBtn" class="prof-legacy-toggle ${useLeg ? 'is-on' : ''}" type="button">
           <span class="prof-legacy-dot"></span>
@@ -2990,7 +3041,7 @@ function renderProfessionsView() {
             <button class="chip ${cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-prof-mkt="eu_pvp" type="button">EU · PvP</button>
             <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-prof-mkt="eu_norm" type="button">EU · PvE</button>
             <button class="chip ${cs.ahMarket === 'daft_local' ? 'active' : ''}" data-prof-mkt="daft_local" type="button">Auctionator Daft</button>
-            ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-prof-mkt="custom" type="button">✓ ${cs.customAhRealm}</button>` : ''}
+            ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-prof-mkt="custom" type="button">✓ ${escAhAttr(cs.customAhRealm)}</button>` : ''}
           </div>
           <div class="prof-ah-group">
             <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-prof-fac="H" type="button">${isEn ? 'Horde' : 'Horda'}</button>
@@ -3002,7 +3053,7 @@ function renderProfessionsView() {
             </label>
           </div>
         </div>
-        ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'prices loaded' : 'precios cargados'}${ahUpdated ? ` · ${ahUpdated}` : ''} · ${isEn ? 'Formula: (Sale × 0.95) − Mats − NPC' : 'Fórmula: (Venta × 0,95) − Materiales − NPC'}</div>` : ''}
+        ${ah ? `<div class="ah-info-line"><strong>${escAhAttr(ah.label)}</strong> · ${ah.count} ${isEn ? 'prices loaded' : 'precios cargados'}${ahUpdated ? ` · ${ahUpdated}` : ''} · ${isEn ? 'Formula: (Sale × 0.95) − Mats − NPC' : 'Fórmula: (Venta × 0,95) − Materiales − NPC'}</div>` : ''}
       </div>
 
       <section style="display:flex;flex-direction:column;gap:10px">
@@ -3078,24 +3129,8 @@ function renderProfessionsView() {
   el.professionsBody.querySelector('#profAuctionatorInput')?.addEventListener('change', async e => {
     const file = e.target.files?.[0];
     if (!file) return;
-    try {
-      const txt = await file.text();
-      const parsed = parseAuctionatorLua(txt, getAllTrackedAhIds());
-      if (parsed && parsed.prices && Object.keys(parsed.prices).length > 0) {
-        state.consumes.customAh = parsed.prices;
-        state.consumes.customAhRealm = parsed.realm || 'Auctionator';
-        state.consumes.customAhUpdated = new Date().toISOString();
-        state.consumes.ahMarket = 'custom';
-        try {
-          localStorage.setItem('daft-custom-ah', JSON.stringify({
-            prices: parsed.prices,
-            realm: state.consumes.customAhRealm,
-            updated: state.consumes.customAhUpdated
-          }));
-        } catch {}
-        renderProfessionsView();
-      }
-    } catch {}
+    const ok = await applyUploadedAuctionatorFile(file, isEn);
+    if (ok) renderProfessionsView();
   });
   el.professionsBody.querySelectorAll('[data-prof-pick]').forEach(btn => {
     btn.addEventListener('click', () => {
@@ -3105,6 +3140,495 @@ function renderProfessionsView() {
       history.replaceState(null, '', `#profesiones?p=${encodeURIComponent(PROFESSIONS_CATALOG[pk].id)}`);
       renderProfessionsView();
     });
+  });
+}
+
+async function applyUploadedAuctionatorFile(file, isEn) {
+  try {
+    if (!file || file.size > 25 * 1024 * 1024) {
+      alert(isEn ? 'File is too large (max 25 MB).' : 'El archivo excede 25 MB.');
+      return false;
+    }
+    const txt = await file.text();
+    const realms = parseAuctionatorLua(txt);
+    const names = Object.keys(realms || {});
+    if (!names.length) {
+      alert(isEn ? 'Could not read prices from this Auctionator.lua file.' : 'No encontré precios dentro de ese Auctionator.lua.');
+      return false;
+    }
+    const bestRealm = names.sort((a, b) => Object.keys(realms[b]).length - Object.keys(realms[a]).length)[0];
+    const prices = realms[bestRealm];
+    const updated = new Date().toISOString();
+    state.consumes.customAh = prices;
+    state.consumes.customAhRealm = bestRealm;
+    state.consumes.customAhUpdated = updated;
+    state.consumes.ahMarket = 'custom';
+    try {
+      localStorage.setItem('daft-custom-ah', JSON.stringify({ realm: bestRealm, updated, prices }));
+    } catch {}
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+const AH_REALM_META = [
+  { key: 'us_pvp_a', es: 'US · PvP · Alianza', en: 'US · PvP · Alliance' },
+  { key: 'us_pvp_h', es: 'US · PvP · Horda', en: 'US · PvP · Horde' },
+  { key: 'us_norm_a', es: 'US · PvE · Alianza', en: 'US · PvE · Alliance' },
+  { key: 'us_norm_h', es: 'US · PvE · Horda', en: 'US · PvE · Horde' },
+  { key: 'eu_pvp_a', es: 'EU · PvP · Alianza', en: 'EU · PvP · Alliance' },
+  { key: 'eu_pvp_h', es: 'EU · PvP · Horda', en: 'EU · PvP · Horde' },
+  { key: 'eu_norm_a', es: 'EU · PvE · Alianza', en: 'EU · PvE · Alliance' },
+  { key: 'eu_norm_h', es: 'EU · PvE · Horda', en: 'EU · PvE · Horde' }
+];
+
+function normAhQuery(str) {
+  return String(str || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+}
+
+function escAhAttr(str) {
+  return String(str || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function calcAhMedian(arr) {
+  if (!arr.length) return 0;
+  const s = [...arr].sort((a, b) => a - b);
+  const mid = Math.floor(s.length / 2);
+  return s.length % 2 ? s[mid] : Math.round((s[mid - 1] + s[mid]) / 2);
+}
+
+function getAhSparkSvg(pts, pct) {
+  if (!Array.isArray(pts) || pts.length < 2) {
+    return '<svg class="ah-spark" viewBox="0 0 52 18" aria-hidden="true"><line x1="1" y1="9" x2="51" y2="9" stroke="rgba(255,255,255,0.22)" stroke-width="1.4"/></svg>';
+  }
+  const min = Math.min(...pts);
+  const max = Math.max(...pts);
+  const span = Math.max(1, max - min);
+  const coords = pts.map((v, idx) => {
+    const x = 2 + (idx / (pts.length - 1)) * 48;
+    const y = 15 - ((v - min) / span) * 12;
+    return `${x.toFixed(1)},${y.toFixed(1)}`;
+  }).join(' ');
+  const color = pct > 1.5 ? '#34d399' : (pct < -1.5 ? '#f87171' : '#94a3b8');
+  return `<svg class="ah-spark" viewBox="0 0 52 18" aria-hidden="true"><polyline fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/></svg>`;
+}
+
+function getAuctionItemMetrics(item, activeSnapPrices, isMedian8) {
+  const sid = String(item.id);
+  const realms = AH_REALM_META.map(rm => {
+    const raw = AH_MARKETS[rm.key]?.prices?.[sid];
+    const unit = Array.isArray(raw) ? Number(raw[0] || 0) : Number(raw || 0);
+    const qty = Array.isArray(raw) ? Number(raw[1] || 0) : (unit > 0 ? 1 : 0);
+    return { ...rm, unit, qty };
+  });
+  const validUnits = realms.filter(r => r.unit > 0).map(r => r.unit);
+  const totalSupply = realms.reduce((acc, r) => acc + (r.qty || 0), 0);
+  let unit = 0;
+  let qty = 0;
+  if (isMedian8) {
+    unit = calcAhMedian(validUnits);
+    qty = totalSupply;
+  } else {
+    const hit = activeSnapPrices?.[sid];
+    unit = Array.isArray(hit) ? Number(hit[0] || 0) : Number(hit || 0);
+    qty = Array.isArray(hit) ? Number(hit[1] || 0) : (unit > 0 ? 1 : 0);
+  }
+  const net = unit > 0 ? Math.round(unit * 0.95) : 0;
+  const stack20 = unit > 0 ? unit * 20 : 0;
+  const trend = AH_TREND_8D[sid] || null;
+  const pct = trend ? Number(trend.pct || 0) : 0;
+  return { item, unit, net, stack20, qty, totalSupply, pct, trend, realms };
+}
+
+function matchesAuctionItem(item, queryStr) {
+  const qNorm = normAhQuery(queryStr);
+  if (!qNorm) return true;
+  const clauses = queryStr.split(/[,|]+/).map(normAhQuery).filter(Boolean);
+  if (!clauses.length) return true;
+  const haystack = normAhQuery(`${item.id} ${item.es} ${item.en} ${item.al || ''}`);
+  return clauses.some(clause => {
+    const words = clause.split(/\s+/).filter(Boolean);
+    return words.length > 0 && words.every(w => haystack.includes(w));
+  });
+}
+
+let ahSearchTimer = null;
+
+function syncAuctionUrlHash() {
+  const au = state.auction;
+  const sp = new URLSearchParams();
+  if (au.query.trim()) sp.set('q', au.query.trim());
+  if (au.category && au.category !== 'all') sp.set('cat', au.category);
+  if (au.preset) sp.set('p', au.preset);
+  if (au.mode && au.mode !== 'median8') sp.set('m', au.mode);
+  const qs = sp.toString();
+  const hash = qs ? `#subasta?${qs}` : '#subasta';
+  if (location.hash !== hash) history.replaceState(null, '', hash);
+}
+
+function openAuctionView(opts = {}, fromPop = false) {
+  clearTimeout(ahSearchTimer);
+  if (state.tocObserver) { state.tocObserver.disconnect(); state.tocObserver = null; }
+  if (!state.consumes.customAh) loadSavedCustomAh();
+  if (typeof opts.query === 'string') state.auction.query = opts.query;
+  if (opts.category) state.auction.category = opts.category;
+  if (typeof opts.preset === 'string') state.auction.preset = opts.preset;
+  if (opts.mode === 'realm' || opts.mode === 'median8') state.auction.mode = opts.mode;
+  document.body.dataset.themeClass = '';
+  syncNavActive('auction');
+  stopDetailVideo();
+  if (!fromPop) {
+    history.pushState(null, '', '#subasta');
+    syncAuctionUrlHash();
+  }
+  el.catalogView.classList.add('hidden');
+  el.consumesView?.classList.add('hidden');
+  el.goldFarmsView?.classList.add('hidden');
+  el.professionsView?.classList.add('hidden');
+  el.legacyView?.classList.add('hidden');
+  el.ruta60View?.classList.add('hidden');
+  el.detailView.classList.add('hidden');
+  el.calcView.classList.add('hidden');
+  el.dungeonsView.classList.add('hidden');
+  el.auctionView?.classList.remove('hidden');
+  renderAuctionView();
+  trackEvent('seccion/subasta', 'Casa de Subastas ES/EN');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function buildAuctionResultsHtml() {
+  const isEn = state.lang === 'en';
+  const lang = state.lang;
+  const au = state.auction;
+  const isMedian8 = au.mode === 'median8';
+  const ah = getActiveAhSnapshot();
+  const activePrices = ah?.prices || {};
+  const presetObj = au.preset ? AH_PRESETS.find(p => p.id === au.preset) : null;
+  const presetSet = presetObj ? new Set(presetObj.ids) : null;
+
+  const rows = AH_CATALOG
+    .filter(it => (!presetSet || presetSet.has(it.id))
+      && (au.category === 'all' || it.cat === au.category)
+      && matchesAuctionItem(it, au.query))
+    .map(it => getAuctionItemMetrics(it, activePrices, isMedian8));
+
+  const dir = au.sortDir === 'asc' ? 1 : -1;
+  rows.sort((a, b) => {
+    if (au.sortBy === 'name') {
+      const na = isEn ? a.item.en : a.item.es;
+      const nb = isEn ? b.item.en : b.item.es;
+      return na.localeCompare(nb, lang) * dir;
+    }
+    if (au.sortBy === 'unit') return (a.unit - b.unit) * dir;
+    if (au.sortBy === 'net') return (a.net - b.net) * dir;
+    if (au.sortBy === 'stack20') return (a.stack20 - b.stack20) * dir;
+    if (au.sortBy === 'trend') return (a.pct - b.pct) * dir;
+    return (a.qty - b.qty) * dir;
+  });
+
+  const activeLimit = (au.query.trim() || presetSet) ? Math.max(au.limit, 120) : au.limit;
+  const visible = rows.slice(0, activeLimit);
+  const sortIcon = col => au.sortBy === col ? (au.sortDir === 'asc' ? '↑' : '↓') : '';
+
+  const tbodyHtml = visible.length ? visible.map(r => {
+    const it = r.item;
+    const mainName = escAhAttr(isEn ? it.en : it.es);
+    const altName = escAhAttr(isEn ? it.es : it.en);
+    const safeIcon = escAhAttr(it.ic);
+    const safeQuality = escAhAttr(it.q || 'common');
+    const isOpen = au.expandedId === it.id;
+    const trendCls = r.pct > 1.5 ? 'is-up' : (r.pct < -1.5 ? 'is-down' : 'is-flat');
+    const pctText = r.trend ? `${r.pct > 0 ? '+' : ''}${r.pct.toFixed(1)}%` : '—';
+    const flood = r.qty >= 20000;
+
+    let drawerHtml = '';
+    if (isOpen) {
+      const activeRealms = r.realms.filter(x => x.unit > 0);
+      const minUnit = activeRealms.length ? Math.min(...activeRealms.map(x => x.unit)) : 0;
+      const maxUnit = activeRealms.length ? Math.max(...activeRealms.map(x => x.unit)) : 0;
+      const cards = r.realms.map(rm => {
+        const isLow = minUnit > 0 && rm.unit === minUnit && minUnit !== maxUnit;
+        const isHigh = maxUnit > 0 && rm.unit === maxUnit && minUnit !== maxUnit;
+        const badge = isLow
+          ? `<span class="ah-realm-badge low">${isEn ? 'Cheapest' : 'Más barato'}</span>`
+          : (isHigh ? `<span class="ah-realm-badge high">${isEn ? 'Highest' : 'Más caro'}</span>` : '');
+        return `
+          <div class="ah-realm-card ${isLow ? 'is-low' : ''} ${isHigh ? 'is-high' : ''}">
+            <div class="ah-realm-top"><span>${isEn ? rm.en : rm.es}</span>${badge}</div>
+            <div class="ah-realm-price">${rm.unit > 0 ? formatCoinsHtml(rm.unit, lang) : '—'}</div>
+            <div class="ah-realm-stock">${rm.qty > 0 ? `${rm.qty.toLocaleString(lang)} ${isEn ? 'listed' : 'en venta'}` : (isEn ? 'No stock' : 'Sin stock')}</div>
+          </div>
+        `;
+      }).join('');
+      drawerHtml = `
+        <tr class="ah-realms-row">
+          <td colspan="6">
+            <div class="ah-realms-drawer">
+              <div class="ah-drawer-head">
+                <strong>${mainName} (${altName}) · ID #${it.id}</strong>
+                <span>${isEn ? 'Comparison across all 8 Server Auction Houses · Total supply:' : 'Comparativa de las 8 Casas de Subastas de los servidores · Oferta combinada:'} <b>${r.totalSupply.toLocaleString(lang)}</b></span>
+              </div>
+              <div class="ah-realms-grid">${cards}</div>
+            </div>
+          </td>
+        </tr>
+      `;
+    }
+
+    return `
+      <tr class="ah-item-row ${isOpen ? 'is-open' : ''}" data-ah-expand="${it.id}" tabindex="0" aria-expanded="${isOpen ? 'true' : 'false'}">
+        <td>
+          <div class="ah-item-cell">
+            <img class="ah-ic-box q-${safeQuality}" src="${safeIcon}" alt="" loading="lazy" />
+            <div style="min-width:0">
+              <div class="ah-name-main q-${safeQuality}">${mainName}</div>
+              <div class="ah-name-sub"><span>${altName}</span><span class="ah-id-badge">#${it.id}</span></div>
+            </div>
+          </div>
+        </td>
+        <td class="is-num"><span class="ah-qty-pill ${flood ? 'is-flood' : ''}">${r.qty > 0 ? r.qty.toLocaleString(lang) : '—'}</span></td>
+        <td class="is-num">${formatCoinsHtml(r.unit, lang)}</td>
+        <td class="is-num">${formatCoinsHtml(r.net, lang)}</td>
+        <td class="is-num">${formatCoinsHtml(r.stack20, lang)}</td>
+        <td class="is-num">
+          <span class="ah-trend-cell">
+            ${getAhSparkSvg(r.trend?.pts, r.pct)}
+            <span class="ah-trend-pct ${trendCls}">${pctText}</span>
+          </span>
+        </td>
+      </tr>
+      ${drawerHtml}
+    `;
+  }).join('') : `
+    <tr>
+      <td colspan="6" style="padding:26px;text-align:center;color:var(--muted)">
+        ${isEn ? 'No matching items found. Try another name in English/Spanish or clear filters.' : 'No encontré objetos con ese filtro. Prueba en español, inglés o quita el filtro arriba.'}
+      </td>
+    </tr>
+  `;
+
+  return `
+    <div class="ah-search-hint">
+      <span>${isEn ? `Showing <b>${visible.length}</b> of <b>${rows.length}</b> tracked items · Click any row to compare all 8 Server Auction Houses` : `Mostrando <b>${visible.length}</b> de <b>${rows.length}</b> ítems rastreados · Pulsa cualquier fila para ver las 8 Casas de Subastas`}</span>
+      <span>${isMedian8 ? (isEn ? 'Median across all 8 Server Auction Houses' : 'Mediana de las 8 Casas de Subastas') : escAhAttr(ah?.label || '')}</span>
+    </div>
+    <div class="ah-table-wrap">
+      <table class="ah-table">
+        <thead>
+          <tr>
+            <th><button class="ah-sort-btn ${au.sortBy === 'name' ? 'active' : ''}" data-ah-sort="name" type="button">${isEn ? 'Item (ES / EN)' : 'Objeto (ES / EN)'} ${sortIcon('name')}</button></th>
+            <th class="is-num"><button class="ah-sort-btn ${au.sortBy === 'supply' ? 'active' : ''}" data-ah-sort="supply" type="button">${isEn ? 'Supply' : 'Oferta'} ${sortIcon('supply')}</button></th>
+            <th class="is-num"><button class="ah-sort-btn ${au.sortBy === 'unit' ? 'active' : ''}" data-ah-sort="unit" type="button">${isEn ? 'Unit Price' : 'Unitario'} ${sortIcon('unit')}</button></th>
+            <th class="is-num"><button class="ah-sort-btn ${au.sortBy === 'net' ? 'active' : ''}" data-ah-sort="net" type="button">${isEn ? 'Net (−5%)' : 'Neto (−5 %)'} ${sortIcon('net')}</button></th>
+            <th class="is-num"><button class="ah-sort-btn ${au.sortBy === 'stack20' ? 'active' : ''}" data-ah-sort="stack20" type="button">Stack ×20 ${sortIcon('stack20')}</button></th>
+            <th class="is-num"><button class="ah-sort-btn ${au.sortBy === 'trend' ? 'active' : ''}" data-ah-sort="trend" type="button">${isEn ? '8d Trend' : 'Tend. 8d'} ${sortIcon('trend')}</button></th>
+          </tr>
+        </thead>
+        <tbody>${tbodyHtml}</tbody>
+      </table>
+    </div>
+    ${rows.length > visible.length ? `
+      <div class="ah-pager">
+        <span>${visible.length} / ${rows.length}</span>
+        <button id="ahLoadMoreBtn" class="btn-glass" type="button">${isEn ? `Show all ${rows.length} items` : `Ver los ${rows.length} ítems`}</button>
+      </div>
+    ` : ''}
+  `;
+}
+
+function bindAuctionResultsEvents() {
+  const region = el.auctionBody?.querySelector('#ahResultsRegion');
+  if (!region) return;
+  region.querySelectorAll('[data-ah-sort]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const col = btn.dataset.ahSort;
+      if (state.auction.sortBy === col) state.auction.sortDir = state.auction.sortDir === 'asc' ? 'desc' : 'asc';
+      else {
+        state.auction.sortBy = col;
+        state.auction.sortDir = col === 'name' ? 'asc' : 'desc';
+      }
+      region.innerHTML = buildAuctionResultsHtml();
+      bindAuctionResultsEvents();
+    });
+  });
+  region.querySelectorAll('[data-ah-expand]').forEach(trEl => {
+    const toggle = () => {
+      const id = Number(trEl.dataset.ahExpand);
+      state.auction.expandedId = state.auction.expandedId === id ? null : id;
+      region.innerHTML = buildAuctionResultsHtml();
+      bindAuctionResultsEvents();
+    };
+    trEl.addEventListener('click', toggle);
+    trEl.addEventListener('keydown', ev => {
+      if (ev.key === 'Enter' || ev.key === ' ') {
+        ev.preventDefault();
+        toggle();
+      }
+    });
+  });
+  region.querySelector('#ahLoadMoreBtn')?.addEventListener('click', () => {
+    state.auction.limit = 600;
+    region.innerHTML = buildAuctionResultsHtml();
+    bindAuctionResultsEvents();
+  });
+}
+
+function renderAuctionView() {
+  if (!el.auctionBody) return;
+  const isEn = state.lang === 'en';
+  const cs = state.consumes;
+  const au = state.auction;
+  const ah = getActiveAhSnapshot();
+  const isMedian8 = au.mode === 'median8';
+  const updatedStr = (AH_MARKETS.us_pvp_h?.updated || ah?.updated || '').slice(0, 10);
+
+  const presetsHtml = AH_PRESETS.map(p => `
+    <button class="ah-preset-btn ${au.preset === p.id ? 'active' : ''}" data-ah-preset="${p.id}" type="button">${isEn ? p.en : p.es}</button>
+  `).join('');
+
+  const catsHtml = AH_CATEGORIES.map(c => `
+    <button class="chip ${au.category === c.id ? 'active' : ''}" data-ah-cat="${c.id}" type="button">${isEn ? c.en : c.es}</button>
+  `).join('');
+
+  el.auctionBody.innerHTML = `
+    <article class="ah-shell">
+      <header class="ah-hero">
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">${isEn ? 'Forever Economy Mirror · Read-Only · 0 Purchases' : 'Casa de Subastas Forever · Solo Consulta · 0 Compras'}</div>
+          <h2>${isEn ? 'WoW Forever Auction Houses (ES / EN · 8 Auction Houses)' : 'Casas de Subastas · WoW Forever (ES / EN)'}</h2>
+          <p>${isEn
+            ? 'Search any tracked material, consumable, cooldown or raid BoE in Spanish, English or by item ID. Built from live snapshots across all 8 Server Auction Houses minus the 5% AH cut.'
+            : 'Busca al instante cualquier material, consumible, enfriamiento o BoE en español, inglés o por ID. Datos reales de las 8 Casas de Subastas de los servidores con cálculo neto tras el 5 % de comisión.'}</p>
+        </div>
+        <span class="ah-readonly-pill">${AH_CATALOG.length} ${isEn ? 'items' : 'ítems'} · ${updatedStr || '2026-12-31'}</span>
+      </header>
+
+      <div class="ah-search-panel">
+        <div class="ah-search-bar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="ahSearchInput" class="ah-search-input" type="search" autocomplete="off"
+            value="${escAhAttr(au.query)}"
+            placeholder="${isEn ? 'Search ES or EN (e.g. Thorium Widget, Sal refinada, Black Lotus | 15407)...' : 'Busca en español o inglés (ej. Sal refinada, Thorium Widget, Loto negro | Tela lunar)...'}" />
+          <button id="ahClearSearchBtn" class="ah-search-clear" type="button">${isEn ? 'Clear' : 'Limpiar'}</button>
+        </div>
+        <div class="ah-presets-strip">
+          <button class="ah-preset-btn ${!au.preset ? 'active' : ''}" data-ah-preset="" type="button">${isEn ? 'All Presets' : 'Vista general'}</button>
+          ${presetsHtml}
+        </div>
+        <div class="ah-cats-strip" role="tablist">${catsHtml}</div>
+      </div>
+
+      <div class="prof-ah-dock">
+        <div class="prof-ah-row">
+          <div class="prof-ah-group">
+            <button class="chip ah-median-chip ${isMedian8 ? 'active' : ''}" data-ah-mode="median8" type="button">${isEn ? '★ 8 Auction Houses Median' : '★ Mediana 8 Casas de Subastas'}</button>
+            <button class="chip ${!isMedian8 && cs.ahMarket === 'us_pvp' ? 'active' : ''}" data-ah-mkt="us_pvp" type="button">US · PvP</button>
+            <button class="chip ${!isMedian8 && cs.ahMarket === 'us_norm' ? 'active' : ''}" data-ah-mkt="us_norm" type="button">US · PvE</button>
+            <button class="chip ${!isMedian8 && cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-ah-mkt="eu_pvp" type="button">EU · PvP</button>
+            <button class="chip ${!isMedian8 && cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-ah-mkt="eu_norm" type="button">EU · PvE</button>
+            <button class="chip ${!isMedian8 && cs.ahMarket === 'daft_local' ? 'active' : ''}" data-ah-mkt="daft_local" type="button">Auctionator Daft</button>
+            ${cs.customAh ? `<button class="chip ${!isMedian8 && cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${escAhAttr(cs.customAhRealm)}</button>` : ''}
+          </div>
+          <div class="prof-ah-group">
+            <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${isEn ? 'Horde' : 'Horda'}</button>
+            <button class="chip ${cs.ahFaction === 'A' ? 'active' : ''}" data-ah-fac="A" type="button">${isEn ? 'Alliance' : 'Alianza'}</button>
+            <button id="ahRefreshBtn" class="ah-refresh-btn ${liveAhBusy ? 'is-loading' : ''} ${liveAhStatusTone === 'ok' ? 'is-ok' : ''} ${liveAhStatusTone === 'err' ? 'is-err' : ''}" type="button" ${liveAhBusy ? 'disabled' : ''}>${liveAhStatusMsg || (isEn ? '↻ Refresh AH' : '↻ Actualizar AH')}</button>
+            <label class="ah-upload-btn">
+              ${svgIc('upload', 13)}<span>${isEn ? 'Upload Auctionator.lua' : 'Subir Auctionator.lua'}</span>
+              <input id="ahAuctionatorInput" type="file" accept=".lua" style="display:none" />
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div id="ahResultsRegion" style="display:flex;flex-direction:column;gap:10px">${buildAuctionResultsHtml()}</div>
+    </article>
+  `;
+
+  bindAuctionResultsEvents();
+
+  const searchEl = el.auctionBody.querySelector('#ahSearchInput');
+  const region = el.auctionBody.querySelector('#ahResultsRegion');
+  clearTimeout(ahSearchTimer);
+  searchEl?.addEventListener('input', e => {
+    state.auction.query = e.target.value;
+    state.auction.expandedId = null;
+    clearTimeout(ahSearchTimer);
+    ahSearchTimer = setTimeout(() => {
+      if (el.auctionView?.classList.contains('hidden')) return;
+      syncAuctionUrlHash();
+      if (region) {
+        region.innerHTML = buildAuctionResultsHtml();
+        bindAuctionResultsEvents();
+      }
+    }, 90);
+  });
+
+  el.auctionBody.querySelector('#ahClearSearchBtn')?.addEventListener('click', () => {
+    state.auction.query = '';
+    state.auction.preset = '';
+    state.auction.category = 'all';
+    state.auction.expandedId = null;
+    syncAuctionUrlHash();
+    renderAuctionView();
+  });
+
+  el.auctionBody.querySelectorAll('[data-ah-preset]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.auction.preset = btn.dataset.ahPreset || '';
+      state.auction.expandedId = null;
+      syncAuctionUrlHash();
+      renderAuctionView();
+    });
+  });
+
+  el.auctionBody.querySelectorAll('[data-ah-cat]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.auction.category = btn.dataset.ahCat || 'all';
+      state.auction.expandedId = null;
+      syncAuctionUrlHash();
+      renderAuctionView();
+    });
+  });
+
+  el.auctionBody.querySelector('[data-ah-mode="median8"]')?.addEventListener('click', () => {
+    state.auction.mode = 'median8';
+    syncAuctionUrlHash();
+    renderAuctionView();
+  });
+
+  el.auctionBody.querySelectorAll('[data-ah-mkt]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.auction.mode = 'realm';
+      state.consumes.ahMarket = btn.dataset.ahMkt;
+      syncAuctionUrlHash();
+      renderAuctionView();
+    });
+  });
+
+  el.auctionBody.querySelectorAll('[data-ah-fac]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      state.consumes.ahFaction = btn.dataset.ahFac;
+      if (state.auction.mode === 'median8') state.auction.mode = 'realm';
+      syncAuctionUrlHash();
+      renderAuctionView();
+    });
+  });
+
+  el.auctionBody.querySelector('#ahRefreshBtn')?.addEventListener('click', () => {
+    refreshActiveAhPricesLive();
+  });
+
+  el.auctionBody.querySelector('#ahAuctionatorInput')?.addEventListener('change', async e => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const ok = await applyUploadedAuctionatorFile(file, isEn);
+    if (ok) {
+      state.auction.mode = 'realm';
+      syncAuctionUrlHash();
+      renderAuctionView();
+    }
   });
 }
 
@@ -3133,6 +3657,7 @@ function openGoldFarmsView(opts = {}, fromPop = false) {
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.goldFarmsView?.classList.remove('hidden');
   renderGoldFarmsView();
   trackEvent(`seccion/oro60/${nextCls}`, `Oro 60 ${nextCls}`);
@@ -3262,6 +3787,7 @@ function openLegacyView(opts = {}, fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
   el.dungeonsView.classList.add('hidden');
@@ -3318,6 +3844,7 @@ function openRuta60View(opts = {}, fromPop = false) {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.detailView.classList.add('hidden');
   el.calcView.classList.add('hidden');
@@ -4930,6 +5457,7 @@ function openConsumesView(opts = {}, fromPop = false) {
   el.catalogView.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.detailView.classList.add('hidden');
@@ -5402,7 +5930,7 @@ function renderConsumesView() {
               <button class="chip ${cs.ahMarket === 'eu_pvp' ? 'active' : ''}" data-ah-mkt="eu_pvp" type="button">EU · PvP</button>
               <button class="chip ${cs.ahMarket === 'eu_norm' ? 'active' : ''}" data-ah-mkt="eu_norm" type="button">EU · PvE</button>
               <button class="chip ${cs.ahMarket === 'daft_local' ? 'active' : ''}" data-ah-mkt="daft_local" type="button">Auctionator Daft</button>
-              ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${cs.customAhRealm}</button>` : ''}
+              ${cs.customAh ? `<button class="chip ${cs.ahMarket === 'custom' ? 'active' : ''}" data-ah-mkt="custom" type="button">✓ ${escAhAttr(cs.customAhRealm)}</button>` : ''}
             </div>
             <div class="chips" style="align-items:center">
               <button class="chip ${cs.ahFaction === 'H' ? 'active' : ''}" data-ah-fac="H" type="button">${tr(state.lang, 'consAhHorde')}</button>
@@ -5414,7 +5942,7 @@ function renderConsumesView() {
               </label>
             </div>
           </div>
-          ${ah ? `<div class="ah-info-line"><strong>${ah.label}</strong> · ${ah.count} ${isEn ? 'item prices loaded' : 'precios cargados'}${ahUpdatedStr ? ` · ${ahUpdatedStr}` : ''}${ah.isOnline ? ` · <span class="ah-credit">${isEn ? 'Source: Forever AH · Blizzard Battle.net API (auto-sync every 3h)' : 'Fuente: Forever AH · Blizzard Battle.net API (auto-sync cada 3 h)'}</span>` : ''}</div>` : ''}
+          ${ah ? `<div class="ah-info-line"><strong>${escAhAttr(ah.label)}</strong> · ${ah.count} ${isEn ? 'item prices loaded' : 'precios cargados'}${ahUpdatedStr ? ` · ${ahUpdatedStr}` : ''}${ah.isOnline ? ` · <span class="ah-credit">${isEn ? 'Source: Forever AH · Blizzard Battle.net API (auto-sync every 3h)' : 'Fuente: Forever AH · Blizzard Battle.net API (auto-sync cada 3 h)'}</span>` : ''}</div>` : ''}
           <div class="ah-formula-note">${tr(state.lang, 'consAhFormula')}</div>
         </div>
       </div>
@@ -5761,24 +6289,8 @@ function renderConsumesView() {
   el.consumesBody.querySelector('#auctionatorFileInput')?.addEventListener('change', async e => {
     const file = e.target.files?.[0];
     if (!file) return;
-    const text = await file.text();
-    const realms = parseAuctionatorLua(text);
-    const names = Object.keys(realms);
-    if (!names.length) {
-      alert(isEn ? 'Could not read prices from this Auctionator.lua file.' : 'No encontré precios dentro de ese Auctionator.lua.');
-      return;
-    }
-    const bestRealm = names.sort((a, b) => Object.keys(realms[b]).length - Object.keys(realms[a]).length)[0];
-    const prices = realms[bestRealm];
-    const updated = new Date().toISOString();
-    state.consumes.customAh = prices;
-    state.consumes.customAhRealm = bestRealm;
-    state.consumes.customAhUpdated = updated;
-    state.consumes.ahMarket = 'custom';
-    try {
-      localStorage.setItem('daft-custom-ah', JSON.stringify({ realm: bestRealm, updated, prices }));
-    } catch {}
-    renderConsumesView();
+    const ok = await applyUploadedAuctionatorFile(file, isEn);
+    if (ok) renderConsumesView();
   });
   el.consumesBody.querySelector('#resetSelfBuffsBtn')?.addEventListener('click', () => {
     state.consumes.ownedClassBuffs = [...(DEFAULT_SELF_BUFFS[state.consumes.clase] || [])];
@@ -6115,6 +6627,7 @@ function openGuide(guide, fromPop = false, initialTab = 'completa') {
   el.consumesView?.classList.add('hidden');
   el.goldFarmsView?.classList.add('hidden');
   el.professionsView?.classList.add('hidden');
+  el.auctionView?.classList.add('hidden');
   el.legacyView?.classList.add('hidden');
   el.ruta60View?.classList.add('hidden');
   el.calcView.classList.add('hidden');

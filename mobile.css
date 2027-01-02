@@ -27,12 +27,14 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 55;
   height: calc(var(--mnav-h) + env(safe-area-inset-bottom));
   padding: 6px 4px env(safe-area-inset-bottom);
-  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px;
+  display: flex; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; gap: 2px;
   background: var(--nav-bg);
   backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   border-top: 1px solid var(--line-bright);
 }
+.mobile-nav::-webkit-scrollbar { display: none; }
 .mobile-nav button {
+  flex: 1 0 60px; min-height: 46px;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
   background: none; border: 0; border-radius: 12px; color: var(--muted);
   font: 700 10.5px/1.1 var(--font-sans); cursor: pointer; padding: 4px 2px;
@@ -322,3 +324,6 @@ body { padding-bottom: calc(var(--mnav-h) + env(safe-area-inset-bottom)); font-s
 .ench-mat-left a { white-space: normal; line-height: 1.25; }
 .ench-wpmode-grid { grid-template-columns: 1fr; }
 .ench-tiers-grid.count-2, .ench-tiers-grid.count-1 { grid-template-columns: 1fr; }
+.ah-shell { padding: 15px 13px 22px; border-radius: 15px; }
+.ah-realms-grid { grid-template-columns: 1fr; }
+.ah-table thead th, .ah-item-row td { padding: 9px 8px; font-size: 12.5px; }
